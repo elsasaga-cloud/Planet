@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -171,6 +171,16 @@ CAT8 S-FTP 40G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 �
 {#item_lazy}
 상품리뷰
 고객님의 생생한 후기를 확인해 보세요.
+넥시 DP 일반형 케이블 V1.2
+긴 dp케이블이 필요했는데 잘 구매했어요.
+네이버 페이..
+2026-11-29
+0
+넥시 1:2 HDMI 분배기 NX261
+만족
+네이버 페이..
+2026-11-29
+0
 넥시 4K 3:1 HDMI 선택기 NX625
 분배기가 필요해서 샀어요
 전원선이 필요친않으나..구성품에 있었으면 좋았을것같아요
@@ -191,16 +201,6 @@ USB B타입 프린터분배기 2포트 프린터 선택기 분할기 프린터�
 만족
 네이버 페이..
 2026-11-20
-0
-넥시 시리얼(RS232) 1포트 PCI 확장 카드 NX1327
-만족
-네이버 페이..
-2026-11-17
-0
-넥시 DVI-I to RGB(VGA) 케이블
-잘 사용할게요~^^
-네이버 페이..
-2026-11-16
 0
 Our Highlights
 {#item_lazy} {#html}

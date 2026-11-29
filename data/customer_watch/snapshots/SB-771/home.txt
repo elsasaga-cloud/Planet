@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Detector de humo inalambrico AX PRO, HIKVISION DS-PDSMK-E-WB
-$ 53 + IVA
-Sensor omni 360g PET inmune Anti Luz blanca 9m@20g, LANTEK SEN.7380R
-$ 22 + IVA
+Cable de alarma 22/2 Trenzado 7 CM CL2 500FT Blanco UL, VERTICAL 210-222ST/5WH
+$ 54 + IVA
+Repetidor de sensores inhalambricos 833mhz, LANTEK RS-204
+$ 35 + IVA
 OTROS
 ENERGIA
 Search
@@ -202,13 +202,6 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-CONTROL DE ACCESO
-Soporte LC para chapas doble h/dentro p/angosta, L...
-$ 24 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
 CCTV , ACCESORIOS CCTV
 Cable HDMI 4k Ultra HD 5 mts Fibra Optica macho a ...
 $ 30 + IVA
@@ -216,23 +209,30 @@ Añadir al carrito
 Compare
 Quick view
 Add to wishlist
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
+$ 51 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
 CONTROL DE ACCESO
-Soporte en GZ chapas magn?ticas con alarma sigue a...
-$ 28 + IVA
+Soporte L para chapas con cobertor h/afuera, LANTE...
+$ 12 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , GABINETES Y RACKS
-Soportes de montaje para Poste Gab.9U Exteriores K...
-$ 35 + IVA
+CONTROL DE ACCESO
+Cobertor superior para puertas de vidrio 1 metro, ...
+$ 62 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ACCESORIOS CCTV , ENERGIA
-Fuente de poder 12vdc 1amp, LANTEK LTK-PS01V2
-$ 3 + IVA
+ESTRUCTURADO , FIBRA OPTICA
+Medidor de potencia óptica y VFL Localizador visu...
+$ 85 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -266,15 +266,29 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente 370w para RG-S5310-PoE, RUIJIE RG-PA600I-P-...
-$ 263 + IVA
+Switch 24 GE PoE+ L2 / 4SFP uplink, 370W 6KV Cloud...
+$ 385 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente Poder 370w RG-S2910C-24GT2XS-HP-E and RG-S2...
-$ 302 + IVA
+Switch 4 GE PoE+ / 2GE + 1SFP (combo) uplink , 54W...
+$ 50 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Fuente Poder para RG-S6120-20XS4VS2QXS, RUIJIE RG-...
+$ 250 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch L3 Lite Core / 24 GE / 4-port SFP / OSPFvs/...
+$ 265 + IVA
 Añadir al carrito
 Compare
 Quick view
@@ -282,20 +296,6 @@ Add to wishlist
 REDES , SWITCHES
 Switch Acceso L2 / 48 GE / 4 x SFP+ / PoE 370w, RE...
 $ 806 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch 16 GE PoE+ / 2GE + 2SFP uplink, 250W 4KV Vl...
-$ 225 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch PoE 8FE + 2GE, 1 y 2 60W, 3-8 30W(802.3at) ...
-$ 49 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

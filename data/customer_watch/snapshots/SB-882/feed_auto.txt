@@ -1,4 +1,2 @@
-# SB-882 pctelecom.co.th · feed_auto · https://www.pctelecom.co.th/feed/ · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-882 pctelecom.co.th · feed_auto · https://www.pctelecom.co.th/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+Sun, 21 Nov 2021 03:30:02 +0000	Hello world!	https://www.pctelecom.co.th/hello-world/

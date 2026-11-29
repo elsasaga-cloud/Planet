@@ -1,5 +1,6 @@
-# SB-253 provision-isr.com · feed_auto · https://provision-isr.com/feed/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-253 provision-isr.com · feed_auto · https://provision-isr.com/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Fri, 04 Sep 2026 07:51:32 +0000	YouTube	https://provision-isr.com/news/youtube/
+Fri, 27 Nov 2026 07:32:16 +0000	Going Black	https://provision-isr.com/news/going-black/
 Mon, 16 Nov 2026 06:53:01 +0000	Multilingual Videos	https://provision-isr.com/news/multilingual-videos/
 Fri, 20 Nov 2026 08:33:30 +0000	Elite Partner Day Denmark	https://provision-isr.com/news/elite-partner-day-denmark/
 Fri, 13 Nov 2026 09:54:28 +0000	Product Selector & Search	https://provision-isr.com/news/product-selector-search/
@@ -10,4 +11,3 @@ Mon, 02 Nov 2026 06:16:36 +0000	Nx Witness	https://provision-isr.com/news/nx-wit
 Fri, 23 Oct 2026 08:54:37 +0000	New Product Guide	https://provision-isr.com/news/new-product-guide/
 Mon, 12 Oct 2026 06:28:53 +0000	8MP AD Cameras	https://provision-isr.com/news/8mp-ad-cameras/
 Fri, 09 Oct 2026 08:32:19 +0000	Bracket Matching System	https://provision-isr.com/news/bracket-matching-system-4/
-Fri, 02 Oct 2026 05:25:27 +0000	Prana Vision – UK	https://provision-isr.com/news/prana-vision-uk/

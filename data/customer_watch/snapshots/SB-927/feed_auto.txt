@@ -1,4 +1,2 @@
-# SB-927 RARMX ENGINEERING SA DE CV · feed_auto · https://rarmx.com.mx/feed/ · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-927 RARMX ENGINEERING SA DE CV · feed_auto · https://rarmx.com.mx/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+Wed, 16 Sep 2020 19:23:50 +0000	Hello world!	https://rarmx.com.mx/uncategorized/hello-world/

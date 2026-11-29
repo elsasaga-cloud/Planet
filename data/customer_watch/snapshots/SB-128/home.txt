@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 A digital world in your hands
 Skip to main content
 
@@ -658,21 +658,19 @@ Featured products
 See all
 
 
--40%
-Hikvision Pro DS-2CD2443G2-IW(2.8MM) - Hikvision, IP Cube Camera PRO range, Resolution 4…
-€88.90
-€148.16
-Consumer IP Cameras
+Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
+€195.29
+Accessories plates
 
 
 
 
 
 Add to cart
--32%
-Comelit 1622 SIMPLEBUS AUDIO GROUP 1
-€109.92
-€161.64
+-40%
+Alcad MVC-141 Hands-free 4.3'' enara monitor captur
+€133.26
+€222.10
 Video intercoms/intercoms
 
 
@@ -680,11 +678,20 @@ Video intercoms/intercoms
 
 
 Add to cart
--40%
-Vicohome CQ1 - IP camera 3Mpx VicoHome Wifi battery powered, PT…
-€64.89
-€108.15
-Consumer IP Cameras
+-28%
+Golmar Spare CAR SOUL Front cover Soul
+€40.08
+€55.66
+Spare parts
+
+
+
+
+
+Add to cart
+Fermax 1508 IP Meet Neo 1L video door entry kit
+€270.00
+Videointercom kits
 
 
 
@@ -702,42 +709,11 @@ Detectors
 
 
 Add to cart
--40%
-Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
-€88.83
-€148.06
-Detectors
-
-
-
-
-
-Add to cart
--40%
-Hikvision Value Limited DS-2CD1343G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
-€79.13
-€131.89
-Domo
-
-
-
-
-
-Add to cart
--40%
-Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
-€80.59
-€134.31
-Accessories
-
-
-
-
-
-Add to cart
-Comelit KAE5061 SINGLE-FAMILY 5-WIRE AUDIO KIT. EXTRA-MINI.
-€69.99
-Video intercoms/intercoms
+-45%
+Golmar E2BPP 2 channel transmitter for pul
+€37.93
+€68.97
+Golmar
 
 
 
@@ -755,9 +731,33 @@ Accessories plates
 
 
 Add to cart
-Comelit 6701W MINI MONITOR WITH SIMPLEBUS2 HEADPHONE
-€90.99
-Video intercoms/intercoms
+-40%
+Hikvision Value DS-2CD1123G0E-I(2.8mm)(C) - Hikvision, Value range IP camera, Resolution 1080p,…
+€68.76
+€114.60
+Domo
+
+
+
+
+
+Add to cart
+-40%
+Paradox SD360 Smoke detector via radio 868MHz for ceiling mount
+€103.91
+€173.19
+Detectors
+
+
+
+
+
+Add to cart
+-40%
+X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
+€96.85
+€161.41
+Fire
 
 
 
@@ -892,4 +892,4 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a web
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your pref

@@ -1,4 +1,4 @@
-# SB-134 Kassaba Systems · sitemap · https://kassabasystems.com/sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-134 Kassaba Systems · sitemap · https://kassabasystems.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
 	https://www.kassabasystems.com/ir-kamera-5mpx-cs-25fc5m
 	https://www.kassabasystems.com/4mpx-wifi-kamera-s-mikrofon-i-cvetno-nostno-vizdane
 	https://www.kassabasystems.com/2fc-5mp-5mpx-ultra-hd-komplekt-za-videonablyudenie-na-doma-s-2-broya-5mpx-bulet-kameri-i-1-broi-ultra-hd-dvr
@@ -49,6 +49,7 @@
 	https://www.kassabasystems.com/ip-kamera-trx-3032mpx20-poe
 	https://www.kassabasystems.com/5mp-bullet-ip-kamera-trx-TRX-B3750ADL-PoE
 	https://www.kassabasystems.com/trx-dm4aw-2-8-4mpx-full-color-kupolna-ip-kamera-za-videonablyudenie-s-vgraden-mikrofon-i-tsvetno-noshtno-vizhdane
+	https://www.kassabasystems.com/TRX-RDM8AIR-POE-4k-kupolna-ip-kamera-s-microfon-i-PoE
 	https://www.kassabasystems.com/dvoina-kamera-TRX-ROBOT45-DC
 	https://www.kassabasystems.com/troina-vanshna-icsee-wifi-camera-s-mikrofon-TRX-TRIPLECAM
 	https://www.kassabasystems.com/ipc-c15p-1-3mpx-bezzhichna-wi-fi-kamera-za-domashno-nablyudenie
@@ -139,5 +140,4 @@
 	https://www.kassabasystems.com/ip-kamera-trx-dcs13-a
 	https://www.kassabasystems.com/4robot25-3mp-wifi-bezzhichen-tsifrov-komplekt-s-4br-wifi-3mpx-upravlyaemi-vanshni-kameri-i-nvr-videorekorder-ultra-hd
 	https://www.kassabasystems.com/4dlf-5mpx-palen-komplekt-za-videonablyudenie-s-4-kameri-i-dvr
-	https://www.kassabasystems.com/2hik4kb-4-kanalen-komplekt-s-4br-ip-kupolni-kameri-4k-8mpx-dual-light-mikrofon-i-tsvetno-noshtno-vizhdane-nvr-ai-hikvision-i-poe-suich
-	https://www.kassabasy
+	https://www.kassabasystems.com/2hik4kb-4-kanalen-komplekt-s-4br-ip-kupolni-kameri-4k-8mpx-dual-light-m

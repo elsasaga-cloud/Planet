@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -14,8 +14,6 @@ KVM Switch
 KVM Switch anzeigen
 2 - 4 Port KVM Switch
 8 - 16 Port KVM Switch
-24 Port KVM Switch">
-> 24 Port KVM Switch
 CAT5 KVM Switch
 DVI, HDMI, Displayport Switch
 KVM Konsole
@@ -25,10 +23,10 @@ Secure KVM Switch
 Serviceverträge
 Zubehör KVM Switch
 KVM Switch anzeigen
+Moxa
 Extender
 Extender anzeigen
 Analog Video Extender
-Digital Signage
 Digital Video Extender
 DVI, HDMI, DP Extender
 KVM Extender
@@ -55,12 +53,8 @@ Industrie-Komponenten anzeigen
 Industrial Displays
 Industrie-IP-Kameras (VPort)
 Industrie-PC & Embedded Computer
-IP WatchDog
 Netzwerk Relais
 Remote I/O & Controller
-Remote I/O & Controller anzeigen
-Mit Programmierschnittstelle
-SNMP fähig
 Industrie-Komponenten anzeigen
 Power
 Power anzeigen
@@ -92,7 +86,6 @@ Patchkabel anzeigen
 CAT5e
 CAT6
 CAT6a
-Wireless
 Netzwerktechnik anzeigen
 Serielle Kommunikation
 Serielle Kommunikation anzeigen
@@ -127,7 +120,6 @@ USV anzeigen
 ServerLift
 ServerLift anzeigen
 Elektrisch bis 225 kg
-Elektrisch bis 454 kg
 Handbetrieb bis 160 kg
 ServerLift anzeigen
 Weitere
@@ -364,4 +356,4 @@ Serverraum-Überwachung
 IP Thermometer, Serverraumüberwachung, Sensorik und Cloudservices von AKCP und HW group
 Unterbrechungsfreie Stromversorgung USV
 USV-Anlagen von Line-Interactive bis hin zur Doppelwandleranlage, 1- und 3-phasig, auch Großanlagen
-Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind d
+Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen,

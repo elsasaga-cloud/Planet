@@ -1,4 +1,5 @@
-# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-11-29T10:41:06Z · HTTP 200
+2026-11-28T16:30:08+00:00	How Far Can a PTZ Security Camera See? 40x Zoom Explained	https://www.youtube.com/shorts/LENrxA6aWp4
 2026-11-26T01:15:36+00:00	PTZ Auto Guard: Stop Your Camera From Facing the Wrong Way	https://www.youtube.com/shorts/h4KuZwapDO4
 2026-11-17T16:45:10+00:00	After-Hours Motion Alerts: Detect People and Vehicles	https://www.youtube.com/shorts/2hDNfxHDw48
 2026-11-13T17:45:11+00:00	Why PTZ Camera Auto Tracking Loses People	https://www.youtube.com/shorts/r59ZWklx-nk
@@ -13,4 +14,3 @@
 2026-08-26T19:00:04+00:00	Why Choose Cloud-Based Access Control?	https://www.youtube.com/shorts/gTMPX0XN5E4
 2026-08-19T19:00:14+00:00	Cloud vs. On-Premise Access Control: What’s the Difference?	https://www.youtube.com/shorts/MQeUu-oaNvw
 2026-08-12T16:27:36+00:00	Viewstation Mobile: TraceSearch	https://www.youtube.com/watch?v=dLCfuqtKws8
-2026-08-12T16:27:33+00:00	Viewstation Mobile: People, Vehicle and Color Search	https://www.youtube.com/watch?v=bFZXZ9b2ZyU

@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,42 +41,39 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
-16 114 Kč bez DPH
-19 498 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý
-57 Kč bez DPH
-69 Kč s DPH
-Ubiquiti UniFi UPS 2U Pro, Rackmount, 2200VA
-17 498 Kč bez DPH
-21 173 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, modrý, 24 pack
-1 089 Kč bez DPH
-1 318 Kč s DPH
-Ubiquiti UniFi patch kabel, 1m, Cat5e, černý, 24 pack
-1 957 Kč bez DPH
-2 368 Kč s DPH
-DEYE Solární ponorné čerpadlo 11000W s regulátorem DY-D13600AC/DC
-17 695 Kč bez DPH
-21 411 Kč s DPH
-Teltonika Security BF1, Bezdrátový detektor zaplavení vodou
-962 Kč bez DPH
-1 165 Kč s DPH
-TP-Link Tapo C250 Domácí bezpečnostní Wi-Fi kamera s naklápěním, 8Mpx
-1 344 Kč bez DPH
-1 626 Kč s DPH
-Triton 19" horizontální zemnící lišta 5x20mm
-801 Kč bez DPH
-969 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2123G2-LIS2U(2.8mm)(BLACK), 2Mpx, 2.8mm, AcuSense, Černá
-Ubiquiti UACC-Adapter-PoE-24-12W, Gigabitový PoE Injektor, 24V/0.5A (12W), 20 pack
-3 244 Kč bez DPH
-3 925 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2143G2-LIS2U(2.8mm), 4Mpx, 2.8mm, AcuSense
-TP-Link Omada VIGI Cloud VMS license pro 1 kameru na 1 rok
-497 Kč bez DPH
-601 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1027G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
+Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 10 pack
+1 001 Kč bez DPH
+1 211 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2783G2-LIZS2U(2.8-12mm), 8Mpx, 2.8-12mm, AcuSense
+MEAN WELL DDR-60L-5 Step-down měnič napětí DC/DC, 60W
+1 055 Kč bez DPH
+1 276 Kč s DPH
+Ubiquiti UniFi UPS 2U Baterie, 9 Ah
+2 236 Kč bez DPH
+2 705 Kč s DPH
+Teltonika Telematics ATC700, miniaturní tracker s 4G LTE Cat 1
+1 852 Kč bez DPH
+2 241 Kč s DPH
+Teltonika TRB143 Průmyslová LTE Gateway Router, M-Bus, eSIM
+5 537 Kč bez DPH
+6 700 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T43G2-4LI(4mm), 4Mpx, 4mm, 80m LED/IR, AcuSense
+SanDisk Nintendo Switch Micro SDXC 128GB (GNCZN)
+1 108 Kč bez DPH
+1 341 Kč s DPH
+Hikvision IP bullet kamera DS-2CD1T27G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
+Hikvision IP turret hybrid kamera DS-2CD2323G2-LI2U(4mm), 2Mpx, 4mm, AcuSense
+Hikvision IP bullet kamera DS-2CD1T27G3-LIU(2.8mm), 2Mpx, 2.8mm, ColorVu 3.0
+MEAN WELL DGG2MHS012 Instalační úchytka k průmyslovým zdrojům LAD-X
+5 Kč bez DPH
+6 Kč s DPH
+SanDisk High Endurance Micro SDXC 256GB + SD adaptér
+1 786 Kč bez DPH
+2 162 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
+Ubiquiti UniFi UPS Tower Baterie, 9 Ah
+1 794 Kč bez DPH
+2 170 Kč s DPH
 Aktuality
 Odolný router pro vozidla i průmysl od MikroTiku
 27.11.2026

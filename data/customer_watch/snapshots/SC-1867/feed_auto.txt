@@ -1,4 +1,4 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Sat, 28 Nov 2026 09:20:20 +0000	Cáp quang được làm từ vật liệu gì? Tìm hiểu cấu tạo chi tiết	https://vienthonghanoi.vn/cap-quang-duoc-lam-tu-vat-lieu-gi-tim-hieu-cau-tao-chi-tiet/
 Sat, 28 Nov 2026 02:52:34 +0000	Dụng cụ hàn cáp quang gồm những gì? Các thiết bị cần thiết	https://vienthonghanoi.vn/dung-cu-han-cap-quang-gom-nhung-gi-cac-thiet-bi-can-thiet/
 Sat, 28 Nov 2026 02:09:37 +0000	Nguyên nhân suy hao mối hàn cáp quang cao và cách khắc phục	https://vienthonghanoi.vn/nguyen-nhan-suy-hao-moi-han-cap-quang-cao-va-cach-khac-phuc/

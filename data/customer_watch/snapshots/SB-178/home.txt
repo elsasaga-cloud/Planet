@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -292,46 +292,45 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Tenda TEG1124P-24-250W
-762,60 zł z VAT
-799,50 zł
-620,00 zł netto
-szt
-Najniższa cena z 30 dni: 799,50 zł
 WYPRZEDAŻ
-Scodeno XPTN-9000-65-8GT
-232,47 zł z VAT
-272,79 zł
-189,00 zł netto
+MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
+564,57 zł z VAT
+618,63 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 272,79 zł
+Najniższa cena z 30 dni: 618,63 zł
+TornadoBox 18 dBi (mmcx)
+104,55 zł z VAT
+147,60 zł
+85,00 zł netto
+szt
+Najniższa cena z 30 dni: 147,60 zł
 WYPRZEDAŻ
-Teltonika TAP200 z zasilaczem 15W (TAP200000300)
-244,77 zł z VAT
-380,08 zł
-199,00 zł netto
+MikroTik zasilacz 24V 2.5A do CCR1009 (24V2APOW)
+60,27 zł z VAT
+67,53 zł
+49,00 zł netto
 szt
-Najniższa cena z 30 dni: 380,08 zł
+Najniższa cena z 30 dni: 67,53 zł
+Szafka wewnętrzna PSN-15/20/5
+104,55 zł z VAT
+135,30 zł
+85,00 zł netto
+szt
+Najniższa cena z 30 dni: 135,30 zł
+Uchwyt kablowy KO12, na przewód okrągły ø 12 mm
+6,03 zł z VAT
+10,46 zł
+4,90 zł netto
+szt
+Najniższa cena z 30 dni: 10,46 zł
 WYPRZEDAŻ
-USR-M100-EAU
-367,77 zł z VAT
-470,92 zł
-299,00 zł netto
+Mufa światłowodowa nasłupowa FDB-0224G-E, 2 wejścia, 24 wyjścia
+43,05 zł z VAT
+82,50 zł
+35,00 zł netto
 szt
-Najniższa cena z 30 dni: 470,92 zł
-WYPRZEDAŻ
-Huawei ONT HG8540M (GPON) 1x SC/UPC 1x GE 3x FE
-40,59 zł z VAT
-90,66 zł
-33,00 zł netto
-szt
-Najniższa cena z 30 dni: 90,66 zł
-Tenda G103 Gigabit GPON Terminal SC/PC
-97,17 zł z VAT
-113,16 zł
-79,00 zł netto
-szt
-Najniższa cena z 30 dni: 113,16 zł
+Najniższa cena z 30 dni: 82,50 zł
 Najnowsze propozycje
 NOWOŚĆ
 Obudowa hermetyczna słupowa 300x200x400 (HGF-30/20/40)
@@ -391,7 +390,4 @@ Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (netto)
-Poczta: zgodnie z cennikiem
-Zlokalizuj przesyłkę DHL
-Zlokali
+Paczkomat: od 14 PLN (

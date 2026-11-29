@@ -1,4 +1,4 @@
-# SA-035 td-fe.com · home · https://td-fe.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SA-035 td-fe.com · home · https://td-fe.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 ООО "ТД "Фарадей Электроникс". Производитель блоков питания FARADAY. Контрактное производство электроники и клавиатур. TH Faraday Electronics Ltd.
 ООО “ТД “Фарадей Электроникс” ПРОИЗВОДИТЕЛЬ БЛОКОВ ПИТАНИЯ FARADAY
 +7 (812) 953-13-59
@@ -34,6 +34,7 @@ DIN120-24
 120W/48V/DIN
 240W/24V/DIN
 240W/48V/DIN
+DIN240-48
 480W/48V/DIN
 Блоки бесперебойного питания (ББП) UPS 600W/48V/DIN
 UPS-DIN300-48
@@ -44,7 +45,7 @@ UPS 75W/24V/DIN
 UPS 45W/DIN
 UPS 30W/DIN
 UPS600-12
-UPS 300W Simple
+UPS300-12
 UPS 300W/48V Simple
 UPS200-48
 UPS120-12

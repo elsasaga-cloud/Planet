@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · news_1 · https://www.elmark.com.pl/blog/?product_news=on · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-770 elmark.com.pl · news_1 · https://www.elmark.com.pl/blog/?product_news=on · fetched 2026-11-29T10:41:06Z · HTTP 200
 Moje konto Zaloguj się
 Centrum wiedzy
 Szkolenia
@@ -83,15 +83,15 @@ Logistyka
 Górnictwo
 Filtruj
 Ekspert poleca
-Studia przypadków
-Systemy magazynowania energii BESS i rola Industrial IoT w ich zarządzaniu
-17.03.2026
 Informacje produktowe
-Monitoring temperatury łańcucha chłodniczego z LoRaWAN
-26.01.2026
+Przetwarzanie brzegowe (edge computing) vs. chmura – gdzie analizować dane w systemach przemysłowych?
+25.02.2026
+How to
+Pytania i odpowiedzi o zasilacze LED - MEAN WELL
+09.12.2020
 Informacje produktowe
-Zmień zasady gry dzięki zarządzalnym przełącznikom z serii EDS-4000/G4000
-08.08.2023
+Jak szybko zwróci się inwestycja w robota Universal Robots?
+30.01.2019
 27.11.2026 How to
 Cyberbezpieczeństwo OT w zakładzie 24/7: jak blokować ataki bez zatrzymywania produkcji. Zapis webinaru
 Jak zabezpieczyć sieć OT w zakładzie pracującym 24/7? Poznaj praktyczne wdrożenia TXOne : segmentację EdgeIPS , ochronę starszych sterowników oraz kontrolę nośników USB.
@@ -171,15 +171,15 @@ Logistyka
 Górnictwo
 Filtruj
 Ekspert poleca
-Studia przypadków
-Systemy magazynowania energii BESS i rola Industrial IoT w ich zarządzaniu
-17.03.2026
 Informacje produktowe
-Monitoring temperatury łańcucha chłodniczego z LoRaWAN
-26.01.2026
+Przetwarzanie brzegowe (edge computing) vs. chmura – gdzie analizować dane w systemach przemysłowych?
+25.02.2026
+How to
+Pytania i odpowiedzi o zasilacze LED - MEAN WELL
+09.12.2020
 Informacje produktowe
-Zmień zasady gry dzięki zarządzalnym przełącznikom z serii EDS-4000/G4000
-08.08.2023
+Jak szybko zwróci się inwestycja w robota Universal Robots?
+30.01.2019
 27.11.2026 How to
 Cyberbezpieczeństwo OT w zakładzie 24/7: jak blokować ataki bez zatrzymywania produkcji. Zapis webinaru
 Jak zabezpieczyć sieć OT w zakładzie pracującym 24/7? Poznaj praktyczne wdrożenia TXOne : segmentację EdgeIPS , ochronę starszych sterowników oraz kontrolę nośników USB.

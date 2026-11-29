@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-11-29T10:41:06Z · HTTP 200
 2026-11-27T15:00:25+00:00	Слабый сигнал? Мы подберём оборудование для усиления	https://www.youtube.com/shorts/X_WbvwV_FkQ
 2026-11-25T15:00:13+00:00	Не покупайте 8D-FB на маркетплейсе, пока не посмотрите этот тест | ДалСВЯЗЬ	https://www.youtube.com/watch?v=Kl3l6bP-eBM
 2026-11-23T15:00:40+00:00	Обжим кабеля 10D-FB: инструкция для новичков	https://www.youtube.com/shorts/zk6kG7CLDPQ

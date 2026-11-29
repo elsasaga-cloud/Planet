@@ -1,4 +1,5 @@
-# SB-388 fhguvenlik.com · sitemap · https://fhguvenlik.com/sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-388 fhguvenlik.com · sitemap · https://fhguvenlik.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+	https://fhguvenlik.com
+	https://fhguvenlik.com/subpage
+	https://fhguvenlik.com/legal-notice
+	https://fhguvenlik.com/privacy

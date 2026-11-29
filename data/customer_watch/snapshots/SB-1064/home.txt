@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-11-23T10:56:18Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -254,7 +254,7 @@ UniFi 5G Max — впервые в России
 Новый
 5G модем Ubiquiti UniFi 5G Max (U5G-Max)
 Ubiquiti U5G Max — Высокопроизводительный 5G-модемОбзорU5G Max — высокопроизводительный 5G-модем с поддержкой частот 5G NR, 4G LTE, 3G UMTS от Ubiquit..
-67500 руб.
+68700 руб.
 Купить сейчас ">
 Купить сейчас
 По запросу ">
@@ -266,7 +266,7 @@ Ubiquiti U5G Max — Высокопроизводительный 5G-модем�
 Комплект Ubiquiti UniFi Express 7, 2 шт. (UX7-2)
 Комплект Ubiquiti UniFi Express 7, 2 шт. (UX7-2) — Whole Home Wi‑Fi 7: 10G Cloud Gateway плюс беспроводной mesh‑узел для покрытия всего дома
 ОбзорКом..
-63100 руб.
+60800 руб.
 В корзину ">
 В корзину
 В закладки
@@ -274,7 +274,7 @@ Ubiquiti U5G Max — Высокопроизводительный 5G-модем�
 Быстрый просмотр
 Новый
 Уличный 5G модем Ubiquiti UniFi 5G Max Outdoor (U5G-Max-Outdoor)
-Ubiquiti UniFi 5G Max Outdoor — Мощный уличный 5G-модемОбзорUniFi 5G Max Outdoor — мощный уличный 5G-модем, предназначенный для обеспечения быстрого и..
+Ubiquiti UniFi 5G Max Outdoor — Мощный уличный 5G-модемОбзор UniFi 5G Max Outdoor — уличный 5G-модем, предназначенный для обеспечения быстрого и стаби..
 69900 руб.
 В корзину ">
 В корзину
@@ -313,11 +313,9 @@ Ubiquiti UniFi Protect G6 Pro 360, белая (UVC-G6-Pro-360-W) — всепо�
 Модель: UCG-Ultra
 Сетевой шлюз Ubiquiti Cloud Gateway Ultra (UCG-Ultra)
 Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra) — компактный облачный шлюз с UniFi Network, 4 WAN-портами и IDS/IPS 1 Гбит/сОбзорUbiquiti UniFi Cloud G..
-14900 руб.
-Купить сейчас ">
-Купить сейчас
-По запросу ">
-По запросу
+15000 руб.
+В корзину ">
+В корзину
 В закладки
 В сравнение
 Быстрый просмотр
@@ -366,8 +364,10 @@ Ubiquiti airFiber 60 XG (AF60-XG) — магистральный радиомо�
 Точка доступа Ubiquiti UniFi U7 Pro XG Black (U7-Pro-XG-B)
 Ubiquiti UniFi U7-Pro-XG — Потолочная 6-потоковая точка доступа Wi‑Fi 7 (10/5/2.5/1 GbE)ОбзорU7‑Pro‑XG — это потолочная 6-потоковая точка доступа Wi‑F..
 31700 руб.
-В корзину ">
-В корзину
+Купить сейчас ">
+Купить сейчас
+По запросу ">
+По запросу
 В закладки
 В сравнение
 Быстрый просмотр

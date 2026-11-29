@@ -1,4 +1,2 @@
-# SB-298 VNS technologies · sitemap · https://vnstech.com/wp-sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-298 VNS technologies · sitemap · https://vnstech.com/wp-sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+

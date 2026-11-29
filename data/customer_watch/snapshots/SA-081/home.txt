@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -146,37 +146,38 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Armadi Rack da palo
-Box IP66 da palo 300×200×400 | 4Net
-Esegui l'accesso per visualizzare i prezzi
-+
-Serial on Ethernet
-PLANET IMG-2102T: Modbus Gateway industriale RS232/422/485 con 100BASE-FX SC multimodale 2 km
-Esegui l'accesso per visualizzare i prezzi
-+
-Armadi 600x600
-Armadio Rack a Pavimento 27U 600×600 Porta Grigliata Alta Densità RAL 9004 | 4Net
+Armadi 800x1000
+Armadio Rack a Pavimento 47U 800×1000 Porta in Vetro RAL 9004 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
 Esaurito
-Fire Protect OM2
-4Net Cavo fibra Fire Protect OM2 2 fibre armato LSZH B2ca | CF50BA02LSM2
+Industrial Ethernet
+Planet IGT-2205AT-E: media converter industriale Gigabit 2×RJ45 + 2×SFP IP40
 Esegui l'accesso per visualizzare i prezzi
 +
-Unmanaged
-Planet ISW-511T: Switch Fast Ethernet 4-Porte 10/100Base-Tx Ip30 Slim + 1-Porta
+Patch Panel 19"
+Pannello di Permutazione 48 Porte UTP Cat.6A 19” | Patch Panel 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Unmanaged
-Media Converter Industriale Fast Ethernet Sfp Opz. Ip30
+Esaurito
+Fire Protect OS2 G.657.A2
+4Net Cavo fibra Fire Protect OS2 G.657.A2 48 fibre armato LSZH B2ca | CF09BA48LSA2
 Esegui l'accesso per visualizzare i prezzi
 +
-L3
-Planet XGS-6320-8X8TR: Switch Ethernet Managed L3 ad alte prestazioni con 8 porte SFP+ 10GBASE-X e 8 porte RJ45 10GBASE-T
+Armadi Rack a pavimento
+Armadio rack 19″ IP55 a pavimento 26U 600×600 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Bretelle Multimodali Zip Duplex 62,5/125 OM1
-Bretella Fibra OM1 SC-SC 3m | 4Net
+Stabilizzatori elettromeccanici monofase
+Stabilizzatore monofase 7 kVA ±15% | Eurogroup ORV715
+Esegui l'accesso per visualizzare i prezzi
++
+Adattatori per inserti RJ45
+Adattattore Per Frutto Serie Chorus Titanio 4Net
+Esegui l'accesso per visualizzare i prezzi
++
+Armadi 600x600
+Armadio Rack a Pavimento 32U 600×600 Porta in Vetro RAL 9004 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

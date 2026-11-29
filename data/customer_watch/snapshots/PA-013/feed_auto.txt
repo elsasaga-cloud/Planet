@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-11-28T10:38:53Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-11-29T10:41:06Z · HTTP 200
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk
 27.11.2026 14:06:12	HighSecLabs Secure KVM 4p DP/HDMI	https://www.leteng.no/highseclabs/sk41phu-4t/highseclabs-secure-kvm-4p-dp-hdmi-niap-pp-4-dot-0-made-in-us-w-fusb
 27.11.2026 13:33:46	HSL Secure Video Isolator Extender Fiber	https://www.leteng.no/highseclabs/fvfe11ph-mt/hsl-secure-video-isolator-extender-fiber-dp-hdmi

@@ -1,4 +1,4 @@
-# SB-815 lendoux.com · home · https://lendoux.com/en/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-815 lendoux.com · home · https://lendoux.com/en/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Lendoux Specialized Store
  New
 
@@ -65,20 +65,20 @@ More Category Less Category More Category Less Category
 Popular Products
 
 
-STULZ ASD 231 A InRoom ventilation
-Data center store
-$19,550.00 Price
-
-FS Datacenter switch NC8400-4TH 128*100Gb & 128*40Gb
-Switch and router store
-$22,438.90 Price
-
-Stulz CyberRow CRS 361 A Inrow
-Data center store
-$24,960.00 Price
-
 USpace 5210 premium rack
 Data center store
+
+Edgecore Datacenter switch DCS240 (AS9726-32DB) with 32*400G
+Switch and router store
+$25,200.00 Price
+
+FS Datacenter switch N9510-64D with 64*400G
+Switch and router store
+$82,496.00 Price
+
+FS Datacenter switch MSN4700-WS2RC with 32*400G
+Switch and router store
+$88,614.00 Price
 All Featured Products 
 Latest Requests
 
@@ -147,25 +147,28 @@ Most Viewed
  
 
 
-400KVA CUMMINS DIESEL GENERATOR ,C400D5P
+180KVA CUMMINS DIESEL GENERATOR ,C180D5P
 
  
  
 
 
-QSK60G Cummins Diesel Generator
+QSK60-G8-C2250D5P-PC3.3 Cummins Diesel Generator
+$283,500.00
 
  
  
 
 
-15 KVA CUMMINS DIESEL GENERATOR ,C15D5P
+2500KVA CUMMINS DIESEL GENERATOR ,C2500D5
+$287,430.00 $294,800.00
 
  
  
 
 
-40KVA CUMMINS DIESEL GENERATOR ,C40D5P
+2000KVA CUMMINS DIESEL GENERATOR ,C2000D5
+$239,000.00
 New products
 New
 
@@ -247,7 +250,7 @@ What is Milestone Video Surveillance Software and How Does It Work?
 Posted in:
 Products
 07/09/2025
-7268
+7301
 views
 Milestone Software | Optimal Choice for video Management Software
 Milestone's XProtect VMS products are designed as...
@@ -256,7 +259,7 @@ Getting to Know IPTV
 Posted in:
 Products
 06/12/2025
-5978
+5999
 views
 IPTV (Internet Protocol Television) is an innovative solution for the transmission of video, audio, image, and text...
 Read more
@@ -264,7 +267,7 @@ Industrial Dual PON ONU HOU14865
 Posted in:
 Products
 08/24/2023
-5703
+5728
 views
 HOU14865 is an industrial grade dual PON port ONU. Industrial-grade ONU equipment for natural heat dissipation of...
 Read more
@@ -272,7 +275,7 @@ Comparison of Microchip SyncServer S650 VS HOPF 8100
 Posted in:
 Products
 10/26/2024
-6055
+6081
 views
 Microchip, Hopf, Meinberg, WorldTime, and Saplink are among the best time server brands in the world from Germany,...
 Read more

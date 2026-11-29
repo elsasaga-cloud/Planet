@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-11-29T10:41:06Z · HTTP 200
 Blog - SensoGuard Security Insights
 Home
 Products
@@ -42,6 +42,11 @@ About
 Contact Us
 Blog
 Articles, case studies, use cases, and announcements on perimeter security, seismic detection, and critical infrastructure protection.
+Announcements
+Meet Sensei: SensoGuard's AI Assistant Is Now Live
+Sensei, SensoGuard's AI assistant, is now live on every page of sensoguard.com. Ask about buried detection, find the right system, and get a proposal.
+November 25, 2026
+3 min read
 Sensei
 Sensei Explains: Why Battery Life Matters More Than You Think
 Sensei explains why AIO X and AIO XR sensors last up to 6 years on one battery: on-sensor DSP sends only confirmed alarms, so the radio stays quiet.

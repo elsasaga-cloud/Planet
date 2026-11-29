@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -393,9 +393,9 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-sobota, 28 listopada 2026
+niedziela, 29 listopada 2026
 -3 o C
-POCHMURNIE
+SŁONECZNIE
 jakość powietrza:
 BARDZO DOBRA
 Pogoda
@@ -414,4 +414,4 @@ PBO 2027 - znamy wyniki!
 "Zielone Fyrtle 2027", "Kultura na Fyrtlach", "Plażojada 10.0 - rowerowa reaktywacja" i "Niech nikt nie będzie...
 27.11.2026
 Męski miesiąc - Męskie Sprawy
-Listopad to miesiąc męskiej profilaktyki - akc
+Listopad to miesiąc męskiej profilaktyki - 

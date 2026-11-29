@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · sitemap · https://sensoguard.com/sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-1073 sensoguard.com · sitemap · https://sensoguard.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
 2026-08-02	https://sensoguard.com/about
 2026-08-02	https://sensoguard.com/blog-50-ugs-sensors-mod-order-by-israel
 2026-08-02	https://sensoguard.com/blog-advantages-of-buried-intrusion-detection-systems
@@ -41,6 +41,7 @@
 2026-08-04	https://sensoguard.com/blog-yard-security-sensoguards-seismic-shield-camera
 2026-10-07	https://sensoguard.com/blog-sensei-how-to-install-aio-x-sensor
 2026-10-19	https://sensoguard.com/blog-sensei-why-battery-life-matters
+2026-11-25	https://sensoguard.com/blog-meet-sensei-ai-assistant
 2026-10-12	https://sensoguard.com/blog-site-design-plan-your-perimeter-security-online
 2026-08-02	https://sensoguard.com/blog
 2026-08-04	https://sensoguard.com/ccs-onsite

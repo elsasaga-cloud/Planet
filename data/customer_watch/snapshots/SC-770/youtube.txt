@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-11-29T10:41:06Z · HTTP 200
 2026-11-28T07:30:36+00:00	Serwonapęd z tabelą pozycji: bez motion control	https://www.youtube.com/shorts/tl8EBMcBGJ8
 2026-11-27T07:30:39+00:00	Uruchomienie serwonapędu w kilka minut bez PC	https://www.youtube.com/shorts/w_lwkxtgOP4
 2026-11-26T11:02:33+00:00	Prąd rozruchowy zasilacza LED: skąd się bierze?	https://www.youtube.com/shorts/RfWk8ueWSLE

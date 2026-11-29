@@ -1,4 +1,4 @@
-# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-11-29T10:41:06Z · HTTP 200
 2026-11-27T17:00:34+00:00	Pan, Tilt, and Zoom to any spot in view, faster than ever before. #security #cctv	https://www.youtube.com/shorts/aacSqIos7x8
 2026-11-24T05:00:34+00:00	What would you use for fast remotesecurity installs?#cctv #securitycamera	https://www.youtube.com/shorts/VxRDjVKGhiE
 2026-11-23T19:29:21+00:00	SeekFree: Powerful Subscription Free NVR searching of CCTV	https://www.youtube.com/watch?v=t9nhpI606wU

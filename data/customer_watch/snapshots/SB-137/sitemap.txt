@@ -1,4 +1,6 @@
-# SB-137 ORAL GUVENLIK · sitemap · https://oralcompanies.com/sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-137 ORAL GUVENLIK · sitemap · https://oralcompanies.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+2025-08-27	https://www.oralcompanies.com/
+2025-08-27	https://www.oralcompanies.com/hakkimizda
+2025-08-27	https://www.oralcompanies.com/hizmetlerimiz
+2025-08-27	https://www.oralcompanies.com/galeri
+2025-08-27	https://www.oralcompanies.com/iletisim

@@ -1,4 +1,4 @@
-# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 TV Signal, CCTV & Wi-Fi Products - Blake UK
 Free delivery available
 Google Reviews 4.9
@@ -598,42 +598,33 @@ View All
 Kits
 Perfectly Curated Bundles for You
 View All
-Aerial Fixing Kit For Loft Mounting - Up To 4 TVs
-AERIALKIT-LOFT-4
+Aerial Fixing Kit For Wall Mounting - Up To 4 TVs
+AERIALKIT-WALL-4
 Perfect for residential DIY
 Full system for up to 4 TVs
 Pre-made kit
 Includes all necessary parts
-Comes with 3x 10m of RG6 cable
-£173.96 Inc VAT
-£144.97 Exc VAT
+Comes with 100m of RG6 cable
+£346.74 Inc VAT
+£288.95 Exc VAT
 Add To Basket More Info
-Wall Mounting Kit: 6in x 6in Bracket, Pole, and Fixings
-WALLFIXKIT1
+9x9 Welded Wall Bracket Kit
+WALLFIXKIT2
 Kit for installing an aerial on a wall
 Wall bracket, pole, fixing kit, cable
-For small aerial installs under 1m
+For larger aerials installations
 Suitable for TV & Wi-Fi aerials
-£22.42 Inc VAT
-£18.68 Exc VAT
+£35.08 Inc VAT
+£29.23 Exc VAT
 Add To Basket More Info
-4G Wi-Fi/Mi-Fi Kit Featuring Router and MiMo Panel Antenna
-BLA4GROUTER-KIT
-4G Class 4 150Mbps Mi-Fi Router
-5G MiMo Cross Polarised Panel Antenna
-Suitable for Caravans, Motorhomes, Rural Areas
-Includes Internal Aerials, Patch Lead, PSU
-Easy Installation
-£202.76 Inc VAT
-£168.97 Exc VAT
-Add To Basket More Info
-10m Black Cable With 7mm Black Cable Clips
-CABLEKIT-10M
-Perfect for residential DIY
-Pre-made kit
-Cable and clips
-£20.35 Inc VAT
-£16.96 Exc VAT
+3ft x 1in Eaves Fix Kit-Alloy Single Bend Mast
+EAVESFIXKIT1
+Loft bracket installation kit
+Single bend pole
+Aluminium & complete with an end cap
+3ft pole
+£22.21 Inc VAT
+£18.51 Exc VAT
 Add To Basket More Info
 Fibre Optical Tool Kit
 BFTL-KIT-1
@@ -644,24 +635,40 @@ Fault finding and testing
 £90.30 Inc VAT
 £75.25 Exc VAT
 Add To Basket More Info
+Fibre Optical Isopropyl Alcohol Cleaning Kit
+BFHYG-KIT-1
+Contains 50 Sachet Wipes
+Includes 25 Cleaning Sticks
+High-Purity Solution
+Versatile Application
+Portable and Economical
+£72.62 Inc VAT
+£60.52 Exc VAT
+Add To Basket More Info
 New
 View All
 New
 Explore Our Latest Innovations
 View All
-0.5m White Slimline CAT6 Patch Lead
-BLAUUTP-005M-WHITE
-Efficient CAT6 networking
-Slim for tight spaces
-Gold-plated connectors
-Easy length identification
-Red ends for quick setup
-£1.92 Inc VAT
-£1.60 Exc VAT
+Twin F-Type Euro Module
+BLA-MOD-F-TWIN
+Euro Module Twin F-Type Satellite
+Industry‑Standard white finish
+Universal fit via standard surround
+£5.28 Inc VAT
+£4.40 Exc VAT
 Add To Basket More Info
-Blake QuikCab 6U Ultra-Fast Self-Assembly Network Cabinet
-BLA-QUIKCAB-6U
-Flat-pack to built in under 180 seconds
-Unique Blake 4x through-bolt design
-Fewer loose parts. Faster assembly.
-Flat-packed for easy transport an
+Blank Euro Module
+BLA-MOD-BLANK
+Blank Euro Faceplate Module
+Industry‑Standard white finish
+Universal fit via standard surround
+£1.58 Inc VAT
+£1.32 Exc VAT
+Add To Basket More Info
+0.25m Black Shielded CAT6 Patch Lead
+BLASFTP-0025M-BLACK
+Superior shielding (S/FTP)
+Gold-plated connectors
+Minimal signal loss
+Quick length identif

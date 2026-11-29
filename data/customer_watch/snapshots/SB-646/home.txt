@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · B2B Giriş
@@ -60,11 +60,11 @@ Stokta
 Yeni Geldi Lenovo Lenovo // Neo 50A ThinkCentre 12SA0024TR CORE7 240H 16GB 512SSD 27 DOS AIO Dokunmatik
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Dahua
-867 ürün
-Dahua Ürünleri
-Son Haber Dell Pro Max Micro: Küçük Kasada Büyük İş İstasyonu Gücü
-28 Kasım 2026
+Öne Çıkan Marka SanDisk
+489 ürün
+SanDisk Ürünleri
+Son Haber Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
+29 Kasım 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
@@ -85,7 +85,7 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-872 ürün
+871 ürün
 Güvenlik Ürünleri
 914 ürün
 Ağ Ürünleri
@@ -111,10 +111,10 @@ Leaderhub
 Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Tiwox
 Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
+Leaderhub
+Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Seagate
 1 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST1000VX013 (3 Yıl Resmi Dist Garantili)
-Seagate
-4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.
@@ -197,6 +197,10 @@ Güncel
 Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
+Sektör Haberi
+29 Kasım 2026
+Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
+DRAM kartel davası sürüyor, GPU sürücüleri SSD ömrünü tüketiyor, PCB kıtlığı yeni darboğaz oldu.
 İnceleme
 28 Kasım 2026
 Dell Pro Max Micro: Küçük Kasada Büyük İş İstasyonu Gücü
@@ -205,10 +209,6 @@ Marka Duyurusu
 27 Kasım 2026
 Dell PowerMaxOS 10.5 Geldi: Performans ve Güvenlik
 Dell PowerMaxOS 10.5, PowerPath çoklu yol desteğini geri getiriyor, Cyber Detect ile anlık görüntü taraması ekliyor.
-Ürün Lansmanı
-26 Kasım 2026
-Sandisk'ten 112 katmanlı NAND ile yeni e.MMC çözümü
-Sandisk, 112 katmanlı TLC NAND tabanlı iNAND CL EM181 e.MMC çözümünü tanıttı. IoT ve gömülü sistemlere uzun ömürlü depolama sunuyor.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları

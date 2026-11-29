@@ -1,4 +1,2 @@
-# SC-2885 LS Networks (Pty) Ltd · sitemap · https://plugandplay.co.za/sitemap_index.xml · fetched 2026-11-28T10:38:53Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SC-2885 LS Networks (Pty) Ltd · sitemap · https://plugandplay.co.za/sitemap_index.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+

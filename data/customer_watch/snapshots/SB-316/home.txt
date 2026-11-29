@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -192,20 +192,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-48295
-Wi-Tek WI-PCES310GF-F: 8x 1000Mbps PoE Ports + 2x 1000Mbps SFP, 145W, Industrial
+07170
+Procell Intense Alkaline: C Batteries - Box of 12
 POA
 More Info
-66131
-SWL i7 Rack, Intel i7-14700, 32GB Ram, 250Gb SSD, Win11 Pro, 4x HDD Quadro A400
+56953
+STP Green Weatherproof Triple Pole Break Glass: LED & Buzzer, Cover, Key, IP67
 POA
 More Info
-58016C
-ONETOP L&Z EM3500: L&Z Bracket for In-Swing Door Installation c/w COVER
+48450
+Wi-Tek WI-LTE117-O V2: 4G Router + 2.4G WiFi, 2x 100Mbps RJ45, 48V PoE In & Out
 POA
 More Info
-58001
-ONETOP SH2500: Shear Lock For 90° Swing Doors, PTL, Monitored,12/ 24VDC 250Kg
+51240
+Watchman WM-ND4300-4K: 43" LED Monitor, TFT, Steel Case, VESA 400 x 400mm
 POA
 More Info
 Products

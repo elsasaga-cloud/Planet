@@ -1,4 +1,4 @@
-# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Distributore di Tecnologie per la Sicurezza - Controllo Accessi
 Building Security Continuity
 info@gsginternational.com
@@ -83,17 +83,17 @@ Nasce STORIE DI ACCESSO, il video podcast di GSG International dedicato alle sfi
 Il Predictive QR Code® di Euklis conquista anche gli Stati Uniti: Concesso il brevetto in USA! 23 giugno 2026
 EUKLIS annuncia con orgoglio che il Predictive QR Code®, sistema di autenticazione predittiva per i...
 I nostri prodotti in Evidenza:
-Panomera® S Series
-Telecamera Panomera® S Series
+TRANSIT Ultimate
+Lettore per l'identificazione a lungo raggio di veicoli e conducenti
+Scopri
+ANPR Lumo
+Telecamera di Lettura Targhe per controllo accessi veicolari
 Scopri
 Vidar ANPR
 La telecamera di lettura targhe con OCR a bordo
 Scopri
-KBC Thrulink
-Unità VPN Crittografata - Trasmissione WAN Sicura
-Scopri
-Nedap uPASS Go
-Lettore UHF a lungo raggio per l'identificazione dei veicoli
+Guest on Cloud
+Mobile app Guest on Cloud
 Scopri
 EVENTI / CORSI
 Calendario Corsi Genetec Security Center 2026 20 gennaio 2026

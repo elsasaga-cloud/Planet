@@ -1,4 +1,4 @@
-# SB-532 eclipsecctv.com · feed_auto · https://www.eclipsecctv.com/rss.asp?type=home · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-532 eclipsecctv.com · feed_auto · https://www.eclipsecctv.com/rss.asp?type=home · fetched 2026-11-29T10:41:06Z · HTTP 200
 Sat, 28 Nov 2026 00:00:00 EST	ECL-597E Enhanced Mini Bullet Camera	https://www.eclipsecctv.com/ECL-597E-Enhanced-Mini-Bullet-Camera_p_14.html
 Sat, 28 Nov 2026 00:00:00 EST	ECL-600HIM Hi-Res Outdoor CCTV Camera with IR & Mechanical IR filter	https://www.eclipsecctv.com/ECL-600HIM-Hi-Res-Outdoor-CCTV-Camera-with-IR-Mechanical-IR-filter_p_24.html
 Sat, 28 Nov 2026 00:00:00 EST	ECL-644 Professional Outdoor Security Camera with Varifocal Lens	https://www.eclipsecctv.com/ECL-644-Professional-Outdoor-Security-Camera-with-Varifocal-Lens_p_25.html

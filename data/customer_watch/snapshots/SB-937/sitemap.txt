@@ -1,4 +1,4 @@
-# SB-937 anewtech.net · sitemap · https://www.anewtech.net/sitemap.xml · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-937 anewtech.net · sitemap · https://www.anewtech.net/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
 2026-03-30T09:36:01+00:00	https://www.anewtech.net/news-events/blogs/wireless-sensor-network/wi-fi-24ghz5ghz-industrial-iot-wireless-io-modules
 2026-03-30T09:22:55+00:00	https://www.anewtech.net/news-events/blogs/server-storage/supermicro-ai-servers-nvidia-gh200-grace-hoppertm-nvidia-h200
 2026-03-30T09:34:48+00:00	https://www.anewtech.net/news-events/blogs/wireless-sensor-network/iiot-lorawan-wireless-io-module-and-gateway-solution
@@ -44,7 +44,6 @@
 2026-03-30T09:15:34+00:00	https://www.anewtech.net/news-events/blogs/rugged-mobile-computer/rugged-laptop-reliable-performance-any-environment
 2026-03-30T09:20:51+00:00	https://www.anewtech.net/news-events/blogs/embedded-iot-edge-ai/accelerate-automation-high-speed-can-bus-connectivity
 2026-03-30T09:34:07+00:00	https://www.anewtech.net/news-events/blogs/ai-robotics/industrial-delivery-robot-convenient-and-efficient-robot-delivery
-2026-03-30T09:04:45+00:00	https://www.anewtech.net/news-events/blogs/embedded-iot-edge-ai/industrial-iot-controller-supports-intelr-coretm-ultra-200h
 2026-03-30T09:23:48+00:00	https://www.anewtech.net/news-events/blogs/server-storage/supermicro-x14-gaudir-3-ai-training-and-inference-platform
 2026-03-30T09:35:06+00:00	https://www.anewtech.net/news-events/blogs/server-storage/rack-scale-ai-training-servers-supermicro-liquid-cooling-solutions
 2026-03-30T09:24:47+00:00	https://www.anewtech.net/news-events/blogs/server-storage/unlock-unprecedented-performance-leveraging-supermicro-gpu-systems
@@ -83,4 +82,5 @@
 2026-03-30T09:14:40+00:00	https://www.anewtech.net/news-events/blogs/server-storage/supermicro-severs-accelerate-enterprise-applications-nvidia-rtx
 2026-07-02T06:29:52+00:00	https://www.anewtech.net/news-events/blogs/embedded-iot-edge-ai/choosing-right-fanless-mini-pc-edge-ai-and-industry-40
 2026-03-30T09:09:36+00:00	https://www.anewtech.net/news-events/blogs/server-storage/accelerate-retail-transformation-supermicro-edge-ai-solutions
-2026-07-02T08:25:17+00:00	https://www.anewtech.net/news-e
+2026-07-02T08:25:17+00:00	https://www.anewtech.net/news-events/blogs/embedded-iot-edge-ai/powering-manufacturing-40-rugged-edge-computing
+2026-04-10T01:16:28+00:00	https://www.anewtech.net/news-events/blogs/

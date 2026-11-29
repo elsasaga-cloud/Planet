@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -170,44 +170,41 @@ Carrito
 Productos
 Noticias
 Ver todas
-Victor · 11h · Alarmas e Intrusión
+Nicolas · 13h · Videovigilancia
+Pan 345° y tilt 80° desde el grabador. Sin volver a subir la escalera.
+La DS-2CE60KF0T-PTLXTS es una PT TurboHD 3K (2960 x 1664) con lente fijo de 3.6 mm, 90° de visión y apertura F1.0. El ángulo se corrige desde el grabador o la app, no en el techo. Smart Hybrid Light de 40 m IR más 40 m de luz blanca, audio bidireccional con bocina de 2 W que también suena como sirena, estrobo rojo y azul, dWDR, IP66 y 12 VDC a 9.5 W.
+Conoce la PT TurboHD que giras desde la app
+Cesar · 18h · Ubiquiti
+Todavía quedan lugares para el UDSS del 4 de diciembre
+La certificación UniFi Digital Sentinel Specialist que imparte Ubiquiti en Sucursal México Norte mantiene el registro abierto. Miguel Paz, Pre-Sales del fabricante, cubre UniFi Protect y UniFi Access en una sesión con equipos incluidos para las prácticas y para tus propias demos. Este curso con fabricante no se abre seguido y el cupo no es amplio.
+Aparta tu lugar para el 4 de diciembre
+Nicolas · 20h · Videovigilancia
+El encuadre se ajusta desde la computadora, no desde la escalera.
+La DS-2CD3747G3T-LIZSUY(B) es domo IP 4 MP (2688x1520) con lente motorizado de 2.7 a 13.5 mm y P-iris: abierto cubre 114.6°, cerrado baja a 41.8° y se queda con el detalle del acceso. ColorVu con Dual Light de 40 m, WDR 130 dB, AcuSense 3.0, conteo de personas, mapa de calor y AcuSeek. IP67, IK10, NEMA 4X y PoE+ 802.3at.
+Conoce el domo que ajustas sin subir
+Victor · 1d · Alarmas e Intrusión
 Ese panel que instalaste hace años no está obsoleto. Solo le falta WiFi.
 El DX FULL WIFI de DXControl se conecta al panel que ya tienes y lo vuelve smart sin cambiar la central. Armado, desarmado y estado desde la app Full Control, sin costo de licencia. Suma 2 salidas domóticas para luces o portones, notificaciones PUSH de cada evento y programación vía web. WiFi 2.4 GHz, 12 VDC.
 Conoce el comunicador que controla tu alarma
-Nicolas · 13h · Videovigilancia
+Nicolas · 1d · Videovigilancia
 Sesenta metros de noche. Y a color cuando alguien entra al cuadro.
 La DS-2CE18K0T-LFS es bala TurboHD 3K (5 MP) con Dual Light: 60 m de IR y 60 m de luz blanca que se dispara con la detección de movimiento. Lente 2.8 mm de 104.9°, micrófono integrado sin cable extra, dWDR, IP67 y 12 Vcc a 9.8 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
 Conoce la TurboHD que ve a 60 metros
-Ruben · 14h · Drones
+Ruben · 1d · Drones
 Olvídate de aterrizar cada media hora para cambiar baterías.
 El sistema de alimentación por cable CZI TK4 transforma tu DJI M400 en una estación de monitoreo permanente desde las alturas. Lleva tus misiones de vigilancia y emergencia al siguiente nivel con ventajas reales en campo:
 • Mantén tu dron en el aire de forma ininterrumpida durante horas.
 • Alcanza 110 m de distancia con 4 kW de alimentación continua.
 • Opera con seguridad eléctrica incluso en entornos exigentes.
 Conoce la estación TK4
-Leopoldo · 18h · Cableado Estructurado
+Leopoldo · 1d · Cableado Estructurado
 El conector que no se suelta a media función.
 El SAC3FCBNW de Seetronic es un Powercom macho de 3 polos (línea, neutro y tierra) con pestillo de bloqueo rápido y 20 A a 250 V CA. Carcasa IP65: aguanta lluvia, polvo y el jalón del cable en pleno montaje. Para alimentar equipos en exterior sin que la conexión se abra a media tocada.
 Conoce el Powercom IP65 de Seetronic 1
-Rafael · 19h · Redes
+Rafael · 1d · Redes
 Ocho puertos PoE y dos SFP en un switch que cabe en el poste
 El cnMatrix EX1010-P alimenta cámaras y radios desde el mismo equipo, con 8 puertos Gigabit PoE y 2 uplinks SFP para fibra. Gestión centralizada desde cnMaestro y configuración por políticas. Para nodos pequeños donde no cabe un rack.
 Conoce el cnMatrix EX1010-P
-Nicolas · 20h · Videovigilancia
-La cámara no espera al reporte. Cuando ve a alguien, prende el estrobo y suena.
-La DS-2CD3347G3-LISUY/SL(B) es turret IP de 4 MP (2688 x 1520) con ColorVu F1.0 y lente de 2.8 mm de 111.1°. AcuSense distingue personas y vehículos y dispara el estrobo de luz blanca más la sirena de 110 dB. Dual Light de 40 m IR y 40 m de luz blanca, WDR 130 dB, audio de dos vías, alarmas I/O, IP67 con NEMA 4X y PoE+ 802.3at.
-Conoce la turret que ahuyenta al intruso
 Nicolas · 1d · Videovigilancia
-De noche graba en IR. Cuando alguien pasa, prende la luz y graba a color.
-La DS-2CE76K0T-LMFS es TurboHD 3K (2960 x 1665) con Dual Light: 30 m de IR más 20 m de luz blanca que se dispara con la detección de movimiento. Lente 2.8 mm de 104.9°, micrófono integrado sin cable extra, IP67 y 12 Vcc a 2.9 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
-Conoce la TurboHD con luz dual 1
-Rafael · 1d · Control de Acceso
-Los GDS3725, GDS3726 y GDS3727 integran cámara 4 MP con WDR de 120 dB, lector RFID/NFC/BLE 5.0 y extensión SIP en una sola placa IP66. Administración remota desde SecureAccess, GDS Manager o GDMS, con salida ONVIF Profile S hacia el VMS existente.
-Leer: Serie GDS372x de Grandstream: videoportero IP, control de acceso y cámara 2K en
-Leopoldo · 1d · Cableado Estructurado
-El cable que sí pasa por la bisagra del display.
-El C-HM/HM/PICO/BK-10 de Kramer mide 3.6 mm de diámetro y dobla en un radio de 36 mm: entra por la canaleta más apretada y por el brazo de un soporte articulado. Conector de 16 x 8 mm, 18 Gbps, 4K@60, HDR-10, Dolby Vision y HDCP 2.2. Triple blindaje y contactos en oro 24K. 3 m en negro.
-Conoce el HDMI PICO ultra delgado 2
-Rafael · 1d · Redes
-1.4 Gbps de backhaul con dos canales independientes
-El PTP 550 conectorizado usa MU-MIMO 4x4 y agregación asimétrica de canales no conti
+La cámara no espera al reporte. Cuando ve a alguien, prende el estrobo y suena.
+La DS-2CD3347G3-LISUY/SL(B) es turret IP de 4 MP (2688 x 1520) con ColorVu F1.0 y lente de 2.8 mm de 111.1°. AcuSense distingue personas y vehículos y dispara el estrobo de luz blanca más la sirena de 110 dB. Dual Light de 40 m IR y 40 m de luz blanca, WDR 130 dB, audio de dos vías, alarmas I/

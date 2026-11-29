@@ -1,4 +1,4 @@
-# SB-248 nellyssecurity.com · home · https://nellyssecurity.com/ · fetched 2026-11-28T10:38:53Z · HTTP 200
+# SB-248 nellyssecurity.com · home · https://nellyssecurity.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
 Nelly's Security | CCTV, Access Control, and Intrusion Alarms
 Skip to content
 855-340-9999 / 9AM - 5PM CST / Monday - Friday
@@ -395,20 +395,6 @@ Uniview
 UNV 4K UltraHD Prime I NDAA-Compliant Weatherproof Turret IP Security Camera with a 2.8mm Fixed Lens and Deep Learning Artificial Intelligence (IPC3618SB-ADF28KM-I0)
 Regular price
 $669.00
-UNV 4MP NDAA Compliant Weatherproof IR Turret Security Camera with 2.8mm Fixed Lens and Built-In Mic (EC-T4F28M-V3)
-Translation missing: en.products.product.sku: SKU# 3791
-Vendor:
-Uniview
-UNV 4MP NDAA Compliant Weatherproof IR Turret Security Camera with 2.8mm Fixed Lens and Built-In Mic (EC-T4F28M-V3)
-Regular price
-$229.00
-Sale price
-$229.00
-Regular price
-$279.00
-Unit price
-/
-per
 L-Series 4K Wide Angle 226° FOV Panoramic NDAA Compliant Weatherproof Turret IP Security Camera with 24/7 Color, Active Deterrence, AI-Powered Smart Events, IR Lights, Built-in Mic (L8T-WIDE)
 Translation missing: en.products.product.sku: SKU# 3983
 Vendor:
@@ -420,6 +406,20 @@ Sale price
 $334.99
 Regular price
 $344.99
+Unit price
+/
+per
+UNV 4MP NDAA Compliant Weatherproof IR Turret Security Camera with 2.8mm Fixed Lens and Built-In Mic (EC-T4F28M-V3)
+Translation missing: en.products.product.sku: SKU# 3791
+Vendor:
+Uniview
+UNV 4MP NDAA Compliant Weatherproof IR Turret Security Camera with 2.8mm Fixed Lens and Built-In Mic (EC-T4F28M-V3)
+Regular price
+$229.00
+Sale price
+$229.00
+Regular price
+$279.00
 Unit price
 /
 per
