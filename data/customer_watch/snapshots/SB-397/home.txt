@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,7 +25,7 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4033)
+Svi proizvodi (4017)
 Kablovi (488)
 UTP, FTP, SFTP (216)
 Puna žica - solid (24)
@@ -130,12 +130,12 @@ Samolepljivi kanali (50)
 Šlicovani kanali (50)
 Energetski - strujni (6)
 PVC strujni kablovi (6)
-Moduli za kabliranje (84)
-Keystone RJ-45 moduli (36)
+Moduli za kabliranje (83)
+Keystone RJ-45 moduli (35)
 UTP - Unshielded (5)
 STP - Shielded (6)
 Kategorija 5E (1)
-Kategorija 6 i 6A (15)
+Kategorija 6 i 6A (14)
 Tooless - bez alata (9)
 Keystone telefonski (1)
 Keystone koaksijalni (3)
@@ -169,7 +169,7 @@ RJ konektori (32)
 Fiber konektori
 Koaks konektori (34)
 Šuko utikači (6)
-Patch paneli (115)
+Patch paneli (114)
 Patch paneli 10" (1)
 8-14 portova (1)
 Patch paneli 19" (23)
@@ -181,7 +181,7 @@ Patch paneli nazidni (1)
 Kategorija 5E (1)
 Kategorija 6 i 6A
 Modularni - bez modula
-Patch paneli combo (41)
+Patch paneli combo (40)
 Fiber patch paneli 19" (25)
 Fiber patch paneli 19"
 Fiber adapteri
@@ -222,10 +222,10 @@ Samonoseći kablovi (8)
 Ostala pasiva (10)
 Ostale komponente (3)
 Potrošni materijal (5)
-Alati i instrumenti (164)
-Krimp klješta (22)
-Razni alati (47)
-Kompleti alata (35)
+Alati i instrumenti (161)
+Krimp klješta (21)
+Razni alati (46)
+Kompleti alata (34)
 Test instrumenti (46)
 Multimetri (1)
 Ostali instrumenti (3)
@@ -321,10 +321,10 @@ Failover kutije (2)
 PoE svičevi
 PoE komponente
 USB telefoni i gejtveji (4)
-Ethernet svičevi (625)
-Neupravljivi svičevi (74)
+Ethernet svičevi (619)
+Neupravljivi svičevi (68)
 24 porta (1)
-8 portova (6)
+8 portova (4)
 16 portova (1)
 6-8 portova (7)
 Upravljivi svičevi (153)
@@ -350,7 +350,7 @@ Fiber šasije
 Fiber-coax konverteri
 Industrijska oprema (5)
 GPON / EPON Fiber (2)
-Kartice - PC adapteri (145)
+Kartice - PC adapteri (139)
 10/100Mb/s kartice (4)
 PCI (3)
 USB (1)
@@ -367,21 +367,21 @@ Fiber optičke kartice
 Fibre Channel kartice
 E1, V.35, HPNA i dr (3)
 Serijske multiport (6)
-Wireless - bežične (41)
+Wireless - bežične (37)
 Wireless PCI Express (1)
 Wireless PCI
-Wireless USB kartice (19)
+Wireless USB kartice (17)
 Wireless minPCI (3)
 Wireless PCMCIA
-High Power kartice (5)
+High Power kartice (4)
 Wireless 54Mb/s (1)
 Wireless 108Mb/s
 Wireless 150Mb/s (1)
-Wireless 300Mb/s (9)
+Wireless 300Mb/s (8)
 Wireless 802.11a 5GHz (2)
 PCI Express (1)
 PCI-X / PCI (10)
-USB adapteri (39)
+USB adapteri (37)
 Ostali adapteri (5)
 RAID & storage (1)
 Asterisk VoIP kartice (15)
@@ -430,16 +430,16 @@ Antenski spliteri (2)
 Prenaponske zaštite (4)
 Antenski kablovi (32)
 Konektori i adapateri (33)
-Wireless WiFi 2.4 - 5GHz (348)
+Wireless WiFi 2.4 - 5GHz (341)
 WiFi ruteri indoor (88)
 Access pointi indoor (83)
-High Power oprema (27)
+High Power oprema (25)
 Ekstenderi dometa (10)
-WiFi adapteri (25)
+WiFi adapteri (23)
 Eksterni HotSpot-ovi (32)
-WiFi CPE klijenti (25)
-Industrijski wireless (31)
-Eksterni linkovi (24)
+WiFi CPE klijenti (24)
+Industrijski wireless (30)
+Eksterni linkovi (23)
 3G, LTE, GSM, EDGE (52)
 Serveri x86 i komponente (14)
 KVM svičevi PS/2, USB, IP (26)
@@ -454,10 +454,10 @@ SuSE i RedHat Linux
 Mikrotik RouterOS
 Microsoft i dr. softver
 Ruteri, VPN, Firewall (36)
-Industrijska i serijska oprema (231)
+Industrijska i serijska oprema (230)
 Industrijski Ethernet - svičevi, ruteri, konverteri (50)
 Serijska oprema RS232/ 422/ 485/ Modbus/ CAN bus/ USB (15)
-Industrijska wireless oprema (24)
+Industrijska wireless oprema (23)
 Industrijski i Embedded računari i Remote I/O (10)
 Industrijsko kabliranje (26)
 IIndustrijska oprema
@@ -496,7 +496,7 @@ Gas Release Control System (3)
 SAFIE Smoke & Flame Intelligent Eye camera system (3)
 Alarmne centrale (41)
 Torbe i rančevi (9)
-Ostala oprema (49)
+Ostala oprema (53)
 WiFi CPE klijenti
 Eksterni linkovi
 Industrijski wireless
@@ -511,8 +511,8 @@ NETIKS d.o.o. Bregalnička 9a
 11000 Beograd
 Kursna lista
 EUR = 118
-USD = 109
-odnos USD/EUR 0.924
+USD = 110
+odnos USD/EUR 0.932
 Dinar
 Euro
 US Dollar

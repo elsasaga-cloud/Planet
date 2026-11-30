@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 The operation of our website www.discomp.cz we use so-called cookies. Cookies are files used to customize site content to measure its performance and generally to ensure your maximum satisfaction. By using this site, you agree with the way the cookie treat.
 OK
@@ -6,71 +6,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Ubiquiti UACC-Cable-Patch-0.4M-W-24, UniFi patch cable, 0.4m, white, 24-pack
-46.37 EUR excl. VAT
-MikroTik G1317-0600W, DC power supply for CRS320
-162.31 EUR excl. VAT
-Huawei S530-24T8J4XE, Gigabit switch
-652.75 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-5M-BL, UniFi patch cable, 5m, blue
-6.22 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-3M-BK-10, UniFi patch cable, 3m, black, 10-pack
-47.39 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-10, UniFi patch cable, 0.4m, blue, 10-pack
+Ubiquiti UACC-Cable-Patch-2M-W-10, UniFi patch cable, 2m, white, 10-pack
+38.96 EUR excl. VAT
+Teltonika RUTC16, Industrial 4G Wi-Fi 6 router, eSIM
+520.16 EUR excl. VAT
+Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
+2 272.97 EUR excl. VAT
+Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
+12.65 EUR excl. VAT
+Huawei S310-48S4X, Gigabit optical switch
+534.07 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch cable, 0.4m, white, 10-pack
 22.14 EUR excl. VAT
-Huawei IdeaHub B3 Base, Interactive display, 86"
-3 364.03 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-BK, UniFi patch cable, 1m, black
-3.36 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-BL-50, UniFi patch cable, 0.2m, blue, 50-pack
-83.20 EUR excl. VAT
+Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
+29.51 EUR excl. VAT
+MikroTik IAQM-THC2PV-W, CLAIRÉ air quality monitor, white
+71.00 EUR excl. VAT
 Ubiquiti UACC-Cable-UHS-1M, HDMI 2.1b cable, 1m
 16.00 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-50, UniFi patch cable, 0.4m, blue, 50-pack
-88.48 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-3M-BL-10, UniFi patch cable, 3m, blue, 10-pack
-47.39 EUR excl. VAT
-MikroTik G1251-0150WNA, Power supply for CRS812 DDQ
-55.78 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BK, UniFi patch cable, 3m, black
+5.16 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-BK, UniFi patch cable, 1m, black
+3.36 EUR excl. VAT
+Huawei Aura10, Dual-Band Wi-Fi 7 router
+138.00 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BK-10, UniFi patch cable, 0.4m, black, 10-pack
+22.14 EUR excl. VAT
 Ubiquiti UACC-Cable-Patch-1M-W, UniFi patch cable, 1m, white
 3.36 EUR excl. VAT
-Teltonika PR328EUB, 1G passive PoE injector, 24V, 30W
-14.36 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-BK-10, UniFi patch cable, 2m, black, 10-pack
-38.96 EUR excl. VAT
-Ubiquiti 2.5G passive PoE injector, 24V, 12W, 20-pack
-123.22 EUR excl. VAT
+Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
+925.31 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-8M-BK, UniFi patch cable, 8m, black
+8.02 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BL-10, UniFi patch cable, 0.4m, blue, 10-pack
+22.14 EUR excl. VAT
 Show next news
-Masterlan coupling STP, Cat.5e, RJ45-RJ45
-1.78 EUR excl. VAT
-Ubiquiti UniFi Etherlighting Patch Cable 3m, white
-7.57 EUR excl. VAT
-MikroTik RouterBOARD E62iUGS-2axD5axT, hAP ax S
-55.78 EUR excl. VAT
-TP-Link Archer C6 V3.2 Wi-Fi Router
-32.13 EUR excl. VAT
-Ubiquiti UniFi Switch Flex Mini 2.5G
-48.33 EUR excl. VAT
-Ubiquiti UniFi AP U7 In-Wall
-141.76 EUR excl. VAT
-MikroTik R11e-LTE7, LTE miniPCI-e modem, 2x u.Fl
-45.63 EUR excl. VAT
-TP-Link Archer C64 Dual-Band Wi-Fi Router
-30.33 EUR excl. VAT
-Masterlan conector FTP RJ45, Cat.6, 8p8c, wire, golded, pleated
-0.27 EUR excl. VAT
-Ubiquiti UniFi Premium patch cable, Etherlighting, Cat6a, 1m
-5.89 EUR excl. VAT
-Masterlan FBOXSCLCD2+2 - FTTH box, 2xSC/LC duplex + 2x hole
-3.36 EUR excl. VAT
-Masterlan fiber optic patch cord, SCapc/SCupc, Simplex, Singlemode 9/125, G.657.A1, 0,5m
-2.13 EUR excl. VAT
-Masterlan comfort patch cable U/FTP, extra slim, Cat6A, 1m, grey, LSZH
-2.09 EUR excl. VAT
-Ubiquiti NanoBeam NBE-5AC-Gen2, 19dBi
-87.13 EUR excl. VAT
-MikroTik K-79 - Rackmount ears set for RB5009 series (for mounting up to four RB5009 in rack)
+Ubiquiti connector UISP-Connector-SHD STP RJ45, Cat5, 8p8c, wire, pleated, AWG24
+0.18 EUR excl. VAT
+Ubiquiti INS-3AF-I-G - Gigabit PoE converter 802.3af/24V, indoor
+15.80 EUR excl. VAT
+Ubiquiti UACC-CM-RJ45-1G (UF-RJ45-1G), 1G Copper Module
+14.73 EUR excl. VAT
+Masterlan comfort patch cable UTP, extra slim, Cat6, 0,25m, grey
+1.04 EUR excl. VAT
+Ubiquiti POE-24-12W, PoE Injector, 24V/0.5A (12W)
+5.81 EUR excl. VAT
+Huawei OptiXstar EG8041X6-10, GPON ONT Gateway, WiFi 6
+35.32 EUR excl. VAT
+MikroTik SFP 10/100/1000M copper module S-RJ01, RJ-45, 100m, 1.25Gbps
+20.30 EUR excl. VAT
+Ubiquiti USW-Flex-Utility, adapter kit for street light pole applications
+40.02 EUR excl. VAT
+Masterlan fiber optic patch cord, LCapc/LCapc, Simplex, Singlemode 9/125, G.657.A1, 0,5m
+2.62 EUR excl. VAT
+Ubiquiti UniFi Premium patch cable, Etherlighting, Cat6a, 0.3m
 5.07 EUR excl. VAT
+Ubiquiti NanoStation 5AC Loco, Loco5AC
+43.05 EUR excl. VAT
+Ubiquiti NanoStation Loco M2, outdoor, 2.4GHz MIMO, 2x 8dBi, AirMAX
+42.03 EUR excl. VAT
+Ubiquiti U-POE - Gigabit PoE injector 48V/0.32A (15,4W) - white
+6.30 EUR excl. VAT
+Ubiquiti UACC-OM-SM-1G-S-2 (UF-SM-1G-S) - U Fiber, Single-Mode Module, 1G, BiDi, 2-Pack
+20.01 EUR excl. VAT
+Cable adapter from UPS (IEC C14) to 1 socket 230V, 30cm
+5.36 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -116,10 +116,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-DAC cables
-19" Data cabinets
+Mast brackets
+Patch cables
 Routers and Firewalls
-SFP+ optical modules
+Tubular poles
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -141,7 +141,7 @@ Download center
 CZK
 EUR
 USD
-0) $('#whisper-box').slideDown(0);" onblur="if (!window.__cfRLUnblockHandlers) return false; whisperClose(0);$('#frqsrchword-box').delay(0).slideUp(0);" value="" title="Search" placeholder="e.g. uap, switch, router" data-cf-modified-0e94ec745b4c96b9f89c1bc4-="" />
+0) $('#whisper-box').slideDown(0);" onblur="if (!window.__cfRLUnblockHandlers) return false; whisperClose(0);$('#frqsrchword-box').delay(0).slideUp(0);" value="" title="Search" placeholder="e.g. uap, switch, router" data-cf-modified-6a1785cc079815f5bb1df0f8-="" />
 0
 Cart
 0
@@ -227,8 +227,4 @@ Other Holders
 Lightning conductor clamps
 Accessories
 Cameras, security IP cameras Bullet , Dome , Turret , Cube , Speed dome (PTZ) , Panoramic (fisheye) , Box , Special , Plate recognition , Wire free , AcuSense , ColorVu and ColorHunter , EasyStar , With solar panel
-IP NVR Recorders 4 cameras , 8 cameras , 16 cameras , 32 cameras , 64 cameras , 128 Cameras , 256 Cameras , UniFi Video
-IP camera sets
-Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
-LCD monitor HDMI, Displayport cables
-Mounting boxes an
+IP NVR Recorders 4 cameras , 8 cameras , 16 cameras , 32 cameras , 64 cameras , 1

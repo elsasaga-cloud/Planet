@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -424,51 +424,41 @@ Zapytaj o cenę
 ›
 Nowości w ofercie
 Nowy
-Skontaktuj się w sprawie dostępności
-Produkty
-RURA DŁUGA PFA117 DAHUA
-Delta-Opti
-PFA117
-99,63 zł
-Materiał: Aluminium ; Kolor: Biały ; Dystans od powierzchni montażu: 780 mm ;
-Zobacz
-Nowy
-Ostatnie sztuki w magazynie
-Produkty
-KAMERA IP IDS-2CD2T47G3-XS/PP(2.8MM) DeepinViewX - 4 Mpx 4 mm Hikvision
-Hikvision
-IDS-2CD2T47G3-XS/PP(2.8MM)
-1 995,09 zł
-Dostawa:
-do czwartku, 03.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Przetwornik: 1/1.8 " Progressive Scan CMOS ; Rozdzielczość: 2688 × 1520 ; Zasięg oświetlacza IR: 80 m ; Zasięg oświetlacza światła białego (LED): 80 m ; Audio: Obsługa dwukierunkowego audio ; Interfejs RS-485; Wybrane funkcje: Wyjście zasilania : 12 V DC ; Zasilanie: PoE (802.3at), 12 V DC ; Wandaloodporna: IK10 ;
-Dodaj do koszyka
-Nowy
-Skontaktuj się w sprawie dostępności
-Produkty
-PRZEDŁUŻENIE MASZTU OŚWIETLENIOWEGO 1 m STREETPOLE-PRO/MAX/1M EnergoMania
-Delta-Opti
-STREETPOLE-PRO/MAX/1M
-83,95 zł
-Sposób montażu: Skręcanie ; Wysokość masztu: 0.94 m ; Liczba segmentów: 1 ; Przekrój słupa: Okrągły ; Wysokość transportowa: 1.04 m ; Materiał: Stal ocynkowana, malowanie proszkowe ; Kolor: Czarny ;
-Zobacz
-Nowy
 Dostępne
-Produkty
-PRZEDŁUŻENIE MASZTU OŚWIETLENIOWEGO 1 m STREETPOLE-ECO/1M EnergoMania
-Delta-Opti
-STREETPOLE-ECO/1M
-71,96 zł
+Zasilacze i ładowarki
+Ładowarka USB LINDY GaN z wyświetlaczem, 6 portów (4x USB-C, 2x USB-A), maks. 240W
+LINDY
+L73450
+501,55 zł
 Dostawa:
-do czwartku, 03.12
-5 szt.
-Maksymalna dostępna ilość: 5 szt. Większą ilość możemy sprowadzić na zapytanie.
-Sposób montażu: Skręcanie ; Wysokość masztu: 0.94 m ; Liczba segmentów: 1 ; Przekrój słupa: Okrągły ; Wysokość transportowa: 1.04 m ; Materiał: Stal ocynkowana, malowanie proszkowe ; Kolor: Czarny ;
+do środy, 09.12
+651 szt.
+Maksymalna dostępna ilość: 651 szt. Większą ilość możemy sprowadzić na zapytanie.
+Ładuje do 6 urządzeń jednocześnie: laptopy, tablety, smartfony, konsole4x USB-C i 2x USB-A, łącznie maks. 240 WDo 140 W z jednego portu USB-C (Power Delivery 3.2 EPR)Technologia GaN – kompaktowa obudowa, mniejsze nagrzewanieWyświetlacz LCD ze stanem ładowania każdego portu2 lata gwarancji
 Dodaj do koszyka
 Nowy
 Dostępne
-Produkty
-WYSIĘGNIK SŁUPOWY / NAŚCIENNY STREET-GRIP EnergoMania
-Delta-Opt
+Zasilacze i ładowarki
+Stacja ładująca USB LINDY, 10 portów (8x USB-C, 2x USB-A), maks. 240W
+LINDY
+L73447
+836,18 zł
+Dostawa:
+do środy, 09.12
+202 szt.
+Maksymalna dostępna ilość: 202 szt. Większą ilość możemy sprowadzić na zapytanie.
+Ładuje do 10 urządzeń jednocześnie: tablety, smartfony, laptop lub MacBook8x USB-C (Power Delivery 3.0: 30 W, 45 W lub 100 W) i 2x USB-A (5 V 2,4 A)Łącznie do 240 W*Obsługa BC 1.2, QC 5 / QC 3+, FCP, SFCPPrzegródki na tablety i telefony w zestawie2 lata gwarancji
+Dodaj do koszyka
+Nowy
+Dostępne
+Audio i wideo
+Słuchawki bezprzewodowe LINDY LH500XW+ z aktywną redukcją szumów (ANC), aptX, nauszne,...
+LINDY
+L73204
+517,33 zł
+Dostawa:
+do środy, 09.12
+31 szt.
+Maksymalna dostępna ilość: 31 szt. Większą ilość możemy sprowadzić na zapytanie.
+Bezprzewodowe słuchawki nauszne z aktywną redukcją szumów (ANC) – redukcja do 85% szumów o niskiej częstotliwościPrzetworniki neodymowe 40 mm z głębokim basem i kontrolowanymi tonami wysokimiWireless Audio 5.0 z kodekiem aptX, BLE i parowaniem z dwoma urządzeniami jednocześnieDo ok. 40 godzin pracy bezprzewodowej, szybkie ładowanie przez USB-C (5 minut...
+Dodaj do koszyk

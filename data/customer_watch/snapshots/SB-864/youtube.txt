@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-11-30T11:55:04Z · HTTP 200
 2026-11-27T14:00:07+00:00	PLC Analog Giriş Nedir? PLC Basıncın Ne Kadar Olduğunu Nasıl Bilir?	https://www.youtube.com/shorts/CAqQzH7MqTw
 2026-11-25T14:00:31+00:00	PLC Counter Nedir? Sayı Neden Yalnız Bir Artıyor?	https://www.youtube.com/shorts/TJPgqdQSZMI
 2026-11-23T14:00:34+00:00	PLC Timer Nedir? Valf Üç Saniye Dolunca Nasıl Açılır?	https://www.youtube.com/shorts/VbbqxIFGS7g

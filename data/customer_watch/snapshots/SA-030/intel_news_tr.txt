@@ -1,2 +1,2 @@
-# SA-030 snexus.com.tr · intel_news_tr · https://news.google.com/rss/search?q=%22Snexus%20Networks%22&hl=tr&gl=TR&ceid=TR:tr · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SA-030 snexus.com.tr · intel_news_tr · https://news.google.com/rss/search?q=%22Snexus%20Networks%22&hl=tr&gl=TR&ceid=TR:tr · fetched 2026-11-30T11:55:04Z · HTTP 200
 

@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Blog
 Destek
 Teknik Destek Talep Formu
@@ -231,7 +231,6 @@ Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 06510 Ç
 [email protected]
 29/2 Niyazbek Road ,Yunusabod, Tashkent, Uzbekistan
 Endüstriyel PC
-Technopc Endüstriyel PC TPC105F
 Technopc Endüstriyel PC TPC088
 Technopc Endüstriyel PC TPC5310
 Technopc Endüstriyel PC TPC3020
@@ -491,4 +490,4 @@ Medikal AIO
 Medikal El Terminali
 Özel Sipariş Ürünleri Kurumsal Ürünler
 Endüstriyel Ürünler
-
+Yapay Zeka (AI) Donanım Çözümler

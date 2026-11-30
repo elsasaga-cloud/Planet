@@ -1,4 +1,4 @@
-# SC-2834 Dipol · news_1 · https://www.dipol.com.pl/nowosci_oferty,items-news.htm · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-2834 Dipol · news_1 · https://www.dipol.com.pl/nowosci_oferty,items-news.htm · fetched 2026-11-30T11:55:04Z · HTTP 200
 Zakupy, Nowości oferty
 Dostosowujemy się do Ciebie
 Używamy ciasteczek , przez co nasz sklep działa niezawodnie oraz dostosowuje się do Ciebie. Ciasteczka umożliwiają dopasowanie treści i promocji do Twoich zainteresowań.
@@ -119,6 +119,7 @@ HIKVISION
 DAHUA
 Bezdotykowy pomiar temperatury
 Zliczanie klientów
+Zasilanie
 Wiadomości podstawowe
 Jak dobrać sprzęt?
 Wsparcie techniczne
@@ -599,6 +600,7 @@ HIKVISION
 DAHUA
 Bezdotykowy pomiar temperatury
 Zliczanie klientów
+Zasilanie
 Wiadomości podstawowe
 Jak dobrać sprzęt?
 Wsparcie techniczne
@@ -734,5 +736,4 @@ CCTV
 LAN
 WLAN
 Swiatłowody
-TV-SAT
-SIGNAL PROfession
+TV-S

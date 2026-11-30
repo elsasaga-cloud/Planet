@@ -1,7 +1,7 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-11-30T11:55:04Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
-destek@artsistem.com · Bayi Başvurusu · B2B Giriş
+destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
 Kurumsal Markalar Ürün Kategorileri Çözümler Araçlar E-Hizmetler Haberler İletişim
 B2B Giriş
 Bilgisayar
@@ -49,9 +49,12 @@ Sensei
 2010 · Çevre birimi
 130 markanın tamamı A'dan Z'ye.
 Tüm Markalar
-Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler İletişim B2B Giriş Bayi Başvurusu
+Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 75 içerik).
+Sektörden güncel haberler ve analizler ( 76 içerik).
+İnceleme Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
+Dell Pro 7 13 2-in-1 incelendi: Core Ultra 7 366H, 64GB bellek ve Gen5 SSD ile masaüstü performansına yaklaşıyor.
+30 Kasım 2026
 Sektör Haberi Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
 DRAM kartel davası sürüyor, GPU sürücüleri SSD ömrünü tüketiyor, PCB kıtlığı yeni darboğaz oldu.
 29 Kasım 2026
@@ -139,13 +142,10 @@ Sektör Haberi Çin'de Posta Merkezinde İnsansı Robotlar İş Başında
 Ürün Lansmanı MSI'dan üç modlu dünya ilki oyuncu monitörü
 MSI, Computex 2026'da tanıtacağı MPG OLED 322URDX36 ile 4K, 2K ve FHD çözünürlükler arasında geçiş yapan dünyanın ilk monitörünü duyurdu.
 29 Ekim 2026
-Sektör Haberi NVIDIA RTX Spark, RTX 5090 ve GTA VI Söylentileri
-NVIDIA'nın pahalı RTX Spark laptopları, RTX 5090 üretiminin durma iddiası ve GTA VI'nın PC'ye erken geleceği söylentisi gündemde.
-28 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp
 Kurumsal
-Hakkımızda Genel Müdürün Mesajı Tarihçe Ödüllerimiz Duyurular Banka Hesaplarımız İletişim
+Hakkımızda Genel Müdürün Mesajı Tarihçe Ödüllerimiz Duyurular Kariyer Banka Hesaplarımız İletişim
 Kategoriler
 Bilgisayar Parçaları Güvenlik Ürünleri Ağ Ürünleri Baskı Çözümleri Tüm Kategoriler Ürün Kataloğu Faydalı Araçlar
 Bayi

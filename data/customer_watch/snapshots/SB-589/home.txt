@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,34 +111,36 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
-DEM-970
-Nuvasafe NB-IoT/LTE-CAT-M1...
+DAHUA-5469
+DH-IPC-HFW5859E1P-ZE-IL-2712-ATC
+Dahua WizMind 5 8MP IP cam...
 View price
-TPLINK-307
-NE210-Outdoor
-TP-Link Aginet outdoor 5G ...
+DAHUA-5468
+DH-IPC-HFW5559E1P-ZE-IL-27135-ATC
+Dahua WizMind 5 5MP IP cam...
 View price
-TPLINK-226
-Deco X10(3-pack)
-TP-Link AX1500 dual-band W...
+DAHUA-5466
+DH-IPC-HFW5259E1P-ZE-IL-27135-ATC
+Dahua WizMind 5 2MP IP cam...
 View price
-DAHUA-5456
-DH-IPC-HFW3449T1P-AS-PV-0280B-PRO-ATC
-Dahua WizSense 3 4MP IP ca...
+DAHUA-5465
+DH-IPC-HFW5559E1P-ZE-IL-0735-ATC
+Dahua WizMind 5 5MP IP cam...
 View price
-DAHUA-5455
-DH-IPC-HDW5859HP-ZE-PV-2712-PRO-ATC
-Dahua WizMind 5 8MP IP min...
+DAHUA-5464
+DH-IPC-HFW5259E1P-ZE-IL-0735-ATC
+Dahua WizMind 5 2MP IP cam...
 View price
-DAHUA-5453
-DH-IPC-HDW5859HP-ASE-PV-0280B-PRO-ATC
+DAHUA-5463
+DH-IPC-HFW5859E1P-ZE-IL-0832-ATC
+Dahua WizMind 5 8MP IP cam...
 View price
-DAHUA-5452
-DH-IPC-HDW5659HP-ZE-PV-2712-PRO-ATC
+DAHUA-5462
+DH-IPC-HFW5459E1P-ZE-IL-0832-ATC
 View price
-DAHUA-5451
-DH-IPC-HDW5659HP-ASE-PV-0280B-PRO-ATC
-Dahua WizMind 5 6MP IP min...
+DAHUA-5461
+DH-IPC-HFW3849T1P-ZAS-PV-2712-PRO-ATC
+Dahua WizSense 3 8MP IP ca...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

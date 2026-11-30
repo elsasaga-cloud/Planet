@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.378zł)
+Prices in zł (1 € = 4.3837zł)
 €
-Kč (1 € = 24.4308Kč)
-$ (1 € = 1.1075$)
+Kč (1 € = 24.4353Kč)
+$ (1 € = 1.1014$)
 Country of collecting the order Austria
 Belgium
 Bułgaria
@@ -43,7 +43,6 @@ Sweden
 Węgry
 Ergoline Smartline
 Apply changes
-Black Friday
 Audio and Video Satellite TV Terrestrial antennas
 Coaxial Cables
 Connectors and Adapters
@@ -286,8 +285,6 @@ View offer
 Spacetronik LAN PoE & Fiber Optic Tester
 Advanced cable tracking and length measurement features in the Spacetronik SP-LTD8.
 Check details
-Huge Black Week Deals
-Check it out
 PROTECT YOUR LOVED ONES
 promotion from 16.11, to 16.12,
 Check it out
@@ -364,4 +361,4 @@ How to care for footwear in autumn and winter? A practical guide to care and sto
 2026-09-25
 How to Create a Warm Atmosphere at Home? Perfect Lighting for Autumn [RULES]
 2026-09-18
-Lamps at home for autumn: How to create a 
+Lamps at home for autumn: How to create a cozy atmosphere and take care of your eyesight?

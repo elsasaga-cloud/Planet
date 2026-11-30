@@ -1,4 +1,5 @@
-# SB-271 dodicelettronica.it · feed_auto · https://www.dodicgroup.it/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-271 dodicelettronica.it · feed_auto · https://www.dodicgroup.it/feed/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+Mon, 30 Nov 2026 10:13:14 +0000	Promo ProExpert Hikvision	https://www.dodicgroup.it/promo-proexpert-hikvision/
 Tue, 10 Nov 2026 15:59:27 +0000	Corso Ajax – Casoria	https://www.dodicgroup.it/corso-ajax-casoria-10-12-2026/
 Tue, 10 Nov 2026 13:11:43 +0000	Corso FAAC – Casoria	https://www.dodicgroup.it/corso-faac-casoria-20-11-2026/
 Mon, 02 Nov 2026 09:34:58 +0000	Presentazione Arteco – Latina	https://www.dodicgroup.it/presentazione-arteco-latina-18-11-2026/
@@ -8,4 +9,3 @@ Mon, 26 Oct 2026 11:54:15 +0000	Promo Hikvision ProExpert Nov 2026	https://www.d
 Thu, 22 Oct 2026 08:55:54 +0000	Risco – Promo Sensori Radio	https://www.dodicgroup.it/risco-promo-sensori-radio-2026/
 Tue, 13 Oct 2026 13:34:19 +0000	Percorso formativo – CNA Roma	https://www.dodicgroup.it/percorso-formativo-cna-roma/
 Fri, 09 Oct 2026 07:32:16 +0000	Corso Hikvision – Latina	https://www.dodicgroup.it/corso-hikvision-latina-23-10-2026/
-Mon, 28 Sep 2026 09:17:56 +0000	Corso Risco – Roma Ovest	https://www.dodicgroup.it/corso-risco-roma-ovest-20-10-2026/

@@ -1,4 +1,5 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-11-29T10:41:06Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-11-30T11:55:04Z · HTTP 200
+30.11.2026 10:39:57	Kramer MTX3-44-HSA	https://www.leteng.no/kramer/mtx3-44-hsa/kramer-4x4-hdmi--plus--audio-matrix-switch-4k-usb-usb-c-hdmi
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk
 27.11.2026 14:06:12	HighSecLabs Secure KVM 4p DP/HDMI	https://www.leteng.no/highseclabs/sk41phu-4t/highseclabs-secure-kvm-4p-dp-hdmi-niap-pp-4-dot-0-made-in-us-w-fusb
 27.11.2026 13:33:46	HSL Secure Video Isolator Extender Fiber	https://www.leteng.no/highseclabs/fvfe11ph-mt/hsl-secure-video-isolator-extender-fiber-dp-hdmi
@@ -98,4 +99,3 @@
 15.09.2026 14:29:46	SFTP Patch Cat.7 - Rull 100 m Blå LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100bl/sftp-patch-cat-dot-7-rull-100-m-bl%c3%a5-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
 14.09.2026 10:58:34	DFY Bordgjennomføring, Hvit	https://www.leteng.no/leteng-as/kde-wht-cf22/dfy-bordgjennomf%c3%b8ring-hvit-%c3%b822mm
 14.09.2026 10:57:49	DFY Bordgjennomføring, Sort	https://www.leteng.no/leteng-as/kde-blk-cf22/dfy-bordgjennomf%c3%b8ring-sort-%c3%b822mm
-11.09.2026 09:50:06	Planet Redundant PSU for 15-Slot Chassis	https://www.leteng.no/planet-technology-corp-dot-/mc-15rps200/planet-redundant-psu-for-15-slot-chassis-rack2-dot-4u-redundant-power-240v-200w

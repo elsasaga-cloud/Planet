@@ -1,4 +1,4 @@
-# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 ﻿
 Atel Electronics - Import i dystrybucja
 Ta strona wykorzystuje pliki cookies w celu świadczenia usług, dostosowania serwisu do preferencji użytkowników oraz w celach statystycznych i reklamowych.
@@ -7,50 +7,50 @@ Kontynuując, przyjmujemy Twoją zgodę na wdrażanie plików cookies i ich zapi
 MENU
 dostarczamy nowoczesne technologie
 tel.: 77 455 60 76 | cust@atel.com.pl
-Niedziela, 29 listopada
+Poniedziałek, 30 listopada
 [ Zaloguj się ]
-Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
-Sieci Przemysłowe - ORing Industrial Networking
-Ekonomiczne Kamery Termowizyjne
-Urządzenia zgodne z normą kolejową EN50155
-PATCHCORDY, miedziane i światłowodowe
 Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"
-Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
+Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
+Sieci Przemysłowe - ORing Industrial Networking
+Kabel UTP i FTP, Skrętka, kat. 5e, 6, 6a, 7 - WAVE CABLES
+Urządzenia zgodne z normą kolejową EN50155
+SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
+PATCHCORDY, miedziane i światłowodowe
+Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
 Przewody koncentryczne H155, RG174, RG213, RG58, RG59, RG6
 VUTLAN - Monitoring parametrów środowiskowych Serwerowni
-Kabel UTP i FTP, Skrętka, kat. 5e, 6, 6a, 7 - WAVE CABLES
-Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
-SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
-#04982
-3,23 PLN
-Puszka natynkowa, 2x keystone z zapadkami / Puszki
-#03325
-6,65 PLN
-Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 3 m / Patchcordy światłowodowe
-#06092
+Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
+Ekonomiczne Kamery Termowizyjne
+#03143
+2 910,00 PLN
+Vutlan VT855GG, Kontroler IP 19" 1U; 8x analog; 32x wejścia bezpotencjałowe; 8x wyjść bezpotencjałowych; 2x CAN / Monitoring Serwerowni
+#06099
+1 780,00 PLN
+Moduł IP do KVM (Wave KVM KI-4102) / KVM
+#03150
+34,80 PLN
+Przyłącze 3m do czujników Vutlan 6P4C AWG24 / Monitoring Serwerowni
+#04116
+17,30 PLN
+Patchcord LSH/APC-SC/UPC, SM, 9/125, simpleks, włókno G652D, 3 m / Patchcordy światłowodowe
 5 290,00 PLN
-Konsola KVM LCD Full HD, Wave KVM, 17", 16-portowy KVM HDMI, 1U, pojedyncza szyna / KVM
-#03141
+#06092
+Konsola KVM LCD Full HD, Wave KVM, 17", 16-portowy KVM HDMI, 1U, pojedyncza szyna
+33,20 PLN
+#04113
+Patchcord LSH/APC-SC/UPC, SM, 9/125, dupleks, włókno G652D, 1 m
 2 520,00 PLN
-Vutlan VT825GG, Kontroler IP 19" 1U; 8x analog; 16x wejść bezpotencjałowych; 1x CAN / Monitoring Serwerowni
-34,00 PLN
-#06096
-Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 1,8 m
-7,60 PLN
-#03326
-Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 5 m
+#03141
+Vutlan VT825GG, Kontroler IP 19" 1U; 8x analog; 16x wejść bezpotencjałowych; 1x CAN
+3,23 PLN
+#04982
+Puszka natynkowa, 2x keystone z zapadkami
 22,20 PLN
 #04131
 Patchcord SC/UPC-SC/UPC, MM, 50/125, dupleks, włókno OM3, 10 m
-78,00 PLN
-#06098
-Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 5,0 m
-42,60 PLN
-#04134
-Patchcord SC/UPC-LC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m
-36,50 PLN
-#04133
-Patchcord SC/UPC-SC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m
+34,00 PLN
+#06096
+Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 1,8 m
 więcej nowości »
 Wyprzedaż produktów poserwisowych i poekspozycyjnych OUTLET
 Informujemy Państwa o wyprzedaży pełnosprawnych produktów poserwisowych i poekspozycyjnych. Teraz mogą Państwo nabyć, w wyjątkowo atrakcyjnej cenie , produkty nie odbiegające funkcjonalnością od ich nowych odpowiedników. Szczegółów na temat towarów poserwisowych udzielą Państwu pracownicy Działu Handlowego. więcej»
@@ -61,17 +61,17 @@ Zaciskarka RJ45 (8p), RJ12, RJ11 (6p), czołowa (AT-2810R) / Zaciskarki złączy
 Mastech MS6818 - Profesjonalny lokalizator przewodów, rur, metalu / Lokalizatory i detektory
 MASTECH
 Termometr bezdotykowy, do pomiaru temperatury ciała, HT11D / Pirometry
+Szafa rack 12U, wisząca, 19", 440mm gł., drzwi szklane / Szafy rack
 Patchcord światłowodowy, MM SC/UPC-SC/UPC, 50/125, dupleks, OM2 1m / Patchcordy światłowodowe
 WAVE OPTICS
-Szafa rack 12U, wisząca, 19", 440mm gł., drzwi szklane / Szafy rack
 NOYAFA NF-8209, Tester okablowania RJ45, PoE, LCD / Testery okablowania
 NOYAFA
 Kabel UTP, Skrętka, kat5e, wewnętrzny, szary, drut miedziany 24AWG, rolka 305m / Skrętka
 WAVE CABLES
 Listwa zasilająca rack 19", 9 gniazd, z wyłącznikiem / Listwy zasilające
-Kabel koncentryczny, RG213, linka, czarny, 100m / Przewody koncentryczne
-Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
 Patchcord, UTP, kat.5e, 1,0m, szary / Patchcordy
+Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
+Kabel koncentryczny, RG213, linka, czarny, 100m / Przewody koncentryczne
 Kabel światłowodowy jednomodowy, światłowód, 4x9/125, G652D, LSOH/LSZH / Kable światłowodowe
 Bezprzewodowy czujnik dymu, temperatury i wilgotności LoRaWAN (Vutlan LR560) / Monitoring Serwerowni
 VUTLAN
@@ -93,7 +93,6 @@ Akcesoria telefoniczne
 Akcesoria audio-video
 Szukaj produktu
 Nowości
-Obniżki cen
 Wyprzedaże
 Katalogi PDF
 Dystrybucja
@@ -136,7 +135,7 @@ WAVE INDUSTRIAL
 WAVE KVM
 WAVE OPTICS
 TAGI:
-FTTH , SFP , mierniki cęgowe , patchcord 6a , patchcord , kabel koncentryczny , przewody koncentryczne , utp 5e , zaciskarka rj45 , True RMS , M12 , Smart Grid , sfp wdm , kabel antenowy , zaciskarka bnc , skrętka utp , zaciskarka do konektorów , szafy teleinformatyczne , ZigBee , szafa rack , szafa rack 19 , kabel utp , miernik jakości powietrza , IEC 62443-4-2 , LoRa , switch przemysłowy , szafy serwerowe , utp kabel , pirometr , oring switch , multimetry , kabel skrętka , detektor przewodów , multimetr , patch panel , switch , kabel utp kat 6 , keystone , miernik elektryczny , SFP28 , SFP+ , przewód utp , 8p8c , miernik uniwersalny , PoE , kabel światłowodowy , skrętka kat 6 , patch cord utp , pigtail , switch zarządzalny , utp lsoh , PoE plus , slot SFP , przewód koncentryczny , opaski kablowe , UniFi , LSOH , rejestrator temperatury , anteny lte , kamery termowizyjne , switch poe , przełącznik kvm , IEC 61850-3 , miernik cęgowy , lsa , kabel ftp , switch M12 , patchpanel , keystone , szafa serwerowa , LSZH , EN50155
+LSOH , switch przemysłowy , szafa rack 19 , Smart Grid , detektor przewodów , kabel ftp , zaciskarka do konektorów , kabel koncentryczny , kabel światłowodowy , 8p8c , switch poe , kabel skrętka , EN50155 , zaciskarka bnc , szafa serwerowa , M12 , zaciskarka rj45 , kamery termowizyjne , pigtail , patch panel , slot SFP , miernik cęgowy , patchcord , lsa , rejestrator temperatury , przełącznik kvm , True RMS , utp kabel , oring switch , patchpanel , przewód koncentryczny , LSZH , utp 5e , keystone , przewody koncentryczne , kabel utp kat 6 , kabel utp , multimetry , przewód utp , pirometr , patch cord utp , skrętka kat 6 , PoE plus , utp lsoh , sfp wdm , IEC 62443-4-2 , anteny lte , SFP+ , opaski kablowe , multimetr , szafy serwerowe , keystone , PoE , SFP , miernik uniwersalny , skrętka utp , mierniki cęgowe , switch , kabel antenowy , miernik elektryczny , miernik jakości powietrza , szafa rack , switch zarządzalny , SFP28 , FTTH , UniFi , szafy teleinformatyczne , switch M12 , ZigBee , LoRa , patchcord 6a , IEC 61850-3
 ©2026 Atel Electronics
 Zasady sprzedaży Reklamacje Ochrona środowiska Polityka dotycząca plików cookies Polityka prywatności
 Siedziba zgodnie z KRS: ATEL ELECTRONICS Spółka z ograniczoną odpowiedzialnością, ul. Oleska 121, 45-231 Opole; Kapitał zakładowy: 50.000,00; KRS 0001010225; Sąd Rejonowy w Opolu, VIII Wydział Gospodarczy Krajowego Rejestru Sądowego; REGON: 524050890; NIP: 7543356130

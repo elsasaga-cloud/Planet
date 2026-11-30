@@ -1,4 +1,4 @@
-# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 CCD Networking - Computer Networking Products Australia
 Skip to content
 Home
@@ -96,9 +96,8 @@ CCD-Serial RS-232/485/422 Terminal Block (Phoenix) Fibre Optic Media Converter
 From $320.00 AUD
 CCD-5100 10/100Mbps Fibre Optic Media Converter
 From $70.00 AUD
-Sold Out
 CCD POE Fibre Optic Media Converter
-From $310.00 AUD
+From $324.50 AUD
 About us
 Established in the capital of Australia over a decade ago, our dedication to quality service remains unwavering.
 Contact Us

@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-11-30T11:55:04Z · HTTP 200
 404
 Visiotech | Mayorista CCTV y Seguridad
 Productos CCTV IP
@@ -101,12 +101,13 @@ Milesight
 Sunell
 Avigilon
 IP Home Nivian
-VicoHome
+Imou
 Eufy
 Reolink
-Imou
+VicoHome
 Ezviz
 Youkey
+Uniview
 Kits Profesionales Safire Smart
 Uniview
 Analítica de vídeo

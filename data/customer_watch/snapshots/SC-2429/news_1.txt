@@ -1,4 +1,4 @@
-# SC-2429 epcom.net · news_1 · https://epcom.net/events · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-2429 epcom.net · news_1 · https://epcom.net/events · fetched 2026-11-30T11:55:04Z · HTTP 200
 EPCOM - Everything in Security, Emergency and Communication Systems
 Filters
 Section Webinars

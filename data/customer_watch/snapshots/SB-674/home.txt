@@ -1,4 +1,4 @@
-# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Noxel.pl | Monitoring IP, szafy rack, termowizja, wideodomofony
 Zwroty i reklamacje: reklamacje@noxel.pl
 Skorzystaj z darmowej dostawy powyżej 299zł
@@ -94,7 +94,7 @@ EAST
 289,00 zł
 Zasilacz UPS EAST 1200VA/720W UPST1200VAL-LCD z akumulatorem 2x 7Ah/12V
 EAST
-319,00 zł Pierwotna cena wynosiła: 319,00 zł. 289,00 zł Aktualna cena wynosi: 289,00 zł.
+319,00 zł
 Zestaw monitoringu Dahua 2 kamery 8MPx IP PoE IPC-HFW1839TC-A-IL-0280B-S6
 Dahua
 1899,00 zł

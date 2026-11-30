@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Főoldal - Biztonságtechnikai Nagykereskedelmi Áruház
 value && Livewire.dispatch('category:selected', { category_id: value }))"
 x-on:force:open.window="forceOpen = $event.detail.open"
@@ -216,13 +216,17 @@ BELÉPTETŐRENDSZERT KERES?
 MECHANIKUS BELÉPTETŐRENDSZERT KERES?
 Új videók
 Összes
+Porta és recepció video-kaputelefonokkal – Techson VideoLatte Extra
 Rendszámok és parkolókezelés tíz percben – Techson VideoLatte Extra
 Hogyan segítsük a megfigyelőrendszer kezelőit az SOP-val? – Techson VideoLatte Extra
 Bemutkozik a Hikvision HikConnect 7
 Különböző márkájú kamerák, egy rögzítő! Hikvision + ONVIF bemutató
-Hozd ki a legtöbbet Hikvision kamerádból! ONVIF felhasználó létrehozása és aktiválása
 Legfrissebb cikkek
 Összes
+A Techson Analóg HD kamerák új tagjai
+A modern megfigyelőrendszerek piacán a Techson neve egyet jelent a megbízhatósággal és a kiváló ár-érték aránnyal. A márka legújabb ED0, ED1 és ED2 szériás analóg HD kamerái bebizonyítják, hogy a koaxiális kábelezésben még mindig hatalmas potenciál rejlik, ha azt intelligens funkciókkal és hibrid technológiával ötvözik.
+Tovább
+2026. 11. 30.
 Paradox M széria – Legújabb fejlesztések
 A Paradox M széria hamarosan újabb eszközökkel bővül. Az X45 és X46 hibrid központok nagyobb rendszerkapacitást és fejlett bővítési lehetőségeket kínálnak, akár ipari környezetben is. Az újdonságok között a HD10 PoE kamera és az SR40M szirénacsalád is bemutatkozik, tovább bővítve az M rendszer alkalmazási lehetőségeit.
 Tovább
@@ -239,11 +243,6 @@ Megújult a TechSon SmartStart sorozat: EL2 kamerák immár 6 és 8 megapixeles 
 A TechSon frissítette belépő szintű EL2 termékvonalát, amely a korábbi 2 megapixeles felbontást és műanyag burkolatot hátrahagyva, jelentős technikai fejlesztéseken esett át. Az új modellek a magasabb kategóriákból ismert intelligens funkciókat teszik elérhetővé a költséghatékony projektek számára.
 Tovább
 2026. 11. 17.
-Intelligens parkolásirányítás – találd meg gyorsabban a szabad parkolóhelyet!
-Kevesebb keresgélés, átláthatóbb parkolóüzemeltetés
-Egy forgalmas parkolóban nemcsak a férőhelyek száma számít, hanem az is, milyen gyorsan találják meg a járművezetők a szabad helyeket. A felesleges körözés növeli a forgalmat, rontja a parkolási élményt, és az üzemeltetést is megnehezítheti.
-Tovább
-2026. 11. 04.
 Elérhetőség
 Tájékoztatjuk Önöket, hogy a POWER Biztonságtechnikai Kft. nagykereskedés, így csak telepítőket és viszonteladókat áll módunkban kiszolgálni. Megértésüket köszönjük.
 info@powerbizt.hu

@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Cable de alarma 22/2 Trenzado 7 CM CL2 500FT Blanco UL, VERTICAL 210-222ST/5WH
-$ 54 + IVA
-Repetidor de sensores inhalambricos 833mhz, LANTEK RS-204
-$ 35 + IVA
+Contacto magnetico inalambrico, HIKVISION DS-PD1-MC-WWS
+$ 15 + IVA
+Contacto magnetico inalambrico AX PRO, HIKVISION DS-PDMC-EG2-WB
+$ 24 + IVA
 OTROS
 ENERGIA
 Search
@@ -203,15 +203,8 @@ Compare
 Quick view
 Add to wishlist
 CCTV , ACCESORIOS CCTV
-Cable HDMI 4k Ultra HD 5 mts Fibra Optica macho a ...
-$ 30 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
-$ 51 + IVA
+Cable HDMI 4K Ultra HD 20 mts Fibra optica macho a...
+$ 39 + IVA
 Añadir al carrito
 Compare
 Quick view
@@ -223,16 +216,23 @@ Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-CONTROL DE ACCESO
-Cobertor superior para puertas de vidrio 1 metro, ...
-$ 62 + IVA
+ESTRUCTURADO , GABINETES Y RACKS
+Soportes de montaje para Poste Gab.9u / 18u Exteri...
+$ 23 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Medidor de potencia óptica y VFL Localizador visu...
-$ 85 + IVA
+ACCESORIOS CCTV
+Conector RG6 rosca, VERTICAL 083-1041/S
+$ 1 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+SEGURIDAD , ALARMAS
+Expansor de señal inalámbrico AX PRO, HIKVISION ...
+$ 76 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -266,36 +266,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 24 GE PoE+ L2 / 4SFP uplink, 370W 6KV Cloud...
-$ 385 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch 4 GE PoE+ / 2GE + 1SFP (combo) uplink , 54W...
-$ 50 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Fuente Poder para RG-S6120-20XS4VS2QXS, RUIJIE RG-...
+Switch Smart WEB administrable 8 puertos PoE 2.5G ...
 $ 250 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 Lite Core / 24 GE / 4-port SFP / OSPFvs/...
-$ 265 + IVA
+Switch Distribucion L2+ / 24 SFP en COMBO 8GE/ 4 x...
+$ 705 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch Acceso L2 / 48 GE / 4 x SFP+ / PoE 370w, RE...
-$ 806 + IVA
+Switch PoE 8FE + 2GE, 1 y 2 60W, 3-8 30W(802.3at) ...
+$ 49 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch 48 GE L2+ / 4 SFP+ uplink, Cloud, REYEE RG-...
+$ 599 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch 8+1 GE PoE 120W Administrable / Vlan, Loop ...
+$ 112 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

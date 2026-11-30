@@ -1,4 +1,4 @@
-# SA-057 Born SPb LLC · home · https://born-shop.ru/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SA-057 Born SPb LLC · home · https://born-shop.ru/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Борн – системы безопасности и видеонаблюдения
 ▼ Москва
 8 (800) 302-15-41 sales@born-spb.ru
@@ -209,23 +209,23 @@ IP-телефоны
 0
 Поиск
 Лучшие товары
-Съемник извещателей Detectortesters SOLO 200-001
-64 562 ₽
+Промышленный инжектор Planet IPOE-165
+7 852 ₽
+В корзину
+Постоянная LED-подсветка HikVision DS-TL2000CI
+23 876 ₽
+В корзину
+Интерфейсный модуль BOSCH DCN-DDI
+87 645 ₽
+В корзину
+Коммутатор Planet IGS-12040MT IP30 Industrial
+40 618 ₽
+В корзину
+Дуплексер Ubiquiti AF-11-DUP-H AirFiber 11 High-Band Duplexer
+30 794 ₽
 В корзину
 Аэрозоль Detectortesters SMOKESABRE 01-001
 6 095 ₽
-В корзину
-Коммутатор Planet GS-5220-16S8CR L2+ 24-Port 100/1000X
-45 748 ₽
-В корзину
-SFP-трансивер Planet MGB-L120 Mini GBIC Single Mode LX
-8 214 ₽
-В корзину
-Настенный кронштейн HikVision DS-1701ZJ
-15 942 ₽
-В корзину
-Блок питания Hikvision KPL-060M-VI
-7 468 ₽
 В корзину
 Хиты продаж
 Аэрозоль Detectortesters SOLO A5-001

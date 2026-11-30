@@ -1,4 +1,4 @@
-# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Latvijas dzelzceļš
 Pārlekt uz galveno saturu
 LDz
@@ -14,7 +14,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 26
+Vakances 22
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi
@@ -34,7 +34,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 26
+Vakances 22
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi

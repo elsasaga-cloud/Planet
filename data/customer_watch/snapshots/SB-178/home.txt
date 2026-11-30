@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -23,7 +23,6 @@ Dojazd
 Serwis
 Kontakt
 Kategorie
-⚫️ BLACK FRIDAY ⚫️ (45)
 Access Pointy (659)
 Akcesoria (440)
 Akcesoria GSM/LTE (378)
@@ -293,44 +292,42 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 More
 Promocje
 WYPRZEDAŻ
-MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
-564,57 zł z VAT
-618,63 zł
-459,00 zł netto
-szt
-Najniższa cena z 30 dni: 618,63 zł
-TornadoBox 18 dBi (mmcx)
-104,55 zł z VAT
-147,60 zł
-85,00 zł netto
-szt
-Najniższa cena z 30 dni: 147,60 zł
-WYPRZEDAŻ
 MikroTik zasilacz 24V 2.5A do CCR1009 (24V2APOW)
 60,27 zł z VAT
 67,53 zł
 49,00 zł netto
 szt
 Najniższa cena z 30 dni: 67,53 zł
-Szafka wewnętrzna PSN-15/20/5
-104,55 zł z VAT
-135,30 zł
-85,00 zł netto
+Panel Tornado Max 23
+73,80 zł z VAT
+120,54 zł
+60,00 zł netto
 szt
-Najniższa cena z 30 dni: 135,30 zł
-Uchwyt kablowy KO12, na przewód okrągły ø 12 mm
-6,03 zł z VAT
-10,46 zł
-4,90 zł netto
+Najniższa cena z 30 dni: 120,54 zł
+Drzwiczki rewizyjne, 400x300
+60,27 zł z VAT
+70,11 zł
+49,00 zł netto
 szt
-Najniższa cena z 30 dni: 10,46 zł
-WYPRZEDAŻ
-Mufa światłowodowa nasłupowa FDB-0224G-E, 2 wejścia, 24 wyjścia
-43,05 zł z VAT
-82,50 zł
-35,00 zł netto
+Najniższa cena z 30 dni: 70,11 zł
+Tenda N3L-16H 16-kanałowy sieciowy rejestrator wideo HD
+276,75 zł z VAT
+308,79 zł
+225,00 zł netto
 szt
-Najniższa cena z 30 dni: 82,50 zł
+Najniższa cena z 30 dni: 308,79 zł
+Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
+153,75 zł z VAT
+184,32 zł
+125,00 zł netto
+szt
+Najniższa cena z 30 dni: 184,32 zł
+ExtraLink 8F Cable (FRP indoor/ outdoor)
+0,98 zł z VAT
+1,29 zł
+0,80 zł netto
+szt
+Najniższa cena z 30 dni: 1,29 zł
 Najnowsze propozycje
 NOWOŚĆ
 Obudowa hermetyczna słupowa 300x200x400 (HGF-30/20/40)
@@ -379,15 +376,16 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (
+Paczkomat: od 14 PLN (netto)
+Poczta: zgodnie z cennikiem
+Zlokalizuj przesyłkę DHL
+Zlokalizuj przes

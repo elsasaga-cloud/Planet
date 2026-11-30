@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-11-30T11:55:04Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -172,6 +172,10 @@ Devamını Oku arrow_forward
 News
 Yenileme sonraki yıla kalınca risk de devreder
 Yenileme sonraki yıla kalınca yedek parça, müdahale süresi ve uyumluluk riski de devreder. Envanter ve aşamalı planla ertelemeyi kontrol altına alın.
+Devamını Oku arrow_forward
+News
+Tek kablo kopması sistemi neden durdurmamalı? Loop yapısı ve izolatörler
+Adresli yangın algılamada loop topolojisi ve kısa devre izolatörleri, tek bir kablo arızasının tüm sistemi devre dışı bırakmasını nasıl önler?
 Devamını Oku arrow_forward
 A member of
 VAG Group

@@ -1,4 +1,4 @@
-# SB-015 suministros-industriales.es · news_1 · https://suministros-industriales.es/blog/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-015 suministros-industriales.es · news_1 · https://suministros-industriales.es/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Blog - Suministros Industriales MP4 | Soluciones integrales industriales
 Ir al contenido
 info@suministros-industriales.es
@@ -377,6 +377,7 @@ Solicitar asesoría
 Todo
 Noticias
 Uncategorized
+Mantenimiento industrial de fin de año: qué revisar para empezar 2027 sin paradas inesperadas
 Actuadores eléctricos: 5 errores habituales al elegirlos para una instalación industrial
 ¿Se calienta demasiado tu cuadro eléctrico? Cómo prevenir fallos en la automatización industrial
 ¿Por qué se para una máquina industrial? 6 componentes que conviene revisar antes de una avería
@@ -443,11 +444,4 @@ Automatización
 Actuadores
 Microrruptores
 Válvulas
-Climatización
-Transportación neumática
-Empresa
-Catálogos
-Blog técnico
-Contacto
-Aviso legal
-Polític
+Clim

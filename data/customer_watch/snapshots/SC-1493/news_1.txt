@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 News – Duxbury Networking
 Have Any Questions?
 011 351 9800
@@ -111,9 +111,13 @@ In the News
 Browse through our latest Press Pieces
 Join us on this journey of discovery and insight as we explore the latest news and navigate the ever-changing IT landscape together.
 Thought Leadership
+SASE is becoming a sovereignty decision
+November 30, 2026
+Duxbury Networking
+Thought Leadership
 The help desk is now part of the security perimeter
 November 23, 2026
-DuxUser4
+Duxbury Networking
 Press Release
 Duxbury highlights lifecycle security as Axis announces AXIS OS13
 November 16, 2026
@@ -153,10 +157,6 @@ Duxbury Networking
 Press Release
 Duxbury Networking appoints André Kannemeyer as Technical CEO
 September 2, 2026
-Duxbury Networking
-Thought Leadership
-The channel should demand proof before recommending protection
-August 13, 2026
 Duxbury Networking
 1 2 3 ... 15
 Category
@@ -238,6 +238,7 @@ Nextivity
 Northwest Towers
 Outdoor Wireless
 Passive Wireless Survey
+POPIA
 Predictive Wireless Survey
 Rajant
 retail sector

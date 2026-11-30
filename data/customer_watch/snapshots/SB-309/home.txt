@@ -1,4 +1,4 @@
-# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Alternetivo | IT distributor | Switching/routing, monitoring, síťová bezpečnost, kabeláže, bezdrátové a optické sítě
 Jazyk / Language EN
 SK
@@ -107,6 +107,10 @@ Praha - ALT
 Zyxel - Technické školení
 Další školení a semináře
 Aktuality
+30.11.2026
+Přidejte se do programu TP-Link A-ISP!
+Poskytujete internetové připojení v Česku nebo na Slovensku a instalujete u svých zákazníků síťové prvky TP-Link? Zapojte se do specializovaného programu TP-Link A-ISP a získejte od nás cenovou podporu, bonusové odměny za nákupy i přímou technickou a obchodní podporu výrobce.
+Celý text
 02.11.2026
 WatchGuard RAI: Když AI nehlásí, ale koná
 Každý dnes mluví o umělé inteligenci v bezpečnosti, ale většina nástrojů funguje pořád stejně...ale WatchGuard obrací list.
@@ -146,11 +150,6 @@ Pro dealery
 Spustili jsme specializovaný web o Ruckus Networks!
 Protože chceme, abyste měli všechny podstatné informace o Ruckus Networks přehledně na jednom místě, spustili jsme pro vás zbrusu nový web.
 Celý text Další informace
-04.05.2026
-Pro dealery
-WatchGuard AuthPoint nyní jako nativní MFA pro Microsoft Entra ID
-Máme skvělou zprávu pro všechny organizace využívající ekosystém Microsoft! WatchGuard v rámci jarní vlny aktualizací pro rok 2026 představil zásadní rozšíření.
-Celý text
 Všechny aktuality
 Speciální akce
 30.10.2026
@@ -230,8 +229,8 @@ Společnost GurmEko s.r.o. modernizovala síť s Huawei eKit: vyšší rychlost,
 Společnost GurmEko s.r.o. se posouvá do digitální budoucnosti díky nasazení Huawei eKit. Moderní síťová infrastruktura přináší vyšší výkon, stabilitu i bezpečnost, což podporuje růst a efektivitu celé firmy.
 Případové studie
 Knowledge Base
-Spolehlivý internet i při výpadku – návod na failover mezi satelitní a mobilní sítí
-Chcete zajistit nepřetržité připojení k internetu i při výpadku Starlinku? V tomto návodu se naučíte, jak jednoduše nastavit failover pomocí routeru Teltonika. Stačí pár kroků a vaše připojení bude automaticky přepínat mezi Starlinkem a mobilní sítí.
+Teltonika WANplex: Služba SD-WAN bondingu pro připojení bez výpadků
+Společnost Teltonika Networks představila Teltonika WANplex , novou službu pro SD-WAN bonding integrovanou přímo do platformy Teltonika Remote Management System (RMS). Služba je navržena pro nasazení, kde výpadek relace nebo nedostatečná propustnost jediné linky představuje provozní riziko – například v hromadné dopravě, vozových parcích, u záchranných složek nebo v průmyslových lokalitách.
 Perseus – jednotná platforma pro monitoring prostředí
 HW group, přední výrobce řešení pro monitoring prostředí, uvedl řadu jednotek Perseus, která spojuje funkce zařízení HWg-PWR, Poseidon2, Damocles a Ares. Navíc může fungovat jako master jednotka v LAN síti – z jejího webového rozhraní tak lze sledovat a ovládat i další připojené jednotky, senzory a detektory
 Když samotná Wi-Fi nestačí: Jak Zyxel Nebula spojuje pokročilý networking a aktivní ochranu sítě
@@ -239,6 +238,4 @@ V čisté síťařině nenechává Zyxel nic náhodě a plně pokrývá potřeby
 SPE, neboli Single Pair Ethernet
 SPE, neboli Single Pair Ethernet, je nová technologie Ethernetu, která umožňuje přenos dat a případně napájení přes jediný pár kroucených vodičů na velkou vzdálenost. Jedná se o efektivní a nákladově úsporné řešení pro průmyslové aplikace, automatizaci budov a automobilový průmysl.
 Nové typy transceiverů pro 400Gb/s a vyšší rychlosti: kam se posouvá optika pro datacentra a DCI
-Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech modulů. V praxi se dnes trh dělí na dvě hlavní větve: na klientskou optiku" (krátký dosah uvnitř datacentra) a koherentní pluggable optiku pro datacenter interconnect (DCI) a metropolitní sítě.
-Knowledge base
-Ko
+Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech modulů.

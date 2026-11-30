@@ -1,4 +1,4 @@
-# SC-2834 Dipol · home · https://www.dipol.com.pl/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-2834 Dipol · home · https://www.dipol.com.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Monitoring IP, LAN, WLAN, TV, SAT, Anteny, Przewody - DIPOL
 Dostosowujemy się do Ciebie
 Używamy ciasteczek , przez co nasz sklep działa niezawodnie oraz dostosowuje się do Ciebie. Ciasteczka umożliwiają dopasowanie treści i promocji do Twoich zainteresowań.
@@ -119,6 +119,7 @@ HIKVISION
 DAHUA
 Bezdotykowy pomiar temperatury
 Zliczanie klientów
+Zasilanie
 Wiadomości podstawowe
 Jak dobrać sprzęt?
 Wsparcie techniczne
@@ -599,6 +600,7 @@ HIKVISION
 DAHUA
 Bezdotykowy pomiar temperatury
 Zliczanie klientów
+Zasilanie
 Wiadomości podstawowe
 Jak dobrać sprzęt?
 Wsparcie techniczne
@@ -729,7 +731,4 @@ Kable światłowodowe
 Kable elektryczne
 Biblioteka działu
 CPR
-TV-SAT
-CCTV
-LAN
-WLAN
+

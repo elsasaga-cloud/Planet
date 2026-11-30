@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · sitemap · https://tvc.mx/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-3130 tvc.mx · sitemap · https://tvc.mx/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
 	https://tvc.mx/terms
 	https://tvc.mx/privacy
 	https://tvc.mx/our-brands

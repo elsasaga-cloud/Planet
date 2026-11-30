@@ -1,5 +1,5 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-11-29T10:41:06Z · HTTP 200
-A digital world in your hands
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
 All categories
@@ -519,7 +519,7 @@ Sign in
 
 Cart
 Worldwide shipping
-Free for Spain, Portugal and Andorra.
+Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
 You have 14 days for your returns
 100% Secure Payment
@@ -544,98 +544,61 @@ New products
 See all
 
 
--40%
+-37%
 New
-Hikvision HIK-845 Mando a distancia vía radio Hikvision AX…
-€17.93
-€29.89
-Detectors
-More information
--40%
-New
-Hikvision DS-1618ZJ-Y(O-STD) Wall mount
-€18.48
-€30.81
+Dahua PFA2340X Junction box for IPC-HDBW2449F-AS-E2-IL
+€12.61
+€20.01
 Brackets
 More information
 -40%
 New
-Ubiquiti UACC-CABLE-PATCH-EL-C6A-1M-W-24 UniFi Premium Patch Cable, Cat6A, 1 m, white, 24-pack, ultra-thin…
-€197.95
-€329.92
-Cables and connectors
-
-
-
-
-
-Add to cart
+Nuvasafe DEM-970 Nuvasafe bidirectional alarm transmitter
+€207.71
+€346.18
+Accessories
+More information
+-37%
+New
+Dahua DH-IPC-HFW3449T1P-AS-PV-0280B-PRO-ATC Dahua WizSense 3…
+€282.62
+€448.60
+Bullet
+More information
+-37%
+New
+Dahua DH-IPC-HDW5859HP-ZE-PV-2712-PRO-ATC Dahua WizMind 5…
+€525.03
+€833.38
+Domo
+More information
+-37%
+New
+Dahua DH-IPC-HDW5859HP-ASE-PV-0280B-PRO-ATC Minidomo IP Dahua…
+€423.92
+€672.88
+Domo
+More information
+-37%
+New
+Dahua DH-IPC-HDW5659HP-ZE-PV-2712-PRO-ATC Minidomo IP Dahua…
+€459.24
+€728.95
+Domo
+More information
+-37%
+New
+Dahua DH-IPC-HDW5659HP-ASE-PV-0280B-PRO-ATC Dahua WizMind 5…
+€364.23
+€578.14
+Domo
+More information
 -40%
 New
-Ubiquiti UACC-CABLE-PATCH-2M-BL UniFi Patch Cable, RJ45 UTP, 10 GbE, PoE+++, bendable boots, 2 m, blue
-€7.13
-€11.88
-Cables and connectors
-
-
-
-
-
-Add to cart
--40%
-New
-Mikrotik RB924IR-2ND-BT5&BG770A&R11E-LR Knot Lr8G Gateway/Controller 100 Mbit/S
-€281.18
-€468.63
-Network / Telephony
-
-
-
-
-
-Add to cart
--40%
-New
-Mikrotik HS-2733LC20D SFP, 1270nm + 1330nm, Duplex LC, 20km, DDM
-€108.72
-€181.20
-Network / Telephony
-
-
-
-
-
-Add to cart
--40%
-New
-Ubiquiti UACC-GNSS-ANTENNA UniFi GNSS Antenna – compact active IP67-rated GNSS antenna with integrated…
-€267.50
-€445.84
-Antennas
-
-
-
-
-
-Add to cart
--40%
-New
-Ubiquiti UACC-UPS-TOWER-BATTERY Replacement hot-swappable battery for UPS Tower.
-€115.92
-€193.20
-Batteries
-
-
-
-
-
-Add to cart
--40%
-New
-Ubiquiti UACC-RACK-RAILS-SLIDE UniFi Sliding Rack Rails, SGCC steel, for 600-1066 mm
-€113.38
-€188.97
-Rack / Cofre
+Ubiquiti UACC-U7-PRO-XG-WALL-COVER U7 Pro XG Wall Paintable Cover, 112.7 x 159.7 x 37.1 mm, 80 g
+€41.68
+€69.47
+Accessories
 
 
 
@@ -644,10 +607,17 @@ Rack / Cofre
 Add to cart
 -37%
 New
-Dahua IPC-HDBW2849E-S-IL-0280B-S2-B IP Dome H265 8M WDR Dual Lighting…
-€157.14
-€249.43
+Dahua DH-IPC-HDW3849HP-ZAS-PV-2712-PRO-ATC Dahua WizSense 3…
+€416.61
+€661.29
 Domo
+More information
+-40%
+New
+Ubiquiti USL-MOTION-3 SuperLink motion sensor designed for versatile installation, delivering up to 6 years…
+€186.08
+€310.14
+Access Controls
 
 
 
@@ -658,73 +628,11 @@ Featured products
 See all
 
 
-Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
-€195.29
-Accessories plates
-
-
-
-
-
-Add to cart
--40%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€133.26
-€222.10
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
--28%
-Golmar Spare CAR SOUL Front cover Soul
-€40.08
-€55.66
-Spare parts
-
-
-
-
-
-Add to cart
-Fermax 1508 IP Meet Neo 1L video door entry kit
-€270.00
-Videointercom kits
-
-
-
-
-
-Add to cart
--40%
-Hikvision DS-PDSMK-S-WE Photoelectric smoke detector via radio…
-€60.21
-€100.36
-Detectors
-
-
-
-
-
-Add to cart
 -45%
-Golmar E2BPP 2 channel transmitter for pul
-€37.93
-€68.97
-Golmar
-
-
-
-
-
-Add to cart
--32%
-Comelit 3323/6 POWERCOM SERIES SIMPLEBUS SYSTEM MODULE
-€124.00
-€182.36
-Accessories plates
+Tegui 373031. LINEA 2000 monobloc video exterior panel in aluminum finish for surface installation for 1 home.
+€173.47
+€315.40
+Plates
 
 
 
@@ -732,10 +640,56 @@ Accessories plates
 
 Add to cart
 -40%
-Hikvision Value DS-2CD1123G0E-I(2.8mm)(C) - Hikvision, Value range IP camera, Resolution 1080p,…
-€68.76
-€114.60
+Risco RWX73M86800D Magnetic contact and transmitter via…
+€40.32
+€67.20
+Risco
+
+
+
+
+
+Add to cart
+-37%
+Dahua OEM IPC-K42P WiFi IP compact camera
+€81.60
+€129.52
+Consumer IP Cameras
+More information
+-40%
+Hikvision Value Limited DS-2CD1343G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
+€79.13
+€131.89
 Domo
+
+
+
+
+
+Add to cart
+Fermax 9445 DUOX PLUS VEO 4.3" Monitor
+€122.00
+Displays
+
+
+
+
+
+Add to cart
+-40%
+Sib SF-AC109-WIFI - Standalone access control, Access by EM card, PIN and…
+€49.66
+€82.76
+Access Controls
+
+
+
+
+
+Add to cart
+Fujikura One Click Cleaner SC/SC2, FC, STfor 2.5mm connectors (APC & UPC)
+€52.27
+Tools
 
 
 
@@ -754,10 +708,19 @@ Detectors
 
 Add to cart
 -40%
-X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
-€96.85
-€161.41
-Fire
+Paradox DG85 Outdoor High-Security Digital Motion Detector…
+€50.70
+€84.51
+Detectors
+
+
+
+
+
+Add to cart
+EDISION Piccollino S2 Satellite receiver H.265/HEVC
+€43.50
+Satellite
 
 
 
@@ -765,7 +728,7 @@ Fire
 
 Add to cart
 Worldwide shipping
-Free for Spain, Portugal and Andorra.
+Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
 You have 14 days for your returns
 100% Secure Payment
@@ -892,4 +855,17 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your pref
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
+(Check all)
+(Uncheck all)
+Name
+Provider
+What it does
+Expiry
+Allow
+Name
+Provider
+What it does
+Expiry
+Allow
+Langua

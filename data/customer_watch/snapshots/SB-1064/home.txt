@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -313,7 +313,7 @@ Ubiquiti UniFi Protect G6 Pro 360, белая (UVC-G6-Pro-360-W) — всепо�
 Модель: UCG-Ultra
 Сетевой шлюз Ubiquiti Cloud Gateway Ultra (UCG-Ultra)
 Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra) — компактный облачный шлюз с UniFi Network, 4 WAN-портами и IDS/IPS 1 Гбит/сОбзорUbiquiti UniFi Cloud G..
-15000 руб.
+15100 руб.
 В корзину ">
 В корзину
 В закладки
@@ -322,7 +322,7 @@ Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra) — компактный обла
 Модель: RB760iGS
 MikroTik hEX S (RB760iGS)
 MikroTik hEX S (RB760iGS) — компактный проводной маршрутизатор с 5×GbE, SFP, PoE-out и RouterOS L4ОбзорMikroTik hEX S (RB760iGS) — это компактный пров..
-8400 руб.
+7900 руб.
 В корзину ">
 В корзину
 В закладки
@@ -341,7 +341,7 @@ Ubiquiti UniFi Network Attached Storage 4 (UNAS-4-W, белый) — насто�
 Модель: AF-5U
 Радиомост Ubiquiti AirFiber 5U (AF-5U)
 Ubiquiti airFiber 5U — Радиорелейная станция PtPОбзорairFiber 5U — это высокопроизводительная радиорелейная станция для соединений «точка-точка» (PtP)..
-219100 руб.
+224700 руб.
 Купить сейчас ">
 Купить сейчас
 По запросу ">
@@ -353,7 +353,7 @@ Ubiquiti airFiber 5U — Радиорелейная станция PtPОбзор
 Модель: AF60-XG
 Радиомост Ubiquiti AirFiber 60 XG (AF60-XG)
 Ubiquiti airFiber 60 XG (AF60-XG) — магистральный радиомост 60 ГГц с резервным каналом 5 ГГц и пропускной способностью до 6 Гбит/сОбзорUbiquiti airFib..
-180100 руб.
+177700 руб.
 В корзину ">
 В корзину
 В закладки
@@ -364,17 +364,15 @@ Ubiquiti airFiber 60 XG (AF60-XG) — магистральный радиомо�
 Точка доступа Ubiquiti UniFi U7 Pro XG Black (U7-Pro-XG-B)
 Ubiquiti UniFi U7-Pro-XG — Потолочная 6-потоковая точка доступа Wi‑Fi 7 (10/5/2.5/1 GbE)ОбзорU7‑Pro‑XG — это потолочная 6-потоковая точка доступа Wi‑F..
 31700 руб.
-Купить сейчас ">
-Купить сейчас
-По запросу ">
-По запросу
+В корзину ">
+В корзину
 В закладки
 В сравнение
 Быстрый просмотр
 Модель: RD-5G31-AC
 Антенна Ubiquiti RocketDish 5G-31 AC (RD-5G31-AC)
 Ubiquiti airMAX AC RocketDish 5 ГГц 31 дБи (RD-5G31-AC) — параболическая антенна для радиомостовОбзорUbiquiti RD-5G31-AC — это параболическая антенна ..
-44700 руб.
+43300 руб.
 В корзину ">
 В корзину
 В закладки
@@ -392,7 +390,7 @@ Ubiquiti UniFi Switch WAN (USW-WAN) — модуль для резервиров
 Модель: CRS504-4XQ-IN
 Mikrotik CRS504-4XQ-IN (CRS504-4XQ-IN)
 MikroTik CRS504-4XQ-IN — компактный 100-гигабитный коммутатор Cloud Router Switch с 4×QSFP28 и многоуровневым резервированием питанияОбзорMikroTik CRS..
-77600 руб.
+71200 руб.
 В корзину ">
 В корзину
 В закладки
@@ -419,7 +417,7 @@ MikroTik CSS610-8P-2S+IN — компактный PoE-коммутатор Cloud
 Модель: U7-Lite
 Точка доступа Ubiquiti UniFi U7 Lite (U7-Lite)
 Ubiquiti UniFi U7 Lite (U7-Lite) — компактная двухдиапазонная точка доступа Wi-Fi 7 с 4 потоками и аплинком 2,5 GbEОбзорUbiquiti UniFi U7 Lite — это к..
-12400 руб.
+12100 руб.
 В корзину ">
 В корзину
 В закладки
@@ -428,7 +426,7 @@ Ubiquiti UniFi U7 Lite (U7-Lite) — компактная двухдиапазо
 Модель: UDM-Pro
 Маршрутизатор Ubiquiti Dream Machine Pro (UDM-Pro)
 Ubiquiti UniFi Dream Machine Pro (UDM-Pro) — Корпоративное сетевое устройство 1U с шлюзом безопасности, коммутатором и NVRОбзорUniFi Dream Machine Pro..
-48300 руб.
+47000 руб.
 В корзину ">
 В корзину
 В закладки
@@ -456,7 +454,7 @@ MikroTik DISC Lite5 (RBDisc-5nD) — уличная точка доступа/к
 Модель: U7-Pro
 Точка доступа Ubiquiti UniFi U7 Pro (U7-Pro)
 Ubiquiti UniFi U7 Pro (U7-Pro) — потолочная точка доступа Wi-Fi 7 с поддержкой 6 ГГц, 6 пространственных потоков и аплинком 2,5 GbEОбзорUbiquiti UniFi..
-23600 руб.
+22600 руб.
 В корзину ">
 В корзину
 В закладки
@@ -476,7 +474,7 @@ MikroTik ROSE Data Server (RDS2216-2XG-4S+4XS-2XQ)
 Бестселлер
 Радиомост Ubiquiti PowerBeam M2-400 (PBE-M2-400)
 Ubiquiti PowerBeam M2 400 (PBE-M2-400) — направленная антенна-радио 2.4 ГГц airMAX 18 dBi с рефлектором 400 мм для линков средней дальностиОбзорUbiqui..
-9400 руб.
+8800 руб.
 В корзину ">
 В корзину
 В закладки
@@ -484,7 +482,7 @@ Ubiquiti PowerBeam M2 400 (PBE-M2-400) — направленная антенн
 Быстрый просмотр
 Точка доступа Ubiquiti UniFi U6 Pro (U6-Pro)
 Ubiquiti U6 Professional (U6-Pro) — Высокопроизводительная точка доступа WiFi 6 (UniFi)ОбзорU6 Professional (U6-Pro) — это высокопроизводительная точк..
-19900 руб.
+19700 руб.
 В корзину ">
 В корзину
 В закладки
@@ -493,7 +491,7 @@ Ubiquiti U6 Professional (U6-Pro) — Высокопроизводительна
 Бестселлер
 Радиомост Ubiquiti LiteBeam 5AC Gen2 (LBE-5AC-Gen2)
 Ubiquiti airMAX LiteBeam 5AC Gen2 (LBE-5AC-Gen2) — компактная направленная антенна-радио 5 ГГц airMAX AC с усилением 23 dBi, пропускной способностью 4..
-9600 руб.
+9300 руб.
 В корзину ">
 В корзину
 В закладки
@@ -501,7 +499,7 @@ Ubiquiti airMAX LiteBeam 5AC Gen2 (LBE-5AC-Gen2) — компактная нап
 Быстрый просмотр
 Коммутатор Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE)
 Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-коммутатор с 8 портами Gigabit и 4 портами PoE+ОбзорUbiquiti UniFi Switch Lite 8 Po..
-14400 руб.
+14100 руб.
 В корзину ">
 В корзину
 В закладки
@@ -510,4 +508,6 @@ Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-
 MikroTik hAP ax Lite (L41G-2axD)
 MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CОбзорMikroTik hAP ax lite — это идеа..
 Купить сейчас ">
-
+Купить сейчас
+По запросу ">
+По за

@@ -1,7 +1,7 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
-destek@artsistem.com · Bayi Başvurusu · B2B Giriş
+destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
 Kurumsal Markalar Ürün Kategorileri Çözümler Araçlar E-Hizmetler Haberler İletişim
 B2B Giriş
 Bilgisayar
@@ -49,7 +49,7 @@ Sensei
 2010 · Çevre birimi
 130 markanın tamamı A'dan Z'ye.
 Tüm Markalar
-Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler İletişim B2B Giriş Bayi Başvurusu
+Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Dell 2025 · En Çok Ciro Yapan Ara Dağıtıcı Türkiye'nin Lider Teknoloji Dağıtıcısı
 22 yıldır 130 küresel markayı 5.000'den fazla bayiye ulaştırıyoruz. Bilgisayar, güvenlik, ağ ve baskı çözümlerinde — tek tedarikçi.
 Bayi Başvurusu 130 Markaya Göz At
@@ -60,11 +60,11 @@ Stokta
 Yeni Geldi Lenovo Lenovo // Neo 50A ThinkCentre 12SA0024TR CORE7 240H 16GB 512SSD 27 DOS AIO Dokunmatik
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka SanDisk
-489 ürün
-SanDisk Ürünleri
-Son Haber Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
-29 Kasım 2026
+Öne Çıkan Marka Brother
+659 ürün
+Brother Ürünleri
+Son Haber Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
+30 Kasım 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
@@ -105,16 +105,16 @@ Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
 Seagate
 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
-Uranium
-Uranium UR-10040 12.8V 40AH 512WH Batarya ve Solar Panel Cctv Güneş Enerji Besleme Sistemi
-Leaderhub
-Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Tiwox
-Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Leaderhub
 Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
+Leaderhub
+Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
+Uranium
+Uranium UR-10040 12.8V 40AH 512WH Batarya ve Solar Panel Cctv Güneş Enerji Besleme Sistemi
 Seagate
-1 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST1000VX013 (3 Yıl Resmi Dist Garantili)
+6 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST6000VX009 (3 Yıl Resmi Dist Garantili)
+Seagate
+4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.
@@ -193,10 +193,17 @@ Mücahitler Mahallesi 52075 Nolu Sokak N:8A Nur Apartmanı
 27090 Şehitkamil / Gaziantep
 📞 (0212) 552 52 42
 Detaylar
+Bizimle Çalışmak İster misiniz?
+Açık pozisyonlarımıza göz atın ya da özgeçmişinizi bırakın; başvurunuz insan kaynakları ekibimize iletilsin.
+Kariyer Fırsatları
 Güncel
 Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
+İnceleme
+30 Kasım 2026
+Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
+Dell Pro 7 13 2-in-1 incelendi: Core Ultra 7 366H, 64GB bellek ve Gen5 SSD ile masaüstü performansına yaklaşıyor.
 Sektör Haberi
 29 Kasım 2026
 Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
@@ -205,17 +212,13 @@ DRAM kartel davası sürüyor, GPU sürücüleri SSD ömrünü tüketiyor, PCB k
 28 Kasım 2026
 Dell Pro Max Micro: Küçük Kasada Büyük İş İstasyonu Gücü
 Dell Pro Max Micro, 2,9 litrelik kasada RTX PRO 4000 ve Core Ultra 9 ile yerel AI performansında öne çıkıyor.
-Marka Duyurusu
-27 Kasım 2026
-Dell PowerMaxOS 10.5 Geldi: Performans ve Güvenlik
-Dell PowerMaxOS 10.5, PowerPath çoklu yol desteğini geri getiriyor, Cyber Detect ile anlık görüntü taraması ekliyor.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp
 Kurumsal
-Hakkımızda Genel Müdürün Mesajı Tarihçe Ödüllerimiz Duyurular Banka Hesaplarımız İletişim
+Hakkımızda Genel Müdürün Mesajı Tarihçe Ödüllerimiz Duyurular Kariyer Banka Hesaplarımız İletişim
 Kategoriler
 Bilgisayar Parçaları Güvenlik Ürünleri Ağ Ürünleri Baskı Çözümleri Tüm Kategoriler Ürün Kataloğu Faydalı Araçlar
 Bayi

@@ -1,4 +1,6 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-11-30T11:55:04Z · HTTP 200
+2026-11-30T08:45:19+00:00	Jak monitorować komunikację w automatyce stacyjnej IEC 61850?	https://www.youtube.com/watch?v=HZv88JS33HM
+2026-11-30T07:00:18+00:00	Serwonapęd z S7-1200 przez PTO: step i dir	https://www.youtube.com/shorts/_OcitHGLzUA
 2026-11-28T07:30:36+00:00	Serwonapęd z tabelą pozycji: bez motion control	https://www.youtube.com/shorts/tl8EBMcBGJ8
 2026-11-27T07:30:39+00:00	Uruchomienie serwonapędu w kilka minut bez PC	https://www.youtube.com/shorts/w_lwkxtgOP4
 2026-11-26T11:02:33+00:00	Prąd rozruchowy zasilacza LED: skąd się bierze?	https://www.youtube.com/shorts/RfWk8ueWSLE
@@ -12,5 +14,3 @@
 2026-11-20T14:00:33+00:00	MGate 5119: konwersja DNP3 i Modbus TCP na IEC 61850 MMS	https://www.youtube.com/shorts/9V1jKlYjPj8
 2026-11-20T13:00:22+00:00	MGate 5119: konwersja DNP3 i Modbus TCP na IEC 61850 MMS	https://www.youtube.com/watch?v=BkDBZ2jDEIM
 2026-11-20T07:30:19+00:00	PRP i HSR: bezstratna rekonfiguracja w sieciach OT stacji IEC 61850	https://www.youtube.com/shorts/dtLMW4YGXpw
-2026-11-19T15:07:08+00:00	PRP i HSR: bezstratna rekonfiguracja w sieciach OT stacji IEC 61850	https://www.youtube.com/watch?v=ruB-cqGs1JY
-2026-11-19T14:56:04+00:00	Modernizacja oczyszczalni: 7 mln zł zamiast 15 mln	https://www.youtube.com/shorts/VmIBl0Iaaws

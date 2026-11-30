@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-11-30T11:55:04Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,40 +66,45 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Delock Mini Displayport 1.4 - Displayport kaapeli 8K 60Hz 1m
-Viimeisimpien DisplayPort standardien mukainen kaapeli joka tukee...
-18,00 €
-Puhelin- ja modeemikaapeli RJ11 uros uros 4m
-Puhelin- ja modeemikaapeli RJ11 uros uros 4m...
-7,70 €
-Saatavilla 4 kpl
-OKI 46508709 keltainen laserkasetti
-Käyttömäärä: Jopa 3 000 sivua ISO/IEC 19798
-Yhteensopivuus: OKI MC363dn OKI C332dn...
-210,00 €
-Canon 055 keltainen laserkasetti
-Kuvaus: Canon 055 - Keltainen - alkuperäinen - väriainekasetti
+Epson 378 light magenta patruuna
+Kuvaus: Epson 378 - 4.8 ml - vaalea puppura - alkuperäinen - kuplapakkaus - mustepatruuna
 Tuotto: Jopa...
-125,00 €
-Conceptronic USB 3.0 A - SATA adapteri 0,20m
-USB–SATA-sovitin lisää helposti ulkoisen 2,5" SATA-solid-state-aseman tai...
-14,50 €
+15,00 €
+Y-adapterikaapeli 3-pin tuulettimille, 0,22 cm
+Y-kaapeli 3-pin tuulettimille. Pituus n. 22 cm.
+Toiselle tuulettimelle virta sekä kierrosnopeus tieto. Toiselle...
+4,00 €
 Saatavilla 3 kpl
-Contour Wired Unimouse langallinen USB vasenkätisille
-Unimouse edustaa ergonomisten hiirten seuraavaa kehitysaskelta.
-Neljällä säädettävällä ominaisuudella...
-120,00 €
-Virtajohdon adapteri IEC 60320 - C14 - C5, uros / naaras, 2,5 A, suora
-Virtajohtoadapteri IEC 60320 - C14 - C5, uros / naaras, 2,5...
-3,30 €
+Yhteensopiva HP CF294X musta tarvikelaserkasetti
+Yhteensopivuus:
+Hewlett...
+59,90 €
+Saatavilla 1 kpl
+Coreparts Lenovo 20W 5V 4A (3.5*1.35) laturi
+Lenovo kannettavan tietokoneen tarvike virtalähde sopivaan hintaan
+Lenovo/IBM IdeaTab...
+40,00 €
+Saatavilla 1 kpl
+Delock muunnin USB 2.0 Type-A-uros - sarja TTL 3,5 mm 4-nastainen stereoliitin 1,8 m (3,3 V)
+Tämä Delockin USB 2.0 - TTL...
+25,00 €
+CoreParts 33Wh HP 4 Cell Li-ion 14.8V 2.2Ah akku
+HP yhteensopiva tarvikeakku. Takuu 1v. HP./Compaq Laptops and Hybrids ProBook 430 G3 Base Model Notebook PC ProBook 430...
+95,00 €
+Monitoimi tarra-arkki 21-os. 63.5x38.1mm, valkoinen, 1050 tarraa
+21-osainen monitoimitarra, mattapinta.
+Väri valkoinen...
+9,40 €
 Saatavilla 0 kpl
-Contour RollerMouse Pro3 langallinen hiiri
-RollerMouse Pro3 Klassinen keskitetty ergonomiahiiri Ergonominen ratkaisu niska-, hartia- ja...
-390,00 €
-Ethernetkaapeli litteä Cat6 U/UTP valkoinen 5m
-Cat6 kaapeli, suojaamaton U/UTP, litteä
-7,50 €
-Saatavilla 0 kpl
+Herma pyöreä tarraetiketti halkaisijaltaan 85mm irrotettava, 600 kpl
+Herma pyöreä tarra, halkaisija 85mm
+A4 tarra-arkilla...
+34,90 €
+Saatavilla 3 kpl
+Delock Keystone moduli RJ45 naaras-naaras Cat.6A pölysuojalla
+Tätä Delockin moduulia voidaan käyttää kierrettyjen parikaapeleiden...
+5,50 €
+Saatavilla 4 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

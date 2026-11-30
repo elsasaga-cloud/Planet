@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-11-30T11:55:04Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -77,9 +77,9 @@ VI 1200SHL Schuko Power Walker/10120097
 Villámnézet
 Cikkszám: PW-VI1200SHL
 Ár:
-39.900 Ft + ÁFA
-(50.673 Ft)
-Előrendelhető
+42.970 Ft + ÁFA
+(54.572 Ft)
+1 db raktáron
 db
 Kosárba
 Részletek
@@ -107,9 +107,9 @@ VI 3000 RLE interactive UPS 3000VA/1800W Power Walker/10121101
 Villámnézet
 Cikkszám: PW-VI3000RLE
 Ár:
-136.026 Ft + ÁFA
-(172.753 Ft)
-Előrendelhető
+149.385 Ft + ÁFA
+(189.719 Ft)
+2 db raktáron
 db
 Kosárba
 Részletek
@@ -157,9 +157,9 @@ VI 750 R1U rack UPS Power Walker/10121048
 Villámnézet
 Cikkszám: PW-VI750R1U
 Ár:
-75.480 Ft + ÁFA
-(95.860 Ft)
-Előrendelhető
+78.600 Ft + ÁFA
+(99.822 Ft)
+4 db raktáron
 db
 Kosárba
 Részletek

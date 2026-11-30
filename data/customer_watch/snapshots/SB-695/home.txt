@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 LRI Automação Industrial - Soluções em Automação Industrial
 Menu
 Projetos Especiais
@@ -423,6 +423,21 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
+Switch Industrial 8 Portas Gigabit Gerenciável L2+ e 4 Portas SFP com Alimentação Redundante LRI-SWI-8G4SFPL2+
+R$ 1.959,00
+R$
+1.900 , 23
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+MDR-60, Fonte CA/CC 60W, Compatível com Trilho DIN MeanWell
+R$ 205,66
+R$
+199 , 49
+à vista
+com desconto Pix - Vindi
+Ver opções
 LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
 R$ 499,00
 R$
@@ -431,35 +446,20 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
-R$ 499,00
+I-7520 - Conversor Bi-direcional RS-232 para RS-485 com Isolação 3000Vcc ICP DAS
+R$ 725,82
 R$
-484 , 03
+704 , 05
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-LRS-350 - Fonte CA/CC até 350,4W, 8 saídas de 3,3 a 48Vcc Mean Well
-A partir de
-R$ 348,13
-R$
-337 , 69
-à vista
-com desconto Pix - Vindi
-Ver opções
-MDR-10 Fonte CA/CC 10 Watts Trilho DIN Compacta para Automação Industrial MeanWell
-R$ 120,83
-R$
-117 , 21
-à vista
-com desconto Pix - Vindi
-Ver opções
 Lançamentos
-1-Wire Transmissor de Loop de Corrente TSA200
+Sensor de Umidade e Temperatura TSM400-4-TH
 Sob consulta
 Saiba mais
 Pedir cotação
-1-Wire Sensor de Pressão Barométrica TSP200
+1-Wire Sensor de Corrente TSC200-15
 Sob consulta
 Saiba mais
 Pedir cotação
@@ -467,7 +467,7 @@ Pedir cotação
 Sob consulta
 Saiba mais
 Pedir cotação
-Módulo de Entrada 60V TSA202-60
+Módulo IO Universal 4G LTE TCG140-4
 Sob consulta
 Saiba mais
 Pedir cotação
@@ -538,5 +538,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.265 secs - 29-11-2026  - node: commerce-web2-tiny-lw - store
+Load time: 0.98 secs - 30-11-2026  - node: commerce-web3-bot-lw - store
 ×

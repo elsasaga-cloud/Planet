@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-11-30T11:55:04Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 The operation of our website www.discomp.cz we use so-called cookies. Cookies are files used to customize site content to measure its performance and generally to ensure your maximum satisfaction. By using this site, you agree with the way the cookie treat.
 OK
@@ -113,7 +113,119 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-125 items
+124 items
+Teltonika RMS + WANplex Bonding Only Pack – 10 Years (1 Device)
+RMSMPB100000
+59.63 EUR excl. VAT
+72.15 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika RMS + WANplex Bonding Only Pack – 5 Years (1 Device)
+RMSMPB050000
+47.43 EUR excl. VAT
+57.39 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika RMS + WANplex Bonding Only Pack – 3 Years (1 Device)
+RMSMPB030000
+35.24 EUR excl. VAT
+42.64 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika RMS + WANplex Bonding Only Pack – 12 Months (1 Device)
+RMSMPB010000
+29.83 EUR excl. VAT
+36.09 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
+RMSBP1000000
+35.24 EUR excl. VAT
+42.64 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
+RMSBP0500000
+27.09 EUR excl. VAT
+32.78 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika WANplex Bonding Only Pack – 3 Years (1 Device)
+RMSBP0300000
+20.34 EUR excl. VAT
+24.61 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+TeltonikaWANplex Bonding Only Pack – 12 Months (1 Device)
+RMSBP0100000
+16.25 EUR excl. VAT
+19.66 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
 192.14 EUR excl. VAT
@@ -203,7 +315,7 @@ XS+31LC40D
 152.16 EUR excl. VAT
 184.19 EUR incl. VAT
 Add to cart
-stiqtyfree:10
+stiqtyfree:4
 _17:
 avail:2
 infocode: stock
@@ -398,63 +510,4 @@ Huawei S310-48S4X, Gigabit optical switch
 S310-48S4X
 534.07 EUR excl. VAT
 646.30 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Huawei eKitEngine S310-48S4X is an optical L3 switch with a switching capacity of 176Gbps, (48) SFP slots and (4) SFP+ slots. The switch supports management via a local web interface, CLI, SNMP and SSH, as well as clo
-New product
-Ubiquiti UACC-LR-Endpoint, Outdoor long-range PoE endpoint
-UACC-LR-Endpoint
-84.26 EUR excl. VAT
-102.03 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 12.12.2026
-Expected 12.12.2026
-The Ubiquiti UACC-LR-Endpoint is an outdoor endpoint with an IPX5 rating designed to extend data and PoE connectivity up to 800m when used with a UniFi long-range switch and a suitable cable. It is equipped with (2) 10/100Mbps
-New product
-UNV IP bullet hybrid camera IPC2124LB-AF28K-DL2, 4MP, 2.8mm, LED/IR 30m, Easy
-IPC2124LB-AF28K-DL2
-Price after login
-Login
-stiqtyfree:10
-_17:
-avail:0
-infocode: stock
-queu:
-shipmin: 30.12.2077
-In Stock
-UNV IP bullet hybrid kamera IPC2124LB-AF28K-DL2 disponuje 4MP snímačem (2560 x 1440 px) při 25fps, fixním 2.8mm (93,2°) objektivem , kombinovaným IR/bílé světlo přísvitem pro noční vidění na vzdálenost až 30m, krytím IP67 a vestavěným mikrofonem. Do sí...
-New product
-UNV IP turret hybrid camera IPC3614LB-AF28K-DL2, 4MP, 2.8mm, LED/IR 30m, Easy
-IPC3614LB-AF28K-DL2
-Price after login
-Login
-stiqtyfree:9
-_17:
-avail:0
-infocode: stock
-queu:
-shipmin: 30.12.2077
-In Stock
-UNV IP turret hybrid kamera IPC3614LB-AF28K-DL2 disponuje 4MP snímačem (2560 x 1440 px) při 25fps, fixním 2.8mm (93,2°) objektivem , kombinovaným IR/bílé světlo přísvitem pro noční vidění na vzdálenost až 30m, krytím IP67 a vestavěným mikrofonem. Do sí...
-New product
-UNV IP dome hybrid camera IPC324LE-ADF28K-DL3, 4MP, 2.8mm, LED/IR 30m, Easy
-IPC324LE-ADF28K-DL3
-Price after login
-Login
-stiqtyfree:5
-_17:
-avail:0
-infocode: stock
-queu:
-shipmin: 30.1
+Add to ca

@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · sitemap · https://www.syscom.mx/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1117 syscom.mx · sitemap · https://www.syscom.mx/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
 2026-09-23T00:00:00.000Z	https://www.syscom.mx/syscomexpo2027
 	https://www.syscom.mx/syscomexpo2027/mapa
 2026-11-28T19:01:41.018Z	https://www.syscom.mx

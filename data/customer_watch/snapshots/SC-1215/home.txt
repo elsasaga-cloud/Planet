@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-11-30T11:55:04Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -78,4 +78,4 @@ In stock 2
 Products
 SFP modules Server Sale Mikrotik CCR (Cloud Core Router) Mikrotik CRS (Cloud Router Switch) Mikrotik CSS (Cloud Smart Switch) MikroTik Routers (no wireless) Mikrotik indoor wireless devices WIRELESS SYSTEMS 60Ghz Mikrotik Outdoor Integrated Antennas Mikrotik LTE 4G 5G devices Mikrotik IOT products Accessories Power supplies Mikrotik SFP modules RouterOS licences TAKEX security systems Optic Patchcords Ethernet patch cables MiniPCI, PCI cards mANT antennas Switch RouterBOARDS (OEM) Mikrotik Technical Support
 Contact Policies Technical Support Products Training Frequently Asked Questions
-Copyright SPX 2010, e-pasts: router@router.lv tālrunis: +371 67724000; fakss: +371 67724001
+Copyright SPX 2026, e-pasts: router@router.lv tālrunis: +371 67724000; fakss: +371 67724001

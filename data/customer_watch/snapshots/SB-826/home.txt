@@ -1,4 +1,4 @@
-# SB-826 versitron.com · home · https://www.versitron.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-826 versitron.com · home · https://www.versitron.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Secure & Reliable Fiber Optic Connectivity Solutions
 Skip to content
 Safeguarding Communications Since 1958
@@ -244,9 +244,9 @@ NDAA / TAA Compliant
 ABOUT US
 VERSITRON Since 1958
 In 1958, VERSITRON established itself as the first and trusted source of fiber optic technology for a variety of communications standards. As a result, VERSITRON’S reputation is unsurpassed in providing both reliable and transparent links between copper and fiber interfaces. Suitable for government, military, and commercial applications, an installed base of tens of thousands of our products can be found in critical applications all over the world.
-VERSITRON designs and manufactures data, voice, and video communications products which provide connectivity solutions between copper and fiber resulting in communications links.
+VERSITRON designs and manufactures data, voice, and video communications products which provide connectivity solutions between copper and fiber resulting in secure communication links.
 READ MORE →
-68+
+69+
 Years of experience
 14+
 Years for product MTBF rates

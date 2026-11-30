@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-11-29T10:41:06Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-11-30T11:55:04Z · HTTP 200
 Centrale telefoniczne voip, Telefony ip i Bramki - voip24sklep.pl - Sklep telekomunikacyjny
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -23,41 +23,6 @@ Produkty w koszyku: 0. Zobacz szczegóły
 Koszyk
 Twój koszyk jest pusty
 Wstecz
-DOMOFONY IP
-Wszystko z
-DOMOFONY IP
-BEZ KAMERY
-Z KAMERĄ
-MONITORY
-ZESTAWY
-SYSTEMY PRZYWOŁAWCZE
-LICENCJE
-UNIFONY IP
-AKCESORIA
-Wróć do:
-Interkomy
-Przewodowe
-Bezprzewodowe
-Moduły
-Daszki
-Karty i breloki
-Elektrozaczepy
-Przyciski wyjścia
-Elementy montażowe
-Ramki
-BRAMY VOIP
-Wszystko z
-BRAMY VOIP
-BRAMY ANALOGOWE
-BRAMY CYFROWE
-BRAMY GSM
-BRAMY HYBRYDOWE
-AKCESORIA
-USŁUGI
-Wróć do:
-Bramy ISDN E1 (PRA/PRI)
-Bramy ISDN BRI (BRA)
-SIM banki
 CENTRALE TELEFONICZNE IP PBX
 Wszystko z
 CENTRALE TELEFONICZNE IP PBX
@@ -109,50 +74,53 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
+Telewizory
 Ekrany projekcyjne
 Systemy rezerwacji sal
 Bezprzewodowe prezentacje
-Telewizory
 Projektory
 Monitory Wielkoformatowe
-Biznesowe
-Hotelowe
+Jednostki główne
+Licencje
 Akcesoria
 Lampowe
 Laserowe
+Akcesoria
 Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
+Kamery PTZ Obrotowe
+Statywy
 Mikrofony
 Mediakonwertery
 Grabbery
-Kamery PTZ Obrotowe
-Statywy
+Stacje dokujące
+Uchwyty do projektorów
 Kable
 Extendery
 Splittery HDMI
-Stacje dokujące
-Uchwyty do projektorów
 Uchwyty do monitorów
 HDMI
-USB
 USB A
 USB C
-Na ramieniu
-Mobilne wózki
+Przedłużacze USB A
+HDMI
+USB
 Stałe
 Uchylne
+Na ramieniu
+Mobilne wózki
 Zestawy głośnomówiące
 Telefony konferencyjne IP
-Dla hoteli i gastronomii
 Dla placówek medycznych
 Dla obiektów sportowych
 Dla edukacji
 Dla obiektów handlowych
-Akcesoria
+Dla hoteli i gastronomii
 Stanowiskowe
 Powierzchniowe
+Akcesoria
 SŁUCHAWKI DO KOMUNIKACJI
 Wszystko z
 SŁUCHAWKI DO KOMUNIKACJI
@@ -165,25 +133,25 @@ Przewodowe
 Bezprzewodowe
 Jednouszne
 Dwuuszne
-Jednouszne
-Dwuuszne
 Przewodowe
 Bezprzewodowe
-Adaptery
+Jednouszne
+Dwuuszne
 Kable przyłączeniowe
 Gąbki
+Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
+Słuchawki
+Mikrofony
 Ładowarki
 Walizki/Torby Transportowe
 Higiena
-Słuchawki
-Mikrofony
-Słuchawki kablowe
-Akcesoria
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
+Słuchawki kablowe
+Akcesoria
 Panele akustyczne
 Budki akustyczne
 Ekrany akustyczne
@@ -209,13 +177,48 @@ Pokrowce
 Przewodowe
 Bezprzewodowe
 Słuchawki
-Akcesoria
-Morskie
 Analogowe
 Cyfrowe
+Akcesoria
+Morskie
 Telefon przewodowy i przewodowe słuchawki
 Telefon przewodowy i bezprzewodowe słuchawki
 Telefon bezprzewodowy i słuchawki
+DOMOFONY IP
+Wszystko z
+DOMOFONY IP
+BEZ KAMERY
+Z KAMERĄ
+MONITORY
+ZESTAWY
+SYSTEMY PRZYWOŁAWCZE
+LICENCJE
+UNIFONY IP
+AKCESORIA
+Wróć do:
+Przewodowe
+Bezprzewodowe
+Interkomy
+Elektrozaczepy
+Przyciski wyjścia
+Elementy montażowe
+Ramki
+Moduły
+Daszki
+Karty i breloki
+BRAMY VOIP
+Wszystko z
+BRAMY VOIP
+BRAMY ANALOGOWE
+BRAMY CYFROWE
+BRAMY GSM
+BRAMY HYBRYDOWE
+AKCESORIA
+USŁUGI
+Wróć do:
+Bramy ISDN E1 (PRA/PRI)
+Bramy ISDN BRI (BRA)
+SIM banki
 SPRZĘT IT
 Wszystko z
 SPRZĘT IT
@@ -239,21 +242,22 @@ Wkładki SFP
 Licencje
 Urządzenia
 Zestawy
-Compact
+Licencje
 Tower
 Rack
+Compact
 USB-A
 USB-C
 Lightning
-Drukarki etykiet
 Drukarki Pos
+Drukarki etykiet
 Skanery kodów
-Akcesoria
 Jednostki główne
 Czujniki
-Dyski NAS
+Akcesoria
 NAS Desktop
 NAS Rack
+Dyski NAS
 Komputery MiniPC
 Zasilacze POE
 MONITORING IP
@@ -291,9 +295,9 @@ Panele krosowe
 Wtyki i gniazda sieciowe
 Okablowanie
 Szafy rack
-Wtyki
 Gniazda Keystone
 Łączniki kabli
+Wtyki
 Kategorii 5
 Kategorii 6
 Kategorii 7
@@ -302,9 +306,10 @@ Patchcord
 Na m
 Box
 Patchcord
-Akcesoria
+Na m
 Stojące
 Wiszące
+Akcesoria
 Puszki
 Uchwyty
 Dyski
@@ -315,45 +320,6 @@ Blog
 Kontakt
 Projekty
 Wstecz
-DOMOFONY IP
-Wszystko z
-DOMOFONY IP
-BEZ KAMERY
-Z KAMERĄ
-MONITORY
-ZESTAWY
-SYSTEMY PRZYWOŁAWCZE
-LICENCJE
-UNIFONY IP
-AKCESORIA
-Wróć do:
-Jednorodzinne
-Wielorodzinne
-Przewodowe
-Bezprzewodowe
-Interkomy
-Elementy montażowe
-Ramki
-Moduły
-Daszki
-Karty i breloki
-Elektrozaczepy
-Przyciski wyjścia
-BRAMY VOIP
-Wszystko z
-BRAMY VOIP
-BRAMY ANALOGOWE
-BRAMY CYFROWE
-BRAMY GSM
-BRAMY HYBRYDOWE
-AKCESORIA
-USŁUGI
-Wróć do:
-Bramy FXS
-Bramy FXO
-Bramy ISDN E1 (PRA/PRI)
-Bramy ISDN BRI (BRA)
-SIM banki
 CENTRALE TELEFONICZNE IP PBX
 Wszystko z
 CENTRALE TELEFONICZNE IP PBX
@@ -398,14 +364,14 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
-Głośniki
-Wzmacniacze
-Miksery
-Matryce
 Mikrofony
 Systemy mikrofonowe
 Źródła dźwięku
 Akcesoria
+Głośniki
+Wzmacniacze
+Miksery
+Matryce
 Kamery szerokokątne
 Wideobary
 Wideoterminale
@@ -418,14 +384,15 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
-Ekrany projekcyjne
-Systemy rezerwacji sal
 Bezprzewodowe prezentacje
 Telewizory
+Ekrany projekcyjne
+Systemy rezerwacji sal
 Projektory
 Monitory Wielkoformatowe
-Biznesowe
-Hotelowe
+Jednostki główne
+Licencje
+Akcesoria
 Lampowe
 Laserowe
 Akcesoria
@@ -433,32 +400,34 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
+Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
 Mediakonwertery
-Grabbery
+Splittery HDMI
+Stacje dokujące
 Uchwyty do projektorów
 Kable
 Extendery
-Splittery HDMI
-Stacje dokujące
 Uchwyty do monitorów
 HDMI
-USB
 USB A
 USB C
+Przedłużacze USB A
+HDMI
+USB
 Stałe
 Uchylne
 Na ramieniu
 Mobilne wózki
 Zestawy głośnomówiące
 Telefony konferencyjne IP
+Dla obiektów sportowych
 Dla edukacji
 Dla obiektów handlowych
 Dla hoteli i gastronomii
 Dla placówek medycznych
-Dla obiektów sportowych
 Stanowiskowe
 Powierzchniowe
 Akcesoria
@@ -489,11 +458,11 @@ Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
+Higiena
 Słuchawki
 Mikrofony
 Ładowarki
 Walizki/Torby Transportowe
-Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
@@ -536,6 +505,45 @@ Morskie
 Telefon przewodowy i przewodowe słuchawki
 Telefon przewodowy i bezprzewodowe słuchawki
 Telefon bezprzewodowy i słuchawki
+DOMOFONY IP
+Wszystko z
+DOMOFONY IP
+BEZ KAMERY
+Z KAMERĄ
+MONITORY
+ZESTAWY
+SYSTEMY PRZYWOŁAWCZE
+LICENCJE
+UNIFONY IP
+AKCESORIA
+Wróć do:
+Jednorodzinne
+Wielorodzinne
+Przewodowe
+Bezprzewodowe
+Interkomy
+Karty i breloki
+Elektrozaczepy
+Przyciski wyjścia
+Elementy montażowe
+Ramki
+Moduły
+Daszki
+BRAMY VOIP
+Wszystko z
+BRAMY VOIP
+BRAMY ANALOGOWE
+BRAMY CYFROWE
+BRAMY GSM
+BRAMY HYBRYDOWE
+AKCESORIA
+USŁUGI
+Wróć do:
+Bramy FXS
+Bramy FXO
+Bramy ISDN E1 (PRA/PRI)
+Bramy ISDN BRI (BRA)
+SIM banki
 SPRZĘT IT
 Wszystko z
 SPRZĘT IT
@@ -872,4 +880,4 @@ W tym blogu rozważamy korzyści wynikające z używania projektora w porównani
 Czytaj całość
 18-11-2024
 Rozwiązanie konferencyjne CA400 od Fanvila
-Po pandemii hybrydowy model pracy stał się bardzo popularnym modelem dla przedsiębiorstw, CA400 to taki zestaw sprzętu zaprojektowany specjalnie do małych i średnich sal konferencyjnych. Składa się z trzech czę
+Po pandemii hybrydowy model pracy stał się bardzo popularnym modelem dla przedsiębiorstw, CA400 to taki zestaw spr

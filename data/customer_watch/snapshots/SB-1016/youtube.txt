@@ -1,4 +1,5 @@
-# SB-1016 cae-groupe.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCpEDKsvqXdjBGn6Pw7k7GMQ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1016 cae-groupe.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCpEDKsvqXdjBGn6Pw7k7GMQ · fetched 2026-11-30T11:55:04Z · HTTP 200
+2026-11-30T09:05:12+00:00	🚀 ADALTRA au Data Centre World Paris 2026	https://www.youtube.com/watch?v=QRF06Y4n_EQ
 2026-10-05T10:18:57+00:00	Simplifiez la distribution TV avec le Switch TV Casanova	https://www.youtube.com/watch?v=FJ6suG9lMyo
 2026-04-13T07:57:41+00:00	🚀 Rencontre avec Benjamin Leclerc, guide expert pour vos choix techniques	https://www.youtube.com/watch?v=PA-b2GAljo0
 2025-12-19T10:30:01+00:00	🚀 ADALTRA au Data Centre World 2025	https://www.youtube.com/watch?v=ky3cM3G76qA
@@ -13,4 +14,3 @@
 2025-09-09T10:06:17+00:00	CAE GROUPE devient ADALTRA : plus qu'un nom, une vision commune et partagée	https://www.youtube.com/watch?v=kIpTazCtSIA
 2025-06-02T10:14:08+00:00	🎥 Ep 02 : Installation d'écran LED au camping Les Chênes Verts avec Make It Event	https://www.youtube.com/watch?v=DnixHCaChOU
 2025-05-22T12:14:15+00:00	🎥 Ep 01 : Les coulisses d'un montage d'écran LED chez Make It Event	https://www.youtube.com/watch?v=He-v1IAuAuI
-2025-03-21T14:46:21+00:00	CLOUDPRO : La plateforme unifiée de gestion de réseau WiFi6 basée sur le cloud	https://www.youtube.com/watch?v=LUo7aaFSX5w

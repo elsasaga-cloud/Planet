@@ -1,4 +1,4 @@
-# SB-539 ipcomm.de · home · https://www.ipcomm.de/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-539 ipcomm.de · home · https://www.ipcomm.de/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 IPCOMM, Welcome at IPCOMM
 The perfect gateway in a snap!
 "> Product Wizard
@@ -44,16 +44,16 @@ Solutions for OPC Interface
 The OPC interface is increasingly gaining in popularity in automation technology, which is frequently used for connecting telecontrol and automation devices to SCADA and HMI systems.
 Solutions for Process Automation
 Process automation in the industrial sector primarily relies on the use of field buses. Our protocol converter enables data to be transmitted from the field bus to the superior control center.
-28/09/2026 – IPCOMM at Power Transmission & Distribution Technology Expo 2026 in Cologne
-IPCOMM will be exhibiting at the Power Transmission & Distribution Technology Expo 2026 in Cologne from November 1719, 2026. The international trade show is dedicated to technologies and solutions for modern power transmission and distribution networks. Learn more about our solutions for reliable communication and integration of heterogeneous systems in power networks  at stand 2045!
+30/11/2026 – VDE FNN/ETG TUTORIAL Schutz- und Leittechnik kompakt 2027
+IPCOMM will be exhibiting at the VDE FNN/ETG TUTORIAL Schutz- und Leittechnik kompakt , taking place on March 23, 2027, at the RheinMain CongressCenter in Wiesbaden. The ongoing digitalization of protection and control technology and the implementation of digital substations present new challenges for the secure integration of multi-vendor systems. We look forward to exchanging ideas with you at stand 10.
+28/09/2026 IPCOMM at PTDX26
+IPCOMM at Power Transmission & Distribution Technology Expo 2026 in Cologne
 03/06/2026 ISO/IEC 27001:2024 Certification
 IPCOMM achieves ISO/IEC 27001:2024 certification
 06/11/2025 VDE FNN/ETG TUTORIAL 2026
 VDE FNN/ETG TUTORIAL Schutz- und Leittechnik 2026
 11/08/2025 Available now
 MEC3: The next generation of the Midrange Embedded Controller
-19/12/2024 Symposium Netzleittechnik 2025
-IPCOMM at Netzleittechnik 2025 in Hamburg
 News Archive
 Product Wizard
 To the Gateway in a snap

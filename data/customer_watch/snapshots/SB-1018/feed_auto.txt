@@ -1,2 +1,2 @@
-# SB-1018 coeldistribution.it · feed_auto · https://www.coeldistribution.it/feed/ · fetched 2026-11-29T10:41:06Z · HTTP 403
+# SB-1018 coeldistribution.it · feed_auto · https://www.coeldistribution.it/feed/ · fetched 2026-11-30T11:55:04Z · HTTP 403
 Just a moment...

@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -503,7 +503,6 @@ Preço mais baixo anterior: €495.55
 €556.40
 €452.36 s/IVA
 Código: J22110
-Ao carrinho
 Visualização
 Conector Cat 6A (chave de reparação dupla) MP0041 Logilink
 €5.57
@@ -581,8 +580,8 @@ Preço mais baixo anterior: €50.10
 €38.69 s/IVA
 Ver todos
 Na última Revisão Semanal
-Papel de parede que gera eletricidade a partir da humidade do ar.
-Investigadores da Universidade de Binghamton, nos Estados Unidos, desenvolveram um papel de parede inovador capaz de converter a humidade do ar em eletricidade. Esta tecnologia utiliza pequenos Geradores Elétricos de Humidade (MEGs, na sigla em inglês), que absorvem moléculas de água do meio ambiente, provocando o movimento de iões e a criação de uma diferença de potencial elétrico. No futuro, esta nova solução poderá fornecer uma fonte de energia adicional para pequenos dispositivos eletrónico...
+HCF – 64 Tb/s ao longo de 1000 km à velocidade da luz no vácuo.
+No início de novembro de 2026, foi realizada na China uma transmissão de dados a uma distância superior a 1000 km, utilizando fibra de núcleo oco (HCF). Na experiência, levada a cabo pela China Telecom, Yangtze Optical Fibre e ZTE, foi alcançada uma transmissão bidirecional com um débito de 64 Tb/s em cada sentido, ao longo de uma distância de 1007,48 km. Segundo os responsáveis ​​pelo teste, tratou-se de um recorde de distância numa transmissão em tempo real utilizando este tipo de fibra. O te...
 Continuar a ler
-Que amplificador devo utilizar para antenas de TV combinadas?
-No caso das antenas de TV combinadas , que permitem a recepção de sinais nas bandas UHF e VHF, recomenda-se a utilização de amplificadores com controlo de ganho independente para ambas as gamas de frequência. Isto é particularmente importante, uma vez que o nível de sinal recebido por cada secção da antena pode variar significativamente. O ajuste
+Medidor certificado AS07STCA-4K para sinais de RF/SAT.
+Em edifícios residenciais, é necessário verificar se o sistema de RF/SAT foi corretamente instalado antes da sua aceitação pelo inspetor. Verifica-se se os dispositivos foram ligados da forma correta e se não foram cometidos erros na conceção da rede — por exemplo, no que respeita às distâncias a fontes de calor ou à instalação em compartimentos húmidos. Na primeira 

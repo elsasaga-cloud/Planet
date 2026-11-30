@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
 	https://www.artsistem.com/
 	https://www.artsistem.com/hakkimizda
 	https://www.artsistem.com/oduller
@@ -6,6 +6,7 @@
 	https://www.artsistem.com/iletisim
 	https://www.artsistem.com/banka-hesaplari
 	https://www.artsistem.com/bayilik
+	https://www.artsistem.com/kariyer
 	https://www.artsistem.com/markalar
 	https://www.artsistem.com/kategoriler
 	https://www.artsistem.com/haberler
@@ -40,6 +41,7 @@
 	https://www.artsistem.com/yasal/gizlilik-bildirimi
 	https://www.artsistem.com/yasal/kullanim-sartlari
 	https://www.artsistem.com/yasal/cerez-politikasi
+	https://www.artsistem.com/yasal/calisan-adayi-aydinlatma-metni
 	https://www.artsistem.com/markalar/1st-player
 	https://www.artsistem.com/markalar/1st-player/urunler
 	https://www.artsistem.com/markalar/a4-tech
@@ -249,6 +251,4 @@
 	https://www.artsistem.com/markalar/steelseries
 	https://www.artsistem.com/markalar/steelseries/urunler
 	https://www.artsistem.com/markalar/sunlux
-	https://www.artsistem.com/markalar/sunlux/urunler
-	https://www.artsistem.com/markalar/teknim
-	https:/
+	ht

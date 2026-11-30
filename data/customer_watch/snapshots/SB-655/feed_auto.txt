@@ -1,11 +1,38 @@
-# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-11-27T11:01:47Z · HTTP 200
-Tue, 06 Oct 2026 10:02:46 +0000	What Is a Managed Ethernet Switch?	https://www.digisol.com/what-is-managed-switch
-Fri, 04 Sep 2026 10:00:25 +0000	Digisol Crowns Four System Integrator Champions Under SI LOC 2025–26	https://www.digisol.com/digisol-crowns-four-system-integrator-champions-under-si-loc-2025-26/
-Wed, 12 Aug 2026 10:52:10 +0000	Digisol Systems Conducts Step Up Training for Partners in Siliguri	https://www.digisol.com/digisol-systems-conducts-step-up-training-for-partners-in-siliguri/
-Wed, 12 Aug 2026 10:31:41 +0000	Digisol Systems Strengthens Channel Footprint at CONFED-ITA Summit 2026, Forging New Sales Partnerships Across Southern India	https://www.digisol.com/digisol-systems-strengthens-channel-footprint-at-confed-ita-summit-2026-forging-new-sales-partnerships-across-southern-india/
-Wed, 12 Aug 2026 10:01:15 +0000	DIGISOL SYSTEMS SECURES DOUBLE RECOGNITION AT THE 18TH NCN INNOVATIVE PRODUCT AWARDS 2025	https://www.digisol.com/digisol-systems-secures-double-recognition-at-the-18th-ncn-innovative-product-awards-2025/
-Tue, 12 May 2026 06:17:04 +0000	Digisol Systems Hosts Sales and Distributors Business Meet FY 26-27 ‘Lead the Change 2.0’ in Goa	https://www.digisol.com/digisol-systems-hosts-sales-and-distributors-business-meet-fy-26-27-lead-the-change-2-0-in-goa/
-Tue, 28 Apr 2026 07:13:54 +0000	Digisol Systems Partners Win an All-Inclusive Domestic Trip	https://www.digisol.com/digisol-institute-of-technical-training-empowers-150-professionals-across-india-2/
-Wed, 25 Feb 2026 04:46:05 +0000	Network Security Beyond Firewalls: Best Practices for Indian SIs	https://www.digisol.com/network-security-beyond-firewalls-best-practices-for-indian-sis/
-Thu, 19 Feb 2026 06:37:43 +0000	DIGISOL INSTITUTE OF TECHNICAL TRAINING EMPOWERS 150+ PROFESSIONALS ACROSS INDIA	https://www.digisol.com/digisol-institute-of-technical-training-empowers-150-professionals-across-india-3/
-Tue, 17 Feb 2026 06:40:44 +0000	The Role of ‘Make in India’ Networking Solutions in Government & PSU Projects	https://www.digisol.com/the-role-of-make-in-india-networking-solutions-in-government-psu-projects/
+# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-11-30T11:55:04Z · HTTP 503
+Work in Process — ACME WORKS will be back soon
+DOC Nº WIP-2026-001 · REV C
+ACME WORKS
+ISSUED 30 NOV 2026 · --:--:--
+Temporary closure · site under renovation
+SPAN ≈ 19 DAYS
+Work
+In
+Process
+This page is on the bench — being measured, cut and reassembled.
+We'll get back to you soon . Hard hats on; watch the sparks.
+We are currently rebuilding this site and will be back soon.
+>
+Overall completion
+0%
+--
+DAYS
+--
+HRS
+--
+MIN
+--
+SEC
+01 Foundation HOSTING · STRUCTURE DONE
+02 Framework CORE SYSTEMS DONE
+03 Wiring INTEGRATIONS IN PROGRESS
+04 Finishing CONTENT · POLISH QUEUED
+Need us in the meantime? → hello@yourdomain.com (avg. response: one coffee)
+In Progress
+PROJECT ACME WORKS
+DRAWN BY THE CREW
+CHECKED QA · PENDING
+DATE 30 NOV 2026
+SCALE 1 : 1
+SHEET 01 / 01
+STATUS IN PROGRESS — EST. T-MINUS 19 DAYS
+TEMPORARY CLOSURE ✕ WE'LL GET BACK TO YOU SOON ✕ SITE UNDER RENOVATION ✕ HARD HATS ON ✕ MEASURE TWICE, DEPLOY ONCE ✕

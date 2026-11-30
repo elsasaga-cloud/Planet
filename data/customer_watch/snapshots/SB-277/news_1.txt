@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,16 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Yealink T74LTE ya en stock: telefonía de escritorio con 4G LTE
+30 de noviembre de 2026
+Conoce
+Ya disponible en Instant Byte el Yealink T74LTE, un teléfono de escritorio con Nano SIM, llamadas VoLTE, Wi-Fi 6 y Bluetooth 5.0 para despliegues profesionales flexibles.
+Read More
+Ya en stock: cámaras Ubiquiti G6 Edge Dome y G6 Edge Turret
+30 de noviembre de 2026
+Conoce
+Dos cámaras 4K para videovigilancia profesional ya disponibles en Instant Byte: G6 Edge Dome y G6 Edge Turret, con zoom óptico, visión nocturna IR y alimentación PoE+.
+Read More
 Grandstream adelanta sus soluciones para 2027: IA, comunicaciones, redes y seguridad
 24 de noviembre de 2026
 Webinar
@@ -62,16 +72,6 @@ RouterOS 7.24 de MikroTik: VRF por hardware, LLDP PoE y Wi-Fi 7 (vídeo en espa�
 16 de noviembre de 2026
 Conoce
 Repasamos las novedades de RouterOS 7.24 con el vídeo de MikroTik doblado al español: VRF acelerado por hardware, LLDP PoE, Dying Gasp, Preamble Puncturing en Wi-Fi 7, WinBox y contenedores.
-Read More
-MikroTik CMR: gestión centralizada de RouterOS, ya en beta
-13 de noviembre de 2026
-Conoce
-CMR reúne supervisión, alertas y actualizaciones de flotas MikroTik en una vista central. Conoce qué permite su beta en RouterOS 7.26 y qué límites conviene tener presentes
-Read More
-Grandstream GRP2600 Lite: cinco teléfonos IP esenciales para despliegues profesionales
-12 de noviembre de 2026
-Conoce
-Grandstream presenta cinco nuevos teléfonos IP GRP2600 Lite con aprovisionamiento zero-touch, GDMS y funciones para telefonía profesional. Descubre los modelos en vídeo.
 Read More
 Paginación de entradas
 1
@@ -635,4 +635,5 @@ comunicaciones unificadas
 comunicado
 conectar gds con gswave
 conectividad
-cone
+conectividad inalámbrica
+conect

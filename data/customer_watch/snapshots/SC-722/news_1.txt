@@ -1,4 +1,4 @@
-# SC-722 bic-video.ru · news_1 · https://www.bic-video.ru/news/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-722 bic-video.ru · news_1 · https://www.bic-video.ru/news/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Новости торгового дома «Бик»
 Прайс-лист
 Распродажа

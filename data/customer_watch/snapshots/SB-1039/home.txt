@@ -1,4 +1,4 @@
-# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 ICO Innovative Computer GmbH- Server, Storage, Industrie-PC, Panel PCs, Embeddedsysteme, Barcodescanner, Kassensysteme, PC-Systeme
 Cookies & Datenschutz
 Um die ordnungsgemäße Funktion unserer Website sicherzustellen (z. B. Warenkorb, Merkzettel und Kundenkonto), verwenden wir Cookies (Notwendig).
@@ -255,6 +255,9 @@ Wincomm
 Winmate
 Zebra
 News
+Lüfterloser Medical Panel PC mit drei wechselbaren Akkus für mobile Visiten
+Mit dem Medico 22P bietet ICO Innovative Computer GmbH einen 21,5 Zoll großen Medical Panel PC für den Einsatz in Krankenhäusern, Arztpraxen und Pflegeeinrichtungen. Drei mitgelieferte...
+Mehr
 Flacher Embedded PC mit Intel Core 5 und vier 2,5-Gigabit-LAN-Anschlüssen
 Wenig Einbauraum, mehrere Netzwerke und unterschiedliche Schnittstellen: In Maschinen und Schaltschränken muss ein Rechner häufig mehrere Anforderungen zugleich erfüllen. Der PicoSYS 2220 von...
 Mehr
@@ -263,9 +266,6 @@ Eine Front mit Echtholzlamellen, ein schwarzes Metallgehäuse und dahinter Reche
 Mehr
 Industrieller Embedded-PC für KI-Anwendungen direkt an der Maschine
 KI-Anwendungen benötigen Rechenleistung und Zugang zu den Daten aus dem laufenden Betrieb. Der PicoSYS 5662 von ICO Innovative Computer GmbH verbindet dafür einen Intel Core i7 mit industriellen...
-Mehr
-Preise und Verfügbarkeit: Aktuelle Marktlage bei Servern, Desktop PCs und Industriesystemen
-Stand: November 2026 Im Markt für IT Systeme ist derzeit eine deutlich erhöhte Preisdynamik zu beobachten. Einzelne chipbasierte Bauteile sind zeitweise nur eingeschränkt verfügbar. Betroffen...
 Mehr
 Verpassen Sie nichts mehr!
 Abonnieren Sie unseren Newsletter und seien Sie immer informiert über neue Produkte und tolle Angebote. Unser Newsletter ist natürlich kostenlos und jederzeit kündbar.

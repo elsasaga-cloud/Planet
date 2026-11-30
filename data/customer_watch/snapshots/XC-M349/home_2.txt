@@ -1,4 +1,4 @@
-# XC-M349 SIA "EURO DK"（LSEZ；现以 Getic 品牌运营） · home_2 · https://eurodk.lv/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# XC-M349 SIA "EURO DK"（LSEZ；现以 Getic 品牌运营） · home_2 · https://eurodk.lv/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Bezvadu Wi-Fi aprīkojums no Ubiquiti, Mikrotik | Getic
 lv EUR ar PVN 21% , Latvija
 Konts
@@ -14,62 +14,60 @@ Balts
 noliktavā
 2.13 €
 5.0
-U7-Lite
-Ubiquiti UniFi U7 Lite
-jauns
-noliktavā
-118.83 €
-UC-Cast
-Ubiquiti Display Cast
+cAPGi-5HaxD2HaxD&EG12-EA
+MikroTik cAP LTE12 ax
 EU
-jauns
 noliktavā
-221.12 €
-AOA-M5G
-Jūras klases 5G mobilā omni antena
+209.06 €
+154.63 €
+TRB246
+Teltonika TRB246 industriālā IoT vārteja
 noliktavā
-65.38 €
+191.75 €
 5.0
-UX7
-Ubiquiti UniFi Express 7
+MC889A
+ZTE MC889A 5G ārtelpu mašrutētājs, balts
 jauns
 noliktavā
-238.22 €
-E62iUGS-2axD5axT
-MikroTik hAP ax S
+255.95 €
+5.0
+S53UG+5HaxD2HaxD-TC&EG18-EA
+MikroTik Chateau LTE18 ax
 EU
 noliktavā
-76.34 €
-4.9
-UCG-Fiber
-Ubiquiti UniFi Cloud Gateway Fiber
+253.05 €
+UNAS-Pro-8
+Ubiquiti UNAS Pro 8
 noliktavā
-332.98 €
-CRS418-8P-8G-2S+RM
-MikroTik CRS418-8P-8G-2S+RM
-EU
+948.94 €
+USW-Pro-XG-10-PoE
+Ubiquiti UniFi Switch Pro XG 10 PoE
 noliktavā
-409.80 €
-Wave-MLO5
-Ubiquiti Wave MLO5
-jauns
+847.59 €
+U7-Pro-XG-Wall
+Ubiquiti UniFi U7 Pro XG Wall
 noliktavā
-430.37 €
-EC25-EU&KNe
-Mikrotik KNOT Embedded LTE4
-EU
-noliktavā
-76.34 €
+339.56 €
 UACC-SFP-Wizard
 Ubiquiti SFP Wizard
 noliktavā
 70.59 €
 5.0
-CSS318-16G-2S+IN
-MikroTik CSS318-16G-2S+IN
+SXTsq-5axD
+MikroTik SXTsq 5 ax
 EU
 noliktavā
-127.67 €
+59.74 €
+5.0
+UA-G3-Intercom
+Ubiquiti Access G3 Intercom
+noliktavā
+461.95 €
+UMR-Ultra
+Ubiquiti Mobile Router Ultra
+jauns
+noliktavā
+121.33 €
 parādiet man vairāk
 Viss ar atlaidi, pasteidzies
 -19 %

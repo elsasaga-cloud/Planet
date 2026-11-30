@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -107,9 +107,8 @@ BNC 동축케이블 CCTV 수수 연결
 4K 미라캐스트 MHL 동글 스마트폰 무선 동글이 넷플릭스 미러링 TV 연결 HDMI
 상품요약정보 : 4K 3,840 x 2,160@30Hz / 듀얼밴드 2.4GHz, 5GHz / 스틱형
 판매가 : 28,900원
-CAT7 S-FTP 10G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
-상품요약정보 : 0.5M, 1M, 2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M, 50M, 75M
-판매가 : 1,780원
+넥시 I자형 RJ45 연장 커플러 8P8C
+판매가 : 110원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

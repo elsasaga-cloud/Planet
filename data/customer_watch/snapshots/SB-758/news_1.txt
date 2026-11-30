@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-11-30T11:55:04Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -119,6 +119,9 @@ Sale and delivery conditions
 Data protection policy
 For Slovakia and Czech Republic
 NEWS AND ARTICLES
+5G: Connecting Industry, Society and Defence
+From smart factories and autonomous systems to secure defence communications, 5G is enabling faster, more connected and data-driven operations across both civilian and military environments.
+Read more
 Rugged fiber connectivity for mining and defence
 Expanded Beam fiber optic connectors are designed for reliable communication in demanding environments. See how MIL-DTL-83526/20 and /21 connectivity meets the challenges of mining, defence and field deployment.
 Read more
@@ -203,5 +206,4 @@ Read more
 Wall box DIN Mini (FPD66)
 FPD66 is a compact wall box for DIN rail and wall mounting of fiber optic cables. Despite its modest dimensions, the box is designed to maintain the correct fiber bend radius and provide enough working space for installers. For easier installation and service, both the lid and the adapter plate can be removed.
 Read more
-Foss successfully completes circuit integrity test according to Metro curve (750°C)
-Foss has once again demonstrated the reliability of its DB4678 fiber optic cables by successfully completing circuit integrity testing in combination with the KOPOS cable support system. The test was conducted under demanding fire condition
+Foss successfully completes circuit integrity test according to Metro curve (7

@@ -1,4 +1,4 @@
-# SC-1251 bolid.ru · news_1 · https://bolid.ru/subscribe/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-1251 bolid.ru · news_1 · https://bolid.ru/subscribe/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Подписка на новости
 Где вы?
 Россия

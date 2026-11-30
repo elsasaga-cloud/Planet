@@ -1,4 +1,4 @@
-# SC-380 iptime.com · sitemap · https://iptime.com/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-380 iptime.com · sitemap · https://iptime.com/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
 	https://iptime.com/
 	https://iptime.com/products
 	https://iptime.com/notices
@@ -21,12 +21,12 @@
 	https://iptime.com/store/dealer
 	https://iptime.com/products?cat=all
 	https://iptime.com/products?cat=nas
-2026-11-26T06:02:33.961Z	https://iptime.com/products?cat=cam
-2026-11-13T02:27:29.136Z	https://iptime.com/products?cat=router_be
+2026-11-30T02:36:46.157Z	https://iptime.com/products?cat=cam
+2026-11-30T00:44:46.094Z	https://iptime.com/products?cat=router_be
 2026-11-12T07:26:45.619Z	https://iptime.com/products?cat=router_ax
 2026-11-12T07:27:02.627Z	https://iptime.com/products?cat=router_ac
-2026-11-12T07:27:17.000Z	https://iptime.com/products?cat=router_n
-2026-11-25T05:07:39.676Z	https://iptime.com/products?cat=mesh
+2026-11-30T00:56:17.714Z	https://iptime.com/products?cat=router_n
+2026-11-30T06:29:05.008Z	https://iptime.com/products?cat=mesh
 	https://iptime.com/products?cat=usb
 	https://iptime.com/products?cat=wired_router
 	https://iptime.com/products?cat=switch
@@ -36,10 +36,10 @@
 	https://iptime.com/products?cat=discontinued
 2026-11-27T05:52:58.352Z	https://iptime.com/products/compare-nas
 2026-11-24T01:02:24.624Z	https://iptime.com/products/compare-ipcam
-2026-11-06T05:42:24.827Z	https://iptime.com/products/compare-router
+2026-11-30T04:06:24.474Z	https://iptime.com/products/compare-router
 2026-11-17T02:11:50.068Z	https://iptime.com/products/compare-ap
 2026-11-12T08:45:13.898Z	https://iptime.com/products/compare-lancard
-2026-11-06T07:45:15.269Z	https://iptime.com/products/compare-switch
+2026-11-30T04:14:40.011Z	https://iptime.com/products/compare-switch
 2026-11-06T05:38:32.363Z	https://iptime.com/products/compare-poe
 2026-11-06T07:37:57.379Z	https://iptime.com/products/compare-usbhub
 2026-11-12T04:20:55.372Z	https://iptime.com/products/compare-bluetooth

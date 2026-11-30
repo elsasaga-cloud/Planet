@@ -1,4 +1,4 @@
-# SB-539 ipcomm.de · news_1 · https://www.ipcomm.de/news_en.html · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-539 ipcomm.de · news_1 · https://www.ipcomm.de/news_en.html · fetched 2026-11-30T11:55:04Z · HTTP 200
 IPCOMM, News
 The perfect gateway in a snap!
 "> Product Wizard
@@ -30,6 +30,8 @@ RMA
 Tools
 Video Tutorials
 News
+30/11/2026 VDE FNN/ETG TUTORIAL Schutz- und Leittechnik kompakt 2027
+IPCOMM will be exhibiting at the VDE FNN/ETG TUTORIAL Schutz- und Leittechnik kompakt , taking place on March 23, 2027, at the RheinMain CongressCenter in Wiesbaden. The ongoing digitalization of protection and control technology and the implementation of digital substations present new challenges for the secure integration of multi-vendor systems. We look forward to exchanging ideas with you at stand 10.
 28/09/2026 IPCOMM at Power Transmission & Distribution Technology Expo 2026 in Cologne
 IPCOMM will be exhibiting at the Power Transmission & Distribution Technology Expo 2026 in Cologne from November 1719, 2026. The international trade show is dedicated to technologies and solutions for modern power transmission and distribution networks. Learn more about our solutions for reliable communication and integration of heterogeneous systems in power networks  at stand 2045!
 03/06/2026 IPCOMM achieves ISO/IEC 27001:2024 certification
@@ -92,7 +94,4 @@ At a workshop of the OPC foundation® from 2 nd to 6 th of November 2015 in Nure
 29/07/2015 Security enhancements according to IEC 62351
 Protocol stack security enhancements based on IEC 60870-5-104 and IEC 61850 according to the standard IEC 62351
 27/07/2015 New embedded controller MEC2 with fivefold performance
-We are launching MEC2 . The embedded controller impresses with the fivefold performance compared to the predecessor and further considerable features. Optionally available with 3G/GPRS module.
-12/05/2015 Fourth version of our proven industrial PC IPC191
-The IPC191V4 19" 1U , fourth and latest version of our proven industrial PC, is up to three times faster than its predecessor and captivates with a significantly higher processor performance and many more interfaces.
-04/05/2015 Third generat
+We are launching

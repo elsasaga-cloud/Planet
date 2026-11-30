@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -146,38 +146,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Armadi 800x1000
-Armadio Rack a Pavimento 47U 800×1000 Porta in Vetro RAL 9004 | 4Net
+Pigtail Multimod fibra 50/125
+Sc Pigtail 900Um Fiber 50/125 Om4 1 Mt Confezione Da 12 Pezzi Di Colori Differenti
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
-Industrial Ethernet
-Planet IGT-2205AT-E: media converter industriale Gigabit 2×RJ45 + 2×SFP IP40
+Bretelle Multimodali Zip Duplex 50/125 OM3
+Bretella Fibra OM3 ST-ST 3 m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Panel 19"
-Pannello di Permutazione 48 Porte UTP Cat.6A 19” | Patch Panel 4Net
+Patch Cord Cat 6A
+4Net Patch Cord Cat 6A U/UTP 0,5 m LSZH verde | CP6AUUTP05V
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
-Fire Protect OS2 G.657.A2
-4Net Cavo fibra Fire Protect OS2 G.657.A2 48 fibre armato LSZH B2ca | CF09BA48LSA2
+Rame
+Fascetta fermacavo in velcro blu 15 cm | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi Rack a pavimento
-Armadio rack 19″ IP55 a pavimento 26U 600×600 | 4Net
+2,5 GB
+2.5G Sfp Transceiver (Multi-Mode, 850Nm, Ddm) – 300M
 Esegui l'accesso per visualizzare i prezzi
 +
-Stabilizzatori elettromeccanici monofase
-Stabilizzatore monofase 7 kVA ±15% | Eurogroup ORV715
+Accessori
+Gepon Splitter (1X8 Plc Splitter, Wavelength 1260 ~ 1650 Nm)
 Esegui l'accesso per visualizzare i prezzi
 +
-Adattatori per inserti RJ45
-Adattattore Per Frutto Serie Chorus Titanio 4Net
+Patch Cord Cat 6
+4Net Patch Cord Cat 6 U/UTP 2 m LSZH rosso | CP06UTP20R
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 600x600
-Armadio Rack a Pavimento 32U 600×600 Porta in Vetro RAL 9004 | 4Net
+1 GB
+4Net Mini-GBIC Gigabit Multimodale (LC) fino a 2km – 4N-MGBMM
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

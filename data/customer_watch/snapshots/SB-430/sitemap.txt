@@ -1,4 +1,4 @@
-# SB-430 pro-tek.pro · sitemap · https://pro-tek.pro/sitemap.xml · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-430 pro-tek.pro · sitemap · https://pro-tek.pro/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
 	https://pro-tek.pro/news/company-news/
 2026-11-26	https://pro-tek.pro/news/company-news/podarok_alisa_powerconcept.html
 2026-11-17	https://pro-tek.pro/news/company-news/chestnyy-znak-radioelektronika-2026.html

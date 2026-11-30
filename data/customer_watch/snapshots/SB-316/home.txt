@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -192,20 +192,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-07170
-Procell Intense Alkaline: C Batteries - Box of 12
+48250
+Wi-Tek WI-PCES206-O:4x 100Mbps PoE Ports+ 2x 100Mbps RJ45, 60W O/D Switch IP65
 POA
 More Info
-56953
-STP Green Weatherproof Triple Pole Break Glass: LED & Buzzer, Cover, Key, IP67
+47873
+Wi-Tek WI-IOTBOX01 V3: O/D Cabinet 300x 400x 206.5mm, Fan, Tamper, IP65, IK10
 POA
 More Info
-48450
-Wi-Tek WI-LTE117-O V2: 4G Router + 2.4G WiFi, 2x 100Mbps RJ45, 48V PoE In & Out
+56961
+STP Surface Plastic Weatherproof Exit Button IP66 SPDT - GREY
 POA
 More Info
-51240
-Watchman WM-ND4300-4K: 43" LED Monitor, TFT, Steel Case, VESA 400 x 400mm
+33667
+Provision-ISR Z8-37IPEN-4(LS): 4MP 37x PTZ DDA WDR Laser IR 800m IP67 6-222mm
 POA
 More Info
 Products

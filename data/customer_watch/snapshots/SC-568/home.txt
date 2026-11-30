@@ -1,4 +1,4 @@
-# SC-568 efb-elektronik.de · home · https://www.efb-elektronik.de/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-568 efb-elektronik.de · home · https://www.efb-elektronik.de/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 EFB-Elektronik: Wir sorgen für Verbindung
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -210,12 +210,12 @@ Kabelmanagement 19 Zoll
 Kabelmanagement vertikal
 Kabelabfangschienen + C-Profilschienen
 Kabelführungsbügel
-Rack November
-Jetzt sparen
 X-Rack - Der Gamechanger
 Jetzt kennenlernen
 PRO Schrankserie
 Jetzt entdecken
+19" Netzwerkschrank Serie PEL
+Mehr erfahren
 Alle Stromversorgung
 Steckdosenleisten
 Stromkabel
@@ -376,8 +376,8 @@ Netzwerk- und Serverschränke
 Stromversorgung
 Multimedia
 Aktive Netzwerkkomponenten
-Rack November
-Jetzt sparen
+Sale: Nur solange der Vorrat reicht
+Angebote entdecken
 X-Rack - Der Gamechanger
 Jetzt kennenlernen
 Verbindungen für Industrie
@@ -577,5 +577,4 @@ Noch nicht im Online Shop registriert?
 Sehen Sie exklusiv Verfügbarkeiten, Preise und Rabatte sowie Ihren persönlichen Ansprechpartner
 Lassen Sie sich Bestellungen ab 100€ Netto Auftragswert versandkostenfrei* liefern – sogar bis auf die Baustelle
 *Ausgenommen Express- und Speditionslieferungen
-Finden Sie Ihre Bestellübersicht und Versandinformationen
-Verwalten Sie
+Finden Sie Ihre Bestellübe

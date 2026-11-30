@@ -1,4 +1,5 @@
-# SB-368 welotec.com · youtube · https://www.youtube.com/user/welotecgmbh · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-368 welotec.com · youtube · https://www.youtube.com/user/welotecgmbh · fetched 2026-11-30T11:55:04Z · HTTP 200
+2026-11-30T09:30:08+00:00	SEALMAN erklärt: Demo-Setup auf der SPS in Nürnberg	https://www.youtube.com/watch?v=Jet5i8bfEQk
 2026-11-11T09:11:48+00:00	Webinar: Vom Gerät zur Cloud - Aufbau eines offenen Edge-Ökosystems mit SEALMAN | Welotec x GEA	https://www.youtube.com/watch?v=VmPmJAq9Wvw
 2026-11-11T09:11:37+00:00	Webinar: SEALMAN LIVE | Build your own independent IIoT infrastructure in 75 Minutes | Welotec x GEA	https://www.youtube.com/watch?v=P6hRXeGiIfg
 2026-11-10T07:18:22+00:00	SEALMAN erklärt: Demo-Setup auf der SPS 2025 in Nürnberg | Welotec x GEA	https://www.youtube.com/watch?v=oZ4IXy1BI44
@@ -13,4 +14,3 @@
 2026-05-05T09:12:06+00:00	Niedrige Frequenzen - größere Reichweite #router #antenne #450mhz #frequenz	https://www.youtube.com/shorts/Ue_QFOAhRTg
 2026-04-30T09:17:16+00:00	Das 450 MHz-Netz ist ein globaler Trend #450mhz #450connect #energieversorger	https://www.youtube.com/shorts/D-ppmbZuk6w
 2026-04-28T07:30:20+00:00	Digital substations have more data, not less #substation #data #digital #powergrid	https://www.youtube.com/shorts/OxoaxZamSdc
-2026-04-09T07:14:51+00:00	From copper wiring to fiber communication #digitization #substation #fiber	https://www.youtube.com/shorts/8nDHB7LeEzE

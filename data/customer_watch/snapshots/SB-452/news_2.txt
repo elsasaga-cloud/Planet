@@ -1,4 +1,4 @@
-# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-11-30T11:55:04Z · HTTP 200
 ESP | Latest News
 Scolmore Group Sites
 Click
@@ -138,7 +138,6 @@ Ovia
 Technical/Quality
 IT
 External Sales
-Accounts
 Procurement
 Operations - Warehouse
 Project Management Office
@@ -149,9 +148,9 @@ Next
 Showing -
 1
 to
-12
+11
 of
-12
+11
 results
 Product Design Engineer
 Find out more
@@ -162,8 +161,6 @@ Find out more
 Network Systems Engineer
 Find out more
 Area Sales Manager - East Midlands
-Find out more
-Credit Control Assistant - 6-12 Month FTC (Maternity Cover)
 Find out more
 Buyer
 Find out more
@@ -183,9 +180,9 @@ Next
 Showing -
 1
 to
-12
+11
 of
-12
+11
 results
 Your trusted partner for innovative and advanced fire &
 security solutions, ensuring protection, peace of mind,

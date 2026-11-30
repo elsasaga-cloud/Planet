@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -504,7 +504,6 @@ Předchozí nejnižší cena: 10736,91 Kč
 12055,47 Kč
 9963,20 Kč bez DPH
 Kód: J22110
-Do košíku
 Náhled
 Konektor kategorie 6A (dvojitý opravný keyston) MP0041 Logilink
 120,73 Kč
@@ -582,13 +581,13 @@ Předchozí nejnižší cena: 1085,37 Kč
 852,15 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
-Tapeta, která vyrábí elektřinu z vlhkosti ve vzduchu.
-Vědci z Binghamtonské univerzity ve Spojených státech vyvinuli inovativní tapetu, která dokáže přeměňovat vlhkost obsaženou ve vzduchu na elektřinu. Tato technologie využívá malé generátory elektrické energie z vlhkosti vzduchu (MEG – Moisture Electric Generators), které pohlcují molekuly vody z okolí, čímž vyvolávají pohyb iontů a vznik rozdílu elektrických potenciálů. Toto nové řešení může v budoucnu představovat dodatečný zdroj napájení pro malá elektronická zařízení používaná v inteligentní...
+HCF – 64 Tb/s na 1 000 km rychlostí světla ve vakuu.
+Na začátku listopadu 2026 proběhlo v Číně přenos dat na vzdálenost přes 1 000 km s využitím optického vlákna s dutým jádrem (Hollow-Core Fiber, HCF). V experimentu realizovaném společnostmi China Telecom, Yangtze Optical Fibre a ZTE bylo dosaženo obousměrného přenosu s propustností 64 Tb/s v každém směru na úseku 1007,48 km. Podle organizátorů testu se jednalo o rekordní vzdálenost přenosu v reálném čase s využitím tohoto typu vlákna. Jednosměrná doba šíření signálu na vzdálenost 1 000 km činil...
 Pokračovat ve čtení
-Jaký zesilovač zvolit pro televizní antény typu „combo“?
-V případě televizních antén typu combo , které umožňují příjem signálů v pásmech UHF a VHF, se doporučuje používat zesilovače s nezávislým nastavením zesílení pro oba frekvenční rozsahy. To je obzvláště důležité, protože úroveň signálu přijímaného jednotlivými částmi antény se může výrazně lišit. Nezávislé nastavení umožňuje odpovídajícím způsobem přizpůsobit zesílení UHF a VHF pásma, aniž by došlo k zbytečnému zesílení silnějšíh...
+Certifikovaný měřák AS07STCA-4K pro signály RTV/SAT.
+V obytných budovách musí být před převzetím ověřeno inspektorem, zda byla instalace RTV/SAT provedena správně. Zda byla zařízení připojena správným způsobem a zda nedošlo k chybám v návrhu sítě, které se týkají například vzdáleností od zařízení vytvářejících teplo nebo ve vlhkých místnostech. V první fázi kontroly se také zjišťuje, zda nedošlo k viditelnému mechanickému poškození, a kontroluje se stav kabelů a spojů. Všechny tyto informace by měly být zahrnuty do protokolu, který se vypracuje p...
 Pokračovat ve čtení
-Je možné ovládat více než dvě brány v IP videotelefonním systému Hikvision pomocí jedné bránové stanice?
-Bránové stanice IP/2-Wire videotelefonního systému Hikvision mají v závislosti na modelu maximálně dva reléové výstupy určené k ovládání boční branky a vjezdové brány. K bránovým stanicím lze sice připojit přídavný řídicí modul DS-K2M061 G77253 přes sběrnici RS-485, tento modul však slouží k nahrazení druhého reléového výstupu v bránové stanici za účelem zvýšení bezpečnosti otevírání, nikoli k přidání dalšího výstupu. Řešením tohoto problému může být využití reléových výstupů na monitoru videot...
+Připojení přídavného zvonkového tlačítka k IP videodomofonu Hikvision.
+Připojení přídavného zvonkového tlačítka k IP videodomofonnímu monitoru Hikvision je možné u vybraných modelů vybavených alarmovými vstupy a výstupy, jako je například DS-KH6320-WTE1 G74001. Řešení spočívá v připojení standardního zvonkového tlačítka k příslušnému alarmovému vstupu monitoru. Po stisknutí tlačítka zařízení rozpozná změnu stavu vstupu a po odpovídající konfiguraci vygeneruje zvukový signál, který informuje obyvatele domu o přítomnosti návštěvníka. Toto řešení se osvědčuje v různý...
 Pokračovat ve čtení
-HiTools Delivery – správa projektů a hesel zařízení
+Ethernet a PoE přes koaxiální kabe

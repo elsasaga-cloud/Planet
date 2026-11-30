@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -173,10 +173,6 @@ Uncom
 Premiumline
 Вебинар «Решения Premium-Line для ИИ Дата-Центров»
 2 декабря (среда) состоится вебинар компаний КомпТек и Premium-Line, на котором будут рассмотрены основные тенденции построения СКС для перспективных Дата-Центров, ориентированных на технологии искусственного интеллекта
-19 ноября 2026 г.
-DIS
-Совместный вебинар компаний КомпТек и DIS Group о современных решениях для оперативной аналитики на базе платформы AIDP.
-19 ноября в состоится вебинар «Новое поколение корпоративной аналитики: быстрые данные, быстрые решения»
 16 ноября 2026 г.
 Minicom
 ГК Информтехника объявила о важных продуктовых обновлениях
@@ -213,51 +209,56 @@ Loudplay
 Loudplay
 Промоакция: Loudplay VDI по цене протокола
 Только до 30 декабря 2026 г компания Loudplay предоставляет возможность приобретения Loudplay VDI по цене протокола Loudplay. Акция приурочена к выходу нового продукта Loudplay VDI
+9 сентября 2026 г.
+Fanvil
+Защищённый Wi-Fi-телефон W626W
+Компания Fanvil объявила о выходе новой модели беспроводного Wi-Fi IP-телефона Linkvil W626W
 Распродажа складских остатков
 Все предложения
-HP PROBOOK 440 G10
-HP
-14" FHD / i7-1355U / 16GB / 512GB / DOS / RUS KB
-82 000 руб.
-46 000 руб.
 Dell Latitude 7350
 Dell
 13" FHD Touch / Ultra 5 135U / 16GB / 256GB / Win 11 / RUS KB / vPro
 162 000 руб.
 80 500 руб.
-Dell Display 21.5" E2216HV
+Dell Vostro 3500
 Dell
-21.5" / 1920х1080 / LED / TN / VGA
-11 550 руб.
-5 175 руб.
-Dell Display 21.5" SE2222H
-Dell
-21.5" / 1920х1080 / LED / VA / VGA / HDMI
-10 550 руб.
-7 475 руб.
-Dell Display 27" S2722DC
-Dell
-27" / 2560x1440 / 75 Hz / LED / IPS / HDMI / USB-C / USB / Speakers
-62 628 руб.
+15" FHD / i3-1115G4 / 8GB / 256GB / Win10 (Win11 lic) / RUS KB
+40 000 руб.
 28 750 руб.
-NVIDIA Quadro P6000
-24 GB / 1xDVI-D / 4xDisplayPort
-165 000 руб.
-115 000 руб.
-Dell Privacy Filter - 13.3"
+Dell Display 19.5" E2016HV
 Dell
-3 200 руб.
-1 500 руб.
-Dell Premier Sleeve 15"
+19.5" / 1600x900 / LED / TN / VGA
+9 550 руб.
+4 025 руб.
+Dell Display 21.5" P2219HC
+Dell
+21.5" / 1920х1080 / LED / IPS / VGA / HDMI / DP / USB
+16 800 руб.
+8 625 руб.
+Premium Active Pen PN579X
+Dell
+5 500 руб.
+2 500 руб.
+Dell Work-In Case 11,6"
+Dell
+Кейс для планшетов и ноутбуков Dell Inspiron, Dell Chromebook, Dell Latitude
+1 200 руб.
+1 000 руб.
+Dell Premier Sleeve (M)
 Dell
 Чехол-папка для ноутбука/документов
-2 420 руб.
-1 725 руб.
-Dell Premier Slim 14"
+1 700 руб.
+1 150 руб.
+Dell Targus Executive Topload 14"
 Dell
 Сумка-портфель для ноутбука
-2 200 руб.
-1 725 руб.
+4 650 руб.
+2 300 руб.
+Dell Pro Lite 16" Business Case
+Dell
+Сумка-портфель для ноутбука
+1 800 руб.
+1 500 руб.
 Dell Nylon Handle
 Dell
 for the Latitude 12 Rugged Tablet

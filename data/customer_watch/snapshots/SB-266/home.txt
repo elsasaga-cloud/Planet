@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,40 +41,47 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 10 pack
-1 001 Kč bez DPH
-1 211 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2783G2-LIZS2U(2.8-12mm), 8Mpx, 2.8-12mm, AcuSense
-MEAN WELL DDR-60L-5 Step-down měnič napětí DC/DC, 60W
-1 055 Kč bez DPH
-1 276 Kč s DPH
-Ubiquiti UniFi UPS 2U Baterie, 9 Ah
-2 236 Kč bez DPH
-2 705 Kč s DPH
-Teltonika Telematics ATC700, miniaturní tracker s 4G LTE Cat 1
-1 852 Kč bez DPH
-2 241 Kč s DPH
-Teltonika TRB143 Průmyslová LTE Gateway Router, M-Bus, eSIM
-5 537 Kč bez DPH
-6 700 Kč s DPH
-Hikvision IP bullet kamera DS-2CD2T43G2-4LI(4mm), 4Mpx, 4mm, 80m LED/IR, AcuSense
-SanDisk Nintendo Switch Micro SDXC 128GB (GNCZN)
-1 108 Kč bez DPH
-1 341 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1T27G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
-Hikvision IP turret hybrid kamera DS-2CD2323G2-LI2U(4mm), 2Mpx, 4mm, AcuSense
-Hikvision IP bullet kamera DS-2CD1T27G3-LIU(2.8mm), 2Mpx, 2.8mm, ColorVu 3.0
-MEAN WELL DGG2MHS012 Instalační úchytka k průmyslovým zdrojům LAD-X
-5 Kč bez DPH
-6 Kč s DPH
-SanDisk High Endurance Micro SDXC 256GB + SD adaptér
-1 786 Kč bez DPH
-2 162 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
+Hikvision IP turret kamera DS-2CD2387G3-LI2UY(2.8mm), 8Mpx, 2.8mm, ColorVu 3.0
 Ubiquiti UniFi UPS Tower Baterie, 9 Ah
 1 794 Kč bez DPH
 2 170 Kč s DPH
+Anténní držák na zeď k oknu "L" - pravý, délka 25cm, výška 12cm, průměr 32mm
+140 Kč bez DPH
+169 Kč s DPH
+TP-Link Sector Bridge 5 Omada Bezdrátová jednotka, 5 GHz
+4 137 Kč bez DPH
+5 006 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 2m, Cat6A, bílý, 24 pack
+3 516 Kč bez DPH
+4 254 Kč s DPH
+Ubiquiti Univerzální natíratelná průchozí nástěnná deska, 2 pack
+348 Kč bez DPH
+421 Kč s DPH
+SanDisk Micro SDXC Ultra Plus 64GB + SD adaptér
+595 Kč bez DPH
+720 Kč s DPH
+TP-Link Tapo C550WS Venkovní otočná IP kamera s Wi-Fi, 8Mpx, 4mm
+1 718 Kč bez DPH
+2 079 Kč s DPH
+DEYE GB-W60 Bateriový set, 60.1 kWh, 5 baterií, HV
+214 803 Kč bez DPH
+259 911 Kč s DPH
+MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, bílá
+1 737 Kč bez DPH
+2 102 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm)(BLACK), 4Mpx, 2.8mm, Černá
+Hikvision IP bullet hybrid kamera DS-2CD2043G2-LI2U(2.8mm)(BLACK), 4Mpx, 2.8mm, AcuSense, Černá
+SanDisk Micro SDXC Ultra GO 1.5TB
+9 270 Kč bez DPH
+11 217 Kč s DPH
+Teltonika Security CAS6, Plastový kryt s pojistkou transformátoru a tamperem
+1 128 Kč bez DPH
+1 365 Kč s DPH
+Hikvision IP bullet kamera DS-2CD20166G3-IUY/SL(2.8mm)(eF), 16Mpx, 2.8mm, AcuSense 3.0
 Aktuality
+Teltonika WANplex: Spojte více internetových linek do jedné
+30.11.2026
+Zvyšte rychlost, stabilitu a dostupnost internetového připojení s technologií Teltonika WANplex. Řešení kombinuje mobilní, optické i další WAN linky do jednoho logického spojení a využívá jejich společnou kapacitu. Okamžitý failover zajišťuje kontinuitu provozu i při výpadku některé z linek. Díky bonding serveru a centrální správě přes RMS je vhodné pro podnikové sítě, dopravu i kritické aplikace vyžadující nepřetržitou konektivitu.
 Odolný router pro vozidla i průmysl od MikroTiku
 27.11.2026
 Nový MikroTik LtAP LTE12 ax přináší do sortimentu odolné připojení pro provoz na cestách i venku. Kombinuje Wi-Fi 6, LTE Cat12, GPS, digitalní i analogové I/O a RouterOS v7 v robustním IP66 šasi. Díky eSIM, dvěma nanoSIM slotům, miniPCI-e nabízí vysokou flexibilitu i jistotu připojení.
@@ -99,9 +106,6 @@ Představujeme nejvýkonnější hybridní měnič DEYE s výkonem až 125 kW, u
 Nový PoE převodník od MikroTiku
 21.08.2026
 MikroTik rozšiřuje své portfolio o další praktické novinky pro síťovou infrastrukturu. Jednou z nich je GPOE-CON-mini, kompaktní převodník, který umožňuje napájet zařízení s s pasivním 24V PoE přímo ze standardní 802.3af/at PoE infrastruktury. Stačí jej zapojit mezi klasický PoE switch a zařízení. Podívejte se i na další nové produkty, které MikroTik v posledním newsletteru představil.
-Velké letní slevy na fotovoltaické sety
-11.08.2026
-Připravili jsme pro vás letní akci na zvýhodněné fotovoltaické sety s měniči DEYE o výkonu 10 až 80 kW. Využijte velké slevy na kompletní řešení pro domácnosti i firmy a pořiďte si spolehlivou fotovoltaiku za výhodnější cenu. Akce platí pouze do vyprodání zásob.
 Další aktuality
 Zastoupené značky
 Represented brands

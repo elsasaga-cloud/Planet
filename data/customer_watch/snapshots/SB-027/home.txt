@@ -1,4 +1,4 @@
-# SB-027 VoIPDistri · home · https://voipdistri.com/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-027 VoIPDistri · home · https://voipdistri.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Voice over IP Online Distribution (VoIP Shop) - VoIP Telefonie im Onl
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -319,20 +319,6 @@ Telefonanlage anzeigen
 CPBX IP PBX
 Neu im Sortiment
 Neu
-Teltonika ATC774 Rechargeable (EMEA/APAC)
-150,34 € *
-(Netto
-126,34 €)
-Sofort verfügbar
-Lieferzeit: ca. 3 Monate
-Neu
-Grandstream GXV3450 IP-Videotelefon (Android)
-378,23 € *
-(Netto
-317,84 €)
-Sofort verfügbar
-Lieferzeit: 3 - 4 Werktage
-Neu
 Grandstream GS-POE30W-MG PoE Injector (IEEE 802.3 af/at) / PoE+ 30 Watt
 26,79 € *
 (Netto
@@ -346,6 +332,21 @@ Grandstream GS-POE15W-MG PoE Injector (IEEE 802.3 af) / PoE 15 Watt
 18,63 €)
 Sofort verfügbar
 Lieferzeit: 2 - 3 Werktage
+Sale 10%
+Gigaset N770 IP Pro DECT IP Multizellsystem (Max. 20 Zellen mit Option)
+305,59 €
+275,03 € *
+(Netto
+231,12 €)
+Sofort verfügbar
+Lieferzeit: 2 - 3 Werktage
+Neu
+Fanvil W626W robustes WLAN-IP-Telefon (weiß)
+204,85 € *
+(Netto
+172,14 €)
+Sofort verfügbar
+Lieferzeit: 10 - 11 Werktage
 Neu
 Grandstream GS-POE60W-MG PoE Injector (IEEE 802.3 af/at/bt) / PoE++ 60 Watt
 36,71 € *
@@ -354,12 +355,12 @@ Grandstream GS-POE60W-MG PoE Injector (IEEE 802.3 af/at/bt) / PoE++ 60 Watt
 Sofort verfügbar
 Lieferzeit: 3 - 4 Werktage
 Neu
-Akuvox S538 In-Wall Rain Cover | Wetterschutz
+Teltonika FMC234 4G-LTE-Cat-1-GPS-Tracker mit Akku, EU-Version, IP67
 Preis auf Anfrage
 Zum Artikel
 Sofort verfügbar
 Neu
-Fanvil i62-2 Retrofit 2-Draht SIP Video Gegensprechanlage (1 Taste)
+Fanvil i554W-2 Retrofit Tür-Innendisplay (2-Draht)
 Preis auf Anfrage
 Zum Artikel
 Sofort verfügbar
@@ -436,14 +437,15 @@ VoIPdistri.com - Voice over IP Distribution Company
 Kommentare zum Artikel Teltonika RUT360 stellt eine erweiterten LTE Router des Bestsellers RUT240 vor und ergänzt mit den TSW110 Industrial Ethernet-Switch das Produktportfolio
 Teltonika RUT360 stellt eine erweiterten LTE Router des Bestsellers RUT240 vor und ergänzt mit den TSW110 Industrial Ethernet-Switch das Produktportfolio
 Die Teltonika Mobilfunk LTE Router bietet erhebliche Preisvorteile mit vergleichbaren Wettbewerbsprodukten um Maschinen und industrielle Prozesse miteinander mit weltweit verfügbaren, öffentlichen Mobilfunknetze zu vernetzen.
+Monsterantenne 4G
+Die von Ihnen gelieferte Antenne hat meine Erwartungen (auch bei Montage auf dem Dachboden) voll erfüllt.
+Ich...
+Jürgen W.
 Telekom Deutschland LAN cloud PBX durch ein Yealink T46G / T48G erweitern
 Ich gebe in den Autoprovisioning Einstellung des Telefons alle Daten ein (gemäß DTAG Anleitung und auch identisch zu...
 Christian B.
-Qualität hat sein Preis - SAT>IP TV-Tuner/Server
-Der SAT>IP Tuner macht einen sehr guten Eindruck und ist hochwertig verarbeitet! Zuvor hatte ich elgato netstream...
-Tobi
-ALCATEL IP901G funktioniert tadelos am Deutsche-Telefon.de Clound-Anlagenanschluß
-Wir nutzen den Service der Firma „Deutsche Telefon Standard AG“ (https://www.deutsche-telefon.de/). Leider...
-Jörg H.
-Wählen über AVM Fritzbox Telefonbuch
-Genau das, was ich gesucht habe: An meiner AVM Fritzbox 7490
+Prädikat: Empfehlenswert!
+Das Allo USBridge liefert einen ausgezeichneten Sound und wird, imho, auch gehobeneren HiFi-Ansprüchen durchaus...
+DietPi
+Türsprechanlage mit viel Comfort
+Akuvox E11R (Aufputz) bietet viel Comfort und ist bei vorhandenem Lan Anschluss, ohne Problem

@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-11-29T10:41:06Z · HTTP 200
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-11-30T11:55:04Z · HTTP 200
 Home - Aironix Systems
 Skip to main content
 Aironix Systems
@@ -17,7 +17,7 @@ SSD’s And Memory Modules
 Single Board Computers
 SST MIL-STD
 Water proof
-Tablet PC’s
+Rugged Tablet PCs
 Water Proof monitors
 Partners
 Blog
@@ -39,7 +39,7 @@ SSD’s And Memory Modules
 Single Board Computers
 SST MIL-STD
 Water proof
-Tablet PC’s
+Rugged Tablet PCs
 Water Proof monitors
 Partners
 Blog
@@ -61,7 +61,7 @@ SSD’s And Memory Modules
 Single Board Computers
 SST MIL-STD
 Water proof
-Tablet PC’s
+Rugged Tablet PCs
 Water Proof monitors
 Partners
 Blog
@@ -89,19 +89,17 @@ At Aironix, innovation drives everything we do. We continuously pursue ambitious
 Customer Service
 Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer's unique needs.
 our latest products
-SOM-3569
-Compact Q even 21 Computer-on-Module de igned for low-power embedded computing, indu trial
+AIMB-787
+The Advantech AIMB-787 i an ATX indu trial motherboard de igned for 10th generation Intel®
 Read more
-ROM-6881
-Proce or: Rockchip RK3588 Octa-Core ARM proce or
-CPU Architecture: 4 x Cortex-A76 up to
+AIMB-706
+The Advantech AIMB-706 i an ATX indu trial motherboard de igned for 8th and 9th generation Intel
 Read more
-SOM-A350
-Proce or: Intel® Core™ Ultra 7 155H/155U and Core™ Ultra 5 125H/125U option
-CPU
+AIMB-788
+The Advantech AIMB-788 i an indu trial-grade ATX motherboard de igned for automation, embedded
 Read more
-SOM-6873
-Proce or: AMD Ryzen™ Embedded 8000 Serie , Ryzen 7 8845HS/8840U or Ryzen 5 8645HS/8640U
+AIMB-788E
+The Advantech AIMB-788E i a high-performance indu trial ATX motherboard built on the Intel Q670E
 Read more
 All Products
 Partners
@@ -135,7 +133,7 @@ SSD’s And Memory Modules
 Single Board Computers
 SST MIL-STD
 Water proof
-Tablet PC’s
+Rugged Tablet PCs
 Water Proof monitors
 Partners
 Blog
