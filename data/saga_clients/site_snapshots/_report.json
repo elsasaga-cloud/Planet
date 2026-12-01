@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-30T12:32:08Z",
+ "generated_at": "2026-12-01T20:07:38Z",
  "total": 2327,
  "by_status": {
   "ok": 2164,
-  "http_error": 114,
+  "http_error": 118,
   "unreachable": 24,
   "parked_or_empty": 9,
-  "timeout": 16
+  "timeout": 12
  },
  "by_grade": {
   "B": {
    "ok": 2063,
-   "http_error": 110,
+   "http_error": 114,
    "unreachable": 24,
    "parked_or_empty": 7,
-   "timeout": 12
+   "timeout": 8
   },
   "A": {
    "ok": 101,
