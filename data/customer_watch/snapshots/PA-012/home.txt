@@ -1,4 +1,4 @@
-# PA-012 SIR.tel. S.r.l. · home · https://sirtel.it/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# PA-012 SIR.tel. S.r.l. · home · https://sirtel.it/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Tecnologie di videosorveglianza e controllo accessi | SIR.tel
 Vai al contenuto
 +39 0442 510467
@@ -348,7 +348,7 @@ Login Account
 Enter your credentials to access your account
 ID accesso
 Password
-Enter an answer in digits: dieci − 7 =
+Enter an answer in digits: 13 + 20 =
 Inserisci qualcosa di speciale:
 Ricordami
 Password dimenticata?

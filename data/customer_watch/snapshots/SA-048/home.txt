@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 November 2026
@@ -271,16 +271,6 @@ Save:$340
 Sold: 0
 Available: 95
 SALE
-42%
-Quick View
-Wishlist
-Add to cart
-Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
-⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
-Save:$205
-Sold: 0
-Available: 8
-SALE
 29%
 Quick View
 Wishlist
@@ -300,6 +290,16 @@ Linksys – EA7300-ME AC1750 Dual-Band MU-MIMO Gigabit WiFi Router
 Save:$219
 Sold: 0
 Available: 15
+SALE
+42%
+Quick View
+Wishlist
+Add to cart
+Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
+⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
+Save:$205
+Sold: 0
+Available: 8
 SALE
 56%
 Quick View
@@ -362,65 +362,40 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-LEVITON eXtreme 6+ QuickPort Connector ? Cat 6, 110 Punchdown, Black.
-⃁ 22.50
+RAMCRO – Security & Amp; Sound (#18-4c-BC-CMR)
 Copper
-CABCOMM – UTP Patch Panel 24 Port Unloaded with Cable Management, 1U, 19″ Rack Mount
-⃁ 300.00
+Corning – VOLOCK6UHV Cat6 UTP RJ45 Jack ? 3 Entry White Module
+⃁ 8.97
+Copper
+SIEMON – Cat 6 UTP Stranded Modular Patch Cord, 3 Mtr, White
+⃁ 45.00
+Copper
+HUBBELL – Speed Gain Category 6 Slim Patch Cord, 7ft (2.1m), Blue
+⃁ 16.00
+Copper
+COMMSCOPE – GigaSPEED X10D? 360GS10E-LBL-10FT Solid Low Smoke Zero Halogen Cordage Modular Patch Cord ,10 Feet, White
+Copper
+LEVITON – eXtreme? 6+ Cat 6 UTP Patch Cord, RJ45 to RJ45, 3 ft (0.9 m), Grey
+⃁ 13.50
+Adaptors
+LEVITON – Fiber-to-the-Home Point of Entry Box, SC/APC Adapter
+⃁ 30.00
 Cabinet Accessories
-LEGRAND – Patch Panel Cat6 24 Port UTP Unloaded
-⃁ 168.00
+BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 50 Pieces
 CCTV
-LNO-6010R
-⃁ 215.00
+Buine Network – 4MP 4G Sim Card QHD Solar Outdoor Surveillance Camera
+⃁ 600.00 Original price was: ⃁600.00. ⃁ 250.00 Current price is: ⃁250.00.
 CCTV
-VIVOTEK – AT-WPC-001 M16 Cable Gland for 4~7mm AWG
-⃁ 105.00
+VIVOTEK – AO-010 Extension I/O Kit for Bullet Cameras
+⃁ 172.50
 CCTV
-VIVOTEK – AM-712 Conduit Box
-⃁ 142.50
-CCTV
-VIVOTEK – AM-21C Wall Mount Bracket
-⃁ 337.50
-CCTV
-CP PLUS – CP-ENC-T21PL3C 2MP Full HD IR Network Bullet Camera
-⃁ 140.00
-Accessories
-Cisco – Cabinet Jumper Power Cord
-⃁ 100.00
-Accessories
-LEGRAND – 632794 Keystone RJ45 Linkeo Faceplate – 1 Port
-⃁ 14.00
-Copper
-CABCOMM UTP Cat6 RJ45 Modular Plug connecter 8p8c – 100 Pcs
-⃁ 60.00
+VIVOTEK – AM-522 3/4″ NPT & 1-1/2″ PS Male Coupler
+⃁ 90.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
-Cabinet Accessories
-BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 50 Pieces
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-HPE – AP-203H-MNTW Wall/Dual-gang Mount Kit
-⃁ 232.66
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEGRAND – 310954 Additional 1000W Charger for Daker DK UPS
-⃁ 1,400.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 100 Pieces
-Quick View
-Wishlist
-Add to cart
 Cabinet Accessories
 LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
 Quick View
@@ -446,6 +421,27 @@ Add to cart
 Cabinet Accessories
 LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
 ⃁ 675.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM 1U Solid 19″ Rack Blank Panel
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
+⃁ 160.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM 2U Solid 19 inch Rack Blank Panel
 Quick View
 Wishlist
 Add to cart
@@ -490,81 +486,84 @@ CISCO – SF220-24 Smart Switch – 24-Port 10/100 Fast Ethernet Managed Switch
 Quick View
 Wishlist
 Add to cart
-Power Solutions
-JUNIPER NETWORKS – JPSU-400W-AC Power Supply – 400W AC Output
-⃁ 3,000.00
-Quick View
-Wishlist
-Add to cart
 Equipment’s
 JUNIPER NETWORKS – Services Gateway Firewall Security Appliance
 ⃁ 15,000.00
 Quick View
 Wishlist
 Add to cart
+Power Solutions
+JUNIPER NETWORKS – JPSU-400W-AC Power Supply – 400W AC Output
+⃁ 3,000.00
+Quick View
+Wishlist
+Add to cart
 Top Selling Product
 CCTV
-HRX-820
-⃁ 1,795.00
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – AO-011 Extension I/O Kit for Dome Cameras
-⃁ 2,775.00
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – AM-523 Adapting Plate for 4″ Square Electrical Box
-⃁ 97.50
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – AM-114 Pendant Head (Outdoor)
-⃁ 345.00
-Quick View
-Wishlist
-Add to cart
-CCTV
-CP PLUS 2.4MP Full HD Bullet Camera, 3.6mm Lens, 30 Mtr.IR
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – CU9183-HF Fisheye Network Camera
+VIVOTEK – CU9183-H Fisheye Network Camera
 ⃁ 1,031.00
+Quick View
+Wishlist
+Add to cart
+CCTV
+VIVOTEK – AM-71G Outdoor Conduit Box
+⃁ 255.00
+Quick View
+Wishlist
+Add to cart
+CCTV
+VIVOTEK – AM-312 (60mm)
+⃁ 277.50
+Quick View
+Wishlist
+Add to cart
+CCTV
+VIVOTEK – IB9387-LPR-V2-W 5MP AI License Plate Recognition Bullet Network Camera with White LED
+⃁ 2,803.25
+Quick View
+Wishlist
+Add to cart
+CCTV
+LND-6010R
+⃁ 387.50
+Quick View
+Wishlist
+Add to cart
+CCTV
+VIVOTEK – AT-SWH-000 Power Safety Kit
+⃁ 997.50
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – SFP+-10G-High Speed Cable-1m
-⃁ 270.00
+Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – eKitEngine AP160 Access Point
-⃁ 404.00 Original price was: ⃁404.00. ⃁ 240.40 Current price is: ⃁240.40.
-Quick View
-Wishlist
-Add to cart
-Huawei
-Huawei – PAC1000S56-EB 1000W PoE AC & 240V DC Power Module
-⃁ 620.00
+Huawei S-SFP-GE-LH80-SM1550 1000BASE-ZX Single-Mode Fiber Optic Transceiver Module
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S380 Multi-Service Gateway Hardware
+Huawei eKitEngine – AP271E Wi-Fi 7 Wall-Plate Access Point
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – Data Communication, S220-24P4X, S220-24P4X, S220-24P4X
-⃁ 1,465.00 Original price was: ⃁1,465.00. ⃁ 1,196.00 Current price is: ⃁1,196.00.
+Huawei eKitEngine – S630-24X6Q 24-Port 10GE Managed Layer 3 Optical Switch
+Quick View
+Wishlist
+Add to cart
+Equipment’s
+Huawei – Data Communication, S310-48T4X, S310-48T4X, S310-48T4X
+Quick View
+Wishlist
+Add to cart
+Equipment’s
+Huawei – S310-24ST4X Gigabit Ethernet Switch
+⃁ 1,925.00
 Quick View
 Wishlist
 Add to cart

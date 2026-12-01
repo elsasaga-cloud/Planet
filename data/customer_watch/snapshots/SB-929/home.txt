@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -160,15 +160,15 @@ Sold Out
 판매가 : 118,800원
 LIKE IT ! 0
 Sold Out
-애니포트 SC-SC, 싱글 광점퍼코드 (국내제조) 10M (AP-DSSS-10M)
-상품요약정보 : 싱글모드 (Single-Mode) / SC-SC / 10M
-판매가 : 7,400원
-LIKE IT ! 0
-Sold Out
 가온전선 광케이블 SM-8C 커팅 옥외용
 상품요약정보 : 가온전선에서 다량의 정보를 신속히 보내기 위하여 광섬유로 만든 케이블, 미터당 단가
 소비자가 : 900원
 판매가 : 900원
+LIKE IT ! 0
+Sold Out
+SFC8000 19인치 랙장착 4U 솔텍 스위칭허브 브라켓
+상품요약정보 : 광스위치 제품을 효율적으로 정리할 수 있는 19인치 랙장착 브라켓
+판매가 : 33,000원
 LIKE IT ! 0
 Sold Out
 솔텍 SFC8000S 산업용 관리형 L2 스위치 (1Gbps TP 4포트 + 2.5G SFP 2슬롯) (전원공급장치 포함)
@@ -187,14 +187,14 @@ Sold Out
 판매가 : 54,700원
 LIKE IT ! 0
 Sold Out
-삼성전자 LS24F330EAKXKR S24F330 24인치 VA FHD 모니터 100Hz 베젤리스
-상품요약정보 : 60.4cm(24인치) / 와이드(16:9) / VA / 평면 / 광시야각 / 1920 x 1080(FHD) / 최대 주사율 : 100Hz / 5ms(GTG) / 250cd / 1,000:1 / 플리커 프리 / 블루라이트 차단 / 틸트(상하) / 100 x 100mm / 23W / 크기(가로x세로x깊이): 540.7x428.5x175.1mm / 2.4kg /[색상영역] NTSC : 72% /[게임특화] 게임모드 지원 / [단자정보] HDMI
-판매가 : 134,000원
+솔텍 SFC524HP V4 스위칭허브 (1Gbps PoE 24포트/1G SFP 2슬롯)
+상품요약정보 : 25, 26포트 Uplink 1Gbps SFP 슬롯/ PoE Max. 380W/ 440(W) x 207(D) x 45(H)mm
+판매가 : 435,600원
 LIKE IT ! 0
 Sold Out
-(단독특가) 솔텍 SFC501BT90 PoE 인젝터 (1Gbps TP 2포트)
-상품요약정보 : PoE bt 등급을 지원/ 최대 90Watt(bt) 공급 / -40 ~ 65℃ / 92.4(W) x 170(D) x 44(H)mm
-판매가 : 84,000원
+[생산필요/출고일 문의주세요] 솔텍 SFC4000HP 관리형 L2 스위치 (1Gbps PoE 24포트/1G SFP 4슬롯)
+상품요약정보 : 1Gbps SFP 4슬롯(콤보 23, 24) / PoE 380W / 웹기반 매니지먼트 / 439.5(W) x 300(D) x 44(H)mm
+판매가 : 699,600원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -510,4 +510,21 @@ APC UPS 정품 교체 배터리 (RBC6)
 불만족
 생각 보다 선이 많이 굵고 열이 발생해서 쓰기가 불편합니다.
 (2026-11-09 에 등록된 네이버 페이 구매평)
-랜스타 C타입 to RJ-45 기가비트 랜카드 이더넷 
+랜스타 C타입 to RJ-45 기가비트 랜카드 이더넷 케이블 2m LS-UCLAN-2M
+문의 및 상담
+{#imgTag_1}
+{#imgTag_2}
+{#text_1}
+{#text_2}
+{#imgTag_1}
+{#imgTag_2}
+{#text_1}
+{#text_2}
+카테고리
+최근본상품
+홈
+관심상품
+마이페이지
+공지사항
+임시비밀번호 로그인 안내
+SOL

@@ -1,4 +1,4 @@
-# SA-081 4power.it · news_1 · https://www.4power.it/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SA-081 4power.it · news_1 · https://www.4power.it/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog 4Power | Guide su UPS, Networking e Cablaggio Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -34,9 +34,13 @@ Stabilizzatori Elettromeccanici Monofase
 Stabilizzatori Elettromeccanici Trifase
 Stabilizzatori Elettronici monofase
 Armadi a Pavimento Nero RAL 9004
+Armadi IP55
 Armadi a Pavimento Grigio RAL 7035
+Armadi IP66
 Armadi a Parete Nero RAL 9004
+Armadi Rack da Palo
 Armadi a Parete Grigio RAL 7035
+Armadi Server
 Switch
 Media Converter
 Wireless

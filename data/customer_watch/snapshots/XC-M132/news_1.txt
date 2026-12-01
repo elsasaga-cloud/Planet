@@ -1,4 +1,4 @@
-# XC-M132 ABP Technology（ABP TECH） · news_1 · https://www.abptech.com/vendors/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M132 ABP Technology（ABP TECH） · news_1 · https://www.abptech.com/vendors/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Featured Vendors Archive - ABP Technology
 Skip to content
 Home
@@ -23,6 +23,7 @@ Preconfigured Fulfillment
 Request a Quote
 AI Integrator
 AI Voice
+AI Voice Partner Program
 AI Video
 Partner Journey
 Resources

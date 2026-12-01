@@ -1,4 +1,4 @@
-# SC-1793 axisindia.in · news_1 · https://axisindia.in/resources-insights/news-media/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1793 axisindia.in · news_1 · https://axisindia.in/resources-insights/news-media/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 News & Media | Axis Solutions Limited
 About Us
 Brand Story
@@ -84,6 +84,9 @@ Blog
 Calculator Library
 Podcasts
 Axis Chronicles
+30.11.2026
+News & Media
+CLOSING THE VISIBILITY GAP: HOW CLUSTER AND VILLAGE MONITORING CAN STRENGTHEN WATER LOSS MANAGEMENT
 17.11.2026
 News & Media
 Rewriting the Renewable Energy Playbook
@@ -117,9 +120,6 @@ Business News for Profit - Industry Supported Lab – Axis Solutions and GEC Gan
 10.09.2026
 News & Media
 Business news this week - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
-09.09.2026
-News & Media
-SME Street - Industry Supported Lab - Axis Solutions and GEC Gandhinagar Initiative
 1
 2
 3

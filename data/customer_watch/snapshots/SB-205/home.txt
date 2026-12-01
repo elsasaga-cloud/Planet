@@ -1,4 +1,4 @@
-# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Switches for Video | barox.ch
 Support
 Contact
@@ -15,9 +15,11 @@ PoE injector/midspan/splitter
 DSL modems
 Accessories
 SFP
+Solutions
+Integrations
 Why barox
 News
-Solutions
+VMS/PSIM Integrations
 Courses
 About us
 Careers
@@ -29,7 +31,6 @@ Downloads
 Software
 Brochures
 Resources
-Contact
 Support
 Contact
 DE
@@ -69,6 +70,10 @@ With personal advice and practical training, you can make optimal use of barox s
 NEWS
 Always Well Informed
 Welcome to our news section! Here you will find current news from our industry, news from our range of services and interesting news about our company. This way you are always well informed.
+The company | 30.11.2026
+Our Office Hours During the Holidays
+As the Christmas season approaches, an eventful year is drawing to a close for us. We will therefore take a short break over the holidays to recharge for the new year.
+LEARN MORE
 Products | 06.11.2026
 Watch the Recording: DW Spectrum and barox Integration demonstrated in Digital Watchdog’s “Works With” Webinar
 Missed the Digital Watchdog’s "Works With" Webinar live webinar? Watch the recording and discover how the new integration between DW Spectrum and barox brings network visibility, diagnostics and control directly into the video management environment.
@@ -76,10 +81,6 @@ LEARN MORE
 The company | 04.11.2026
 Due to our relocation, our operations will be partially restricted from December 4 to 7
 Our new headquarters marks an important milestone in barox's continued success. Please note that our availability is limited due to the relocation.
-LEARN MORE
-Products | 26.10.2026
-PHP Security Vulnerabilities: No Impact on barox Products
-After thorough examination, we can confirm that barox devices are not affected by the recently published PHP security vulnerabilities.
 LEARN MORE
 All news
 SOLUTIONS

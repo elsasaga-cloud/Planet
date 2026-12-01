@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,36 +111,34 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
-DAHUA-5469
-DH-IPC-HFW5859E1P-ZE-IL-2712-ATC
+DAHUA-5472
+DH-IPC-HFW5859T1P-ASE-PV-0280B-PRO-ATC
 Dahua WizMind 5 8MP IP cam...
 View price
-DAHUA-5468
-DH-IPC-HFW5559E1P-ZE-IL-27135-ATC
-Dahua WizMind 5 5MP IP cam...
+DAHUA-5471
+DH-IPC-HFW5659T1P-ASE-PV-0280B-PRO-ATC
+Dahua WizMind 5 6MP IP cam...
 View price
-DAHUA-5466
-DH-IPC-HFW5259E1P-ZE-IL-27135-ATC
-Dahua WizMind 5 2MP IP cam...
+DAHUA-5470
+DH-IPC-HFW5459T1P-ASE-PV-0280B-PRO-ATC
+Dahua WizMind 5 4MP IP cam...
 View price
-DAHUA-5465
-DH-IPC-HFW5559E1P-ZE-IL-0735-ATC
-Dahua WizMind 5 5MP IP cam...
+DEM-971
+WH 500
+Alarmtech metal housing wi...
 View price
-DAHUA-5464
-DH-IPC-HFW5259E1P-ZE-IL-0735-ATC
-Dahua WizMind 5 2MP IP cam...
+FOC-973
+POLON-ALFA conventional op...
 View price
-DAHUA-5463
-DH-IPC-HFW5859E1P-ZE-IL-0832-ATC
-Dahua WizMind 5 8MP IP cam...
+SAM-5099-PACK10
+Toshiba S300 AI 8TB SATA h...
 View price
-DAHUA-5462
-DH-IPC-HFW5459E1P-ZE-IL-0832-ATC
+SAM-5099
+Toshiba S300 AI 8TB SATA h...
 View price
-DAHUA-5461
-DH-IPC-HFW3849T1P-ZAS-PV-2712-PRO-ATC
-Dahua WizSense 3 8MP IP ca...
+DAHUA-5279-RE
+DH-IPC-HFW1239DTP-4G-ST-IL-MC665EU-B-0280B
+Dahua Entry 4G IP Camera w...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

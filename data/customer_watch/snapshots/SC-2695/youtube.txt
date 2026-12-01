@@ -1,4 +1,5 @@
-# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-01T19:35:38Z · HTTP 200
+2026-12-01T17:54:34+00:00	Intel® Core™ Ultra Series 4 arriving soon	https://www.youtube.com/shorts/LlyMuNrA5Qc
 2026-11-19T11:00:16+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/watch?v=BJg4H7LLBZE
 2026-11-19T11:00:12+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/shorts/qiDI2MpbAKA
 2026-11-13T19:49:32+00:00	McLaren Mastercard F1 Team's Oscar Piastri on Using Simulators to Calidate Upgrades | Intel	https://www.youtube.com/shorts/b_27txmMlEo
@@ -13,4 +14,3 @@
 2026-10-26T14:52:57+00:00	Ireland: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=uyAWCK9-2yw
 2026-10-26T14:42:39+00:00	Arizona: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=HT-eFYNxTio
 2026-10-26T14:39:11+00:00	New Mexico: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=dds9h6jVzfw
-2026-10-26T14:37:26+00:00	Oregon: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=87waGoxmUl8

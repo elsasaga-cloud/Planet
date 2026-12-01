@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -424,41 +424,60 @@ Zapytaj o cenę
 ›
 Nowości w ofercie
 Nowy
-Dostępne
-Zasilacze i ładowarki
-Ładowarka USB LINDY GaN z wyświetlaczem, 6 portów (4x USB-C, 2x USB-A), maks. 240W
-LINDY
-L73450
-501,55 zł
+Skontaktuj się w sprawie dostępności
+Produkty
+F.O.cable dupl. 50/125µm OM4 SC/SC 5,0 m
+DIVERS
+21.26.0614
+59,19 zł
+Zobacz
+Nowy
+Ostatnie sztuki w magazynie
+Piloty i sterowniki bezprzewodowe
+CZTEROKANAŁOWY PILOT REPLICATOR/PROXIMA PROXIMA
+Proxima
+REPLICATOR/PROXIMA
+335,77 zł
 Dostawa:
-do środy, 09.12
-651 szt.
-Maksymalna dostępna ilość: 651 szt. Większą ilość możemy sprowadzić na zapytanie.
-Ładuje do 6 urządzeń jednocześnie: laptopy, tablety, smartfony, konsole4x USB-C i 2x USB-A, łącznie maks. 240 WDo 140 W z jednego portu USB-C (Power Delivery 3.2 EPR)Technologia GaN – kompaktowa obudowa, mniejsze nagrzewanieWyświetlacz LCD ze stanem ładowania każdego portu2 lata gwarancji
+do poniedziałku, 07.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+REPLICATOR/PROXIMA to zasilany bateryjnie nadajnik, który może radiowo zarejestrować parametry (numer seryjny, licznik emisji i kod przycisku) pilota bramowego jednej z popularnych dróg radiowych napędów bramowych.; Zakres częstotliwości: 433.92 MHz ; Własności pilota: 4 niezależne kanały ;
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Narzędzia instalacyjne
+NITOWNICA Z OBROTOWĄ GŁOWICĄ SL-6-MR77 MR77 STANLEY
+STANLEY
+SL-6-MR77
+215,87 zł
+Dostawa:
+do poniedziałku, 07.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Obsługiwane wymiary nitów: Ø 2 mm, Ø 3 mm, Ø 4 mm, Ø 5 mm ;
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Panele wewnętrzne
+PANEL WEWNĘTRZNY IP DS-KH6100-E1 Hikvision
+Hikvision
+DS-KH6100-E1
+814,75 zł
+Dostawa:
+do poniedziałku, 07.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Kompatybilność: Wideodomofony Hikvision IP ; Ekran: 4.3 " ; Rozdzielczość: 480 x 272 ; Pamięć wewnętrzna: 8 MB (wbudowana) ; Wybrane funkcje: Komunikacja dwukierunkowa, Programowalne przyciski : 4 szt., ; Wejścia alarmowe: 4 ; Zasilanie: 12 V DC, IEEE 802.3af ;
 Dodaj do koszyka
 Nowy
 Dostępne
-Zasilacze i ładowarki
-Stacja ładująca USB LINDY, 10 portów (8x USB-C, 2x USB-A), maks. 240W
-LINDY
-L73447
-836,18 zł
+Akcesoria
+MODUŁ WYŚWIETLACZA LCD UP800-LCD/3.5 3.5 " ACO
+ACO
+UP800-LCD/3.5
+529,59 zł
 Dostawa:
-do środy, 09.12
-202 szt.
-Maksymalna dostępna ilość: 202 szt. Większą ilość możemy sprowadzić na zapytanie.
-Ładuje do 10 urządzeń jednocześnie: tablety, smartfony, laptop lub MacBook8x USB-C (Power Delivery 3.0: 30 W, 45 W lub 100 W) i 2x USB-A (5 V 2,4 A)Łącznie do 240 W*Obsługa BC 1.2, QC 5 / QC 3+, FCP, SFCPPrzegródki na tablety i telefony w zestawie2 lata gwarancji
-Dodaj do koszyka
-Nowy
-Dostępne
-Audio i wideo
-Słuchawki bezprzewodowe LINDY LH500XW+ z aktywną redukcją szumów (ANC), aptX, nauszne,...
-LINDY
-L73204
-517,33 zł
-Dostawa:
-do środy, 09.12
-31 szt.
-Maksymalna dostępna ilość: 31 szt. Większą ilość możemy sprowadzić na zapytanie.
-Bezprzewodowe słuchawki nauszne z aktywną redukcją szumów (ANC) – redukcja do 85% szumów o niskiej częstotliwościPrzetworniki neodymowe 40 mm z głębokim basem i kontrolowanymi tonami wysokimiWireless Audio 5.0 z kodekiem aptX, BLE i parowaniem z dwoma urządzeniami jednocześnieDo ok. 40 godzin pracy bezprzewodowej, szybkie ładowanie przez USB-C (5 minut...
-Dodaj do koszyk
+do poniedziałku, 07.12
+3 szt.
+Maksymalna dostępn

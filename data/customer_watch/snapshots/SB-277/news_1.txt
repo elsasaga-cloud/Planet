@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,11 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Webinar práctico: conecta edificios sin desplegar fibra con Grandstream GWN7302
+1 de diciembre de 2026
+Webinar
+Aprende a desplegar y configurar un enlace inalámbrico entre edificios con dos equipos Grandstream GWN7302, sin nuevas canalizaciones ni fibra óptica.
+Read More
 Yealink T74LTE ya en stock: telefonía de escritorio con 4G LTE
 30 de noviembre de 2026
 Conoce
@@ -32,11 +37,6 @@ RouterOS 7.25: más control en bridge, VTI para IPsec y cliente SSH reforzado
 23 de noviembre de 2026
 Conoce
 MikroTik RouterOS 7.25 incorpora controles de seguridad en bridge, VTI para IPsec y verificación de huella en SSH. Repasamos las novedades en español y las precauciones antes de actualizar.
-Read More
-Webinar práctico: conecta edificios sin desplegar fibra con Grandstream GWN7302
-23 de noviembre de 2026
-Webinar
-Aprende a desplegar y configurar un enlace inalámbrico entre edificios con dos equipos Grandstream GWN7302, sin nuevas canalizaciones ni fibra óptica.
 Read More
 UniFi Access: Ubiquiti corrige siete vulnerabilidades, cinco críticas, en la versión 4.3.24
 19 de noviembre de 2026
@@ -636,4 +636,4 @@ comunicado
 conectar gds con gswave
 conectividad
 conectividad inalámbrica
-conect
+conecto

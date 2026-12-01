@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
 	https://technopc.com.tr/
 	https://technopc.com.tr/hakkimizda/
 	https://technopc.com.tr/kurumsal-urunler/

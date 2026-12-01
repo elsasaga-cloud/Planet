@@ -1,4 +1,6 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-01T19:35:38Z · HTTP 200
+01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99
+30.11.2026 15:37:45	50% Off Selected Oscilloscopes & DMMs	https://www.adeptor.no/tektronix/blackfriday-kampanje/50pcnt-off-selected-oscilloscopes--and--dmms
 30.11.2026 10:49:09	Hirschmann BOBCAT 20xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs30-2004oooos-07/hirschmann-bobcat-20xtx-4xsfp-brs30-2004oooo-stcy99hhsesxx-dot-x-dot-xx
 27.11.2026 10:27:31	Hirschmann BOBCAT 4xTX, 2xSFP	https://www.adeptor.no/hirschmann/brs20-0600z6z6-09/hirschmann-bobcat-4xtx-2xsfp-brs20-0600z6z6-stczu9hhsesxx-dot-x-dot-xx
 25.11.2026 11:16:32	Hawke 501/421 (B) 3/4" NPT Alt. Seal NP	https://www.adeptor.no/hawke-international/501-421-as3-4nnp/hawke-501-421-b-3-4-npt-alt-dot--seal-np-exde-9-dot-5-15-dot-4
@@ -86,6 +88,4 @@
 16.09.2026 15:55:35	Installed Option; 20 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-20000/installed-option-20-ghz-bandwidth-8-channels
 16.09.2026 15:55:35	Installed Option; 16 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-16000/installed-option-16-ghz-bandwidth-8-channels
 16.09.2026 15:55:35	Installed Option; 13 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-13000/installed-option-13-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 10 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-10000/installed-option-10-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 8 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-8000/installed-option-8-ghz-bandwidth-8-channels
-15.09.2026 13:00:41	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2120-03/g
+16.09.2026 15:55:35	Installed Option; 10 GHz Bandwidth	https://www.adeptor.no/tektroni

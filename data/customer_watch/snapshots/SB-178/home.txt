@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -41,9 +41,9 @@ Platformy WLAN (2)
 Radiolinie (85)
 Routery (185)
 Routery ADSL (5)
-Światłowody (1707)
+Światłowody (1709)
 Switche (683)
-Szafy rack 10/19 cali (504)
+Szafy rack 10/19 cali (503)
 Telewizja cyfrowa DVB-T (69)
 VoIP (78)
 Zasilanie (832)
@@ -53,7 +53,7 @@ MikroTik (405)
 Solarix (140)
 Teltonika (401)
 Tenda (175)
-TP-Link (484)
+TP-Link (487)
 Ubiquiti (805)
 ♻️ Towary refurbished (2)
 Wybierz producenta
@@ -187,7 +187,7 @@ Signamax (1)
 Simet (1)
 Solarix (150)
 SparkLAN (3)
-StalFlex (279)
+StalFlex (278)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
@@ -196,7 +196,7 @@ Tenda (222)
 Tinycontrol (71)
 Tonze (1)
 TotoLink (23)
-TP-Link (586)
+TP-Link (589)
 Tracer (11)
 Tracom (45)
 Trans-Data (16)
@@ -291,58 +291,66 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
+Grandstream GWN7052
+195,57 zł z VAT
+242,09 zł
+159,00 zł netto
+szt
+Najniższa cena z 30 dni: 242,09 zł
 WYPRZEDAŻ
-MikroTik zasilacz 24V 2.5A do CCR1009 (24V2APOW)
-60,27 zł z VAT
-67,53 zł
-49,00 zł netto
+IP-COM Pro-S8-150W
+564,57 zł z VAT
+629,70 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 67,53 zł
-Panel Tornado Max 23
-73,80 zł z VAT
-120,54 zł
-60,00 zł netto
+Najniższa cena z 30 dni: 629,70 zł
+WYPRZEDAŻ
+Option QSFP+ 40G Direct Attach Passive Copper Cable (DAC), 1m
+104,55 zł z VAT
+137,76 zł
+85,00 zł netto
 szt
-Najniższa cena z 30 dni: 120,54 zł
-Drzwiczki rewizyjne, 400x300
-60,27 zł z VAT
-70,11 zł
-49,00 zł netto
+Najniższa cena z 30 dni: 137,76 zł
+NOWOŚĆ WYPRZEDAŻ
+Ubiquiti UniFi 5G Max (U5G-Max)
+2 015,97 zł z VAT
+2 162,39 zł
+1 639,00 zł netto
 szt
-Najniższa cena z 30 dni: 70,11 zł
-Tenda N3L-16H 16-kanałowy sieciowy rejestrator wideo HD
-276,75 zł z VAT
-308,79 zł
-225,00 zł netto
+Najniższa cena z 30 dni: 2 162,39 zł
+IP-COM Pro-S24-410W
+1 291,50 zł z VAT
+1 620,53 zł
+1 050,00 zł netto
 szt
-Najniższa cena z 30 dni: 308,79 zł
-Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
-153,75 zł z VAT
-184,32 zł
-125,00 zł netto
+Najniższa cena z 30 dni: 1 620,53 zł
+WYPRZEDAŻ
+USR-IO4040
+97,17 zł z VAT
+123,50 zł
+79,00 zł netto
 szt
-Najniższa cena z 30 dni: 184,32 zł
-ExtraLink 8F Cable (FRP indoor/ outdoor)
-0,98 zł z VAT
-1,29 zł
-0,80 zł netto
-szt
-Najniższa cena z 30 dni: 1,29 zł
+Najniższa cena z 30 dni: 123,50 zł
 Najnowsze propozycje
 NOWOŚĆ
-Obudowa hermetyczna słupowa 300x200x400 (HGF-30/20/40)
-278,00 zł z VAT
-226,02 zł netto
+MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
+1 295,68 zł z VAT
+1 053,40 zł netto
+szt
+NOWOŚĆ
+MikroTik XS+31LC40D SFP/SFP+/SFP28 1/10/25G, SM LC, 1310nm, 40km
+823,52 zł z VAT
+669,53 zł netto
 szt
 NOWOŚĆ
 Teltonika ATC774 (ATC774-QMA50)
-469,63 zł z VAT
-381,81 zł netto
+470,68 zł z VAT
+382,67 zł netto
 szt
 NOWOŚĆ
 Teltonika KeepCam (KEPCAMAAAA01)
-469,63 zł z VAT
-381,81 zł netto
+1 198,09 zł z VAT
+974,06 zł netto
 szt
 NOWOŚĆ
 TP-Link EAP603-Outdoor
@@ -366,12 +374,8 @@ TP-Link VIGI adapter VMB-350
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-7 939,67 zł z VAT
-6 455,02 zł netto
-szt
-Uchwyt kablowy 40x60 (uniwersalny)
-3,49 zł z VAT
-2,84 zł netto
+7 949,42 zł z VAT
+6 462,94 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania
@@ -388,4 +392,3 @@ FedEx: od 14.90 PLN (netto)
 Paczkomat: od 14 PLN (netto)
 Poczta: zgodnie z cennikiem
 Zlokalizuj przesyłkę DHL
-Zlokalizuj przes

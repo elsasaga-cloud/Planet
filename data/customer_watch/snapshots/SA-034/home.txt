@@ -1,4 +1,4 @@
-# SA-034 rfog.pl · home · http://www.rfog.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SA-034 rfog.pl · home · http://www.rfog.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Transmisja światłowodowa i sieci światłowodowe. Światłowody, media konwertery, moduły SFP. Znakowanie zwierząt.
 Oferta
 O firmie
@@ -85,20 +85,20 @@ Ultra HD 8K przy 60Hz do transmisji na duże odległości, kabel światłowodowy
 Identyfikacja elektroniczna, transpordery, breloki, karty RFID, chip dla psa, czipowanie psów
 Bezprzewodowy system przywoławczy klientów dla gastronomii na 16 pagerów
 Urządzenie RF-REST-PAGER-16-CTL to bezprzewodowy system do przywoływania klientów w lokalach samoobsługowych,...
-Czytnik mikroczipów do identyfikacji elektronicznej zwierząt PetScan FDX-B
-Czytnik mikroczipów do identyfikacji elektronicznej zwierząt PetScan RF-CNT102 jest następcą popularnego czytnika...
 Czytnik do identyfikacji psów i kotów PetScan BLUETHOOT (NOWOŚĆ!)
 Czytnik mikroczipów u zwierząt PetScan RF CNT77-B
 Najmniejszy i najlżejszy z dostępnych na rynku czytników do...
-Czytnik do identyfikacji psów PetScan
-Czytnik mikroczipów PetScan RF CNT77
-Najmniejszy i najlżejszy z dostępnych na rynku czytników do identyfikacji...
 Czytnik do identyfikacji elektronicznej zwierząt PetScan RF-CNT82 FDX-B (NOWOŚĆ!)
 W celu zamówienia produktu zapraszamy na stronę
 Centralnej Bazy DanychZwierząt Oznakowanych Elektronicznie....
 Skaner All-in-One VF1 (NOWOŚĆ!)
 Skaner All-in-One VF1 dla biometrii i dokumentów
 Kluczowe Korzyści: DERMALOG VF1 to pierwszy na świecie skaner do...
+Czytnik mikroczipów ISO 11784/11785 standard FDX-A, FDX-B, HDX (NOWOŚĆ!)
+Czytnik mikroczipów PetScan RF-CNT104ub zaprojektowano do szybkiej i łatwej identyfikacji zwierząt posiadających...
+Czytnik mikroczipów FDX-B RF-PetScan-HALO-2-BLU
+W celu zamówienia produktu zapraszamy na stronę
+Centralnej Bazy DanychZwierząt Oznakowanych Elektronicznie....
 Współpraca:
 Oferta
 Reklamacje

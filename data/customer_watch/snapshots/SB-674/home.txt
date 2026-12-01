@@ -1,4 +1,4 @@
-# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Noxel.pl | Monitoring IP, szafy rack, termowizja, wideodomofony
 Zwroty i reklamacje: reklamacje@noxel.pl
 Skorzystaj z darmowej dostawy powyżej 299zł
@@ -76,10 +76,10 @@ Racktel
 979,00 zł
 Szafa RACK 27U 600×600 stojąca + akcesoria RL-6627SRE Racktel
 Racktel
-1499,00 zł Pierwotna cena wynosiła: 1499,00 zł. 1290,00 zł Aktualna cena wynosi: 1290,00 zł.
+1899,00 zł
 Szafa RACK 41U 600×600 stojąca + akcesoria RL-6641SRE Racktel
 Racktel
-1899,00 zł
+2329,00 zł
 Zestaw monitoringu Dahua 4 kamery 6MPx IP POE IPC-HFW1639TC-A-IL-0280B
 Dahua
 2480,00 zł
@@ -139,7 +139,7 @@ Dahua
 1499,00 zł Pierwotna cena wynosiła: 1499,00 zł. 1189,00 zł Aktualna cena wynosi: 1189,00 zł.
 Szafa RACK 42U 600×600 stojąca + akcesoria RL-6642SR Racktel
 Racktel
-2119,00 zł
+2389,00 zł
 Responsywne karty
 BESTSELLERY
 Zestawy szaf rack
@@ -192,23 +192,35 @@ Subskrybuj
 Dziękujemy za rejestrację!
 Nowości
 Poradniki
-Router na kartę SIM – jaki wybrać? Mobilne routery WiFi LTE, 5G i 4G
-Router na kartę SIM to idealne rozwiązanie dla tych, którzy potrzebują mobilnego i stabilnego dostępu do internetu. W zależności od Twoich potrzeb – od podstawowego...
+Zestaw monitoringu IP – kamera, rejestrator i zestaw kamer
+Zestaw monitoringu IP – kamera, rejestrator i zestaw kamer W skrócie – jaki zestaw monitoringu IP wybrać? Do typowego domu jednorodzinnego: zestaw przewodowy PoE z...
 Poradniki
-Niania elektroniczna Wi-Fi – na co zwrócić uwagę przy zakupie?
-W dzisiejszych czasach niania elektroniczna stała się nieocenionym wsparciem dla rodziców, którzy chcą mieć pewność, że ich pociecha jest bezpieczna, nawet gdy przebywają w innym...
+Jaka kamera na działkę? Ranking kamer do monitoringu zewnętrznego – jak wybrać kamerę na działkę bez prądu i internetu?
+Bezpieczeństwo na terenie rekreacyjnym to priorytet dla każdego właściciela. Niezależnie od tego, czy posiadasz domek letniskowy, czy typową działkę rekreacyjną, odpowiedni monitoring na działce pozwala...
 Poradniki
-Kamera do obserwacji zwierząt. Zobacz, co robi Twój pupil, gdy Cię nie ma!
-Coraz więcej właścicieli psów i kotów decyduje się na zakup kamer do monitorowania swoich zwierząt domowych. Dzięki takim urządzeniom jak Ezviz H6C i Ezviz TY2, możemy w łatwy...
+Kamera nie nagrywa na kartę SD – rozwiązanie problemu
+Brak zapisu nagrań przez kamerę na kartę SD to częsty problem, który pojawia się u osób, które niedawno zakupiły kamerę do wideomonitoringu z możliwością zapisu...
 Poradniki
-Szafa rack 19″ i 10″. Praktyczny przewodnik dla początkujących i profesjonalistów
-Szafy rackowe to kluczowy element w infrastrukturze IT oraz systemach telekomunikacyjnych, które pozwalają na efektywne przechowywanie, organizację oraz montaż urządzeń takich jak serwery, przełączniki, systemy...
+Monitoring w Twojej kieszeni – najlepsze aplikacje do obsługi kamer na smartfony!
+W dobie mobilnych technologii kontrola nad systemem monitoringu nie wymaga już fizycznej obecności przy rejestratorze czy komputerze. Dzięki nowoczesnym aplikacjom na smartfony możesz mieć stały...
+Rankingi
+Ranking kamer zewnętrznych do monitoringu 2025 | TOP 5 kamer IP
+Szukasz najlepszej kamery zewnętrznej do monitoringu swojego domu lub firmy? W 2025 roku na rynku dostępne są różnorodne modele, które łączą nowoczesne technologie z prostotą...
+Poradniki
+Wideodomofon IP – nowoczesna kontrola dostępu do Twojego domu!
+Wideodomofon IP stanowi nowoczesne rozwiązanie zapewniające podwyższony poziom bezpieczeństwa i komfortu w domach prywatnych oraz budynkach komercyjnych. Dzięki integracji z siecią IP umożliwiają nie tylko...
 Poradniki
 Jaki router Wi-Fi do domu? Wybierz sprzęt idealny do swojego mieszkania!
 W dzisiejszym świecie, gdzie każde urządzenie domowe wymaga połączenia z internetem, wybór właściwego routera Wi-Fi staje się kluczowy dla zapewnienia płynnej i stabilnej sieci w...
 Poradniki
-Wideodomofon IP – nowoczesna kontrola dostępu do Twojego domu!
-Wideodomofon IP stanowi nowoczesne rozwiązanie zapewniające podwyższony poziom bezpieczeństwa i komfortu w domach prywatnych oraz budynkach komercyjnych. Dzięki integracji z siecią IP umożliwiają nie tylko...
+Szafa rack 19″ i 10″. Praktyczny przewodnik dla początkujących i profesjonalistów
+Szafy rackowe to kluczowy element w infrastrukturze IT oraz systemach telekomunikacyjnych, które pozwalają na efektywne przechowywanie, organizację oraz montaż urządzeń takich jak serwery, przełączniki, systemy...
+Poradniki
+Kamera do obserwacji zwierząt. Zobacz, co robi Twój pupil, gdy Cię nie ma!
+Coraz więcej właścicieli psów i kotów decyduje się na zakup kamer do monitorowania swoich zwierząt domowych. Dzięki takim urządzeniom jak Ezviz H6C i Ezviz TY2, możemy w łatwy...
+Poradniki
+Niania elektroniczna Wi-Fi – na co zwrócić uwagę przy zakupie?
+W dzisiejszych czasach niania elektroniczna stała się nieocenionym wsparciem dla rodziców, którzy chcą mieć pewność, że ich pociecha jest bezpieczna, nawet gdy przebywają w innym...
 Strona główna
 Blog
 Menu

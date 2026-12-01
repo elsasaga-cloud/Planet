@@ -1,18 +1,75 @@
-# SB-402 sfpturkey.com.tr · home · https://www.sfpturkey.com.tr/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-402 sfpturkey.com.tr · home · https://www.sfpturkey.com.tr/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 SFP Turkey - SFP Çözüm Merkeziniz
 0555 090 87 37
 satis@sfpturkey.com.tr
-USD : 50.7716 TL
+USD : 50.9143 TL
 Bayi Girişi
 Ara
 0
 KAMPANYALI ÜRÜNLER
 Favori Ekle
-KASIM 2026 KAMPANYASI
-Talep Et
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-SX 850nm 550Mt SR MM LC DDM Industrial Grade
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM Industrial Grade
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-EX 1310nm 40Km ER SM LC DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-ZX 1550nm 80Km ZR SM LC DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1310nm TX/1550nm RX 5Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1550nm TX/1310nm RX 5Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1310nm TX/1550nm RX 20Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1550nm TX/1310nm RX 20Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1310nm TX/1550nm RX 40Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1550nm TX/1310nm RX 40Km SM LC DDM Bidirectional
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit RJ45 SFP Modül - 1000Base 10/100/1000 RJ45 100Mt (UTP-5) Transceiver
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-EZX 1550nm 120Km EZR SM DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-EZX+ 1550nm 160Km EZR+ SM DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu 100Mbit SFP Modül - 100Base-Lx 1310nm 10km SM DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu 100Mbit SFP Modül - 100Base-Fx 1310nm 2km SM DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu 100Mbit SFP Modül - 100Base-Sx 850nm 2km MM DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu 100Mbit Endüstriyel SFP Modül - 100Base FX 1310nm 2km SM DDM Industrial Grade
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-SX 850nm 550Mt SR MM LC DDM
+Sepete Ekle
 EN ÇOK SATAN ÜRÜNLER
 Favori Ekle
 GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1550nm TX/1310nm RX 5Km SM LC DDM Bidirectional
 Sepete Ekle
 Favori Ekle
 GENERIC Uyumlu 10 Gigabit SFP+ Modül - 10GBase-SX SR 850nm 300Mt MM LC DDM

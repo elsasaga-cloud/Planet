@@ -1,14 +1,14 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
 Ventas 835
 Videovigilancia 772
 Radiocomunicación 745
-Sistemas de Seguridad 601
+Sistemas de Seguridad 603
 Networking 595
 Control de acceso 439
-Wireless 370
+Wireless 371
 Intrusión 308
 Acceso 300
 Wi-Fi 221
@@ -23,21 +23,32 @@ Automatización 144
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog SYSCOM
+Sistemas de Seguridad Automatización e Intrusión
+Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
+Diez comunicadores DX FULL WIFI sin licencias ni pago mensual por comunicación, más la licencia anual de Securithor STPLUS para 200 cuentas. El paquete con el que una empresa de alarmas deja de subcontratar la recepción de señales.
+JE
+JOSE ERNESTO ARMENDARIZ GONZALEZ · Hoy
+Sistemas de Seguridad Wireless
+Caséta Wireless de Lutron: control de iluminación profesional sin obra
+MARVIN IRAM BARRIO GARCIA · Ayer
+Centrales de monitoreo Alarmas e Intrusión
+Cuántos operadores necesita tu central de monitoreo: cómo dimensionar Securithor
+JOSE ERNESTO ARMENDARIZ GONZALEZ · Ayer
+Flex PON Huawei: migrar a XGS-PON de 10 Gbps sin cambiar de OLT
+Zaira Romero · Ayer
 Control de acceso Grandstream
 Serie GDS372x de Grandstream: videoportero IP, control de acceso y cámara 2K en un solo equipo
-Los GDS3725, GDS3726 y GDS3727 integran cámara 4 MP con WDR de 120 dB, lector RFID/NFC/BLE 5.0 y extensión SIP en una sola placa IP66. Administración remota desde SecureAccess, GDS Manager o GDMS, con salida ONVIF Profile S hacia el VMS existente.
-RC
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 3 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 4 días
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
-Cecilia Martinez · hace 6 días
+Cecilia Martinez · hace 1 semana
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
-Cecilia Martinez · hace 6 días
+Cecilia Martinez · hace 1 semana
 videoconferencia Jabra
 Jabra PanaCast 40 VBS: 180° de visión y Android 13 para salas pequeñas
-ADRIAN ALEJANDRO CHAVIRA LOPEZ · hace 6 días
+ADRIAN ALEJANDRO CHAVIRA LOPEZ · hace 1 semana
 Networking Wireless
 Caso de éxito: Wi-Fi para 45.000 personas en los estadios de Quito con Grandstream GWN
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 6 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 1 semana
 BioStation 3 Max: rostro, huella, QR y tarjetas en una sola terminal de acceso
 Zaira Romero · hace 1 semana
 ROKU SmartTV QLED 58 pulgadas: 4K UHD y Dolby Audio para espacios que exigen presencia
@@ -46,17 +57,6 @@ Amplificador EPW240E de 240W: red, WiFi y Bluetooth para audio comercial
 Adan Corona · hace 1 semana
 LP1TVBOX: el set-top box Android TV 14 que lleva 4K y gestión remota a tu red IPTV
 Adan Corona · hace 1 semana
-NAS Synology DS925+: 4 bahías, doble 2.5GbE y DSM para centralizar datos críticos
-Adan Corona · hace 1 semana
-Networking TP-Link
-Omada SD-WAN: cómo conectar sucursales sin depender de MPLS
-Víctor Villarreal · hace 1 semana
-Networking TP-Link
-Caso de éxito: cómo Margaritaville Island Reserve unificó su red con TP-Link Omada
-Víctor Villarreal · hace 1 semana
-Energía Solar shelly
-Victron Energy + Shelly: cuando sobra sol, la casa lo aprovecha sola
-MARVIN IRAM BARRIO GARCIA · hace 1 semana
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM

@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -31,72 +31,74 @@ Kontakty
 Přihlásit se
 Vyberte si pobočku
 Brno - Kšírova (centrála)
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Brno - Řečkovice
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Blansko
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Bystřice nad Pernštejnem
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Čáslav
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Česká Třebová
-Otevřeno do
+Zavřeno · otevíráme zítra od
+11. 12. 7.00-15.00
 Hradec Králové
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Hustopeče
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Chotěboř
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Jevíčko
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Kladno
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Kroměříž
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Liberec
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Pardubice
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 13 - Stodůlky
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 4 - Spořilov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 9 - Horní Počernice
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Prostějov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Rychnov nad Kněžnou
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Sokolov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Svitavy
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Šenov u Nového Jičína
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Tišnov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 4. 12. od 11.00 hod INVENTURA
 Trutnov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Třebíč
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Uherské Hradiště
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Uherské Hradiště - Jaktáře
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Velké Meziříčí
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Vysoké Mýto
-Otevřeno do
+Zavřeno · otevíráme zítra od
+11. 12. 6.30-11.30, 12.30-14.30
 Zábřeh
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Zastávka u Brna
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Zlín
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Žďár nad Sázavou
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Mapa poboček
 Hledat
 Zapnout/vypnout vyhledávací panel
@@ -558,33 +560,3 @@ Další kategorie
 Svazkovací spirály
 Kabelová oka
 Kabelové spojky
-Izolační pásky
-Teplem smrštitelné trubice
-Izolační trubičky
-Kabelové dutinky
-Kabelové kolíky
-Kabelové konektory a fastony
-Přípojnicové systémy
-Kabely USB, audio a video
-Kabely CINCH
-Kabely JACK
-Kabely SCART
-Kabely USB
-Kabely a redukce HDMI
-Vybraní výrobci
-Pečlivě vybíráme výrobce, kteří splňují naše nároky na kvalitu, spolehlivost a inovace.
-O partnerství
-Měření a regulace
-Regulace
-Řídící systémy MaR
-Ekvitermní regulace
-Regulace tlaku - manostaty
-Regulace teploty - termostaty
-Regulace vlhkosti
-Čidla tlaku
-Další kategorie
-Čidla teploty
-Čidla vlhkosti
-Čidla kvality vzduchu
-Průtok a hladina
-Ostatní regulace

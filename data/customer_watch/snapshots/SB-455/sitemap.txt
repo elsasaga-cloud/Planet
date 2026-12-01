@@ -1,4 +1,4 @@
-# SB-455 maxlink.cz · sitemap · https://www.maxlink.cz/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-455 maxlink.cz · sitemap · https://www.maxlink.cz/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
 	http://www.maxlink.cz/en/
 	http://www.maxlink.cz/cs/
 	http://www.maxlink.cz/en/where-to-buy

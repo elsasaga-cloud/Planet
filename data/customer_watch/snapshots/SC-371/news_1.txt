@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-01T19:35:38Z · HTTP 200
 Security Camera News
 Visiotech | Security Systems Supplier
 Products IP
@@ -16,7 +16,7 @@ Robotics
 Energy
 IoT
 Smart Home
-Smartphone y oficina
+Smartphone and Office
 Outdoor
 Accessories
 Public Address system
@@ -663,7 +663,7 @@ Robotics
 Energy
 IoT
 Smart Home
-Smartphone y oficina
+Smartphone and Office
 Outdoor
 Accessories
 Public Address system

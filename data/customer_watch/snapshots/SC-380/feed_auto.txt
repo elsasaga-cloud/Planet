@@ -1,4 +1,6 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+Tue, 01 Dec 2026 07:27:31 GMT	[펌웨어] ipTIME 유무선 공유기 펌웨어 16.01.6 배포	https://iptime.com/notices/28040
+Tue, 01 Dec 2026 07:27:31 GMT	[펌웨어] ipTIME 공유기 펌웨어 16.01.6	https://iptime.com/support/downloads/28039
 Mon, 30 Nov 2026 02:22:04 GMT	[무선랜카드] ipTIME AX2000T-UA2 사용설명서	https://iptime.com/support/downloads/28037
 Fri, 27 Nov 2026 07:03:51 GMT	[ipTIME NAS] 단종 NAS와 후속 모델 대응표	https://iptime.com/support/faq/28035
 Fri, 27 Nov 2026 00:59:15 GMT	[펌웨어] ipTIME C300E 펌웨어 37.2.15	https://iptime.com/support/downloads/28034
@@ -47,5 +49,3 @@ Fri, 20 Nov 2026 01:32:52 GMT	[ipTIME NAS] 3-2-1 백업으로 데이터 지키�
 Fri, 20 Nov 2026 01:11:40 GMT	[고객지원] 구매 직후 불량일 때 교환은 어디서 하나요?	https://iptime.com/support/faq/27990
 Fri, 20 Nov 2026 01:10:27 GMT	[ipTIME NAS] 사용자 계정 만들고 폴더별 권한 설정하기	https://iptime.com/support/faq/27989
 Fri, 20 Nov 2026 01:05:31 GMT	[ipTIME 공유기] 카페·식당 손님용 와이파이 운영 방법	https://iptime.com/support/faq/27988
-Fri, 20 Nov 2026 00:59:29 GMT	[ipTIME 스위칭 허브] 거실 TV·게임기·PC를 유선으로 연결하는 구성	https://iptime.com/support/faq/27987
-Fri, 20 Nov 2026 00:59:29 GMT	[ipTIME NAS] 다른 NAS나 외장하드에서 ipTIME NAS로 데이터 옮기기	https://iptime.com/support/faq/27986

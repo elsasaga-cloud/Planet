@@ -1,4 +1,4 @@
-# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Industrial Controls Distributor | Marshall Wolf Automation
 Free Shipping For Online Orders Over $350* Learn More!
 About Us
@@ -237,6 +237,14 @@ Add to Cart
 $684.90
 Add to Cart
 Available Now!
+Dart Controls
+SA-STOK-WO
+5K Ohm Speed Pot Kit, 8.75" Leads, Knob, & Dial, Use When You Need an Input Device to Set Speed in VFD Applications, Ideal for Panel Mounting
+$36.00
+Add to Cart
+$36.00
+Add to Cart
+Available Now!
 Novus
 8103000002
 N1030-PR, 100-240VAC/DC
@@ -246,6 +254,15 @@ Add to Cart
 $65.00
 Add to Cart
 Available Now!
+Dart Controls
+15DVE
+DC Speed Control, NEMA 4 Enclosed
+DC Speed Control, NEMA 4 Enclosed, 120/240VAC Supply Voltage, 90/180VDC Motor Voltage, 1/50 to 1/4hp 120VAC/90VDC, 1/25 to 1/2hp 240VAC/180VDC, 3ADC Current
+$207.20
+Add to Cart
+$207.20
+Add to Cart
+Available Now!
 Leuze
 53800203
 RSL410-L/CU408-M12, | Limited Stock Savings: 10 units available at this price
@@ -253,15 +270,6 @@ Safety Laser Scanner, 0-20m Operating Range, 24VDC, 4-Pin, M12, Non-Cancellable 
 $1,305.33
 Add to Cart
 $1,305.33
-Add to Cart
-Available Now!
-Dart Controls
-153D-200C
-Replacement for 151D-100C
-DC Motor Speed Control, 120/240VAC Dual Supply Voltage, 50/60Hz, 0-90/180VDC Motor Voltage, 6 Amp, 1/50-1/2hp (90V), 1/25-1hp (180V), Open Chassis, 5K ohm Speed Potentiometer Kit Included, 150 Series
-$184.00
-Add to Cart
-$184.00
 Add to Cart
 Available Now!
 Pfannenberg
@@ -325,13 +333,6 @@ VFD, 20hp, 30A, 380-480V, 3 Phase Input/Output, Keypad, Potentiometer, Disconnec
 $2,390.42
 Add to Cart
 $2,390.42
-Add to Cart
-Patlite
-LR6-302W5BK-RYG
-Stack Light, Andon, Ø60mm, LED, 24VDC, Buzzer, Multi-Mount 1/2" NPT Socket and M30 External Threads, 5-Pin M12 Connector, Black Body, 3 Tier: Red, Amber and Green LEDs (Supports up to 3 LEDs and Buzzer), IP65
-$187.85
-Add to Cart
-$187.85
 Add to Cart
 Proudly independent and women-owned distributor since 1984. Learn more.
 Overstock Items Shop All Overstock
@@ -453,9 +454,9 @@ Add to Cart
 Teco Westinghouse
 JN5-DIN-L01
 L510 Accessory, DIN RAIL
-$15.31
+$14.58
 Add to Cart
-$15.31
+$14.58
 Add to Cart
 Pizzato
 FA 4501-2SH-EX5

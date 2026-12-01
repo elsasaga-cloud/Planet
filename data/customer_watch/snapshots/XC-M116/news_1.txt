@@ -1,4 +1,4 @@
-# XC-M116 QL3D · news_1 · https://ql3d.fr/actualit%C3%A9s/category/1_home.html · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M116 QL3D · news_1 · https://ql3d.fr/actualit%C3%A9s/category/1_home.html · fetched 2026-12-01T19:35:38Z · HTTP 200
 Toutes les catégories
 Accueil
 - Produits
@@ -394,6 +394,9 @@ Mon compte
 Actualités
 Blog
 Actualités
+01/12/2026
+Surveillance de salle serveurs autonome
+Température, humidité, incendie : comment surveiller une salle serveur à [...]
 23/11/2026
 Edge2Cloud : vos données Modbus dans le cloud, directement depuis le routeur Robustel.
 Compteurs, centrales de mesure, onduleurs, variateurs : vos équipements [...]
@@ -409,9 +412,6 @@ Mi-octobre 2026, des centaines de supermarchés français ont découvert au [...
 23/10/2026
 QL3D sera présent au salon Data Centre World Paris 2026 avec AKCP
 AKCP x QL3D ont le plaisir de vous inviter à les rejoindre au salon Data [...]
-22/10/2026
-Surveillance environnementale : anticiper plutôt que subir les pannes de climatisation et de secteur (cas client)
-Pour un grand groupe hospitalier francilien, une solution de monitoring a [...]
 1
 2
 3
@@ -419,10 +419,10 @@ Pour un grand groupe hospitalier francilien, une solution de monitoring a [...]
 5
 Suivant
 Catégorie
-Actualités (49)
+Actualités (52)
 Produits (4)
 Les produits en un clin d'oeil (1)
-Cas clients (3)
+Cas clients (4)
 Evènements (3)
 Blog constructeurs (8)
 Guides (1)
@@ -432,6 +432,7 @@ Août
 Septembre
 Octobre
 Novembre
+Décembre
 2025
 Janvier
 Février
@@ -456,10 +457,10 @@ Utiliser un serveur SMTP public : Non recommandé
 Ethiopian Airlines améliore la logistique de la chaîne du froid grâce aux appareils STE2 R2 et au portail SensDesk (Article HW group)
 08/12/2023
 Articles récents
+Surveillance de salle serveurs autonome
+01/12/2026
 Edge2Cloud : vos données Modbus dans le cloud, directement depuis le routeur Robustel.
 23/11/2026
-Cas client QL3D – Éditeur de logiciel HACCP : plus de 30 000 capteurs Dragino D20-LB
-03/11/2026
 Tags Post
 ste2
 surveillance
@@ -701,4 +702,6 @@ Accueil
 --- Switches PTP IEEE 1588 (Transparent & Boundary Clock)
 -- Débitmétrie & comptage
 --- Compteurs d’eau
---- 
+--- Compteurs d’énergie
+--- Débitmètres grands diamètres
+--- Vannes motorisées IoT

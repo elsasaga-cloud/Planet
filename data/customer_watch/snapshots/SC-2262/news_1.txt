@@ -1,205 +1,342 @@
-# SC-2262 1st-embedded.com · news_1 · https://1st-embedded.com/en_US/blog/1 · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2262 1st-embedded.com · news_1 · https://1st-embedded.com/en_US/blog/1 · fetched 2026-12-01T19:35:38Z · HTTP 200
 Embedded PCs/Boards,5G Router,IIoT Gateway | 1ST-embedded-Blog
-Navigationsmenü umschalten
-Home
+Skip to Content
 Products
 Blog
+About 1ST-embedded
 Contact us
-My Cart
+0
++49 40 7003550
+English (US)
+Deutsch
 Sign in
-Prev
+Contact Us
+0
+Products
+Blog
+About 1ST-embedded
+Contact us
++49 40 7003550
+English (US)
+Deutsch
+Sign in
+Contact Us
+1ST-embedded blog
+News and Tips on Industrial PC, Network Security, AI and IoT
+NVIDIA Makes It Possible: Edge AI Computer with 2.070 TFLOPS and Agent
+by 1ST-embedded GmbH, Jelena Dronowa
+Nov 20, 2026
+0
+52
+AI performanceup to 2070 TFLOPS Compact, energy-efficient, reliable in harsh environments Contact 1ST-embedded experts Last updated: 11/20/2026 The robust industrial PC from JHC Technology Development...
+Read more
+Industrial High-Speed Smart LTE Router with 4x PoE
+by 1ST-embedded GmbH, Sven Trommer
+Nov 19, 2026
+0
+61
+Rugged Industrial PoE Router What features does the Robustel Industrial PoE Router R2120 have? 5x GB-LAN with 4x PoE-PSE, Dual-SIM, 2x DI/DO, RS485 Reliable, robust and smart Contact 1ST embedded expe...
+Read more
+Edge AI Computers: Energy-Efficient, Fast, Secure
+by 1ST-embedded GmbH, Jelena Dronowa
+Nov 18, 2026
+0
+61
+4x Edge AI Computers with NVIDIA® Modules and ARM® Cortex®-A78AE CPUs AI performance up to 275 TOPS Real-time data processing on-site reduces dependencies on the cloud even in harsh environments. Cont...
+Read more
+Network security by monitoring of production networks
+by 1ST-embedded GmbH, Jelena Dronowa
+Nov 17, 2026
+0
+49
+Monitoring in Industry 4.0 Network security through monitoring of production networks Contact 1ST-embedded experts Last updated: 11/17/2026 Are you interested in ensuring that your operational data or...
+Read more
+Are you looking for a fanless miniPC for 24/7?
+by 1ST-embedded GmbH, Jelena Dronowa
+Nov 16, 2026
+0
+56
+4 Fanless mini PCs with Intel® Celeron® J6412 CPU The powerful compact box PCs. Flexible installation: VESA, wall, DIN rail, desktopmounting. Contact the 1ST-embedded experts Last updated: 11/16/2026 ...
+Read more
+A Cost-Effective Way to Get More Mobile Bandwidth
+by 1ST-embedded GmbH, Jelena Dronowa
+Nov 9, 2026
+0
+49
+Rugged 5G Router for Secure IoT Applications Global 5G/4G, 2x LAN, Dual-SIM, 6x antennas, IP30 5G and Wi-Fi with auto-failover Contact 1ST-embedded experts The R5020 Lite router is the perf...
+Read more
+Success and failure of fanless PCs in industrial applications.
+by 1ST-embedded GmbH, Jelena Dronowa
+Oct 12, 2026
+0
+57
+The operation of fanless PCs in industrial applications The success of their use depends heavily on the requirements of the application and environment. SShock and vibration resistance, protection cla...
+Read more
+Mini-ITX Boards: Advantages and Disadvantages of Industrial Use
+by 1ST-embedded GmbH, Jelena Dronowa
+Oct 12, 2026
+0
+69
+Industry Requirements for Mini-ITX Boards Industrial Features of Mini-ITX Boards The following requirements are essential: Power supply, energy efficiency, robustness, interfaces, memory, lifecycle, m...
+Read more
+Important Aspects for the Trouble-Free Use of Fanless PCs
+by 1ST-embedded GmbH, Sven Trommer
+Oct 9, 2026
+0
+56
+Mindmap of the Key Aspects in the Use of Fanless PCs Sufficient heat dissipation, good air circulation, the right selection of temperature-resistant components Contact 1ST-embedded...
+Read more
+Are your production networks adequately protected?
+by 1ST-embedded GmbH, Sven Trommer
+Oct 8, 2026
+0
+43
+2U Network Security Appliance Industrial Network Security 2U Rackmount Network Appliance with modular hardware concept for up to 32 LAN ports, redundant power supply, extended temperature range Contac...
+Read more
+Important technical characteristics of 5G routers for industrial use
+by 1ST-embedded GmbH, Jelena Dronowa
+Sep 7, 2026
+0
+48
+What technical featuresof 5G routers are important for use in industry? Robustness, 5G mobile characteristics, 3GPP standards, network slicing, connectivity and interfaces, network security, high avai...
+Read more
+Fanless embedded box PC with 6x Gb Ethernet as a NSA
+by 1ST-embedded GmbH, Sven Trommer
+Sep 2, 2026
+0
+52
+6x GbENetwork Security Appliance Fanless Industrial Network Security Appliance Contact 1ST-embedded Thefanless industrial PC 1ST-FFW-BT6LV with Intel ® Celeron® J1900 Quadcore processor and 6x Intel ®...
+Read more
 1
 2
-Next
-1ST-embedded Blog
-Industrial Network Security Solutions, Secure Industrial Monitoring and other News
-Important technical characteristics of 5G routers for industrial use
-What technical features of 5G routers are important for use in industry? ** *Ruggedness, 5G mobile characteristics, 3GPP standards, network slici...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— September 2026
-— 1061
-Ansichten
-5G Industrial Routers – EU Compliance at a Glance
-What government regulations and certifications for 5G industrial routers are important in the EU? ** * Government regulations, standards & certific...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— July 2026
-— 1944
-Ansichten
-Mini-ITX boards: Advantages and Disadvantages of Industrial Use
-Industry requirements for Mini-ITX boards ** * Industrial features of Mini-ITX boards * The following requirements are essential:Power Supply, Ener...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— February 2026
-— 3116
-Ansichten
-Efficient Setup for 5G Outdoor Application
-Setup for 5G Outdoor Application ** * These three offer a very efficient solution for lossless 5G reception * The 5G router is integrated directly ...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— January 2026
-— 10149
-Ansichten
-Success and failure of fanless PCs in industrial applications
-The operation of fanless PCs in industrial applications ** * The success of their use depends heavily on the requirements of the application and en...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— December 2025
-— 3763
-Ansichten
-Important aspects for trouble-free use of fanless PCs
-Mind map on the most important aspects of using fanless PCs ** * Sufficient heat dissipation, good air circulation and the correct selection of temp...
-1ST-embedded GmbH, Sven Trommer
-— November 2025
-— 4372
-Ansichten
-2U Network Security Appliance and 5G Backup Route
-2U Network Security Appliance and 5G Backup Route ** * NSA with up to 32 LAN ports and * Robustel R5010 Rugged 5G Industrial Cellular Router Contact...
-1ST-embedded GmbH, Sven Trommer
-— October 2025
-— 8274
-Ansichten
-Edge AI Computers that are fast, save energy and increase data security at the same time
-4x Edge AI Computer with NVIDIA® modules and ARM® Cortex®-A78AE CPUs ** * AI performance up to 275 TOPS * Real-time data processing at edge reduces ...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— May 2025
-— 6537
-Ansichten
-Are you looking for a fanless miniPC for 24/7?
-4 Fanless mini PCs with Intel® Celeron® J6412 CPU ** * The powerful compact box PCs * Flexible installat...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— April 2024
-— 11212
-Ansichten
-A cost-efficient way to get more cellular bandwidth
-Rugged Router for secure IoT applications [1] ** * Global 5G/4G, 2x LAN, Dual SIM, 6x Antennas, IP30 * 5G and WiFi with auto-failover Contact 1ST-em...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— March 2023
-— 10597
-Ansichten
-Hopeful start to 2023!
-The past year was very challenging for all of us, but thanks to your support and cooperation we were able to remain successful even in difficu...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— January 2023
-— 8979
-Ansichten
-Are you looking for a rugged Tablet PC for harsh industrial use?
-Rugged 10" Android Industry and Outdoor Tablet [1] ** Octa-core Qualcomm® MSM8953 CPU, 1000 cd/m², MIL-STD-810G, IP68 * None [2] * strong in commun...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— May 2022
-— 10572
-Ansichten
-Successful start to 2022!
-We all look back on another turbulent year that has presented us with major challenges. We wish you relaxing holidays, health, serenity and lots of st...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— December 2021
-— 10040
-Ansichten
-Why Rugged Industrial Computer KMDA-5921-S002 is best suited
-The embedded Box-PC with 4 PCIe expansion slots [1] ** Intel® 8th/9th Gen. Coffee Lake LGA1151, 3x LAN, 8x USB, 16-bit Iso. DIO * *high performance...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— August 2021
-— 12593
-Ansichten
-Best wishes for 2021!
-* * We wish you relaxing holidays, health, serenity and a lot of strength for the challenges in 2021! We thank you for your trust and the pleasant co...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— December 2020
-— 10107
-Ansichten
-Industrial LTE router with PoE and two 4G modules
-Robuster LTE Industrie-Router***Welche Ausstattung hat der Robustel R2000 Dual Industrie-Mobilfunk-Router?* 4x PoE-Ports, 1x WAN, Dual-SI...
-1ST-embedded GmbH, Sven Trommer
-— July 2020
-— 19397
-Ansichten
-Make the best out of 2020!
-** * * We wish everyone a relaxing holiday and many happy moments in 2020, because happy people make the best of every situation! We would like t...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— December 2019
-— 11183
-Ansichten
-Are your Production Networks protected sufficiently?
-2U Network Security Appliance [1] ** *Industrial Network Security* 2U Rackmount Network Appliance with modular Hardware Concept up to 32 LAN ports, ...
-1ST-embedded GmbH, Sven Trommer
-— November 2019
-— 15950
-Ansichten
-Monitoring for production networks - more relevant than ever: for which goals and by what means?
-Monitoring in the Industry 4.0 ** Network security by monitoring of production networks Contact 1ST-embedded [1] Are you interested in ensuring ...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— April 2019
-— 12896
-Ansichten
-﻿New Year's wishes from 1ST-embedded-Team
-** We wish our customers, prospective customers and suppliers a successful and motivated 2019! Our customers get from us, among ot...
-1ST-embedded GmbH, Jelena Dronowa, Head of Digital Media
-— January 2019
-— 12182
-Ansichten
 About us
-1ST-embedded
-GmbH specializes in embedded computer systems, embedded computer boards,
-network security appliances, industrial routers and IOT gateways,
-industrial network solutions and opto-electronic components.
-Our Blogs
-1ST-embedded Blog
-Tags
+1ST-embedded GmbH specializes in embedded computer systems, embedded computer boards, network security appliances, industrial routers, IoT gateways, industrial network solutions and optoelectronic components.
 Archives
-2026
-September 1
-July 1
-February 1
-January 1
+All dates
+December
 2025
-December 1
-November 1
-October 1
-May 1
-2024
-April 1
-2023
-March 1
-January 1
-2022
-May 1
-2021
-December 1
-August 1
-2020
-December 1
-July 1
-2019
-December 1
-November 1
-April 1
-January 1
-2018
-July 1
-May 3
-1ST-embedded Products and Services
-Home
+January
+2026
+July
+2026
+September
+2026
+October
+2026
+November
+2026
+1ST-embedded products and services
+Industrial computers
+Fanless Embedded Computers
+AI-Computer
 Industrial Computer with active Cooling
-Fanless Embedded Computer
-Industrial Cellular Router
-Network Security Appliances
-Embedded Motherboards
-Industrial Ethernet Switches
-Fiberoptic Transceiver and Cables
-Rugged Industrial Tablet PCs
-Panel PC
-Industrial Monitors
+Embedded motherboards
+Network security appliances
+Industrial cellular routers
+Industrial Ethernet switches
+Rugged industrial tablet PCs
+Panel PCs
+Industrial monitors
+Optical transceivers and fiber optic cables
 Accessories
+Copyright® 2010 - 2026
+1ST-embedded GmbH
 Contact and Informations
 Contact
 Shipping and payment Terms
-General Terms and conditions
-Privacy Statement
+Terms and Conditions
+Privacy Policy
 Imprint
-News
-+49407003550
+Contact
 info@1ST-embedded.com
-1ST-embedded GmbH
-- About 1ST-embedded GmbH
-Our innovative and dedicated team specializes in computer components and systems for use in the industry.
-We are happy to advise you without obligation on the selection of a suitable system platform for your application and support you in your projects with our expertise and services.
-You as a customer are at the center of our activity with your special requirements and you determine the depth of our cooperation: from the delivery of individual boards or components through pre-qualified systems to customer-specific system solutions.
-English
-Deutsch
-Copyright © 1ST-embedded GmbH
++49 40 7003550
+Follow us:
+​
+About 1ST-embedded GmbH
+Our innovative and dedicated team specializes in computer components and systems for industrial applications.
+We are pleased to offer you non-binding advice in selecting a system platform suitable for your application and to support you in your projects with our expertise and services.
+You, as the customer, are at the center of our activities with your specific requirements, and you determine the depth of our collaboration: from the delivery of individual boards or components to pre-qualified systems and customized system solutions.
+Sales only to companies, traders, freelancers, and public institutions. No sales to consumers as defined by §13 BGB. All prices listed are plus statutory VAT.
+Cookie Policy
+Cookie Preferences
+We ask before we track you
+Cookies that are strictly necessary keep this site working and are always on. For anything else we need your permission. You can change your mind at any time.
+Read our cookie policy
+Refuse all
+Accept all
+Manage choices
+Keep my choice
+Your cookie choices
+Pick the purposes you agree to. Nothing optional runs until you save.
+Strictly necessary
+Needed for the site to work: signing in, keeping your cart, remembering your language and recording the cookie choice you make here. These cannot be switched off.
+Cookies used (19)
+Name
+Provider
+Purpose
+Retention
+_GRECAPTCHA
+Google Ireland Limited
+Set by reCAPTCHA when a form is protected against automated abuse, to tell a person from a script.
+6 months
+cids
+This website
+Remembers which company's data you are working in, on multi-company sites.
+1 year
+color_scheme
+This website
+Holds whether the interface is drawn light or dark.
+1 year
+current_action
+This website
+Remembers which screen you had open, so a reload puts you back where you were.
+Session
+current_lang
+This website
+Remembers the language the screen you had open was shown in.
+Session
+current_state
+This website
+Remembers the state of the screen you had open, such as filters.
+Session
+frontend_lang
+This website
+Remembers the language you chose so pages are served in it.
+1 year
+legacy_multi_tab
+This website
+A shared scratchpad your open tabs read, holding things like the last notification each of them has seen.
+Until the browser storage is cleared
+menu_id
+This website
+Remembers which menu you were in.
+Session
+muk_cookie_consent
+This website
+Stores the cookie choice you made here, so you are not asked again on every page.
+6 to 24 months, depending on your region
+multi_tab_service
+This website
+Elects one of your open tabs to hold the connection that delivers live updates, so the others do not each open one of their own.
+Until the browser storage is cleared
+presence.focus
+This website
+Records when this tab was last active, so messages reach a window you are actually using and an idle session can be timed out.
+Until the browser storage is cleared
+session_id
+This website
+Identifies your browsing session so the server can keep you signed in and keep your basket.
+7 days of inactivity
+survey_<token>
+This website
+Remembers the survey you are part way through, so closing the tab does not lose your answers.
+24 hours
+tz
+This website
+Holds your time zone so dates and times are shown correctly.
+Session
+web.lastConnectedUser
+This website
+Remembers who signed in last, so the sign-in screen can offer that account again instead of an empty form.
+Until the browser storage is cleared
+webclient_menus
+This website
+Stores a copy of the menu so screens open without fetching it again.
+Until the menu changes
+website_cookies_bar
+This website
+Mirrors your choice for parts of Odoo that read the built-in consent cookie.
+6 to 24 months, depending on your region
+website_sale_cart_quantity
+This website
+Holds how many items your basket contains, so the header count is right before the page has finished loading.
+Session
+Functional
+Remember choices you make so the site can behave the way you prefer, such as a chat widget or an embedded map. Refusing these keeps the site working, with fewer conveniences.
+Cookies used (3)
+Name
+Provider
+Purpose
+Retention
+appointment
+This website
+Remembers what you already typed into a booking form and which upcoming appointment notice you dismissed.
+Until the browser storage is cleared
+im_livechat
+This website
+Keeps a live chat going: which conversation is yours, who you spoke to last and whether the window was already offered to you.
+Up to 7 days
+pwaService.installationState
+This website
+Remembers whether you were already offered to install this site as an app, so the offer is not repeated once you have answered it.
+Until the browser storage is cleared
+Statistics
+Help us understand how the site is used, by collecting visit and interaction data. This is used to improve the site, not to advertise to you.
+Cookies used (2)
+Name
+Provider
+Purpose
+Retention
+_ga
+Google Ireland Limited
+Distinguishes visitors for Google Analytics reporting.
+2 years
+_gid
+Google Ireland Limited
+Distinguishes visitors for Google Analytics reporting.
+24 hours
+Marketing
+Used to measure advertising and to show you relevant adverts on this and other sites. This is the category that involves sharing data with advertising partners.
+Cookies used (11)
+Name
+Provider
+Purpose
+Retention
+VISITOR_INFO1_LIVE
+Google Ireland Limited
+Estimates your bandwidth on pages with an embedded YouTube video, and is used for advertising.
+6 months
+YSC
+Google Ireland Limited
+Records a unique identifier for your session to count video views.
+Session
+bcookie
+LinkedIn Ireland Unlimited Company
+Identifies your browser for LinkedIn advertising and analytics.
+1 year
+forum_welcome_message
+This website
+Remembers that you closed the welcome message on the forum, so it is not shown to you again.
+1 year
+fr
+Meta Platforms Ireland Limited
+Used by Meta to deliver and measure advertising.
+3 months
+odoo_utm_campaign
+This website
+Remembers which campaign brought you here, so a later enquiry can be attributed to it.
+31 days
+odoo_utm_medium
+This website
+Remembers which medium brought you here, for campaign attribution.
+31 days
+odoo_utm_source
+This website
+Remembers which source brought you here, for campaign attribution.
+31 days
+rule_ids
+This website
+Records which lead-generation rules have already fired for you, so the same rule does not report your visit twice.
+Session
+social_push_notifications
+This website
+Holds the push-notification setup for this browser and when you were last asked to allow notifications.
+Until the browser storage is cleared
+vuid
+Vimeo.com, Inc.
+Records which videos you have watched, in Vimeo's analytics.
+2 years
+Back
+Refuse all
+Accept all
+Save my choices

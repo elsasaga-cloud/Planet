@@ -1,4 +1,4 @@
-# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 EMOS - drobné elektro pro vás | Nakupujte výhodně | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -26,7 +26,7 @@ Lampičky a drobné osvětlení
 Vánoční osvětlení
 (253)
 Meteostanice a budíky
-(38)
+(37)
 Váhy
 (14)
 Termostaty a detektory
@@ -38,7 +38,7 @@ Domovní zvonky
 Antény a VF technika
 (62)
 Baterie a akumulátory
-(190)
+(191)
 Set top boxy a TV příslušenství
 (27)
 Powerbanky, nabíječky a zdroje
@@ -54,7 +54,7 @@ Instalační materiál
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
-(180)
+(162)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
@@ -83,7 +83,7 @@ Lampičky a drobné osvětlení
 Vánoční osvětlení
 (253)
 Meteostanice a budíky
-(38)
+(37)
 Váhy
 (14)
 Termostaty a detektory
@@ -95,7 +95,7 @@ Domovní zvonky
 Antény a VF technika
 (62)
 Baterie a akumulátory
-(190)
+(191)
 Set top boxy a TV příslušenství
 (27)
 Powerbanky, nabíječky a zdroje
@@ -113,7 +113,7 @@ Elektronika pro domácí mazlíčky
 Osvětlení na pěstování rostlin
 (5)
 Novinky
-(180)
+(162)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
@@ -133,7 +133,7 @@ Lampičky a drobné osvětlení
 Vánoční osvětlení
 (253)
 Meteostanice a budíky
-(38)
+(37)
 Váhy
 (14)
 Termostaty a detektory
@@ -145,7 +145,7 @@ Domovní zvonky
 Antény a VF technika
 (62)
 Baterie a akumulátory
-(190)
+(191)
 Set top boxy a TV příslušenství
 (27)
 Powerbanky, nabíječky a zdroje
@@ -161,7 +161,7 @@ Instalační materiál
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
-(180)
+(162)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart

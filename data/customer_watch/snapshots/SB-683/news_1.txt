@@ -1,4 +1,4 @@
-# SB-683 spectra.de · news_1 · https://spectra.de/news/industrie-pc-und-automation-news · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-683 spectra.de · news_1 · https://spectra.de/news/industrie-pc-und-automation-news · fetched 2026-12-01T19:35:38Z · HTTP 200
 Industrie-PC und Automation News von Spectra
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -145,6 +145,15 @@ Industrie-PC und Automation News
 In unserem Newsbereich informieren wir Sie regelmäßig über Neuigkeiten rund um Spectra und die Welt der industriellen IT. Sie erhalten aktuelle Informationen zu Industrie-PC-Systemen, Industrie-PC Komponenten, Automationslösungen, industrieller Kommunikation und neusten Technologien.
 Darüber hinaus berichten wir über Messen und Veranstaltungen, Produktneuheiten und Entwicklungen bei Spectra – kompakt, praxisnah und immer auf dem neuesten Stand.
 News zu Industrie-PCs und Automatisierungstechnik
+› Neue Displaygrößen mit bewährter Flexibilität
+01.12.2026
+Die Spectra CV-200 Panel-PC-Serie wächst und bietet jetzt noch mehr Möglichkeiten für individuelle HMI-Lösungen. Neben der bisherigen 21.5-Zoll-Variante stehen vier weitere Displaygrößen von 10.1" bis 18.5" zur Auswahl. Das charakteristische Slim-Bezel-Design...
+› Mehr EMV-Schutz für Cincoze Box-PCs
+01.12.2026
+Elektrische Schaltvorgänge, Motoren und Frequenzumrichter können schnelle Störimpulse verursachen und die Stromversorgung von Industrie-PCs beeinträchtigen. Mit den Power Protection Modulen PPM-I180 und PPM-I360 von Cincoze lassen sich kompatible ...
+› Bestehende Modbus-Geräte fit für IIoT machen
+01.12.2026
+Bestehende Modbus-Geräte weiterverwenden und gleichzeitig für moderne IIoT-Anwendungen erschließen: Die IMG-3X00T Serie verbindet serielle Modbus-RTU/ASCII-Geräte mit Modbus TCP und MQTT. Der integrierte MQTT-Client und Broker ermöglichen eine ...
 › Box-PCs für Echtzeitanwendungen
 28.10.2026
 Kurze Reaktionszeiten und hohe Rechenleistung sind in der industriellen Automatisierung entscheidend. Die neuen Spectra Box-PCs mit Intel Core 5 223PTE der Bartlett-Lake-Generation bieten acht Performance-Cores, bis zu 5,4 GHz und Echtzeitanwendungen...
@@ -226,14 +235,4 @@ Die neue Spectra Rack 6000 Serie wurde für Ingenieure, Systemintegratoren und I
 News zum Industrie-PC Markt und Spectra Internes
 › Spectra stellt die Weichen für die Zukunft
 18.09.2026
-Mit der britischen Captec Group Plc gewinnt Spectra einen neuen strategischen Partner für die nächste Phase seiner Unternehmensentwicklung. Captec übernimmt eine Mehrheitsbeteiligung an der Serikon Holding GmbH.
-› GIGAIPC bei Spectra
-12.08.2026
-Mit GIGAIPC nehmen wir einen neuen Hersteller für industrielle Computing-Lösungen in unser Portfolio auf. Industrie-Motherboards, Embedded-Systeme und kompakte Box-PC-Plattformen ermöglichen leistungsfähige und flexible Lösungen für Automation...
-› Teltonika bei Spectra
-28.04.2026
-Teltonika Networks ist ein europäischer Hersteller industrieller Netzwerk- und Kommunikationslösungen mit Sitz in Litauen. Das Unternehmen entwickelt und fertigt Router, Gateways, Switches und IoT-Plattformen speziell für den zuverlässigen Einsatz in...
-› Sealevel bei Spectra
-28.04.2026
-USB-Isolatoren mit medizinischen Zulassungen
-Sealevel Systems Inc. ist ein US-amerikanischer Hersteller von industriellen Computing- und K
+Mit der britischen Captec

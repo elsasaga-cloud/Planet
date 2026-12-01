@@ -6371,3 +6371,230 @@
   - `-Enclosure Lighting`
   - `+Servo Motors`
 - 本轮抓取失败 10：XC-M092/home：HTTP 403；PB-003/home_2：ConnectionError: HTTPSConnectionPool(host='planet.fen.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='planet.fen.pl', port=443): Failed to resolve 'planet.fen.pl'；PB-009/home：HTTP 403；XC-M115/home：SSLError: HTTPSConnectionPool(host='phoebe.fr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certifica；XC-M115/home_2：HTTP 404；XC-E063/home：ConnectionError: HTTPSConnectionPool(host='xentech.nl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='xentech.nl', port=443): Failed to resolve 'xentech.nl' ([Errno ；XC-M097/home：HTTP 403；XC-E059/home_2：ConnectionError: HTTPSConnectionPool(host='infra.alyseo.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='infra.alyseo.com', port=443): Failed to resolve 'infra.al；XC-M149/home：HTTP 403；XC-M133/home：SSLError: HTTPSConnectionPool(host='adconengineering.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed
+
+## 2026-12-01T19:35:38Z（源 231）
+- XC-M349 SIA "EURO DK" · home（html）：内容变化：+72 −66 行
+  - `-5.0`
+  - `-S53UG+5HaxD2HaxD-TC&EG18-EA`
+  - `-MikroTik Chateau LTE18 ax`
+  - `-EU`
+  - `-noliktavā`
+  - `-253.05 €`
+- XC-M349 SIA "EURO DK" · home_2（html）：内容变化：+68 −69 行
+  - `-5.0`
+  - `-cAPGi-5HaxD2HaxD&EG12-EA`
+  - `-MikroTik cAP LTE12 ax`
+  - `-EU`
+  - `-noliktavā`
+  - `-209.06 €`
+- PA-012 SIR.tel. S.r.l. · home（html）：内容变化：+1 −1 行
+  - `-Enter an answer in digits: dieci − 7 =`
+  - `+Enter an answer in digits: 13 + 20 =`
+- PB-018 Power Biztonságtechnikai Keres · home_2（html）：内容变化：+3 −2 行
+  - `-window.livewire.find('5R7xeXwEKKmV4cJe0Ccl').call('resetSearch')`
+  - `+window.livewire.find('bXGqLpjPyPKoCvwCT1zR').call('resetSearch')`
+  - `-class="fixed z-50 duration-300 text-primary-light hover:text-white hover:bg-primary rounded-full bottom-5 right-`
+  - `+class="fixed z-50 duration-300 text-primary-light hover:text-white hover:bg-primary rounded-full bottom-5 right-5"`
+  - `+>`
+- PB-018 Power Biztonságtechnikai Keres · sitemap（sitemap）：新增 823 条： tl-wr841n； am36-200； am36-300-1； am36-500； am36-700； am45-3017； am45-3017e-1； am45-50…
+- 消失 3 条（RSS 窗口滚动属正常）：szel-ac520-02；am35-1017ew；am35-13ew
+- PA-013 Leteng AS · sitemap（sitemap）：新增 820 条：2026-12-01 lc-lc；2026-12-01 lc-mtrj；2026-12-01 lc-sc；2026-12-01 lc-st；2026-12-01 sc-sc；2026-12-01 sc-st；2026-12-01 st-mtrj；2026-12-01 st-st…
+- 更新 80 条：www.leteng.no（2026-11-30 → 2026-12-01）；kabler（2026-11-30 → 2026-12-01）；adapter（2026-11-30 → 2026-12-01）；adapter（2026-11-30 → 2026-12-01）；hdmi（2026-11-30 → 2026-12-01）；hdmi（2026-11-30 → 2026-12-01）；hdmi-hybrid（2026-11-30 → 2026-12-01）；hdmi-halogenfri（2026-11-30 → 2026-12-01）
+- PA-013 Leteng AS · feed_auto（rss）：新增 20 条：04.11.2026 12:11:01 Clevertouch CORE 86"；04.11.2026 12:08:26 Clevertouch CORE 75"；04.11.2026 11:31:08 Clevertouch CORE 65"；04.11.2026 11:04:43 Bordbrønn 6xStrøm - Medium；04.11.2026 10:59:45 Bordbrønn 6xStrøm - Medium；03.11.2026 16:14:14 HighSecLabs Remote for Ultra Matrix；03.11.2026 16:10:56 HighSecLabs Remote for Ultra Matrix；02.11.2026 12:14:35 Planet Konverter 1000X - SFP PoE++…
+- PB-088 Mills Limited · home（html）：内容变化：+1767 −2 行
+  - `-Partner`
+  - `-Co`
+  - `+Connection Boxes & Strips`
+  - `+Connectors & Plugs`
+  - `+Line Jack Units`
+  - `+Protectors & Locking Wedges`
+- PB-088 Mills Limited · sitemap（sitemap）：新增 836 条：2026-12-01T00:01:38 www.millsltd.com；2026-12-01T00:01:38 about；2026-12-01T00:01:38 contact；2026-12-01T00:01:38 deliveries；2026-12-01T00:01:38 returns；2026-12-01T00:01:38 terms-and-conditions；2026-12-01T00:01:38 blog；2026-12-01T00:01:38 unsubscribed…
+- 更新 64 条：bosch（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；engineering-adhesives（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；brother-labels-heat-shrink-tubing（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；heat-shrink-end-caps-sleeves-cones（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；continuous-duct-rods-cobras-snjo3o（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；landscape-garden（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；safe-isolation（2026-11-30T00:01:36 → 2026-12-01T00:01:39）；special-offers（2026-11-30T00:01:36 → 2026-12-01T00:01:39）
+- 消失 16 条（RSS 窗口滚动属正常）：sumitomo-t-502s-hot-core-analysis-fusion-splicer；bosch-gdx18v-180-24p-impact-driver-wrench；bosch-gsb18v-55-combi-drill-driver-with-2-x-2ah-ba；bosch-gsa-18-v-li-18v-professional-reciprocating-s；bosch-gop-18-v-34-starlock-plus-brushless-multi-sa
+- PA-007 ALARM ABSOLON, spol. s r.o. · home（html）：内容变化：+124 −120 行
+  - `+Novinka`
+  - `+DS-KV8114-NWE1`
+  - `+Hikvision`
+  - `+Skladem`
+  - `+Venkovní dveřní stanice Hikvision DS-KV8114-NWE1 kombinuje moderní video interkom s pokročilými funkcemi kontroly vstupu. Nabízí 4MP kameru, více způsobů ověře`
+  - `+Pro zobrazení ceny se přihlaste`
+- PA-007 ALARM ABSOLON, spol. s r.o. · news_1（html）：内容变化：+5 −5 行
+  - `+Hikvision TalkVu SmartTry | Akce pro instalační firmy`
+  - `+11/30/26`
+  - `+Vyzkoušejte nové IP videointerkomy Hikvision TalkVu v akci SmartTry od 1. do 15. prosince 2026. Prohlédněte si 17 modelů a akční ceny pro instalační firmy.`
+  - `+➡️ Přečtěte si více informací o akci.`
+  - `+Celá zpráva`
+  - `-Celá zpráva`
+- PA-008 Aspectis Informatikai és Bizto · sitemap（sitemap）：新增 463 条：2025-09-15T14:42:17 markaink；2021-09-02T11:01:01 megoldasaink；2018-12-06T09:07:29 szolgaltatasaink；2018-11-13T15:42:59 blog；2018-12-06T10:11:05 referenciak；2018-11-13T15:45:28 dijmentes-konzultacio；2025-09-15T14:55:11 axis；2024-12-03T11:02:05 hanwha-vision-3…
+- 更新 1 条：aspectis.hu（2026-11-30T13:25:40 → 2026-12-01T21:01:33）
+- PB-011 ProVu Communications Ltd · home（html）：内容变化：+1 −3 行
+  - `-The ProVu Promise: Award-Winning Support, Included as Standard`
+  - `+Christmas 2026 Opening & Shipping Times`
+  - `-3CX Basic Training - 9th September 2026`
+  - `-3CX Advanced Training - 1st October 2026`
+- PB-011 ProVu Communications Ltd · sitemap（sitemap）：新增 820 条：2023-09-26T09:02:39 2023-partner-day.html；2024-06-20T11:50:25 2n-access-commander-box.html；2022-05-25T14:45:25 2n-access-commander.html；2023-12-14T11:54:44 2n-access-unit-m.html；2024-10-03T08:49:25 2n-access-unit-qr.html；2023-08-31T08:28:14 2n-access-unit.html；2023-08-30T12:27:53 2n-advanced-replacement.html；2022-05-25T14:45:25 2n-analogue-force.html…
+- 更新 1 条：index.html（2026-11-24T11:48:13 → 2026-12-01T11:51:28）
+- PB-033 Hasan Ergen – Ergen Elektronik · home（html）：内容变化：+1409 −557 行
+  - `-51,2500`
+  - `-56,2500`
+  - `+51,3500`
+  - `+56,1000`
+  - `+SUNLUX`
+  - `--3000 OEM PAKET i5-14400F 8GB 512GB SSD 2GB GT710 FDOS`
+- PB-040 H&V Security B.V. · home（html）：内容变化：+12 −12 行
+  - `-$914.76 $756.00`
+  - `+$911.13 $753.00`
+  - `-$549.34 $454.00 Incl. VAT Excl. VAT`
+  - `+$546.92 $452.00 Incl. VAT Excl. VAT`
+  - `-$863.94 $714.00`
+  - `+$860.31 $711.00`
+- PC-011 Akçaba Communications · home（html）：内容变化：+3 −3 行
+  - `+Sizin için sektörden derlediğimiz haberlerle Kasım ayı bültenimiz sizlerle… Vol. 77`
+  - `+Devamı`
+  - `-Devamı`
+  - `-Sizin için sektörden derlediğimiz haberler…Vol. 72`
+  - `+Sizin için sektörden derlediğimiz haberlerle Kasım ayı bültenimiz sizlerle… Vol. 77`
+  - `-Sizin için sektörden derlediğimiz haberler…Vol. 73`
+- PB-059 Europ Computer Performance SAR · home（html）：内容变化：+710 −5 行
+  - `-request_quote`
+  - `-Demander un devis`
+  - `-request_quote`
+  - `-Demander un devis`
+  - `-EAN : 4`
+  - `+EAN : 4711174727087`
+- PB-061 Elctron E-commerce Partners Sp · home（html）：内容变化：+14 −14 行
+  - `-▾ Monitoring IP 5023 › Monitoring IP`
+  - `-Zobacz całą kategorię (5023) →`
+  - `-Kamery IP 3132 Kamery IP zewnętrzne 2658`
+  - `+▾ Monitoring IP 5024 › Monitoring IP`
+  - `+Zobacz całą kategorię (5024) →`
+  - `+Kamery IP 3133 Kamery IP zewnętrzne 2658`
+- PA-016 VOIP24SKLEP.PL Sp. z o.o. · home（html）：内容变化：+583 −250 行
+  - `-CENTRALE TELEFONICZNE IP PBX`
+  - `-Wszystko z`
+  - `-CENTRALE TELEFONICZNE IP PBX`
+  - `-CENTRALE IP SPRZĘTOWE`
+  - `-CENTRALA VOIP Z CRM`
+  - `-CENTRALE IP PROGRAMOWE`
+- PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1（html）：内容变化：+211 −69 行
+  - `-CENTRALE TELEFONICZNE IP PBX`
+  - `-Wszystko z`
+  - `-CENTRALE TELEFONICZNE IP PBX`
+  - `-CENTRALE IP SPRZĘTOWE`
+  - `-CENTRALA VOIP Z CRM`
+  - `-CENTRALE IP PROGRAMOWE`
+- PB-082 Snugfort Limited · home（html）：内容变化：+169 −1 行
+  - `+Fans & Cooling`
+  - `-Talk to a commercial A`
+  - `+Talk to a commercial AV specialist`
+  - `+→`
+  - `+Professional signage`
+  - `+Commercial Displays`
+- PB-082 Snugfort Limited · news_1（html）：内容变化：+85 −0 行
+  - `+Fans & Cooling`
+  - `+December 1, 2026`
+  - `+LED Video Wall Trends Shaping Business Displays`
+  - `+LED video wall trends are reshaping business displays. See the specifications, use cases and buying decisions that matter for UK projects in 2026.`
+  - `+Read now`
+  - `+What Is a Video Wall for Business? Buyer’s Guide`
+- PB-002 W3CAM SAS · home（html）：内容变化：+363 −1 行
+  - `-Configurateur d’interphone et de contrôle d’accès Platine de rue, écrans, lecteurs et b`
+  - `+Configurateur d’interphone et de contrôle d’accès Platine de rue, écrans, lecteurs et badges`
+  - `+Questions fréquentes sur W3CAM`
+  - `+Qui nous sommes, ce que nous vendons, comment nous vous accompagnons avant et après l’achat.`
+  - `+Nous contacter`
+  - `+0 805 382 522`
+- PB-049 Intermédia – Informática, Lda · home（html）：内容变化：+1 −1 行
+  - `-293176 produtos em tabela, outros milhares por consulta.`
+  - `+293243 produtos em tabela, outros milhares por consulta.`
+- XC-M095 GOMA ELETTRONICA SpA · home（html）：内容变化：+3 −3 行
+  - `-Computer Embedded 132`
+  - `+Computer Embedded 133`
+  - `-Computer Embedded 132`
+  - `+Computer Embedded 133`
+  - `-492 prodotti →`
+  - `+494 prodotti →`
+- XC-M185 Koning & Hartman B.V. · sitemap（sitemap）：新增 85 条： innodisk； lunatone； mean-well； microsoft； neousys-technology； nexcom-group； nvent-eriflex； nvent-hoffman…
+- XC-M186 SmartSD B.V. · home（html）：内容变化：+42 −36 行
+  - `-A redesigned SmartSD website`
+  - `-Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal M`
+  - `-Network Optix innovation in video management`
+  - `-At Network Optix, video management goes beyond technology alone.`
+  - `+Following the migration to SmartSD, the SECURimport website will continue operating as an Outlet`
+  - `+Some brands and product references will remain available on the SECURimport website, which will operate as an Outlet.`
+- XC-M112 E.V.D.I. SAS · sitemap（sitemap）：新增 820 条：2026-10-03T22:49:43 amg-amg260m-1f-1s；2026-10-03T22:49:43 amg-amg260m-1f-1s；2026-10-03T22:49:43 amg-amg260m-1g-1s；2026-10-03T22:49:43 amg-amg260m-1g-1s；2026-10-03T22:49:43 amg-amg265m-1f-1s；2026-10-03T22:49:43 amg-amg265m-1f-1s；2026-10-03T22:49:43 amg-amg265m-1f-1s-t；2026-10-03T22:49:43 amg-amg265m-1f-1s-t…
+- 更新 12 条：evdi.fr（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；en（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；products（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；products（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；cgv（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；cgv（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；mentions-legales（2026-11-30T12:20:51 → 2026-12-01T19:13:25）；mentions-legales（2026-11-30T12:20:51 → 2026-12-01T19:13:25）
+- XC-M117 SPHINX CONNECT FRANCE · home（html）：内容变化：+38 −36 行
+  - `-Moxa IKS-6726A/IKS-6728A - Switches Ethernet manageables`
+  - `-Moxa Nport 5600 - Convertisseur série vers Ethernet`
+  - `-Moxa PWR-300 - Alimentation pour les Switches Moxa MRX-G4000/Q4000`
+  - `-Moxa NPort 6100/6200 - Serveur de terminaux`
+  - `-Moxa NPort 6000-G2 - Serveur de terminaux sécurisé`
+  - `-Moxa XM-4000 - Module Gigabit Ethernet`
+- XC-M187 MVA - Electrotécnia, Lda. · sitemap（sitemap）：新增 595 条：2017-01-02 pt；2017-01-02 en；2020-07-11 automacao；2020-07-11 comunicacoes；2020-08-09 energia-alta-tensao；2017-01-09 documentacao； interfaces；2017-01-02 home…
+- XC-M103 Last Mile Communication AS · sitemap（sitemap）：新增 34 条：2026-03-27T09:20:21 search；2026-03-27T08:03:07 video-i-maritime-miljoer；2026-03-27T10:06:52 zero-trust-rollebasert-tilgangskontroll；2026-03-27T10:08:13 monitorering-ids；2026-03-27T10:09:01 brannmursikkerhet；2026-03-27T10:10:12 isolasjonsovervaking-i-ot-nett；2026-03-27T10:10:34 sikring-av-endepunkt-edr；2026-03-27T08:01:59 ot-cybersikkerhet…
+- XC-M121 Avtera BH d.o.o. · home（html）：内容变化：+3 −3 行
+  - `-1.019,00 KM`
+  - `-PPC s PDV-om`
+  - `-1.192,23 KM`
+  - `+1.240,00 KM`
+  - `+PPC s PDV-om`
+  - `+1.450,80 KM`
+- XC-M132 ABP Technology · home（html）：内容变化：+1 −0 行
+  - `+AI Voice Partner Program`
+- XC-M132 ABP Technology · news_1（html）：内容变化：+1 −0 行
+  - `+AI Voice Partner Program`
+- XC-M132 ABP Technology · news_2（html）：内容变化：+2 −1 行
+  - `+AI Voice Partner Program`
+  - `-Company News 87`
+  - `+Company News 86`
+- XC-M158 Santa Clara Systems, Inc. · home（html）：内容变化：+17 −17 行
+  - `-10250T3`
+  - `-Cutler-Hammer`
+  - `-X-181170`
+  - `+872C-D5NP18-E2`
+  - `-802T-AP`
+  - `+KTK-R-20`
+- XC-M168 Marshall Wolf Automation, Inc. · home（html）：内容变化：+20 −19 行
+  - `+Dart Controls`
+  - `+SA-STOK-WO`
+  - `+5K Ohm Speed Pot Kit, 8.75" Leads, Knob, & Dial, Use When You Need an Input Device to Set Speed in VFD Applications, Ideal for Panel Mounting`
+  - `+$36.00`
+  - `+Add to Cart`
+  - `+$36.00`
+- XC-M100 Adeptor AS · feed_auto（rss）：新增 20 条：01.12.2026 08:48:07 GRS2000 Ethernet Switch；30.11.2026 15:37:45 50% Off Selected Oscilloscopes & DMMs；03.11.2026 12:39:53 Fluke ii1050/TC03A/SB140 akustisk kamera；03.11.2026 12:35:18 Fluke ii1050/TC03A/SB140 akustisk kamera；03.11.2026 11:19:54 Fluke ii1050/TC03A/SB140 akustisk kamera；03.11.2026 11:00:59 Fluke ii1050/TC03A/FPC3 akustisk kamera；03.11.2026 10:45:27 Fluke ii1050/TC03A/FPC1 akustisk kamera；03.11.2026 10:36:38 Fluke ii1050/TC03A akustisk kamera + IR…
+- XC-M174 Control Technologies UK Ltd · home（html）：内容变化：+14 −14 行
+  - `-Regular price $700.00 (Excl VAT)`
+  - `+Regular price $698.00 (Excl VAT)`
+  - `-Regular price $175.00 (Excl VAT)`
+  - `+Regular price $174.00 (Excl VAT)`
+  - `-From $282.00 (Excl VAT)`
+  - `+From $281.00 (Excl VAT)`
+- XC-M116 QL3D · news_1（html）：内容变化：+11 −7 行
+  - `+01/12/2026`
+  - `+Surveillance de salle serveurs autonome`
+  - `+Température, humidité, incendie : comment surveiller une salle serveur à [...]`
+  - `-22/10/2026`
+  - `-Surveillance environnementale : anticiper plutôt que subir les pannes de climatisation et de secteur (cas client)`
+  - `-Pour un grand groupe hospitalier francilien, une solution de monitoring a [...]`
+- XC-M140 CBT Company · sitemap（sitemap）：新增 813 条：2024-02-20 events-2；2019-03-04 product-feature；2019-03-12 success-story；2019-10-08 ask-the-expert；2020-11-09 flyers；2024-12-19 material-handling；2021-03-25 installer；2021-01-28 airpipe-3…
+- 更新 80 条：cbtcompany.com（2026-11-30 → 2026-12-01）；search（2026-11-30 → 2026-12-01）；contactus（2026-11-30 → 2026-12-01）；allproducts（2026-11-30 → 2026-12-01）；blog（2026-11-30 → 2026-12-01）；bearing-tools（2026-11-30 → 2026-12-01）；bronze-bearings（2026-11-30 → 2026-12-01）；cast-bronze-bearings（2026-11-30 → 2026-12-01）
+- XC-M164 TMMI, LLC · home（html）：内容变化：+2 −2 行
+  - `-Collaborative Robots`
+  - `+Robotic Solutions`
+  - `-Collaborative Robots`
+  - `+Robotic Solutions`
+- XC-M164 TMMI, LLC · news_1（html）：内容变化：+2 −2 行
+  - `-Collaborative Robots`
+  - `+Robotic Solutions`
+  - `-Collaborative Robots`
+  - `+Robotic Solutions`
+- XC-M133 Adcon Engineering Co., Inc. · home（html）：首轮基线
+- XC-M152 Power Motion Sales Inc. · home（html）：内容变化：+6 −6 行
+  - `-Fixed-Mount Barcode Readers`
+  - `-Click for More Details`
+  - `-Servo Motors`
+  - `+I/O Systems`
+  - `-Right Angle Gearboxes`
+  - `+Control Panels`
+- 本轮抓取失败 10：XC-M092/home：HTTP 403；PB-003/home_2：ConnectionError: HTTPSConnectionPool(host='planet.fen.pl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='planet.fen.pl', port=443): Failed to resolve 'planet.fen.pl'；PB-009/home：HTTP 403；XC-M115/home：SSLError: HTTPSConnectionPool(host='phoebe.fr', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certifica；XC-M115/home_2：HTTP 404；XC-E063/home：ConnectionError: HTTPSConnectionPool(host='xentech.nl', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='xentech.nl', port=443): Failed to resolve 'xentech.nl' ([Errno ；XC-M097/home：HTTP 403；XC-E059/home_2：ConnectionError: HTTPSConnectionPool(host='infra.alyseo.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='infra.alyseo.com', port=443): Failed to resolve 'infra.al；XC-M149/home：HTTP 403；XC-M133/home：HTTP 403

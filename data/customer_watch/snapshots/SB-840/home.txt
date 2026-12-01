@@ -1,8 +1,10 @@
-# SB-840 inline-info.com · home · https://www.inline-info.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-840 inline-info.com · home · https://www.inline-info.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 IT- und Multimedia-Accessories von InLine | Der Kabel-Spezialist
 Zum Hauptinhalt springen
 Zur Suche springen
 Zur Hauptnavigation springen
+DE
+EN
 Menü schließen
 Ihr Konto
 Anmelden
@@ -293,6 +295,8 @@ Scart
 SVGA
 USB
 Menü schließen
+DE
+EN
 Slide {current} von {total} wird angezeigt
 InLine verbindet
 Erleben Sie die Kraft der perfekten Verbindung!

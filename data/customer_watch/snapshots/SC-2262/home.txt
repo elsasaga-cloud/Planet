@@ -1,99 +1,228 @@
-# SC-2262 1st-embedded.com · home · https://1st-embedded.com/en_US/ · fetched 2026-11-30T11:55:04Z · HTTP 200
-Fanless Embedded PC,5G Router,Switche,Panel PC |1ST-embedded
-Navigationsmenü umschalten
-Home
+# SC-2262 1st-embedded.com · home · https://1st-embedded.com/en_US/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+1ST-embedded B2B: 5G Router,Embedded mini PC,Firewall,VPN
+Skip to Content
 Products
 Blog
+About 1ST-embedded
 Contact us
-My Cart
+0
++49 40 7003550
+English (US)
+Deutsch
 Sign in
-Embedded and Industrial
-Computer Boards
-Together we will find a solution
-for your special requirements
-Contact 1ST-embedded
-1U and 2U
-Network Security Appliances
-for your Networks: with Hardware
-modular concept, redundant Power Supply
-Contact 1ST-embedded
-5G
-Industrial Cellular Router
-for stable and secure
-IoT and M2M communication
-Contact 1ST-embedded
-Rugged fanless
-Industrial Edge Computers
-8-bit DIO, DIN rail / wall mounting,
-rugged, Real-time OS
-Contact 1ST-embedded
-Mini-PC lüfterlos
-ultrakompakt und leistungsstark
-with AMD Ryzen™ quad-core CPU
-and RADEON™ Vega 8 GPU
-Contact 1ST-embedded
-1ST-embedded Products
-reliable, low-maintenance and cost-efficient Hardware
-Edge AI Workstations for AIoT Applikationen, Industry Edge Computing
-Edge AI offers many advantages: first and foremost, speed and data protection. The data is processed locally, which increases processing speed and data security.
-The Edge Computer performs real-time data processing in harsh environments.
-Applications: Machine Learning and Vision, AR, Videoanalyse, Transportation, Automation, Face, voice and image recognition.
-Industrial Computer with active cooling for DIN rail / wall mounting
-The Edge Computers with Rich IO interfaces, wide operating temperature and expansion slots for extra PCI/PCIe cards.
-Fanless Embedded Computer:
-Box, DIN Rail or Rack mounting
-We equip our Edge Computers , miniPCs , 1U Computers , Ultra Thin Computers and Embedded Box PCs according to your needs with RAM, SSDs and additional cards.
-The fanless Systems are characterized by high reliability and maintenance-free operation .
-We assemble all industrial PCs in our in-house production facility and subject them to comprehensive quality assurance measures. The customer-specific system integration and our build-to-order service enable the delivery of systems tailored to your needs.
-Industrial Cellular Router
-Particularly robust and reliable 4G/5G routers for tough operating conditions in industrial environments offer you easy implementation, seamless, secure and fast wireless connections to M2M / IoT applications.
-Secure VPN connections via LTE / 5G enable you to connect machines and systems even from locations without wired communication.
-Network Security Appliances
-Our network security appliances are suitable for use in industrial environments and, in addition to their robust design, have a wide operating temperature range . The modular structure of the rack systems equipped with server processors enables the use of up to 32 Gigabit Ethernet interfaces with RJ45 or SFP connections.
-Fanless network security appliances are largely maintenance-free. All appliances work with Linux, FreeBSD or Windows-based software and are suitable as UTM firewalls , VPN routers , Intrusion detection / intrusion prevention systems both in industrial environments and in corporate IT.
+Contact Us
+0
+Products
+Blog
+About 1ST-embedded
+Contact us
++49 40 7003550
+English (US)
+Deutsch
+Sign in
+Contact Us
+Edge AI Computers
+Compact, energy-efficient, reliable
+Contact the experts at 1ST-embedded
 Embedded Motherboards
-Industrial Thin Mini ITX and Mini ITX single board computers offer you maximum I / Os and industrial features at an interesting price-performance ratio. With SBC also in other form factors such as 3.5 ", 2.5", your projects can be realized quickly, since all standard interfaces are already available on the boards or can be retrofitted via expansion cards. The suitability for 24/7 operation and an extended temperature range are, in addition to the industry-specific hardware and BIOS features, an important argument for the integration into your application. The selection of processors ranges from energy-saving ARM processors to Intel® Atom® , AMD Ryzen™ and Intel® Core™ .
-Industrial Ethernet-Switches
-managed or unmanaged, Rack mount or DIN-Rail mount
-In factory automation, intelligent transport systems, video surveillance systems, IT & IA networks, etc., intelligent switches with high-grade industrial hardware specifications and numerous IT and telecommunications-related software functions as well a advanced network security management are essential for use in critical environments.
-With our partner ISON Technology we offer a comprehensive range of world-class industrial Ethernet switches: managed or unmanaged, rack or DIN rail mounting , AC or DC power supply, redundant or non-redundant, with or without PoE .
-Fiber optic Tansceiver and cables: SFP / SFP+ / QSFP
-Fiber optic transceiver modules 1G, 10G, 25G, 40G, 48G, 100G, 200G and faster for reliable data communication in data centers, for cloud service providers, telecommunications, data communication, storage servers, video surveillance, industrial controls, 5G / 4G / LTE backhaul and broadcasting applications. We work together with leading Asian manufacturers such as Formerica Optoelectronics Inc.
-Rugged Industry Tablet PCs
-These industrial and Outdoor-Tablets enable wireless connectivity via cellular networks, dual band WIFI, Bluetooth and GPS.
-The extended temperature range, MIL-STD-810G and IP68 certifications ensure safe operation in mobile industrial and outdoor use: Industry, Logistic, Forestry, Automotive, Police, Fish husbandry, Agriculture, Service/Field work, Rescue service, Catering trade, Healthcare, Community facilities: Fire service.
+Together we will find a solution for your specific requirements
+Let us know your requirements
+Fanless Mini-PC 24/7
+compact and powerful
+with 2.5 GbE, USB, HDMI®, SIM slot, WLAN/BT
+Contact 1ST-embedded experts
+5G Industrial Mobile Routers
+for stable and secure IoT and M2M communication
+Contact 1ST-embedded experts
+1U and 2U Network Security Appliances
+for your networks: with modular hardware concept and redundant power supply
+Contact the experts at 1ST-embedded
 Industrial Panel PCs
-We offer fanless industrial panel PCs with a resistiv touchscreen or capacitive PCAP multitouch for various purposes. The panel PCs have expansion slots for upgrading functions with PCI or PCIe cards . With their cast aluminum housing, they are extremely robust and are suitable both as built-in devices and as stand-alone devices with VESA mounting . The IP-65 protection class is offered as standard on the front. For applications that require all-round protection, we offer waterproof panel PCs in a stainless steel housing .
-Industrial Touch Screen Displays: Capacitive/Resistive, IP65 protection
-Accessories: PoE Splitter, Antennas. Memory, Expansion Cards
-To perfect our offer, we offer accessories for use with our systems. A wide range of offers is available. Not every accessory available from us is listed on our website. Talk to us - we are optimistic that we can meet your needs.
-1ST-embedded Products and Services
-Home
-Industrial Computer with active Cooling
-Fanless Embedded Computer
-Industrial Cellular Router
+with robust aluminum die-cast housing with resistive touchscreen or capacitive PCAP multitouch
+Contact 1ST-embedded experts
+Industrial PoE Switches
+for harsh environmental conditions, DIN rail mounting, with PoE and SFP ports
+Contact 1ST-embedded experts
+Optical Transceivers and Fiber Optic Cables
+for fast and reliable data communication
+Contact 1ST-embedded experts
+Fanless Industrial Computers
+custom-assembled industrial box PCs
+Contact the 1ST-embedded experts
+Zurück
+Weiter
+1ST-embedded Products
+reliable, low-maintenance, and cost-effective hardware
+Edge AI workstations for AIoT applications, industrial edge computing
+The Edge AI offers many advantages: first and foremost speed and data protection . Data is processed on-site, which increases processing speed and data security. The edge computer handles real-time data processing in harsh environments.
+Applications; machine learning and vision, AR, video analysis, transportation, automation, facial, speech, and image recognition.
+Industrial computers with active cooling for DIN rail/wall mounting
+Edge computers with numerous connections, extended temperature range and expansion slots for additional PCI/PCIe cards.
+Fanless embedded computers: box, VESA, DIN rail, or rack mounting
+Our edge computers , mini PCs , 1U computers , super-slim computers as well as embedded box PCs are equipped according to your needs with memory, SSDs, and additional cards.
+The fanless systems are characterized by high reliability and maintenance-free operation .
+In our in-house manufacturing, we assemble these industrial PCs and subject them to comprehensive quality assurance measures. Custom system integration and our build-to-order service enable the delivery of tailored systems.
+Industrial Routers
+Especially robust and reliable 4G/5G Routers for harsh operating conditions in industrial environments provide easy implementability, seamless, secure, and fast wireless connections to M2M / IoT applications. Secure VPN connections over LTE / 5G allow you to connect machines and systems even from locations without wired communication options.
 Network Security Appliances
+Our network security appliances are suitable for use in industrial environments and feature a robust design along with a wide operating temperature range. The modular design of the rack systems allows for the use of up to 32 Gigabit Ethernet interfaces with RJ45 or SFP connections.
+Fanless network security appliances offer extensive maintenance-free operation. All appliances operate with Linux, Free-BSD, or Windows-based software and are suitable as UTM firewalls, VPN routers, intrusion detection/intrusion prevention systems in both industrial environments and corporate IT.
 Embedded Motherboards
-Industrial Ethernet Switches
-Fiberoptic Transceiver and Cables
-Rugged Industrial Tablet PCs
-Panel PC
-Industrial Monitors
+Industrial Thin Mini ITX and Mini ITX Single Board Computers offer you maximum I/Os and industrial-grade features at an attractive price-performance ratio. With SBCs also available in other form factors such as 3.5" and 2.5", your projects can be quickly realized, as all standard interfaces are already present on the boards or can be added via expansion cards. The suitability for 24/7 operation and an extended temperature range, along with industry-specific hardware and BIOS features, are important arguments for integration into your application. The selection of processors ranges from energy-efficient ARM processors to Intel® Atom® -, AMD Ryzen™ to Intel® Core™ processors.
+Industrial Ethernet switches managed or unmanaged, rack-mounted or DIN rail-mounted
+In factory automation, intelligent transport systems, video surveillance systems, IT & IA networks, etc., intelligent switches with high-grade industrial hardware specifications and numerous IT and telecommunications-related software functions, as well as an enhanced network security management are essential for use in critical environments. Together with our partner ISON Technology we offer a comprehensive range of world-class industrial Ethernet switches: managed or unmanaged, rack or DIN rail-mounted , AC or DC power supply, redundant or non-redundant, with or without PoE .
+Optical Transceivers and Fiber Optic Cables
+Fiber optic transceiver modules 1G, 10G, 25G, 40G, 48G, 100G, 200G and faster for reliable data communication in data centers, for cloud service providers, telecommunications, data communication, storage servers, video surveillance, industrial controls, 5G/4G/LTE backhaul, and broadcasting applications. We work with leading Asian manufacturers such as. Formerica Optoelectronics Inc. together.
+Robust industrial tablet PCs
+These industrial and outdoor tablets enable wireless connectivity via mobile networks, dual-band Wi-Fi, Bluetooth, and GPS.
+The extended temperature range, MIL-STD-810G and the IP68 certifications ensure safe operation in mobile industrial and outdoor use: industry, logistics, forestry, automotive, police, fishing, agriculture, service sector/outside sales, emergency services, hospitality, healthcare, municipal facilities such as fire departments.
+Industrial Panel PCs
+For various applications, we offer fanless industrial panel PCs with resistive touchscreen or capacitive PCAP multitouch . The panel PCs feature expansion slots for functional upgrades with PCI or PCIe cards . With their aluminum cast housing, they are extremely robust and suitable as both embedded devices and as stand-alone devices with VESA mounting. The IP-65 protection class is offered on the front as standard. For applications that require all-around protection, we offer waterproof panel PCs in stainless steel enclosures .
+Industrial touchscreen monitors: Capacitive/Resistive, IP65 protection
+Robust design: Front glass with IP65 protection, aluminum die-cast housing; rack, panel, or VESA mounting, long lifespan.
+Accessories: PoE splitters, antennas, memory, expansion cards, etc.
+To complete our offering, we provide accessories for use with our systems. A wide range of options is available. Not all accessories we offer are listed on our website. Contact us - we are optimistic that we can meet your needs.
+1ST-embedded products and services
+Industrial computers
+Fanless Embedded Computers
+AI-Computer
+Industrial Computer with active Cooling
+Embedded motherboards
+Network security appliances
+Industrial cellular routers
+Industrial Ethernet switches
+Rugged industrial tablet PCs
+Panel PCs
+Industrial monitors
+Optical transceivers and fiber optic cables
 Accessories
+Copyright® 2010 - 2026
+1ST-embedded GmbH
 Contact and Informations
 Contact
 Shipping and payment Terms
-General Terms and conditions
-Privacy Statement
+Terms and Conditions
+Privacy Policy
 Imprint
-News
-+49407003550
+Contact
 info@1ST-embedded.com
-1ST-embedded GmbH
-- About 1ST-embedded GmbH
-Our innovative and dedicated team specializes in computer components and systems for use in the industry.
-We are happy to advise you without obligation on the selection of a suitable system platform for your application and support you in your projects with our expertise and services.
-You as a customer are at the center of our activity with your special requirements and you determine the depth of our cooperation: from the delivery of individual boards or components through pre-qualified systems to customer-specific system solutions.
-English
-Deutsch
-Copyright © 1ST-embedded GmbH
++49 40 7003550
+Follow us:
+​
+About 1ST-embedded GmbH
+Our innovative and dedicated team specializes in computer components and systems for industrial applications.
+We are pleased to offer you non-binding advice in selecting a system platform suitable for your application and to support you in your projects with our expertise and services.
+You, as the customer, are at the center of our activities with your specific requirements, and you determine the depth of our collaboration: from the delivery of individual boards or components to pre-qualified systems and customized system solutions.
+Sales only to companies, traders, freelancers, and public institutions. No sales to consumers as defined by §13 BGB. All prices listed are plus statutory VAT.
+Cookie Policy
+Cookie Preferences
+We ask before we track you
+Cookies that are strictly necessary keep this site working and are always on. For anything else we need your permission. You can change your mind at any time.
+Read our cookie policy
+Refuse all
+Accept all
+Manage choices
+Keep my choice
+Your cookie choices
+Pick the purposes you agree to. Nothing optional runs until you save.
+Strictly necessary
+Needed for the site to work: signing in, keeping your cart, remembering your language and recording the cookie choice you make here. These cannot be switched off.
+Cookies used (19)
+Name
+Provider
+Purpose
+Retention
+_GRECAPTCHA
+Google Ireland Limited
+Set by reCAPTCHA when a form is protected against automated abuse, to tell a person from a script.
+6 months
+cids
+This website
+Remembers which company's data you are working in, on multi-company sites.
+1 year
+color_scheme
+This website
+Holds whether the interface is drawn light or dark.
+1 year
+current_action
+This website
+Remembers which screen you had open, so a reload puts you back where you were.
+Session
+current_lang
+This website
+Remembers the language the screen you had open was shown in.
+Session
+current_state
+This website
+Remembers the state of the screen you had open, such as filters.
+Session
+frontend_lang
+This website
+Remembers the language you chose so pages are served in it.
+1 year
+legacy_multi_tab
+This website
+A shared scratchpad your open tabs read, holding things like the last notification each of them has seen.
+Until the browser storage is cleared
+menu_id
+This website
+Remembers which menu you were in.
+Session
+muk_cookie_consent
+This website
+Stores the cookie choice you made here, so you are not asked again on every page.
+6 to 24 months, depending on your region
+multi_tab_service
+This website
+Elects one of your open tabs to hold the connection that delivers live updates, so the others do not each open one of their own.
+Until the browser storage is cleared
+presence.focus
+This website
+Records when this tab was last active, so messages reach a window you are actually using and an idle session can be timed out.
+Until the browser storage is cleared
+session_id
+This website
+Identifies your browsing session so the server can keep you signed in and keep your basket.
+7 days of inactivity
+survey_<token>
+This website
+Remembers the survey you are part way through, so closing the tab does not lose your answers.
+24 hours
+tz
+This website
+Holds your time zone so dates and times are shown correctly.
+Session
+web.lastConnectedUser
+This website
+Remembers who signed in last, so the sign-in screen can offer that account again instead of an empty form.
+Until the browser storage is cleared
+webclient_menus
+This website
+Stores a copy of the menu so screens open without fetching it again.
+Until the menu changes
+website_cookies_bar
+This website
+Mirrors your choice for parts of Odoo that read the built-in consent cookie.
+6 to 24 months, depending on your region
+website_sale_cart_quantity
+This website
+Holds how many items your basket contains, so the header count is right before the page has finished loading.
+Session
+Functional
+Remember choices you make so the site can behave the way you prefer, such as a chat widget or an embedded map. Refusing these keeps the site working, with fewer conveniences.
+Cookies used (3)
+Name
+Provider
+Purpose
+Retention
+appointment
+This website
+Remembers what you already typed into a booking form and which upcoming appointment notice you dismissed.
+Until the browser storage is cleared
+im_livechat
+This website
+Keeps a live chat going: which conversation is yours, who you spoke to last and whether the window was already offered to you.
+Up to 7 days
+pwaService.installationState
+This website
+Remembers whether you were already offered to install this site as an app, so the offer is not

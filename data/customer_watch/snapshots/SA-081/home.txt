@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -34,9 +34,13 @@ Stabilizzatori Elettromeccanici Monofase
 Stabilizzatori Elettromeccanici Trifase
 Stabilizzatori Elettronici monofase
 Armadi a Pavimento Nero RAL 9004
+Armadi IP55
 Armadi a Pavimento Grigio RAL 7035
+Armadi IP66
 Armadi a Parete Nero RAL 9004
+Armadi Rack da Palo
 Armadi a Parete Grigio RAL 7035
+Armadi Server
 Switch
 Media Converter
 Wireless
@@ -146,36 +150,37 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Pigtail Multimod fibra 50/125
-Sc Pigtail 900Um Fiber 50/125 Om4 1 Mt Confezione Da 12 Pezzi Di Colori Differenti
+Bussole
+Bussola fibra ottica LC duplex multimodale OM3 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Bretelle Multimodali Zip Duplex 50/125 OM3
-Bretella Fibra OM3 ST-ST 3 m | 4Net
+Unmanaged
+4Net 4N-IG08P2F: switch industriale PoE+ 8 porte Gigabit + 2 SFP, 240 W
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Cord Cat 6A
-4Net Patch Cord Cat 6A U/UTP 0,5 m LSZH verde | CP6AUUTP05V
+Unmanaged
+4Net 4N-04P2TX: Switch PoE compatto 4 porte + 2 uplink 65W IEEE 802.3at
 Esegui l'accesso per visualizzare i prezzi
 +
-Rame
-Fascetta fermacavo in velcro blu 15 cm | 4Net
+Passacavi, Pannelli ciechi e Barra di alimentazione
+Coppia Montanti Armadio 47U
 Esegui l'accesso per visualizzare i prezzi
 +
-2,5 GB
-2.5G Sfp Transceiver (Multi-Mode, 850Nm, Ddm) – 300M
-Esegui l'accesso per visualizzare i prezzi
-+
-Accessori
-Gepon Splitter (1X8 Plc Splitter, Wavelength 1260 ~ 1650 Nm)
-Esegui l'accesso per visualizzare i prezzi
-+
-Patch Cord Cat 6
-4Net Patch Cord Cat 6 U/UTP 2 m LSZH rosso | CP06UTP20R
+Linea Soho
+Armadio Rack a Parete Soho 12U 600×400 Porta in Vetro Fumé RAL 7035 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
 1 GB
-4Net Mini-GBIC Gigabit Multimodale (LC) fino a 2km – 4N-MGBMM
+Mini Gbic Single Mode Lx Module – 40Km, Ddm Supported (-40 A 75°C)
+Esegui l'accesso per visualizzare i prezzi
++
+Esaurito
+Onu
+Planet XGPN-100: ONT XGS-PON 10G con porta 10GbE, fino a 20 km
+Esegui l'accesso per visualizzare i prezzi
++
+10/100
+Transceiver Fibra Sfp (20Km) 100Mbps Wdm Tx-1310
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

@@ -1,4 +1,6 @@
-# SC-2542 gridconnect.com · youtube · https://www.youtube.com/user/gridconnect · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2542 gridconnect.com · youtube · https://www.youtube.com/user/gridconnect · fetched 2026-12-01T19:35:38Z · HTTP 200
+2026-12-01T16:56:20+00:00	Modbus RTU to a live Grafana dashboard in minutes | GRID485 + Quick Launcher demo	https://www.youtube.com/watch?v=ReMYc2cDVA4
+2026-12-01T06:15:11+00:00	Modbus RTU to MQTT and AWS IoT Core | GRID485-GEN2-MBTCP-MQTT Quick Start	https://www.youtube.com/watch?v=MiUT-pYEthI
 2026-09-09T22:05:52+00:00	Protocol Mapper Demo	https://www.youtube.com/watch?v=NHsMvb7PLHM
 2026-07-08T21:07:29+00:00	GRID485-MBTCP Firmware Update v2.0 - Built-In Diagnostics & Live Monitoring & Packet Capture	https://www.youtube.com/watch?v=3UIOnVtpGnY
 2024-12-13T21:25:44+00:00	GRID45: The Ultimate Multi-Protocol Solution for Secure Industrial Networks	https://www.youtube.com/watch?v=dCf5Qjagy7w
@@ -12,5 +14,3 @@
 2022-12-01T20:37:12+00:00	CAN Higher Layer Protocols Demystified: J1939, CANopen & UDS Explained	https://www.youtube.com/watch?v=vzKkNAJHpGU
 2022-10-28T18:26:43+00:00	CAN Bus Analyzer Software - Getting Started with PCAN Explorer	https://www.youtube.com/watch?v=YJ2PsNHLtu8
 2022-08-24T13:29:18+00:00	CAN Bus Diagnostics Explained: Practical Troubleshooting Tips & Tools	https://www.youtube.com/watch?v=ARbne6vJddg
-2022-06-14T16:23:16+00:00	CAN Bus Data Logging – Setup, Decode, and Analyze Your Data Efficiently	https://www.youtube.com/watch?v=kS-4K4aerLY
-2016-05-24T20:05:43+00:00	ConnectSense Quick Start	https://www.youtube.com/watch?v=d0U0Ee1V6oI

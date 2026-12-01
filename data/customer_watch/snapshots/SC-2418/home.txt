@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -33,9 +33,9 @@ Back Ethernet Cables (101) Coaxial Cables & Jumpers (110) Fiber Optic Cables (78
 Mounting & Enclosures
 Back Mounts & Brackets (259) Enclosures (110)
 Voice & Conferencing
-Back IP Phones (196) PBX & Gateways (67) Conferencing (47) Paging & Intercoms (39) Voice Accessories (282)
+Back IP Phones (197) PBX & Gateways (67) Conferencing (47) Paging & Intercoms (39) Voice Accessories (282)
 Surveillance & Security
-Back Cameras (320) NVRs & Storage (98) Access Control (96) Surveillance Accessories (135) Sensors & IoT (37)
+Back Cameras (319) NVRs & Storage (98) Access Control (96) Surveillance Accessories (135) Sensors & IoT (37)
 Audio
 Back Speakers (34) Amplifiers & Controllers (4) Audio Accessories (16)
 Tools & Testers

@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.3837zł)
+Prices in zł (1 € = 4.3632zł)
 €
-Kč (1 € = 24.4353Kč)
-$ (1 € = 1.1014$)
+Kč (1 € = 24.3482Kč)
+$ (1 € = 1.103$)
 Country of collecting the order Austria
 Belgium
 Bułgaria
@@ -259,6 +259,16 @@ Menu
 Account
 Settings
 Log in Register Check order status
+A new deal every day.
+A new discount every day.
+Check it out
+Don’t wait for the chimney.
+Boss Santa drops discounts straight into your cart!
+See the deals
+Winter price reset
+on kids' desks and chairs.
+Promotion valid from 1 Dec 2026 at to 31 Dec 2026 at
+Check out
 Popular categories
 Architect lamp
 See all →
@@ -285,6 +295,9 @@ View offer
 Spacetronik LAN PoE & Fiber Optic Tester
 Advanced cable tracking and length measurement features in the Spacetronik SP-LTD8.
 Check details
+Study zone deals
+Promotion valid from 1 Dec 2026 at to 31 Dec 2026 at
+Check out
 PROTECT YOUR LOVED ONES
 promotion from 16.11, to 16.12,
 Check it out
@@ -355,10 +368,4 @@ Every gamer's must-have: a complete guide to accessories that will take your gam
 2026-10-30
 Gaming chair vs. office chair: can you really see the difference? A review of gaming chairs from Spacetronik
 2026-10-16
-What is simracing? Choosing stands and cockpits for simulation
-2026-10-07
-How to care for footwear in autumn and winter? A practical guide to care and storage
-2026-09-25
-How to Create a Warm Atmosphere at Home? Perfect Lighting for Autumn [RULES]
-2026-09-18
-Lamps at home for autumn: How to create a cozy atmosphere and take care of your eyesight?
+What

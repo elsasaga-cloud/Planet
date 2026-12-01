@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 LRI Automação Industrial - Soluções em Automação Industrial
 Menu
 Projetos Especiais
@@ -168,7 +168,7 @@ Ver Outlet
 Aten
 Drow
 IcpDas
-MccDaq
+Última oportunidade MCC DAQ
 Meanwell
 Moxa
 Oring
@@ -180,7 +180,6 @@ NK Technologies
 Meanwell
 Ebyte
 ICP DAS
-MCC DAQ
 ORing
 PULS
 Geya
@@ -362,7 +361,7 @@ Outlet
 Aten
 Drow
 IcpDas
-MccDaq
+Última oportunidade MCC DAQ
 Meanwell
 Moxa
 Oring
@@ -375,7 +374,6 @@ NK Technologies
 Meanwell
 Ebyte
 ICP DAS
-MCC DAQ
 ORing
 PULS
 Geya
@@ -423,21 +421,16 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
-Switch Industrial 8 Portas Gigabit Gerenciável L2+ e 4 Portas SFP com Alimentação Redundante LRI-SWI-8G4SFPL2+
-R$ 1.959,00
+-50%
+LRI-PS6548 - Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 48V
+R$ 255,00
+R$ 127,50
 R$
-1.900 , 23
+123 , 68
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-MDR-60, Fonte CA/CC 60W, Compatível com Trilho DIN MeanWell
-R$ 205,66
-R$
-199 , 49
-à vista
-com desconto Pix - Vindi
-Ver opções
 LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
 R$ 499,00
 R$
@@ -446,42 +439,45 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-I-7520 - Conversor Bi-direcional RS-232 para RS-485 com Isolação 3000Vcc ICP DAS
-R$ 725,82
+-50%
+Fonte de Alimentação Chaveada Industrial para Trilho DIN de 24W, 24V - LRI-PS2424
+R$ 165,00
+R$ 82,50
 R$
-704 , 05
+80 , 03
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
+MDR-100 Fonte CA/CC 100W PFC com Montagem em Trilho DIN MeanWell
+R$ 344,43
+R$
+334 , 10
+à vista
+com desconto Pix - Vindi
+Ver opções
 Lançamentos
+1-Wire Sensor de Temperatura e Umidade TSM400-1-TH
+Sob consulta
+Saiba mais
+Pedir cotação
 Sensor de Umidade e Temperatura TSM400-4-TH
 Sob consulta
 Saiba mais
 Pedir cotação
-1-Wire Sensor de Corrente TSC200-15
-Sob consulta
-Saiba mais
-Pedir cotação
-1-Wire Sensor de Corrente Isolado TSC201
-Sob consulta
-Saiba mais
-Pedir cotação
-Módulo IO Universal 4G LTE TCG140-4
+LRI-CON-7520A Conversor Industrial Isolado RS-232 para RS-485/RS-422
+R$ 549,00
+R$
+532 , 53
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Sensor de Temperatura e Umidade IP54 TSH331
 Sob consulta
 Saiba mais
 Pedir cotação
 Depoimentos
-Nome: Djalma Filho
-Avaliação: Positivo
-Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Comentado em: 09/01/2024
-LRI Automação Industrial
-Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Written by: Djalma Filho
-LRI Automação Industrial
-1 / 1 stars
-1255
 Nome: Manoel
 Avaliação: Positivo
 Depoimento: Atendimento/entrega rápida e eficiente
@@ -492,6 +488,16 @@ Written by: Manoel
 LRI Automação Industrial
 1 / 1 stars
 1200
+Nome: Djalma Filho
+Avaliação: Positivo
+Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Comentado em: 09/01/2024
+LRI Automação Industrial
+Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Written by: Djalma Filho
+LRI Automação Industrial
+1 / 1 stars
+1255
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -538,5 +544,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 0.98 secs - 30-11-2026  - node: commerce-web3-bot-lw - store
+Load time: 0.934 secs - 01-12-2026  - node: commerce-web4-tiny-lw - store
 ×

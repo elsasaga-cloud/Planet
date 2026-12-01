@@ -1,4 +1,4 @@
-# SC-1797 cohesiveglobal.com · home · https://www.cohesiveglobal.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1797 cohesiveglobal.com · home · https://www.cohesiveglobal.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 IP Phones, VoIP Solutions & Networking | Cohesive Technologies – National Distributor India
 ×
 Cohesive // Loading
@@ -69,9 +69,9 @@ Epygi
 QX IP PBX
 QX Gateways
 More Categories..
-VCA
-VCA Ai Hardware
-VCA Software
+Sh
+Shelly
+Relay Switches
 More Categories..
 Need help choosing? Our specialists build the right stack for your project.
 Contact Us
@@ -410,4 +410,4 @@ From entry-level desk phones to DECT cordless and executive handsets, how to pic
 Read More →
 📅 July 2026 Networking
 Grandstream Networking Guide — Wi-Fi 7 Access Points, Switches & Routers
-Build a com
+Build a complete si

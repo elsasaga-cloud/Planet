@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -14,6 +14,7 @@ Ezeket a cookie-k segítenek abban, hogy az Ön érdeklődési körének megfele
 A megjelenített árak és AKCIÓK, kizárólag webshopon keresztűl történő vásárláskor érvényesek!!!!
 Új DIGITUS ipari hálózati eszközök érkeznek a LAN.HU kínálatába
 DIGITUS ipari tápegységek már elérhetők a LAN.hu kínálatában
+CAT6A PUR patch kábelek kültéri és ipari hálózati alkalmazásokhoz
 +36 1 415 2300
 Belépés
 Regisztráció
@@ -50,6 +51,17 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP010C6APU
+Ár:
+1.160 Ft + ÁFA
+(1.473 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
 ÚJDONSÁG!
 Villámnézet
@@ -68,17 +80,6 @@ Cikkszám: TA-PFTP030C6APU
 Ár:
 2.710 Ft + ÁFA
 (3.442 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP010C6APU
-Ár:
-1.160 Ft + ÁFA
-(1.473 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -160,28 +161,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Step Power Supply 24V DC, 0,63A, 15W DN-PWR-SST-1524
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSST1524
-Ár:
-3.980 Ft + ÁFA
-(5.055 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSST2412
-Ár:
-4.922 Ft + ÁFA
-(6.251 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
 ÚJDONSÁG!
 Villámnézet
@@ -259,6 +238,61 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+Step Power Supply 24V DC, 0,63A, 15W DN-PWR-SST-1524
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSST1524
+Ár:
+3.980 Ft + ÁFA
+(5.055 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSST2412
+Ár:
+4.922 Ft + ÁFA
+(6.251 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651156
+Ár:
+85.484 Ft + ÁFA
+(108.565 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651157
+Ár:
+99.034 Ft + ÁFA
+(125.773 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651161
+Ár:
+161.135 Ft + ÁFA
+(204.641 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 Industrial 4 port Gigabit PoE Switch DN-651135
 ÚJDONSÁG!
 Villámnézet
@@ -270,13 +304,24 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8-port Gigabit Switch DN-651108
+Industrial 16+2-Port L2 Gigabit switch DN-651158
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651108
+Cikkszám: HDIG-DN-651158
 Ár:
-47.378 Ft + ÁFA
-(60.170 Ft)
+135.783 Ft + ÁFA
+(172.444 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit PoE DN-651159
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651159
+Ár:
+150.393 Ft + ÁFA
+(190.999 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -325,72 +370,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8+2-Port Gigabit Switch DN-651150
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651150
-Ár:
-59.314 Ft + ÁFA
-(75.329 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651156
-Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651157
-Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651161
-Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651158
-Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit PoE DN-651159
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651159
-Ár:
-150.393 Ft + ÁFA
-(190.999 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
 ÚJDONSÁG!
 Villámnézet
@@ -398,6 +377,28 @@ Cikkszám: HDIG-DN-651107
 Ár:
 36.839 Ft + ÁFA
 (46.786 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8-port Gigabit Switch DN-651108
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651108
+Ár:
+47.378 Ft + ÁFA
+(60.170 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port Gigabit Switch DN-651150
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651150
+Ár:
+59.314 Ft + ÁFA
+(75.329 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -541,12 +542,18 @@ Cikkszám: K50VE8C14DIGR
 Ár:
 6.900 Ft + ÁFA
 (8.763 Ft)
-17 db raktáron
+12 db raktáron
 db
 Kosárba
 Részletek
 Összes újdonság
 Hírek
+CAT6A PUR patch kábelek kültéri és ipari hálózati alkalmazásokhoz
+2026. 12. 01.
+A professzionális hálózatépítések során egyre nagyobb igény mutatkozik olyan kábelezési megoldásokra, amelyek nemcsak kiemelkedő adatátviteli teljesítményt, hanem hosszú távú mechanikai és környezeti ellenállóságot is biztosítanak.
+Ennek megfelelően kínálatunkban elérhetővé váltak a CAT6A S/FTP PUR patch kábelek , amelyek kiváló választást jelentenek kültéri és ipari telepítésekhez.
+Termékek
+Részletek
 DIGITUS ipari tápegységek már elérhetők a LAN.hu kínálatában
 2026. 11. 19.
 A stabil tápellátás kulcsfontosságú az ipari hálózatok, automatizálási rendszerek és vezérlőszekrények megbízható működésében. Ennek támogatására elérhetővé váltak kínálatunkban a DIGITUS ipari DIN sínre szerelhető tápegységei.
@@ -584,10 +591,4 @@ Részletek
 MPL | Energia-megtakarítási intézkedések bevezetése
 2026. 08. 04.
 Tisztelt Partnerünk!
-Ezúton tájékoztatjuk, hogy az energiahelyzetre tekintettel a Magyar Posta 2026. augusztus 01. napjától energia-megtakarítási intézkedéseket (például rövidített nyitvatartást) vezet be logisztikai működésében.
-Részletek
-Tanúsítvány a pénzügyileg legstabilabb cégeknek
-2026. 07. 22.
-A Dun & Bradstreet nemzetközi üzleti információszolgáltató és -minősítő minden működő vállalkozás pénzügyi stabilitását, üzleti megbízhatóságát osztályozza egy folyamatosan visszamért és bizonyított, nemzetközi szakértők által kialakított módszertan alapján. Így került kiválasztásra cégünk, a Lan Számítástechnikai Szolgáltató Kft. is, mint a pénzügyileg legstabilabb cégek egyike.
-Részletek
-Már fekete színben is raktár
+Ezúton tájékoztatjuk, hogy az energiahelyzetre tekintettel a Magyar Posta 2026. augusztus 01. napjától energia-megtakarítási intézkedéseket (például rö

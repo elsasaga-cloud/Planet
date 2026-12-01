@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -170,41 +170,39 @@ Carrito
 Productos
 Noticias
 Ver todas
-Nicolas · 14h · Videovigilancia
-Del acceso al fondo del patio, con la misma cámara.
-La DS-2CE19H0T-AIT3ZF(C) es bala TurboHD de 5 MP (2560 x 1944) con lente motorizado de 2.7 a 13.5 mm: 5X de zoom que abre a 95.7° para el panorama y cierra a 29.1° para la placa. 40 m de IR EXIR, dWDR, IP67, de -40 a 60 °C y alimentación 12 Vcc o 24 Vca. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
-Conoce la bala TurboHD con zoom 5X
-Nicolas · 21h · Videovigilancia
-Escribe "persona con mochila" y el NVR te lleva al segundo exacto.
-El DS-7608NXI-K2/VPro es un NVR de 8 canales IP con AcuSeek: modela hasta 50,000 objetivos al día y busca por lenguaje natural en todas las grabaciones. Suma AcuSense para separar humanos de vehículos, reconocimiento facial con 50,000 rostros en 16 bibliotecas, 80 Mbps de entrada, 2 bahías SATA de 16 TB y HDMI 4K. Sin PoE integrado, formato 1U.
-Conoce el NVR que busca por frase
-Nicolas · 1d · Videovigilancia
-Pan 345° y tilt 80° desde el grabador. Sin volver a subir la escalera.
-La DS-2CE60KF0T-PTLXTS es una PT TurboHD 3K (2960 x 1664) con lente fijo de 3.6 mm, 90° de visión y apertura F1.0. El ángulo se corrige desde el grabador o la app, no en el techo. Smart Hybrid Light de 40 m IR más 40 m de luz blanca, audio bidireccional con bocina de 2 W que también suena como sirena, estrobo rojo y azul, dWDR, IP66 y 12 VDC a 9.5 W.
-Conoce la PT TurboHD que giras desde la app
-Cesar · 1d · Ubiquiti
-Todavía quedan lugares para el UDSS del 4 de diciembre
-La certificación UniFi Digital Sentinel Specialist que imparte Ubiquiti en Sucursal México Norte mantiene el registro abierto. Miguel Paz, Pre-Sales del fabricante, cubre UniFi Protect y UniFi Access en una sesión con equipos incluidos para las prácticas y para tus propias demos. Este curso con fabricante no se abre seguido y el cupo no es amplio.
-Aparta tu lugar para el 4 de diciembre
-Nicolas · 1d · Videovigilancia
-El encuadre se ajusta desde la computadora, no desde la escalera.
-La DS-2CD3747G3T-LIZSUY(B) es domo IP 4 MP (2688x1520) con lente motorizado de 2.7 a 13.5 mm y P-iris: abierto cubre 114.6°, cerrado baja a 41.8° y se queda con el detalle del acceso. ColorVu con Dual Light de 40 m, WDR 130 dB, AcuSense 3.0, conteo de personas, mapa de calor y AcuSeek. IP67, IK10, NEMA 4X y PoE+ 802.3at.
-Conoce el domo que ajustas sin subir
-Victor · 2d · Alarmas e Intrusión
-Ese panel que instalaste hace años no está obsoleto. Solo le falta WiFi.
-El DX FULL WIFI de DXControl se conecta al panel que ya tienes y lo vuelve smart sin cambiar la central. Armado, desarmado y estado desde la app Full Control, sin costo de licencia. Suma 2 salidas domóticas para luces o portones, notificaciones PUSH de cada evento y programación vía web. WiFi 2.4 GHz, 12 VDC.
-Conoce el comunicador que controla tu alarma
-Nicolas · 2d · Videovigilancia
-Sesenta metros de noche. Y a color cuando alguien entra al cuadro.
-La DS-2CE18K0T-LFS es bala TurboHD 3K (5 MP) con Dual Light: 60 m de IR y 60 m de luz blanca que se dispara con la detección de movimiento. Lente 2.8 mm de 104.9°, micrófono integrado sin cable extra, dWDR, IP67 y 12 Vcc a 9.8 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
-Conoce la TurboHD que ve a 60 metros
-Ruben · 2d · Drones
-Olvídate de aterrizar cada media hora para cambiar baterías.
-El sistema de alimentación por cable CZI TK4 transforma tu DJI M400 en una estación de monitoreo permanente desde las alturas. Lleva tus misiones de vigilancia y emergencia al siguiente nivel con ventajas reales en campo:
-• Mantén tu dron en el aire de forma ininterrumpida durante horas.
-• Alcanza 110 m de distancia con 4 kW de alimentación continua.
-• Opera con seguridad eléctrica incluso en entornos exigentes.
-Conoce la estación TK4
-Leopoldo · 2d · Cableado Estructurado
-El conector que no se suelta a media función.
-El SAC3FCBNW de Seetronic es un Powercom macho de 3 polos (línea, neutro y tierra) con pestillo de bloqueo rápido y 20 A a 250 V CA. Carcasa IP65: aguanta lluvia, polvo y el jalón de
+Leopoldo · 3h · Audio e Intercom
+El proyector quedó a 40 metros del rack. Un CAT6 y listo.
+El kit TP-580TR de Kramer trae el transmisor TP-580T y el receptor TP-580R en la misma caja: 4K@60 Hz hasta 40 m (130 ft) y Full HD hasta 70 m (230 ft) sobre par trenzado. Audio de 32 canales sin compresión, RS-232 e IR bidireccional por el mismo cable. Aluminio DigiTOOLS sin ventilador, tres por 1U.
+Conoce el kit TP-580TR de Kramer
+Victor · 4h · Control de Acceso
+Si se cae el internet del sitio, la puerta no se queda trabada.
+El M2MAXS es controlador de acceso IP de una puerta con triple conexión: Wi-Fi, 4G LTE y Bluetooth. Si la red del inmueble falla, conmuta a su propia LTE, con un año de servicio ilimitado incluido en el equipo. Lee tarjeta RFID y smartphone por NFC, guarda hasta 4,000 credenciales con historial de 12 meses en la nube y expone Wiegand 26/34 y RS485 para integrar lectores existentes. La renovación del servicio va con VOUCHERAXS.
+Conoce el M2MAXS con LTE propio
+Rafael · 4h · Redes
+48 puertos PoE+ y 4 SFP+ para el headend que ya no tiene espacio
+El cnMatrix EX5052-P concentra 48 puertos Gigabit PoE+ y 4 uplinks SFP+ de 10G en 1U. Alimenta cámaras, APs y teléfonos sin inyectores, con gestión centralizada desde cnMaestro. Para ISP y sitios que crecieron por acumulación de switches.
+Conoce el cnMatrix EX5052-P
+Nicolas · 4h · Videovigilancia
+Una sola cámara cubre la esquina completa del patio.
+La DS-2CD2T47G2P-LSU/SL(C) es bala IP panorámica de 4 MP (3040 x 1368) con dos lentes de 2.8 mm que suman 180 grados de visión. ColorVu F1.0 para imagen a color 24/7 desde 0.0005 lux, más 40 m de luz blanca. AcuSense separa personas de vehículos y dispara estrobo y alarma audible. WDR 130 dB, IP67 y PoE 802.3af.
+Conoce la panorámica de 180 grados
+Adrian · 21h · Telefonía IP
+El pasillo del almacén no tiene pared para colgar un teléfono.
+Los Fanvil W611W, W610W y W620W son teléfonos IP Wi-Fi que caminan contigo: registro SIP con roaming 802.11k/v/r para cambiar de AP sin cortar la llamada. El W611W suma IP67 y Wi-Fi 6; el W620W, ocho líneas SIP, conferencia de seis vías y batería de 3,000 mAh para 13 horas de conversación. Bluetooth 5.0 y botón PTT en los tres.
+Conoce los Fanvil Wi-Fi W611W y W620W
+Nicolas · 22h · Videovigilancia
+El zoom que llega a la placa desde el otro extremo del estacionamiento.
+La DS-2AE4425ITG es PTZ TurboHD de 4 MP (2560 x 1440) con zoom óptico 25X, de 4.8 a 120 mm, más 16X digital. Paneo de 360°, tilt de -15° a 90° y 256 presets para dejar cubiertos los puntos fijos. 100 m de IR EXIR, WDR 120 dB, EIS, IP66 de -30 a 65 °C. Control por RS-485, con brazo de pared y fuente incluidos.
+Conoce la PTZ TurboHD de 25X
+Yohana · 1d · Audio e Intercom
+El micrófono que ya no necesita amplificador ni consola al lado.
+El DS-QAZ1MP7G1 de Hikvision transmite audio en tiempo real por red desde una pantalla táctil de 7" (1024 x 600). Seis teclas programables F1 a F6 para llamados directos, y una pulsación de 3 segundos dispara la llamada de emergencia a las terminales designadas. RJ45 10/100, 12 VCD y compatible con HikCentral Professional.
+Conoce el DS-QAZ1MP7G1 1
+Marvin · 1d · Alarmas e Intrusión
+Control de Iluminación rápido, fácil y profesional
+Caséta Wireless de Lutron controla luces, persianas y termostatos por RF Clear Connect, sin cableado especial. El Smart Bridge LBDG2WH maneja hasta 75 dispositivos desde la app Lutron, con Alexa, Google Assistant, Siri y HomeKit. Escenas, horarios y geofencing; los equipos siguen operando local si se cae el internet.
+Arranca tu primer cuarto inteligente
+Leopoldo · 1d · Audio e Intercom
+La mezcladora que cabe en la mochila y graba por USB.
+La MG10XU de Yamaha tiene 10 canales con 4 entradas de micrófono con D-PRE y phantom +48V, 3 estéreo y procesador SPX de 24 efectos. El USB saca audio a 24 bits/192 kHz directo a la laptop, sin interfaz aparte. Salidas XLR balanceadas y chasis metálico de 2.1 kg para llevarla a cada evento.
+Conoce la mezcladora que graba por 

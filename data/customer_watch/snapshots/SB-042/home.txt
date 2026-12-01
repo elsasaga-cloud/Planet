@@ -1,4 +1,4 @@
-# SB-042 regalsecurity.co.za · home · https://regalsecurity.co.za/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-042 regalsecurity.co.za · home · https://regalsecurity.co.za/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Regal Security Home
 Login / Register
 
@@ -93,9 +93,9 @@ Connectors & Boots
 Fibre
 IP Decoder
 Media Convertors
+Network Power
 Network Switches
 PC Components
-PoE
 RJ45 Wall Mount Box
 Routers
 VGA
@@ -103,7 +103,6 @@ Wireless and Wi-Fi
 Power Supplies and Batteries Alkaline Batteries
 Battery Accessories
 Gel Batteries
-Inverter
 Lithium Batteries
 Power Supply
 Sealed Lead Acid Batteries
@@ -173,7 +172,6 @@ Omada
 Optex
 Paradox
 Paxton
-Powa-Prod
 Risco
 RLynk
 Roboguard
@@ -188,7 +186,6 @@ Takex
 TP-Link
 VIGI
 Virdi
-Wisnetworks
 Zartek
 ZKTeco
 Special Offers & Promotions
@@ -296,18 +293,16 @@ Connectors & Boots
 Fibre
 IP Decoder
 Media Convertors
+Network Power
 Network Switches
 PC Components
-PoE
 RJ45 Wall Mount Box
 Routers
 VGA
 Wireless and Wi-Fi
-Power Supplies and Batteries chevron_right arrow_downward
-Alkaline Batteries
+Power Supplies and Batteries chevron_right Alkaline Batteries
 Battery Accessories
 Gel Batteries
-Inverter
 Lithium Batteries
 Power Supply
 Sealed Lead Acid Batteries
@@ -379,7 +374,6 @@ Omada
 Optex
 Paradox
 Paxton
-Powa-Prod
 Risco
 RLynk
 Roboguard
@@ -394,7 +388,6 @@ Takex
 TP-Link
 VIGI
 Virdi
-Wisnetworks
 Zartek
 ZKTeco
 Special Offers & Promotions
@@ -557,4 +550,7 @@ REGAL MBOMBELA (NELSPRUIT)
 REGAL NORTHGATE (CAPE TOWN)
 REGAL PIETERMARITZBURG
 REGAL PINETOWN
-
+REGAL POLOKWANE
+REGAL EXPORTS
+REGAL OTTERY
+REGAL SOMERSET

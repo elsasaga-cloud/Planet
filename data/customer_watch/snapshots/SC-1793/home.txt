@@ -1,4 +1,4 @@
-# SC-1793 axisindia.in · home · https://axisindia.in/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1793 axisindia.in · home · https://axisindia.in/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Axis Solutions | Analytical, Automation & Engineering Solutions
 About Us
 Brand Story
@@ -140,6 +140,12 @@ Blog
 Calculator Library
 Podcasts
 Axis Chronicles
+30.11.2026
+News & Media
+CLOSING THE VISIBILITY GAP: HOW CLUSTER AND VILLAGE MONITORING CAN STRENGTHEN WATER LOSS MANAGEMENT
+30.11.2026
+Axis Chronicles
+November 2026 Edition | Celebrating milestones. Strengthening capabilities. Moving forward together.
 17.11.2026
 News & Media
 Rewriting the Renewable Energy Playbook
@@ -169,19 +175,16 @@ News & Media
 PNI - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
 10.09.2026
 News & Media
-Business News for Profit - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
-10.09.2026
-News & Media
-Local Business News - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
-10.09.2026
-News & Media
 Construction World - Axis Solutions - GEC Gandhinagar launch industry supported lab
 10.09.2026
 News & Media
 Next Gen Consultancy - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
 10.09.2026
 News & Media
-Business news this week - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
+Local Business News - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
+10.09.2026
+News & Media
+Business News for Profit - Industry Supported Lab – Axis Solutions and GEC Gandhinagar Initiative
 31.08.2026
 Axis Chronicles
 August 2026 Edition | Beyond Measurements. Building Intelligence & Possibilities.
@@ -212,9 +215,6 @@ February Edition | Innovation • Engineering • Excellence
 31.01.2026
 Axis Chronicles
 January Edition
-01.01.2026
-Axis Chronicles
-Year-End Newsletter 2025
 25.12.2025
 Case Studies
 Teledyne Portable Oxygen Analyzer Model 3110
@@ -322,6 +322,4 @@ Sales Head
 "Representing Axis in the market is an honor. Their 26-year-old brand is synonymous with quality, making our job as channel partners much more effective."
 Signature Technology
 Managing Partner
-"Seeing the Axis facility firsthand confirmed why they’ve led the market for 26 years. The precision and scale of their manufacturing are equal to any global standard."
-STER-IoT Dubai
-VP- Business De
+"Seeing the Axis facility firsthand confirmed why they’ve led the market for 26 years. The precision and scale of their 

@@ -1,4 +1,5 @@
-# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-01T19:35:38Z · HTTP 200
+2026-11-30T14:10:03+00:00	Автоматизация документооборота в Битрикс24	https://www.youtube.com/watch?v=zFVEP74xkRg
 2026-11-25T13:14:04+00:00	Эффективная совместная работа с использованием терминала с интерактивным дисплеем Yealink	https://www.youtube.com/watch?v=lvCPOP2PvcM
 2026-11-12T13:35:56+00:00	Новые SIP-интеркомы IPmatika i111 и i112	https://www.youtube.com/watch?v=lBDoSRbK8sc
 2026-11-05T11:04:37+00:00	Новинки от Fanvil — Wi-Fi-SIP-телефоны W626W, новые интеркомы и внутренние видеопанели	https://www.youtube.com/watch?v=YjC6yGWN5uA
@@ -13,4 +14,3 @@
 2026-07-08T05:37:34+00:00	Вебинар "Новинки Yealink VCS и Pro AV"	https://www.youtube.com/watch?v=baQK0uUnCUA
 2026-06-30T05:30:32+00:00	Решения Fanvil для медицинских учреждений	https://www.youtube.com/watch?v=u-sZrOBGhI0
 2026-06-01T06:00:14+00:00	Вебинар "Шлюзы PA2S и PA3 — сценарии использования"	https://www.youtube.com/watch?v=2tG_NOCmzwU
-2026-05-12T05:00:00+00:00	Вебинар "Новинки Fanvil 2026"	https://www.youtube.com/watch?v=-WGmiQjDW9U

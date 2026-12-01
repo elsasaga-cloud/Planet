@@ -1,5 +1,5 @@
-# SB-947 ison-tech.com · sitemap · https://www.ison-tech.com/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
-2026-11-30	https://www.ison-tech.com/
+# SB-947 ison-tech.com · sitemap · https://www.ison-tech.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+2026-12-02	https://www.ison-tech.com/
 2021-03-01	https://www.ison-tech.com//index.php/home
 2021-03-01	https://www.ison-tech.com//index.php/about/company
 2021-03-01	https://www.ison-tech.com//index.php/about/core_value
@@ -46,6 +46,10 @@
 2021-02-08	https://www.ison-tech.com/index.php/product/category?id=3
 2021-02-08	https://www.ison-tech.com/index.php/product/category?id=2
 2021-02-08	https://www.ison-tech.com/index.php/product/category?id=1
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG310L-2F Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DH310P-8-M12 Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DH310-M12 Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG610-M12 Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS-DG612P-4F-6-90
 2026-08-18	https://www.ison-tech.com/index.php/product/detail/IS-DG712P-4F-8
 2026-08-18	https://www.ison-tech.com/index.php/product/detail/IS-DX712 Series
@@ -74,10 +78,10 @@
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DG912-4F Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS-DG910-2F Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS-DG612-4F Series
-2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DG206 Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG206 Series
 2024-01-17	https://www.ison-tech.com/index.php/product/detail/IS_LRH5750_SD
 2024-01-17	https://www.ison-tech.com/index.php/product/detail/IS_LRH750D
-2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_DG310PL_Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG310PL Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_RH709_Series
 2023-05-03	https://www.ison-tech.com/index.php/product/detail/netstream_link_manager_10_9_75
 2023-03-24	https://www.ison-tech.com/index.php/product/detail/TSFP-G-ZX70-T
@@ -105,8 +109,8 @@
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS_DG620_12F_Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS_DG620_4F_Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_DG612P_4F_8
-2026-08-19	https://www.ison-tech.com/index.php/product/detail/IS_DG610_2F_Series
-2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_DG205_Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS_DG610_2F_Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS_DG205_Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_RG628P_Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_RG628P_4F_24_A
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS_RG628_4C_4F_A
@@ -115,7 +119,6 @@
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DG103MP-F-2-60
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DF409P Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DF406P Series
-2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DG310P-2F-8
 2026-08-18	https://www.ison-tech.com/index.php/product/detail/IS-DF102 Series
 2024-06-16	https://www.ison-tech.com/index.php/product/detail/IS-DG102P-1-90 (90Watt Injector)
 2026-07-15	https://www.ison-tech.com/index.php/product/detail/IS-DF103 Series
@@ -131,16 +134,15 @@
 2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DF306P Series (4PoE/PoE+)
 2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DF308P Series (8PoE/PoE+)
 2026-02-24	https://www.ison-tech.com/index.php/product/detail/IS-DG606P-2F-4
-2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DG305P Series (4PoE/PoE+)
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG305P Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS-DG510P Series
 2026-11-04	https://www.ison-tech.com/index.php/product/detail/IS-DG620P-4F-16
-2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DH310P Series (8PoE/PoE+)
 2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DG306P Series (4PoE/PoE+)
 2026-07-16	https://www.ison-tech.com/index.php/product/detail/IS-DG512P Series
 2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DX612P Series (8PoE/PoE+) (MOQ:20)
 2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DF305P Series (4PoE/PoE+)
-2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DG308P Series (8PoE/PoE+)
-2024-06-19	https://www.ison-tech.com/index.php/product/detail/IS-DG610P Series (8PoE/PoE+)
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG308P Series
+2026-12-01	https://www.ison-tech.com/index.php/product/detail/IS-DG610P-2F-8
 2024-11-12	https://www.ison-tech.com/index.php/product/detail/IS-DX620P Series (MOQ:20)
 2024-11-12	https://www.ison-tech.com/index.php/product/detail/IS-RG628P-4C-4F-24
 2022-06-17	https://www.ison-tech.com/index.php/product/detail/IS-EBC3350 Series (Embedded PC)
@@ -150,6 +152,4 @@
 2024-11-12	https://www.ison-tech.com/index.php/product/detail/IS-SC202 Series
 2024-08-09	https://www.ison-tech.com/index.php/product/detail/CS-RG528P-4C-24-A
 2024-08-09	https://www.ison-tech.com/index.php/product/detail/CS-RG528-4C-24F-2A
-2022-06-17	https://www.ison-tech.com/index.php/product/detail/TSFP-G-XD50-T
-2022-06-17	https://www.ison-tech.com/index.php/product/detail/TSFP-G-LX10-T
-2022-06-17	https://www.ison-tech.com/index.php/
+2022-06-17	https://www.ison-tech.com/index.php/product/detail/TSFP-G-XD50-

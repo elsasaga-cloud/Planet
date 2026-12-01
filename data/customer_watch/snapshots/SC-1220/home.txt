@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tervetuloa uudistettuun verkkokauppaan! Voit kirjautua sisään samoilla tunnuksilla kuin ennen.
 Soita meille
@@ -49,17 +49,17 @@ Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittare
 Uusimmat tuotteet
 Tee löytöjä uutuuksissa
 Katso kaikki
-BNC-liittinadapteri 75ohm naaras/naaras (B7071A1-ND3G-75)
-SKU: BNC-SS-AMPH Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
-5,37 € ALV. 25.5%
+Varasuodatin Atten ST-1016-P juotossavunpoistimelle
+SKU: C-142140B Tilattavissa, toimitusaika-arvio 4-10 päivää
+3,44 € ALV. 25.5%
 Suositut brändit
 Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Säädettävä laboratorioteholähde 0-30V 0-5A lineaarinen
-SKU: UTP3315TFL-II (1-4 arkipäivässä)
-125,00 € ALV. 25.5%
+Sulakerasia ATO/LAS-laattasulakkeille 4-os. 30A 32Vdc (R3-76-01-3L104)
+SKU: R376-4 (1-4 arkipäivässä)
+10,38 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

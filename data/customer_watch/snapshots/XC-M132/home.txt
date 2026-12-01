@@ -1,4 +1,4 @@
-# XC-M132 ABP Technology（ABP TECH） · home · https://www.abptech.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M132 ABP Technology（ABP TECH） · home · https://www.abptech.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 ABP Technology | Preconfigured IP Cameras, IP Phones & AI Systems
 Skip to content
 Home
@@ -22,6 +22,7 @@ Preconfigured Fulfillment
 Request a Quote
 AI Integrator
 AI Voice
+AI Voice Partner Program
 AI Video
 Partner Journey
 Resources

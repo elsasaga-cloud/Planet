@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 News-Everfocus
 PRODUCTS
 Products
@@ -123,6 +123,9 @@ News
 Events
 Awards
 Youtube Channel
+2026.11.30
+Blog
+EverFocus Sarea AEGIS Memory Optimization
 2026.11.12 - 2026.11.12
 Events
 EverFocus Drives Robotics Innovation at ROBOT READY 2026
@@ -144,10 +147,6 @@ Events
 Taiwan Expo USA 2026
 AI vision is moving beyond simply detecting what is in front of a camera.
 The next step is turning what machines see into intelligence they can use, whether that means recognizing an event, analyzing a situation, triggering a response, or enabling smarter interaction with the physical world.
-2026.09.09
-Events
-EverFocus Brings AI Vision to Intelligent Action at embedded world North America 2026
-As AI moves closer to cameras, machines, robots, and industrial systems, more intelligence is being processed where data is generated. This shift is enabling systems to move beyond sensing and detection toward real-time perception, decision-making, and action.
 1
 2
 3

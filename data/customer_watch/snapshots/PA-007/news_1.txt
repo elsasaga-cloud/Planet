@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-11-30T11:55:04Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-12-01T19:35:38Z · HTTP 200
 Aktuality | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -29,6 +29,11 @@ Kontakty
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
 Domů Aktuality
 Aktuality
+Hikvision TalkVu SmartTry | Akce pro instalační firmy
+11/30/26
+Vyzkoušejte nové IP videointerkomy Hikvision TalkVu v akci SmartTry od 1. do 15. prosince 2026. Prohlédněte si 17 modelů a akční ceny pro instalační firmy.
+➡️ Přečtěte si více informací o akci.
+Celá zpráva
 Bílé racky Pulsar: voucher 300 Kč za každý kus
 11/13/26
 Bílé rackové rozvaděče Pulsar 4U–18U pro přehledné slaboproudé instalace. Od 13. 11. do 13. 12. 2026 získáte za každý zakoupený bílý rack voucher 300 Kč na další nákup.
@@ -73,11 +78,6 @@ Aktualizace software PARSOFT
 07/02/26
 Přináší nový vzhled, integraci ústředen BC08 a prodloužení licence.
 ➡️ Více v článku.
-Celá zpráva
-AX Hybrid PRO G2: Nová generace hybridního zabezpečení
-06/18/26
-AX Hybrid PRO G2 od Hikvision přichází s novými funkcemi v rámci firmware V2.1.2 build 260509. Aktualizace rozšiřuje možnosti zabezpečení, automatizace a správy systému, a přináší ještě větší flexibilitu pro instalace všech typů.
-➡️ Přečtěte si více informací o novince v zabezpečení Hikvision.
 Celá zpráva
 Strana 1 2 3 ... 37
 |

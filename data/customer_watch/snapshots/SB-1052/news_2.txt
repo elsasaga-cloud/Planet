@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-01T19:35:38Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -14,6 +14,7 @@ Ezeket a cookie-k segítenek abban, hogy az Ön érdeklődési körének megfele
 A megjelenített árak és AKCIÓK, kizárólag webshopon keresztűl történő vásárláskor érvényesek!!!!
 Új DIGITUS ipari hálózati eszközök érkeznek a LAN.HU kínálatába
 DIGITUS ipari tápegységek már elérhetők a LAN.hu kínálatában
+CAT6A PUR patch kábelek kültéri és ipari hálózati alkalmazásokhoz
 +36 1 415 2300
 Belépés
 Regisztráció
@@ -149,7 +150,7 @@ Cikkszám: PW-VI650SHL
 Ár:
 19.800 Ft + ÁFA
 (25.146 Ft)
-4 db raktáron
+3 db raktáron
 db
 Kosárba
 Részletek
@@ -159,7 +160,7 @@ Cikkszám: PW-VI750R1U
 Ár:
 78.600 Ft + ÁFA
 (99.822 Ft)
-4 db raktáron
+1 db raktáron
 db
 Kosárba
 Részletek

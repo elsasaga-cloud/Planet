@@ -1,28 +1,28 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
 GST No. 29CXZPS7723L1Z4
 TrustSEAL Verified
 Payment Protected
-Call 08047641506 90% Response Rate
+Call 08047641506 89% Response Rate
 SEND EMAIL
 X
-STS 4 PORT GIGABIT 4 10G SFP PORT L3 MANAGED INDUSTRIAL POE SWITCH Price: ₹ 32,500 / Piece
-Get Best Quote
-STS INDUSTRIAL PERSONAL COMPUTER CHASSIS Price: ₹ 12,000 / Piece
-Get Best Quote
-Managed Gigabit Industrial Switch Price: ₹ 75,000 / Piece
-Get Best Quote
 10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W) Price: ₹ 1.50 Lakh / Piece
 Get Best Quote
 EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
 Get Best Quote
 GPIO Industrial PC Price: ₹ 50,000 / Piece
 Get Best Quote
-Industrial Grade Fanless Embedded Computer with PCI slot / PCIe slot Box PC Price: ₹ 45,000 / Piece
+C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER Price: ₹ 1.50 Lakh / Piece
 Get Best Quote
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX PC Price: ₹ 90,000 / Piece
+Get Best Quote
+STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch Price: ₹ 32,750 / Piece
+Get Best Quote
+FZ55 Panasonic Toughbook Rugged Laptop 13th Generation Price: ₹ 1.90 Lakh / Piece
+Get Best Quote
+STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP Price: ₹ 5.95 Lakh / Piece
 Get Best Quote
 About Us »
 Corporate Video
@@ -49,8 +49,8 @@ ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 Industrial Grade Ethernet Switch
 Tough Book Panasonic
 RACK MOUNT CHASSIS
-Network Switch
 INDUSTRIAL MONITOR
+Network Switch
 Industrial POE Switch
 KVM Console
 Embedded Industrial BOX PC
@@ -96,11 +96,11 @@ Wifi Router
 Switch Mode Power Supply
 KVM EXTENDER
 Poe Injector
+RUGGED MILITARY DISPLAY
 Touch Screen Panel
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
-RUGGED MILITARY DISPLAY
 Keyboard
 Flat Panel Display
 INDUSTRIAL SWITCH
@@ -117,14 +117,14 @@ Profibus Connectors
 Computer Power Supply
 New Items
 Contact Us
-STS 4 PORT GIGABIT 4 10G SFP PORT L3 MANAGED INDUSTRIAL POE SWITCH
-STS INDUSTRIAL PERSONAL COMPUTER CHASSIS
-Managed Gigabit Industrial Switch
 10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W)
 EMBEDDED COMPUTING PRODUCTS PORTWELL
 GPIO Industrial PC
-Industrial Grade Fanless Embedded Computer with PCI slot / PCIe...
+C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX...
+STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch
+FZ55 Panasonic Toughbook Rugged Laptop 13th Generation
+STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP
 About Company
 Nature of Business Manufacturer
 GST Registration Date 20-01-2019
@@ -166,7 +166,7 @@ Sundar Techno Solutions
 Bengaluru - 560100, Karnataka, India
 Get Directions
 Call Us
-Call Response Rate: 90%
+Call Response Rate: 89%
 Share Us
 Facebook LinkedIn
 Send E-mail

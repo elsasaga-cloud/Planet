@@ -1,4 +1,4 @@
-# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-12-01T19:35:38Z · HTTP 200
 Bilgi Merkezi | PCG Bilgisayar
 İçeriğe atla GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
 +90 216 441 0 724 [email protected]
@@ -7,7 +7,6 @@ Ana Sayfa
 NVIDIA
 E-View
 Endüstriyel & AI
-TerraMaster
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -25,7 +24,6 @@ Ana Sayfa
 NVIDIA
 E-View
 Endüstriyel & AI
-TerraMaster
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -67,8 +65,7 @@ GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
 GIGABYTE Enterprise
 NVIDIA
 E-View
-Endüstriyel & AI
-TerraMaster NAS
+Edge AI & Endüstriyel
 Tüm markalar
 Kurumsal
 Hakkımızda
@@ -85,4 +82,4 @@ Telefon +90 216 441 0 724
 E-posta [email protected]
 [email protected]
 Saat Pazartesi – Cuma,  –
-© 2026 PCG Bilgisayar Sist. Paz. San. ve Tic. Ltd. Şti. · Tüm hakları saklıdır. KVKK Aydınlatma Metni Gizlilik Politikası
+© 2026 PCG Bilgisayar Sist. Paz. San. ve Tic. Ltd. Şti. · Tüm hakları saklıdır. KVKK Aydınlatma Metni · Gizlilik Politikası

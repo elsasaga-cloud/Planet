@@ -1,4 +1,4 @@
-# SB-504 eltech.com.au · home · https://eltech.com.au/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-504 eltech.com.au · home · https://eltech.com.au/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Eltech - Wholesale Electrical Supplies Cables and Installation Data and Instrumentation Cables
 Power Cables
 Lugs and Ferrules
@@ -75,6 +75,10 @@ Meters
 Current Transformers
 1800 007 458
 0
+Happy Holidays
+Eltech will be closed from 4.30pm Friday 18th December
+We will re-open at 8am Wednesday 6th January 2027
+We hope you have a safe and enjoyable break.
 New Copper Accessories
 High-conductivity copper
 Versatile busbar connections and arrangements

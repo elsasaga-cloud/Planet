@@ -1,13 +1,13 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5023 › Monitoring IP
-Zobacz całą kategorię (5023) →
-Kamery IP 3132 Kamery IP zewnętrzne 2658
+▾ Monitoring IP 5024 › Monitoring IP
+Zobacz całą kategorię (5024) →
+Kamery IP 3133 Kamery IP zewnętrzne 2658
 Kamery IP PTZ 483
 Kamery samochodowe 70
 Kamery IP fisheye 75
@@ -104,8 +104,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 254
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2738 › Akcesoria
-Zobacz całą kategorię (2738) →
+Akcesoria 2737 › Akcesoria
+Zobacz całą kategorię (2737) →
 Dyski do monitoringu 210 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 119
 Dyski do NAS / archiwizacji 72
@@ -124,9 +124,9 @@ Zasilacze buforowe 91
 Zasilacze na szynę DIN 53
 UPS / zasilanie awaryjne 36
 Ochrona przepięciowa 110
-Montaż (uchwyty / puszki / obudowy) 1018 Uchwyty montażowe 693
-Puszki montażowe 218
-Adaptery montażowe 386
+Montaż (uchwyty / puszki / obudowy) 1017 Uchwyty montażowe 692
+Puszki montażowe 217
+Adaptery montażowe 385
 Obudowy kamer 177
 Maszty / wysięgniki 42
 Szafy RACK 294 Szafy RACK wiszące 105
@@ -168,12 +168,12 @@ FLIR 4
 Fujinon 3
 G
 Genway 33
-GeoVision 573
+GeoVision 572
 H
 Hanwha Techwin 1109
 Hikvision 1890
 L
-LC Security 1575
+LC Security 1576
 M
 Mirasys 56
 P
@@ -201,7 +201,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5023 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2738 Marki
+Monitoring IP 5024 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2737 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -310,7 +310,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5023 produktów
+5024 produktów
 → Zestawy monitoringu
 197 produktów
 → Monitoring analogowy
@@ -320,7 +320,7 @@ Monitoring IP
 → Wideodomofony i kontrola dostępu
 971 produktów
 → Akcesoria
-2738 produktów
+2737 produktów
 → Marki
 →
 Świeżo na półkach
@@ -392,7 +392,7 @@ Wiedza
 Z bazy wiedzy
 Wszystkie poradniki →
 Technologie i Sprzęt 6 min czytania
-Jaki wideodomofon wybrać? Poradnik 2025 dla domu i mieszkania
+Jaki wideodomofon wybrać? Poradnik 2027 dla domu i mieszkania
 26.11.2025
 Technologie i Sprzęt 15 min czytania
 Rozpoznawanie tablic rejestracyjnych przez kamery IP

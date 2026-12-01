@@ -1,4 +1,4 @@
-# SB-994 accuratetechnologies.com · home · https://www.accuratetechnologies.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-994 accuratetechnologies.com · home · https://www.accuratetechnologies.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 ATI - Provides SW/HW Solutions for Control System Development Skip to search Skip to main content
 Electric Vehicle Development
 Our Products ECU Calibration
@@ -73,9 +73,9 @@ Analyze smarter. Collaborate faster.
 A powerful MDF4 viewer built to analyze, visualize,
 and explore your data with total flexibility.
 Get Started
-New Partnership, New Possibilities
-Read about how ATI is Expanding South Korean Presence Through a New Partnership with Marknext
-Read More
+ATI Germany Is Moving!
+Same Building. New Office!
+Learn More
 ATI is Looking for Beta Testers
 Get Early Access. Make an Impact.
 Are you an active VISION, VDA, or CANLab user? Join ATI's beta testing community to explore new features early, provide direct feedback, and help shape future software releases.

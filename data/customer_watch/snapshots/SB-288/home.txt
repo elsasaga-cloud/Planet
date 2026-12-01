@@ -1,4 +1,4 @@
-# SB-288 secomp-international.com · home · https://www.secomp-international.com/en/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-288 secomp-international.com · home · https://www.secomp-international.com/en/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 SECOMP - Your specialist for Network Components, Audio/Video, UPS / Power Supply and IT Accessories - SECOMP International AG
 {
 document.getElementById('cmsmodal').checked = true;
@@ -64,9 +64,6 @@ info@secomp-international.com
 cloneSlides($el))"
 @transitionend="onTransitionEnd($event)"
 >
-Professional Computer Accessories
-and other Online Publications
-View or download here!
 SECOMP INTRODUCES ITSELF
 More info here ...
 ROLINE 19-inch network cabinets, wall enclosures & accessories – ideal for simple, cost-effective and flexible network expansion.

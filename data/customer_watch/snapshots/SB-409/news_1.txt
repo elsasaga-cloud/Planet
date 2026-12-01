@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -18,9 +18,9 @@ Power & PoE
 Petenet PoE Switches 12V Power Supplies PoE Extenders PoE Splitters Injectors
 New arrivals
 Shop All
-Uniview NVR508-64E-IM – 64ch AI NVR, 8-Bay
+Uniview IPC816SB-ADF16KMC-I1 – 6MP Fisheye Camera
 Login for Pricing
-Seagate HDD-SG-SKY8TB – 8TB SkyHawk Surveillance HDD
+Uniview 4MP OwlView Dome – IPC3524SR-ADF28KM-WP-BK
 Login for Pricing
 New Arrivals Clearance
 Become a Dealer
@@ -117,7 +117,7 @@ Our Company
 About Us Contact Us Our Partners Warranty & Returns Uniview Distributor Information
 Blog Gallery FAQ Security Camera Installers My Account
 Sign In My Cart Support
-Tools and Software Uniview Tutorials UNV Accessories Guide
+Tools and Software Uniview Tutorials Uniview Tech Support UNV Accessories Guide
 Follow us on Social Media!
 Toggle Dark Mode
 Theme

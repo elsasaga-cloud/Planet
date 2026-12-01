@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Home - Aironix Systems
 Skip to main content
 Aironix Systems
@@ -14,7 +14,6 @@ Server Boards
 Servers
 Servers And Boards
 SSD’s And Memory Modules
-Single Board Computers
 SST MIL-STD
 Water proof
 Rugged Tablet PCs
@@ -36,7 +35,6 @@ Server Boards
 Servers
 Servers And Boards
 SSD’s And Memory Modules
-Single Board Computers
 SST MIL-STD
 Water proof
 Rugged Tablet PCs
@@ -58,7 +56,6 @@ Server Boards
 Servers
 Servers And Boards
 SSD’s And Memory Modules
-Single Board Computers
 SST MIL-STD
 Water proof
 Rugged Tablet PCs
@@ -89,17 +86,17 @@ At Aironix, innovation drives everything we do. We continuously pursue ambitious
 Customer Service
 Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer's unique needs.
 our latest products
-AIMB-787
-The Advantech AIMB-787 i an ATX indu trial motherboard de igned for 10th generation Intel®
+M156AD-M3
+The Winmate M156AD-M3 i a 156-inch Window rugged tablet PC built for field ervice,
 Read more
-AIMB-706
-The Advantech AIMB-706 i an ATX indu trial motherboard de igned for 8th and 9th generation Intel
+SOM-DH5000
+The SOM-DH5000 i a carrier/development board from Advantech de igned for PICMG COM-HPC Server
 Read more
-AIMB-788
-The Advantech AIMB-788 i an indu trial-grade ATX motherboard de igned for automation, embedded
+SOM-E780
+The SOM-E780 i a COM-HPC Server Size E Computer-on-Module (COM) from Advantech powered by
 Read more
-AIMB-788E
-The Advantech AIMB-788E i a high-performance indu trial ATX motherboard built on the Intel Q670E
+SOM-E781
+The Advantech SOM-E781 i a COM-HPC Server Size E computer-on-module powered by AMD EPYC Embedded
 Read more
 All Products
 Partners
@@ -108,11 +105,11 @@ Diagnostic testing is performed on integrated products and test reports issued.
 Previous
 Next
 Our Blog
+Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation
+High-Performance Connectivity Solutions Available Through Aironix, Official Vecow Distributor in Israel As Edge AI continues to transform industrial automation, smart transportation, and autonomous technologies, the demands placed on industrial computing platforms are increasing. Modern AI applications require more than processing
+Read More »
 Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems
 Physical AI & Robotics: Powering the Next Industrial Revolution The evolution of intelligent machines, the rise of Edge AI, and the critical role of industrial computing infrastructure. An outlook toward 2031. Artificial Intelligence is entering a new phase of technological
-Read More »
-CTC Union: Building Reliable Networks for Demanding Environments
-Building Reliable Networks for Demanding Environments Industrial networks are the backbone of modern automation, infrastructure and connected systems. From factory floors and transportation networks to power substations and intelligent surveillance, reliable communication between devices is essential for safe, efficient
 Read More »
 More Acticles
 About
@@ -130,7 +127,6 @@ Server Boards
 Servers
 Servers And Boards
 SSD’s And Memory Modules
-Single Board Computers
 SST MIL-STD
 Water proof
 Rugged Tablet PCs

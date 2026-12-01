@@ -1,4 +1,4 @@
-# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 TRIOTRONIK - der Netzwerkdistributor
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -483,14 +483,14 @@ TRIOTRONIK Adventaktion
 Gemeinsam helfen, gemeinsam Gutes bewirken.
 Mehr erfahren
 TRIOTRONIK ACADEMY
-Schulungen mit Know-how
-Jetzt buchen
+Schulungen für 2027 online
+Zum Schulungskalender
 TRIOTRONIK
 Netzwerktechnik ganzheitlich gedacht.
 TRIOTRONIK Adventaktion
 Gemeinsam helfen, gemeinsam Gutes bewirken.
 TRIOTRONIK ACADEMY
-Schulungen mit Know-how
+Schulungen für 2027 online
 TRIOTRONIK - pure network
 Wir stehen für ganzheitliche Netzwerktechnik.
 Seit 1995 entwickeln
@@ -647,4 +647,4 @@ Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um
 Stk
 Neu
 Hikvision
-DS-2CD2387G3P-LIS2UY/SL(18
+DS-2CD2387G

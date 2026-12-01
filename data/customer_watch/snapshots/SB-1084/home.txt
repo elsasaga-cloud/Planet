@@ -1,4 +1,4 @@
-# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-12-01T19:35:38Z · HTTP 200
 Targoncavilla - Targonca alkatrész
 Viszonteladói árakért keresse munkatársunkat!
 Érdekel
@@ -188,26 +188,26 @@ Teherbírás (500 mm) <p>Az emelővillák teherbírása mindig egy teher-tömegk
 2 000 kg/db
 78 291 Ft + áfa
 Raktáron
-(14 db)
-1.200 mm hosszú emelővilla (2100 kg/db teherbírás) - ISO/FEM3B
+(12 db)
+1.200 mm hosszú emelővilla (2500 kg/db teherbírás) - ISO/FEM3A
 Alkatrészcsoport:
 Targoncavilla
 Alkatrésztípus:
 Targoncavilla
 ISO/FEM osztály <p>AZ ISO/FEM osztály határozza meg a villapajzs magasságát, így azt is, hogy melyik villát vagy adaptert lehet felhúzni a villatartó pajzsra.</p>
 <p>Akasztási magasságok:<br />ISO/FEM2: 407 mm<br />ISO/FEM3: 508 mm<br />ISO/FEM4: 635 mm</p>">ISO/FEM osztály :
-ISO/FEM3B (2501-4999 kg)
+ISO/FEM3A (2501-4999 kg)
 L - Villa hosszúság:
 1 200 mm
 Teherbírás (500 mm) <p>Az emelővillák teherbírása mindig egy teher-tömegközéppontra van meghatározva, <br />ami általában <strong>5-600 mm</strong>, azaz egy <strong>1.000-1.200 mm</strong> hosszú egyenlő eloszlású teherhez van megadva ez a katalógusadat.</p>
 <p>Ha a rakományunk ettől hosszabb, akkor a <strong>targonca teherbírása</strong> mellett figyelembe kell vennünk a <strong>villák teherbírását</strong> is,<br />azaz a hosszú villák és villahosszabbítók használata esetén általában érdemes <strong>nagyobb keresztmetszetet</strong> választanunk.</p>">Teherbírás (500 mm) :
-2 100 kg/db
-85 113 Ft + áfa
+2 500 kg/db
+86 253 Ft + áfa
 Raktáron
-(2 db)
-1.200 mm hosszú emelővilla (2500 kg/db teherbírás) - ISO/FEM3A
+(20 db)
+1.200 mm hosszú emelővilla (2500 kg/db teherbírás) - ISO/FEM3B
 Alkatrészcsoport:
 Targoncavilla
 Alkatrésztípus:
 Targoncavilla
-ISO/FEM osztály <p>AZ ISO/FEM osztály határozza meg a villapajzs magasságát, így azt is, hogy melyik villát vagy adaptert lehet felhúzni a vi
+ISO/FEM osztály <p>AZ ISO/FEM osztály határozza meg a villapajzs magasságát, így azt is, hogy melyik villát vagy adaptert lehet felhúzni a v

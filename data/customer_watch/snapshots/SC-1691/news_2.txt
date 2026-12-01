@@ -1,4 +1,4 @@
-# SC-1691 alfacomp.net · news_2 · https://www.alfacomp.net/tp20-transmissor-de-pressao · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1691 alfacomp.net · news_2 · https://www.alfacomp.net/tp20-transmissor-de-pressao · fetched 2026-12-01T19:35:38Z · HTTP 200
 Transmissor de pressão - TP20
 Soluções Completas em Automação Industrial
 Fale por WhatsApp
@@ -32,12 +32,14 @@ Seletor Inteligente de CLP da Alfacomp
 CLP Haiwell Série Standard – Controlador Lógico Programável
 CLP Haiwell Série A – Controlador Lógico Programável
 CLP Haiwell A8 – Controlador Lógico Programável
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Gateways IOT
 Kits de Aplicação Alfacomp
 TVBOX – Controlador SCADA de Telas e Monitores HDMI
 XBOX – Gateway IoT – Unidade remota de telemetria com IOs digitais
 CBOX – IOT Cloud Box – IHM sem tela com SCADA nativo
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 IHM
 Kits de Aplicação Alfacomp
@@ -45,12 +47,15 @@ IHM Haiwell Série D — Linha Premium
 IHM Haiwell Série A — 7″ a 15″, SmartLink IoT Cloud
 IHM Série F - IP67
 CBOX – IOT Cloud Box – IHM sem tela com SCADA nativo
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 PC Industrial
 PC Industrial Touch Screen – Para Ambientes Industriais Exigentes – IP65
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Remotas Modbus
 Módulos de Entradas e Saídas Modbus – Expansão Inteligente para sua Automação
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Smartlink
 Smartlink Haiwell – Plataforma WEB SCADA e IIoT unificada
@@ -58,6 +63,7 @@ TVBOX – Controlador SCADA de Telas e Monitores HDMI
 XBOX – Gateway IoT – Unidade remota de telemetria com IOs digitais
 CBOX – IOT Cloud Box – IHM sem tela com SCADA nativo
 CLP Haiwell A8 – Controlador Lógico Programável
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Supervisório Scada
 SCADA para a Telemetria do Saneamento com a tecnologia Plug & Play
@@ -66,25 +72,30 @@ S100 – Servidor Inteligente Industrial Haiwell
 TVBOX – Controlador SCADA de Telas e Monitores HDMI
 Template Supervisório Haiwell SCADA – Gratuito
 CBOX – IOT Cloud Box – IHM sem tela com SCADA nativo
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Kits de Aplicação Alfacomp
+ALFA-PNM02 - Conversor de Protocolo
 Comunicação Industrial
 Conversor de Protocolo
 Conversor HUB Serial Industrial Isolado RS485/RS232/RS422 – CSE485-HUB4
 Conversor HUB Serial Industrial Isolado RS485/RS232/RS422 – CSE485-HUB8
 Conversor de Protocolo Modbus RTU/ASCII para PROFINET – ALFA-PNM02
-Conversor de Protocolo Modbus RTU/ASCII para PROFIBUS-DP – ALFA-DPM01
+ALFA-DPM01 - Conversor de Protocolo
 Conversor serial RS232 para RS485 - CS485-V
 Conversor de Protocolo CANopen para Modbus TCP – ALFA-CNM01
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Gateway Serial Ethernet
 Servidor Serial & Gateway Modbus
-Gateway Modbus e Servidor Ethernet conversor RS232 e RS485 - MPORT3101R
+MPORT3101R - Gateway Serial Ethernet
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Rádio de Comando
 Remota de telemetria - RT304
 Remota de telemetria - RT308
 Telecomando Alfacomp - TC3172
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Rádio de Dados
 Kits de Aplicação Alfacomp
@@ -99,6 +110,7 @@ Ver todos
 Rádio Lorawan
 Rádio modem LoraWan RS485 - RAK7431
 Gateway LoraWan - RAK7289
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Switch Ethernet Industrial
 Switch Ethernet Industrial Gerenciável CIEN5205C-2F-2D232/485
@@ -113,6 +125,7 @@ Switch Ethernet Industrial CIES205 (5 Portas Fast Ethernet)
 Switch Industrial Gerenciável 24 Portas RJ45 Fast Ethernet Layer 2 para Rack 19” – CISCOM6024
 Ver todos
 Telecomando Alfacomp - TC3172
+ALFA-PNM02 - Conversor de Protocolo
 Instrumentação Industrial
 Medidores de Nível
 Sensor de nível 4 estágios - ID3018
@@ -129,6 +142,7 @@ Ver todos
 Medidores de Pressão
 Pressostato eletrônico ajustável - EPT4000
 Transmissor de pressão - TP20
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Medidores de Vazão
 Transmissor de vazão para calha aberta - TUN2106-DR
@@ -136,31 +150,53 @@ Medidor ultrassônico de vazão - TDS-100F1
 Medidor ultrassônico de vazão portátil - TDS-100H
 Transmissor de vazão eletromagnético - TVE20
 DTI-200H – Medidor de Vazão Ultrassônico Portátil
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
+ALFA-PNM02 - Conversor de Protocolo
 Segmentos e Aplicações
 Automação e Controle na Indústria da Madeira
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Automação e Controle na Indústria do Plástico
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Automação e Instrumentação Industrial para Mineração e Ferro
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Automação e Monitoramento de Energia
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Automação e Telemetria na Agroindústria
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Automação Industrial para Saneamento
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Insensibilizador de Suínos
 Telemetria para Saneamento
 Monitoramento de Nível AlfaLevel
+ALFA-PNM02 - Conversor de Protocolo
 Soluções de Engenharia
 Consultoria para Automação Industrial
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Engenharia de Sistemas para Automação Industrial
+ALFA-PNM02 - Conversor de Protocolo
+Ver todos
 Insensibilizadores Eletrônicos
 Kit para insensibilizador de suínos
 Insensibilizador Eletrônico de Suínos - IE2002-S
 Insensibilizador Eletrônico de Aves - IE2001
 Registrador eletrônico para rastreabilidade da insensibilização - IE365
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 Painéis de Telemetria
 PT-X — Painel de Automação Industrial customizável
+ALFA-PNM02 - Conversor de Protocolo
 Ver todos
 CLP e IHM para Fabricantes de Maquinas
 CLP e IHM para Integradores
+ALFA-PNM02 - Conversor de Protocolo
 Materiais
 Blog
 Suporte
@@ -358,6 +394,8 @@ ENVIAR
 Se preferir entre em contato por WhatsApp ou Telefone
 Fale por WhatsApp
 Clique para Ligar
+ALFA-DPM01 - Conversor de Protocolo
+ALFA-PNM02 - Conversor de Protocolo
 Antena monopolo 900 MHz para testes em bancada - AN2404
 Antena Omni 2.4 GHz com base magnética - TL-ANT2405C
 Antena omni direcional 900 MHz 7 dBi - AN2401
@@ -366,8 +404,6 @@ Antena Yagi 14 dBi 900 MHz - CF914
 Antena Yagi 17 dBi 900 MHz - CF917
 Automação de Extrusoras
 Automação de Irrigação
-Automação de Linhas de Produção
-Automação em Ambientes Hostis
 Reputação 5 Estrelas em Automação Industrial
 Envie uma avaliação
 Nota
@@ -377,39 +413,4 @@ Nota
 4 estrelas
 5 estrelas
 Enviar Avaliação
-Somos referência em automação e controle industrial no Brasil. Atuamos como consultoria de engenharia, fabricantes de soluções próprias e distribuidores exclusivos Haiwell, oferecendo CLPs, IHMs e sistemas completos de automação. Unimos experiência, inovação e proximidade para elevar a eficiência, a segurança e a competitividade das indústrias em todo o país.
-Institucional
-Quem Somos
-Contato
-Ouvidoria
-ESG
-Parceiros
-Cases
-Blog
-Contato
-Soluções Industriais
-Automação Industrial
-Comunicação Industrial
-Instrumentação Industrial
-Segmentos e Aplicações
-Soluções de Engenharia
-Contato
-Unidade Porto Alegre/RS:
-Rua Cel. Dico de Barros, 67, Bairro Navegantes. CEP 90.240-090
-Porto Alegre, RS – Brasil
-Unidade Campinas/SP: Av. Antônio Artioli, 570 Sala 204. Edifício Locarno, Swiss Park.
-CEP 13049-253.
-Campinas, SP – Brasil
-Horário de Atendimento:
-Segunda a Quinta das 08h às 18h
-Sexta das 08h às 17h
-Fale por WhatsApp
-Clique para Ligar
-Alfacomp
-© Copyright 2026 DIVIA Marketing Digital. Todos os Direitos Reservados.
-Preencha para falar pelo Telefone
-FAZER LIGAÇÃO
-Preencha para falar pelo WhatsApp
-CHAMAR NO WHATSAPP
-Fechar
-Selecione o WhatsApp
+Somos referência em automação e controle industrial no Brasil. Atuamos como consultoria de engenharia, fabricante

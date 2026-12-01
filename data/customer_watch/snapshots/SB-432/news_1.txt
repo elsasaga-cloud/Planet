@@ -1,4 +1,4 @@
-# SB-432 qubix.it · news_1 · https://www.qubix.it/sezione-news/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-432 qubix.it · news_1 · https://www.qubix.it/sezione-news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 News – QUBIX
 ×
 Area riservata: login
@@ -199,6 +199,15 @@ News
 Novità ed Eventi
 Nell’area “News” troverai tutti gli aggiornamenti, le novità di prodotto , gli eventi a cui partecipiamo e le nostre pubblicazioni su argomenti normativi e tecnici.
 News Prodotto News Eventi Pubblicazioni
+Certifica e Risparmia su FiBLU e TestPro CV100 K50E
+30 Novembre 2026
+Certifica e Risparmia, la promozione su FiBLU e TestPro CV100 K50E valida fino al 31/12/2026 Continua a leggere
+https://www.qubix.it/wp-content/uploads/2026/11/promo_fiblu_k50e.jpg
+215
+528
+Alessandro
+https://www.qubix.it/wp-content/uploads/2022/01/Logo-QUBIX-rettangolare-homepage-QBX.png
+Alessandro 2026-11-30 2026-12-01 Certifica e Risparmia su FiBLU e TestPro CV100 K50E
 È arrivato CuBLU di AEM Networks
 18 Novembre 2026
 AEM Network presenta CuBLU, la nuova soluzione per la verifica dei cablaggi in rame Continua a leggere
@@ -244,15 +253,6 @@ https://www.qubix.it/wp-content/uploads/2025/07/pinza_pro_std_plug-news.jpg
 Alessandro
 https://www.qubix.it/wp-content/uploads/2022/01/Logo-QUBIX-rettangolare-homepage-QBX.png
 Alessandro 2025-06-26 2025-07-21 Nuovi plug passanti Cat.6 e pinza crimpatrice
-Scopri la nuova gamma Armadi TECH
-21 Luglio 2023
-Scopri la nuova gamma Armadi TECH rinnovata ed ampliata. Continua a leggere
-https://www.qubix.it/wp-content/uploads/2023/07/Hero_racks_v5.jpg
-258
-495
-Alessandro
-https://www.qubix.it/wp-content/uploads/2022/01/Logo-QUBIX-rettangolare-homepage-QBX.png
-Alessandro 2023-07-21 2025-04-28 Scopri la nuova gamma Armadi TECH
 Tutte le news prodotto
 Cerca tra i prodotti
 Cerca... ×
@@ -426,10 +426,4 @@ Settembre 2019
 Luglio 2019
 Giugno 2019
 Maggio 2019
-Aprile 2019
-Marzo 2019
-Febbraio 2019
-Dicembre 2018
-Novembre 2018
-Ottobre 2018
-Sette
+Aprile

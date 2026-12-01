@@ -1,4 +1,4 @@
-# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 FiberOptic Supply
 Toggle menu
 800-322-4525
@@ -85,8 +85,8 @@ Tape
 Fiber Splicing
 Fiber Cleavers
 Fiber Splice Enclosures
-Fiber Splicing Consumables and Accessories
 Fiber Holders
+Fiber Splicing Consumables and Accessories
 Fusion Splice Sleeves
 Fusion Splicer Electrodes
 Fusion Splice-On Connectors
@@ -224,9 +224,9 @@ Tape
 Fiber Splicing
 Fiber Cleavers
 Fiber Splice Enclosures
+Fiber Holders
 Fiber Splicing Consumables and Accessories
 All Fiber Splicing Consumables and Accessories
-Fiber Holders
 Fusion Splice Sleeves
 Fusion Splicer Electrodes
 View All
@@ -376,8 +376,8 @@ Tape
 Fiber Splicing
 Fiber Cleavers
 Fiber Splice Enclosures
-Fiber Splicing Consumables and Accessories
 Fiber Holders
+Fiber Splicing Consumables and Accessories
 Fusion Splice Sleeves
 Fusion Splicer Electrodes
 Fusion Splice-On Connectors
@@ -697,67 +697,68 @@ Now:
 $210.00
 Add to Cart
 Quick view
-Jonard
+Takfly
 |
 sku:
-JONSPRI-121
-Jonard SPARC Fusion Splicer, 12F Ribbon Fiber - SPRI-121
+J-XXXSPC5129U001M
+12F SC Multimode 50um Pigtail - 900um - 1M
 MSRP:
 Now:
-$10,995.00
+$20.95
 Add to Cart
 Quick view
-Jonard
+Takfly
 |
 sku:
-JONTPE-34607
-Jonard Professional-Grade Electrical Tape, 3/4" x 60' 7 mils, Black - TPE-34607
+J-XXXSPC4129U001M
+12F SC Multimode 62.5um Pigtail - 900um - 1M
 MSRP:
 Now:
-$1.49
+$18.50
 Add to Cart
 Quick view
-Jonard
+Takfly
 |
 sku:
-JONTPE-34667WHT
-Jonard Professional-Grade Electrical Tape, 3/4" x 66' 7 mils, White - TPE-34667WHT
+J-XXXSPC1129U001M
+12F SC Singlemode Pigtail - 900um - 1M
 MSRP:
 Now:
-$1.49
+$17.85
 Add to Cart
 Quick view
-FiberFox
+Takfly
 |
 sku:
-FF-MINI60A
-FiberFox Mini 60A Cleaver
+J-XXXLPC5129U001M
+12F LC Multimode 50um Pigtail - 900um - 1M
 MSRP:
 Now:
-$685.00
+$20.95
 Add to Cart
 Quick view
-FiberFox
+Takfly
 |
 sku:
-FF-MINI50GB
-FiberFox Mini 50GB+ Cleaver
+J-XXXLPC4129U001M
+12F LC Multimode 62.5um Pigtail - 900um - 1M
 MSRP:
 Now:
-$465.00
+$18.50
 Add to Cart
 Quick view
-Corning
+Takfly
 |
 sku:
-SIE39115
-Corning 6 Slot CCH Patch Panel Wall Mount - WCH-06P
+J-XXXLPC1129U001M
+12F LC Singlemode Pigtail - 900um - 1M
 MSRP:
 Now:
-$332.50
+$17.85
 Add to Cart
 Quick view
-OCC
+AFL
 |
 sku:
-DX01
+AFL10112
+AFL FH-70-250 - 250um FIber Holder - S0171

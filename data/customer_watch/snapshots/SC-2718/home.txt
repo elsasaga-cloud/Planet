@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -373,6 +373,48 @@ Anterior
 Siguiente
 Mercasat distribuidor de productos de seguridad y telecomunicaciones
 Novedades
+RG-CNC105
+Controladora de red Ruijie Cybrey 5 puertos 2.5G 4 PoE+ 120 W
+Ruijie Cybrey
+Controladora de red 4 en 1 de borde
+Router, AC Wi-Fi, switch PoE y autenti.
+5 puertos 2,5GE con 4 PoE de 120 W
+Gestiona 32 AP y hasta 500 clientes
+Multifabricante y autenticación local
+Precio
+765,59 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CAP73-I
+Punto de acceso Wi-Fi 7 BE9300 tribanda 10G PoE Ruijie Cybrey
+Ruijie Cybrey
+Punto de acceso Wi-Fi 7 BE9300
+Tribanda 2,4/5/6 GHz, 9335 Mbps
+6 flujos espaciales, radio flexible y AI
+Uplink combo 10G RJ45/SFP+ y p. 2,5G
+Hasta 768 clientes; 100 recomendados
+Precio
+1.044,49 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CAP72-WP
+Punto de Acceso WiFi 7 BE3600 de Pared 2.5G PoE IN/OUT Ruijie Cybrey
+Ruijie Cybrey
+Punto de acceso Wi-Fi 7 BE3600
+Doble radio 2x2 MU-MIMO 2,4 y 5 GHz
+Uplink 2,5G con PoE in y 4 puertos LAN
+Un puerto LAN PoE out para IP phone
+Hasta 1024 clientes; 64 recomendados
+Precio
+542,06 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CAP62-WP
 Punto de acceso WiFi 6 de pared AX3000 PoE Ruijie Cybrey
 Ruijie Cybrey
@@ -439,47 +481,6 @@ Suelto o instalado en DVR
 Hasta 64 cámaras de alta definición
 Precio
 762,30 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-ADS-110DL-48N-1
-Fuente de alimentación para NVR 53V CC, 1,8A
-Fuente de Alimentación Dahua
-Para NVR (requiere cable IEC C13)
-Entrada: 240V CA
-Salida: 53V CC, 1,812A
-Corriente DC
-Precio
-48,00 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-AK-R25K
-Videoportero IP 4 Mpx Gran Angular con Teclado PoE Akuvox
-Videoportero IP en superficie
-Cámara 4 Mpx gran angular
-Audio bidireccional
-Tarjeta EM/MF, NFC y PIN | 2 relés
-Códigos tempo. | PoE, SIP estándar
-Mantenimiento Cloud
-Precio
-389,62 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-AK-E12S-BLACK
-Videoportero IP 2 Mpx PoE Akuvox Negro
-Videoportero IP en superficie
-Cámara 2 Mpx | Audio bidireccional
-Apertura tarjeta MF, NFC y BLE | 1 relé
-PoE, SIP estándar
-Mantenimiento Cloud
-Conexión de monitor y placas por Cloud
-Precio
-143,99 €
 
 Añadir al carrito
 Nuevo

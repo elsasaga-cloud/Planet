@@ -1,4 +1,4 @@
-# SB-427 longlinenetwork.com · home · https://www.longlinenetwork.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-427 longlinenetwork.com · home · https://www.longlinenetwork.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Anasayfa | Longline Network
 Sfp Transceiver 100G QSFP28
 100G CFP/CFP2/CFP4
@@ -71,16 +71,16 @@ Cable Solutions
 Fiber Patch Cord, Fiber Cable, PLC Splitter fiber optik kablo üretimi
 Detaylı Bilgi İçin Tıklayınız
 Bazı Ürünlerimiz
-SFP+ LL 10KM
-LNG9901BF QSFP+ / LNG9902BF 2QSFP+
-LNG5-1L CABLE-3M/5M / LNG5-2L CABLE-3M/5M
-12 Core Pigtal With SC/APC SM 5m Long LSZH Fan Out 50cm
-2.32Rack Mounted PLC Splitter
-1X4 Fiber Optic PLC Splitter With LC/UPC 2.0mm
-SFP28 ER LL 40KM
-LNG9201CT
-SFP+ CWDM LL 40KM
-LNG9054PF
+1X4 Mini 0.9mm Fiber Optic Splitter With SC/APC Connector
+LC PC DX Optical Patch Cord
+QSFP28 LR4 RX LL 10KM
+2.N Blockless PLC
+SFP28 LWDM LL 40KM
+XFP RX LL 10KM
+2×8 Fiber Optic Splitter 0.9mm With LC/APC Connectors
+MTRJ-ST/UPC MM 2.0mm LSZH 3M
+QSFP28-S R4 LL
+E2000 Optical Patch Cord
 Blog
 Unmanaged Industrial Switch
 Managed Industrial Switch

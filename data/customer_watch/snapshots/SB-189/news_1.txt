@@ -1,4 +1,4 @@
-# SB-189 vintronsmartvision.com · news_1 · https://www.vintronsmartvision.com/blog.html · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-189 vintronsmartvision.com · news_1 · https://www.vintronsmartvision.com/blog.html · fetched 2026-12-01T19:35:38Z · HTTP 200
 Vintron CCTV Blog | Industry Insights
 MENU
 lead@vintronsmartvision.com
@@ -105,6 +105,12 @@ Blog
 HOME
 Blog
 Latest from Our Blog
+01
+Dec
+OUR FACTORY, YOUR PRODUCT
+Choosing an EMS Partner in India: From CCTV Maker to Your Manufacturing Partner
+Most people know Vintron as a CCTV and surveillance equipment maker. What fewer people see is the factory behind the bra......
+Read More →
 24
 Nov
 MOVING PRODUCTION TO INDIA
@@ -288,7 +294,7 @@ Read More →
 ENQUIRE NOW
 ×
 Leave this field empty
-What is 8 + 2 ?
+What is 4 + 9 ?
 Submit
 REQUEST A QUOTE
 ×
@@ -398,12 +404,12 @@ Industrial Grade Megabit 2 SC 4 RJ45 Optical Media Converter
 National standard 1 input & 2 output Megabit POE repeater parameters
 National standard 1 input & 3 output Megabit waterproof POE repeater parameters
 Leave this field empty
-What is 6 + 2 ?
+What is 2 + 9 ?
 Submit
 BECOME DEALER/DISTRIBUTOR
 ×
 Leave this field empty
-What is 7 + 7 ?
+What is 6 + 9 ?
 Submit
 © 2026 Vintron Smartvision Pvt Ltd. All Rights
 Reserved.

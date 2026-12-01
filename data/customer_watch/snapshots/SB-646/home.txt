@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -57,14 +57,14 @@ Canlı Vitrin ‹ ›
 Bu Hafta En Çok İncelenen Seagate 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Stokta
 Ürünü İncele
-Yeni Geldi Lenovo Lenovo // Neo 50A ThinkCentre 12SA0024TR CORE7 240H 16GB 512SSD 27 DOS AIO Dokunmatik
+Yeni Geldi Logitech Logitech Brio 100 Full HD 1080P Mikrofonlu Web Kamera Beyaz 960-001617
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Brother
-659 ürün
-Brother Ürünleri
-Son Haber Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
-30 Kasım 2026
+Öne Çıkan Marka Microsoft
+776 ürün
+Microsoft Ürünleri
+Son Haber Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
+1 Aralık 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
@@ -85,7 +85,7 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-871 ürün
+875 ürün
 Güvenlik Ürünleri
 914 ürün
 Ağ Ürünleri
@@ -97,7 +97,7 @@ Barkod Ürünleri
 Enerji & UPS
 90 ürün
 İşlemci & Anakart
-33 ürün
+32 ürün
 Yazılım & Bulut
 80 ürün
 Trend Ürünler
@@ -113,8 +113,8 @@ Uranium
 Uranium UR-10040 12.8V 40AH 512WH Batarya ve Solar Panel Cctv Güneş Enerji Besleme Sistemi
 Seagate
 6 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST6000VX009 (3 Yıl Resmi Dist Garantili)
-Seagate
-4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
+Zebra
+Zebra ZD230T (ZD23042-30EC00EZ) 203DPI Termal Transfer USB+Ethernet Barkod Yazıcı (Ribonlu Kullanim)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.
@@ -201,6 +201,10 @@ Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
 İnceleme
+1 Aralık 2026
+Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
+Lenovo ThinkPad X1 2-in-1 Gen 11 Aura Edition, Core Ultra 7 355 işlemci ve yeni Space Frame tasarımıyla StorageReview testlerinden geçti.
+İnceleme
 30 Kasım 2026
 Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
 Dell Pro 7 13 2-in-1 incelendi: Core Ultra 7 366H, 64GB bellek ve Gen5 SSD ile masaüstü performansına yaklaşıyor.
@@ -208,10 +212,6 @@ Sektör Haberi
 29 Kasım 2026
 Bellek Krizi Derinleşiyor: Dava, Sürücü ve PCB Sorunu
 DRAM kartel davası sürüyor, GPU sürücüleri SSD ömrünü tüketiyor, PCB kıtlığı yeni darboğaz oldu.
-İnceleme
-28 Kasım 2026
-Dell Pro Max Micro: Küçük Kasada Büyük İş İstasyonu Gücü
-Dell Pro Max Micro, 2,9 litrelik kasada RTX PRO 4000 ve Core Ultra 9 ile yerel AI performansında öne çıkıyor.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları

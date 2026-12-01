@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -61,11 +61,11 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5125)
-Wszystkie 5125
+Światłowody (5128)
+Wszystkie 5128
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1029
-Patchcordy światłowodowe 1339
+Patchcordy światłowodowe 1342
 Pigtaile światłowodowe 118
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 384
 Adaptery światłowodowe 128
@@ -106,11 +106,11 @@ Kable i wtyki CCTV 32
 Akcesoria instalacyjne CCTV 51
 Testery wideo z monitorem LCD 1
 Inne akcesoria CCTV 111
-LAN (4976)
-Wszystkie 4976
+LAN (4978)
+Wszystkie 4978
 Kable LAN 404
-Patchcordy RJ45 1873
-Szafy RACK 891
+Patchcordy RJ45 1874
+Szafy RACK 892
 Akcesoria do szaf RACK 901
 Moduły keystone 236
 Gniazda, wtyki, łączniki LAN 295
@@ -254,15 +254,15 @@ Licencje 12
 Pamięci RAM 6
 Dyski twarde 74
 Dyski sieciowe NAS 147
-Inteligentny dom (494)
-Wszystkie 494
+Inteligentny dom (545)
+Wszystkie 545
 Dzwonki i wideodzwonki Smart 9
 Monitoring Smart 82
-Sterowanie ogrzewaniem 12
-Kontrolery i przekaźniki Smart 124
-Czujniki Smart 49
-Oświetlenie Smart 176
-Gniazda Smart Plug 28
+Sterowanie ogrzewaniem 13
+Kontrolery i przekaźniki Smart 157
+Czujniki Smart 51
+Oświetlenie Smart 184
+Gniazda Smart Plug 35
 Huby i bramki Smart 14
 Ładowarki EV (38)
 Wszystkie 38
@@ -277,30 +277,45 @@ Naprawy pogwarancyjne 0
 Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
+W tym tygodniu polecamy
+LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
+W tym tygodniu polecamy
+Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na Intel I350)
+699.00 zł netto
+Do koszyka
+Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
+W tym tygodniu polecamy
+Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
+845.00 zł netto
+Do koszyka
+V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
+2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
+3399.00 zł netto
+Do koszyka
 Nowości
-FS QSFP-LR4-100G moduł QSFP28 100GBASE-LR4 10 km zgodny z H3C
-2439.12 zł netto
+Zasilacz LED MEAN WELL APV-35-36 36 V 1 A 36 W
+40.96 zł netto
 Do koszyka
-Kamera IP Hikvision DS-2CD2687G3-LIZSY(2.8-12mm)/O-STD/BLACK 8 MP
-1931.52 zł netto
+Zasilacz LED MEAN WELL APV-35-24 24 V 1,5 A 36 W
+40.89 zł netto
 Do koszyka
-Kamera IP panoramiczna Hikvision DS-2CD2387G3P-LIS2UY/SL(180°)/BLACK 8 MP
-1370.88 zł netto
+Zasilacz LED MEAN WELL APV-35-12 12 V 3 A
+42.65 zł netto
 Do koszyka
-Kamera IP panoramiczna Hikvision DS-2CD2387G3P-LIS2UY/SL(180°) 8 MP
-1320.91 zł netto
+Patchcord S/FTP kat. 6A 0,5 m szary BaseLink
+4.6 zł netto
 Do koszyka
-Kamera IP panoramiczna Hikvision DS-2CD23127G3P-LIS2UY/SL(180°) 12 MP
-1406.76 zł netto
+Shelly Outdoor Plug S Gen3 inteligentne gniazdko zewnętrzne IP44
+66.04 zł netto
 Do koszyka
-Hikvision DS-2CD2187G3-LIS2UY(2.8mm) kamera IP kopułowa 8 MP ColorVu
-1282.33 zł netto
+Shelly Plug PM Gen3 inteligentna wtyczka z pomiarem energii biała
+104.38 zł netto
 Do koszyka
-MEAN WELL APV-25-12 zasilacz LED 12 V 2,1 A 25,2 W
-39.62 zł netto
+Shelly Power Strip 4 Gen4 inteligentna listwa zasilająca 4 gniazda biała
+158.18 zł netto
 Do koszyka
-MEAN WELL APV-25-5 zasilacz LED 5 V 3,5 A 17,5 W
-39.62 zł netto
+Shelly Plug M Gen3 inteligentne gniazdko z pomiarem energii, białe
+36.04 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

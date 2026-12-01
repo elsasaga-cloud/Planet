@@ -1,4 +1,4 @@
-# SB-744 commandonetworks.com · news_2 · https://commandonetworks.com/portfolio · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-744 commandonetworks.com · news_2 · https://commandonetworks.com/portfolio · fetched 2026-12-01T19:35:38Z · HTTP 200
 COMMANDO Portfolio - Product Portfolio
 Quick Portfolio
 Filters
@@ -60,48 +60,38 @@ C3000-24SFP-4X
 COMMANDO Soldier C3000 24x1G SFP, 4x10G SFP+, AC+DC, L3 Fiber Routing Switch
 C3000-8X
 COMMANDO Soldier C3000 8x10G SFP+, AC+DC, 10G Fiber L3 Routing Switch
-C3000-8XG
-COMMANDO Soldier C3000 8x10GbE, AC+DC, 10GbE L3 Routing Switch
-C3000-8XGP
-COMMANDO Soldier C3000 8x10GbE Full PoE+, 150W, AC+DC, 10GbE L3 Routing Switch
 C3000-24X
 COMMANDO Soldier C3000 24x10G SFP+, AC+DC, 10G Fiber L3 Routing Switch
+C3000-8XG
+COMMANDO Soldier C3000 8x10GbE, AC+DC, 10GbE L3 Routing Switch
+C3000-24XG
+C3000-8XGP
+COMMANDO Soldier C3000 8x10GbE Full PoE+, 150W, AC+DC, 10GbE L3 Routing Switch
+C3000-24XGP
 C3000-24X-2Q
 COMMANDO Soldier C3000 24x10G SFP+, 2x40G QSFP+, AC+DC, L3 Fiber Routing Switch
 C3000-24X-4C
 COMMANDO Soldier C3000 24x10G SFP+, 4x100G QSFP28, AC+DC, L3 Fiber Routing Switch
-C3000-24XG
-C3000-24XGP
 E3000-24G-4X
 COMMANDO Soldier E3000 24x1GbE, 4x10G SFP+, L3 Routing Switch
-E3000-8X
-COMMANDO Soldier E3000 8x10G SFP+, 10G Fiber L3 Routing Switch
-E3000-8XG
-COMMANDO Soldier E3000 8x10GbE, 10GbE L3 Routing Switch
-E3000-8XGP
-COMMANDO Soldier E3000 8x10GbE Full PoE/PoE+, 150W, 10GbE L3 Routing Switch
-E3000-24X
-COMMANDO Soldier E3000 24x10G SFP+, 10G Fiber L3 Routing Switch
-E3000-24XG
-COMMANDO Soldier E3000 24x10GbE, 10GbE L3 Routing Switch
-E3000-24XGP
-COMMANDO Soldier E3000 24x10GbE Full PoE/PoE+, 450W, 10GbE L3 Routing Switch
 E3000-48G-6X
 COMMANDO Soldier E3000 48x1GbE, 6x10G SFP+, L3 Routing Switch
 E3000-24GP-4X
 COMMANDO Soldier E3000 24x1GbE Full PoE/PoE+, 4x10G SFP+, 450W, L3 Routing Switch
 E3000-48GP-6X
 COMMANDO Soldier E3000 48x1GbE PoE/PoE+, 6x10G SFP+, 600W, L3 Routing Switch
-E1300-8GP-2G
-COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, L2+ Smart Managed Switch
-E1300-4GP-2SFP
-COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, L2+ Smart Managed Switch
-E1300-8GP-2SFP
-COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1G SFP, 96W, L2+ Smart Managed Switch
-E1300-16GP-2SFP
-COMMANDO Soldier E1300 16x1GbE Full PoE/PoE+, 2x1G SFP, 200W, L2+ Smart Managed Switch
-E1300-24GP-2SFP
-COMMANDO Soldier E1300 24x1GbE Full PoE/PoE+, 2x1G SFP, 300W, L2+ Smart Managed Switch
+E3000-8X
+COMMANDO Soldier E3000 8x10G SFP+, 10G Fiber L3 Routing Switch
+E3000-24X
+COMMANDO Soldier E3000 24x10G SFP+, 10G Fiber L3 Routing Switch
+E3000-8XG
+COMMANDO Soldier E3000 8x10GbE, 10GbE L3 Routing Switch
+E3000-24XG
+COMMANDO Soldier E3000 24x10GbE, 10GbE L3 Routing Switch
+E3000-8XGP
+COMMANDO Soldier E3000 8x10GbE Full PoE/PoE+, 150W, 10GbE L3 Routing Switch
+E3000-24XGP
+COMMANDO Soldier E3000 24x10GbE Full PoE/PoE+, 450W, 10GbE L3 Routing Switch
 E1300-4G-2SFP
 COMMANDO Soldier E1300 4x1GbE, 2x1G SFP, L2+ Smart Managed Switch
 E1300-8G-2SFP
@@ -112,16 +102,26 @@ E1300-24G-2SFP
 COMMANDO Soldier E1300 24x1GbE, 2x1G SFP, L2+ Smart Managed Switch
 E1300-4GP-2G
 COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1GbE, 65W, L2+ Smart Managed Switch
+E1300-4GP-2SFP
+COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, L2+ Smart Managed Switch
+E1300-8GP-2G
+COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, L2+ Smart Managed Switch
+E1300-8GP-2SFP
+COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1G SFP, 96W, L2+ Smart Managed Switch
+E1300-16GP-2SFP
+COMMANDO Soldier E1300 16x1GbE Full PoE/PoE+, 2x1G SFP, 200W, L2+ Smart Managed Switch
+E1300-24GP-2SFP
+COMMANDO Soldier E1300 24x1GbE Full PoE/PoE+, 2x1G SFP, 300W, L2+ Smart Managed Switch
+IE3000-8G-4X
+COMMANDO Soldier IE3000 8x1GbE, 4x10G SFP+, L3 Industrial Routing Switch
+IE3000-24G-4X
+COMMANDO Soldier IE3000 24x1GbE, 4x10G SFP+, L3 Industrial Routing Switch
 IE3000-4GP-2X
 COMMANDO Soldier IE3000 4x1GbE Full PoE+, 2x10G SFP+, L3 Industrial Routing Switch
 IE3000-8GP-4X
 COMMANDO Soldier IE3000 8x1GbE Full PoE+, 4x10G SFP+, L3 Industrial Routing Switch
 IE3000-24GP-4X
 COMMANDO Soldier IE3000 24x1GbE Full PoE+, 4x10G SFP+, L3 Industrial Routing Switch
-IE3000-8G-4X
-COMMANDO Soldier IE3000 8x1GbE, 4x10G SFP+, L3 Industrial Routing Switch
-IE3000-24G-4X
-COMMANDO Soldier IE3000 24x1GbE, 4x10G SFP+, L3 Industrial Routing Switch
 C2000-16GP-8CF
 COMMANDO Soldier C2000 16x1GbE Full PoE/PoE+, 4x1GbE/4x1GSFP Combo, 290W, L2+ Managed Switch
 C2000-24GP-8CF
@@ -148,42 +148,42 @@ E2000-24GP-8CF
 COMMANDO Soldier E2000 24x1GbE Full PoE/PoE+, 4x1GbE/4x1G SFP Combo, 450W, L2+ Managed Switch
 E2000-48GP-8CF
 COMMANDO Soldier E2000 48x1GBE PoE/PoE+, 4x1GbE/4x1G SFP Combo, 600W, L2+ Managed Switch
-E300-4GP-2G
-COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1GbE, 65W, Unmanaged Switch
-E300-8P-2F
-COMMANDO Scout E300 8x100M Full PoE/PoE+, 2x100M, 130W, Unmanaged Switch
+E300-5
+COMMANDO Scout E300 5x100M, Unmanaged Switch
+E300-8
+COMMANDO Scout E300 8x100M, Unmanaged Switch
+E300-16
+COMMANDO Scout E300 16x100M, Unmanaged Switch
+E300-24
+COMMANDO Scout E300 24x100M, Unmanaged Switch
 E300-16D
 COMMANDO Scout E300 16x100M, Desktop, Unmanaged Switch
 E300-24D
 COMMANDO Scout E300 24x100M, Desktop, Unmanaged Switch
-E300-5
-COMMANDO Scout E300 5x100M, Unmanaged Switch
-E300-4GP-2SFP
-COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, Unmanaged Switch
-E300-8
-COMMANDO Scout E300 8x100M, Unmanaged Switch
-E300-8P-2F-24V
-COMMANDO Scout E300 8x100M 24V Full PoE, 2x100M, 96W, Unmanaged Switch
-E300-8P-2G
-COMMANDO Scout E300 8x100M Full PoE/PoE+, 2x1GbE, 130W, Unmanaged Switch
-E300-8GP-2SFP
-COMMANDO Scout E300 8x1GbE Full PoE/PoE+, 2x1G SFP, 130W, Unmanaged Switch
 E300-5G
 COMMANDO Scout E300 5x1GbE, Unmanaged Switch
 E300-8G
 COMMANDO Scout E300 8x1GbE, Unmanaged Switch
-E300-16
-COMMANDO Scout E300 16x100M, Unmanaged Switch
-E300-8GP-2G
-COMMANDO Scout E300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, Unmanaged Switch
-E300-24
-COMMANDO Scout E300 24x100M, Unmanaged Switch
 E300-16G
 COMMANDO Scout E300 16x1GbE, Unmanaged Switch
 E300-24G
 COMMANDO Scout E300 24x1GbE, Unmanaged Switch
 E300-4P-2F
 COMMANDO Scout E300 4x100M Full PoE/PoE+, 2x100M, 65W, Unmanaged Switch
+E300-8P-2F
+COMMANDO Scout E300 8x100M Full PoE/PoE+, 2x100M, 130W, Unmanaged Switch
+E300-8P-2F-24V
+COMMANDO Scout E300 8x100M 24V Full PoE, 2x100M, 96W, Unmanaged Switch
+E300-8P-2G
+COMMANDO Scout E300 8x100M Full PoE/PoE+, 2x1GbE, 130W, Unmanaged Switch
+E300-4GP-2G
+COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1GbE, 65W, Unmanaged Switch
+E300-4GP-2SFP
+COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, Unmanaged Switch
+E300-8GP-2G
+COMMANDO Scout E300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, Unmanaged Switch
+E300-8GP-2SFP
+COMMANDO Scout E300 8x1GbE Full PoE/PoE+, 2x1G SFP, 130W, Unmanaged Switch
 E300-4GP-2M
 COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1/2.5G SFP, 65W, Multi-Gig Unmanaged Switch
 E300-8GP-2M
@@ -192,31 +192,31 @@ E300-4GP-2MG
 COMMANDO Scout E300 4x1GbE Full PoE/PoE+, 2x1/2.5GbE, 65W, Multi-Gig Unmanaged Switch
 E300-8GP-2MG
 COMMANDO Scout E300 8x1GbE Full PoE/PoE+, 2x1/2.5GbE, 130W, Multi-Gig Unmanaged Switch
+E200-8P-2G
+COMMANDO Scout E200 8x100M PoE/PoE+, 2x1GbE, 96W, Unmanaged AI Switch
+E200-16P-3CF
+COMMANDO Scout E200 16x100M PoE/PoE+, 2x1GbE+1G SFP, 200W, Unmanaged AI Switch
+E200-24P-2G
+COMMANDO Scout E200 24x100M PoE/PoE+, 2x1GbE, 300W, Unmanaged AI Switch
+E200-24P-2SFP
+COMMANDO Scout E200 24x100M PoE/PoE+, 2x1G SFP, 300W, Unmanaged AI Switch
+E200-4GP-2CF
+COMMANDO Scout E200 4x1GbE PoE+, 1x1G SFP+1x1GbE, 65W, Unmanaged AI Switch
+E200-8GP-2G
+COMMANDO Scout E200 8x1GbE PoE/PoE+, 2x1GbE, 96W, Unmanaged AI Switch
 E200-8GP-2SFP
 COMMANDO Scout E200 8x1GbE PoE/PoE+, 2x1G SFP, 96W, Unmanaged AI Switch
 E200-8GP-4CF
 COMMANDO Scout E200 8x1GbE PoE/PoE+, 2x1GbE+2x1G SFP, 96W, Unmanaged AI Switch
-E200-4GP-2CF
-COMMANDO Scout E200 4x1GbE PoE+, 1x1G SFP+1x1GbE, 65W, Unmanaged AI Switch
-E200-16GP-3CF
-COMMANDO Scout E200 16x1GbE PoE/PoE+, 2x1GbE+1x1G SFP, 200W, Unmanaged AI Switch
-E200-24GP-2SFP
-COMMANDO Scout E200 24x1GbE PoE/PoE+, 2x1G SFP, 300W, Unmanaged AI Switch
+E200-16GP-2G
 E200-16GP-2SFP
 COMMANDO Scout E200 16x1GbE PoE/PoE+, 2x1G SFP, 200W, Unmanaged AI Switch
-E200-16GP-2G
-E200-8P-2G
-COMMANDO Scout E200 8x100M PoE/PoE+, 2x1GbE, 96W, Unmanaged AI Switch
-E200-24P-2G
-COMMANDO Scout E200 24x100M PoE/PoE+, 2x1GbE, 300W, Unmanaged AI Switch
-E200-16P-3CF
-COMMANDO Scout E200 16x100M PoE/PoE+, 2x1GbE+1G SFP, 200W, Unmanaged AI Switch
+E200-16GP-3CF
+COMMANDO Scout E200 16x1GbE PoE/PoE+, 2x1GbE+1x1G SFP, 200W, Unmanaged AI Switch
 E200-24GP-2G
 COMMANDO Scout E200 24x1GbE PoE/PoE+, 2x1GbE, 300W, Unmanaged AI Switch
-E200-24P-2SFP
-COMMANDO Scout E200 24x100M PoE/PoE+, 2x1G SFP, 300W, Unmanaged AI Switch
-E200-8GP-2G
-COMMANDO Scout E200 8x1GbE PoE/PoE+, 2x1GbE, 96W, Unmanaged AI Switch
+E200-24GP-2SFP
+COMMANDO Scout E200 24x1GbE PoE/PoE+, 2x1G SFP, 300W, Unmanaged AI Switch
 E100-5
 COMMANDO Scout E100 5x100M, Unmanaged Switch
 E100-8
@@ -305,12 +305,12 @@ AIR-CPE1K+
 COMMANDO AirONE 1KM+, 300Mbps, 2.4GHz, 802.11n, MIMO, Wireless Bridge
 AIR-AP300-PRO
 COMMANDO AirPRO 300Mbps, 2x2 MIMO Omni Ant, Cloud Access Point
-AIR-AP3600BE
-COMMANDO AirX 3600Mbps, 802.11be, Multi-Gig 1x2.5Gbps, PoE & DC, FIT/FAT, Wi-Fi 7 Cloud Access Point
 AIR-AP1800AX
 COMMANDO AirX 1775Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
 AIR-AP3000AX
 COMMANDO AirX 2976Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
+AIR-AP3600BE
+COMMANDO AirX 3600Mbps, 802.11be, Multi-Gig 1x2.5Gbps, PoE & DC, FIT/FAT, Wi-Fi 7 Cloud Access Point
 AIR-APO1200
 COMMANDO AirX 1200Mbps, 2.4GHz+5GHz 802.11ac Wave 2, 128 Users, Cloud Outdoor Access Point
 AIR-APO3000

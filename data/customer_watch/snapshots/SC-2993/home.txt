@@ -1,4 +1,4 @@
-# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Cables N More
 Create Account
 Log in
@@ -353,9 +353,9 @@ $73.18
 Modular Adapter Kit - DB9 Female to RJ45 - Black
 These Networx® Modular Adapter Kit - DB9 Female to RJ45 - Black are unwired and are used to convert a DB connector to a modular Female connector.
 $1.96
-12 Inch Black Cinch Strap - 5 Pack
-Secure™ Hook and Loop Cinch Straps are the best choice when needing to secure large bundles due to their simplicity, strength and versatility.
-$5.62
+6u Vertical Wall Mount Bracket - Black
+Our 6u Vertical Wall Mount Bracket - Black are a convenient way to accomplish your rack mounting needs while you save space without bulky full sized racks. Designed for all 19 inch patch panel equipment.
+$57.09
 Information
 Sitemap
 Conditions of use

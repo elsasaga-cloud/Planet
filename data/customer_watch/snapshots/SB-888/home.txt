@@ -1,4 +1,4 @@
-# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 STORDIS - Network People · Open By Design
 Test SONiC Download GNS3 VM
 Test OcNOS® Download VM
@@ -258,13 +258,16 @@ Compare
 0
 X
 No products in the list
-Network People · Open By Design
-Open Networking
-Infrastructure for
-Modern Data Centers
-We help organizations build scalable, vendor-neutral infrastructure with switches, Enterprise SONiC, expert services, training, and 24×7 support.
-Build a Quote
-Connect with us
+Open Networking Solutions Provider
+Your Open Network.
+Built with SONiC.
+From Design to Day-2 Operations.
+Open switches, SONiC and automation – designed, deployed and supported by one engineering team, with training to match.
+Let's build your network
+See how we work
+SINCE 2007
+SONiC FOUNDATION MEMBER
+ISO 9001:2015
 Trusted by over 1000 vendors & buyers
 Designed to keep
 your network running
@@ -278,6 +281,21 @@ Explore NOS
 One team, end to end
 Design, integration, support, and training — all from one team. The engineers who build your stack support you 24/7. No call centers. Just experts who know your network.
 See all solutions
+Networks we build
+From GPU clusters and cloud data centres to the campus edge — open networks designed, deployed and supported by the same engineers.
+01 AI
+Enterprise SONiC
+Spine-leaf fabrics for GPU clusters with separate backend, frontend, storage and management
+networks.
+Explore AI solutions ↗
+02 Cloud & Data Center
+Data Center & CSP Networks
+Spine-leaf fabrics for Enterprise Datacenters and Cloud Service Providers. Cloud Plane integrated, multi-tenant, redundant and WAN-connected.
+Explore data center solutions ↗
+03 Campus
+Campus Networks
+Redundant Core and Access with 1G, Multi-Gig and PoE for Wi-Fi, VoIP and IoT.
+Explore campus solutions ↗
 Services built around your network
 From the first conversation to long-term operations, we work alongside your team at every stage.
 Consultancy & Design
@@ -378,5 +396,4 @@ Trust and compilance
 Networks we've built, results that speak for themselves
 Real deployments, real teams, real outcomes. See how operators across Europe run production networks on open technology.
 Customer stories
-Flow Swiss runs one of Switzerland’s leading public clouds — serving Uber, Spotify, Bitcoin Suisse, and other demanding customers from three geo-redundant Swiss data centers. STORDIS delivered the full open networking stack — 48 Edgecore switches, Enterprise SONiC, leaf-and-spine architecture with 100Gbps uplinks — backed by the engineering partnership that turns deployment into long-term collaboration.
-IP Nexia, a Belgian service provider serving 1,000+ enterprise customers across VoIP, connectivity, and cloud services, needed to retire end-of-life backbone hardware and break free from vendor lock-in. Together with Deca Consulting as network architecture partner and Edgecore as the hardware foundation, STORDIS helped design and deploy a fully automated, future-r
+Flow Swiss runs one of Switzerland’s leading public clouds — serving

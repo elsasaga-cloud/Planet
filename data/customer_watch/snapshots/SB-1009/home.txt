@@ -1,4 +1,4 @@
-# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Batna24.com | Network equipment store
 Menu
 Search
@@ -20,7 +20,7 @@ TELTONIKA
 MIMOSA
 EXTRALINK
 LAN cables and accessories LAN network cables
-Installation
+RJ45 Sockets, Keystone Modules and Couplers
 Copper LAN patch cords
 Cable pullers
 Tools and testers
@@ -48,7 +48,8 @@ Wall-mounted server racks
 Rack fans
 Switches Non-PoE switches
 PoE switches
-Routers and Wi-Fi network cards
+Routers and Wi-Fi network cards Network Cards and Adapters
+Routers and Network Gateways
 Access points
 Wi-Fi / LTE antennas
 Radio lines
@@ -358,8 +359,8 @@ Manufacturers
 Outhlet
 Previous
 Next
-The promotion runs from Nov 27 to Nov 30.
-Don't miss out on the best deals!
+Dedicated support for installers and service providers
+UniFi Enterprise Partner Program
 The latest networking solutions from MikroTik
 Ubiquiti UVC-G6-Turret-W
 Full area monitoring with no blind spots
@@ -382,8 +383,8 @@ Next
 New
 favorite
 favorite_border
-SFP modules MikroTik SFP Module S-31DLC20D, 1.25Gb/s, 1310nm, 2x LC, 20km, Single-Mode
-83.74 zł gross
+Optical Modules MikroTik SFP Module S-31DLC20D, 1.25Gb/s, 1310nm, 2x LC, 20km, Single-Mode
+84.30 zł gross
 Add to basket
 New
 favorite
@@ -394,7 +395,7 @@ Add to basket
 New
 favorite
 favorite_border
-Gateways and hubs Shelly Wall Display X1i Srebrny | Panel sterowania |
+Gateways and hubs
 730.99 zł gross
 Add to basket
 New
@@ -430,61 +431,33 @@ Add to basket
 On sale
 Previous
 Next
--32%
+-3%
 favorite
 favorite_border
-Fiber optic cables FIBERHOME MICRO CABLE 2.5MM 8FO G.657A1 PE ORANGE 4KM DRUM
-2,999.00 zł gross 4,428.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 4,428.00 zł gross
+RTV cables Extralink HDMI Cable HDMI 2.1 8K 4K, HDR, 2m, premium, angled (left-angled)
+67.89 zł gross 69.99 zł gross
+Najniższa cena z 30 dni przed obniżką: 69.99 zł gross
 Add to basket
--8%
+-3%
 favorite
 favorite_border
-PoE switches
-2,499.00 zł gross 2,706.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 2,706.00 zł gross
+RTV cables HDMI 2.1 Extralink Cable, 8K HDR 5m
+49.28 zł gross 50.80 zł gross
+Najniższa cena z 30 dni przed obniżką: 50.80 zł gross
 Add to basket
--29%
+-3%
 favorite
 favorite_border
-Fiber optic cables FIBERHOME MICRO CABLE 2.5MM 4FO G.657A1 PE ORANGE 4KM DRUM
-2,099.00 zł gross 2,952.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 2,952.00 zł gross
+RTV cables Extralink HDMI 2.1 Cable, 8K HDR 3m
+32.63 zł gross 33.64 zł gross
+Najniższa cena z 30 dni przed obniżką: 33.64 zł gross
 Add to basket
--32%
+-3%
 favorite
 favorite_border
-Fiber optic cables FIBERHOME MICRO CABLE 2.5MM 2FO G.657A1 PE ORANGE 4KM DRUM
-1,499.00 zł gross 2,214.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 2,214.00 zł gross
-Add to basket
--32%
-favorite
-favorite_border
-Fiber optic cables FIBERHOME MICRO CABLE 2.5MM 8FO G.657A1 PE ORANGE 2KM DRUM
-1,499.00 zł gross 2,214.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 2,214.00 zł gross
-Add to basket
--9%
-favorite
-favorite_border
-Drone accessories and parts FIMI TX10A Controllers
-1,449.99 zł gross 1,599.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 1,599.00 zł gross
-Add to basket
--41%
-favorite
-favorite_border
-Ev chargers Extralink BS20-BC-22kW-APP Electric Car Charger Type 2 32A 22kW, 3 Phases, LCD Screen, App, 6.1m
-1,399.00 zł gross 2,390.00 zł gross
-Najniższa cena z 30 dni przed obniżką: 2,390.00 zł gross
-Add to basket
--12%
-favorite
-favorite_border
-Olt and ont OLT BDCOM P3310D, EPON, 4GE
-729.00 zł gross 824.10 zł gross
-Najniższa cena z 30 dni przed obniżką: 824.10 zł gross
+RTV cables HDMI 2.1 Extralink Cable, 8K HDR 1.5m
+23.50 zł gross 24.23 zł gross
+Najniższa cena z 30 dni przed obniżką: 24.23 zł gross
 Add to basket
 Learn how to design and optimize UniFi Wi-Fi networks
 Certified UniFi UWA Training

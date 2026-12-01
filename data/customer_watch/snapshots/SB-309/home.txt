@@ -1,4 +1,4 @@
-# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Alternetivo | IT distributor | Switching/routing, monitoring, síťová bezpečnost, kabeláže, bezdrátové a optické sítě
 Jazyk / Language EN
 SK
@@ -111,6 +111,10 @@ Aktuality
 Přidejte se do programu TP-Link A-ISP!
 Poskytujete internetové připojení v Česku nebo na Slovensku a instalujete u svých zákazníků síťové prvky TP-Link? Zapojte se do specializovaného programu TP-Link A-ISP a získejte od nás cenovou podporu, bonusové odměny za nákupy i přímou technickou a obchodní podporu výrobce.
 Celý text
+30.11.2026
+Teltonika spustila službu WANplex
+Společnost Teltonika Networks uvedla novou službu Teltonika WANplex, která přináší funkci SD-WAN bondingu přímo do platformy vzdálené správy Teltonika RMS.
+Celý text
 02.11.2026
 WatchGuard RAI: Když AI nehlásí, ale koná
 Každý dnes mluví o umělé inteligenci v bezpečnosti, ale většina nástrojů funguje pořád stejně...ale WatchGuard obrací list.
@@ -145,11 +149,6 @@ Pro dealery
 Microamp a Alternetivo rozšiřují 5G mmWave konektivitu!
 Extrémní datová propustnost a ultranízká latence v ČR i SR, a to díky nové spolupráci s firmou Microamp.
 Celý text
-06.05.2026
-Pro dealery
-Spustili jsme specializovaný web o Ruckus Networks!
-Protože chceme, abyste měli všechny podstatné informace o Ruckus Networks přehledně na jednom místě, spustili jsme pro vás zbrusu nový web.
-Celý text Další informace
 Všechny aktuality
 Speciální akce
 30.10.2026
@@ -238,4 +237,4 @@ V čisté síťařině nenechává Zyxel nic náhodě a plně pokrývá potřeby
 SPE, neboli Single Pair Ethernet
 SPE, neboli Single Pair Ethernet, je nová technologie Ethernetu, která umožňuje přenos dat a případně napájení přes jediný pár kroucených vodičů na velkou vzdálenost. Jedná se o efektivní a nákladově úsporné řešení pro průmyslové aplikace, automatizaci budov a automobilový průmysl.
 Nové typy transceiverů pro 400Gb/s a vyšší rychlosti: kam se posouvá optika pro datacentra a DCI
-Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech modulů.
+Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech modulů. V praxi se dnes trh dělí na d

@@ -1,4 +1,4 @@
-# SB-434 s-connect.es · home · https://s-connect.es/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-434 s-connect.es · home · https://s-connect.es/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 S-Connect - Su socio para el IoT
 Iniciar sesión
 o
@@ -171,6 +171,7 @@ Sistema Edge AI para AGV y AMR
 Sistema de vigilancia para vehículos de emergencia
 Sector marítimo
 Sistema de navegación marítima inteligente
+Control de propulsión marítima
 Sistema de grúas RTG automatizado
 Militar / Defensa
 Sistema Edge AI para operaciones militares
@@ -279,18 +280,18 @@ ADDERLink INFINITY 2122T - IP KVM extender Transmisor
 1.516,00 €*
 Barix RetailPlayer M400 - IP Audio Decoder
 Descubrir
-Niseva XE33-1C-LoRa - Gateway LoRa
-Gateway de red privada Advantech WISE-3610 Wireless IoT LoRa
-Gateway LoRaWAN industrial serie WISE-6610 de Advantech
-Milesight UG67 - LoRaWAN Gateway Outdoor
-Milesight UG65-L04EU-868M-EA - LoRaWAN Gateway semi-industrial
-0,00 €*
-Milesight SG50 - LoRaWAN Gateway solar
-Milesight UG56 - LoRaWAN Gateway industrial
-Milesight UG63 - Mini LoRaWAN Gateway
+Kerlink Wirnet iFemtoCell - LoRaWAN Gateway indoor
 LoRaWAN gateway outdoor MultiTech Conduit IP67
 193,00 €*
-Kerlink Wirnet iFemtoCell - LoRaWAN Gateway indoor
+Kerlink Wirnet iFemtoCell - LoRaWAN Gateway indoor en Helium
+Kerlink Wirnet iStation - LoRaWAN Gateway outdoor
+Kerlink Wirnet iBTS - Gateway LoRaWAN Outdoor
+Milesight UG65-L04EU-868M-EA - LoRaWAN Gateway semi-industrial
+0,00 €*
+Niseva XE33-1C-LoRa - Gateway LoRa
+Milesight UG67 - LoRaWAN Gateway Outdoor
+Gateway de red privada Advantech WISE-3610 Wireless IoT LoRa
+Milesight SG50 - LoRaWAN Gateway solar
 Moxa MPC-3070W - Panel PC fanless de 7"
 Moxa MPC-3100 - Panel PC fanless de 10.4"
 Moxa MPC-3120 - Panel PC fanless de 12.1"

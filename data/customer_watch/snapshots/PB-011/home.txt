@@ -1,4 +1,4 @@
-# PB-011 ProVu Communications Ltd · home · https://www.provu.co.uk/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# PB-011 ProVu Communications Ltd · home · https://www.provu.co.uk/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 SIP Hardware Distributor | Snom, Gigaset, Yealink, Fanvil, DrayTek, TP-Link and 2N | ProVu Communications
 Apply to be a reseller |
 Log into ProSys
@@ -89,7 +89,7 @@ Device Management
 We enable resellers to control and manage their phones and routers from one brand agnostic platform
 view all
 Latest Blog Posts
-The ProVu Promise: Award-Winning Support, Included as Standard
+Christmas 2026 Opening & Shipping Times
 Deliver Branded Guest Wi-Fi with TP-Link Omada
 Maxim Growth: Oct ’26 Webinar Recording Now Live
 Omada Deployments, Minus the Admin (Explainer Video)
@@ -106,8 +106,6 @@ Call us for more details.
 Upcoming 3CX training courses:
 3CX Training Courses
 Upcoming Events
-3CX Basic Training - 9th September 2026
-3CX Advanced Training - 1st October 2026
 View our classroom training courses:
 2N Installer Training Course
 Sangoma Vega Training Course

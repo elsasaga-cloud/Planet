@@ -1,4 +1,5 @@
-# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-01T19:35:38Z · HTTP 200
+2026-12-01T16:40:22+00:00	Webinar Grandstream | Megafonía IP con UCM y altavoces GSC35XX (grabación)	https://www.youtube.com/watch?v=-3jvlDuCXKM
 2026-11-25T17:00:22+00:00	Conecta edificios sin fibra | Webinar Grandstream GWN7302 · 4/12 #Shorts	https://www.youtube.com/shorts/O2ng60ga6cM
 2026-11-23T11:46:29+00:00	Grandstream 2027: IA, redes, telefonía y seguridad | Webinar en español	https://www.youtube.com/watch?v=3hgRrrAu3sE
 2026-11-23T08:00:18+00:00	RouterOS 7.25 en español: seguridad en bridge, VTI para IPsec y cliente SSH	https://www.youtube.com/watch?v=eanoKkMnRkY
@@ -13,4 +14,3 @@
 2026-10-22T16:00:40+00:00	Webinar Grandstream: videoporteros IP y control de accesos | 6 de noviembre	https://www.youtube.com/shorts/qW58jZvEOtU
 2026-10-13T16:00:09+00:00	Certifícate con Grandstream en Madrid | GCPNS 25-27 noviembre | Instant Byte	https://www.youtube.com/shorts/auS6Kl9e7fk
 2026-10-12T21:30:04+00:00	Grandstream GWN7072: router Wi-Fi 7 tribanda con 10 GbE, mesh y VPN	https://www.youtube.com/watch?v=aDGsjLFOK78
-2026-10-07T16:00:07+00:00	¿Tienes un proyecto Wireless Enterprise? Expertos en Instant Byte #Shorts	https://www.youtube.com/shorts/rl6BpwaMCbo

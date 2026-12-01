@@ -1,4 +1,4 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-01T19:35:38Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
@@ -119,13 +119,13 @@ Un catalogo, cinque domini
 Oltre 2.000 prodotti dei principali partners internazionali, organizzati per trovarli in fretta.
 Sistemi e Piattaforme
 Edge AI, computer embedded e sistemi rugged COTS pronti all'impiego.
-Computer Embedded 132
+Computer Embedded 133
 Server, Workstation e PC Industriali 108
 Server e Workstation Rugged 88
-Computer Embedded 132
+Computer Embedded 133
 Server, Workstation e PC Industriali 108
 Server e Workstation Rugged 88
-492 prodotti →
+494 prodotti →
 HMI e Panel PC
 Monitor industriali e rugged, panel PC, tastiere, consolle e cassetti KVM da rack.
 Monitor Industriali 195

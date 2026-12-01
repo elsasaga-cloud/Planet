@@ -1,4 +1,4 @@
-# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-01T19:35:38Z · HTTP 200
 COMMANDO Networks – Telegram
 COMMANDO Networks
 @commandonetworks
@@ -104,7 +104,7 @@ HIGHLIGHTS:
 • IEEE 802.3at PoE+ and 12V DC Dual Power Input
 • Built-in High-Gain MIMO Antennas with Adjustable RF Power
 https://www.commandonetworks.com/wireless/AIRY-AP5000MB
-23 views
+24 views
 COMMANDO Networks
 AIRY-APO1200
 COMMANDO AirY 1200Mbps, 802.11ac, 360° Outdoor Access Point
@@ -232,7 +232,7 @@ HIGHLIGHTS:
 • IPv4/IPv6, LLDP, Cloud Management, and Remote Management (HTTP, Telnet, SSH, SNMP)
 • IP67-Rated Outdoor Design with TVS, ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900P-5K
-68 views
+69 views
 COMMANDO Networks
 AIRY-WB900-8K
 COMMANDO AirY 900Mbps, 5.8GHz, 18dBi, 802.11ac Wave 2, P2P/P2MP, 8KM Wireless Bridge

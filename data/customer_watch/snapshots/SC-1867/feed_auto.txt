@@ -1,4 +1,9 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+Tue, 01 Dec 2026 10:30:34 +0000	Phân biệt ODF trong nhà và ODF ngoài trời dễ dàng và chi tiết	https://vienthonghanoi.vn/phan-biet-odf-trong-nha-va-odf-ngoai-troi-chi-tiet/
+Tue, 01 Dec 2026 08:08:17 +0000	Dây mạng Cat5 và Cat6 khác nhau thế nào? Cách lựa chọn	https://vienthonghanoi.vn/day-mang-cat5-va-cat6-khac-nhau-the-nao-cach-lua-chon/
+Tue, 01 Dec 2026 08:03:07 +0000	Converter quang 1 sợi và 2 sợi khác nhau thế nào?	https://vienthonghanoi.vn/converter-quang-1-soi-va-2-soi-khac-nhau-the-nao/
+Tue, 01 Dec 2026 03:21:10 +0000	Những yếu tố ảnh hưởng đến chất lượng cáp quang có thể bạn chưa biết?	https://vienthonghanoi.vn/nhung-yeu-to-anh-huong-den-chat-luong-cap-quang-co-the-ban-chua-biet/
+Tue, 01 Dec 2026 03:11:27 +0000	Hạt mạng Cat5e và Cat6 khác nhau thế nào? Cách lựa chọn phù hợp	https://vienthonghanoi.vn/hat-mang-cat5e-va-cat6-khac-nhau-the-nao-cach-lua-chon-phu-hop/
 Sat, 28 Nov 2026 09:20:20 +0000	Cáp quang được làm từ vật liệu gì? Tìm hiểu cấu tạo chi tiết	https://vienthonghanoi.vn/cap-quang-duoc-lam-tu-vat-lieu-gi-tim-hieu-cau-tao-chi-tiet/
 Sat, 28 Nov 2026 02:52:34 +0000	Dụng cụ hàn cáp quang gồm những gì? Các thiết bị cần thiết	https://vienthonghanoi.vn/dung-cu-han-cap-quang-gom-nhung-gi-cac-thiet-bi-can-thiet/
 Sat, 28 Nov 2026 02:09:37 +0000	Nguyên nhân suy hao mối hàn cáp quang cao và cách khắc phục	https://vienthonghanoi.vn/nguyen-nhan-suy-hao-moi-han-cap-quang-cao-va-cach-khac-phuc/
@@ -6,8 +11,3 @@ Fri, 27 Nov 2026 10:40:15 +0000	Cách đọc thông số kỹ thuật trên dây
 Fri, 27 Nov 2026 09:43:14 +0000	Khay hàn quang có chức năng gì? Cấu tạo và ứng dụng thực tế	https://vienthonghanoi.vn/khay-han-quang-co-chuc-nang-gi-cau-tao-va-ung-dung-thuc-te/
 Fri, 27 Nov 2026 03:03:55 +0000	Cách kiểm tra mối hàn cáp quang bằng OTDR	https://vienthonghanoi.vn/cach-kiem-tra-moi-han-cap-quang-bang-otdr/
 Thu, 26 Nov 2026 04:59:17 +0000	Máy hàn cáp quang M5 là sự lựa chọn sáng suốt hàng đầu cho người mới học hàn cáp quang	https://vienthonghanoi.vn/may-han-cap-quang-m5-la-su-lua-chon-sang-suot-hang-dau-cho-nguoi-moi-hoc-han-cap-quang/
-Thu, 26 Nov 2026 03:24:55 +0000	Hàn cáp quang là gì? Quy trình hàn cáp quang	https://vienthonghanoi.vn/han-cap-quang-la-gi-quy-trinh-han-cap-quang/
-Sat, 14 Nov 2026 09:03:18 +0000	Phân biệt cáp quang Single Mode và Multimode: Nên chọn loại nào?	https://vienthonghanoi.vn/phan-biet-cap-quang-single-mode-va-multimode-nen-chon-loai-nao/
-Sat, 14 Nov 2026 07:43:30 +0000	Phân biệt cáp quang có kim loại và không kim loại: Nên chọn loại nào?	https://vienthonghanoi.vn/phan-biet-cap-quang-co-kim-loai-va-khong-kim-loai-nen-chon-loai-nao/
-Tue, 23 Jun 2026 08:03:05 +0000	ODF khay trượt là gì? Sự khác nhau giữa ODF gắn rack cố định và khay trượt	https://vienthonghanoi.vn/odf-khay-truot-la-gi-su-khac-nhau-giua-odf-gan-rack-co-dinh-va-khay-truot/
-Tue, 02 Jun 2026 07:38:49 +0000	Phân biệt giữa dây cáp mạng UTP, FTP, STP, SFTP và FFTP	https://vienthonghanoi.vn/phan-biet-giua-day-cap-mang-utp-ftp-stp-sftp-va-fftp/

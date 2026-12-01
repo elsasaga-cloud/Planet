@@ -1,4 +1,4 @@
-# SB-1026 epygi.com · news_1 · https://www.epygi.com/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1026 epygi.com · news_1 · https://www.epygi.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog - Epygi
 Skip to content
 Support Portal
@@ -48,6 +48,10 @@ Press Releases
 Contact
 Cloud Login
 Search for:
+November 2026 Newsletter
+A Phone System That Grows With Your Nonprofit Keep Your Team Connected Across Locations With Epygi’s ecQX Cloud PBX, staff can dial and transfer calls by extension across locations. uQall, included with every extension, lets staff make and receive work calls from a mobile phone or computer. Give Donors and Volunteers a Helpful [...]
+Ashkhen Barseghian 2026-12-01T08:-November 30th, 2026 | Newsletters |
+Read More
 October 2026 Newsletter
 Special Offer: Five Complete Packages for Your Next Hotel Project A Hotel Phone System Doesn't Have to Be Complicated Hotels need more than phones in guest rooms. They need front-desk tools, wake-up calls, room status, call billing, voicemail, emergency call reporting - and a system that brings it all together. We've made that easier. [...]
 Ashkhen Barseghian 2026-11-05T08:-October 30th, 2026 | Newsletters |
@@ -84,22 +88,19 @@ Epygi Launches OpenAI-Powered Virtual Assistant: The Fastest Path to a Conversat
 Altamonte Springs, Florida, USA (March 31, 2026) – Epygi Technologies, LLC, a leading provider of innovative VoIP communication solutions, is proud to announce the launch of EVA (Epygi Virtual Assistant). This advanced, OpenAI-powered virtual assistant redefines business telecommunications by integrating natural-language intelligence directly into the PBX, transforming every call into an intuitive, conversational experience. Beyond Simple Routing: [...]
 Ashkhen Barseghian 2026-04-20T08:-March 31st, 2026 | Press Releases |
 Read More
-February 2026 Newsletter
-IVR Call History for QX IP PBX The Call History for Custom Auto Attendant is a specialized reporting and analytics feature for Epygi QX/UC IP PBX products that tracks how callers interact with IVR menus. It records the specific routing paths taken by callers based on their DTMF keypad inputs or recognized voice [...]
-Ashkhen Barseghian 2026-03-03T08:-February 27th, 2026 | Newsletters |
-Read More
 1 2 Next
 Search for:
 Recent Posts
+November 2026 Newsletter
 October 2026 Newsletter
 September 2026 Newsletter
 August 2026 Newsletter
 July 2026 Newsletter
-June 2026 Newsletter
 Categories
 Newsletters
 Press Releases
 Archives
+November 2026
 October 2026
 September 2026
 August 2026

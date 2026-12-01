@@ -1,4 +1,4 @@
-# SC-2943 extralink24.com · news_1 · https://www.extralink24.com/blog/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-2943 extralink24.com · news_1 · https://www.extralink24.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog – Extralink
 O nas
 Blog
@@ -111,11 +111,11 @@ Rejestratory
 Urządzenia rozruchowe
 Wyposażenie wnętrza
 Sprzęt sieciowy
+Kable LAN i akcesoria
 Access Pointy
 Akcesoria sieciowe
-Kable i patchcordy
 Obudowy, mufy, puszki
-Uchwyty i akcesoria montażowe
+Uchwyty i maszty
 Zasilanie
 Anteny Wi-Fi, LTE
 Moduły SFP
@@ -129,7 +129,7 @@ Kontrolery sieci
 Media konwertery
 LTE, 5G
 Wzmacniacze sygnału Wi-Fi
-Routery
+Routery i karty sieciowe WIFI
 Radiolinie
 Zdrowie i uroda
 Kosmetyczki
@@ -304,11 +304,11 @@ Rejestratory
 Urządzenia rozruchowe
 Wyposażenie wnętrza
 Sprzęt sieciowy
+Kable LAN i akcesoria
 Access Pointy
 Akcesoria sieciowe
-Kable i patchcordy
 Obudowy, mufy, puszki
-Uchwyty i akcesoria montażowe
+Uchwyty i maszty
 Zasilanie
 Anteny Wi-Fi, LTE
 Moduły SFP
@@ -322,7 +322,7 @@ Kontrolery sieci
 Media konwertery
 LTE, 5G
 Wzmacniacze sygnału Wi-Fi
-Routery
+Routery i karty sieciowe WIFI
 Radiolinie
 Zdrowie i uroda
 Kosmetyczki

@@ -1,4 +1,4 @@
-# SB-270 damixsat.pl · home · https://damixsat.pl/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-270 damixsat.pl · home · https://damixsat.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Damixsat.pl – sklep TV-SAT, RTV, AGD, Smart Home i Mini PC
 ×
 Ostatnio przeglądane produkty
@@ -15,12 +15,10 @@ RACK i CCTV
 Starlink
 Komputery i akcesoria
 Adaptery WiFi USB
-Karty dźwiękowe
 Czytniki kart
 Akcesoria do dysków
 Kable SATA
 Kamery internetowe
-Karty Pamięci SD MicroSD
 Monitory mobilne
 Karty Ethernet
 Mini komputery
@@ -42,7 +40,6 @@ Akcesoria Samochodowe
 Czujniki i wskaźniki ciśnie
 Ładowarki samochodowe
 Uchwyt na telefon
-Przenośne stacje zasilania
 Kable i akcesoria EV
 Piloty do bram
 Uchwyty samochodowe
@@ -85,14 +82,11 @@ Wentylatory
 Żarówki i oprawy
 Latarki
 Odkurzacze
-Gazety i czasopisma
 Budki lęgowe i karmniki
 Akcesoria dla zwierząt
-Bramki
 System nawadniania
 Suszarki do włosów
 Zestawy monitoringu
-Frytkownice beztłuszczowe
 Rejestratory NVR/DVR
 Płyty grzewcze
 Smart Home
@@ -114,7 +108,6 @@ Kable Jack RCA
 Adaptery Audio
 Kable DisplayPort DisplayPort
 Kable DisplayPort DVI
-Kable mini DisplayPort DVI
 Kable DVI DVI
 Kable HDMI micro HDMI
 Kable Optyczne
@@ -134,7 +127,6 @@ Przedłużacze DC
 Sumatory KVM
 Rozgałęźniki i sumatory
 Przyłącza Ethernet USB
-Kable Jack USB C
 Warsztat i pomiary
 Zaciskarki
 Mierniki
@@ -159,7 +151,6 @@ Bębny do kabli
 Organizery kabli
 Narzędzia do światłowodów
 Przewody instalacyjne
-Rury peszle
 Rękawice ochronne
 Narzędzia do rur
 Pomiar odległości
@@ -172,7 +163,6 @@ Kable USB
 Hokery regulowane
 Akcesoria rowerowe i fitness
 Akcesoria rowerowe
-Opaski tętna
 Wzmacniacze i zasilacze antenowe
 Laptopy i akcesoria
 Instalacje TV-SAT
@@ -218,7 +208,6 @@ Kable koncentryczne
 Ładowarki i zasilacze
 Adaptery
 Ładowarki sieciowe
-Zasilacze modułowe
 Włączniki, gniazda i ramki elektryczne
 Transmitery i extendery HDMI
 Złącza i adaptery antenowe GSM, LTE, 5G
@@ -278,6 +267,7 @@ Taśmy LED
 Zewnętrzne
 Dekoracyjne CLS
 Solarne
+Profile
 Twój koszyk jest pusty
 Zaloguj
 Nie masz jeszcze konta?
@@ -334,26 +324,33 @@ Flint 2 GL-MT6000 to wydajny router Wi-Fi 6 z portami 2.5G, VPN, OpenWrt i zaawa
 Kanapa elektrycznie rozkładana Flax 20 1...
 To inteligentna sofa elektryczna od Power Sleeper, która wyróżnia się gigantyczną powierzchnią spania 211x180 cm oraz wbudowanym panelem audio i ładowarką. Sprawdzi się w nowoczesnym salonie jako luksusowe centrum relaksu i kino domowe.
 Strona główna
-Spacetronik GRINGO-35 fotel biurowy – re...
-Ergonomiczny design i przewiewne oparcie MESH. Spacetronik G...
-299,00 zł
+Prosty regulowany Uchwyt TV 23-43 VESA200
+Spacetronik SPET47 to prosty, regulowany uchwyt ścienny full...
+26,90 zł
 Do koszyka
-Fotel regulowany dziecięcy Spacetronik S...
-Szare krzesło z dwuczęściowym, ruchomym oparciem. Spacetroni...
-399,00 zł
+Biurkowy statyw na głośniki stojący SPP1...
+Para stalowych statywów pod głośniki na biurko. Spacetronik ...
+149,00 zł
 Do koszyka
-Stolik kawowy 80 cm do domu Funky Furnit...
-Stylowy stół do każdego salonu Spacetronik Funky Fu...
-299,00 zł
+Uchwyt TV ścienny regulowany 32-55 SPET48
+Spacetronik SPET48 to regulowany uchwyt ścienny Full Motion ...
+36,90 zł
 Do koszyka
-Ergonomiczny fotel Spacetronik LUMBO 44 ...
-Wsparcie lędźwi i podnóżek w eleganckiej szarości. Spacetron...
-1 399,00 zł
+Biurko mobilne składany blat 120x58 cm c...
+Czarne biurko składane na kółkach 120 × 58 cm. Spacetronik S...
+329,00 zł
 Do koszyka
-Minisforum UM760 Slim AMD Ryzen 5 7640HS...
-Mobilność na rynku pracy jest coraz bardziej pożąd...
-3 099,00 zł
+Gniazdo nablatowe zacisk Spacetronik SPS...
+Nablatowe gniazdo zaciskowe Spacetronik SPSTB131 w kolorze b...
+127,20 zł
 Do koszyka
-Narożna podkładka PVC Spacetronik SPB-00...
-Spacetronik SPB-003 — narożna podkładka ochronna PVC 64 × 40...
-79,00 zł
+Mata antyzmęczeniowa 120x45 cm Spacetron...
+Spacetronik SPEM56 to korkowa mata antyzmęczeniowa 120 × 45 ...
+129,00 zł
+Do koszyka
+Uchwyt TV ścienny regulowany 32-55 SPET49
+Spacetronik SPET49 to regulowany uchwyt ścienny Full Motion ...
+46,90 zł
+Do koszyka
+Uchwyt sufitowy do telewizora SPET33S
+Spacetronik SPE

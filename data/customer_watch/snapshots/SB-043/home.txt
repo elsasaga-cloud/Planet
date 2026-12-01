@@ -1,4 +1,4 @@
-# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 IT Solutions & Business Phone Systems Dubai | NETON
 Home
 About Us
@@ -24,6 +24,7 @@ Contact
 IT Solutions and Business Phone Systems in Dubai
 We plan, build & maintain IT solutions that advance your business
 Ask for a Quote More About Us
+Wildix Gold Partner Certified Odoo Partner Authorised Sangoma Partner Microsoft CSP Partner Dinstar Reseller
 NETON Technologies LLC is a Certified Odoo Partner : we implement, integrate and install Odoo ERP, connected to our own AI and automation solutions.
 Learn More →
 NETON Technologies LLC is a certified Wildix Gold Partner in Dubai, UAE, installing and supporting Wildix and x-bees. We are an IT and telecoms provider offering IT infrastructure, business phone systems ( Wildix , x-bees , Sangoma and Microsoft Teams calling ), Odoo ERP, cloud, security systems and structured cabling. Established in 2009, we are based in Business Bay, Dubai, with an office in London.
@@ -34,8 +35,10 @@ TELECOMMUNICATIONS
 SECURITY SYSTEMS
 Cloud Computing
 AUDIO & VIDEO
+About us
 We offer friendly, helpful and affordable
 service by professionals in Information Technology.
+2009 Established in Dubai, serving clients across the UAE
 NETON Technologies LLC is formed by team of Information Technology professionals with a mission to provide excellent solutions and services to the clients and thereby give our clients the competitive edge and focus on their main business.
 On top of our wide range of products, we also offer friendly, helpful and affordable service. We offer an effective team to provide preventive services that specifically suit your particular business needs, offering computer maintenance, sales and networking solutions.
 Established in 2009.
@@ -44,7 +47,7 @@ Providing service across the UAE and internationally.
 Serving Hundreds of clients.
 Great service and reliable support at an affordable price.
 Quality and confidentiality.
-More About Our Company
+More About Our Company →
 Lets meet and talk!
 Call us at +971 4 439 5754
 Ask for Quote
@@ -70,6 +73,11 @@ We Work on Products
 Latest Articles
 Practical guides on business phone systems, Teams and IT in the UAE
 Telephony
+What Is an IVR (Auto Attendant)? Setting One Up in the UAE
+What is an IVR or auto attendant, and how do you set one up in the UAE? Menu design, bilingual prompts, hours routing, Wildix and…
+1 Dec 2026 · 9 min read
+Read more →
+Telephony
 Is VoIP Legal in the UAE? What Businesses Can and Can't Use
 Is VoIP legal in the UAE? For business, yes through a licensed operator such as e& or du, or an app TDRA has approved. What is…
 23 Nov 2026 · 8 min read
@@ -93,11 +101,6 @@ Security
 How to Plan a CCTV System for a Small Business in Dubai
 Plan CCTV for a small business in Dubai: what each camera must show, cabling, NVR retention, secure remote viewing and PDPL…
 17 Nov 2026 · 10 min read
-Read more →
-Microsoft Teams
-Wildix vs Microsoft Teams Phone for UAE Businesses
-Wildix vs Microsoft Teams Phone for UAE businesses: how each gets e& or du numbers, what each needs, and which one to choose.
-16 Nov 2026 · 9 min read
 Read more →
 View all articles → View Our Case Studies →
 Contact Us

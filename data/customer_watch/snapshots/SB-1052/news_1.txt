@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-12-01T19:35:38Z · HTTP 200
 DIGITUS CAT8 Kábelek és Keystone Modulok | CAT8.1, CAT8.2 | LAN.hu
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -14,6 +14,7 @@ Ezeket a cookie-k segítenek abban, hogy az Ön érdeklődési körének megfele
 A megjelenített árak és AKCIÓK, kizárólag webshopon keresztűl történő vásárláskor érvényesek!!!!
 Új DIGITUS ipari hálózati eszközök érkeznek a LAN.HU kínálatába
 DIGITUS ipari tápegységek már elérhetők a LAN.hu kínálatában
+CAT6A PUR patch kábelek kültéri és ipari hálózati alkalmazásokhoz
 +36 1 415 2300
 Belépés
 Regisztráció

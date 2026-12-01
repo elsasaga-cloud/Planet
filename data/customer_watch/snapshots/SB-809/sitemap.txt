@@ -1,4 +1,4 @@
-# SB-809 econnet.it · sitemap · https://www.econnet.it/sitemap.xml · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-809 econnet.it · sitemap · https://www.econnet.it/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
 	https://www.econnet.it/
 	https://www.econnet.it/chi-siamo
 	https://www.econnet.it/prodotti
@@ -157,7 +157,7 @@
 	https://www.econnet.it/manutenzioni.1.22.443.sp.uw
 	https://www.econnet.it/accessori-industrial-switch.1.22.1118.sp.uw
 	https://www.econnet.it/rinnovi.1.22.440.sp.uw
-	https://www.econnet.it/5ghz-802-11ac.1.22.434.sp.uw
+	https://www.econnet.it/wifi5-outdoor.1.22.434.sp.uw
 	https://www.econnet.it/ponti-radio-accessori.1.22.96.sp.uw
 	https://www.econnet.it/wedo-speakerphone.1.26.1122.sp.uw
 	https://www.econnet.it/nas-asustor-desktop.1.27.389.sp.uw

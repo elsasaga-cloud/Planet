@@ -1,4 +1,4 @@
-# SB-760 galaxysecurity.com · home · https://www.galaxysecurity.com/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-760 galaxysecurity.com · home · https://www.galaxysecurity.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Galaxy Security
 Skip to content
 4.9
@@ -332,12 +332,12 @@ Choose your option
 New Arrivals
 Shop All Products
 Add to cart
-GX-CBN-PDU-10
-Galaxy 10CH PDU 15A 19"
+GX-CAB-T185-1000BR
+Galaxy Galaxy Control Cable BC FT4 1000ft GX-CAB-T185-1000BR
 Regular price
-$59.79
+$593.00
 Sale price
-$59.79
+$593.00
 Regular price
 Unit price
 / per
@@ -345,12 +345,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-PDU-08
-Galaxy 8CH PDU 15A w/overload protection
+GX-CAB-SPK-P162-500
+Galaxy Galaxy FT6 16AWG/2C Speaker 500FT White GX-CAB-SPK-P162-500
 Regular price
-$56.80
+$316.10
 Sale price
-$56.80
+$316.10
 Regular price
 Unit price
 / per
@@ -358,12 +358,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-FSH-2U18
-Galaxy vented fixed shelf heavy duty 2U 18"
+GX-CAB-SPK-164BK
+Galaxy Galaxy Speaker Cable 16AWG 4 Wire Indoor FT4 250FT / 16 AWG × 4 Conductors GX-CAB-SPK-164BK
 Regular price
-$53.81
+$411.00
 Sale price
-$53.81
+$411.00
 Regular price
 Unit price
 / per
@@ -371,12 +371,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-FSH-1U18
-Galaxy vented fixed shelf 1U 18"
+GX-CAB-SPK-144W
+Galaxy 14AWG/4C Speaker Wire GX-CAB-SPK-144W
 Regular price
-$49.33
+$395.00
 Sale price
-$49.33
+$395.00
 Regular price
 Unit price
 / per
@@ -384,12 +384,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-FSH-1U15
-Galaxy vented fixed shelf 1U 15"
+GX-CAB-SPK-142
+Galaxy Speaker Cable 14AWG 2C GX-CAB-SPK-142
 Regular price
-$44.85
+$395.00
 Sale price
-$44.85
+$395.00
 Regular price
 Unit price
 / per
@@ -397,12 +397,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-FSH-1U10
-Galaxy vented fixed shelf 1U 10"
+EP-CS201
+UNV Wall Mounted Waterproof Cover EP-CS201
 Regular price
-$37.37
+$54.00
 Sale price
-$37.37
+$54.00
 Regular price
 Unit price
 / per
@@ -410,12 +410,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-GX-CBN-FG-42U60
-Galaxy cabinet 42U 600x600x2000
+NSW3000-24T1GT1GC-POE-IN
+UNV Cloud Managed PoE switch, 24 x PoE ports NSW3000-24T1GT1GC-POE-IN
 Regular price
-$1,315.46
+$863.00
 Sale price
-$1,315.46
+$863.00
 Regular price
 Unit price
 / per

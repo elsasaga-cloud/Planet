@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-01T19:35:38Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,10 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 76 içerik).
+Sektörden güncel haberler ve analizler ( 77 içerik).
+İnceleme Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
+Lenovo ThinkPad X1 2-in-1 Gen 11 Aura Edition, Core Ultra 7 355 işlemci ve yeni Space Frame tasarımıyla StorageReview testlerinden geçti.
+01 Aralık 2026
 İnceleme Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
 Dell Pro 7 13 2-in-1 incelendi: Core Ultra 7 366H, 64GB bellek ve Gen5 SSD ile masaüstü performansına yaklaşıyor.
 30 Kasım 2026
@@ -138,9 +141,6 @@ ThinkPad P1 Gen 9, Intel Panther Lake işlemci ve RTX PRO 2000 ekran kartıyla m
 30 Ekim 2026
 Sektör Haberi Çin'de Posta Merkezinde İnsansı Robotlar İş Başında
 Çin'de dev bir posta merkezinde insansı robotlar paket taşıma ve sınıflandırma süreçlerinde görev almaya başladı.
-29 Ekim 2026
-Ürün Lansmanı MSI'dan üç modlu dünya ilki oyuncu monitörü
-MSI, Computex 2026'da tanıtacağı MPG OLED 322URDX36 ile 4K, 2K ve FHD çözünürlükler arasında geçiş yapan dünyanın ilk monitörünü duyurdu.
 29 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp

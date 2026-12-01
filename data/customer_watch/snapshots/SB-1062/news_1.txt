@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-01T19:35:38Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -167,69 +167,171 @@ Spotify
 Get a demo
 Pricing
 Help
-Our Latest Posts
-Blogs:
+All blog posts
 All
-Odoo News
 Customer Reviews
-Employee Testimonials
-Partner Stories
-Business Hacks
-Success Stories
-Blogs
-All
 Odoo News
-Customer Reviews
 Employee Testimonials
 Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1808 result(s)
-Odoo Signs Strategic Partnership MOU with Hitachi Solutions Create in Japan
-Nov 25, 2026
-Odoo News
-What Odoo 20 Means for Philippine Businesses
-Nov 24, 2026
+1813 result(s)
+Loading...
+1813 result(s)
 Business Hacks
+Odoo ERP for Polish businesses: take back control of sales, inventory, and production
+December 1, 2026
+Customer Reviews
+Built for Flight, Backed by Clarity: Orbital UAV and Odoo
+November 30, 2026
+Customer Reviews
+Pesados Maipú Drives Its Digital Transformation and Connects Its E-commerce with Odoo
+November 30, 2026
+Business Hacks
+How to do a fiscal year-end closing in Odoo: A guide to preparing your finances
+November 30, 2026
+Customer Reviews
+I-Grow built a powerful training hub and saved 30% of its time with Odoo’s management platform
+November 30, 2026
+Odoo News
+Odoo Signs Strategic Partnership MOU with Hitachi Solutions Create in Japan
+November 25, 2026
+Business Hacks
+What Odoo 20 Means for Philippine Businesses
+November 24, 2026
+Customer Reviews
 DL Wholesale Streamlines Wholesale Distribution with Odoo: Real-Time Inventory and Integrated Operations
-Nov 23, 2026
+November 23, 2026
 Customer Reviews
 One Platform, Multiple Functions: How Radial Consulting Runs Its Business with Odoo
-Nov 23, 2026
-Customer Reviews
+November 23, 2026
+Business Hacks
 The New Business Resilience: Why Visibility Matters More Than Ever
-Nov 23, 2026
-Business Hacks
-How Ellgass - Plastiline paved the way for growth by transitioning to Odoo’s all-in-one ERP
-Nov 20, 2026
+November 23, 2026
 Customer Reviews
+How Ellgass - Plastiline paved the way for growth by transitioning to Odoo’s all-in-one ERP
+November 20, 2026
+Odoo News
 Digital Cash Register Mandate 2028: What German Businesses Should Know
-Nov 20, 2026
-Odoo News
-How to Prepare Your E-Commerce Store for Black Friday
-Nov 20, 2026
-Business Hacks
-How to Upgrade Odoo With Customizations Without Breaking Workflows
-Nov 20, 2026
-Business Hacks
-What if you chose the Accounting app for your Odoo One App Free?
-Nov 19, 2026
-Odoo News
-Odoo and Namirial partner to secure electronic invoicing in France
-Nov 19, 2026
-Odoo News
-Odoo Africa and KPMG Nigeria partner to make premium ERP solutions accessible for mid-tier corporates
-Nov 19, 2026
-Odoo News
+November 20, 2026
 1
 2
 3
 4
 …
-151
+152
 About us
 Write a small text here to describe your blog or company.
+Tags
+Country
+Australia
+DACH Region
+Indonesia
+Italy
+Japan
+New Zealand
+Philippines
+Singapore
+Spain
+Sri Lanka
+Hosting Type
+Odoo Online
+Odoo.sh
+On-Premise
+Region
+Africa
+APAC
+Asia
+Brazil
+Caribbean
+Europe
+Hong Kong
+Middle East
+North America
+Oceania
+South America
+Sector
+Agriculture
+Automotive
+Aviation
+Car Leasing
+Car Rental
+Cleaning & Hygiene
+Construction
+Consumer Goods
+Distribution
+eCommerce
+Education
+Energy
+Engineering
+Entertainment
+Financial Services
+Fleet Services
+Food and Beverage
+Hair, Beauty and Cosmetics
+Health and Life Sciences
+Health supplies
+Hospitality
+Industrial repair
+IT/Technology
+Manufacturing
+Marketing & Advertising
+Music
+Non-profit
+Public Sector
+Real Estate
+Retail
+Security
+Services
+Sports
+Supplies and Equipment
+Telecommunication
+Transportation & Logistics
+Water Purification
+Size
+Large Organisation (250+)
+Micro-organisation (1-9)
+Mid-sized Organisation (50-249)
+Small Organisation (10-49)
+Others
+Accounting
+admin
+AI
+Australian SMB
+Award
+Business&Management
+CareerOpportunities
+Central America
+charity
+Covid19
+Customer Success
+Delivery Partner Integration
+E-commerce
+End Of Financial Year (EOFY)
+Food Delivery
+handcraft
+Healthcare
+Implementation
+India
+Invoicing
+jewelry
+Malaysia
+Marketplace
+medical devices
+Odoo 19.4
+Odoo POS
+OdooBusinessChallenge2026
+Omnichannel
+OXP26
+Partner
+Small Business ERP
+Succession Planning
+Thailand
+TikTok
+trade
+Vietnam
+Web Design Services
 Archives
 All dates
 March
@@ -528,115 +630,8 @@ September
 2026
 October
 2026
-Tags
-Country
-Australia
-DACH Region
-Indonesia
-Italy
-Japan
-New Zealand
-Philippines
-Singapore
-Spain
-Sri Lanka
-Hosting Type
-Odoo Online
-Odoo.sh
-On-Premise
-Region
-APAC
-Africa
-Asia
-Brazil
-Caribbean
-Europe
-Hong Kong
-Middle East
-North America
-Oceania
-South America
-Sector
-Agriculture
-Automotive
-Aviation
-Car Leasing
-Car Rental
-Cleaning & Hygiene
-Construction
-Consumer Goods
-Distribution
-Education
-Energy
-Engineering
-Entertainment
-Financial Services
-Fleet Services
-Food and Beverage
-Hair, Beauty and Cosmetics
-Health and Life Sciences
-Health supplies
-Hospitality
-IT/Technology
-Industrial repair
-Manufacturing
-Marketing & Advertising
-Music
-Non-profit
-Public Sector
-Real Estate
-Retail
-Security
-Services
-Sports
-Supplies and Equipment
-Telecommunication
-Transportation & Logistics
-Water Purification
-eCommerce
-Size
-Large Organisation (250+)
-Micro-organisation (1-9)
-Mid-sized Organisation (50-249)
-Small Organisation (10-49)
-Others
-Accounting
-admin
-AI
-Australian SMB
-Award
-Business&Management
-CareerOpportunities
-Central America
-charity
-Covid19
-Customer Success
-Delivery Partner Integration
-E-commerce
-End Of Financial Year (EOFY)
-Food Delivery
-handcraft
-Healthcare
-Implementation
-India
-Invoicing
-jewelry
-Malaysia
-Marketplace
-medical devices
-Odoo 19.4
-Odoo POS
-OdooBusinessChallenge2026
-Omnichannel
-OXP26
-Partner
-Small Business ERP
-Succession Planning
-Thailand
-TikTok
-trade
-Vietnam
-Web Design Services
+November
+2026
 Community
 Tutorials
 Documentation

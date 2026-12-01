@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-01T19:35:38Z · HTTP 200
 Toutes les actualités d'ES France : Nouveaux et focus produits
 Close
 Menu
@@ -321,14 +321,35 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
-Formations NI : baisse des tarifs et des crédits de formation
-Profitez de la baisse des tarifs et des crédits de formation NI pour développer vos compétences sur LabVIEW,...
-NI InstrumentStudio : mesures PXI et automatisation des tests
-Découvrez NI InstrumentStudio pour vos mesures PXI et tests automatisés, avec un SDK gratuit permettant de développer...
-NGI N35500 : nouvelle génération d'alimentations DC bidirectionnelles
-Découvrez les alimentations NGI N35500 : régulation optimisée, faible ripple, simulation de batteries et panneaux...
+GRAS 246AQ : microphone acoustique avec vérification à distance
+Découvrez le GRAS 246AQ, microphone acoustique à incidence aléatoire avec SysCheck2 pour vérifier à distance...
+Nettoyage et activation de surfaces par plasma basse pression : les solutions Harrick Plasma
+Nettoyeurs plasma Harrick Plasma jusqu'à 45 W, les systèmes de contrôle des gaz, les pompes à vide et les chambres de...
+Câbles coaxiaux et rayonnants SPINNER : optimisez vos infrastructures RF et communications critiques
+Optimisez la transmission RF et la couverture radio de vos tunnels, bâtiments et infrastructures avec les câbles...
 Actualités
-Il y a 1443 Actualités.
+Il y a 1447 Actualités.
+GRAS 246AQ : microphone acoustique avec vérification à distance
+Posté le: 01/12/26
+|
+Catégories:
+Actualités , TESTS & MESURES
+Découvrez le GRAS 246AQ, microphone acoustique à incidence aléatoire avec SysCheck2 pour vérifier à distance l'intégrité de vos chaînes de mesure.
+Lire plus
+Nettoyage et activation de surfaces par plasma basse pression : les solutions Harrick Plasma
+Posté le: 30/11/26
+|
+Catégories:
+Actualités , BIO-TESTS & INDUSTRIES
+Nettoyeurs plasma Harrick Plasma jusqu'à 45 W, les systèmes de contrôle des gaz, les pompes à vide et les chambres de traitement Pyrex.
+Lire plus
+Câbles coaxiaux et rayonnants SPINNER : optimisez vos infrastructures RF et communications critiques
+Posté le: 27/11/26
+|
+Catégories:
+Actualités , RF & HYPERFREQUENCES
+Optimisez la transmission RF et la couverture radio de vos tunnels, bâtiments et infrastructures avec les câbles coaxiaux et rayonnants SPINNER.
+Lire plus
 Formations NI : baisse des tarifs et des crédits de formation
 Posté le: 27/11/26
 |
@@ -364,40 +385,19 @@ Catégories:
 Actualités , RF & HYPERFREQUENCES
 Optimisez votre chaîne de réception RF en maîtrisant la figure de bruit, le positionnement des filtres et le choix des amplificateurs LNA Marki Microwave.
 Lire plus
+Bras robotique SO-ARM101 Pro : IA et apprentissage
+Posté le: 24/11/26
+|
+Catégories:
+Actualités , MOBILITÉ & SYSTÈMES EMBARQUÉS
+Explorez les possibilités du bras robotique SO-ARM101 Pro de Seeed Studio : téléopération, LeRobot, apprentissage par démonstration et Physical AI.
+Lire plus
 Supports de piles bouton Reekart : montage SMT et THM
 Posté le: 24/11/26
 |
 Catégories:
 Actualités , COMPOSANTS & MODULES
 Les supports métalliques Reekart pour piles bouton CR1225, CR1616, CR2032 et CR2450. Solutions SMT et THM pour circuits imprimés.
-Lire plus
-Analyse des matériaux : 6 solutions de caractérisation en laboratoire
-Posté le: 23/11/26
-|
-Catégories:
-Actualités , BIO-TESTS & INDUSTRIES
-Caractérisation des matériaux : des solutions pour analyser leurs propriétés physiques, thermiques et mécaniques
-Lire plus
-Le marché de la mémoire se dirige-t-il vers une baisse des prix ?
-Posté le: 20/11/26
-|
-Catégories:
-Actualités , Ressources , MOBILITÉ & SYSTÈMES EMBARQUÉS , MOBILITÉ & SYSTÈMES EMBARQUÉS
-Sur le marché de la mémoire, si les prix ne montent pas, ils chutent !
-Lire plus
-RF modulaire et radio logicielle SDR : solutions et applications
-Posté le: 18/11/26
-|
-Catégories:
-Actualités , TESTS & MESURES , NI
-Explorez les solutions SDR, RF modulaire, beamforming et instrumentation PXI proposées par ES France pour la recherche, l'intégration et les essais RF.
-Lire plus
-Courantomètres et débitmètres pour la mesure des écoulements
-Posté le: 18/11/26
-|
-Catégories:
-Actualités , BIO-TESTS & INDUSTRIES
-Découvrez les courantomètres à hélice, sondes électromagnétiques et solutions de jaugeage pour mesurer la vitesse et le débit de l'eau.
 Lire plus
 1
 2

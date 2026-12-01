@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -159,7 +159,6 @@ Hik-Partner Pro
 Hik-Connect
 JVSG
 SERVICES
-SAME-DAY DELIVERY? Order by 3.00 pm
 Wait for a moment!
 We are checking your email address
 WhatsApp Sales
@@ -361,10 +360,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-VIGI & OMADA | PROMOTIONS
-OMADA: SPEDIZIONE GRATUITA*
-* Su una selezione di prodotti e raggiungendo la spesa minima di 100€
-...
+Four Aces | Up to 20% off and free shipping
+FOUR ACES
+Up to 20% off and free shipping
+The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -373,7 +372,7 @@ SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
 
-IN STOCK: 155
+IN STOCK: 144
 Pieces
 *}
 IN PROMOTION
@@ -409,7 +408,7 @@ VIEW PRICE
 €778.36
 -45%
 
-IN STOCK: 13
+IN STOCK: 10
 Pieces
 *}
 38168.56.WH1 - AJAX Professional Wireless GPRS / Ethernet Alarm Kit
@@ -435,7 +434,7 @@ HYU-261 Hyundai Outdoor PTZ IP Bullet Camera. 1 / 2.8 "CMOS sensor, 4 MP resolut
 VIEW PRICE
 €708.04
 
-IN STOCK: 31
+IN STOCK: 29
 Pieces
 *}
 IN PROMOTION
@@ -460,7 +459,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 105
+IN STOCK: 104
 Pieces
 *}
 IN PROMOTION
@@ -482,10 +481,9 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-HYUNDAI SPECIAL: SUPER DISCOUNTS AND FREE SHIPPING
--50%
-HYU-657
-HYU-657 Hyundai PRO HDTVI series outdoor dome CCTV camera. CMOS sensor, 2 MP (2-megapixel) resolution a...
+AJAX SYSTEMS | PROMOTIONS
+Discover all the official AJAX Systems promotions available on our e-commerce site:
+alarm control panels, motion sensors, magnetic contacts, sirens, ...
 FIND AN INSTALLER
 Looking for an installer
 near you?

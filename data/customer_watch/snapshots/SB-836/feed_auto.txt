@@ -1,4 +1,13 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-01T19:35:38Z · HTTP 200
+01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-pm-high-plus-/veex-fx82-opm-high-power-800-1700nm-50-til--plus-26dbm-lc-sc-st
+01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-ols--plus-26-50dbm-mm-850-1300nm-og-sm-1310-1550nm
+01.12.2026 12.53.25	SFP, 100/155Mbps FE, 40km	https://www.fiberworks.no/fiberworks-as/sfp-100base-ex-s/sfp-100-155mbps-fe-40km-1310nm-27db-sm-siemens
+01.12.2026 12.26.11	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-10m-me/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-10-meter-nvidia
+01.12.2026 12.21.17	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-5m-me/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-5-meter-nvidia
+01.12.2026 10.53.21	Trunk SM 8xMPO12/APC(f)/(f) Pol B 17 m	https://www.fiberworks.no/fiberworks-as/p-a1-m1y-8m1fbm1f-17/trunk-sm-8xmpo12-apcf-f-pol-b-17-m-9-os2-g-dot-657-dot-a1-8x-base-12-gul-elite
+01.12.2026 10.43.47	Trunk SM 4xMPO12/APC(f)/(f) Pol. B, 24 m	https://www.fiberworks.no/fiberworks-as/p-a1-m9y-4m1fbm1f-24/trunk-sm-4xmpo12-apcf-f-pol-dot--b-24-m-9-os2-g-dot-657-dot-a1-4x-base-12-gul-elite
+01.12.2026 10.39.21	Trunk SM 4xMPO12/APC(f)/(f) Pol. B, 16 m	https://www.fiberworks.no/fiberworks-as/p-a1-m9y-4m1fbm1f-16/trunk-sm-4xmpo12-apcf-f-pol-dot--b-16-m-9-os2-g-dot-657-dot-a1-4x-base-12-gul-elite
+30.11.2026 14.24.37	Battery Pack, 75Whr 10.8V	https://www.fiberworks.no/veex/vx-b02-06-008g/battery-pack-75whr-10-dot-8v-erstatningsbatteri-til-fx120-mtx150-wx15
 27.11.2026 10.32.05	DIN-boks Mini preterm G8 LCU-Åpen 13 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-13/din-boks-mini-preterm-g8-lcu-%c3%a5pen-13-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
 27.11.2026 10.30.25	DIN-boks Mini preterm G8 LCU-Åpen 12 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-12/din-boks-mini-preterm-g8-lcu-%c3%a5pen-12-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
 27.11.2026 10.25.40	DIN-boks Mini preterm G8 LCU-Åpen 11 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-11/din-boks-mini-preterm-g8-lcu-%c3%a5pen-11-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
@@ -55,12 +64,4 @@
 17.11.2026 13.24.45	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c47-a/sfp28-25gbase-lr-ddm-10km-cwdm-1471nm-13db-sm-alcatel
 17.11.2026 09.03.05	Snor SM DPX Armert LC/UPC-LC/UPC 25 m	https://www.fiberworks.no/fiberworks-as/p-7a1-uay-lcu-lcu-25/snor-sm-dpx-armert-lc-upc-lc-upc-25-m-9-os2-g-dot-657-dot-a1-%c3%b83mm-gul-lszh-lc-uniboot
 13.11.2026 14.05.43	Patch MPO12(m) - MPO12(f), pol. B, 1 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-m1mbm1f-01/patch-mpo12m-mpo12f-pol-dot--b-1-m-50-om4-bif-%c3%b83mm-magenta-super-ll
-13.11.2026 13.44.57	SFP, 100/155Mbps FE, 2km, DDM, I-temp	https://www.fiberworks.no/fiberworks-as/sfp-100basefx-rgd-fn/sfp-100-155mbps-fe-2km-ddm-i-temp-1300nm-9db-mm-fortinet
-13.11.2026 11.22.06	Preterm MM G24 AXAI LC/PC-LC/PC, 30 m	https://www.fiberworks.no/fiberworks-as/pk-g24tb-lcp-lcp-030/preterm-mm-g24-axai-lc-pc-lc-pc-30-m-62-5-om1-bif-900%c2%b5m-haler-l1-8-1-8-m
-13.11.2026 11.13.58	Preterm MM G24 AXAI LC/PC-LC/PC, 25 m	https://www.fiberworks.no/fiberworks-as/pk-g24tb-lcp-lcp-025/preterm-mm-g24-axai-lc-pc-lc-pc-25-m-62-5-om1-bif-900%c2%b5m-haler-l1-8-1-8-m
-13.11.2026 11.00.01	Preterm MM G4 AXAI LC/PC-LC/PC, 30 m	https://www.fiberworks.no/fiberworks-as/pk-g04tb-lcp-lcp-030/preterm-mm-g4-axai-lc-pc-lc-pc-30-m-62-5-om1-bif-900%c2%b5m-haler-l1-8-1-8-m
-13.11.2026 10.34.43	Preterm MM G4 AXAI LC/PC-LC/PC, 25 m	https://www.fiberworks.no/fiberworks-as/pk-g04tb-lcp-lcp-025/preterm-mm-g4-axai-lc-pc-lc-pc-25-m-62-5-om1-bif-900%c2%b5m-haler-l1-8-1-8-m
-12.11.2026 14.49.36	OSFP224 IHS, 1.6T, 2xDR4, 2x800G, 500m	https://www.fiberworks.no/fiberworks-as/osfp-c-2x800g-dr4-me/osfp224-ihs-1-dot-6t-2xdr4-2x800g-500m-1310nm-3db-sm-2x-mpo8-12-nvidia
-12.11.2026 14.49.36	OSFP224 IHS, 1.6T, 2xDR4, 2x800G, 500m	https://www.fiberworks.no/fiberworks-as/osfp-c-2x800g-dr4-u/osfp224-ihs-1-dot-6t-2xdr4-2x800g-500m-1310nm-3db-sm-2x-mpo8-12-fiberworks
-12.11.2026 14.49.34	OSFP224 IHS, 1.6T, 2xDR4, 2x800G, 500m	https://www.fiberworks.no/fiberworks-as/osfp-c-2x800g-dr4/osfp224-ihs-1-dot-6t-2xdr4-2x800g-500m-1310nm-3db-sm-2x-mpo8-12
-12.11.2026 12.48.40	OSFP224 Flat RHS, 800G DR4, 500m	https://www.fiberworks.no/fiberworks-as/osfp-n-800g-dr4-me/osfp224-flat-
+13.11.2026 13.44.57	SFP, 100/155Mbp

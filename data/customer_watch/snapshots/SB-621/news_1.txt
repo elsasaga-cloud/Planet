@@ -1,4 +1,4 @@
-# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-12-01T19:35:38Z · HTTP 200
 Articles
 Custom Cable Manufacturing in the USA Since 1997
 Home of
@@ -615,7 +615,7 @@ Corning Pure - BABA Certified
 back
 Indoor Corning Pure - BABA Compliant
 back
-Multimode OM4 Corning® Pure Indoor Plenum Pre-Terminated Fiber Optic Assemblies
+Multimode OM4
 Singlemode
 Tactical & Specialty Fiber Assemblies & Reels
 back
@@ -808,4 +808,6 @@ back
 2 Fiber Outdoor Armored
 4 Fiber Outdoor Armored
 6 Fiber Outdoor Armored
-8 Fiber 
+8 Fiber Outdoor Armored
+10 Fiber Outdoor Armored
+Outdoor IP68 Junction Box

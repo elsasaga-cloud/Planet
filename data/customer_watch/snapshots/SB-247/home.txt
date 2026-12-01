@@ -1,4 +1,4 @@
-# SB-247 jpg.lt · home · https://jpg.lt/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-247 jpg.lt · home · https://jpg.lt/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Vaizdo stebėjimo ir apsaugos sistemų sprendimai Jums - jpg.lt
 Vaizdo stebėjimas
 Vaizdo stebėjimo sistemos
@@ -53,21 +53,21 @@ GPS sekliai
 Priedai
 Matavimo įranga, detektoriai
 Naujos prekės
-IP kam.kupol. 12MP 1/2.5” CMOS, 2.8mm. 112° F1.6, 15fps, IR 30m, LED 20m, DWDR, IVS, IP67,MIC
-€ 226.58
-IP kamera FULL-COLOR / STARLIGHT, kupolinė, 12MP, su integruotu mikrofonu, 1/2.5” CMOS sensorius, hibridinis IR pašvietimas iki 30 m ir šiltos baltos šviesos LED pašvie
-Į krepšelį
-Turime sandėlyje
-IP įrašymo įrenginys 32kam. 32MP, IVS, AI, 512Mbps, H.265+, 16PoE
-€ 2384.41
-32 kanalų vaizdo įrašymo įrenginys, galima įrašo raiška: 32 MP; 24 MP; 16 MP; 12 MP; 8 MP; 6 MP; 5 MP; 4 MP; 3 MP; 1080p; 960p; 720p; D1; CIF; QCIF, maksimalus duomenų
-Į krepšelį
-Turime sandėlyje
-AJAX LeaksProtect Jeweller vandens nuotėkio detektorius (baltas)
-€ 47.05
-Kompaktiškas ir belaidis vandens nuotėkio detektorius „Ajax LeaksProtect Jeweller“ atpažįsta užliejimo grėsmę vos per keletą sekundžių ir akimirksniu siunčia įspėjamąjį signalą. Lengvai tvirtinamas,
+Dvilaidis IP išmanusis valdymo skydelis, 7 colių monitorius, Android, Wi-Fi
+€ 733.12
+Dvilaidis (2-Wire) IP išmanusis valdymo skydelis su 7" IPS liečiamu ekranu 1024x600, Android 14, Wi-Fi, su integruotais apšvietimo, temperatūros bei drėgmės jutikliais, ir su mechaniniais mygtukais<br
 Į krepšelį
 Susisiekti dėl likučio
+IP kamera HDW2649T-ZS-IL-S2. 8MP FULL-COLOR. IR+LED pašvietimas iki 40m, 2.7 mm–13.5 mm, PoE, SM
+€ 314.36
+IP kamera FULL-COLOR/STARLIGHT kupolinė 6MP su integruotu mikrofonu, 1/2.7” colio CMOS sensorius, hibridinis IR+LED (IR+warm white) pašvietimas iki 40m, 6MP (3288×1850)
+Į krepšelį
+Turime sandėlyje
+IP kam.kupol. 8MP 1/2.7” CMOS, 2.8mm. 108° F1.6, 20-25fps, IR+LED 30/20m., WDR, IVS, IP67,MIC
+€ 193.36
+IP kamera FULL-COLOR/STARLIGHT kupolinė 8MP su integruotu mikrofonu, 1/2.7” colio CMOS sensorius, IR pašvietimas iki 30m, LED (warm light) pašvietimas iki 20m, 8MP (384
+Į krepšelį
+Turime sandėlyje
 Populiarios prekės
 GPS seklys DM92-4G (vidinė baterija)
 € 83.49 € 107.69
@@ -75,7 +75,7 @@ GNSS juosta: L1
 IP klasė: IP54
 Išmatavimai: 79 x 43 x 12 mm
 Maitinimas: Vidinis 170 mAh Back-up , Išorinis 10-30 VDC
-Paskirtis: Automobiliams , Motociklams
+Paskirtis: Motociklams , Automobiliams
 Tinklas: 4G
 Tipas: Profesionalus
 Į krepšelį

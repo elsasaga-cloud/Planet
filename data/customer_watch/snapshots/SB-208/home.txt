@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-01T19:35:38Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,45 +66,46 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Epson 378 light magenta patruuna
-Kuvaus: Epson 378 - 4.8 ml - vaalea puppura - alkuperäinen - kuplapakkaus - mustepatruuna
-Tuotto: Jopa...
-15,00 €
-Y-adapterikaapeli 3-pin tuulettimille, 0,22 cm
-Y-kaapeli 3-pin tuulettimille. Pituus n. 22 cm.
-Toiselle tuulettimelle virta sekä kierrosnopeus tieto. Toiselle...
-4,00 €
-Saatavilla 3 kpl
-Yhteensopiva HP CF294X musta tarvikelaserkasetti
-Yhteensopivuus:
-Hewlett...
-59,90 €
+Ulkoinen kotelo USB 3.2 Gen 2x1 M.2 NVMe (PCIe) ja SATA (NGFF) SSD-levyille, hopea
+Tarjoaa helpon tavan liittää M.2 SSD...
+35,90 €
 Saatavilla 1 kpl
-Coreparts Lenovo 20W 5V 4A (3.5*1.35) laturi
-Lenovo kannettavan tietokoneen tarvike virtalähde sopivaan hintaan
-Lenovo/IBM IdeaTab...
-40,00 €
-Saatavilla 1 kpl
-Delock muunnin USB 2.0 Type-A-uros - sarja TTL 3,5 mm 4-nastainen stereoliitin 1,8 m (3,3 V)
-Tämä Delockin USB 2.0 - TTL...
-25,00 €
-CoreParts 33Wh HP 4 Cell Li-ion 14.8V 2.2Ah akku
-HP yhteensopiva tarvikeakku. Takuu 1v. HP./Compaq Laptops and Hybrids ProBook 430 G3 Base Model Notebook PC ProBook 430...
-95,00 €
-Monitoimi tarra-arkki 21-os. 63.5x38.1mm, valkoinen, 1050 tarraa
-21-osainen monitoimitarra, mattapinta.
-Väri valkoinen...
-9,40 €
+Navilock kannettavan tietokoneen turvakaapeli USB Type-A -porttiin yhdistelmälukolla
+Tämä Navilockin yleiskäyttöinen kannettavan...
+24,90 €
 Saatavilla 0 kpl
-Herma pyöreä tarraetiketti halkaisijaltaan 85mm irrotettava, 600 kpl
-Herma pyöreä tarra, halkaisija 85mm
-A4 tarra-arkilla...
-34,90 €
-Saatavilla 3 kpl
-Delock Keystone moduli RJ45 naaras-naaras Cat.6A pölysuojalla
-Tätä Delockin moduulia voidaan käyttää kierrettyjen parikaapeleiden...
-5,50 €
-Saatavilla 4 kpl
+Centronics kirjoitinkaapeli DB25 M - C36 M, 4.5m
+Vanhoihin tulostimiin ja koneisiin rinnakisportilla.* For printers with Centronics...
+16,90 €
+Saatavilla 38 kpl
+Tarvikelaserkasetti Canon 046 H suuri kapasiteetti keltainen
+Yhteensopiva:
+Canon...
+69,90 €
+Saatavilla 1 kpl
+Kingston DataTraveler SE9 G3 128 Gt USB 3.2 Gen 1 220MB/s
+Tuotetyyppi: USB Flash-asema
+Tallennuskapasiteetti: 128...
+32,00 €
+Herma tarra-arkki Premium 105mm x 42,3mm (350 kpl)
+14-osainen Herma Premium tarraetiketti. Pakkauksessa A4 tarra-arkkeja 25 kpl.
+Itsekiinnittyvät...
+13,90 €
+Varta Longlife LR03/AAA (Micro) paristo 4kpl
+Varta AAA / LR03 paristo neljä kpl.
+mangaani -alkaliparisto. 1.5V.
+2,90 €
+Saatavilla 10 kpl
+Tarvikelaserkasetti HP C4127X musta
+Yhteensopiva Tarvikelaserkasetti HP C4127X musta
+Yhteensopivuus:
+HP LaserJet 4000/4050...
+59,00 €
+Saatavilla 1 kpl
+Cat 8.1 U/FTP SLIM ethernetkaapeli 0,15 m, valkoinen
+Korkealaatuinen, esikoottu, ohut, foliosuojattu...
+2,95 €
+Saatavilla 10 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

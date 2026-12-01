@@ -1,9 +1,9 @@
-# SC-1181 agendaage.hu · home · https://agendaage.hu/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-1181 agendaage.hu · home · https://agendaage.hu/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Agenda-Age Kft. | A hálózatspecialista
 Belépés
 Regisztráció
 Termékek Szolgáltatások Rólunk Kapcsolat Tudásbázis
-AKCIÓ Börze Leértékelt termékek
+AKCIÓ Black December akció Börze Leértékelt termékek
 HÁLÓZATI aktív eszközök Switch Távfelügyelet Média konverter
 ETHERNET (réz) hálózati termékek Kábel - folyóméter Kábel - szerelt (patch) Csatlakozó és törésgátló Fali aljzat, -keretek, kiemelő keret Modulár betét, -toldó, -összekötő Patch panel Kábel Y adapter Szerelési anyag Szerszám, eszköz Teszter, Műszer Konverter
 OPTIKAI hálózati elemek, eszközök Kábel - folyóméter Kábel - szerelt (patch,- pigtail-, mérőkábel) Csatlakozó, Toldó Kötődoboz, Kötéstartó Patch panel PLC elosztó Kábel Y adapter Switch konverterek Konverterek optikai (Média konverterek) Konverter Ethernet, -SFP, -HDMI Konverter video, -audio SFP Modul Teszter, Műszer és kiegészítőik Szerszám, Kellék Fali aljzat Szerelési anyag Alkatrész Bérbeadás
@@ -75,6 +75,7 @@ TÁPELLÁTÁS
 TELEFON
 KOAX
 Ajánló
+Múlt héten leesett a hó, decemberben pedig a szálhegesztőink ára!
 Utolsó darabok - de még milyen áron!
 Újdonság a kínálatunkban - Optikai szálcsupaszolók minden igényre
 KICSI a Grandway MT500, de ERŐS!
@@ -83,7 +84,6 @@ Megérkeztek új páncélozott patch kábeleink
 Bemutatjuk a Grandway OTDR családot
 Így védje meg rendszereit a villamos hálózat bizonytalansága ellen!
 Megérkezett az új RackSys katalógus
-A megbízhatóság nem megy szabadságra!
 Kapcsolat
 +36 1 313 1073
 info@agendaage.hu
@@ -95,7 +95,4 @@ Kosár
 Nyitott ügyek
 Lezárt ügyek
 Kedvencek
-Fiók adatok
-Információk
-Vásárlási feltételek
-Adatkez
+Fió

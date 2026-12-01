@@ -1,4 +1,4 @@
-# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 Innowatt - Tecnologia innovativa al tuo servizio
 Vai direttamente ai contenuti
 Il tuo carrello è vuoto
@@ -169,19 +169,19 @@ Tutto il catalogo →
 Telecamere
 e video
 Telecamere IP e WiFi, videoregistratori, monitor
-813 articoli
+805 articoli
 Sicurezza
 e allarmi
 Antifurto Ajax, controllo accessi, videocitofoni
-648 articoli
+646 articoli
 Reti
 e smart home
 Switch PoE, WiFi, Shelly, Aqara, domotica
-352 articoli
+343 articoli
 Energia
 e accessori
 Fotovoltaico, alimentazione, materiale elettrico
-1300 articoli
+1293 articoli
 Kit già configurati
 Tutto in una scatola sola
 Tutti i kit →
@@ -210,7 +210,7 @@ Consegna in 48 ore
 Aggiungi al carrello
 AKUVOX
 Videocitofono IP da superficie antivandalo - Telecamera...
-€181,39 Disponibile
+€201,54 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 BLUETTI
@@ -260,7 +260,7 @@ Consegna in 48 ore
 Aggiungi al carrello
 AKUVOX
 Videocitofono IP da superficie antivandalo - Telecamera...
-€181,39 Disponibile
+€201,54 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 BLUETTI

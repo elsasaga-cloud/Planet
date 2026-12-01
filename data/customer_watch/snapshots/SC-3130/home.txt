@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 TVCenLínea.com Mayorista Soluciones de Seguridad Electrónica
 Ingresa a
 tu cuenta
@@ -11,23 +11,13 @@ Menú de navegación
 ⭐ Recomendados
 Eventos y certificaciones
 Ver todas
-30 de noviembre
--
-UNIARCH | PRESENTACIÓN DEL PORTAFOLIO
-Capacitación Comercial
-En línea
-30 de noviembre
--
-UNIARCH | CIERRE DE MES REPASO TÉCNICO INTEGRADOR Y PREGUNTAS ABIERTAS
-Capacitación Comercial
-En línea
-1 de diciembre
+2 de diciembre
 -
 UNIARCH | GRAN LANZAMIENTO (1 DÍA)
 Capacitación Comercial
 Presencial
-MERIDA
-36A 436, JESUS CARRANZA
+JAL-GUADALAJARA
+PROGRESO 73, AMERICANA
 2 de diciembre
 -
 UNIARCH | TALLER: EXPLORA Y DOMINA LAS CONFIGURACIONES DE UNIARCH (1 DÍA)
@@ -52,6 +42,11 @@ En línea
 UNIARCH | SOLUCIONES ANALÓGICAS
 Capacitación Comercial
 En línea
+7 de diciembre
+-
+UNIARCH | PRESENTACIÓN DEL PORTAFOLIO
+Capacitación Comercial
+En línea
 8 de diciembre
 -
 ZKTECO | NUEVA REFORMA A LA LEY FEDERAL DEL TRABAJO: CONTROL DE ASISTENCIA (1 DÍA)
@@ -59,18 +54,23 @@ Taller
 Presencial
 VILLAHERMOSA
 1ERA CERRADA DE UNIVERSIDAD S/N, CASA BLANCA
+9 de diciembre
+-
+DSC | LE4050 y HUB de video
+Capacitación Técnico - Comercial
+En línea
 10 de diciembre
 -
 ZKTECO | CONFIGURACIONES BÁSICAS DE ZKBIOTIME CLOUD 2.0
 Capacitación Comercial
 En línea
-11 de diciembre
+10 de diciembre
 -
-YONUSA | Certificacion de cercas electricas (1 dia)
-Capacitación Técnico - Comercial
+FIESTA DE ANIVERSARIO
+evento1
 Presencial
-CHIHUAHUA
-AV. DE LAS INDUSTRIAS 3704, NOMBRE DE DIOS
+MEX-IZTACALCO
+CAFETAL 445, GRANJAS MEXICO
 17 de diciembre
 -
 ZKTECO | TU RECEPCIÓN, MÁS INTELIGENTE: DESCUBRE LA GESTIÓN DE VISITANTES CON ZKBIO ZLINK

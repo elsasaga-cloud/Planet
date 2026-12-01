@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-11-30T11:55:04Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-01T19:35:38Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1183,47 +1183,23 @@ Power Supplies & Batteries
 Cable & Installation
 New
 SmartSD News
-A redesigned SmartSD website
-Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
-Network Optix innovation in video management
-At Network Optix, video management goes beyond technology alone.
+Following the migration to SmartSD, the SECURimport website will continue operating as an Outlet
+Some brands and product references will remain available on the SECURimport website, which will operate as an Outlet.
+AI Perimeter Video Analytics: Detection Rules and Alarm Verification at the ARC
+Discover how Davantis DFUSION /3 detects real threats without replacing your cameras.
 SmartSD Spain expands IP intercom and access control portfolio with 2N
 SmartSD Spain has added 2N to its portfolio of manufacturers, expanding its range of IP intercom and access control solutions for installers and systems integrators.
 SmartSD Spain strengthens its portfolio with Hanwha Vision
 This addition strengthens our offering in video surveillance, artificial intelligence, cybersecurity and advanced video management.
-Inim Home 3.0: Faster and More User-Friendly
-Inim has launched Inim Home 3.0 for Android.
-Paxton introduces the new PaxLock Pro2
-Paxton introduces the new PaxLock Pro2. Wireless door furniture reinvented!
-Your training certificates always at hand
-Through our website, you can easily download official certificates for the training courses you have completed at SmartSD.
-New relay controller and AI cameras
-New from Akuvox: the WR01 Intelligent Edge Web Relay Controller and the VC50B/VC50T 5MP AI IP cameras.
+Orisec Long Range DUAL
+New to the Orisec range is the Long Range DUAL Detector.
+The Inim Fire App supports critical alarm notifications
+With the updated Inim Fire App, alarm notifications will now also be delivered as critical alerts.
+Network Optix innovation in video management
+At Network Optix, video management goes beyond technology alone.
+A redesigned SmartSD website
+Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Acre SPCevo
-30 November
-@ SmartSD Lisses (FR)
-8 December
-@ SmartSD Breda (NL)
-14 December
-@ SmartSD Merchtem (BE)
-14 December
-@ SmartSD Saint-herblain (FR)
-20 January
-@ SmartSD Breda (NL)
-3 February
-@ SmartSD Merchtem (BE)
-9 March
-@ SmartSD Merchtem (BE)
-Ajax Hands-On Training
-1 December
-@ SmartSD Breda (NL)
-15 December
-@ SmartSD Merchtem (BE)
-2 February
-@ SmartSD Breda (NL)
-26 February
-@ SmartSD Merchtem (BE)
 Hikvision HCSA-CCTV Certification Training
 2 December
 @ SmartSD Merchtem (BE)
@@ -1262,6 +1238,21 @@ Ajax EN54 Hands-On Training
 @ SmartSD Merchtem (BE)
 10 December
 @ SmartSD Breda (NL)
+Acre SPCevo
+30 November
+@ SmartSD Lisses (FR)
+8 December
+@ SmartSD Breda (NL)
+14 December
+@ SmartSD Merchtem (BE)
+14 December
+@ SmartSD Saint-herblain (FR)
+20 January
+@ SmartSD Breda (NL)
+3 February
+@ SmartSD Merchtem (BE)
+9 March
+@ SmartSD Merchtem (BE)
 Acre ACTpro Access Control
 9 December
 @ SmartSD Merchtem (BE)
@@ -1280,6 +1271,19 @@ Axis Webinars
 @ Online
 15 December
 @ Online
+Ajax Hands-On Training
+1 December
+@ SmartSD Breda (NL)
+15 December
+@ SmartSD Merchtem (BE)
+2 February
+@ SmartSD Breda (NL)
+23 February
+@ SmartSD Lisses (FR)
+26 February
+@ SmartSD Merchtem (BE)
+11 March
+@ SmartSD Portet-sur-garonne (FR)
 Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 16 December
 @ SmartSD Breda (NL)
@@ -1292,6 +1296,8 @@ Inim SmartLine
 17 December
 @ SmartSD Merchtem (BE)
 Stid Secard training
+1 December
+@ SmartSD Breda (NL)
 19 January
 @ SmartSD Merchtem (BE)
 19 January
@@ -1331,14 +1337,4 @@ E info@smartsd.com
 France - T +33160914249
 E info@smartsd.fr
 Contact and Our stores
-Overview of our branches and contact form
-About SmartSD
-Management
-Jobs
-Terms of sale
-Netherlands - SmartSD BV (NL)
-BeLux - SmartSD NV/SA (NL)
-BeLux - SmartSD NV/SA (FR)
-France - SmartSD SARL (FR)
-Spain - SmartSD SL (ES)
-© 2026 SmartSD
+Overview of our branches and contact fo

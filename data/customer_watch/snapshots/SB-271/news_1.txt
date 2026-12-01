@@ -1,4 +1,4 @@
-# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-11-30T11:55:04Z · HTTP 200
+# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
 News - Dodic Group
 0775 840029
 marketing@dodic.it
@@ -159,6 +159,12 @@ Novità
 Eventi
 Corsi di formazione
 Editoriali
+Promo ProExpert Hikvision
+Offerta valida da Dicembre fino al 25 Gennaio 2027 salvo esaurimento scorte. Scopri la Promo!
+Scopri di più
+Corso Ajax – Casoria
+Non mancare al nuovo corso formativo sulle soluzioni Ajax. Prenota ora e scopri le novità!
+Scopri di più
 Corso FAAC – Casoria
 Partecipa al nostro corso formativo dedicato alle soluzioni FAAC nella loro sede di Casoria.
 Scopri di più
@@ -171,12 +177,6 @@ Scopri di più
 Corso Ajax – Latina
 Riserva il tuo posto al corso Ajax in data 12 novembre e scopri le potenzialità Superior e TVCC.
 Scopri di più
-Risco – Promo Sensori Radio
-Offerta valida da Ottobre a Dicembre 2026 salvo esaurimento scorte. Scopri l'ecosistema Risco!
-Scopri di più
-Percorso formativo – CNA Roma
-Partecipa al nostro percorso formativo dedicato al fotovoltaico in collaborazione con CNA Roma.
-Scopri di più
 Scopri i meno recenti
 Fine articolo
 Scopri il nostro Company Profile
@@ -188,12 +188,12 @@ Instagram
 Linkedin-in
 Categorie
 Altro (Non Pubblicato) (2)
-Comunicazioni (8)
-Corsi di formazione (55)
+Comunicazioni (9)
+Corsi di formazione (56)
 Editoriali (6)
-Eventi (32)
-Non Pubblicati (6)
-Novità (4)
+Eventi (33)
+Non Pubblicati (4)
+Novità (5)
 Sede di Casoria (7)
 Sede di Fiumicino (12)
 Sede di Frosinone (11)
@@ -208,6 +208,10 @@ Uncategorized (14)
 Resta aggiornato con le comunicazioni dell'azienda!
 Tutti gli articoli
 Comunicazioni
+Promo ProExpert Hikvision
+Novembre 30, 2026
+Offerta valida da Dicembre fino al 25 Gennaio 2027 salvo esaurimento scorte. Scopri la Promo!
+Leggi l'articolo
 Risco – Promo Sensori Radio
 Ottobre 22, 2026
 Offerta valida da Ottobre a Dicembre 2026 salvo esaurimento scorte. Scopri l'ecosistema Risco!
@@ -223,10 +227,6 @@ Leggi l'articolo
 Convenzione CNA Roma e Dodic
 Giugno 17, 2026
 CNA di Roma e Il Gruppo Dodic hanno sottoscritto una convenzione a scopo di sviluppare nuove attività.
-Leggi l'articolo
-Chiusura Natalizia 2025
-Dicembre 15, 2025
-Durante le festività natalizie le sedi resteranno chiuse. Scopri il calendario completo nell’articolo.
 Leggi l'articolo
 Scopri i meno recenti
 Fine articolo
@@ -286,10 +286,10 @@ Sede di Casoria
 Novità
 Comunicazioni
 Corsi di formazione
+Promo ProExpert Hikvision
+Novembre 30, 2026
+Corso Ajax – Casoria
+Novembre 10, 2026
 Corso FAAC – Casoria
 Novembre 10, 2026
-Presentazione Arteco – Latina
-Novembre 2, 2026
-Corso Ajax – Roma Nord
-Ottobre 26, 2026
 Torna in alto
