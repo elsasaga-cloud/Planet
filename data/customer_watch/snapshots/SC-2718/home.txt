@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -373,6 +373,34 @@ Anterior
 Siguiente
 Mercasat distribuidor de productos de seguridad y telecomunicaciones
 Novedades
+RG-CR5016XS
+Router empresarial Ruijie Cybrey gestión Cloud y puertos 10G SFP+
+Gateway multiservicio cloud
+8xGE, 4x2.5GE y 4xSFP+ 10G 1U
+15 Gbps y hasta 7000 clientes concu.
+SD-WAN y VPN IPsec, SSL y WireGuard
+Fuente modular redun. y bahía SATA
+DPI L7: filtrado de URL y aplicaciones
+Precio
+7.990,60 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CR2010XS
+Router de seguridad 2.5G con SFP+ 10G y gestión cloud Ruijie Cybrey
+Gateway multiservicio cloud para PYME
+4 x GE, 4 x 2.5GE y 2 x SFP+ 10G 1U
+8Gbps y hasta 3000 clientes concurren.
+SD-WAN y VPN IPsec, SSL y WireGuard
+DPI L7: filtrado de URL y aplicaciones
+Bahía SATA para logs e informes
+Precio
+2.317,27 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CNC105
 Controladora de red Ruijie Cybrey 5 puertos 2.5G 4 PoE+ 120 W
 Ruijie Cybrey
@@ -453,34 +481,6 @@ Haz 65°/60° H y 27°/15° V
 IP55 · montaje en pared y mástil
 Precio
 532,17 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-ANT30-D2
-Antena WiFi direccional exterior doble banda IP55 Ruijie Cybrey
-Ruijie Cybrey
-Antena direccional dual-banda exterior
-2,4 GHz: 12 dBi · 5 GHz: 15 dBi
-Haces 40°/20° en horizontal y vertical
-Doble puerto RP-SMA, polarización V+H
-IP55 · montaje en pared y mástil
-Precio
-559,34 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-HD8TB-S
-Disco duro 8 TB para videovigilancia SATA 3,5" Seagate SkyHawk
-Disco duro 8TB Seagate Skyhawk
-modelo ST8000VX009
-Interfaz SATA 6 Gb/s
-Especial para Videograbadores
-Suelto o instalado en DVR
-Hasta 64 cámaras de alta definición
-Precio
-762,30 €
 
 Añadir al carrito
 Nuevo

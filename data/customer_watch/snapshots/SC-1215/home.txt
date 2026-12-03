@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-03T00:43:43Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -7,19 +7,1649 @@ english
 $
 €
 £
-Sign in
+Pierakstīties
+Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
-Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 376.80 + PVN
 Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
+Karsts
+(S-RJ01) Mikrotik SFP S-RJ01 modulis
+€ 23.00 + PVN
+Jaunums
+(IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
+€ 72.00 + PVN
+Akcija!
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 376.80 + PVN
+Jaunums
+(IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
+€ 72.00 + PVN
 ‹
 ›
-☰ Saraksts ▦ Režģis
+Filtri
+×
+Katalogs 2
+Ražotājs
+Vērtības 15
+MikroTik
+266
+Ubiquiti
+1
+TP-Link
+7
+Hikvision
+46
+TRIAX
+1
+Delock
+1
+TAKEX
+3
+CSB
+1
+DIGITUS
+8
+Iskra
+5
+Kamax Europe
+1
+Dahua
+3
+Wireless-Tek
+1
+EDGE Optical Solutions
+19
+Cablexpert
+2
+Produkta veids
+Vērtības 32
+Tīkla adapteris
+7
+Maršrutētājs
+23
+Piederums
+56
+Barošanas avots
+21
+Bāzes stacijas komplekts
+2
+RouterBOARD plate
+6
+Bezvadu maršrutētājs vai piekļuves punkts
+27
+Programmatūras licence
+6
+Āra bezvadu iekārta
+13
+Korpuss
+4
+Komutators
+48
+Pakalpojums
+3
+Optikas modulis
+42
+Antena vai antenas piederums
+4
+Kamera
+41
+Montāžas piederums
+12
+Mobilā tīkla iekārta
+26
+Ethernet savienojums
+10
+Detektors
+3
+Drošības sistēmu prece
+8
+Detektora tornis
+8
+Komplekts
+1
+Poe inžektors
+5
+60 GHz bezvadu iekārta
+7
+Optiskais savienojums
+21
+Video ierakstītājs
+2
+IoT iekārta
+18
+Savienotājs
+1
+Serveris
+1
+DAC kabelis
+3
+AOC kabelis
+1
+Optikas formāta adapters
+1
+Pieslēgvietas 15
+Ethernet portu skaits
+1
+57
+2
+25
+3
+4
+6
+5
+37
+6
+3
+8
+12
+10
+2
+13
+4
+16
+5
+17
+3
+21
+1
+24
+5
+49
+2
+Ethernet ātrums
+100 Mb/s
+40
+1 Gb/s
+128
+2,5 Gb/s
+19
+5 Gb/s
+7
+10 Gb/s
+7
+SFP porti
+1
+18
+2
+1
+4
+1
+5
+2
+20
+1
+SFP+ porti
+1
+6
+2
+14
+3
+1
+4
+10
+8
+1
+12
+1
+16
+1
+24
+1
+SFP28 porti
+2
+4
+2
+8
+1
+12
+1
+16
+1
+QSFP+ porti
+2
+4
+QSFP28 porti
+2
+4
+1
+16
+1
+QSFP56 porti
+2
+1
+QSFP-DD porti
+2
+1
+4
+1
+PoE-out porti
+1
+31
+2
+1
+3
+1
+4
+11
+8
+7
+16
+2
+24
+1
+48
+1
+100 Mb/s RJ45 porti
+1
+20
+2
+4
+1
+5
+10
+6
+3
+16
+1
+1 Gb/s RJ45 porti
+1
+41
+2
+10
+3
+4
+6
+5
+21
+7
+3
+8
+10
+2
+13
+3
+16
+4
+17
+3
+24
+5
+48
+2
+2,5 Gb/s RJ45 porti
+1
+8
+5
+1
+8
+1
+20
+1
+10 Gb/s RJ45 porti
+2
+4
+1
+8
+1
+Kombinēto portu skaits
+1
+4
+2
+Barošana 17
+PoE-in
+Jā
+139
+PoE-out
+Jā
+58
+Nē
+4
+PoE-in standarts
+Passive PoE
+55
+802.3af
+74
+802.3at
+60
+802.3bt
+5
+PoE-out standarts
+Passive PoE
+37
+802.3af
+20
+802.3at
+20
+802.3bt
+2
+Barošanas veids
+DC
+102
+AC
+34
+PoE
+139
+USB
+11
+Terminālis
+16
+Kopējais PoE jaudas budžets
+12 W
+1
+15 W
+2
+60 W
+4
+120 W
+1
+130 W
+2
+140 W
+1
+150 W
+3
+700 W
+1
+963 W
+1
+16.8 W
+2
+19.2 W
+1
+22.8 W
+2
+Min. PoE-in spriegums
+6 V
+1
+8 V
+12
+9 V
+4
+10 V
+12
+11 V
+8
+12 V
+30
+17 V
+1
+18 V
+26
+20 V
+2
+24 V
+8
+36 V
+2
+42 V
+2
+43 V
+1
+42.5 V
+1
+Maks. PoE-in spriegums
+28 V
+18
+30 V
+25
+48 V
+1
+56 V
+4
+57 V
+60
+60 V
+2
+Min. DC ieejas spriegums
+6 V
+1
+8 V
+12
+9 V
+4
+10 V
+10
+11 V
+6
+12 V
+40
+18 V
+9
+20 V
+1
+24 V
+11
+36 V
+3
+48 V
+1
+Maks. DC ieejas spriegums
+28 V
+17
+30 V
+26
+56 V
+2
+57 V
+53
+Maks. patēriņš
+1 W
+7
+2 W
+2
+3 W
+2
+4 W
+3
+5 W
+12
+6 W
+5
+7 W
+2
+8 W
+7
+9 W
+2
+10 W
+8
+11 W
+5
+12 W
+7
+13 W
+3
+14 W
+1
+16 W
+3
+17 W
+3
+18 W
+2
+19 W
+4
+20 W
+4
+21 W
+5
+23 W
+2
+24 W
+9
+25 W
+1
+27 W
+3
+28 W
+1
+29 W
+4
+30 W
+3
+31 W
+1
+33 W
+2
+34 W
+3
+36 W
+2
+38 W
+1
+40 W
+1
+41 W
+1
+43 W
+1
+44 W
+2
+45 W
+1
+47 W
+1
+48 W
+1
+50 W
+1
+51 W
+1
+53 W
+1
+54 W
+2
+55 W
+1
+60 W
+3
+66 W
+1
+69 W
+1
+70 W
+1
+83 W
+1
+95 W
+1
+100 W
+1
+115 W
+1
+123 W
+1
+128 W
+1
+134 W
+1
+150 W
+3
+160 W
+2
+162 W
+1
+208 W
+1
+215 W
+1
+227 W
+1
+286 W
+1
+316 W
+1
+494 W
+1
+600 W
+1
+800 W
+1
+0.8 W
+1
+13.5 W
+1
+0.9 W
+1
+3.5 W
+8
+1.5 W
+2
+4.6 W
+1
+12.9 W
+1
+1.2 W
+5
+1.3 W
+1
+21.5 W
+1
+3.2 W
+1
+0.3 W
+1
+Izejas spriegums
+12 V
+2
+24 V
+5
+48 V
+4
+57 V
+2
+Izejas strāva
+2 A
+1
+0.8 A
+2
+2.5 A
+1
+1.46 A
+1
+0.95 A
+1
+1.2 A
+2
+0.5 A
+1
+Izejas jauda
+24 W
+1
+60 W
+1
+70 W
+1
+96 W
+1
+45.6 W
+2
+Akumulatora ietilpība
+7.2 Ah
+1
+Akumulatora tips
+VRLA AGM
+1
+PoE-out barošanas nosacījums
+Barošana caur DC ligzdu
+1
+Bezvadu tīkls 12
+Wi-Fi standarts
+Vērtības 7
+Wi-Fi 4
+75
+Wi-Fi 5
+42
+Wi-Fi 6
+22
+Wi-Fi 7
+2
+Wi-Fi 1
+57
+Wi-Fi 2
+45
+Wi-Fi 3
+57
+Wi-Fi frekvence
+2,4 GHz
+58
+5 GHz
+49
+6 GHz
+1
+Lietojums
+Iekštelpām
+10
+Ārtelpām
+62
+Antenas pastiprinājums
+2 dBi
+6
+3 dBi
+1
+4 dBi
+2
+6 dBi
+1
+10 dBi
+1
+12 dBi
+1
+14 dBi
+1
+16 dBi
+2
+24 dBi
+1
+7.5
+2
+2.5
+5
+1.5
+6
+1.2
+1
+24.5
+2
+6.5
+1
+11.5
+3
+4.3
+2
+3.9
+1
+Mobilais tīkls
+3G
+30
+4G LTE
+31
+5G
+5
+LTE kategorija
+Vērtības 7
+4
+7
+6
+4
+7
+5
+12
+3
+18
+3
+20
+3
+1-bis
+1
+eSIM
+yes
+8
+Mobilā tīkla josla
+Vērtības 41
+LTE B3
+26
+LTE B7
+26
+LTE B1
+26
+LTE B2
+4
+LTE B8
+26
+LTE B20
+26
+LTE B38
+25
+LTE B40
+25
+LTE B41n
+6
+LTE B42
+4
+LTE B43
+4
+LTE B5
+25
+LTE B12
+4
+LTE B17
+2
+LTE B25
+4
+LTE B26
+4
+LTE B39
+4
+LTE B28
+23
+LTE B41
+19
+LTE B18
+2
+LTE B19
+2
+LTE B32
+9
+NR n1
+3
+NR n3
+3
+NR n5
+3
+NR n7
+3
+NR n8
+3
+NR n20
+3
+NR n28
+3
+NR n38
+3
+NR n40
+3
+NR n41
+3
+NR n77
+3
+NR n78
+3
+NR n75
+3
+NR n76
+3
+NR n26
+1
+NR n67
+1
+LTE B28A
+1
+LTE B4
+2
+LTE B13
+2
+Wi-Fi radio ķēžu skaits
+1
+8
+2
+63
+3
+4
+5
+Wi-Fi datu pārraides ātrums vienā joslā
+Vērtības 16
+150 Mb/s
+1
+287 Mb/s
+1
+300 Mb/s
+39
+433 Mb/s
+6
+450 Mb/s
+1
+574 Mb/s
+15
+688 Mb/s
+2
+867 Mb/s
+12
+1148 Mb/s
+2
+1200 Mb/s
+10
+1300 Mb/s
+1
+1733 Mb/s
+3
+1800 Mb/s
+1
+2400 Mb/s
+5
+2882 Mb/s
+2
+5764 Mb/s
+1
+Antenas pastiprinājums konkrētā frekvencē
+Vērtības 39
+5 GHz / 7.5 dBi
+4
+2.4 GHz / 2.5 dBi
+6
+5 GHz / 16 dBi
+2
+2.4 GHz / 1.5 dBi
+8
+2.4 GHz / 10 dBi
+1
+2.4 GHz / 4 dBi
+4
+5 GHz / 24 dBi
+1
+5 GHz / 14 dBi
+1
+2.4 GHz / 1.2 dBi
+1
+2.4 GHz / 2 dBi
+8
+790–960 MHz / 1–3.5 dBi
+1
+1710–2170 MHz / 2–4 dBi
+1
+2570–2620 MHz / 3–4 dBi
+1
+2.4 GHz/5 GHz / 6 dBi
+1
+5 GHz / 2 dBi
+3
+5 GHz / 24.5 dBi
+2
+5 GHz / 15 dBi
+1
+5 GHz / 2.5 dBi
+4
+5 GHz / 3 dBi
+1
+2.4 GHz / 3 dBi
+5
+2.4 GHz / 3.5 dBi
+2
+5 GHz / 4.5 dBi
+3
+824-960 MHz / 6.5 dBi
+1
+5 GHz / 4 dBi
+1
+5 GHz / 5.5 dBi
+5
+5 GHz / 11.5 dBi
+3
+2.4 GHz / 6 dBi
+4
+2.4 GHz / 12 dBi
+2
+5 GHz / 6 dBi
+5
+2.4 GHz / 3.3 dBi
+1
+2.4 GHz / 4.3 dBi
+2
+2.4 GHz / 5 dBi
+2
+2.4 GHz / 6.9 dBi
+2
+5 GHz / 7 dBi
+3
+2.4 GHz / 5.5 dBi
+1
+5 GHz / 6.5 dBi
+1
+6 GHz / 8 dBi
+1
+2.4 GHz / 4.4 dBi
+1
+2.4 GHz / 3.9 dBi
+1
+Antenas kabeļa garums
+5 m
+1
+10 m
+1
+Aparatūra 16
+IP aizsardzības klase
+Vērtības 8
+IP20
+83
+IP54
+29
+IP55
+9
+IP66
+12
+IP67
+23
+IP68
+2
+ip00
+10
+ip69k
+1
+Arhitektūra
+ARM 32 bit
+52
+ARM 64 bit
+32
+MIPSBE
+48
+MMIPS
+4
+SMIPS
+1
+Procesors
+Vērtības 34
+IPQ-5018
+2
+IPQ-4019
+13
+IPQ-4018
+5
+IPQ-5010
+8
+AL73400
+3
+AL32400
+3
+QCA9531
+21
+QCA9533
+7
+QCA9557
+7
+EN7562CT
+4
+88F7040
+3
+AR9344
+4
+AL21400
+4
+AR9342
+6
+QCA9558
+1
+QCA8511
+2
+QCA9556
+1
+MT7621A
+3
+98DX3236
+5
+98DX8216
+1
+98DX8208
+1
+98DX224S
+1
+88F3720
+6
+98DX226S
+5
+AL52400
+4
+IPQ-6010
+7
+MT7621AT
+1
+IPQ-8072A
+2
+98DX2528
+1
+IPQ-8072
+1
+IPQ-5322
+1
+CPU ARM 32-bit Cortex A7
+1
+Cortex A7
+2
+AN7563PT
+1
+Procesora kodoli
+1
+53
+2
+38
+4
+43
+16
+3
+RAM
+32 MB
+1
+64 MB
+28
+128 MB
+26
+256 MB
+35
+512 MB
+16
+1 GB
+20
+2 GB
+1
+4 GB
+7
+16 GB
+2
+32 GB
+1
+Iebūvētā krātuve
+Vērtības 14
+16 MB
+58
+32 MB
+14
+64 MB
+3
+128 MB
+50
+256 MB
+2
+512 MB
+8
+1 GB
+3
+128KB
+2
+4KB
+3
+1KB
+1
+2MB
+1
+64KB
+6
+352KB
+1
+512KB
+1
+Krātuves tips
+FLASH
+90
+NAND
+63
+Operētājsistēma
+RouterOS v7
+73
+SwOS
+22
+SwOS Lite
+1
+RouterOS (versija nav norādīta)
+69
+RouterOS licence
+3
+18
+4
+69
+5
+35
+6
+18
+USB portu skaits
+1
+50
+2
+1
+3
+1
+Mini PCI‑e sloti
+1
+21
+2
+SIM sloti
+1
+31
+2
+4
+3
+1
+Montāža
+19″ statne
+13
+Uz galda
+11
+Pie sienas
+7
+Pie masta
+5
+DIN sliede
+1
+Dzesēšana
+Pasīva
+127
+Aktīva
+25
+Papildu iespējas
+Vērtības 9
+IPsec aparatūras paātrinājums
+3
+Skaņas signāls
+25
+Temperatūras sensors
+97
+Sprieguma uzraudzība
+73
+Divi barošanas avoti
+22
+Konsoles ports
+44
+Bluetooth
+7
+GNSS/GPS
+13
+LoRa
+11
+Komutācijas mikroshēma
+Vērtības 41
+QCA8337
+7
+RTL8367
+2
+QCA8513
+1
+QCA9531-BL3A-R
+1
+QCA8511
+2
+QCA9533-BL3A
+1
+QCA9533
+2
+QCA9531
+7
+MT7621A
+3
+98DX3216
+1
+98DX3236
+5
+98DX8216
+1
+IPQ-4018
+5
+IPQ-4019
+6
+RTL8367SB
+2
+98DX8212
+1
+98DX8332
+2
+98DX8208
+1
+98DX3257
+2
+98DX224S
+1
+98DX226S
+7
+88E6193X
+4
+88E6393
+3
+88E6191X
+1
+98DX3255
+1
+98DX8525
+2
+98DX4310
+3
+88E6191
+1
+IPQ-6010
+7
+MT7531BE
+2
+88E6190
+2
+98CX8410
+1
+IPQ-8072
+1
+EN7523
+3
+98DX2528
+1
+98DX2518
+1
+98DX7335
+2
+QCA8386
+1
+88E6193
+1
+AN7563PT
+1
+EN7562CT
+1
+Vide 2
+Min. darba temperatūra
+0 °C
+17
+-40 °C
+136
+-30 °C
+13
+-20 °C
+32
+-35 °C
+1
+-50 °C
+1
+-10 °C
+4
+Maks. darba temperatūra
+45 °C
+1
+50 °C
+11
+55 °C
+1
+60 °C
+36
+65 °C
+4
+70 °C
+133
+75 °C
+1
+80 °C
+1
+85 °C
+16
+Optika 12
+Optikas moduļa formāts
+Vērtības 6
+SFP
+12
+SFP+
+10
+SFP28
+10
+QSFP28
+12
+QSFP-DD
+2
+QSFP56
+1
+Pārraides vide
+SMF
+30
+MMF
+14
+Copper
+9
+Twinax
+3
+Optisko šķiedru konfigurācija
+Duplex
+36
+BiDi
+11
+Optikas nominālais ātrums
+Vērtības 8
+1 Gb/s
+5
+10 Gb/s
+16
+25 Gb/s
+12
+100 Gb/s
+10
+200 Gb/s
+1
+400 Gb/s
+2
+1.25 Gb/s
+3
+2.5 Gb/s
+3
+Optikas maks. savienojuma attālums
+Vērtības 10
+30 m
+1
+100 m
+6
+300 m
+1
+400 m
+1
+550 m
+1
+2000 m
+2
+10000 m
+9
+15000 m
+1
+20000 m
+7
+80000 m
+5
+Optikas Tx viļņa garums
+Vērtības 14
+850 nm
+2
+1270 nm
+2
+1271 nm
+1
+1291 nm
+1
+1310 nm
+3
+1311 nm
+1
+1330 nm
+1
+1331 nm
+1
+1490 nm
+1
+1550 nm
+2
+1295.56 nm
+1
+1300.05 nm
+1
+1304.58 nm
+1
+1309.14 nm
+1
+Optikas Rx viļņa garums
+Vērtības 14
+850 nm
+2
+1270 nm
+1
+1271 nm
+1
+1291 nm
+1
+1310 nm
+3
+1311 nm
+1
+1330 nm
+2
+1331 nm
+1
+1490 nm
+1
+1550 nm
+2
+1295.56 nm
+1
+1300.05 nm
+1
+1304.58 nm
+1
+1309.14 nm
+1
+Ražotāja norādītais optikas viļņa garums
+Vērtības 6
+850 nm
+6
+1270 nm
+2
+1310 nm
+8
+1330 nm
+2
+1490 nm
+1
+1550 nm
+4
+Optiskais jaudas budžets
+5 dB
+1
+6 dB
+1
+9 dB
+1
+10 dB
+2
+13 dB
+2
+22 dB
+2
+6.3 dB
+1
+1.9 dB
+1
+3.5 dB
+1
+6.1 dB
+1
+DDM / DOM
+yes
+33
+no
+1
+Optiskās šķiedras klase
+Vērtības 6
+G652D
+5
+OS2
+1
+OM2
+1
+OM3
+2
+OM4
+2
+G657A1
+7
+Optiskā savienotāja pulējums
+UPC
+21
+Savienojumi 4
+Savienotājs
+Vērtības 11
+RJ45
+10
+LC
+43
+SMA
+7
+U.FL
+1
+SC
+13
+SFP+
+2
+SFP28
+5
+QSFP28
+6
+MPO
+3
+MTP
+2
+ST
+7
+Kabeļa garums
+1 m
+9
+2 m
+4
+3 m
+10
+5 m
+8
+7 m
+1
+10 m
+3
+20 m
+2
+25 m
+2
+30 m
+1
+40 m
+2
+0.25 m
+2
+0.5 m
+2
+Vītā pāra kabeļa kategorija
+Cat 5
+7
+Cat 5e
+1
+Cat 6
+3
+Cat 6A
+5
+Kabeļa ekranējums
+U/UTP
+1
+S/FTP
+8
+Videonovērošana 8
+Kameras korpusa veids
+Cube
+4
+Dome
+9
+Turret
+5
+Bullet
+14
+Kameras izšķirtspēja
+2 MP
+8
+3 MP
+8
+4 MP
+12
+5 MP
+1
+6 MP
+1
+8 MP
+1
+1.3 MP
+2
+Kameras objektīva fokusa attālums
+4 mm
+4
+6 mm
+1
+12 mm
+2
+2.8 mm
+10
+Kameras objektīva tips
+Fiksēts
+20
+Varifokāls
+4
+Kameras IR darbības attālums
+10 m
+3
+30 m
+10
+50 m
+4
+80 m
+1
+Video kodeks
+H.264
+20
+MJPEG
+20
+H.264+
+20
+H.265
+18
+H.265+
+18
+Kameras WDR
+120 dB
+19
+Video ierakstītāja kanālu skaits
+16
+1
+32
+1
+Drošība 4
+Detektora tips
+Aktīvais IR stars
+3
+Detektora darbības attālums ārā
+50 m
+1
+100 m
+1
+200 m
+1
+Detektora darbības attālums telpās
+100 m
+1
+200 m
+1
+400 m
+1
+Detektora staru skaits
+4
+3
+Programmatūra 2
+Licences platforma
+RouterOS x86
+3
+CHR
+3
+CHR licences līmenis
+P1
+1
+P10
+1
+P-Unlimited
+1
+Notīrīt
+Filtrēt
+☰ Saraksts
+▦ Režģis
 (CCR2216-1G-12XS-2XQ) Mikrotik Cloud Core Router 2216-1G-12XS-2XQ with RouterOS L6 license
 NEVAR PIEGĀDĀT AR PAKOMĀTU, JĀIZVĒLAS KURJERPAKALPOJUMS VAI router.lv PAKOMĀTS
 The most powerful Mikrotik router on the market at the moment, capable of 100 Gigabit networking
@@ -74,62 +1704,4 @@ Noliktavā 13
 −
 +
 (RB924i-2nD-BT5&BG77) KNOT with RouterOS L4 license
-The newest addition to the MikroTik IoT product family – KNOT – is a truly universal device with exceptional connectivity options and protocol support. It is an IoT Gateway that uses Narrow Band and CAT-M technology. Because of the low cost, low bandwidth cellular connection, it is supported by countless mobile operators around the globe.
-KNOT can monitor onboard GPIOs, convert Modbus protocol to TCP, and even forward Bluetooth packets to TCP/IP network via HTTPS and MQTT.
-You can use the KNOT as a TCP bridge from wired Modbus sensors to send readings to a Modbus server. Yes, the KNOT brings wireless connectivity to wired sensors, such as electricity meters and relays.
-Īsa rokasgrāmata
-User Manuals
-Papildus informācija
-Cena on-line :
-€ 80.50
-+ PVN
-Noliktavā 2
-−
-+
-(RBD25GR-5HPacQD2HPnD&R11e-LTE6) Audience LTE6 kit with RouterOS L4 license, International version
-Tri-band (one 2.4 GHz & two 5 GHz) home access point with LTE CAT6 support and meshing technology.
-Wi-Fi has to be fast, reliable, easy to manage, it must reach every room and every corner. That is exactly what Audience devices can deliver in grand style – even in the biggest houses!
-Audience LTE6 kit is a tri-band (one 2.4 GHz & two 5 GHz ) home access point with LTE support and meshing technology. If you need Wi-Fi in a huge building with all kinds of obstacles, simply add more Audience devices to your network – with a press of a button they will sync seamlessly and create a single Wi-Fi network to cover the whole premises. The initial setup is also very simple – download the iOS or Android MikroTik app, it will connect to the router and guide you through a quick setup process.
-Papildus informācija
-Cena on-line :
-€ 224.25
-+ PVN
-Noliktavā 2
-−
-+
-Meklēt
-Kategorijas
-SFP moduļi
-Serveri
-Izpārdošana
-Mikrotik CCR (Cloud Core Router)
-Mikrotik CRS (Cloud Router Switch)
-Mikrotik CSS (Cloud Smart Switch)
-MikroTik maršrutētāji (bez wifi)
-Mikrotik iekštelpu bezvadu iekārtas
-Mikrotik ārtelpu bezvadu sistēmas 60Ghz
-Mikrotik ārtelpu bezvadu iekārtas
-Mikrotik 4G/5G mobilā interneta iekārtas
-Mikrotik IOT produkti
-Piederumi
-Barošanas avoti
-Mikrotik SFP moduļi
-RouterOS licences
-TAKEX drošības sistēmas
-Optiskie savienotājvadi
-Ethernet savienotājvadi
-Adapteri (miniPCI, PCI)
-mANT antenas
-Nevadāmi komutatori (switch)
-Maršrutētāju pamatplates OEM
-Mikrotik Tehniskais Atbalsts
-Apmācības
-Tehniskais atbalsts
-Vietnes sadaļas
-Iepirkšanās un atbalsts
-Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
-Sazinieties ar mums
-router@router.lv
-+371 67724000
-Fakss +371 67724001
-Copyright SPX 2026
+The newest addition to the MikroTik IoT product family – KNOT 

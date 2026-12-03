@@ -1,7 +1,7 @@
-# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
-2026-12-01T19:06:05.082Z	https://www.simplifinetworks.com/
-2026-12-01T19:06:05.082Z	https://www.simplifinetworks.com/products
-2026-12-01T19:06:05.082Z	https://www.simplifinetworks.com/products-catalogs
+# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-03T00:49:13.832Z	https://www.simplifinetworks.com/
+2026-12-03T00:49:13.832Z	https://www.simplifinetworks.com/products
+2026-12-03T00:49:13.832Z	https://www.simplifinetworks.com/products-catalogs
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/services
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/blog
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/news-articles

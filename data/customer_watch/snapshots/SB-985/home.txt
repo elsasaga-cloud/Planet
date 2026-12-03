@@ -1,4 +1,4 @@
-# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Informática industrial, IA y automatización | QNV
 Saltar al contenido
 Buscar por:
@@ -148,12 +148,12 @@ Enviar
 ¡Gracias!
 Solicitar oferta
 Vista Rápida
-Industria 4.0/IoT/Cloud
-MXE-100i
-Gateway para M2M basado en equipo embedded fanless
+Visión artificial
+NEON-1040
+SmartCam basada en procesador Intel Atom Quad-Core E3845 a1.9GHz, con 4MP, 60fps y sensor con obturador global
 ×
 Solicitar oferta para
-MXE-100i
+NEON-1040
 Nombre y apellidos
 Empresa
 Correo electrónico
@@ -168,12 +168,12 @@ Enviar
 ¡Gracias!
 Solicitar oferta
 Vista Rápida
-Visión artificial
-NEON-1040
-SmartCam basada en procesador Intel Atom Quad-Core E3845 a1.9GHz, con 4MP, 60fps y sensor con obturador global
+Industria 4.0/IoT/Cloud
+MXE-100i
+Gateway para M2M basado en equipo embedded fanless
 ×
 Solicitar oferta para
-NEON-1040
+MXE-100i
 Nombre y apellidos
 Empresa
 Correo electrónico

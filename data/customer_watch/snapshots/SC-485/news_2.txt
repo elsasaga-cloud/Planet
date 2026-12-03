@@ -1,4 +1,4 @@
-# SC-485 fxc.jp · news_2 · https://www.fxc.jp/engineer_blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-485 fxc.jp · news_2 · https://www.fxc.jp/engineer_blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 エンジニアブログ
 Engineer Blog - index.txt
 _
@@ -6,6 +6,9 @@ _
 ×
 FXC Engineer Blog
 // Main Index
+LANケーブルの抵抗について超解説
+LANケーブルの抵抗について本気解説1
+LANケーブルの抵抗について本気解説2
 USBについて超詳しく
 USBの基礎知識編
 USBコネクタについて
@@ -29,4 +32,4 @@ IPv6サブネット計算機
 FXCホームに戻る
 READY.
 SECTION: Article Topic
-UPDATE: 2026/11/19
+UPDATE: 2026/12/2

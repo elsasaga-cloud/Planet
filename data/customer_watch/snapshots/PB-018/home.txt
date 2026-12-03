@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Főoldal - Biztonságtechnikai Nagykereskedelmi Áruház
 value && Livewire.dispatch('category:selected', { category_id: value }))"
 x-on:force:open.window="forceOpen = $event.detail.open"
@@ -41,8 +41,8 @@ if (closable || visible) { open = false }
 Termékkategóriák
 Biztonságtechnika
 Beléptetőrendszer
-Videotechnika
 IT eszközök
+Videotechnika
 Kaputelefon rendszerek
 Okosotthon
 Kaputechnika
@@ -128,8 +128,8 @@ Termékkategóriák
 Kategóriák
 Biztonságtechnika
 Beléptetőrendszer
-Videotechnika
 IT eszközök
+Videotechnika
 Kaputelefon rendszerek
 Okosotthon
 Kaputechnika

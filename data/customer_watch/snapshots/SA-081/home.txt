@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,37 +150,39 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Bussole
-Bussola fibra ottica LC duplex multimodale OM3 | 4Net
-Esegui l'accesso per visualizzare i prezzi
-+
 Unmanaged
-4Net 4N-IG08P2F: switch industriale PoE+ 8 porte Gigabit + 2 SFP, 240 W
-Esegui l'accesso per visualizzare i prezzi
-+
-Unmanaged
-4Net 4N-04P2TX: Switch PoE compatto 4 porte + 2 uplink 65W IEEE 802.3at
-Esegui l'accesso per visualizzare i prezzi
-+
-Passacavi, Pannelli ciechi e Barra di alimentazione
-Coppia Montanti Armadio 47U
-Esegui l'accesso per visualizzare i prezzi
-+
-Linea Soho
-Armadio Rack a Parete Soho 12U 600×400 Porta in Vetro Fumé RAL 7035 | 4Net
-Esegui l'accesso per visualizzare i prezzi
-+
-1 GB
-Mini Gbic Single Mode Lx Module – 40Km, Ddm Supported (-40 A 75°C)
+4Net 4N-08GTX: switch Gigabit unmanaged 8 porte RJ45 plug-and-play
 Esegui l'accesso per visualizzare i prezzi
 +
 Esaurito
-Onu
-Planet XGPN-100: ONT XGS-PON 10G con porta 10GbE, fino a 20 km
+Antenne e Cavi
+PLANET CB-QSFP100G-1M: cavo DAC QSFP28 100G da 1 metro
 Esegui l'accesso per visualizzare i prezzi
 +
-10/100
-Transceiver Fibra Sfp (20Km) 100Mbps Wdm Tx-1310
+Esaurito
+Fire Protect OS2 G.657.A1
+4Net Cavo fibra Fire Protect OS2 G.657.A1 48 fibre armato LSZH B2ca | CF09BA48LSS2
+Esegui l'accesso per visualizzare i prezzi
++
+Connettori Keystone RJ45
+Keystone RJ45 Cat. 6 UTP bianco toolless | 4Net
+Esegui l'accesso per visualizzare i prezzi
++
+Loose Armato Metallico MDPE OS2 G.652.D
+Cavo fibra ottica 24 fibre monomodale OS2 armato da esterno, guaina PE | 4Net CF09A24PES2
+Esegui l'accesso per visualizzare i prezzi
++
+Esaurito
+UPS Third Power Trifase 40000-200000
+Eurogroup Third Power TT60: UPS trifase 60 kVA / 60 kW | THPTT060K00T
+Esegui l'accesso per visualizzare i prezzi
++
+EtherCAT Slave I/O Module
+Planet IECJ-410FT: Junction Slave Industriale EtherCAT 3-Porte RJ45 + 1-Porte SFP (-40~75°C)
+Esegui l'accesso per visualizzare i prezzi
++
+Bretelle Multimodali Zip Duplex 50/125 OM3
+Bretella Fibra OM3 LC-ST 5m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

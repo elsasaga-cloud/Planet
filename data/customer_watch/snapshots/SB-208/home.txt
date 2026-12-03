@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-03T00:43:43Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,46 +66,41 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Ulkoinen kotelo USB 3.2 Gen 2x1 M.2 NVMe (PCIe) ja SATA (NGFF) SSD-levyille, hopea
-Tarjoaa helpon tavan liittää M.2 SSD...
-35,90 €
+Audiokaapeli 3.5mm Stereo M/M 90° kulma, 1.00 m
+Laadukas Logilink audiokaapeli Väri: sininen...
+5,00 €
+Saatavilla 3 kpl
+Canon CRG 718 keltainen laserkasetti
+Canon 718 Yellow - Keltainen - alkuperäinen - väriainekasetti
+Yhteensopivuus: Canon...
+163,00 €
+Kahden näytön seinäteline, 17–32", kaasujousi, 90–540 mm
+Seinäteline kahdelle monitorille, 17–32", kaasujousi, 90–540...
+64,90 €
 Saatavilla 1 kpl
-Navilock kannettavan tietokoneen turvakaapeli USB Type-A -porttiin yhdistelmälukolla
-Tämä Navilockin yleiskäyttöinen kannettavan...
+HP Professional Business A4 Laser matta paperi 200g 150kpl
+Tuota ammattilaislaadun lehtisiä, esitteitä ja muita jaettavia materiaaleja. Tämä raskas...
+39,90 €
+Saatavilla 1 kpl
+Delock PCI Express x4 - 4 x RJ45 Intel i350 verkkokortti
+Verkkokortti jossa on neljä 1 Gigabit RJ45 liitäntää. Intel i350...
+225,00 €
+Brother TN-421C cyan laserkasetti
+Brother TN421C - Sinivihreä - alkuperäinen - väriainekasetti Käyttömäärä: Jopa 1 800 sivua ISO/IEC 19798
+Yhteensopivuus: Brother...
+127,00 €
+Virtajohto euro 2-napainen 90° uros - IEC C7 naaras 90° 0.50m
+Molemmat päät kulmalla Connection, type Euro male (Type C CEE 7/16) Connection 2, type Device socket C7...
+4,30 €
+Saatavilla 3 kpl
+Kutistesukka annostelulaatikolla, kutistumissuhde 4: 1, 5 m x 8 mm
+Tätä Delockin kutistesukkaa käytetään kaapeleiden, sähköputkien...
+15,40 €
+Ethernet asennuskaapeli Cat.7 600MHz AWG23 S/FTP LSZH 30m
+Cat.7 600 MHz Ethernet asennuskaapeli, 23 AWG CCA, S/FTP, LSZH
+Pituus...
 24,90 €
-Saatavilla 0 kpl
-Centronics kirjoitinkaapeli DB25 M - C36 M, 4.5m
-Vanhoihin tulostimiin ja koneisiin rinnakisportilla.* For printers with Centronics...
-16,90 €
-Saatavilla 38 kpl
-Tarvikelaserkasetti Canon 046 H suuri kapasiteetti keltainen
-Yhteensopiva:
-Canon...
-69,90 €
-Saatavilla 1 kpl
-Kingston DataTraveler SE9 G3 128 Gt USB 3.2 Gen 1 220MB/s
-Tuotetyyppi: USB Flash-asema
-Tallennuskapasiteetti: 128...
-32,00 €
-Herma tarra-arkki Premium 105mm x 42,3mm (350 kpl)
-14-osainen Herma Premium tarraetiketti. Pakkauksessa A4 tarra-arkkeja 25 kpl.
-Itsekiinnittyvät...
-13,90 €
-Varta Longlife LR03/AAA (Micro) paristo 4kpl
-Varta AAA / LR03 paristo neljä kpl.
-mangaani -alkaliparisto. 1.5V.
-2,90 €
-Saatavilla 10 kpl
-Tarvikelaserkasetti HP C4127X musta
-Yhteensopiva Tarvikelaserkasetti HP C4127X musta
-Yhteensopivuus:
-HP LaserJet 4000/4050...
-59,00 €
-Saatavilla 1 kpl
-Cat 8.1 U/FTP SLIM ethernetkaapeli 0,15 m, valkoinen
-Korkealaatuinen, esikoottu, ohut, foliosuojattu...
-2,95 €
-Saatavilla 10 kpl
+Saatavilla 2 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

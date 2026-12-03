@@ -1,4 +1,4 @@
-# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Latvijas dzelzceļš
 Pārlekt uz galveno saturu
 LDz
@@ -14,7 +14,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 22
+Vakances 24
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi
@@ -34,7 +34,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 22
+Vakances 24
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi
@@ -314,13 +314,12 @@ Latest news
 Lasīt vairāk
 LDZ CARGO - Dzelzceļa kravu pārvadājumi, ritošā sastāva remonts LDZ APSARDZE - Objektu un kravu tehniskā un fiziskā apsardze Dzelzceļa muzejs LATRAILNET - Infrastruktūras maksas aprēķināšanas un jaudas sadale
 Visi jaunumi Jaunumi
+2.decembris 2026,
+LDz saņem starptautisku atzinību “Transparency Award ESG Reporting 2026” ilgtspējas ziņošanas jomā
 19.oktobris 2026,
 21. oktobrī Rēzeknes dzelzceļa stacijā norisināsies LDz civilās aizsardzības un katastrofu pārvaldīšanas mācības
 16.oktobris 2026,
 Ar ES fondu atbalstu attīstīs dzelzceļa savienojumu starp Rīgas lidostu un pilsētas centru
 1.oktobris 2026,
 VAS “Latvijas dzelzceļš” noslēdzis divus būvniecības līgumus par pasažieru infrastruktūras modernizāciju sešās stacijās
-28.septembris 2026,
-Dzelzceļa spoki aizvien brīdina – esi uzmanīgs dzelzceļa sliežu tuvumā!
-Seko mums sociālajos tīklos:
-Faceb
+Seko mums

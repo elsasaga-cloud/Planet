@@ -1,4 +1,4 @@
-# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Mon, 16 Nov 2026 13:30:46 +0000	BridgePTT: How intelligent communication enhances the safety of field teams	https://abovenet.com.br/en/general-blog/bridgeptt-man-on-the-ground-security-field-teams/
 Fri, 21 Aug 2026 18:06:17 +0000	BridgePTT: the evolution of communication for mission-critical operations	https://abovenet.com.br/en/general-blog/bridgeptt-the-evolution-of-communication-for-critical-operations/
 Mon, 15 Jun 2026 13:56:13 +0000	Industrial Vibration Monitoring: anticipating failures and increasing asset reliability	https://abovenet.com.br/en/general-blog/predictive-maintenance-industrial-vibration-monitoring/

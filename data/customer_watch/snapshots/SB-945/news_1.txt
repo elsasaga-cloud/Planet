@@ -1,4 +1,4 @@
-# SB-945 grep.sg · news_1 · https://www.grep.sg/news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-945 grep.sg · news_1 · https://www.grep.sg/news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 News | Grep Tech Singapore-developed technology for practical operations +65 6340 1030 · [email protected]
 AI Vision ⌄ AI monitoring platform Platform overview Live Monitoring Virtual Patrol Behavior Analysis Face Detection
 Deploy and partner Incident Management Deployment Architecture Partner Program FAQ
@@ -21,7 +21,7 @@ Jul 30, 2025
 Jul 30, 2025
 04 How CCTV Installers Can Unlock New Growth with GT-AiVision
 Jul 30, 2025
-05 AI in the Camera vs Edge AI NVR: Which is Better for Smart Surveillance?
+05 AI in the Camera or at the Edge? How to Choose for an Existing CCTV Site
 Jul 30, 2025
 06 Edge vs Cloud Video Analysis: Which is Right for Your CCTV System?
 Jul 30, 2025

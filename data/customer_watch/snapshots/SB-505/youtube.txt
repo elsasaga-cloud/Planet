@@ -1,4 +1,5 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T06:35:03+00:00	WECON HMI to API Server ส่งข้อมูลเครื่องจักรด้วย HTTP API	https://www.youtube.com/watch?v=dIJthGmuB4o
 2026-11-30T14:45:06+00:00	WECON IIoT-HD APP ติดตั้งบน Android TV และเชื่อมต่อ V-NET อย่างไร?	https://www.youtube.com/shorts/VX5RQi1y40k
 2026-11-27T14:32:30+00:00	UNBOX WECON WS2105 | Touch Monitor ที่ออกแบบมาใช้งานคู่กับ V-Box RH Series	https://www.youtube.com/watch?v=OhDvpEVW2cA
 2026-11-23T17:19:35+00:00	METALEX 2026 Highlights | 4 Days with ESO TECH × WECON	https://www.youtube.com/shorts/R84p5mNItoI
@@ -13,4 +14,3 @@
 2026-10-28T11:17:48+00:00	V-BOX & V-NET WECON Tutorial EP07 | ตั้งค่า Historical Data บันทึกข้อมูลย้อนหลังบนระบบ IoT	https://www.youtube.com/watch?v=5dwss8n0l4E
 2026-10-25T19:17:02+00:00	V-BOX WECON Tutorial EP06 | สร้าง Alarm Tag และดู Alarm Records บนระบบ IoT	https://www.youtube.com/watch?v=-G4OXFTBfck
 2026-10-25T10:05:57+00:00	HMI WECON Tutorial EP24 | แปลงไฟล์ Database จาก HMI เป็น CSV เพื่อนำไปใช้ใน Excel	https://www.youtube.com/watch?v=WXg6a3OqGI0
-2026-10-25T09:38:11+00:00	HMI WECON Tutorial EP23 | สร้าง Historical Trend Chart แสดงกราฟย้อนหลังจาก Data Record	https://www.youtube.com/watch?v=2fjEZmd-TNE

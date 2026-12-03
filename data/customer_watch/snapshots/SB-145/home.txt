@@ -1,4 +1,4 @@
-# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-03T00:43:43Z · HTTP 200
 Kritische Infrastrukturen - Germany
 Skip to content
 Weitere Infos +4921596937535
@@ -22,7 +22,7 @@ Notfallkonferenzen Übersicht
 Notfallkonferenz Produkte Toggle "Notfallkonferenz Produkte" menu
 Telefonkonferenzen
 Fuhrparkmanagement Toggle "Fuhrparkmanagement" menu
-Fuhrparkmanagement Übersicht
+Fuhrparkmanagement
 Lösungen Toggle "Lösungen" menu
 Zugriff auf Flottendaten
 Transportprozessoptimierung

@@ -1,5 +1,5 @@
-# SB-890 technopc.com.tr · news_1 · https://technopc.com.tr/haberler-medya/ · fetched 2026-12-01T19:35:38Z · HTTP 200
-Haberler & Medya
+# SB-890 technopc.com.tr · news_1 · https://technopc.com.tr/haberler-medya/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+Haberler ve Medya | Etkinlikler ve Duyurular | Technopc
 Destek
 Teknik Destek Talep Formu
 Ürün Talep Formu
@@ -464,6 +464,4 @@ Ferhatpaşa Mah. 53. Sk. Technopc Plaza No:41, 34764 Ataşehir/İstanbul
 Ankara Bölge Müdürlüğü
 +90 549 737 11 70
 [email protected]
-Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 06510 Çankaya/Ankara
-Özbekistan
-+99 877 707 22 2
+Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 06510 Çan

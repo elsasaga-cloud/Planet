@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-01T19:35:38Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-03T00:43:43Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -40,6 +40,7 @@ EIZO
 elbaC - Alpha
 Enersys
 Etherwan
+EZVIZ
 Fargo
 Farpointe Data
 Flir
@@ -244,6 +245,7 @@ Alarmtech
 Aritech
 Bosch Intrusion Alarm by Radionix
 Dahua
+IZYX SYSTEMS
 KnightPlastic
 Orisec
 RISCO
@@ -284,6 +286,7 @@ Brands
 Ajax
 Axis Communications
 Bysecur
+Cellhire IoT
 Dahua
 Davantis
 Dell
@@ -291,6 +294,7 @@ Digitus
 Eboo Solutions
 EIZO
 elbaC - Alpha
+EZVIZ
 Flir
 Foxstream
 Genetec
@@ -322,6 +326,7 @@ Akuvox
 Axis Communications
 Bysecur
 Dahua
+EZVIZ
 Flir
 Hanwha
 Hikvision
@@ -599,6 +604,7 @@ Brands
 2N
 Akuvox
 Axis Communications
+Cellhire IoT
 Dahua
 Hanwha
 Hikvision
@@ -611,6 +617,7 @@ Ajax
 Akuvox
 Axis Communications
 Dahua
+EZVIZ
 Hikvision
 Paxton
 RISCO
@@ -620,6 +627,7 @@ Indoor monitors
 Akuvox
 Axis Communications
 Dahua
+EZVIZ
 Hikvision
 Paxton
 RISCO
@@ -651,6 +659,7 @@ RISCO
 TVT
 Perimeter
 Brands
+Cellhire IoT
 Dahua
 Flir
 Hanwha
@@ -682,6 +691,7 @@ Akuvox
 ASSA ABLOY
 Axis Communications
 Bysecur
+Cellhire IoT
 Dahua
 Eden Innovations
 elbaC - Alpha
@@ -767,6 +777,7 @@ Axis Communications
 Bysecur
 Dahua
 Eden Innovations
+EZVIZ
 HID
 Hikvision
 Honeywell Security
@@ -821,6 +832,7 @@ Alpha
 AlphaCable Fire
 Bosch Fire
 Bysecur
+Cellhire IoT
 Durán
 Eaton
 Fulleon
@@ -1200,13 +1212,6 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Hikvision HCSA-CCTV Certification Training
-2 December
-@ SmartSD Merchtem (BE)
-15 December
-@ SmartSD Breda (NL)
-27 January
-@ SmartSD Merchtem (BE)
 Dahua Basic Training & Hands-on
 3 December
 @ SmartSD Breda (NL)
@@ -1239,8 +1244,6 @@ Ajax EN54 Hands-On Training
 10 December
 @ SmartSD Breda (NL)
 Acre SPCevo
-30 November
-@ SmartSD Lisses (FR)
 8 December
 @ SmartSD Breda (NL)
 14 December
@@ -1271,9 +1274,12 @@ Axis Webinars
 @ Online
 15 December
 @ Online
-Ajax Hands-On Training
-1 December
+Hikvision HCSA-CCTV Certification Training
+15 December
 @ SmartSD Breda (NL)
+27 January
+@ SmartSD Merchtem (BE)
+Ajax Hands-On Training
 15 December
 @ SmartSD Merchtem (BE)
 2 February
@@ -1296,8 +1302,6 @@ Inim SmartLine
 17 December
 @ SmartSD Merchtem (BE)
 Stid Secard training
-1 December
-@ SmartSD Breda (NL)
 19 January
 @ SmartSD Merchtem (BE)
 19 January
@@ -1337,4 +1341,6 @@ E info@smartsd.com
 France - T +33160914249
 E info@smartsd.fr
 Contact and Our stores
-Overview of our branches and contact fo
+Overview of our branches and contact form
+About SmartSD
+Ma

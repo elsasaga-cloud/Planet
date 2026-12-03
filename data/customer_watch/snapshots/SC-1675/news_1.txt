@@ -1,4 +1,4 @@
-# SC-1675 tekmodul.de · news_1 · https://www.tekmodul.de/news · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1675 tekmodul.de · news_1 · https://www.tekmodul.de/news · fetched 2026-12-03T00:43:43Z · HTTP 200
 News | Techniknachrichten aus dem Wireless-Sektor | tekmodul GmbH
 Zum Inhalt springen
 Suche nach:
@@ -22,6 +22,9 @@ München - tekmodul, ein führender Anbieter innovativer drahtloser Lösungen, f
 Antennen
 TABIT – GNSS Triple-Band Antenne – Robust und Flexibel
 TABIT ist eine innovative Lösung, die sowohl aktuelle als auch zukünftige Signalbänder unterstützt und dabei Langlebigkeit und Kosteneffizienz in der Produktion sicherstellt. Dabei besonders sind die Bänder und Frequenzabdeckung von 1164 - 1300; 1559 - 1610MHz. (GPS (L1C, L2C, L5, L6), Galileo (E1, E5a, E6), [...]
+Kits + Platforms Lieferanten News Use Cases
+Vom Feldtest direkt ins All: Quectel BG95-S5 erfolgreich im NTN-Satellitennetz eingebucht
+Kein Sendemast weit und breit und trotzdem online: Wir haben unseren ersten Proof of Concept (PoC) für Satelliten-IoT (Non-Terrestrial Networks) erfolgreich abgeschlossen. Im Outdoor-Test hat sich das Quectel BG95-S5 über 3GPP NTN NB-IoT (Band 256) mit dem geostationären Skylo-Satelliten in 36.000 km Höhe verbunden und [...]
 News
 Erfolgreicher erster PoC: RG255C-GL läuft im Telekom 5G-SA RedCap Netz
 Kurzes Update aus unserem Labor: Wir haben den ersten Proof of Concept (PoC) erfolgreich abgeschlossen. Das Quectel RG255C-GL, montiert auf dem 5G-M2 EVB, ist jetzt im reinen 5G Standalone (5G-SA) RedCap Netz der Deutsche Telekom AG eingebucht. Die Verbindung steht und läuft stabil im Testbetrieb. Ein [...]
@@ -52,9 +55,6 @@ Das IoT wächst kontinuierlich, aber mit ihm wächst ein oft übersehenes Proble
 Messe Neuheit News Technik Use Cases
 WRD/Probe: Das Ende von teuren Feldtests?
 Wer embedded Hardware entwickelt, kennt das Problem: Feldtests sind aufwändig. Entweder fährt jemand hin, sitzt vor Ort und debuggt – oder man wartet auf Logs und Screenshots von Hardware, die irgendwo im Feld läuft. Beide Varianten kosten Zeit und Geld. Die WRD/Probe von SSV löst [...]
-Funkmodule
-Ultradünne und transparente 5G-Antenne von Quectel
-Unser langjähriger Partner Quectel erweitert sein 5G-Antennenportfolio um eine selbstklebende und nahezu unsichtbare 5G-Lösung. Die omnidirektionale Antenne deckt einen breiten Frequenzbereich ab und richtet sich somit anspruchsvolle Anwendungen von Automotive bis hin zu Industrie- und Smart-City-Szenarien.​ Produktbeschreibung Die YFCX001WWAH ist eine transparente 5G-Antenne für die [...]
 1 2 Vor
 Unternehmen
 Über uns

@@ -1,4 +1,4 @@
-# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 FiberOptic Supply
 Toggle menu
 800-322-4525
@@ -697,6 +697,44 @@ Now:
 $210.00
 Add to Cart
 Quick view
+Chemtronics
+|
+sku:
+FW2150
+Chemtronics Fiber-Wash MX Pen for Fiber Optic Cleaning - FW2150
+MSRP:
+Now:
+$17.04
+Add to Cart
+Quick view
+sku:
+0-2061650-2
+TE Connectivity AMP FOSM 4.8 Lead FullAXS LC-LC SM 15M - 0-2061650-2 *Clearance*
+MSRP:
+Now:
+$25.00
+Add to Cart
+Quick view
+Takfly
+|
+sku:
+J-XXXFPC106ZX003M
+FC/UPC 6F Singlemode OS2 9/125 Pigtail - 3 Meter
+MSRP:
+Now:
+$15.90
+Add to Cart
+Quick view
+Takfly
+|
+sku:
+J-XXXFAC106ZX003M
+FC/APC 6F Singlemode OS2 9/125 Pigtail - 3 Meter
+MSRP:
+Now:
+$15.90
+Add to Cart
+Quick view
 Takfly
 |
 sku:
@@ -718,47 +756,3 @@ $18.50
 Add to Cart
 Quick view
 Takfly
-|
-sku:
-J-XXXSPC1129U001M
-12F SC Singlemode Pigtail - 900um - 1M
-MSRP:
-Now:
-$17.85
-Add to Cart
-Quick view
-Takfly
-|
-sku:
-J-XXXLPC5129U001M
-12F LC Multimode 50um Pigtail - 900um - 1M
-MSRP:
-Now:
-$20.95
-Add to Cart
-Quick view
-Takfly
-|
-sku:
-J-XXXLPC4129U001M
-12F LC Multimode 62.5um Pigtail - 900um - 1M
-MSRP:
-Now:
-$18.50
-Add to Cart
-Quick view
-Takfly
-|
-sku:
-J-XXXLPC1129U001M
-12F LC Singlemode Pigtail - 900um - 1M
-MSRP:
-Now:
-$17.85
-Add to Cart
-Quick view
-AFL
-|
-sku:
-AFL10112
-AFL FH-70-250 - 250um FIber Holder - S0171

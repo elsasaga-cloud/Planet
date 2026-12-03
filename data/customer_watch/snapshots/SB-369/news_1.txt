@@ -1,4 +1,4 @@
-# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Press & Public Relations | Wieland Electric WEBSITE SETTINGS
 We use cookies on our website. Some of them are essential, while others help us improve this site and your experience. You can update your settings at any time.
 Privacy Policy
@@ -19,7 +19,7 @@ United States | English
 Contact
 Sign in Account
 Sign in No account yet? Register
-customerportal Compare products
+Customerportal Compare products
 Products Electrical installation Building installation systems
 Circular connector systems
 Flat cable systems

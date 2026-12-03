@@ -1,5 +1,6 @@
-# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-01T19:35:38Z · HTTP 200
-2026-11-30T15:12:43+00:00	Messe Recap - Murrelektronik auf der SPS 2026	https://www.youtube.com/watch?v=i7L9NDp8xMc
+# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T14:18:21+00:00	Partner Voices Episode 1: Herding x MURR	https://www.youtube.com/watch?v=JFj47QszPHA
+2026-11-30T15:12:43+00:00	Murrelektronik @ SPS 2026 – what a Greenxperience!	https://www.youtube.com/watch?v=i7L9NDp8xMc
 2025-05-28T08:10:56+00:00	Murrelektronik Connector Overview (with Subtitles)	https://www.youtube.com/watch?v=YJ_WJsVLVgo
 2025-05-12T13:48:41+00:00	Murrelektronik Steckverbinder	https://www.youtube.com/watch?v=F4wtz3L-RmY
 2025-05-12T13:00:17+00:00	Murrelektronik Connector Overview	https://www.youtube.com/watch?v=M6DivbrH5DE
@@ -13,4 +14,3 @@
 2024-09-16T12:19:16+00:00	Ausbildung in der MurrAcademy	https://www.youtube.com/watch?v=p_2eBPpZx9Y
 2024-07-25T14:13:18+00:00	One for all – Modlight60 Pro RGB IO-Link signal tower	https://www.youtube.com/watch?v=6pRvDC9IelU
 2024-06-12T08:33:46+00:00	IO-Link Hubs EN with Subtitles	https://www.youtube.com/watch?v=CgYOUDfn0rU
-2024-06-12T08:33:41+00:00	Switches — simply exchanged EN with subtitles	https://www.youtube.com/watch?v=xEAcTQyIV7o

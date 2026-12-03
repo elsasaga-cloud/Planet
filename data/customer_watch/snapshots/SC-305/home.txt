@@ -1,4 +1,4 @@
-# SC-305 prosoft.ru · home · https://prosoft.ru/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-305 prosoft.ru · home · https://prosoft.ru/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Ведущий дистрибутор оборудования и ПО для промышленной автоматизации ПРОСОФТ
 Партнерам
 Избранное
@@ -79,7 +79,8 @@ PINGHE
 POWERCOM
 ProVS
 Q QNX
-R Remer
+R RDEKONO
+Remer
 Rittal
 S Scaime
 Schroff

@@ -1,29 +1,29 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5024 › Monitoring IP
-Zobacz całą kategorię (5024) →
-Kamery IP 3133 Kamery IP zewnętrzne 2658
+▾ Monitoring IP 5008 › Monitoring IP
+Zobacz całą kategorię (5008) →
+Kamery IP 3122 Kamery IP zewnętrzne 2655
 Kamery IP PTZ 483
 Kamery samochodowe 70
-Kamery IP fisheye 75
+Kamery IP fisheye 44
 Kamery IP mini/ukryte 140
 Kamery IP wewnętrzne 727
-Kamery IP wandaloodporne 1032
-Rejestratory NVR 1251 AI 236
-PoE: tak 273
+Kamery IP wandaloodporne 1028
+Rejestratory NVR 1249 AI 236
+PoE: tak 271
 Kanały: 4 116
-Kanały: 8 158
+Kanały: 8 157
 Kanały: 16 202
-Switche PoE / Sieć 437 Typ: niezarządzalny 141
-Typ: przemysłowe 78
-Prędkość: Gigabit 222
-Porty: 8 79
-Porty: 16 53
+Switche PoE / Sieć 434 Typ: niezarządzalny 140
+Typ: przemysłowe 77
+Prędkość: Gigabit 220
+Porty: 8 78
+Porty: 16 52
 Porty: 24 71
 Oprogramowanie IP 751 Dahua software 30
 BOSCH software 579
@@ -104,8 +104,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 254
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2737 › Akcesoria
-Zobacz całą kategorię (2737) →
+Akcesoria 2736 › Akcesoria
+Zobacz całą kategorię (2736) →
 Dyski do monitoringu 210 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 119
 Dyski do NAS / archiwizacji 72
@@ -118,16 +118,16 @@ Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
 Akcesoria pozostałe 325 Zobacz wszystkie →
-Zasilanie CCTV 386 Akumulatory 88
-Zasilacze impulsowe 113
+Zasilanie CCTV 385 Akumulatory 88
+Zasilacze impulsowe 112
 Zasilacze buforowe 91
 Zasilacze na szynę DIN 53
 UPS / zasilanie awaryjne 36
 Ochrona przepięciowa 110
-Montaż (uchwyty / puszki / obudowy) 1017 Uchwyty montażowe 692
+Montaż (uchwyty / puszki / obudowy) 1016 Uchwyty montażowe 692
 Puszki montażowe 217
 Adaptery montażowe 385
-Obudowy kamer 177
+Obudowy kamer 176
 Maszty / wysięgniki 42
 Szafy RACK 294 Szafy RACK wiszące 105
 Szafy RACK stojące 159
@@ -143,7 +143,7 @@ Uchwyty do monitorów 26
 Monitory CCTV 24/7 60
 Monitory HDMI/VGA 113
 Atrapy kamer 10 Zobacz wszystkie →
-Obiektywy 49 Zobacz wszystkie →
+Obiektywy 50 Zobacz wszystkie →
 Polecane Kamery IP Zestawy gotowe
 Marki › Marki
 Zobacz wszystkich producentów →
@@ -168,9 +168,9 @@ FLIR 4
 Fujinon 3
 G
 Genway 33
-GeoVision 572
+GeoVision 563
 H
-Hanwha Techwin 1109
+Hanwha Techwin 1107
 Hikvision 1890
 L
 LC Security 1576
@@ -201,7 +201,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5024 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2737 Marki
+Monitoring IP 5008 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2736 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -310,7 +310,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5024 produktów
+5008 produktów
 → Zestawy monitoringu
 197 produktów
 → Monitoring analogowy
@@ -320,12 +320,19 @@ Monitoring IP
 → Wideodomofony i kontrola dostępu
 971 produktów
 → Akcesoria
-2737 produktów
+2736 produktów
 → Marki
 →
 Świeżo na półkach
 Nowości
 Wszystkie nowości →
+geovision · ID 67522
+GV-TBL2706 ★ 0.0 · 0 opinii
+Dostępny
+Wysyłka 24h
+451,50 zł netto
+Do koszyka ♡
+Dodaj do porównania
 vivotek · ID 63774
 Vivotek IB9391-HT ★ 0.0 · 0 opinii
 Dostępny
@@ -346,14 +353,6 @@ Panel zewnętrzny CM-02NE-6 ★ 4.0 · 1 opinii
 Dostępny
 Wysyłka 24h
 600,00 zł netto
-Do koszyka ♡
-Dodaj do porównania
-Bestseller
-lc-security · ID 61358
-LC-244 IP POE - FLAT ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-455,00 zł netto
 Do koszyka ♡
 Dodaj do porównania
 ◆ Doradca CTR

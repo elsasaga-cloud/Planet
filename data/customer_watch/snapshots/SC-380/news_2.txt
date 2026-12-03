@@ -1,4 +1,4 @@
-# SC-380 iptime.com · news_2 · https://iptime.com/notices/event · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-380 iptime.com · news_2 · https://iptime.com/notices/event · fetched 2026-12-03T00:43:43Z · HTTP 200
 공지/뉴스-이벤트 | EFM - ipTIME
 메뉴 바로가기 본문 바로가기
 회사소개 인사말
@@ -22,7 +22,7 @@ Q&A
 이벤트
 ipTIME의 새로운 소식을 전해 드립니다.
 진행중 2026-11-24 ~ 12-08 ipTIME C300E 공식몰 특가 이벤트!
-진행중 2026-11-11 ~11-25 ipTIME BE5100plus 출시 기념 포토리뷰 이벤트!!
+종료 2026-11-11 ~11-25 ipTIME BE5100plus 출시 기념 포토리뷰 이벤트!!
 종료 2026-10-27 ~ 11-08 ipTIME C400G 공식몰 특가 이벤트!
 종료 2026-10-02 ~ 10-25 9월 포토리뷰 이벤트 당첨자 발표
 진행중 2026-10-01~12-31 미꾸라지 VPN 사용권 증정 이벤트
@@ -41,7 +41,7 @@ ipTIME C300E 공식몰 특가 이벤트!
 122
 ipTIME BE5100plus 출시 기념 포토리뷰 이벤트!!
 기간 : 2026-11-11 ~11-25
-진행
+종료
 121
 ipTIME C400G 공식몰 특가 이벤트!
 기간 : 2026-10-27 ~ 11-08
@@ -73,7 +73,7 @@ Q&A
 통신판매업신고번호 : 용인 기흥 제 388호
 사업자등록번호 : 129-81-44050 | 대표자 : 김인
 ALL contents are copyright 2004-EFM Networks Co
-All right reserved
+All rights reserved
 ipTIME은 어떤 브랜드인가요?
-ipTIME(아이피타임)은 국내 가정용 공유기 대표 브랜드로, EFM Networks(이에프엠네트웍스)가 설계·개발하는 네트워크 제품 브랜드입니다. 유무선 공유기, AP/Extender(무선확장), NAS, IP 카메라, 랜카드, 스위칭 허브, PoE 허브, 액세서리를 다룹니다. iptime.com 은 제품 소개, 펌웨어·유틸리티 다운로드, 사용설명서, FAQ, 공지를 제공하는 공식 사이트입니다.
+ipTIME(아이피타임)은 국내 가정용 공유기 대표 브랜드로, EFM Networks(이에프엠네트웍스)가 설계·개발하는 네트워크 제품 브랜드입니다. 유무선 공유기, AP/Extender(무선확장), NAS, IP 카메라, 랜카드, 스위칭 허브, PoE 허브, 액세서리를 다룹니다. iptime.com은 제품 소개, 펌웨어·유틸리티 다운로드, 사용설명서, FAQ, 공지를 제공하는 공식 사이트입니다.
 회사소개 더 보기 연락처 닫기

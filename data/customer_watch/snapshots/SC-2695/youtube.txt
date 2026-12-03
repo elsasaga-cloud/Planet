@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-03T00:43:43Z · HTTP 200
 2026-12-01T17:54:34+00:00	Intel® Core™ Ultra Series 4 arriving soon	https://www.youtube.com/shorts/LlyMuNrA5Qc
 2026-11-19T11:00:16+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/watch?v=BJg4H7LLBZE
 2026-11-19T11:00:12+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/shorts/qiDI2MpbAKA

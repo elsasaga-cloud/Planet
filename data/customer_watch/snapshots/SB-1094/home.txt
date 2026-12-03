@@ -1,4 +1,4 @@
-# SB-1094 videobits.co.uk · home · https://videobits.co.uk/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1094 videobits.co.uk · home · https://videobits.co.uk/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 L2Tek - Broadcast, Professional Video, IPTV, Surveillance & Imaging
 Skip to content
 Contact
@@ -59,6 +59,10 @@ Memory
 Networking
 47 Products
 Latest News
+Getting Started with the Semtech SX1262: Direct SPI Control, LoRa Configuration and Low-Power Operation – Part 1: SX1262 Hardware
+Semtech LoRa is growing to be the platform of choice for low power wireless connectivity...read more
+02
+Dec
 Building a Four-Channel SMPTE ST 2110-20 Test Generator with the DekTec DTA-2110
 Building a Four-Channel SMPTE ST 2110 Test Generator with DekTec Following IBC 2026, we wanted...read more
 30
@@ -87,10 +91,6 @@ L2Tek at IBC 2025: Hall 10 B.10
 In Hall 10 B.10 at IBC 2025, L2Tek will again be running real world live...read more
 09
 Sep
-An introduction to Silicon Photonic Ethernet Transceivers available from Gigalight
-Silicon Photonic Ethernet Transceivers Introduction Small Form-factor Pluggable (SFP) and Quad Small Form-factor Pluggable (QSFP)...read more
-18
-Jun
 LEADING LIGHT TECHNOLOGIES LTD.
 1st Floor, The Hub
 Fowler Avenue

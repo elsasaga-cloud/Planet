@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,50 +283,50 @@ Fiber Optics
 Security
 Telephones
 New Products
-Grandstream GWN7806P 48 Port Gigabit Layer 2 Plus Managed PoE Switch 6 SFP Plus
-GWN7806P
-$664.05
-A 48-port Layer 2+ managed PoE switch for larger deployments, with six SFP+ uplinks, stacking support and a full set of reliability features.Key features48 Gigabit PoE ports with smart power...
+Trend Networks R151010 NaviTEK IE PROFINET Industrial Ethernet Tester
+R151010
+$2,975.00
+The NaviTEK IE is a handheld tester for commissioning, maintaining and troubleshooting PROFINET industrial Ethernet networks, and it handles standard Ethernet IP networks too. It finds the network's...
 Add to Cart
-Grandstream GWN7803PH PRO PRO 24 Port Gigabit Managed PoE Switch 400W 2 SFP Plus
-GWN7803PH-PRO
-$378.53
-The high-power PH-PRO version of the 24-port PRO switch raises the PoE budget to 400W, ideal when you are powering PTZ cameras or many Wi-Fi access points.Key features24 Gigabit PoE ports400W total...
+Trend Networks R240 PMLS FiberMASTER Power Meter and Quad Light Source Kit
+R240-PMLS
+$4,280.00
+Everything you need for two-ended fiber loss testing in one case: the FiberMASTER multimode/single-mode power meter and the FiberMASTER Quad light source, each with its own Visual Fault Locator and...
 Add to Cart
-Grandstream GWN7803PL PRO PRO 24 Port Gigabit Managed PoE Switch 250W 2 SFP Plus
-GWN7803PL-PRO
-$311.63
-The PL-PRO is the value 24-port model in Grandstream's PRO range: 24 Gigabit PoE ports with a 250W budget, two SFP+ uplinks and rack mounting.Key features24 Gigabit PoE ports with dynamic power...
+Trend Networks R240 LSIV FiberMASTER Quad Light Source Multimode Singlemode
+R240-LSIV
+$2,785.00
+The FiberMASTER Quad light source is the sending end of a fiber loss test. Pair it with a FiberMASTER power meter, or with any FiberMASTER OTDR (which has a power meter built in), to measure link...
 Add to Cart
-Grandstream GWN7803P 24 Port Gigabit Layer 2 Plus Managed PoE Switch 4 SFP
-GWN7803P
-$331.20
-A 24-port Layer 2+ managed PoE switch for offices that need to power a full floor of phones, cameras and access points, with four SFP ports for fiber uplinks.Key features24 Gigabit PoE/PoE+ ports...
+Trend Networks R240 PMIV FiberMASTER Multimode Singlemode Optical Power Meter
+R240-PMIV
+$1,495.00
+A FiberMASTER optical power meter for measuring loss on multimode and single-mode fiber. Its high dynamic range also makes it useful for troubleshooting live LAN and telecom links, and swappable...
 Add to Cart
-Grandstream GWN7711 8 Port Gigabit Lite Managed Switch Fanless
-GWN7711
-$27.73
-Get basic management at an unmanaged price. This fanless eight-port Gigabit switch offers loop detection, cable testing and cloud management.Key featuresEight Gigabit Ethernet portsLoop detection,...
+Trend Networks R166002 SignalTEK QT 10G Copper Qualification Tester
+R166002
+$2,445.00
+The SignalTEK QT is a cost-effective way to prove a copper link will carry the speed the customer is paying for, right up to 10Gb/s. Beyond cable qualification it handles PoE load testing, basic...
 Add to Cart
-Grandstream GWN7706 48 Port Gigabit Unmanaged Switch
-GWN7706
-$269.20
-A high-density 48-port Gigabit unmanaged switch that connects a large number of wired devices with no setup.Key features48 Gigabit RJ45 portsSupports long cable connectionsAuto MDI/MDIX...
+Trend Networks R166001 SignalTEK QT Pro 10G Copper Fiber WiFi Qualification Tester
+R166001
+$3,565.00
+The SignalTEK QT Pro answers the question your customer actually cares about: will this link run at the speed I need? It qualifies copper up to 10Gb/s, fiber links up to 100Gb/s and checks Wi-Fi, all...
 Add to Cart
-Grandstream GWN7802P PRO PRO 16 Port Gigabit Managed PoE Switch 2 SFP Plus
-GWN7802P-PRO
-$282.27
-A rack-mountable 16-port PoE switch from Grandstream's PRO line, with a 250W power budget and two SFP+ uplinks for a fast link back to the core.Key featuresSixteen Gigabit PoE ports with dynamic...
+Trend Networks R164010 FiberTEK IV MM LED and SM Laser Kit Multimode and Singlemode Fiber Certification Adapters
+R164010
+$11,535.00
+Certify both multimode and single-mode fiber with one kit. You get two multimode FiberTEK IV modules with 850/1300nm LED sources and two single-mode modules with 1310/1550nm lasers, ready to plug...
 Add to Cart
-Grandstream GWN7703 24 Port Gigabit Unmanaged Switch
-GWN7703
-$94.63
-Twenty-four Gigabit ports in a straightforward unmanaged switch: a dependable way to wire up a full office or classroom.Key features24 Gigabit RJ45 portsSupports long cable connectionsAuto MDI/MDIX...
+Trend Networks R164009 FiberTEK IV SM Laser Kit Singlemode Fiber Certification Adapters
+R164009
+$7,750.00
+Turn your LanTEK IV or LanTEK IV-S into a single-mode fiber certifier. The kit pairs two FiberTEK IV modules with laser sources at 1310 and 1550nm for Tier 1 loss and length testing on backbone and...
 Add to Cart
-Grandstream GWN7702 16 Port Gigabit Unmanaged Switch
-GWN7702
-$79.95
-A 16-port Gigabit unmanaged switch for growing offices, with support for long cable runs and no configuration required.Key featuresSixteen Gigabit RJ45 portsSupports long cable connectionsAuto...
+Trend Networks R164008 FiberTEK IV MM LED Kit Multimode Fiber Certification Adapters
+R164008
+$6,080.00
+Add multimode fiber certification to your LanTEK IV or LanTEK IV-S cable certifier. This kit gives you a pair of FiberTEK IV multimode modules with LED sources at 850 and 1300nm, so you can certify...
 Add to Cart
 From our blog
 How to Install a Data Network: A Step-by-Step Guide

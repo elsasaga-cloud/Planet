@@ -1,4 +1,5 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-03T00:43:43Z · HTTP 200
+Wed, 02 Dec 2026 09:00:00 +0000	Los 10 usos principales de los localizadores GPS Teltonika: guía técnica por escenario de aplicación	https://www.davantel.com/los-10-usos-principales-de-los-localizadores-gps-teltonika-guia-tecnica-por-escenario-de-aplicacion
 Tue, 01 Dec 2026 09:00:49 +0000	Subestación eléctrica: guía de conectividad industrial	https://www.davantel.com/subestacion-electrica
 Mon, 30 Nov 2026 09:00:00 +0000	Soporte técnico en la era de la IA: por qué la experiencia humana sigue siendo insustituible en conectividad industrial	https://www.davantel.com/soporte-tecnico-en-la-era-de-la-ia-por-que-la-experiencia-humana-sigue-siendo-insustituible-en-conectividad-industrial
 Fri, 27 Nov 2026 09:00:00 +0000	Seguridad de la conectividad del VDR en redes de puente alineadas con IEC 61162-460	https://www.davantel.com/seguridad-de-la-conectividad-del-vdr-en-redes-de-puente-alineadas-con-iec-61162-460
@@ -55,5 +56,4 @@ Fri, 04 Sep 2026 08:00:00 +0000	WAN Bonding: La Guía Definitiva para una Intern
 Wed, 02 Sep 2026 08:00:00 +0000	Anuncio de fin de vida útil (EoL) para la serie de routers RUTX	https://www.davantel.com/anuncio-de-fin-de-vida-util-eol-para-la-serie-de-routers-rutx
 Mon, 31 Aug 2026 08:00:00 +0000	Cport3108 y Cport3208: Servidores de Terminales Serie Industriales de 8 Puertos de Come-Star	https://www.davantel.com/cport3108-y-cport3208-servidores-de-terminales-serie-industriales-de-8-puertos-de-come-star
 Fri, 28 Aug 2026 08:00:00 +0000	Módems 5G: La Guía Definitiva para Elegir el Correcto	https://www.davantel.com/modems-5g-la-guia-definitiva-para-elegir-el-correcto
-Wed, 26 Aug 2026 08:00:00 +0000	Teltonika OXA: Gateway IoT Integrado para Integradores y Fabricantes OEM	https://www.davantel.com/teltonika-oxa-gateway-iot-integrado-para-integradores-y-fabricantes-oem
-Mon, 24 Aug 2026 08:00:00 +0000	Guía de Routers 5G Industriales: Construyendo Redes Resilientes y de Baja Latencia para 2026	https://www.davantel.com/guia-de-routers-5g-industrial
+Wed, 26 Aug 2026 08:00:00 +0000	Teltonika OXA: Gateway IoT Integrado para Integradores y Fabricantes OEM	https://www.davant

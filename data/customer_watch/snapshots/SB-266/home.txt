@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,39 +41,32 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-TP-Link Omada VIGI Cloud VMS license pro 1 kameru na 3 roky
-993 Kč bez DPH
-1 202 Kč s DPH
-Ubiquiti UniFi patch kabel, 2m, Cat5e, modrý
-115 Kč bez DPH
-139 Kč s DPH
-TP-Link UH5010C Dokovací stanice 5v1, USB-C, 4K, 140W
-610 Kč bez DPH
-738 Kč s DPH
-Ubiquiti UniFi Industrial DIN 8 Switch
-7 118 Kč bez DPH
-8 613 Kč s DPH
-MEAN WELL RSD-60G-12 Měnič napětí DC/DC, 60W
-964 Kč bez DPH
-1 166 Kč s DPH
-Ubiquiti UniFi patch kabel, 5m, Cat5e, černý
+Hikvision IP dome hybrid kamera DS-2CD2743G2-LIZS2U(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, AcuSense, Černá
+Ubiquiti UniFi patch kabel, 5m, Cat5e, modrý
 172 Kč bez DPH
 208 Kč s DPH
-SanDisk Extreme PRO Micro SDXC 256GB + SD adaptér
-1 956 Kč bez DPH
-2 367 Kč s DPH
-TP-Link VJB-240 Montážní krabička pro VIGI kamery
-481 Kč bez DPH
-582 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2083G2-LI2U(2.8mm)(BLACK), 8Mpx, 2.8mm, AcuSense, Černá
-Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 5m
-289 Kč bez DPH
-350 Kč s DPH
 Hikvision IP dome hybrid kamera DS-2CD2783G2-LIZS2U(2.8-12mm), 8Mpx, 2.8-12mm, AcuSense
-Teltonika Security LT4, Dálkové ovládání
-431 Kč bez DPH
-522 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD1323G3-LIU(2.8mm), 2Mpx, 2.8mm
+Hikvision IP turret hybrid kamera DS-2CD1367G3-LIU(4mm), 6Mpx, 4mm, ColorVu
+Teltonika TeltoCharge Montážní stojan pro 4 elektronabíječky EVC2
+14 389 Kč bez DPH
+17 411 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2143G2-LIS2U(2.8mm), 4Mpx, 2.8mm, AcuSense
+TP-Link Tapo RVA520, Omyvatelný HEPA filtr pro robotický vysavač Tapo
+464 Kč bez DPH
+561 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 30cm, Cat6A, bílý, 10 pack
+1 225 Kč bez DPH
+1 482 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1643G3-LIZSU(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, Černá
+Hikvision IP bullet kamera DS-2CD2046G3-IZ2UY/SL(2.8/4mm)BLACK, 4Mpx, 2.8/4mm, AcuSense, Černá
+Hikvision IP bullet kamera DS-2CD1027G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
+Conexpro DC kabel červeno-černý dvojlinka CU 2x 1.5mm2, 16 AWG, metráž
+32 Kč bez DPH
+39 Kč s DPH
+DEYE měnič 6 kW, 3 fázový, G06
+10 858 Kč bez DPH
+13 139 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T43G2-2LI(2.8mm), 4Mpx, 2.8mm, 60m LED/IR, AcuSense
 Aktuality
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026

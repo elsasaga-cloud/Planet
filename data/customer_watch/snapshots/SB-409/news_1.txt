@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -16,12 +16,9 @@ Video Intercoms
 Akuvox Outdoor Stations Indoor Monitors Access Terminals Mounts & Accessories
 Power & PoE
 Petenet PoE Switches 12V Power Supplies PoE Extenders PoE Splitters Injectors
-New arrivals
-Shop All
-Uniview IPC816SB-ADF16KMC-I1 – 6MP Fisheye Camera
-Login for Pricing
-Uniview 4MP OwlView Dome – IPC3524SR-ADF28KM-WP-BK
-Login for Pricing
+Door Automation
+Omega · MZE
+Door Operators Push Buttons Wave Switches Barrier-Free Kits Electric Strikes
 New Arrivals Clearance
 Become a Dealer
 Blog
@@ -40,7 +37,7 @@ St. Norbert’s church E-Recycling depot 270,000 sqft warehouse (YouTube)
 Latest posts
 All posts
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
-How to Capture License Plates with Uniview’s 8MP OwlView Plus
+MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 YouTube Channel Gallery
 View All Blog Posts
 Support
@@ -72,6 +69,10 @@ Introducing Lysora – Powerful & Cost-effective Networking Equipment
 May 4, 2026 Video Surveillance
 7 mins read
 We’re excited to partner with and distribute products from Lysora Technology. Their powerful networking equipment allows you to upsell to existing clients, while allowing you…
+MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
+February 4, 2026 Door Automation
+5 mins read
+As Canada strives to become fully accessible by January 1st, 2040, automated doors will become more important in the coming years. MZE manufactures a variety…
 How to Capture License Plates with Uniview’s 8MP OwlView Plus
 August 8, 2025 Video Surveillance
 9 mins read
@@ -104,10 +105,6 @@ Should I Use an SSD or HDD inside an NVR?
 June 24, 2024 Video Surveillance
 6 mins read
 An HDD and SSD both accomplish the same task (storing footage) but in different ways. A hard drive is a spinning metal disk, while a…
-Uniview Tri-Guard vs Tri-Guard 2.0 – What’s the Difference?
-May 8, 2024 Video Surveillance
-4 mins read
-Released in 2021, the Uniview Tri-Guard series was a welcome addition to the security camera market. It offered many functions – including two-way audio, human &…
 1
 2
 3

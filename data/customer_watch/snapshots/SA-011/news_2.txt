@@ -1,4 +1,4 @@
-# SA-011 CXR · news_2 · https://www.cxr.com/en/pages/news-63.html · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-011 CXR · news_2 · https://www.cxr.com/en/pages/news-63.html · fetched 2026-12-03T00:43:43Z · HTTP 200
 News - CXR
 Smart Solutions for Smart Networks
 Toggle navigation
@@ -145,5 +145,5 @@ White papers
 Application notes
 Drivers and software
 User manuals
-CXR – 17 Rue de l'Ornette – 28410 Abondant - France T +33 (0) 2 37 62 87 90 – contact_[@]_cxr.com
+CXR – 17 Rue de l'Ornette – 28410 Abondant - France T +33 (0) 2 37 62 88 00 – contact_[@]_cxr.com
 Cookie policty

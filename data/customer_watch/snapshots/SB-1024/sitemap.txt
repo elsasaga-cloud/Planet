@@ -1,7 +1,7 @@
-# SB-1024 dowtechnologies.com · sitemap · https://www.dowtechnologies.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
-2026-11-30	https://www.dowtechnologies.com/
-2026-11-30	https://www.dowtechnologies.com/search
-2026-11-30	https://www.dowtechnologies.com/contactus
+# SB-1024 dowtechnologies.com · sitemap · https://www.dowtechnologies.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02	https://www.dowtechnologies.com/
+2026-12-02	https://www.dowtechnologies.com/search
+2026-12-02	https://www.dowtechnologies.com/contactus
 2026-05-21	https://www.dowtechnologies.com/12volt-closeouts
 2026-08-31	https://www.dowtechnologies.com/12volt
 2026-08-31	https://www.dowtechnologies.com/custom-integration
@@ -113,6 +113,7 @@
 2026-08-31	https://www.dowtechnologies.com/window-tint
 2026-08-13	https://www.dowtechnologies.com/12volt-extended-warranties
 2026-06-23	https://www.dowtechnologies.com/12volt-deals
+2026-12-01	https://www.dowtechnologies.com/12-days-of-12-volt
 2026-08-14	https://www.dowtechnologies.com/radios-2
 2026-10-30	https://www.dowtechnologies.com/amplifiers-2
 2026-09-08	https://www.dowtechnologies.com/12volt-speakers
@@ -200,5 +201,4 @@
 2026-08-13	https://www.dowtechnologies.com/dash-kits-with-interface
 2026-08-13	https://www.dowtechnologies.com/pockets-trim-rings
 2026-08-13	https://www.dowtechnologies.com/apx-direct-replacement-kits
-2026-08-13	https://www.dowtechnologies.com/radio-replacement-harnesses
-2026-10-28	https://www.dowtechnologies.com/interface-harne
+2026-08-13	https://www.dowtechnologies.com/radio-replacement-harnes

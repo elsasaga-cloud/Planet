@@ -1,4 +1,4 @@
-# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Control Technologies UK | Webshop
 Skip to content 🎓 The CT-UK Academy is LIVE! Our first specialist course, CAN Physical Layer, is now available. Develop your CAN expertise. Explore now →
 Menu
@@ -635,7 +635,7 @@ Training & knowledge CT-UK Academy
 View More Brands
 Explore all PEAK products
 PCAN-USB XL
-Regular price $698.00 (Excl VAT)
+Regular price $697.00 (Excl VAT)
 PCAN-MicroMod FD
 Regular price $174.00 (Excl VAT)
 PCAN-USB Adapter
@@ -649,11 +649,11 @@ FMB204
 Regular price $90.00 (Excl VAT)
 Explore all CSS Electronics products
 CANsub
-From $552.00 (Excl VAT)
+From $551.00 (Excl VAT)
 CANedge3: 2x CAN Bus Data Logger (SD + 3G/4G + GPS/IMU)
-From $949.00 (Excl VAT)
+From $948.00 (Excl VAT)
 CANedge2: 2x CAN Bus Data Logger (SD + WiFi + GPS/IMU)
-From $925.00 (Excl VAT)
+From $924.00 (Excl VAT)
 Explore all Topcon products
 Opus A8 Standard Basic with CoDeSys Programming
 Opus A6 2nd Generation Standard Full with CoDeSys programming
@@ -663,7 +663,7 @@ Explore all
 PCAN-USB Adapter
 From $281.00 (Excl VAT)
 PCAN-Explorer 6
-Regular price $755.00 (Excl VAT)
+Regular price $754.00 (Excl VAT)
 PCAN Repeater DR
 Regular price $347.00 (Excl VAT)
 PCAN-Explorer 7

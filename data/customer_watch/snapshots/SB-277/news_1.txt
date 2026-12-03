@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,11 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Huawei eKit AP361: Wi-Fi 6 por 39,95 € + IVA
+2 de diciembre de 2026
+Conoce
+El AP361 de Huawei eKit, un punto de acceso Wi-Fi 6 de techo para instalaciones interiores, está en oferta por 39,95 € + IVA. También repasamos el AP263 y las familias de Huawei eKit.
+Read More
 Webinar práctico: conecta edificios sin desplegar fibra con Grandstream GWN7302
 1 de diciembre de 2026
 Webinar
@@ -67,11 +72,6 @@ Grandstream GWN7671: Wi-Fi 7 de pared con dos salidas PoE para hoteles y oficina
 16 de noviembre de 2026
 Conoce
 El GWN7671 combina Wi-Fi 7 de doble banda, uplink de 2,5 GbE y dos puertos Gigabit PoE de salida en un punto de acceso de pared pensado para hoteles, oficinas y pymes.
-Read More
-RouterOS 7.24 de MikroTik: VRF por hardware, LLDP PoE y Wi-Fi 7 (vídeo en español)
-16 de noviembre de 2026
-Conoce
-Repasamos las novedades de RouterOS 7.24 con el vídeo de MikroTik doblado al español: VRF acelerado por hardware, LLDP PoE, Dying Gasp, Preamble Puncturing en Wi-Fi 7, WinBox y contenedores.
 Read More
 Paginación de entradas
 1
@@ -636,4 +636,7 @@ comunicado
 conectar gds con gswave
 conectividad
 conectividad inalámbrica
-conecto
+conector de fibra
+conexión
+conexión alta capacidad
+co

@@ -1,4 +1,4 @@
-# SC-571 gsl.com.tr · home · https://gsl.com.tr/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-571 gsl.com.tr · home · https://gsl.com.tr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 GSL Mühendislik - Endüstriyel Ağ ve Otomasyon Çözümleri
 9618b98e-0f72-4d39-be3f-c584415815eb
 İçeriğe atla
@@ -79,8 +79,7 @@ Gömülü Haberleşme Modülleri
 Seri Sunucular
 SKYSENS Skysens AgPM Platformu
 INSCADA SCADA Geliştirme Platformu
-REFERANSLARIMIZ Katkı Verdiğimiz Projelere Örnekler
-Uygulama Örnekleri
+REFERANSLARIMIZ Uygulama Örnekleri
 TEKNİK YAZILAR
 KURUMSAL Hakkımızda
 Kalite Politikamız
@@ -273,8 +272,7 @@ Gömülü Haberleşme Modülleri
 Seri Sunucular
 SKYSENS Skysens AgPM Platformu
 INSCADA SCADA Geliştirme Platformu
-REFERANSLARIMIZ Katkı Verdiğimiz Projelere Örnekler
-Uygulama Örnekleri
+REFERANSLARIMIZ Uygulama Örnekleri
 TEKNİK YAZILAR
 KURUMSAL Hakkımızda
 Kalite Politikamız
@@ -285,4 +283,4 @@ BLOG
 ONLINE SATIŞ
 Ara:
 Arama
-İnternet sitemizden en verimli şekilde faydalanabilmeniz ve kullanıcı deneyimini geliştirebilmek için internet sitemizde çerezler kullanılmaktadır. Çerezleri Kabul Ediyorum Çerezleri Reddediyorum
+İnternet sitemizden en verimli şekilde faydalanabilmeniz ve kullanıcı deneyimini geliştirebilmek için internet sitemizde çerezler kullanılmaktadır. Kabul Et Reddet

@@ -1,4 +1,5 @@
-# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-03T00:43:43Z · HTTP 200
+Wed, 02 Dec 2026 17:54:20 +0000	Cat6 Plenum Cable 1000ft Cost: 2026 Price Guide	https://52networks.com/cat6-plenum-cable-1000ft-cost/
 Tue, 01 Dec 2026 19:00:43 +0000	Solid Copper vs CCA Ethernet Cable: What’s the Difference and Why It Matters	https://52networks.com/solid-copper-vs-cca-ethernet-cable/
 Mon, 30 Nov 2026 16:20:38 +0000	What Are the Color Codes for Cat6 Ethernet Cables?	https://52networks.com/cat6-ethernet-cable-color-codes/
 Thu, 26 Nov 2026 05:10:11 +0000	Managed vs Unmanaged Network Switches: Which One Does Your Business Need?	https://52networks.com/managed-vs-unmanaged-network-switches-which-one-does-your-business-need/
@@ -8,4 +9,3 @@ Mon, 23 Nov 2026 20:22:39 +0000	CMP vs CMR Cable: Key Differences Explained	http
 Thu, 19 Nov 2026 15:33:23 +0000	Plenum vs Riser Cable: What’s the Difference?	https://52networks.com/plenum-vs-riser-cable/
 Wed, 18 Nov 2026 18:13:41 +0000	Cat6A Plenum 1000ft Cost: What to Expect in 2026	https://52networks.com/cat6a-plenum-1000ft-cost/
 Sun, 15 Nov 2026 16:51:34 +0000	Cat6A vs Cat6 Plenum Price: Is the Upgrade Worth It?	https://52networks.com/cat6-vs-cat6a/
-Thu, 12 Nov 2026 16:32:47 +0000	The Future of Network Cabling: Trends in Ethernet, CCTV, and Audio Systems	https://52networks.com/the-future-of-network-cabling-trends-in-ethernet-cctv-and-audio-systems/

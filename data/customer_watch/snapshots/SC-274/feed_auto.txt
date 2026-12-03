@@ -1,4 +1,4 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-03T00:43:43Z · HTTP 200
 30.11.2026 12:24:31	Buntband nat (100st/fp), 202x3,6mm	https://www.alcadon.no/alcadon/kct202x3-dot-6-n/buntband-nat-100st-fp-102x3-6mm
 23.11.2026 13:30:39	Outlet Switch & Metered Horisontal	https://www.alcadon.no/austin-hughes/iats-10xc13-wsi-c20/outlet-switch--and--metered-horisontal-10xc13-16a-m-2x3m-ledning-c20
 20.11.2026 10:40:48	Horisontal ATS-PDU	https://www.alcadon.no/austin-hughes/iats-8xc13-plus-2xc19/outlet-switch-horisontal-8xc13-plus-2xc19-16a-m-2x3m-ledning-c20

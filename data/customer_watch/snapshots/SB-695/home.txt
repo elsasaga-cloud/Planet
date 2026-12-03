@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 LRI Automação Industrial - Soluções em Automação Industrial
 Menu
 Projetos Especiais
@@ -421,17 +421,22 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
--50%
-LRI-PS6548 - Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 48V
-R$ 255,00
-R$ 127,50
+RS-25 Fonte CA CC 25W Miniatura Alta Eficiência MeanWell
+R$ 109,49
 R$
-123 , 68
+106 , 21
+à vista
+com desconto Pix - Vindi
+Ver opções
+Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
+R$ 5.400,00
+R$
+5.238 , 00
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
+LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
 R$ 499,00
 R$
 484 , 03
@@ -449,45 +454,28 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-MDR-100 Fonte CA/CC 100W PFC com Montagem em Trilho DIN MeanWell
-R$ 344,43
-R$
-334 , 10
-à vista
-com desconto Pix - Vindi
-Ver opções
 Lançamentos
-1-Wire Sensor de Temperatura e Umidade TSM400-1-TH
+Módulo de Entrada 60V TSA202-60
 Sob consulta
 Saiba mais
 Pedir cotação
-Sensor de Umidade e Temperatura TSM400-4-TH
+Módulo IO Universal 4G LTE TCG140-4
 Sob consulta
 Saiba mais
 Pedir cotação
-LRI-CON-7520A Conversor Industrial Isolado RS-232 para RS-485/RS-422
-R$ 549,00
+LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
+R$ 499,00
 R$
-532 , 53
+484 , 03
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-Sensor de Temperatura e Umidade IP54 TSH331
+1-Wire Sensor de Pressão Barométrica TSP200
 Sob consulta
 Saiba mais
 Pedir cotação
 Depoimentos
-Nome: Manoel
-Avaliação: Positivo
-Depoimento: Atendimento/entrega rápida e eficiente
-Comentado em: 31/01/2024
-LRI Automação Industrial
-Atendimento/entrega rápida e eficiente
-Written by: Manoel
-LRI Automação Industrial
-1 / 1 stars
-1200
 Nome: Djalma Filho
 Avaliação: Positivo
 Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
@@ -498,6 +486,16 @@ Written by: Djalma Filho
 LRI Automação Industrial
 1 / 1 stars
 1255
+Nome: Manoel
+Avaliação: Positivo
+Depoimento: Atendimento/entrega rápida e eficiente
+Comentado em: 31/01/2024
+LRI Automação Industrial
+Atendimento/entrega rápida e eficiente
+Written by: Manoel
+LRI Automação Industrial
+1 / 1 stars
+1200
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -544,5 +542,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 0.934 secs - 01-12-2026  - node: commerce-web4-tiny-lw - store
+Load time: 1.503 secs - 02-12-2026  - node: commerce-web1-tiny-lw - store
 ×

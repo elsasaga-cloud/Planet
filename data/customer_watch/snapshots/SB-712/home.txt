@@ -1,4 +1,4 @@
-# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Industrial Automation Control Solutions
 Skip to content
 Login/Register
@@ -20,7 +20,7 @@ Web HMIs
 Secondary Displays for cMT Series
 21.5″ Capacitive Touch HMIs
 Compare HMI Models
-Popular comparisons: cMT2078Xv2 , cMT2108X2v2 , HMI5070Bv4
+Popular comparisons: cMT2158Xv2 , cMT2108X2v2 , HMI5070Bv4
 FREE HMI Software (EBPro)
 Powerful, full-version HMI programming—no contracts or subscriptions. Get started fast—even without prior experience!
 Learn More about HMI Configuration Software

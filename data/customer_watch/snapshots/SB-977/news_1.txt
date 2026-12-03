@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -352,155 +352,134 @@ Měřiče tloušťky laku ,
 Nářadí do dílny ,
 Endoskopické kamery ,
 Elektrická dmychadla
-Novinky Propojovací USB kabely a adaptéry.
-Video transformátory.
-Příslušenství pro datové rozvaděče, serverové skříně.
-Stojanové datové rozvaděče.
-Převodníky a rozbočovače RS-485 –
-Svorkovnice.
-Instalační trubky a chráničky.
-Příslušenství ke kamerám.
-Napájecí zdroje.
-Bleskosvody a uzemnění –
-Technické rozvaděče a speciální racky.
-DC/DC měniče napětí –
-Elektromagnetické zámky.
-Svodiče přepětí, chrániče.
-Příslušenství ke dronům.
-Video oddělovače.
-Analogové záznamníky.
-Rozdělovače napájení.
-Herní příslušenství –
-Instalační krabice.
-Příslušenství pro mobily a tablety.
-Příslušenství pro domácí interkomy.
-Příslušenství pro instalaci. ,
-Napájecí zdroje.
-Příslušenství pro videotelefony.
-Venkovní panely pro interkomy.
-Jednotlivé telefony pro domácí interkomy.
-PCI karty.
-Síťové karty USB a PCI.
-Ostatní příslušenství.
-Fotovoltaické montážní konstrukce –
-Síťové optické kabely a moduly SFP.
-Adaptéry. ,
-Patchcordy.
-Příslušenství osvětlení.
-PoE napájení, adaptéry.
-Příslušenství pro kamery do auta –
-Řídicí jednotky přístupu.
-Příslušenství garážových vrat.
-Převodníky a extendery HDMI.
-USB huby.
-Příslušenství pro rozvaděče.
-Síťové mosty –
-Příslušenství pro síťová zařízení –
-Mechanické zámky a dveřní kování –
-Fotografické osvětlení a stativy –
-Chladiče SSD a teplovodivé pasty –
-Sport.
-Čisticí přípravky na elektroniku –
-Prezentéry –
-Testery, měřiče.
-Příslušenství, prodlužovací kabely, lišty.
-Objektivy pro kamery –
-Chladiče procesorů –
-Příslušenství pro závory –
-Hodiny a meteorologické stanice –
-Bezdrátové domovní zvonky.
-Bezdotykové transpondéry.
-Bezpečnostní pomůcky pro děti –
-Napájecí zdroje a transformátory.
-Ostatní příslušenství křídlové brány.
-Značkovače a popisovače –
-Kabely reproduktorů.
-Elektrické kabely, příslušenství.
-Wattmetry, měřiče spotřeby energie.
-Venkovní panely pro videotelefony.
-Náplně a barvy do tiskáren.
-Herní konzole.
-Vyrovnávací napájecí zdroje.
-Dálkové ovladače.
-Výstražná světla pro pohony bran.
-Centrála.
-Dětské vybavení –
-Switche.
-Koaxiální kabely.
-Páječky a pájecí příslušenství –
-Izolační a montážní pásky –
-UHF čtečky –
-Ethernetové a koaxiální převodníky –
-Bezdrátový přenos videosignálu –
-Video dekodéry –
-Detektory kovů –
-Příslušenství pro sportovní kamery –
-Digitální mikroskopy –
-Příslušenství pro montáž.
-Vzduchové ústředny, digitální, klávesnice.
-Příslušenství pro zásuvky a vypínače.
-Fotovoltaické konektory –
-Montážní kotvy a upevňovací prvky –
-Interkomy a elektrické stávky.
-Příslušenství pro instalaci.
-Přepěťové ochrany.
-Koaxiální kabely a konektory.
-Propojovací lišty.
-Osobní alarmy –
-Filtre pre čističky a zvhlčovače vzduchu.
-Bezpečnostní zamlžovací systémy –
-Síťové kabely.
-Mediální konvertory.
-Video grabbery –
-Grafické karty –
-Kuchyňské spotřebiče a vybavení.
-Modulární odpojovače a odpínače.
-Systémy pro záznam času a řízení přístupu.
-UPS 3-fázové.
-Kempování a outdoor –
-Počítačové servery –
-Prodlužovací šňůry a přepěťové ochrany.
-Detektory infračerveného paprsku.
-Fotoaparáty –
-Optické mechaniky –
-Svářečky a svařovací příslušenství –
-IP kamery.
-Nabíječky USB.
-Laminátory a fólie –
-Měřicí přístroje do dílny –
-Softwarové licence –
-Měniče napětí.
-Diktafony –
-Fotovoltaické rozvaděče a ochrany –
-Montážní chemie –
-Podložky a stojany k notebookům.
-Papír do tiskáren –
-Konektory, zástrčky, zásuvky.
-HDD.
-Další příslušenství garážových vrat.
-Biometrické čtečky a programátory –
-Řídicí jednotky pro brány –
-Mobilní monitorovací věže a přívěsy –
-NAS servery –
-Internetová rádia.
-Rádiové vysílače a přijímače, soupravy.
-Reflektometry.
-Hasicí prostředky –
-WiFi kamery.
-PoE extendery –
-Úklidové pomůcky –
-Sestavy garážových vrat.
-Tepelná čerpadla –
-Obvodová ochrana a plotové detektory –
-Servery pro kamerové systémy –
-Solární regulátory nabíjení –
-Servis a technická podpora –
-Přepínače, rozvaděče, rozvodná zařízení.
-Ultrazvukové čističky –
-KVM přepínače –
-Vrátnické stanice –
-Vysílačky –
-Zvukové karty –
-Robotické sekačky –
-Automatizácia budov Termostaty
-Automatizácia brá
+Novinky
+Obchodní podmínky
+Kontakty
+Přihlášení
+Více
+Domů
+/
+Blog
+Postranní panel
+Přeskočit kategorie
+Kategorie
+Monitorování
+Alarmy
+Automatizace domácnosti
+TV a multimédia
+IT vybavení
+Elektronika
+Domácnost a volný čas
+Domácí spotřebiče
+Vysavače a příslušenství
+Vysavače
+Příslušenství k vysavačům
+Kuchyňské spotřebiče a vybavení
+Horkovzdušné fritézy
+Mixéry
+Rychlovarné konvice
+Čističky a zvlhčovače vzduchu
+Ventilátory
+Ohřívače
+Osobní péče a zdraví
+Péče o vlasy
+Holicí strojky
+Zdraví, wellness a příslušenství
+Kosmetická zrcadla
+Zubní kartáčky
+Potřeby pro domácnost
+Potřeby pro zvířata
+Péče o oblečení a obuv
+Dětské chůvičky
+Bezpečnost a ochrana
+Trezory
+Schránky na klíče
+Visací zámky
+GPS lokátory
+Špionážní příslušenství
+Mobily, tablety a příslušenství FAV
+Mobilní telefony
+Chytré hodinky
+Tablety
+Čtečky knih
+Sluchátka
+Powerbanky
+Nabíječky USB
+Příslušenství pro mobily a tablety
+Hry, hračky a herní konzole
+Stavebnice LEGO
+Hračky
+Herní konzole
+Volný čas a hobby
+Drony a příslušenství
+Drony
+Příslušenství ke dronům
+Elektrické koloběžky
+Monokulární dalekohledy
+Baterky a čelovky
+Auto a dílna
+Autodoplňky
+Kamery do auta
+Držáky pro telefón
+Nabíječky do auta
+Kompresory
+Startovací zdroje
+Alkoholtestery a náustky
+Měřiče tloušťky laku
+Nářadí do dílny
+Elektrické nářadí
+Ruční nářadí
+žebříky
+Boxy na nářadí
+Endoskopické kamery
+Elektrická dmychadla
+Novinky
+Přeskočit kategorie
+Přijímáme online platby
+Top 10 produktů
+Dálkové ovládání FAAC XT4 433 RC
+272,06 Kč
+ENGO Controls E30NC-230 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 230 V, normálně uzavřený
+248,29 Kč
+OPTICKÝ KABEL DAC 12J
+14,19 Kč
+Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
+306 Kč
+ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
+248,29 Kč
+Dálkové ovládání Echo Genius TX4 - 4 kanály
+227,81 Kč
+Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
+58,76 Kč
+Signální svítilna SL9 3-fázový SCHELINGER
+66 Kč
+Adata microSD Premier 128GB UHS1/CL10/A1+adaptér
+478,80 Kč
+Výstupní tlačítko VIDOS OP04
+437,78 Kč
+Blog
+Výpis článků
+Jak doplnit otevírání dveří nebo branky kódem a čipem
+13.11.2026
+Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna...
+Kam umístit PIR čidlo a jak předejít falešným poplachům?
+13.10.2026
+Pohybové čidlo může být správně zapojené, a přesto nezachytit člověka procházejícího místností nebo naopak spouštět alarm bez zjevné příčiny. Problém ...
+Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
+9.10.2026
+Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadk...
+Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
+15.9.2026
+Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřebič a můžete jeho provoz ...
+Domovní telefon, interkom nebo videotelefon: co zvolit pro dům, byt či firmu
+10.9.2026
+Zazvoní návštěva u branky. Chcete ji jen slyšet, vidět na displeji, otevřít jí dveře, nebo vše vyřídit z telefonu, i když právě nejste doma? Právě pod...
+Detektory plynu do domu, bytu i karavanu: jak vybrat správný typ a kam ho umístit
+12.8.2026
+Pod označením „detektor plynu“ se skrývá několik různých zařízení. Jiný senzor potřebujete pro únik zemního plynu, jiný může být určený pro propan-but...
+Jak vybrat detektor oxidu uhelnatého: kam ho umístit a na co si dát pozor
+6.8.2026
+Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může při nedokonalém spalování v plynovém kotli, karmě, krbu...
+Solární kamera nebo kamera na SIM kartu: kdy dává smysl řešení bez pevné sítě
+8.7.2026
+Potřebujete hlídat chatu, zahradu, garáž, stavbu nebo vzdálený pozemek, ale na místě není klasická Wi-Fi nebo zás

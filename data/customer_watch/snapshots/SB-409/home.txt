@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -16,12 +16,9 @@ Video Intercoms
 Akuvox Outdoor Stations Indoor Monitors Access Terminals Mounts & Accessories
 Power & PoE
 Petenet PoE Switches 12V Power Supplies PoE Extenders PoE Splitters Injectors
-New arrivals
-Shop All
-Uniview IPC816SB-ADF16KMC-I1 – 6MP Fisheye Camera
-Login for Pricing
-Uniview 4MP OwlView Dome – IPC3524SR-ADF28KM-WP-BK
-Login for Pricing
+Door Automation
+Omega · MZE
+Door Operators Push Buttons Wave Switches Barrier-Free Kits Electric Strikes
 New Arrivals Clearance
 Become a Dealer
 Blog
@@ -40,7 +37,7 @@ St. Norbert’s church E-Recycling depot 270,000 sqft warehouse (YouTube)
 Latest posts
 All posts
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
-How to Capture License Plates with Uniview’s 8MP OwlView Plus
+MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 YouTube Channel Gallery
 View All Blog Posts
 Support
@@ -80,48 +77,48 @@ Latest Blog Posts
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
 We're excited to partner with and distribute products from Lysora Technology. Their powerful networking equipment allows you to upsell to…
 May 4, 2026
+MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
+As Canada strives to become fully accessible by January 1st, 2040, automated doors will become more important in the coming…
+February 4, 2026
 How to Capture License Plates with Uniview’s 8MP OwlView Plus
 Uniview's latest camera is their 8MP OwlView Plus. It performs well at night, but is it able to capture license…
 August 8, 2025
-Uniview’s OwlView Plus Delivers Incredible Image Quality (with image comparisons)
-Uniview's latest OwlView Plus series is a step above the standard OwlView cameras. It combines extreme low-light performance with a…
-May 7, 2025
 Latest Products
-Uniview NVR
-NVR508-64E-IM
+Door Operators , Swing Door Operators
+OA100-SM-LH-PULL
 Login for Pricing
-Hard Drives
-HDD-SG-SKY8TB
+Door Operators , Swing Door Operators
+OA100-SM-RH-PULL
 Login for Pricing
-Hard Drives
-HDD-SG-SKY4TB
+Door Operators , Swing Door Operators
+OA100-SM-LH-PUSH
 Login for Pricing
-Hard Drives
-HDD-TOS-S3008TB
+Door Operators , Swing Door Operators
+OA100-SM-RH-PUSH
 Login for Pricing
-Uniview NVR
-NVR504-32E-IM
+Barrier-Free Kits , Door Controls
+SD-WL-WAVE-KIT
 Login for Pricing
-IP Cameras
-IPC98344ER-GX42-E8-W-VH3
+Barrier-Free Kits , Door Controls
+SD-WL-PUSH-KIT
 Login for Pricing
-Monitors
-ADU8812-E-V3
+Door Controls , Wireless Receivers & Transmitters
+WL-2TX1RX-KIT
 Login for Pricing
-IP Cameras
-IPC876SE-ADF20KMC-I1
+Emergency Assistance , Barrier-Free Kits , Door Controls
+WR-WAVE-KIT-FULL
 Login for Pricing
-IP Cameras
-IPC816SB-ADF16KMC-I1
+Emergency Assistance , Barrier-Free Kits , Door Controls
+WR-PUSH-KIT-FULL
 Login for Pricing
-Accessories , Uniview Camera Accessories
-TR-UP06-C-IN
+Electric Strikes , Door Controls
+ES228
 Login for Pricing
-Uniview NVR
-XVR302-16Q4
+Electric Strikes , Door Controls
+ES228S
 Login for Pricing
-Uniview NVR
-XVR302-32Q4
+Door Controls , Push Buttons
+PB55SB
 Login for Pricing
 Security Cameras & Video Recorders
 IP Cameras

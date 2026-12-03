@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,13 +8,13 @@ Payment Protected
 Call 08047641506 89% Response Rate
 SEND EMAIL
 X
-10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W) Price: ₹ 1.50 Lakh / Piece
+Industrial Box PC , Compact Embedded IPC Price: ₹ 52,000 / Piece
 Get Best Quote
 EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
 Get Best Quote
 GPIO Industrial PC Price: ₹ 50,000 / Piece
 Get Best Quote
-C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER Price: ₹ 1.50 Lakh / Piece
+Industrial Grade Fanless Embedded Computer with PCI slot / PCIe slot Box PC Price: ₹ 45,000 / Piece
 Get Best Quote
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX PC Price: ₹ 90,000 / Piece
 Get Best Quote
@@ -46,13 +46,13 @@ MEDIA CONVERTER
 Rugged Tablet
 Protocol Converter
 ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
-Industrial Grade Ethernet Switch
 Tough Book Panasonic
+Industrial Grade Ethernet Switch
 RACK MOUNT CHASSIS
-INDUSTRIAL MONITOR
 Network Switch
-Industrial POE Switch
+INDUSTRIAL MONITOR
 KVM Console
+Industrial POE Switch
 Embedded Industrial BOX PC
 Unmanaged Industrial Grade Ethernet Switch
 INDUSTRIAL EMBEDDED BOX PC
@@ -67,9 +67,9 @@ Modules
 INDUSTRIAL MOTHER BOARD
 ABB PRODUCTS
 HMI
-Sensors
 COM Express Carrier Board
 Profinet Switch
+Sensors
 Lite Managed Switch
 Computer Mouse
 Toughpad Panasonic
@@ -98,6 +98,7 @@ KVM EXTENDER
 Poe Injector
 RUGGED MILITARY DISPLAY
 Touch Screen Panel
+embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
@@ -117,10 +118,10 @@ Profibus Connectors
 Computer Power Supply
 New Items
 Contact Us
-10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W)
+Industrial Box PC , Compact Embedded IPC
 EMBEDDED COMPUTING PRODUCTS PORTWELL
 GPIO Industrial PC
-C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER
+Industrial Grade Fanless Embedded Computer with PCI slot / PCIe...
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX...
 STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch
 FZ55 Panasonic Toughbook Rugged Laptop 13th Generation

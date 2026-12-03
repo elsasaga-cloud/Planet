@@ -1,5 +1,5 @@
-# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
-Blog
+# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+Teknoloji Blogu | Bilgisayar ve Donanım Rehberleri | Technopc
 Destek
 Teknik Destek Talep Formu
 Ürün Talep Formu
@@ -488,6 +488,4 @@ Medikal Çözümler Medikal İş İstasyonu
 Medikal Tablet
 Medikal AIO
 Medikal El Terminali
-Özel Sipariş Ürünleri Kurumsal Ürünler
-Endüstriyel Ürünler
-Yapay Zeka (AI) Donanım Çözümler
+Özel Sipariş Ürünleri Kurumsal Ürü

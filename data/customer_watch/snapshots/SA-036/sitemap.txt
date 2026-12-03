@@ -1,4 +1,4 @@
-# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-03T00:43:43Z · HTTP 200
 	https://svn-video.ru/wi-fi-oborudovanie/kabel-utp-4pr-24awg-cat5e-305m
 	https://svn-video.ru/konnektery-razemy/soedinitel-rca-papa--rca-papa-
 	https://svn-video.ru/index.php?route=product/product&product_id=672
@@ -23,6 +23,7 @@
 	https://svn-video.ru/ip-camery/svn-500r25hpoe
 	https://svn-video.ru/ip-camery/svn-500sbc20kpoe
 	https://svn-video.ru/ip-camery/svn-500sbc25fc
+	https://svn-video.ru/ip-camery/svn-500sl20fc
 	https://svn-video.ru/ip-camery/kupolnaya-kamera-ip-svn-500sl20kpoe-2-8mm-5mp
 	https://svn-video.ru/ip-camery/ulichnaya-kamera-ip-svn-800mb405hpoe-2-7-13-5mm-8mp
 	https://svn-video.ru/ip-camery/svn-800sba20mpoe
@@ -110,10 +111,10 @@
 	https://svn-video.ru/ip-videoregistratory/16-tikanalnyy-registrator-svn-nvr2616xm
 	https://svn-video.ru/ip-videoregistratory/32-hikanalnyy-registrator-svn-nvr32xm
 	https://svn-video.ru/ip-videoregistratory/svn-nvr%D1%811630
-	https://svn-video.ru/ip-videoregistratory/9-tikanalnyy-registrator-svn-nvrc430poe
 	https://svn-video.ru/ip-videoregistratory/4-hkanalnyy-registrator-svn-nvrc436pk
 	https://svn-video.ru/ip-videoregistratory/nvrc830poe
 	https://svn-video.ru/ip-videoregistratory/svn-nvrc836pk
+	https://svn-video.ru/ip-videoregistratory/9-tikanalnyy-registrator-svn-nvrc930
 	https://svn-video.ru/ip-videoregistratory/16-tikanalnyy-registrator-svn-nvrcb1636pk-2hdd-
 	https://svn-video.ru/ip-videoregistratory/32-hkanalnyy-registrator-svn-nvrsb2530
 	https://svn-video.ru/ip-videoregistratory/svn-l9364pn
@@ -227,5 +228,4 @@
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/sonyhit512
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/sonyhit521
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500bqaf3
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500sbc3
-	https://svn-video.ru/gotovye-komplek
+	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-50

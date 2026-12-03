@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blogs
 Products
 DW Ai
@@ -381,6 +381,10 @@ Blogs
 2025
 2024
 2023
+12/02/2026
+Can Your Video Help Resolve a Short-Shipment Claim?
+A customer says five pallets arrived. Your shipping record says six left. Before anyone assumes where the sixth pallet went, ask a simpler question: What can you actually verify?Video can help narrow down where to look. But a truck leaving the yard and a pallet sitting by the dock are two diff [...]
+Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Markets
 11/30/2026
 Could Your Airport Team Hand Off the Right Video?
 A useful video handoff starts with clear camera names, aligned timestamps and a tested way to share the relevant clip.A traveler reports that a bag went missing somewhere between the ticketing hall and the curb. They remember roughly when, but not where they last saw it. The first officer can [...]
@@ -404,8 +408,4 @@ The doors are locked, the lights are on a timer and most employees are away. If 
 Posted by: Mark Espenschied in Educational, Technology, Thought Leadership
 11/16/2026
 Can Your Warehouse Video Follow a Shipment from Dock to Door?
-Connected views of receiving, staging and loading help teams trace a shipment through the warehouse.A shipment is short. The paperwork says the cartons left the building, but the customer reports something different. Can your team follow those cartons through picking, staging and loading—or [...]
-Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Markets
-11/11/2026
-Could Your Facility's Video Follow an Incident from Start to Finish?
-Purposeful views connect controlled entrances, storage and handling areas for later review.A carton leaves secure storage. A delivery arrives at a side entrance. A discrepancy appears during an inventory review. Can an authorized reviewer follow what happened across 
+Connected views of receiving, staging and loading help teams trace a shipment through the warehouse.A shipment is short. The paperwork says the cartons left the building, but the customer reports something different. Can your team follow those cartons through picking, staging and 

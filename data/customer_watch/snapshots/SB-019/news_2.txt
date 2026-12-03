@@ -1,4 +1,4 @@
-# SB-019 aetektec.com · news_2 · https://www.aetektec.com/News/Details/40 · fetched 2026-12-01T19:35:38Z · HTTP 404
+# SB-019 aetektec.com · news_2 · https://www.aetektec.com/News/Details/40 · fetched 2026-12-03T00:43:43Z · HTTP 404
 AETEK - Page not found
 linkedin
 Youtube
@@ -35,7 +35,7 @@ Downloads
 Contact us
 ×
 Inquiry
-2026/12/01
+2026/12/03
 Name
 Phone number
 Email

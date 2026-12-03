@@ -1,4 +1,4 @@
-# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
 NSI | Blog
 English
 Français
@@ -103,6 +103,7 @@ CAT6 Cable
 CAT6 Outdoor
 CAT6 Plenum FT6
 CAT6 Riser FT4
+CAT6 Shielded
 CAT5E Cable
 CAT5E Outdoor
 CAT5E Plenum FT6
@@ -262,6 +263,7 @@ Protex
 Rack-A-Tiers
 Rave
 RBtec
+RG6 Cable
 Safenet
 SECO-LARM
 Simply45

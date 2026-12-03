@@ -1,18 +1,18 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Alarms & Security
 Wired Routers
+Alarms & Security
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
 Indoor Access Points
-Outdoor Access Points
 Fibre Networking
+Outdoor Access Points
 Audio Visual
 Switching
 Power & UPS
@@ -31,15 +31,15 @@ Login/Register
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Alarms & Security
 Wired Routers
+Alarms & Security
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
 Indoor Access Points
-Outdoor Access Points
 Fibre Networking
+Outdoor Access Points
 Audio Visual
 Switching
 Power & UPS
@@ -110,9 +110,9 @@ Outdoor FTP Cable
 Coaxial Cable (RG59)
 UltraLAN Ethernet Patch Cords Show All
 Termination Hardware Show All
+RJ45 Connectors
 RJ45 Boots
 Crimping Tools
-RJ45 Connectors
 Wall Plates / Keystones / Surface Boxes Show All
 Trunking Show All
 Network Tools & Testers Show All
@@ -230,7 +230,7 @@ Cudy USB Adapters 2 products
 Cudy Switches 14 products
 Shop All Cudy Products
 DTECH HDMI Extenders 6 products
-DTECH HDMI Cables 8 products
+DTECH HDMI Cables 7 products
 DTECH HDMI Fibre Cables 5 products
 DTECH HDMI Adapters 3 products
 DTECH HDMI Splitters 3 products
@@ -293,10 +293,10 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
+Ubiquiti UniFi Protect 3 products
 Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products
-Ubiquiti UniFi Protect 3 products
 Ubiquiti UniFi Access Points 16 products
 Ubiquiti UniFi Switches 25 products
 Ubiquiti UniFi Gateways 9 products
@@ -312,6 +312,7 @@ Screwdrivers & Tool Sets 7 products
 Ratchet Sets 3 products
 Miscellaneous Tools 2 products
 Shop All UF-Tools Products
+Fibre Relocation Kits 4 products
 UltraLAN Antennas 5 products
 UltraLAN Brackets 10 products
 UltraLAN Cabinet Accessories 33 products
@@ -401,9 +402,9 @@ Outdoor FTP Cable
 Coaxial Cable (RG59)
 UltraLAN Ethernet Patch Cords Show All
 Termination Hardware Show All
+RJ45 Connectors
 RJ45 Boots
 Crimping Tools
-RJ45 Connectors
 Wall Plates / Keystones / Surface Boxes Show All
 Trunking Show All
 Network Tools & Testers Show All
@@ -481,4 +482,4 @@ Tools Show All
 Consumables Show All
 Shop All Installation Essentials Products
 Software Show All
-Deals and Clearance Items Show All
+D

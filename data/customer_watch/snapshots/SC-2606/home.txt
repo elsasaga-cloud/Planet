@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-03T00:43:43Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -130,15 +130,15 @@ PLC with 24 digital inputs of 24Vdc with high speed (200KHz), medium high (20KHz
 (0)
 $349.12
 In stock.
-LP1025D-24S
-Power source AC -> DC, 24V, 1A 25w. DIN rail mounting or with screws, input voltage: 90 ~ 264VAC, 127 ~ 380VDC. Input frequency: 47 ~ 63Hz
-(0)
-$15.88
-In stock.
 SDS1204X-E
 Oscilloscope, 200 MHz;4 channels; 1 GSa/s; 14 M memory depth; 100,000 wfm/s waveform capture rate; 7 display (800*480 pixels); SPO technology,1Mpts FFT,Serial bus triggering and decode (Standard), supports IIC, SPI, UART, RS232, CAN, and LIN;Support MSO, UUSB AWG,Bode Plot;USB WIFI;
 (0)
 $775.00
+In stock.
+LP1025D-24S
+Power source AC -> DC, 24V, 1A 25w. DIN rail mounting or with screws, input voltage: 90 ~ 264VAC, 127 ~ 380VDC. Input frequency: 47 ~ 63Hz
+(0)
+$15.88
 In stock.
 Z109REG2-1
 High performance universal converter, programmable via MicroUSB/App

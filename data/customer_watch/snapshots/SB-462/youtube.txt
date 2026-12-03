@@ -1,9 +1,12 @@
-# SB-462 Eter biometric technologies Srl · youtube · https://www.youtube.com/@eterbiometric2178 · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-462 Eter biometric technologies Srl · youtube · https://www.youtube.com/@eterbiometric2178 · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T09:22:54+00:00	Case study: Spanish food manufacturer ALBO builds smarter manufacturing with Hikvision	https://www.youtube.com/watch?v=vb7pLTMOa9k
+2026-12-02T08:22:34+00:00	Beyond the Spotlight | Intelligent Vehicle Solutions	https://www.youtube.com/watch?v=F8iBWRQX_So
+2026-12-02T01:54:51+00:00	SMB Exhibition Board Explanation-Shops	https://www.youtube.com/watch?v=U0kn4EvgB8g
 2026-12-01T08:28:25+00:00	Ask HIKO: Faster Video Search with Hik-Connect V7.0 Video Q&A	https://www.youtube.com/shorts/CxDRCuH361Y
 2026-11-30T21:00:29+00:00	HPP Designer: Wireless Alarm Placement Simulation	https://www.youtube.com/watch?v=qPwwj2gIzNg
 2026-11-30T21:00:22+00:00	HPP Designer: Generate project proposals in one go 20261125	https://www.youtube.com/watch?v=7ejY3RVZbnU
 2026-11-30T21:00:16+00:00	HPP Designer: Calculate HDD capacity in seconds 20261125	https://www.youtube.com/watch?v=2j3D71AIfFU
-2026-11-30T08:03:40+00:00	Beyond the Spotlight | Conversations with Hikvision's Product Leaders - Portable & PDA Products	https://www.youtube.com/watch?v=mo6teizGR1I
+2026-11-30T08:03:40+00:00	Beyond the Spotlight | Portable & PDA Products	https://www.youtube.com/watch?v=mo6teizGR1I
 2026-11-27T06:32:19+00:00	Meet AI Summary in Hik-Connect V7.0	https://www.youtube.com/shorts/hDQmohJLqWQ
 2026-11-27T03:52:21+00:00	HPP Designer: AI Enabled Wall Detecion	https://www.youtube.com/watch?v=_f6koj0vzCc
 2026-11-25T09:20:35+00:00	Amazing Guanlan-Hikvision Driver Status Monitoring IP Camera	https://www.youtube.com/watch?v=2k8u19odPEs
@@ -11,6 +14,3 @@
 2026-11-25T03:33:21+00:00	🏢 What does a smooth-running, secure office really need? 🤔	https://www.youtube.com/watch?v=IfbzRnlK_wQ
 2026-11-24T09:17:25+00:00	Unboxing Hikvision AOV SolarVu™ camera with Live Guard!	https://www.youtube.com/watch?v=PqjDGNCNLjM
 2026-11-24T08:04:32+00:00	Hikvision Acoustic Lab	https://www.youtube.com/watch?v=cMi2IdW-tYU
-2026-11-24T03:11:01+00:00	【One Prompt, Full Action: How HIKO Automates Hik-Connect 7.0】	https://www.youtube.com/shorts/vCD7GRsiJTs
-2026-11-23T10:09:30+00:00	🏢 How do you secure a condominium, from the front gate to the control room? 🤔	https://www.youtube.com/shorts/lN8QzCXc8V0
-2026-11-20T08:07:47+00:00	Star Voices EP03 | To Installers Around the World	https://www.youtube.com/shorts/lD4K5MbxhEE

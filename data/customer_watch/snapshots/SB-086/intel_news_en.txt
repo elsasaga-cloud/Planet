@@ -1,7 +1,7 @@
-# SB-086 TAILYN · intel_news_en · https://news.google.com/rss/search?q=%22Tailyn%20Technologies%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-01T19:35:38Z · HTTP 200
-Thu, 26 Nov 2026 05:30:12 GMT	Tailyn Technologies, Inc. (5353) Stock News Today - TipRanks	https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBVWk1NDgxVTN4a1N0XzhUTGpPZTNMTFlneXZoWW1Bb3pWaVl5ZEh4M1BJRm1RYjgyTTFyMmRUYXlITmhiVjZPaTV4bTRwNG5YRGpDa1R5bzhYdEI2S0NF?oc=5
-Mon, 01 Jan 2018 21:50:58 GMT	Tailyn Technologies, Inc. (5353.TWO) company profile and facts - Yahoo Finance - Yahoo Finance Singapore	https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BZzRDSkszWlZMWjlUY0ViVnZObnRhSk1xTEE3anVSTlVYVWZ5UDNxbmlZQUxzRFp5cUcwTl92LV9Bam9YRHRTLVU0MWNuakhTTW5BZDY1WEg3SDVsSGFzTl9B?oc=5
-Wed, 29 Oct 2025 22:58:47 GMT	7854 Stock Price and Chart — TPEX:7854 - TradingView	https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJM0pxS3B0azBjcDdvVEgySWpaRmYzSERZaEJsR3RJM2RtZ1VJWF95NG9MTmEyMk5jeHhSSFZHUUc3aTVvX2RSV0MxWVRMRVF5OE5TTkNwSTJaQQ?oc=5
-Thu, 30 Sep 2021 15:27:06 GMT	7402 Stock Price and Chart — TPEX:7402 - TradingView	https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0Nmplb3lFQldzR0RUQmtQQ2tHVmh2N3FMNHBMLUJ2MExTUmVqekI3QnplS0tzVFFMLTNCeFBEVWlJZXo1X2JQbXZpekl0VFBtNWJFVDVIbzJtdw?oc=5
-Tue, 08 May 2018 01:23:53 GMT	Jorjin Technologies Inc. (4980.TWO) stock price, news, quote and history - Yahoo Finance Singapore	https://news.google.com/rss/articles/CBMiV0FVX3lxTE5UaWhudW9qOTY1a2xrX0RfSS1PandmS2p2alJfOEItcTFORHk2cHN1dDY1RnZXSmlodUpXY3VtTExoYXJDNl94d3NDTTFVeDZNQ3J0Z2dQdw?oc=5
-Wed, 22 Sep 2021 03:40:40 GMT	6465 Stock Price and Chart — TPEX:6465 - TradingView	https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GcUl2dHZJX25wdXJDQ04zU2ZyVTctTW9LNHpsQ1lfQVR4eGZxMFA1Tk9Eb0RpZXNLdEVFZTdTdkpYRzJZV25PVHlpckxSYnMtblBKYUFNUEpZQQ?oc=5
+# SB-086 TAILYN · intel_news_en · https://news.google.com/rss/search?q=%22Tailyn%20Technologies%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-03T00:43:43Z · HTTP 503
+Sorry... G o o g l e
+Sorry...
+We're sorry...
+... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
+See Google Help for more information.
+Google Home

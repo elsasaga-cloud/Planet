@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · sitemap · https://powerbizt.hu/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · sitemap · https://powerbizt.hu/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
 	https://powerbizt.hu/termekek/2044
 	https://powerbizt.hu/termekek/2052f
 	https://powerbizt.hu/termekek/2052m
@@ -40,7 +40,6 @@
 	https://powerbizt.hu/termekek/pcsh6
 	https://powerbizt.hu/termekek/ptcsh6
 	https://powerbizt.hu/termekek/tampervf
-	https://powerbizt.hu/termekek/tl-wr841n
 	https://powerbizt.hu/termekek/trachsz4
 	https://powerbizt.hu/termekek/trachsz5
 	https://powerbizt.hu/termekek/trachsz6
@@ -94,6 +93,8 @@
 	https://powerbizt.hu/termekek/am56-le250
 	https://powerbizt.hu/termekek/kit-smart
 	https://powerbizt.hu/termekek/alta-ap6
+	https://powerbizt.hu/termekek/kvm-switch-s-2pc-usb
+	https://powerbizt.hu/termekek/aten-usb2-0-switch-4x1-us421a
 	https://powerbizt.hu/termekek/apc-amc2-2wcf
 	https://powerbizt.hu/termekek/bosch-apc-amc2-4r4cf
 	https://powerbizt.hu/termekek/apc-amc2-4wcf
@@ -325,7 +326,10 @@
 	https://powerbizt.hu/termekek/rf-meteo230
 	https://powerbizt.hu/termekek/dgs-1210-10pe
 	https://powerbizt.hu/termekek/dgs-1210-20
+	https://powerbizt.hu/termekek/dh-tc31-usb-3-0-type-c-to-rj45-adapter
+	https://powerbizt.hu/termekek/dh-tc35-5-in-1-usb-3-1-type-c-to-hdmi-usb-3-0
 	https://powerbizt.hu/termekek/dahua-tsfp-850-mmf-sfp-modul
+	https://powerbizt.hu/termekek/dahua-dh-tc39-9-az-1-ben-usb-3-1-type-c-rol-usb-3
 	https://powerbizt.hu/termekek/dahua-ac12
 	https://powerbizt.hu/termekek/as4300-24gt4gf
 	https://powerbizt.hu/termekek/as5500-24gt4xf-370
@@ -347,11 +351,4 @@
 	https://powerbizt.hu/termekek/asc4202c-d
 	https://powerbizt.hu/termekek/asc4204b-s
 	https://powerbizt.hu/termekek/asc4204c-d
-	https://powerbizt.hu/termekek/dh-awa6220
-	https://powerbizt.hu/termekek/dh-awa6220-o
-	https://powerbizt.hu/termekek/dh-awa6220-w
-	https://powerbizt.hu/termekek/dh-awa6330-c
-	https://powerbizt.hu/termekek/dahua-ax15m
-	https://powerbizt.hu/termekek/dahua-ax18
-	https://powerbizt.hu/termekek/ax18-v2-eurde
-	https://powerbizt.hu
+	https://powerbizt.hu/ter

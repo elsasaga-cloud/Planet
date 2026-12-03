@@ -1,4 +1,4 @@
-# SB-831 actelis.com · news_1 · https://actelis.com/support/actelis-publications/articles/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-831 actelis.com · news_1 · https://actelis.com/support/actelis-publications/articles/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Articles & Blog Posts Archives | Actelis Networks
 Skip to content
 [email protected]
@@ -151,6 +151,9 @@ Articles & Blog Posts
 Home >
 Actelis News & Publications >
 Articles & Blog Posts
+Reviving Copper: GL900 Technology Offers New Hope for Broadband in Europe’s MDUs
+How Gigabit over Copper Could Bridge the Digital Divide in Hotels and Apartment Blocks Published December 2, 2026 The Problem: Europe’s MDUs Are Caught in a Connectivity Gap Across Europe,…
+Continue Reading Reviving Copper: GL900 Technology Offers New Hope for Broadband in Europe’s MDUs
 Comparative Analysis of G.hn and MoCA 2.5 for Broadband Access Networks
 Evaluating Coaxial Infrastructure Solutions in Multi-Dwelling and Brownfield Environments Published December 7, 2025 Executive Summary The reutilization of existing coaxial infrastructure for gigabit broadband access is increasingly appealing in multi-dwelling…
 Continue Reading Comparative Analysis of G.hn and MoCA 2.5 for Broadband Access Networks
@@ -172,9 +175,6 @@ Starts Now
 Five FTTH Myths
 Fiber-to-the-Extension-Point (FTTep) Delivers Gigabit Alternative By Tom Starr Fiber-to-the-Home (FTTH) has become so popular that many policy makers, regulators, and service providers believe that FTTH is the only way to…
 Continue Reading Five FTTH Myths
-A Better Quality of Life with ITS, IoT, Smart Applications Driven by Hybrid Fiber-Copper
-Innovations in Intelligent Traffic Systems (ITS), IoT, and smart applications are challenging existing infrastructure. This article will discuss these challenges and their potential solutions. As rapid urbanization occurs, transportation authorities…
-Continue Reading A Better Quality of Life with ITS, IoT, Smart Applications Driven by Hybrid Fiber-Copper
 1
 2
 3

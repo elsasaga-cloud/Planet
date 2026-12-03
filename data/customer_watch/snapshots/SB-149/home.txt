@@ -1,95 +1,266 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-01T19:35:38Z · HTTP 200
-Klasnet – Fiber Optik Kablolama Kamera Network Güvenlik
-info@klasnet.com.tr
-+90 224 443 55 27
-Fiber Optik Kablolama Kamera Network Güvenlik
-Toggle menu
-Anasayfa
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
+YÜKLENİYOR…
+İçeriğe geç
+Bizi Arayın +90 224 443 55 27
+E-posta info@klasnet.com.tr
+Adres Nilüfer / Bursa
+Pazartesi – Cumartesi  –
 Hakkımızda
-Vizyonumuz
-Misyonumuz
-HİZMETLERİMİZ
+Hizmetler
+Veri Merkezi
+4 hizmet
+Network & Altyapı
+6 hizmet
+UPS & Yedekleme
+2 hizmet
+İzleme & Güvenlik
+4 hizmet
+Veri Merkezi
+Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
+Anahtar Teslim Veri Merkezi Çözümleri
+Sistem Odası ve Kenar Nokta Çözümleri
+Sistem Odası ve Data Center İyileştirme
+Micro Data Center Çözümleri
+Network & Altyapı
+Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
 Fiber Optik Kablolama
-Fiber Optik Sonlandırma
-Kamera Güvenlik Sistemleri
-Elektrik Zayıf Akım İşleri
+Fiber Optik Sonlandırma ve Fusion Ek
+Bakır Yapısal Kablolama (Cat6 / Cat6A)
+Elektrik Zayıf Akım Sistemleri
+UPS ve Şebeke Altyapı Çözümleri
+Kazı, Ankraj ve Yer Altı Kablolama
+UPS & Yedekleme
+Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
+Kesintisiz Güç Kaynağı (UPS) Sistemleri
+Network Yedekleme Sistemleri
+İzleme & Güvenlik
+IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
+IP / CCTV Güvenlik Kamera Sistemleri
+Çevresel Koşulları İzleme Sistemleri
+Yangın Algılama Sistemleri
+Yangın Söndürme Sistemleri
+Keşif & teklif
+Projenizi yerinde görelim.
+Bursa ve çevresinde ücretsiz keşif; ölçüm ve raporla birlikte net teklif.
+Teklif Al
++90 224 443 55 27
+Tüm hizmetler →
+Ücretsiz keşif: +90 224 443 55 27
+Referanslar
+Blog
 İletişim
-KLASNET İLETİŞİM VE GÜVENLİK
-Profesyonel Fiber
-Optik Kablolama
-İLETİŞİM
-KLASNET İLETİŞİM VE GÜVENLİK
-Kamera Güvenlik
-Sistemleri
-İLETİŞİM
+Teklif Al
 Anasayfa
-HAKKIMIZDA
-Klasnet İletişim ve Güvenlik
-Ağ teknolojileri ve düşük akım elektrik işlerinde anahtar teslim projeler üreterek, müşterilerimizin bilişim teknoloji alanında ihtiyaç duyduğu tüm konulara yardımcı oluyoruz. Yüzde yüz müşteri memnuniyetini hedefleyerek gelecekte ortaya çıkabilecek zor problemler hakkında ön çalışmalar yaparak her geçen gün kendimizi geliştirmeye devam ediyoruz. Sektördeki 14 yıllık tecrübemizin verdiği güven ile 2021 yılında ticari faaliyetlerimize başlamış bulunmaktayız.
-Klasnet iletişim ve Güvenlik, sahip olduğu deneyimli kadrosu ile müşteri memnuniyetini en yüksek derecede Branch Warren and Steroids sağlamaya özen göstermektedir. Müşterilerimize kaliteli ve hızlı servisler ile destek olurken nokta atışı çözümler üretmeyi hedef olarak belirlemiş bulunmaktayız.
-15
-Yılı Aşkın Sektör Tecrübesi
+Hakkımızda
+Hizmetler
+Tüm hizmetler
+Veri Merkezi
+Network & Altyapı
+UPS & Yedekleme
+İzleme & Güvenlik
+Referanslar
+Blog
+İletişim
+Teklif Al
++90 224 443 55 27
+English
++90 224 443 55 27
+Teklif Al
+Fiber optik kablolama ve OTDR ölçümü
+Fiber optik altyapınızı kuruyor, sonlandırıyor ve OTDR ölçümüyle teslim ediyoruz.
+Binalar ve kampüsler arası fiber optik omurga kurulumu, Fusion ek ve LC / SC / MTP sonlandırma hizmetleri sunuyoruz. Her hat, teslimden önce OTDR ile ölçülmekte; ek kaybı, konnektör kaybı ve hat uzunluğu raporlanmaktadır.
+Teklif Al
++90 224 443 55 27
+Fusion ek ve düşük kayıplı sonlandırma
+Her fiber hat için OTDR ölçüm raporu
+Fiber arızalarında Bursa genelinde hızlı müdahale
+Fusion ek işleminde iki fiberin çıplak uçları V-yatağa yerleştirilir; cihaz, çekirdekleri kamera ile hizalayarak elektrot arkıyla eritip birleştirir. Her ekin tahmini kaybı ekranda görüntülenir; ölçülen değer OTDR raporunda doğrulanır.
+Fusion ek
+Cat6 / Cat6A yapısal kablolama ve Fluke testi
+Bakır kablolamanızı kuruyor, sonlandırıyor ve Fluke sertifikasıyla teslim ediyoruz.
+Ofis, fabrika ve kampüs binalarında Cat6 / Cat6A yatay kablolama, patch panel ve priz sonlandırma, kabinet düzenleme ve etiketleme hizmetleri sunuyoruz. Her hat, teslimden önce Fluke DSX sertifika cihazıyla TIA-568 limitlerine göre test edilmekte; kablo haritası, uzunluk, NEXT ve geri dönüş kaybı değerleri raporlanmaktadır.
+Teklif Al
++90 224 443 55 27
+Cat6 / Cat6A yatay kablolama ve patch panel sonlandırma
+Her hat için Fluke DSX sertifika raporu (TIA-568)
+Kabinet düzenleme, etiketleme ve dokümantasyon
+k = $el.clientWidth / 800).observe($el)" :style="`--k:${k}`" role="img" aria-label="Her hat Fluke DSX ile iki ucundan test edilir: cihaz kablo haritasını, uzunluğu, ek kaybını, NEXT ve geri dönüş kaybını TIA-568 limitlerine göre ölçer. Her hattın sonuç raporu LinkWare ile düzenlenir ve teslim dosyasına eklenir.">
+⌂ DSX-8000
+PROJE: KLASNET 1 ✓
+TIA Cat 6A Channel · T568B
+Sonraki Kimlik: RCK3-W001 RCK3-W002 RCK3-W003
+✓ TEST
+İLERLEME
+Ağ yapılandırılıyor... Test ediliyor...
+İPTAL
+RCK3-W001 RCK3-W002 RCK3-W003
+BAŞARILI
+KABLO HARİTA PERFORMANS
+T568B ✓
+1 1
+2 2
+3 3
+4 4
+5 5
+6 6
+7 7
+8 8
+S S
+✓ TEST
+Her hat Fluke DSX ile iki ucundan test edilir: cihaz kablo haritasını, uzunluğu, ek kaybını, NEXT ve geri dönüş kaybını TIA-568 limitlerine göre ölçer. Her hattın sonuç raporu LinkWare ile düzenlenir ve teslim dosyasına eklenir.
+Sertifika testi
+IP / CCTV kamera ve kayıt sistemleri
+Güvenlik kameralarınızı kuruyor, ayarlıyor ve kayıt sistemiyle teslim ediyoruz.
+Fabrika, ofis, site ve otoparklarda kamera yerleşim projesi, IP kamera montajı, PoE switch ve NVR kurulumu, fiber ile uzak noktalara bağlantı hizmetleri sunuyoruz. Her sistem teslimden önce sahada devreye alınmakta; bölge ihlali, çizgi geçme ve plaka tanıma kuralları ayarlanmakta, kayıt süresi ve uzaktan izleme test edilmektedir.
+Teklif Al
++90 224 443 55 27
+Kör noktasız kamera yerleşim projesi ve montaj
+NVR kayıt, PoE switch ve mobil uygulamadan canlı izleme
+Bölge ihlali, çizgi geçme ve plaka tanıma analizleri
+D1 ANA GİRİŞ
+D2 OTOPARK
+D3 SİSTEM ODASI
+D4 ÇEVRE
+8 TB
+03-12-2026
+REC
+4/4
+IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.
+Canlı izleme
+Kullandığımız markalar
+15 +
+Yılı aşkın tecrübe
+1.400 +
+Tamamlanan proje
+700 +
+Memnun müşteri
+10 +
+Uzman personel
+Çözümlerimiz
+Uçtan uca altyapı çözümleri
+Fiber optik omurgadan sistem odasına, kamera sistemlerinden yangın güvenliğine kadar bilişim altyapınızı tek elden kuruyoruz.
+Veri Merkezi
+Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
+Anahtar Teslim Veri Merkezi Çözümleri
+Kabin yerleşiminden enerji, soğutma, kablolama ve izlemeye kadar veri merkezinizi tek elden tasarlayıp kuruyor...
+Sistem Odası ve Kenar Nokta Çözümleri
+Ofis, fabrika ve şubeleriniz için güvenli, düzenli ve izlenebilir sistem odaları ve kenar (edge) noktaları kur...
+Sistem Odası ve Data Center İyileştirme
+Karmaşık kablolamayı, verimsiz soğutmayı ve yetersiz enerji altyapısını mevcut sistemi durdurmadan düzenliyoru...
+Micro Data Center Çözümleri
+Soğutma, UPS, yangın söndürme ve izlemeyi tek kabinde birleştiren, hızlı kurulan kompakt veri merkezleri.
+Network & Altyapı
+Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
 Fiber Optik Kablolama
-Fiber optik kablolama yapmayı düşünüyorsanız deneyimli ekibimiz ile bir tık uzağınızdayız.
-DETAYLI BİLGİ
+Binalar, kampüsler ve fabrikalar arası yüksek hızlı, uzun mesafeli ve kesintisiz fiber optik omurga altyapısı.
+Fiber Optik Sonlandırma ve Fusion Ek
+Fusion ek makinesiyle düşük kayıplı ek, patch panel / ODF sonlandırma ve OTDR ölçümü.
+Bakır Yapısal Kablolama (Cat6 / Cat6A)
+Ofis ve fabrikalarınız için standartlara uygun, test edilmiş ve sertifikalandırılmış Cat6 / Cat6A / Cat7 kablo...
+Elektrik Zayıf Akım Sistemleri
+Data, telefon, kamera, kartlı geçiş, seslendirme ve diğer zayıf akım altyapılarının proje ve uygulaması.
+UPS ve Şebeke Altyapı Çözümleri
+Kritik yükleriniz için temiz, dengeli ve yedekli enerji dağıtım altyapısı.
+Kazı, Ankraj ve Yer Altı Kablolama
+Binalar ve sahalar arası fiber hatlar için kazı, boru döşeme, ek odası ve yer altı kablo çekimi.
+UPS & Yedekleme
+Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
+Kesintisiz Güç Kaynağı (UPS) Sistemleri
+Online UPS seçimi, kurulumu, akü değişimi ve periyodik bakım hizmetleri.
+Network Yedekleme Sistemleri
+Yedekli hat, yedekli omurga ve otomatik geçiş çözümleriyle ağınızın kesintisiz çalışması.
+İzleme & Güvenlik
+IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
+IP / CCTV Güvenlik Kamera Sistemleri
+Keşif, proje, kurulum ve uzaktan izleme ile uçtan uca IP kamera güvenlik çözümleri.
+Çevresel Koşulları İzleme Sistemleri
+Sistem odanızda sıcaklık, nem, su baskını, duman ve kapı durumunu 7/24 izleyip anında alarm.
+Yangın Algılama Sistemleri
+Adresli ve konvansiyonel yangın algılama ve alarm sistemlerinin projelendirilmesi ve kurulumu.
+Yangın Söndürme Sistemleri
+Sistem odaları ve elektrik panoları için gazlı otomatik yangın söndürme çözümleri.
+Ekibimiz 15 + yıldır sahada görev yapmaktadır. Bugüne kadar 1.400 + proje tamamlanmış ve 700 + firmaya hizmet verilmiştir.
+Çalışma sürecimiz
+Keşiften teslimata dört adım
+1
+Ücretsiz keşif
+Sahayı yerinde inceleyerek ihtiyaçlarınızı belirleriz.
+2
+Proje ve teklif
+Ayrıntılı proje ve şeffaf bir fiyat teklifi hazırlarız.
+3
+Uygulama
+Planlanan takvim doğrultusunda, düzenli ve özenli işçilikle kurulumu gerçekleştiririz.
+4
+Test ve teslim
+Test raporları ve dokümantasyon ile teslim ederiz.
+Neden Klasnet?
+Standartlara uygun, test edilmiş ve belgelenmiş işçilik
+Deneyimli ekip
+15 yılı aşkın saha deneyimine sahip, sertifikalı teknik kadromuzla hizmet veriyoruz.
+Planlı çalışma
+Keşif, projelendirme, uygulama ve test adımları önceden planlanır; iş süreçleriniz kesintiye uğramaz.
+Test ve raporlama
+Fiber hatlar OTDR, bakır hatlar Fluke cihazlarıyla test edilir ve sonuçlar raporlanır.
+Hızlı destek
+Bursa ve çevresinde arıza durumlarında hızlı müdahale sağlanır.
+Uyduğumuz standartlar
+ISO/IEC 11801 ve TIA-568
+Bakır ve fiber yapısal kablolama
+TIA-598
+Fiber renk kodları ve etiketleme
+TIA-942 ve EN 50600
+Veri merkezi tasarımı
+KVKK
+Kamera kayıtları ve kişisel veriler
+Blog
+Sektörden bilgiler
+Tümünü gör
+Fiber Optik
+27 Ekim 2026
+1 dk okuma
+Single-Mode ve Multi-Mode Fiber Arasındaki Farklar
+Projeniz için doğru fiber tipini seçmek; mesafe, hız ve bütçe açısından büyük fark yaratır. İki tip arasındaki temel farkları özetledik.
+Yapısal Kablolama
+20 Ekim 2026
+1 dk okuma
+Ofisiniz İçin Cat6 mı Cat6A mı?
+Yeni bir ofis kablolaması planlıyorsanız Cat6 ile Cat6A arasındaki farkları bilmek, uzun vadede doğru yatırımı yapmanızı sağlar.
+Veri Merkezi
+13 Ekim 2026
+1 dk okuma
+Sistem Odasında İdeal Sıcaklık ve Nem Değerleri
+Sunucularınızın ömrü, sistem odanızın iklimine bağlıdır. ASHRAE önerilerine göre ideal değerleri ve izleme yöntemlerini anlattık.
+Projeniz için ücretsiz keşif ve fiyat teklifi alın
+Formu doldurun; uzman ekibimiz en kısa sürede sizinle iletişime geçecektir.
++90 224 443 55 27
+Teklif Al
+WhatsApp
+Bursa merkezli; yapısal kablolama, fiber optik, veri merkezi ve güvenlik sistemlerinde anahtar teslim çözüm ortağınız.
+Hızlı bağlantılar
+Hakkımızda
+Referanslar
+Blog
+İletişim
+Teklif Al
+Hizmetler
+Veri Merkezi
+Network & Altyapı
+UPS & Yedekleme
+İzleme & Güvenlik
 Fiber Optik Sonlandırma
-Fiber optik sonlandırma ile alakalı kaliteli hizmet almak için bizimle iletişime geçebilirsiniz.
-detaylı bilgi
-Kamera Güvenlik Sistemleri
-Kamera sistemleri ve Kamera için bizimle iletişime geçebilirsiniz.
-detaylı bilgi
-Elektrik Zayıf Akım işleri
-Elektrik zayıf akım işleri ile alakalı kaliteli hizmet için bize ulaşabilirsiniz.
-detaylı bilgi
-KLASNET İLETİŞİM VE GÜVENLİK
-Bizi Tercih Etmeniz İçin
-Bazı Nedenler
-01
-Tecrübeli Ekip
-Personellerimizin Her Biri Alanında Uzman
-02
-Planlı Çalışma
-Projelerinizi Zamanında Teslim Ediyoruz
-03
-%100 Memnuniyet
-Projelerimizde Önceliğimiz Sizlerin Memnuniyeti
-KLASNET İLETİŞİM VE GÜVENLİK
-Neler Yaptık?
-10
-+
-Uzman Personel
-20
-+
-Sektörel Hizmet
-1400
-+
-Tamamlanmış Proje
-700
-+
-Mutlu Müşteri
-Adresimiz
-Üçevler Mah. Dumlupınar Cad.
-120 A Nilüfer/BURSA
-Bize Ulaşın
-+90 224 443 55 27
-Email
-info@klasnet.com.tr
-Kurumsal
-Ağ teknolojileri ve düşük akım elektrik işlerinde anahtar teslim projeler üreterek, müşterilerimizin bilişim teknoloji alanında ihtiyaç duyduğu tüm konulara yardımcı oluyoruz.
-Hızlı Erişim
-Anasayfa
-Hakkımızda
-Hizmetlerimiz
 İletişim
+Üçevler Mah. Dumlupınar Cad. No: 120 A, Nilüfer / BURSA
++90 224 443 55 27 +90 546 546 37 43
 info@klasnet.com.tr
-+90 224 443 55 27
-Üçevler Mah. Dumlupınar Cad. 120 A Nilüfer/BURSA
-Konum
-Copyright © 2026
-. Tüm Hakları Saklıdır.
-Anasayfa
-Hakkımızda
-Hizmetlerimiz
-İletişim
-HEMEN ARA
-×
+Pazartesi – Cumartesi:  –
+© 2026 Klasnet İletişim ve Güvenlik. Tüm hakları saklıdır.
+Klasnet tarafından bolca kahve eşliğinde üretilmiştir.
+KVKK
+Çerez Politikası
+Bizi Arayın
+WhatsApp
+Teklif Al
+Sitemizde yalnızca zorunlu çerezler kullanılmaktadır. Ayrıntılar için Çerez Politikası .
+Tamam

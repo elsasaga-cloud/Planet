@@ -1,4 +1,4 @@
-# SB-247 jpg.lt · home · https://jpg.lt/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-247 jpg.lt · home · https://jpg.lt/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Vaizdo stebėjimo ir apsaugos sistemų sprendimai Jums - jpg.lt
 Vaizdo stebėjimas
 Vaizdo stebėjimo sistemos
@@ -91,14 +91,15 @@ Tinklas: 4G
 Tipas: Profesionalus
 Į krepšelį
 Turime sandėlyje
-GPS seklys Teltonika ATC700-4G
-€ 59.29 € 70.18
-IP klasė: IP68
-Išmatavimai: 62 x 54 x 20 mm
-Maitinimas: Vidinis 1000 mAh , Išorinis USB-C
-Paskirtis: Nešiojamas , Universalus
-Tinklas: 4G
-Tipas: Profesionalus
+PFA130-E-B juoda
+€ 21.35
+• Padidinta montavimo bazė laidams paslėpti.
+• Aliuminis ir SECC.
+• 124mmx41mm.
+• IP66.
+• Apkrova: 3kg.
+• Svoris: 0.35kg.
+• Spalva: juoda.
 Į krepšelį
 Turime sandėlyje
 Apie

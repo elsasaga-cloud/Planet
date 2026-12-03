@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 November 2026
@@ -362,86 +362,85 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-RAMCRO – Security & Amp; Sound (#18-4c-BC-CMR)
+COMMSCOPE Fiber Optic Cable, 24-fiber, OS2,HDPE, loose tube, gel-filled, black – 2-599690-4
 Copper
-Corning – VOLOCK6UHV Cat6 UTP RJ45 Jack ? 3 Entry White Module
-⃁ 8.97
+RAMCRO – Security & Sound 3 Conductor 18 AWG BC LSZH Eca
 Copper
-SIEMON – Cat 6 UTP Stranded Modular Patch Cord, 3 Mtr, White
-⃁ 45.00
+RAMCRO – Cat 6 U/UTP Solid Horizontal Cable, 4-pair, 23 AWG
+⃁ 830.00
 Copper
-HUBBELL – Speed Gain Category 6 Slim Patch Cord, 7ft (2.1m), Blue
-⃁ 16.00
+BUINE NETWORKS – Cat6 U/UTP 23AWG 4Pair, 305M, LSZH Blue
 Copper
-COMMSCOPE – GigaSPEED X10D? 360GS10E-LBL-10FT Solid Low Smoke Zero Halogen Cordage Modular Patch Cord ,10 Feet, White
+COMMSCOPE – NETCONNECT? Cat 6A S/FTP RJ45 Patch Cord, LSZH, RED, 1M
+⃁ 36.00
 Copper
-LEVITON – eXtreme? 6+ Cat 6 UTP Patch Cord, RJ45 to RJ45, 3 ft (0.9 m), Grey
-⃁ 13.50
+LEVITON – Cat 6A Patch Cord ? F/UTP, 1 Meter, LSZH Jacket, Grey
+⃁ 75.00
 Adaptors
-LEVITON – Fiber-to-the-Home Point of Entry Box, SC/APC Adapter
+MERCUSYS – AC1300 Nano Wireless Dual Band USB Adapter
 ⃁ 30.00
 Cabinet Accessories
-BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 50 Pieces
+LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
+⃁ 128.00
 CCTV
-Buine Network – 4MP 4G Sim Card QHD Solar Outdoor Surveillance Camera
-⃁ 600.00 Original price was: ⃁600.00. ⃁ 250.00 Current price is: ⃁250.00.
+VIVOTEK – SC9133 Onboard AI Camera
+⃁ 6,187.50
 CCTV
-VIVOTEK – AO-010 Extension I/O Kit for Bullet Cameras
-⃁ 172.50
-CCTV
-VIVOTEK – AM-522 3/4″ NPT & 1-1/2″ PS Male Coupler
-⃁ 90.00
+VIVOTEK – AM-831 Mount Bracket
+⃁ 570.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
 Cabinet Accessories
+LEGRAND – Patch Panel Cat6 24 Port UTP Unloaded
+⃁ 168.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+SIEMON – 1U 19-Inch Horizontal Rack-Mount Cable Organizer
+⃁ 180.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+HPE – AP-503H-MNT2 Dual-gang Mount Kit
+⃁ 170.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+Nexans Aginode – Lanmark PatchPanel 24Snap-In Black-Empty
+⃁ 170.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 50 Pieces
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+HPE – AP-203H-MNTW Wall/Dual-gang Mount Kit
+⃁ 232.66
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEGRAND – 310954 Additional 1000W Charger for Daker DK UPS
+⃁ 1,400.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 100 Pieces
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
 LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
-⃁ 105.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM Casters For Floor rack (AS-CAS)
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
-⃁ 128.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
-⃁ 675.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM 1U Solid 19″ Rack Blank Panel
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
-⃁ 160.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM 2U Solid 19 inch Rack Blank Panel
 Quick View
 Wishlist
 Add to cart
@@ -500,70 +499,72 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-VIVOTEK – CU9183-H Fisheye Network Camera
-⃁ 1,031.00
+LNO-6070R
+⃁ 870.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-71G Outdoor Conduit Box
-⃁ 255.00
+VIVOTEK – AT-WPC-002 M16 Cable Gland for Corrugated Tubing
+⃁ 105.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-312 (60mm)
+VIVOTEK – AM-713 Waterproof Conduit Box
+⃁ 195.00
+Quick View
+Wishlist
+Add to cart
+CCTV
+VIVOTEK – AM-21E Wall Mount Bracket
 ⃁ 277.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – IB9387-LPR-V2-W 5MP AI License Plate Recognition Bullet Network Camera with White LED
-⃁ 2,803.25
+CP PLUS – CP-ENC-D51PL3C-GP 5MP Full Color AI Network Bullet Camera
+⃁ 280.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-LND-6010R
-⃁ 387.50
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – AT-SWH-000 Power Safety Kit
-⃁ 997.50
+HRD-440
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
+Huawei – Data Communication, S310-24T4X,S310-24T4X,S310-24T4X
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei S-SFP-GE-LH80-SM1550 1000BASE-ZX Single-Mode Fiber Optic Transceiver Module
+Huawei – S530-48S4XE Gigabit Ethernet Switch
+⃁ 4,077.50
+Quick View
+Wishlist
+Add to cart
+Accessories
+Huawei – HW-120200E5W Function Module and 24W Power Adapter
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AP271E Wi-Fi 7 Wall-Plate Access Point
+Huawei eKitEngine – S210-8P2J PoE+ Switch Hardware
+⃁ 463.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S630-24X6Q 24-Port 10GE Managed Layer 3 Optical Switch
+Huawei – eKitEngine AP362
+⃁ 870.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – Data Communication, S310-48T4X, S310-48T4X, S310-48T4X
-Quick View
-Wishlist
-Add to cart
-Equipment’s
-Huawei – S310-24ST4X Gigabit Ethernet Switch
-⃁ 1,925.00
+Huawei – Optical Transceiver, SFP+,10G, Multi-mode Module (850nm,0.3km, LC)
+⃁ 318.00
 Quick View
 Wishlist
 Add to cart

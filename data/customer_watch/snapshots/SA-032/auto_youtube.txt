@@ -1,4 +1,6 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T14:56:50+00:00	Sugar Mill Bagasse Conveyor Run & Trip Monitoring | 4 Drives, 8 Inputs STS Remote I/O_SUNDAR TECHNO	https://www.youtube.com/shorts/M7Lh-PIvxzI
+2026-12-02T11:24:47+00:00	Aluminium Extrusion Press Monitoring | STS IPC-680H 4U Rackmount SCADA PC_SUNDAR TECHNO SOLUTIONS	https://www.youtube.com/watch?v=ytGUHKa7QEs
 2026-12-01T15:17:38+00:00	Rugged Tablet for Mining Fleets | Haul Truck Pre-Start Inspection STS-Q8A14T_SUDNAR TECHNO SOLUTIONS	https://www.youtube.com/shorts/cG1WihBxNKk
 2026-12-01T14:41:18+00:00	Rugged Android Tablet for Shipbuilding | Hull Drawing vs Actual Construction | STS 10.1″_SUNDAR TECH	https://www.youtube.com/shorts/j6wOkX9O6t8
 2026-12-01T12:56:40+00:00	PLC to SCADA over 20 m of Optical Fibre | Allen-Bradley Micro850 & STS Rackmount PC_SUNDAR TECHNO	https://www.youtube.com/watch?v=hvADr_tZtFI
@@ -12,5 +14,3 @@
 2026-11-19T11:56:34+00:00	Aircraft Cabin Pressure Testing | STS 10.1-Inch Panel PC on a Ground-Support Trolley_SUNDAR TECHNO	https://www.youtube.com/watch?v=4NatxidQ2RU
 2026-11-19T11:22:24+00:00	Tubular Reactor for Catalyst Testing | STS Industrial Panel PC & Three-Zone Furnace_SUNDAR TECHNO	https://www.youtube.com/watch?v=r_ZKJoqgfsM
 2026-11-18T12:43:14+00:00	CNC Display Retrofit Explained | 21.5-Inch STS Industrial Touchscreen on Tool Grinder_SUNDAR TECHNO	https://www.youtube.com/shorts/YzLpKvpRCEk
-2026-11-18T11:37:07+00:00	MIL-STD-1553B Explained in 15 Seconds | Bus Controller, Remote Terminal, Bus Monitor A/B Redundancy	https://www.youtube.com/watch?v=uZ3D0kchgsA
-2026-11-18T09:29:07+00:00	How Airport Face Verification Works | STS-SBC-N305 Industrial Single Board Computer_SUNDAR TECHNO	https://www.youtube.com/shorts/RM1AClrrygI

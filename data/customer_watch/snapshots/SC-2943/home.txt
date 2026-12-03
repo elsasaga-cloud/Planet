@@ -1,4 +1,4 @@
-# SC-2943 extralink24.com · home · https://extralink24.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2943 extralink24.com · home · https://extralink24.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Extralink – Sklep ze sprzętem sieciowym i elektroniką konsumencką Extralink
 O nas
 Blog
@@ -23,6 +23,52 @@ Ulubione
 Your items)
 Twój koszyk jest pusty
 Kontynuuj zakupy
+Sprzęt sieciowy
+Kable LAN i akcesoria
+Kable sieciowe LAN
+Gniazda, keystone i łączniki RJ45
+Patchordy miedziane LAN
+Patchcordy kątowe
+Patchcordy klasyczne
+Piloty do przeciągania kabli
+Narzędzia i testery
+Światłowody i akcesoria
+Adaptery światłowodowe
+Akcesoria światłowodowe
+Kable Światłowodowe
+Moduły SFP
+Kable DAC
+Moduły optyczne
+Moduły RJ45
+Mufy światłowodowe
+Narzędzia światłowodowe
+Mierniki i testery
+Narzędzia i czyszczenie
+Patchordy światłowodowe
+Patchpanele światłowodowe
+Pigtaile światłowodowe
+Puszki i szafy światłowodowe
+Puszki światłowodowe
+Szafki dystrybucyjne światłowodowe
+Spawarki światłowodowe
+Splitery światlowodowe
+Switche
+Switche bez PoE
+Switche PoE
+Szafy serwerowe
+Szafy serwerowe rack stojące
+Szafy serwerowe rack wiszące
+Akcesoria do szaf
+Cokoły
+Organizery i maskownice do szaf
+Patch panele
+Półki do szaf rack
+Wentylatory do szaf rack
+Akcesoria sieciowe
+Anteny Wi-Fi, LTE
+Uchwyty i maszty
+Zasilanie
+Media konwertery
 AGD
 Akcesoria kuchenne
 Alkomaty
@@ -39,22 +85,6 @@ Piekarniki i piece
 Suszarki spożywcze
 Szybkowary
 Wentylatory i klimatyzatory
-Mama i dziecko
-Butelki, bidony i akcesoria
-Inhalatory
-Lampki, projektory gwiazd
-Nocniki i nakładki
-Pokój dziecięcy
-Termometry dla dzieci
-Wanienki i akcesoria do kąpieli
-Zabawki, gry i edukacja
-Artykuły szkolne
-Artystyczne i kreatywne
-Aparaty i kamery dziecięce
-Edukacja i rozwój
-Zestawy do karaoke
-Puzzle
-Zabawki drewniane
 Artykuły dla zwierząt
 Dom i ogród
 Artykuły biurowe
@@ -99,6 +129,22 @@ Gniazdka i listwy zasilające
 Oświetlenie smart
 Zamki i bezpieczeństwo
 Monitoring CCTV
+Mama i dziecko
+Butelki, bidony i akcesoria
+Inhalatory
+Lampki, projektory gwiazd
+Nocniki i nakładki
+Pokój dziecięcy
+Termometry dla dzieci
+Wanienki i akcesoria do kąpieli
+Zabawki, gry i edukacja
+Artykuły szkolne
+Artystyczne i kreatywne
+Aparaty i kamery dziecięce
+Edukacja i rozwój
+Zestawy do karaoke
+Puzzle
+Zabawki drewniane
 Motoryzacja
 Kable rozruchowe
 Kompresory i odkurzacze
@@ -110,34 +156,6 @@ Przetwornice napięcia
 Rejestratory
 Urządzenia rozruchowe
 Wyposażenie wnętrza
-Sprzęt sieciowy
-Kable LAN i akcesoria
-Access Pointy
-Akcesoria sieciowe
-Obudowy, mufy, puszki
-Uchwyty i maszty
-Zasilanie
-Anteny Wi-Fi, LTE
-Moduły SFP
-Spawarki światłowodowe i narzędzia
-OLT i ONT
-Szafy Rack
-Akcesoria do szaf Rack
-Switche
-Piloty do przeciągania kabli
-Kontrolery sieci
-Media konwertery
-LTE, 5G
-Wzmacniacze sygnału Wi-Fi
-Routery i karty sieciowe WIFI
-Radiolinie
-Zdrowie i uroda
-Kosmetyczki
-Frezarki do paznokci
-Wagi łazienkowe
-Lusterka kosmetyczne
-Pielęgnacja ciała i twarzy
-Higiena jamy ustnej
 Sport i turystyka
 Sprzęt fitness
 Butelki i bidony
@@ -151,12 +169,19 @@ Wanny do morsowania
 Militaria
 Latarki
 Deski SUP
+Zdrowie i uroda
+Kosmetyczki
+Frezarki do paznokci
+Wagi łazienkowe
+Lusterka kosmetyczne
+Pielęgnacja ciała i twarzy
+Higiena jamy ustnej
 Sprawdź
 Twój pomocnik na wiosnę
 Poręczna mała akumulatorowa pilarka łańcuchowa Extralink
 Popularne produkty
-Kabel 240W USB-C - USB-C
-Power Delivery i moc do 240 W przy parametrach 48 V/5 A
+Dwustronne markery alkoholowe
+204 kolory do rysowania, szkicowania i ilustracji
 Terenowa moc w skali i napęd 4×4
 Samochód zdalnie starowany RC SC10
 Extralink sponsorem Rakowa Częstochowa
@@ -174,151 +199,228 @@ Meble ogrodowe
 Sprawdź
 Zabawki
 Sprawdź
-Bestsellery
+Nowości
 Zobacz wszystkie
-Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 4U 600x400 Czarna | Szafa rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink AC-12 | Uchwyt do montowania kabla | od 2F do 24F
+3,08 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 6U 600x400 Czarna | Szafa rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink SC/APC-SC/APC | Patchcord | Wielomodowy, OM3, Duplex, 3mm, 5m
+57,04 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 9U 600x400 Czarna | Szafa rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 20m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+77,99 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 12U 600x400 Czarna | Szafa rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 15m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+60,00 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 4U 10" Czarna | Szafka rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 10m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+42,00 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-Extralink 6U 10" Czarna | Szafka rack | montowana na ścianie
-0,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 5m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+23,51 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-DNXGGLNPJRMMOO
-855,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 3m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+15,69 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-DNXGGLNPHRMMMQ
-775,00 zł
-Ulubione
-Wyprzedane
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 2m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+12,30 zł
 Ulubione
 Szybki podgląd
 Porównaj
-Dowiedz się więcej
-DNXGGLNPFRMMLI
-692,99 zł
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 1m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+8,50 zł
+Ulubione
+Szybki podgląd
+Porównaj
+Dodaj do koszyka
+Extralink Kat.8 U/FTP 0,5m 40G Biały | Patchcord LAN | płaski, Miedź Kabel sieciowy skrętka
+6,49 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-DNXGGLNPDRMMJK
-699,00 zł
+Extralink B300 | Dolny uchwyt balkonowy | z cybantami M8, stal, ocynk
+35,01 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-DNXGGLNOJRMMNQ
-576,98 zł
+Extralink LC/APC-LC/APC | Patchcord | Wielomodowy, OM2, Duplex, 3mm, 5m
+15,22 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-DNXGGLNOHRMMMI
-499,00 zł
+Extralink LC/APC-LC/APC | Patchcord | Wielomodowy, OM2, Duplex, 3mm, 3m
+10,26 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER ENTERPRISE 42U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/UPC-LC/UPC | Patchcord | Jednomodowy, Duplex, 3mm, 12m
+9,69 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER MIDRANGE FOR AI 27U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/PC-SC/PC | Patchcord | Jednomodowy, Round drop, Simplex, G657A, 100m
+129,24 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER MIDRANGE 31U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/PC-SC/PC | Patchcord | Jednomodowy, Round drop, Simplex, G657A, 150m
+183,79 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER ENTRY-ECO 22U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/PC-SC/PC | Patchcord | Jednomodowy, Round drop, Simplex, G657A, 50m
+74,69 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER ENTRY 27U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/APC-SC/APC Płaski | Patchcord | wiszący, jednomodowy, Simplex, G.657A2, 250m
+100,86 zł
 Ulubione
 Wyprzedane
 Ulubione
 Szybki podgląd
 Porównaj
 Dowiedz się więcej
-EXTRALINK EZDATACENTER EDGE 18U 600X1000 STANDING CABINET
-0,00 zł
+Extralink SC/APC-LC/UPC | Patchcord | Jednomodowy, Duplex, G657A, 3mm, 0,5m
+8,49 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink SC/APC-SC/APC | Patchcord przezroczysty | Jednomodowy, Simplex, G.657B3, 0,9mm, 25m
+31,77 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink 2J SC/APC-SC/APC | Patchcord | Jednomodowy, Zewnętrzny, Duplex, G657A2, 150m
+288,04 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink 2J SC/APC-SC/APC | Patchcord | Jednomodowy, Zewnętrzny, DUPLEX G657A2, 100m
+163,02 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink 2J SC/APC-SC/APC | Patchcord | Jednomodowy, Zewnętrzny, Duplex, G657A2, 75m
+208,83 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink 2J SC/APC-SC/APC | Patchcord | Jednomodowy, Zewnętrzny, Duplex, G657A2, 50m
+93,04 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink SC/APC-SC/APC | Patchcord | LSZH, Jednomodowy, Simplex, G.657B3, 3mm, Easy Flex, 15m
+15,47 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink LC/UPC-SC/UPC | Patchcord | Jednomodowy, Simplex, G652D, 3mm, 20m
+9,13 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink LC/UPC-SC/UPC | Patchcord | Jednomodowy, Simplex, G652D, 3mm, 15m
+6,35 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink LC/UPC-LC/UPC | Patchcord | Jednomodowy, Simplex, G657A1, 3mm, 20m, Zbrojony
+62,27 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink SC/UPC-SC/APC | Patchcord | LSZH, Jednomodowy, Simplex, G.657B3, 3mm, Easy Flex, 10m
+13,68 zł
+Ulubione
+Wyprzedane
+Ulubione
+Szybki podgląd
+Porównaj
+Dowiedz się więcej
+Extralink SC/UPC-SC/APC | Patchcord | LSZH, Jednomodowy, Simplex, G.657B3, 3mm, Easy Flex, 5m
+8,86 zł
 Ulubione
 Pobierz naszą aplikację Extralink
 Steruj oświetleniem, gniazdkami, sensorami i wieloma innymi urządzeniami Extralink – szybko, wygodnie i z dowolnego miejsca
@@ -404,6 +506,52 @@ Blog
 Kontakt
 Zostań dystrybutorem
 Aplikacja
+Sprzęt sieciowy
+Kable LAN i akcesoria
+Kable sieciowe LAN
+Gniazda, keystone i łączniki RJ45
+Patchordy miedziane LAN
+Patchcordy kątowe
+Patchcordy klasyczne
+Piloty do przeciągania kabli
+Narzędzia i testery
+Światłowody i akcesoria
+Adaptery światłowodowe
+Akcesoria światłowodowe
+Kable Światłowodowe
+Moduły SFP
+Kable DAC
+Moduły optyczne
+Moduły RJ45
+Mufy światłowodowe
+Narzędzia światłowodowe
+Mierniki i testery
+Narzędzia i czyszczenie
+Patchordy światłowodowe
+Patchpanele światłowodowe
+Pigtaile światłowodowe
+Puszki i szafy światłowodowe
+Puszki światłowodowe
+Szafki dystrybucyjne światłowodowe
+Spawarki światłowodowe
+Splitery światlowodowe
+Switche
+Switche bez PoE
+Switche PoE
+Szafy serwerowe
+Szafy serwerowe rack stojące
+Szafy serwerowe rack wiszące
+Akcesoria do szaf
+Cokoły
+Organizery i maskownice do szaf
+Patch panele
+Półki do szaf rack
+Wentylatory do szaf rack
+Akcesoria sieciowe
+Anteny Wi-Fi, LTE
+Uchwyty i maszty
+Zasilanie
+Media konwertery
 AGD
 Akcesoria kuchenne
 Alkomaty
@@ -420,22 +568,6 @@ Piekarniki i piece
 Suszarki spożywcze
 Szybkowary
 Wentylatory i klimatyzatory
-Mama i dziecko
-Butelki, bidony i akcesoria
-Inhalatory
-Lampki, projektory gwiazd
-Nocniki i nakładki
-Pokój dziecięcy
-Termometry dla dzieci
-Wanienki i akcesoria do kąpieli
-Zabawki, gry i edukacja
-Artykuły szkolne
-Artystyczne i kreatywne
-Aparaty i kamery dziecięce
-Edukacja i rozwój
-Zestawy do karaoke
-Puzzle
-Zabawki drewniane
 Artykuły dla zwierząt
 Dom i ogród
 Artykuły biurowe
@@ -452,92 +584,4 @@ Fotele gamingowe
 Meble ogrodowe
 Odnawialne źródła energii
 Pielęgnacja ogrodu
-Oświetlenie
-Oświetlenie zewnętrzne
-Oświetlenie wewnętrzne
-Pompy i hydrofory
-Sejfy
-Skrzynki na listy i paczki
-Sprzątanie
-Zasilanie awaryjne
-Akumulatory
-Agregaty prądotworcze
-Powerbanki
-Stacje zasilania
-UPS
-Elektronika
-Akcesoria GSM
-Fotografia
-Komputery i gaming
-Konsole i akcesoria
-Monitoring CCTV
-Tablety i czytniki e-book
-Zasilanie
-Przetwornice
-Inteligentny dom
-Czujniki i detektory
-Gniazdka i listwy zasilające
-Oświetlenie smart
-Zamki i bezpieczeństwo
-Monitoring CCTV
-Motoryzacja
-Kable rozruchowe
-Kompresory i odkurzacze
-Ładowarki EV
-Ładowarki i transmitery FM
-Lampy ostrzegawcze
-Prostowniki
-Przetwornice napięcia
-Rejestratory
-Urządzenia rozruchowe
-Wyposażenie wnętrza
-Sprzęt sieciowy
-Kable LAN i akcesoria
-Access Pointy
-Akcesoria sieciowe
-Obudowy, mufy, puszki
-Uchwyty i maszty
-Zasilanie
-Anteny Wi-Fi, LTE
-Moduły SFP
-Spawarki światłowodowe i narzędzia
-OLT i ONT
-Szafy Rack
-Akcesoria do szaf Rack
-Switche
-Piloty do przeciągania kabli
-Kontrolery sieci
-Media konwertery
-LTE, 5G
-Wzmacniacze sygnału Wi-Fi
-Routery i karty sieciowe WIFI
-Radiolinie
-Zdrowie i uroda
-Kosmetyczki
-Frezarki do paznokci
-Wagi łazienkowe
-Lusterka kosmetyczne
-Pielęgnacja ciała i twarzy
-Higiena jamy ustnej
-Sport i turystyka
-Sprzęt fitness
-Butelki i bidony
-Butelki, bidony i akcesoria
-Bieżnie
-Deski do pilatesu
-Maty
-Plecaki, walizki, torby
-Kuchenki i grille turystyczne
-Wanny do morsowania
-Militaria
-Latarki
-Deski SUP
-Ulubione
-0
-Wyszukaj produkty
-Back to Top
-Produkt dodany do koszyka
-Porównaj
-(0)
-Porównaj
-Usuń produkty
+Ośw

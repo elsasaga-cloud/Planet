@@ -1,4 +1,4 @@
-# SB-1024 dowtechnologies.com · home · https://www.dowtechnologies.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1024 dowtechnologies.com · home · https://www.dowtechnologies.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 DOW Technologies. Technology Distribution & Logistics
 Log in
 Wishlist
@@ -53,7 +53,6 @@ Home Deals
 Satellite Satellite Video
 Satellite Broadband
 Over-the-Air
-SMARTBOX
 Smart Home + Audio
 Satellite Installation
 Marine Marine Radios
@@ -119,7 +118,7 @@ Home Installation
 Back Cables Bulk Wire Adapters/Connectors Home Tools Rough-In Structured Wiring Wire Management Supplies
 Home Extended Warranties Home Deals
 Satellite
-Back Satellite Video Satellite Broadband Over-the-Air SMARTBOX Smart Home + Audio Satellite Installation
+Back Satellite Video Satellite Broadband Over-the-Air Smart Home + Audio Satellite Installation
 Marine
 Back Marine Radios Marine Amplifiers Marine Speakers Controllers Marine Lights Marine Accessories Marine Installation
 UCAAS/VOIP Brands

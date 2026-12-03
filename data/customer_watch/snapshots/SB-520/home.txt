@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Individuální přístup
 Rychlé dodání
@@ -75,85 +75,85 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-Ubiquiti UACC-Cable-Patch-1M-BK-10, UniFi patch kabel, 1m, černý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, černý. Balení 10 ks.
-787 Kč bez DPH
-952 Kč s DPH
+Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch kabel, 0.2m, černý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Balení 10 ks.
+487 Kč bez DPH
+589 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-MikroTik XS+31LC40D, SFP28 optický modul, Single-Mode, 40km, 25G, 1310nm
-SFP28 optický transceiver pro single-mode vlákno s přenosovou rychlostí 1/10/25 Gb/s a dosahem až 40 km. Pracuje na vlnové délce 1310 nm, používá duplexní LC konektor a podporuje digitální diagnostiku DDMI.
-3 864 Kč bez DPH
-4 675 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-2M-BK-24, UniFi patch kabel, 2m, černý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, černý. Balení 24 ks.
-2 171 Kč bez DPH
-2 627 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-15M-W, UniFi patch kabel, 15m, bílý
-Ultratenký patch kabel Ubiquiti UniFi s podporou 10 GbE a PoE+++ je ideální pro propojení síťových zařízení v domácích i firemních instalacích. Cat5e kabel s měděným vodičem nabízí spolehlivý přenos dat, zatímco UTP provedení bez stínění usnadňuje instala
-461 Kč bez DPH
-558 Kč s DPH
+Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch kabel, 0.4m, bílý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, bílý. Balení 10 ks.
+568 Kč bez DPH
+687 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
-LTE Cat 12 router s Wi-Fi 6 pro vozidla a venkovní instalace. Podporuje mobilní přenos až 600/150 Mb/s, dvoupásmovou Wi-Fi, GPS, eSIM a dva sloty Nano SIM. Nabízí tři gigabitové porty, RouterOS a krytí IP66.
-6 079 Kč bez DPH
-7 356 Kč s DPH
+Ubiquiti Gigabitový 2.5G PoE Injektor, 24V 0.5A 12W - 5 pack
+Balení 5 pasivních PoE injektorů s datovým rozhraním 2,5G a výstupem 24 V / 0,5 A (12 W) pro napájení kompatibilních síťových zařízení přes ethernetový kabel. Vstupní napájení 100–230 V AC a 5 napájecích kabelů.
+816 Kč bez DPH
+987 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-3M-W, UniFi patch kabel, 3m, bílý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 3 m, bílý.
-133 Kč bez DPH
-161 Kč s DPH
+Ubiquiti UACC-Cable-Patch-2M-BK, UniFi patch kabel, 2m, černý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, černý.
+108 Kč bez DPH
+131 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-5M-W, UniFi patch kabel, 5m, bílý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, bílý.
+159 Kč bez DPH
+192 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Solární panel Victron Energy 130Wp/12V Mono
-Monokrystalický fotovoltaický panel 130 Wp pro 12V systémy. Napětí při maximálním výkonu 18,64 V, proud 6,98 A, konektory MC4 a bypass diody. Tvrzené sklo, eloxovaný hliníkový rám a rozměry 1020 × 668 × 30 mm.
-1 744 Kč bez DPH
-2 110 Kč s DPH
+Huawei OptiXstar EG8145B7N-50, GPON ONT Gateway, WiFi 7
+Optická GPON ONT brána s Wi-Fi 7 v pásmech 2,4 a 5 GHz. Konektor SC/APC, jeden 2,5Gb/s LAN port, tři gigabitové LAN porty, telefonní port POTS a USB. Podpora WPA3, MU-MIMO a Beamforming. Napájecí adaptér 12 V / 1,5 A.
+1 103 Kč bez DPH
+1 335 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Teltonika Security SMK205, Bezdrátový detektor kouře
-Bateriový detektor kouře pro montáž na strop v interiéru komunikuje na frekvenci 868 MHz. Integrovanou sirénu doplňují vzdálená upozornění v mobilní aplikaci a propojení se systémem Teltonika Security Systems.
-1 189 Kč bez DPH
-1 439 Kč s DPH
+Huawei eKitOptiX FS600D, GPON ONT Gateway, Wi-Fi 6
+Optická GPON ONT brána s dvoupásmovou Wi-Fi 6 pro připojení domácnosti či firmy. Konektor SC/APC, čtyři gigabitové LAN porty a pásma 2,4 a 5 GHz s celkovou teoretickou rychlostí až 2,98 Gb/s. Součástí je adaptér 12 V / 1 A.
+656 Kč bez DPH
+794 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-W, UniFi patch kabel, 0.2m, bílý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý.
-54 Kč bez DPH
-65 Kč s DPH
+Ubiquiti UACC-Cable-Patch-0.2M-W-10, UniFi patch kabel, 0.2m, bílý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý. Balení 10 ks.
+487 Kč bez DPH
+589 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-BL-24, UniFi patch kabel, 0.2m, modrý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, modrý. Balení 24 ks.
-1 058 Kč bez DPH
-1 280 Kč s DPH
+Ubiquiti Gigabitový 2.5G PoE Injektor, 24V 0.5A 12W
+Pasivní PoE injektor s datovým rozhraním 2,5G a výstupem 24 V / 0,5 A (12 W) pro napájení kompatibilních síťových zařízení přes ethernetový kabel. Vstupní napájení 100–230 V AC, součástí je napájecí kabel.
+184 Kč bez DPH
+223 Kč s DPH
 Novinka
 Porovnat
 skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-0.2M-BK-50, UniFi patch kabel, 0.2m, černý, 50-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Balení 50 ks.
+2 136 Kč bez DPH
+2 585 Kč s DPH
+Novinka
+Porovnat
+Není skladem
 Přidat do košíku
 Přejít do poradny
 Aktuality

@@ -1,4 +1,5 @@
-# SB-015 suministros-industriales.es · feed_auto · https://suministros-industriales.es/feed/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-015 suministros-industriales.es · feed_auto · https://suministros-industriales.es/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+Wed, 02 Dec 2026 09:47:00 +0000	Automatización industrial en 2027: cómo mejorar una línea de producción sin sustituir toda la maquinaria	https://suministros-industriales.es/automatizacion-industrial-en-2027/
 Mon, 30 Nov 2026 09:44:58 +0000	Mantenimiento industrial de fin de año: qué revisar para empezar 2027 sin paradas inesperadas	https://suministros-industriales.es/mantenimiento-industrial-de-fin-de-ano/
 Mon, 02 Nov 2026 09:44:51 +0000	Actuadores eléctricos: 5 errores habituales al elegirlos para una instalación industrial	https://suministros-industriales.es/actuadores-electricos-5-errores-habituales-al-elegirlos/
 Mon, 19 Oct 2026 09:40:00 +0000	¿Se calienta demasiado tu cuadro eléctrico? Cómo prevenir fallos en la automatización industrial	https://suministros-industriales.es/se-calienta-demasiado-tu-cuadro-electrico/
@@ -8,4 +9,3 @@ Mon, 14 Sep 2026 10:24:00 +0000	¿Cómo evitar paradas de producción por fallos
 Wed, 19 Aug 2026 06:11:55 +0000	¿Tus cables sufren averías por el movimiento de la maquinaria? Cómo protegerlos y alargar su vida útil	https://suministros-industriales.es/tus-cables-sufren-averias-por-el-movimiento-de-la-maquinaria/
 Mon, 03 Aug 2026 05:52:47 +0000	¿Cómo llevar energía y datos a una máquina en movimiento? Soluciones de condúctica industrial	https://suministros-industriales.es/como-llevar-energia-y-datos-a-una-maquina-en-movimiento/
 Mon, 13 Jul 2026 10:49:32 +0000	Automatización en la industria del packaging: eficiencia, velocidad y máxima precisión en cada proceso	https://suministros-industriales.es/automatizacion-en-la-industria-del-packaging/
-Fri, 03 Jul 2026 10:48:51 +0000	Automatización para el sector de la automoción: eficiencia, precisión y máxima productividad	https://suministros-industriales.es/automatizacion-para-el-sector-de-la-automocion/

@@ -1,4 +1,4 @@
-# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 DMTrade.pl - Your Center for Electronics, Smart Home, and Ergonomics
 Select delivery country and language
 Apply changes
@@ -299,6 +299,7 @@ Directional Antennas
 Connectivity support systems
 Antenna Mounts
 Switches Switches
+Extendery POE
 PoE Switches
 Switches without PoE
 Industrial PoE Switches
@@ -548,6 +549,4 @@ Sealing sprays
 Cooling sprays
 Oils and lubricants
 Solder Wire
-Protective gloves Protective gloves
-General use
-
+Protective gloves Protective glove

@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -54,15 +54,15 @@ Dell 2025 · En Çok Ciro Yapan Ara Dağıtıcı Türkiye'nin Lider Teknoloji Da
 22 yıldır 130 küresel markayı 5.000'den fazla bayiye ulaştırıyoruz. Bilgisayar, güvenlik, ağ ve baskı çözümlerinde — tek tedarikçi.
 Bayi Başvurusu 130 Markaya Göz At
 Canlı Vitrin ‹ ›
-Bu Hafta En Çok İncelenen Seagate 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
+Bu Hafta En Çok İncelenen Leaderhub Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Stokta
 Ürünü İncele
-Yeni Geldi Logitech Logitech Brio 100 Full HD 1080P Mikrofonlu Web Kamera Beyaz 960-001617
+Yeni Geldi Hikvision Hikvision DS-2DE2A204IW-DE3(S6) 2MP 2.8-12MM Motorize Lens 20 Metre IR Darkfighter Dahili Mikrofon IP66 PTZ Kamera
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Microsoft
-776 ürün
-Microsoft Ürünleri
+Öne Çıkan Marka Intel
+560 ürün
+Intel Ürünleri
 Son Haber Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
 1 Aralık 2026
 Haberi Oku
@@ -87,13 +87,13 @@ Tüm Kategoriler
 Bilgisayar Parçaları
 875 ürün
 Güvenlik Ürünleri
-914 ürün
+913 ürün
 Ağ Ürünleri
 769 ürün
 Baskı Çözümleri
-88 ürün
+89 ürün
 Barkod Ürünleri
-117 ürün
+120 ürün
 Enerji & UPS
 90 ürün
 İşlemci & Anakart
@@ -103,18 +103,18 @@ Yazılım & Bulut
 Trend Ürünler
 Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
-Seagate
-2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Leaderhub
 Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Leaderhub
 Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Uranium
-Uranium UR-10040 12.8V 40AH 512WH Batarya ve Solar Panel Cctv Güneş Enerji Besleme Sistemi
 Seagate
-6 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST6000VX009 (3 Yıl Resmi Dist Garantili)
+2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Zebra
 Zebra ZD230T (ZD23042-30EC00EZ) 203DPI Termal Transfer USB+Ethernet Barkod Yazıcı (Ribonlu Kullanim)
+Seagate
+6 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST6000VX009 (3 Yıl Resmi Dist Garantili)
+Leaderhub
+Leaderhub S20F 10.95 Inc 4GB RAM 64GB Hafiza 800*1280 Ekran Android 15 Tablet
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.

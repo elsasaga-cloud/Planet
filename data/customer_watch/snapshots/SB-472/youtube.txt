@@ -1,4 +1,6 @@
-# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T17:30:48+00:00	CISO as a Service / ISB as a Service: Informationssicherheit für den Mittelstand | insightD Webinar	https://www.youtube.com/watch?v=ScCgyhgv8SI
+2026-12-02T17:27:01+00:00	Sichere Remote-Zugänge im Vergleich, insbesondere Fortinet ZTNA | insightD Webinar	https://www.youtube.com/watch?v=bgZ9H16LWw4
 2026-10-22T07:00:30+00:00	INNO IT 2026	https://www.youtube.com/watch?v=DQclgt4LUSk
 2026-09-24T09:05:52+00:00	RUCKUS Networking für Industrie & Logistik | insightD TechTalk	https://www.youtube.com/watch?v=9R1095CwfYI
 2026-09-24T09:01:22+00:00	KI-Governance mit M365 Copilot | InsightD Webinar	https://www.youtube.com/watch?v=IHB9YThq_h4
@@ -12,5 +14,3 @@
 2025-05-15T06:25:15+00:00	INNO IT 2025 - 360° IT Live vor Ort	https://www.youtube.com/watch?v=2ant5dXD1W0
 2025-03-27T11:02:56+00:00	Fortinet Firewalls - Sicherheit auf höchstem Niveau | InsightD Webinar	https://www.youtube.com/watch?v=j0G0oSdtjFE
 2025-03-27T11:01:55+00:00	Cloud Printing, IT-Security und digitale Dokumentenprozesse im Fokus | InsightD Webinar	https://www.youtube.com/watch?v=CUtHC__Ckr8
-2025-03-27T11:00:42+00:00	Mitel CX: KI-gestützte Kundenkommunikation für moderne Contact Center | InsightD Webinar	https://www.youtube.com/watch?v=OR_-AVc7YJY
-2025-03-27T10:59:45+00:00	Platform ONE: Die nächste Generation des Netzwerkmanagements | InsightD Webinar	https://www.youtube.com/watch?v=Kxb2Wa8FiKo

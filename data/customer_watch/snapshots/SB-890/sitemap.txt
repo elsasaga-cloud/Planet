@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
 	https://technopc.com.tr/
 	https://technopc.com.tr/hakkimizda/
 	https://technopc.com.tr/kurumsal-urunler/
@@ -41,7 +41,7 @@
 	https://technopc.com.tr/projeler/
 	https://technopc.com.tr/istanbul-havaalani-iga/
 	https://technopc.com.tr/kariyer/
-	https://technopc.com.tr/arge-merkezi/
+	https://technopc.com.tr/arge-tasarim-merkezi/
 	https://technopc.com.tr/kisisel-verilerin-korunmasi/
 	https://technopc.com.tr/sertifikalar/
 	https://technopc.com.tr/igada-5000i-askin-technopc-cihazi/
@@ -232,4 +232,4 @@
 	https://technopc.com.tr/technopc-epiczone-is-istasyonu/
 	https://technopc.com.tr/technopc-ai-server-srv-g-serisi/
 	https://technopc.com.tr/technopc-ai-endustriyel-pc-tpcai-50sb/
-	https://technopc.com.tr/technopc-ai-end
+	https://technopc.com.tr/technop

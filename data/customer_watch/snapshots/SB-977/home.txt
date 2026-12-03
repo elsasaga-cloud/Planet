@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -352,154 +352,187 @@ Měřiče tloušťky laku ,
 Nářadí do dílny ,
 Endoskopické kamery ,
 Elektrická dmychadla
-Novinky Propojovací USB kabely a adaptéry.
-Video transformátory.
-Příslušenství pro datové rozvaděče, serverové skříně.
-Stojanové datové rozvaděče.
-Převodníky a rozbočovače RS-485 –
-Svorkovnice.
-Instalační trubky a chráničky.
-Příslušenství ke kamerám.
-Napájecí zdroje.
-Bleskosvody a uzemnění –
-Technické rozvaděče a speciální racky.
-DC/DC měniče napětí –
-Elektromagnetické zámky.
-Svodiče přepětí, chrániče.
-Příslušenství ke dronům.
-Video oddělovače.
-Analogové záznamníky.
-Rozdělovače napájení.
-Herní příslušenství –
-Instalační krabice.
-Příslušenství pro mobily a tablety.
-Příslušenství pro domácí interkomy.
-Příslušenství pro instalaci. ,
-Napájecí zdroje.
-Příslušenství pro videotelefony.
-Venkovní panely pro interkomy.
-Jednotlivé telefony pro domácí interkomy.
-PCI karty.
-Síťové karty USB a PCI.
-Ostatní příslušenství.
-Fotovoltaické montážní konstrukce –
-Síťové optické kabely a moduly SFP.
-Adaptéry. ,
-Patchcordy.
-Příslušenství osvětlení.
-PoE napájení, adaptéry.
-Příslušenství pro kamery do auta –
-Řídicí jednotky přístupu.
-Příslušenství garážových vrat.
-Převodníky a extendery HDMI.
-USB huby.
-Příslušenství pro rozvaděče.
-Síťové mosty –
-Příslušenství pro síťová zařízení –
-Mechanické zámky a dveřní kování –
-Fotografické osvětlení a stativy –
-Chladiče SSD a teplovodivé pasty –
-Sport.
-Čisticí přípravky na elektroniku –
-Prezentéry –
-Testery, měřiče.
-Příslušenství, prodlužovací kabely, lišty.
-Objektivy pro kamery –
-Chladiče procesorů –
-Příslušenství pro závory –
-Hodiny a meteorologické stanice –
-Bezdrátové domovní zvonky.
-Bezdotykové transpondéry.
-Bezpečnostní pomůcky pro děti –
-Napájecí zdroje a transformátory.
-Ostatní příslušenství křídlové brány.
-Značkovače a popisovače –
-Kabely reproduktorů.
-Elektrické kabely, příslušenství.
-Wattmetry, měřiče spotřeby energie.
-Venkovní panely pro videotelefony.
-Náplně a barvy do tiskáren.
-Herní konzole.
-Vyrovnávací napájecí zdroje.
-Dálkové ovladače.
-Výstražná světla pro pohony bran.
-Centrála.
-Dětské vybavení –
-Switche.
-Koaxiální kabely.
-Páječky a pájecí příslušenství –
-Izolační a montážní pásky –
-UHF čtečky –
-Ethernetové a koaxiální převodníky –
-Bezdrátový přenos videosignálu –
-Video dekodéry –
-Detektory kovů –
-Příslušenství pro sportovní kamery –
-Digitální mikroskopy –
-Příslušenství pro montáž.
-Vzduchové ústředny, digitální, klávesnice.
-Příslušenství pro zásuvky a vypínače.
-Fotovoltaické konektory –
-Montážní kotvy a upevňovací prvky –
-Interkomy a elektrické stávky.
-Příslušenství pro instalaci.
-Přepěťové ochrany.
-Koaxiální kabely a konektory.
-Propojovací lišty.
-Osobní alarmy –
-Filtre pre čističky a zvhlčovače vzduchu.
-Bezpečnostní zamlžovací systémy –
-Síťové kabely.
-Mediální konvertory.
-Video grabbery –
-Grafické karty –
-Kuchyňské spotřebiče a vybavení.
-Modulární odpojovače a odpínače.
-Systémy pro záznam času a řízení přístupu.
-UPS 3-fázové.
-Kempování a outdoor –
-Počítačové servery –
-Prodlužovací šňůry a přepěťové ochrany.
-Detektory infračerveného paprsku.
-Fotoaparáty –
-Optické mechaniky –
-Svářečky a svařovací příslušenství –
-IP kamery.
-Nabíječky USB.
-Laminátory a fólie –
-Měřicí přístroje do dílny –
-Softwarové licence –
-Měniče napětí.
-Diktafony –
-Fotovoltaické rozvaděče a ochrany –
-Montážní chemie –
-Podložky a stojany k notebookům.
-Papír do tiskáren –
-Konektory, zástrčky, zásuvky.
-HDD.
-Další příslušenství garážových vrat.
-Biometrické čtečky a programátory –
-Řídicí jednotky pro brány –
-Mobilní monitorovací věže a přívěsy –
-NAS servery –
-Internetová rádia.
-Rádiové vysílače a přijímače, soupravy.
-Reflektometry.
-Hasicí prostředky –
-WiFi kamery.
-PoE extendery –
-Úklidové pomůcky –
-Sestavy garážových vrat.
-Tepelná čerpadla –
-Obvodová ochrana a plotové detektory –
-Servery pro kamerové systémy –
-Solární regulátory nabíjení –
-Servis a technická podpora –
-Přepínače, rozvaděče, rozvodná zařízení.
-Ultrazvukové čističky –
-KVM přepínače –
-Vrátnické stanice –
-Vysílačky –
-Zvukové karty –
-Robotické sekačky –
-Automatizáci
+Novinky
+Obchodní podmínky
+Kontakty
+Přihlášení
+Více
+Zabezpečovací systémy a chytrá domácnost Eltrox.cz
+Předchozí
+Následující
+Garance doručení nepoškozeného zboží
+Technicka podpora Neváhejte nás kontaktovat rádi Vám pomůžeme. +420 721 767 966
+Ověřený obchod Více než 2000 zákazníků nás doporučuje na základě recenzí.
+Vlastní sklady Přes 1 500 000 produktů na našich skladech
+Akční zboží
+Tip
+Grilovací podložka 5 ks
+Skladem
+(>50 ks)
+105,55 Kč bez DPH
+127,71 Kč
+Do košíku
+Kód: 38374
+Tip
+Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
+Skladem
+(14 ks)
+4 510,80 Kč bez DPH
+5 458,07 Kč
+Do košíku
+Kód: 9118
+Tip
+Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
+Skladem
+(13 ks)
+2 747,70 Kč bez DPH
+3 324,72 Kč
+Do košíku
+Kód: 7872
+Akce
+Videointerkomová sada PHILIPS WelcomeEye Touch 531101
+Vyprodáno
+6 357,60 Kč bez DPH
+7 692,70 Kč
+Do košíku
+Kód: 27271
+Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
+Skladem
+(9 ks)
+4 728,76 Kč bez DPH
+5 721,80 Kč
+Do košíku
+Kód: 8807
+Tip
+VOLT Polska SINUSPRO-1000E 12V 700/1000W
+Skladem
+(11 ks)
+2 603,34 Kč bez DPH
+3 150,04 Kč
+Do košíku
+Kód: 11885
+Tip
+Záložní zdroj Volt Polska SINUSPRO-500E 12V 350/500W
+Vyprodáno
+1 787,40 Kč bez DPH
+2 162,75 Kč
+Do košíku
+Kód: 7870
+Tip
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+Skladem
+(>50 ks)
+2 187 Kč bez DPH
+2 646,27 Kč
+Do košíku
+Kód: 7871
+GETFORT 4U 600X450 19" nástěnný rozvaděč
+Skladem
+(>50 ks)
+1 559,42 Kč bez DPH
+1 886,90 Kč
+Do košíku
+Kód: 16089
+Doporučujeme
+Baterie Volt Polska GEL VPRO Solar 12V 110Ah
+Průměrné hodnocení produktu je 5,0 z 5 hvězdiček.
+Vyprodáno
+2 866,50 Kč bez DPH
+3 468,46 Kč
+Do košíku
+Kód: 29602
+Tip
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+Skladem
+(>50 ks)
+2 187 Kč bez DPH
+2 646,27 Kč
+Do košíku
+Kód: 7871
+Tip
+Baterie VOLT POLSKA AGM OPTI 12V 100Ah
+Vyprodáno
+2 649,60 Kč bez DPH
+3 206,02 Kč
+Do košíku
+Kód: 20405
+Tip
+Záložní zdroj Volt Polska SINUSPRO-500E 12V 350/500W
+Vyprodáno
+1 787,40 Kč bez DPH
+2 162,75 Kč
+Do košíku
+Kód: 7870
+Tip
+Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
+Skladem
+(14 ks)
+4 510,80 Kč bez DPH
+5 458,07 Kč
+Do košíku
+Kód: 9118
+Tip
+Inspekčníkamera DUO endoskop 10M 9LED 2xFULL HD P30
+Vyprodáno
+1 745,10 Kč bez DPH
+2 111,57 Kč
+Do košíku
+Kód: 27348
+AGM ULTRACELL UL 12V 7Ah gelová baterie
+Skladem
+(>50 ks)
+329,92 Kč bez DPH
+399,20 Kč
+Do košíku
+Kód: 1460
+Měřidlo tloušťky nátěru P-11-S-AL
+Skladem
+(5 ks)
+2 079,34 Kč bez DPH
+2 516 Kč
+Do košíku
+Kód: 15421
+Tip
+Měřidlo tloušťky nátěru DX-13-S-AL
+Skladem
+(31 ks)
+1 531,40 Kč bez DPH
+1 853 Kč
+Do košíku
+Kód: 20995
+Tip
+Měřič tloušťky laku GL-2+ AL a FE
+Skladem
+(22 ks)
+636,36 Kč bez DPH
+770 Kč
+Do košíku
+Kód: 7617
+Novinky
+Tip
+Grilovací podložka 5 ks
+Skladem
+(>50 ks)
+105,55 Kč bez DPH
+127,71 Kč
+Do košíku
+Kód: 38374
+Měřidlo tloušťky nátěru P-13-S-AL
+Skladem
+(19 ks)
+1 992,56 Kč bez DPH
+2 411 Kč
+Do košíku
+Kód: 21686
+Nové články
+Jak doplnit otevírání dveří nebo branky kódem a čipem
+Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna znamenat výměnu celého...
+Číst článek
+Kam umístit PIR čidlo a jak předejít falešným poplachům?
+Pohybové čidlo může být správně zapojené, a přesto nezachytit člověka procházejícího místností nebo naopak spouštět alarm bez zjevné příčiny. Problém často není v samotném...
+Číst článek
+Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
+Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadku nedostanete, svou hlavní...
+Číst článek
+Zabezpečovací systémy a chytrá domácnost Eltrox.cz
+Chcete mít svůj domov, firmu nebo sklad pod kontrolou? U nás na Eltrox.cz najdete široký sortiment bezpečnostních kamer , alarmů , vybavení pro chytrou domácnost a další elektroniku , které vám zajistí maximální ochranu a pohodlí. Nabízíme moderní systémy p

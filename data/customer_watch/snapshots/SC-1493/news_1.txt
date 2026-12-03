@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 News – Duxbury Networking
 Have Any Questions?
 011 351 9800
@@ -110,6 +110,10 @@ Home / News
 In the News
 Browse through our latest Press Pieces
 Join us on this journey of discovery and insight as we explore the latest news and navigate the ever-changing IT landscape together.
+Press Release
+Duxbury expands WatchGuard firewall range for growing South African businesses
+December 2, 2026
+Duxbury Networking
 Thought Leadership
 SASE is becoming a sovereignty decision
 November 30, 2026
@@ -153,10 +157,6 @@ Duxbury Networking
 Press Release
 Duxbury brings new HPE Networking Instant On 1840 and 1940 switches to South Africa
 September 15, 2026
-Duxbury Networking
-Press Release
-Duxbury Networking appoints André Kannemeyer as Technical CEO
-September 2, 2026
 Duxbury Networking
 1 2 3 ... 15
 Category

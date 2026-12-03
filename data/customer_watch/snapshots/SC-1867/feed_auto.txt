@@ -1,4 +1,4 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Tue, 01 Dec 2026 10:30:34 +0000	Phân biệt ODF trong nhà và ODF ngoài trời dễ dàng và chi tiết	https://vienthonghanoi.vn/phan-biet-odf-trong-nha-va-odf-ngoai-troi-chi-tiet/
 Tue, 01 Dec 2026 08:08:17 +0000	Dây mạng Cat5 và Cat6 khác nhau thế nào? Cách lựa chọn	https://vienthonghanoi.vn/day-mang-cat5-va-cat6-khac-nhau-the-nao-cach-lua-chon/
 Tue, 01 Dec 2026 08:03:07 +0000	Converter quang 1 sợi và 2 sợi khác nhau thế nào?	https://vienthonghanoi.vn/converter-quang-1-soi-va-2-soi-khac-nhau-the-nao/

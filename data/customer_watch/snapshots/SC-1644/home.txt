@@ -1,4 +1,4 @@
-# SC-1644 vienthonghoangthach.com · home · https://vienthonghoangthach.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1644 vienthonghoangthach.com · home · https://vienthonghoangthach.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Classic Shop - Viễn thông Hoàng Thạch
 Bỏ qua nội dung
 ĐỒNG HÀNH CÙNG THỢ • GIÁ KHO - DÙ CHỈ 1 CÁI
@@ -64,8 +64,8 @@ Ezviz H1C 1080P
 380,000 ₫
 EZVIZ H6c Pro 2K – H6C 3MP
 399,000 ₫
-EZVIZ H6c G1 3K – H6C G1 5mp
-520,000 ₫
+EZVIZ H6c G1 3K – H6C 5mp
+540,000 ₫
 EZVIZ H6c G1 4K 8mp
 640,000 ₫
 EZVIZ H8c Pro 2K 3MP
@@ -79,7 +79,7 @@ EZVIZ H9c 3K 10MP Camera 2 Mắt
 Ranger 2 Pro IPC-A32P-PRO 2K 3MP
 409,000 ₫
 IPC-A52P-PRO 3K 5MP
-550,000 ₫
+570,000 ₫
 IPC-F32P-PRO IMOU Bullet 2C Pro 3mp
 599,000 ₫
 IPC-F32FP-PRO IMOU Màu Ban Đêm
@@ -87,9 +87,9 @@ IPC-F32FP-PRO IMOU Màu Ban Đêm
 IPC-F52FP-PRO IMOU 5mp 3K Màu Đêm
 799,000 ₫
 Imou IPC-S51FEP 5mp
-770,000 ₫
+830,000 ₫
 IPC-K7FP-5H0WE 5MP iMOU Cruiser SC 3K
-899,000 ₫
+890,000 ₫
 IPC-S7XEP-10M0WED 10MP
 1,390,000 ₫
 Thẻ Nhớ 64GB Hiksemi-Hikvision

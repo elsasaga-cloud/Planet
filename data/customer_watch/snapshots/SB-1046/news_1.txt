@@ -1,4 +1,4 @@
-# SB-1046 ivolta.pl · news_1 · https://ivolta.pl/blog · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1046 ivolta.pl · news_1 · https://ivolta.pl/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blog iVolta – Nowości, porady i trendy z branży zabezpieczeń | Sklep iVolta.pl | iVolta.pl Logowanie
 ×
 22 295 06 06
@@ -51,6 +51,9 @@ Menu
 Strona główna
 Blog
 Artykuły:
+CCTV 02.12.2026 Uniview SeekFree z nowymi funkcjami! Wyszukiwanie nagrań po polsku i większe możliwości analizy
+Przeszukiwanie wielogodzinnych nagrań z monitoringu nie musi oznaczać ręcznego przeglądania materiału z kolejnych kamer. Uniview (UNV) rozwija funkcję SeekFree.
+Czytaj więcej
 CCTV 01.12.2026 Reset hasła w urządzeniach Uniview – dostępne metody krok po kroku
 Odzyskiwanie dostępu do kamer i rejestratorów, reset przez aplikację, formularz producenta i przycisk sprzętowy.
 Czytaj więcej
@@ -66,9 +69,6 @@ Czytaj więcej
 CCTV 01.10.2026 Jak TP-LINK VIGI może zmienić obsługę systemów CCTV?
 Mniej wyjazdów serwisowych, więcej czasu na instalacje. Jak TP-LINK VIGI może zmienić obsługę systemów CCTV?
 Czytaj więcej
-CCTV 07.08.2026 AcuSeek w rejestratorach VPro Hikvision – inteligentne tekstowe wyszukiwanie nagrań CCTV
-AcuSeek to inteligentna funkcja wyszukiwania nagrań oparta na metadanych generowanych przez kamery z analityką AcuSense.
-Czytaj więcej
 Na stronie:
 6
 12
@@ -81,7 +81,7 @@ Na stronie:
 Następna ›
 Kategorie:
 • Artykuły Elektryczne (2)
-• CCTV (75)
+• CCTV (76)
 • Elektronarzędzia (2)
 • Inteligentny dom (12)
 • Inwigilacja elektroniczna (3)
@@ -93,6 +93,8 @@ Kategorie:
 • SYSTEMY ZABEZPIECZEŃ (42)
 • TV SAT (8)
 Najnowsze:
+02.12.2026
+Uniview SeekFree z nowymi funkcjami! Wyszukiwanie nagrań po polsku i większe możliwości analizy
 01.12.2026
 Reset hasła w urządzeniach Uniview – dostępne metody krok po kroku
 09.11.2026
@@ -103,8 +105,6 @@ Budżet mocy PoE: jak dobrać switch PoE do kamer IP i nie przeciążyć portów
 Nowy interfejs rejestratorów UNV – prostsza i wygodniejsza obsługa
 01.10.2026
 Jak TP-LINK VIGI może zmienić obsługę systemów CCTV?
-07.08.2026
-AcuSeek w rejestratorach VPro Hikvision – inteligentne tekstowe wyszukiwanie nagrań CCTV
 Wszystkie tagi:
 monitoring
 czujnik dymu

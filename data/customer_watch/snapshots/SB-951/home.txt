@@ -1,4 +1,4 @@
-# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Montavue - 4K & 2K Security Systems for Home and Business - No Fees
 Skip to content
 Shop Products
@@ -149,17 +149,17 @@ $2,849.95
 Number of Cameras
 8 12 16
 + Add to cart
-Save $1,659.27
-Montavue Nexus 4MP 2K Smart Light Bullet PoE Security Camera System with 32-Channel Pro NVR & 6TB HDD
-$2,040.68
-$3,699.95
-Number of Cameras
-16 24 32
-+ Add to cart
 Save $1,934.45
 Montavue Nexus 8MP 4K Smart Light Bullet PoE Security Camera System with 32-Channel Pro NVR & 6TB HDD
 $2,590.50
 $4,524.95
+Number of Cameras
+16 24 32
++ Add to cart
+Save $2,475.77
+Montavue Nexus 8MP 4K Active Deterrence Turret PoE Security Camera System with 32-Channel Pro NVR & 6TB HDD
+$3,084.18
+$5,559.95
 Number of Cameras
 16 24 32
 + Add to cart
@@ -201,11 +201,11 @@ Montavue Nexus 8MP 4K Smart Light Bullet PoE Security Camera – MNB-8-101
 $108.90
 $234.95
 + Add to cart
-Save $827.76
+Sold out
 Montavue Nexus 8MP 4K 32x Optical Zoom PTZ PoE Security Camera – MNZ-832-301
 $652.19
 $1,479.95
-+ Add to cart
+Sold out
 Save $453.71
 Montavue Nexus 4MP 2K Smart Light Bullet PoE Security Camera System with 8-Channel Smart NVR & 4TB HDD
 $676.24
@@ -347,4 +347,4 @@ Good people. Knowledgeable and good prices
 Nick Dolson
 01/05/2026
 New Camera - MTT4095 | 4MP 2K Turret Security Camera with SMD+ and Smart Dual Illumination
-My new cameras are an improvement over the cameras that I had from
+My new cameras are an improvement over the cameras that I had from fi

@@ -1,7 +1,9 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-03T00:43:43Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
-The operation of our website www.discomp.cz we use so-called cookies. Cookies are files used to customize site content to measure its performance and generally to ensure your maximum satisfaction. By using this site, you agree with the way the cookie treat.
-OK
+May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
+About Saleskit cookies
+Decline
+Allow
 Home Page
 Searching
 Products marked as:
@@ -113,123 +115,137 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-131 items
-Teltonika RMS + WANplex Bonding Pack – 10 Years (1 Device)
-RMSMPB100000
-59.52 EUR excl. VAT
-72.02 EUR incl. VAT
+132 items
+Teltonika TEG100, LTE Voice Gateway
+TEG1000AAC00
+238.22 EUR excl. VAT
+288.32 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Teltonika RMS + WANplex Bonding Pack – 10 Years (1 Device)
+RMSMPB100000
+59.63 EUR excl. VAT
+72.15 EUR incl. VAT
+Add to cart
+stiqtyfree:9
+_17:
+avail:2
+infocode: stock
+queu:
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika RMS + WANplex Bonding Pack – 5 Years (1 Device)
 RMSMPB050000
-47.36 EUR excl. VAT
-57.31 EUR incl. VAT
+47.46 EUR excl. VAT
+57.43 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika RMS + WANplex Bonding Pack – 3 Years (1 Device)
 RMSMPB030000
-35.19 EUR excl. VAT
-42.58 EUR incl. VAT
+35.26 EUR excl. VAT
+42.66 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika RMS + WANplex Bonding Pack – 12 Months (1 Device)
 RMSMPB010000
-29.74 EUR excl. VAT
-35.99 EUR incl. VAT
+29.83 EUR excl. VAT
+36.09 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
 RMSBP1000000
-35.19 EUR excl. VAT
-42.58 EUR incl. VAT
+35.26 EUR excl. VAT
+42.66 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
 RMSBP0500000
-27.04 EUR excl. VAT
-32.72 EUR incl. VAT
+27.12 EUR excl. VAT
+32.82 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Teltonika WANplex Bonding Only Pack – 3 Years (1 Device)
 RMSBP0300000
-20.28 EUR excl. VAT
-24.54 EUR incl. VAT
+20.34 EUR excl. VAT
+24.61 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 TeltonikaWANplex Bonding Only Pack – 12 Months (1 Device)
 RMSBP0100000
-16.22 EUR excl. VAT
-19.63 EUR incl. VAT
+16.27 EUR excl. VAT
+19.69 EUR incl. VAT
 Add to cart
-stiqtyfree:0
+stiqtyfree:10
 _17:
-avail:0
-infocode: avail
+avail:2
+infocode: stock
 queu:
-shipmin: 3.12.2026
-Expected 3.12.2026
+shipmin:
+In Stock
 Product description prepares.
 New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
-192.50 EUR excl. VAT
-233.00 EUR incl. VAT
+193.71 EUR excl. VAT
+234.46 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -242,8 +258,8 @@ Product description prepares.
 New product
 Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
 USW-Industrial-DIN-8
-269.52 EUR excl. VAT
-326.19 EUR incl. VAT
+270.35 EUR excl. VAT
+327.20 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -256,8 +272,8 @@ The Ubiquiti Industrial DIN 8 is an industrial UniFi switch with a switching cap
 New product
 Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
 USW-Industrial-DIN-8-PoE
-317.78 EUR excl. VAT
-384.59 EUR incl. VAT
+318.76 EUR excl. VAT
+385.77 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -270,8 +286,8 @@ The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switc
 New product
 Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
 UACC-OM-SM-1G-S-I-2
-29.54 EUR excl. VAT
-35.89 EUR incl. VAT
+29.75 EUR excl. VAT
+36.14 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -284,8 +300,8 @@ The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a
 New product
 Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
 UACC-OM-MM-1G-D-I
-12.66 EUR excl. VAT
-15.39 EUR incl. VAT
+12.74 EUR excl. VAT
+15.49 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -298,8 +314,8 @@ The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1G
 New product
 Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
 UACC-OM-SM-1G-D-I
-12.66 EUR excl. VAT
-15.39 EUR incl. VAT
+12.74 EUR excl. VAT
+15.49 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -312,10 +328,10 @@ The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1
 New product
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
 XS+31LC40D
-152.44 EUR excl. VAT
-184.52 EUR incl. VAT
+153.40 EUR excl. VAT
+185.69 EUR incl. VAT
 Add to cart
-stiqtyfree:4
+stiqtyfree:10
 _17:
 avail:2
 infocode: stock
@@ -326,8 +342,8 @@ The MikroTik XS+31LC40D is a single-mode SFP/SFP+/SFP28 module supporting data r
 New product
 MikroTik G1317-0600W, DC power supply for CRS320
 G1317-0600W
-162.60 EUR excl. VAT
-196.79 EUR incl. VAT
+163.59 EUR excl. VAT
+197.99 EUR incl. VAT
 Add to cart
 stiqtyfree:3
 _17:
@@ -340,8 +356,8 @@ The MikroTik G1317-0600W is a power supply/module with an input voltage of 36-72
 New product
 MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
 LtAP-5HaxT2HaxD&EG120K-EA
-239.82 EUR excl. VAT
-290.25 EUR incl. VAT
+241.34 EUR excl. VAT
+292.09 EUR incl. VAT
 Add to cart
 stiqtyfree:17
 _17:
@@ -354,8 +370,8 @@ The MikroTik LtAP LTE12 ax is a 4G router with (3) 1Gbps ports (1x PoE-In), dual
 New product
 Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
 06190081
-2 268.33 EUR excl. VAT
-2 744.68 EUR incl. VAT
+2 272.86 EUR excl. VAT
+2 750.16 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -368,8 +384,8 @@ The Huawei OPS W022 D is a compact OPS-C standard computer module designed for i
 New product
 Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
 06190082
-1 388.78 EUR excl. VAT
-1 680.42 EUR incl. VAT
+1 391.82 EUR excl. VAT
+1 684.10 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -382,8 +398,8 @@ The Huawei OPS W021 D is a compact OPS-C standard computer module designed for i
 New product
 Huawei OPS A01 D, Android module for IdeaHub, 4GB RAM
 06190079
-629.66 EUR excl. VAT
-761.89 EUR incl. VAT
+630.78 EUR excl. VAT
+763.24 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -396,8 +412,8 @@ The Huawei OPS A01 D is a compact OPS-C standard computer module designed for in
 New product
 Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
 06190047-001
-923.39 EUR excl. VAT
-1 117.30 EUR incl. VAT
+925.01 EUR excl. VAT
+1 119.26 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -410,8 +426,8 @@ The Huawei OPS A01 D is a compact OPS-C standard computer module designed for in
 New product
 Huawei IdeaHub B3 Base, Interactive display, 98"
 55151688
-5 355.59 EUR excl. VAT
-6 480.26 EUR incl. VAT
+5 366.76 EUR excl. VAT
+6 493.78 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -424,8 +440,8 @@ The Huawei IHB3-98AC is a 98" interactive 4K display with soft-light technology 
 New product
 Huawei IdeaHub B3 Base, Interactive display, 86"
 55151687
-3 357.23 EUR excl. VAT
-4 062.25 EUR incl. VAT
+3 364.29 EUR excl. VAT
+4 070.79 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -438,8 +454,8 @@ The Huawei IHB3-86AC is a 86" interactive 4K display with soft-light technology 
 New product
 Huawei IdeaHub B3 Base, Interactive display, 75"
 55151686
-2 557.97 EUR excl. VAT
-3 095.14 EUR incl. VAT
+2 563.39 EUR excl. VAT
+3 101.70 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -452,8 +468,8 @@ The Huawei IHB3-75AC is a 75" interactive 4K display with soft-light technology 
 New product
 Huawei IdeaHub B3 Base, Interactive display, 65"
 55151685
-1 758.71 EUR excl. VAT
-2 128.04 EUR incl. VAT
+1 762.07 EUR excl. VAT
+2 132.10 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -466,8 +482,8 @@ The Huawei IHB3-65AC is a 65" interactive 4K display with soft-light technology 
 New product
 Huawei Aura10, Dual-Band Wi-Fi 7 router
 Aura10
-137.73 EUR excl. VAT
-166.73 EUR incl. VAT
+137.99 EUR excl. VAT
+167.04 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -480,8 +496,8 @@ The Huawei Aura10 is a dual-band Wi-Fi 7 mesh router that operates simultaneousl
 New product
 Huawei AR280-4T2N, 2.5G router
 AR280-4T2N
-100.37 EUR excl. VAT
-121.52 EUR incl. VAT
+100.55 EUR excl. VAT
+121.74 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -494,8 +510,8 @@ The Huawei eKitEngine AR280-4T2N is an all-in-one router equipped with (2) 2.5G 
 New product
 Huawei S530-24T8J4XE, Gigabit switch
 S530-24T8J4XE
-651.37 EUR excl. VAT
-788.23 EUR incl. VAT
+652.97 EUR excl. VAT
+790.17 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -505,4 +521,5 @@ queu:
 shipmin: 30.12.2077
 Ordered, unknown date
 The Huawei eKitEngine S530-24T8J4XE is an L3 stackable switch with a switching capacity of 208Gbps, equipped with (24) 1G ports, (8) 2.5G SFP slots and (4) SFP+ slots. It provides an additional (2) SFP+ slots for s
-New prod
+New product
+Huawei S310-48S4X, Gigabit optic

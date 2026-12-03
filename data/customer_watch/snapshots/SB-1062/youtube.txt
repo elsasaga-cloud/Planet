@@ -1,7 +1,10 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T15:01:53+00:00	Webinaire Industrie - Gestion immobilière & Agence immobilière	https://www.youtube.com/watch?v=KunQ37Tqm1E
+2026-12-02T12:08:37+00:00	Webinar - Set Up Your Restaurant Quickly and Easily in Odoo 🍴	https://www.youtube.com/watch?v=otANd9v3R0s
+2026-12-02T10:13:51+00:00	Industry Webinar - Community Care 🫂	https://www.youtube.com/watch?v=xXE0OQuGHiw
 2026-12-01T15:31:46+00:00	Das Ende der Insellösungen, Ep.8	https://www.youtube.com/watch?v=9GGW-FX8Ymg
 2026-12-01T07:58:08+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4
-2026-12-01T06:08:51+00:00	Master Production Schedule (MPS) - Part 2/2: Replenishment	https://www.youtube.com/watch?v=tkU9KHZQOtY
+2026-12-01T06:08:51+00:00	Master Production Schedule (MPS) - Part 2/2: Replenishment | Odoo MRP	https://www.youtube.com/watch?v=tkU9KHZQOtY
 2026-12-01T06:08:45+00:00	Manufacturing in One Step | Odoo MRP	https://www.youtube.com/watch?v=Ha_iKYLFsYk
 2026-12-01T06:08:42+00:00	Employee Basics | Odoo Human Resources	https://www.youtube.com/watch?v=9Zz8cMtO5N0
 2026-12-01T06:08:37+00:00	Unbuild Orders | Odoo MRP	https://www.youtube.com/watch?v=2Y6FDX8V_tA
@@ -11,6 +14,3 @@
 2026-12-01T05:53:49+00:00	Allocation Reports | Odoo MRP	https://www.youtube.com/watch?v=cf45--A55po
 2026-12-01T01:38:15+00:00	Built For Flight, Backed By Clarity: Orbital UAV and Odoo	https://www.youtube.com/watch?v=AE_j3weE_3c
 2026-11-26T11:55:22+00:00	Odoo Quick Tips - Travel time [Planning]	https://www.youtube.com/watch?v=27BU11MWP9U
-2026-11-26T10:59:45+00:00	Odoo Insider Tech Q&A Session	https://www.youtube.com/watch?v=GzgioUylG4s
-2026-11-26T08:25:40+00:00	Odoo Insider - Live Q&A - Last 2026 session with Antoine🕺🏻	https://www.youtube.com/watch?v=-FItVtcI4ss
-2026-11-26T07:49:00+00:00	Odoo Insider - Regular Live Q&A with Richard	https://www.youtube.com/watch?v=SPvMmMbWag0

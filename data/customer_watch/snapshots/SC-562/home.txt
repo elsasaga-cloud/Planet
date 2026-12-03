@@ -1,4 +1,4 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik WiFi 7 Giveawy by Baltic Networks
@@ -345,22 +345,6 @@ View All
 Shop
 Ubiquiti
 View All
-Ubiquiti Cloud Key Enterprise [CK-Enterprise]
-Original price
-$4,999.00
--
-Original price
-$4,999.00
-Original price
-$4,999.00
--
-$4,999.00
-Current price
-$4,999.00
-| /
-The Ubiquiti Cloud Key Enterprise [CK-Enterprise] is a UniFi Network Console platform specifically designed for massive scale.
-Manage 1000+ UniFi N...
-View full details
 Ubiquiti UniFi Enterprise Campus 48 PoE Switch, 2150W [ECS-48-PoE]
 Original price
 $3,499.00
@@ -375,36 +359,6 @@ Current price
 $3,499.00
 | /
 The Ubiquiti UniFi Enterprise Campus 48 PoE Switch [ECS-48-PoE] is an enterprise-grade, Layer 3 Etherlighting™ PoE switch with (16) 2.5 GbE PoE+++,...
-View full details
-Ubiquiti UniFi Enterprise Audio/Video Fiber [EAV-Fiber]
-Original price
-$2,999.00
--
-Original price
-$2,999.00
-Original price
-$2,999.00
--
-$2,999.00
-Current price
-$2,999.00
-| /
-The Ubiquiti UniFi Enterprise Audio/Video Fiber [EAV-Fiber] is an Enterprise Audio/Video switch with (20) 10G SFP+ and (2) 100G QSFP28 uplinks. Sup...
-View full details
-Ubiquiti Access Point AC SHD (5-Pack) (US) [AP-AC-SHD-5-US]
-Original price
-$2,649.00
--
-Original price
-$2,649.00
-Original price
-$2,649.00
--
-$2,649.00
-Current price
-$2,649.00
-| /
-The Ubiquiti Access Point AC SHD [AP-AC-SHD-5-US] is a four-stream, 802.11ac Wave 2 access point with a dedicated network security radio.The Access...
 View full details
 Ubiquiti UniFi Pro XG Aggregation [USW-Pro-XG-Aggregation]
 Original price
@@ -436,65 +390,111 @@ $1,999.00
 | /
 The Ubiquiti UniFi E7 Audience Access Point US [E7-Audience-US] is an enterprise-grade, indoor/outdoor access point designed for high-density envir...
 View full details
-Ubiquiti UniFi Gateway Enterprise [UXG-Enterprise]
+Ubiquiti UniFi AI PTZ Industrial Camera, Black [UVC-AI-PTZ-B]
 Original price
-$1,999.00
+$1,299.00
 -
 Original price
-$1,999.00
+$1,299.00
 Original price
-$1,999.00
+$1,299.00
 -
-$1,999.00
+$1,299.00
 Current price
-$1,999.00
+$1,299.00
 | /
-The Ubiquiti UniFi Gateway Enterprise [UXG-Enterprise]is a 25G independent gateway with multi-WAN load balancing, 12.5 Gbps IPS routing, and redund...
+The Ubiquiti UniFi AI PTZ Industrial Camera [UVC-AI-PTZ-B] is an industrial-grade 4K PoE++ PTZ camera with enhanced AI capabilities, 22x optical zo...
 View full details
-Ubiquiti UniFi E7 Audience Indoor Access Point (US) [E7-Audience-Indoor-US]
+Ubiquiti UniFi AI PTZ Industrial Camera, White [UVC-AI-PTZ-W]
 Original price
-$1,999.00
+$1,299.00
 -
 Original price
-$1,999.00
+$1,299.00
 Original price
-$1,999.00
+$1,299.00
 -
-$1,999.00
+$1,299.00
 Current price
-$1,999.00
+$1,299.00
 | /
-The Ubiquiti UniFi E7 Audience Indoor Access Point (US) [E7-Audience-Indoor-US] is an enterprise-grade access point designed for high-density envir...
+The Ubiquiti UniFi AI PTZ Industrial Camera [UVC-AI-PTZ-W] is an industrial-grade 4K PoE++ PTZ camera with enhanced AI capabilities, 22x optical zo...
 View full details
-Ubiquiti UniFi Protect G4 PTZ High-Performance Pan-Tilt-Zoom 4K Camera [UVC-G4-PTZ]
+Ubiquiti UniFi Pro Max 48 PoE Switch [USW-Pro-Max-48-PoE]
 Original price
-$1,800.00
+$1,299.00
 -
 Original price
-$1,800.00
+$1,299.00
 Original price
-$1,800.00
+$1,299.00
 -
-$1,800.00
+$1,299.00
 Current price
-$1,800.00
+$1,299.00
 | /
-The Ubiquiti UniFi Protect G4 PTZ is a high-performance pan-tilt-zoom camera with 4K, 24 FPS video streaming, 22x optical zoom, and adaptive IR LED...
+The Ubiquiti UniFi Pro Max 48 PoE Switch [USW-Pro-Max-48-PoE] is a 48-port, Layer 3 Etherlighting™ switch with 2.5 GbE and PoE++ output.
+Etherlight...
 View full details
-Ubiquiti UFiber 8-Port GPON OLT w/ 2 SFP+ Ports [UF-OLT]
+Ubiquiti UniFi EnterpriseXG 24 10 GbE Layer 3 Switch [USW-EnterpriseXG-24]
 Original price
-$1,799.00
+$1,299.00
 -
 Original price
-$1,799.00
+$1,299.00
 Original price
-$1,799.00
+$1,299.00
 -
-$1,799.00
+$1,299.00
 Current price
-$1,799.00
+$1,299.00
 | /
-Ubiquiti Networks UFiber OLT has (8) GPON ports and can support up to 1024 concurrent clients with 20km physical links. Two SFP+ ports provide 10G ...
+The Ubiquiti EnterpriseXG 24 [USW-EnterpriseXG-24] is a 24-port, Layer 3 switch capable of supporting high-capacity 10 GbE RJ45 and 25G SFP28 conne...
+View full details
+Ubiquiti UISP airFiber 60 XG Multi-Gigabit 60GHz Bridge [AF60-XG-US]
+Original price
+$999.00
+-
+Original price
+$999.00
+Original price
+$999.00
+-
+$999.00
+Current price
+$999.00
+| /
+The Ubiquiti UISP airFiber 60 XG [AF60-XG-US] is a 4+ km, multi-gigabit, 60 GHz bridge with SFP+ support.The airFiber 60 XG (AF60 XG) is a 60 GHz p...
+View full details
+Ubiquiti UniFi Hi-Capacity Aggregation Switch [USW-Pro-Aggregation]
+Original price
+$899.00
+-
+Original price
+$899.00
+Original price
+$899.00
+-
+$899.00
+Current price
+$899.00
+| /
+The Ubiquiti Networks UniFi Switch Pro Aggregation utilizes high-bandwidth links to create link aggregation that enhances its switching capacity. T...
+View full details
+Ubiquiti EdgeSwitch 48-Port PoE Switch 500W [ES-48-500W]
+Original price
+$899.00
+-
+Original price
+$899.00
+Original price
+$899.00
+-
+$899.00
+Current price
+$899.00
+| /
+The EdgeSwitch ES-48-500W is 48-Port, Managed PoE+ Gigabit switch with 500W non-blocking throughput switching performance, Gigabit Ethernet RJ45 an...
 View full details
 New Products
 Sold out
@@ -605,4 +605,4 @@ Switches
 Top
 Back to top
 Follow us
-Email 
+Email Baltic Ne

@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -98,18 +98,17 @@ USB
 {#item} {#html}
 {#item_lazy} {#html}
 베스트 상품 이달의 인기상품을 확인해보세요!
-BNC 동축케이블 CCTV 수수 연결
-상품요약정보 : 0.5M, 1M, 1.5M, 2M,, 3M, 5M, 10M
-판매가 : 1,100원
-CAT7 S-FTP 10G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
-상품요약정보 : 0.5M, 1M, 2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M, 50M, 75M
-판매가 : 1,780원
+넥시 5포트 기가비트 IGMP 스위칭 허브 NX1133
+판매가 : 12,700원
 CAT6 UTP 1G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
 상품요약정보 : 1M, 2M, 3M, 5M, 10M, 15M, 20M, 30M
 판매가 : 680원
 넥시 세미 RGB(VGA) 케이블
 상품요약정보 : 1.2M, 1.8M, 3M, 5M, 10M
 판매가 : 1,700원
+넥시 VGA to HDMI 케이블
+상품요약정보 : 1.8M, 3M
+판매가 : 7,600원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

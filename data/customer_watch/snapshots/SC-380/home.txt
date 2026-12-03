@@ -1,4 +1,4 @@
-# SC-380 iptime.com · home · https://iptime.com/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-380 iptime.com · home · https://iptime.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 EFM - ipTIME
 메뉴 바로가기 본문 바로가기
 회사소개 인사말
@@ -245,7 +245,7 @@ USB-A/C 겸용으로 활용성 높인 USB 허브 ipTIME U1003CA
 통신판매업신고번호 : 용인 기흥 제 388호
 사업자등록번호 : 129-81-44050 | 대표자 : 김인
 ALL contents are copyright 2004-EFM Networks Co
-All right reserved
+All rights reserved
 ipTIME은 어떤 브랜드인가요?
-ipTIME(아이피타임)은 국내 가정용 공유기 대표 브랜드로, EFM Networks(이에프엠네트웍스)가 설계·개발하는 네트워크 제품 브랜드입니다. 유무선 공유기, AP/Extender(무선확장), NAS, IP 카메라, 랜카드, 스위칭 허브, PoE 허브, 액세서리를 다룹니다. iptime.com 은 제품 소개, 펌웨어·유틸리티 다운로드, 사용설명서, FAQ, 공지를 제공하는 공식 사이트입니다.
+ipTIME(아이피타임)은 국내 가정용 공유기 대표 브랜드로, EFM Networks(이에프엠네트웍스)가 설계·개발하는 네트워크 제품 브랜드입니다. 유무선 공유기, AP/Extender(무선확장), NAS, IP 카메라, 랜카드, 스위칭 허브, PoE 허브, 액세서리를 다룹니다. iptime.com은 제품 소개, 펌웨어·유틸리티 다운로드, 사용설명서, FAQ, 공지를 제공하는 공식 사이트입니다.
 회사소개 더 보기 연락처 닫기

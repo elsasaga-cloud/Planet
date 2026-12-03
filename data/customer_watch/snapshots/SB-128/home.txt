@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -544,6 +544,16 @@ New products
 See all
 
 
+New
+Seagate Exos X24 ST24000NM001H 24TB SATA 6GB/S 3.5
+€1,348.23
+Hard drives
+
+
+
+
+
+Add to cart
 -35%
 New
 Master battery MF-UPS-3K-ON MasterPower UPS Online 3000VA 2700W Double…
@@ -652,19 +662,32 @@ Wire/connectors
 
 
 Add to cart
--35%
-New
-Master battery MF-UPS850VA-R MasterPower UPS Line-Interactive 850VA 480W AVR…
-€80.19
-€123.37
-UPS
-More information
 Featured products
 See all
 
 
-Comelit KAE5061 SINGLE-FAMILY 5-WIRE AUDIO KIT. EXTRA-MINI.
-€69.99
+Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
+€195.29
+Accessories plates
+
+
+
+
+
+Add to cart
+-35%
+Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
+€41.15
+€63.31
+Magellan
+
+
+
+
+
+Add to cart
+Comelit 6741W HANDS-FREE MINI WI-FI MONITOR. SB2
+€179.00
 Video intercoms/intercoms
 
 
@@ -672,21 +695,10 @@ Video intercoms/intercoms
 
 
 Add to cart
--28%
-Golmar Spare CAR SOUL Front cover Soul
-€40.08
-€55.66
-Spare parts
-
-
-
-
-
-Add to cart
 -35%
-Safire Smart SF-IPSD4015IT-2E1 - Safire Smart, IP PTZ gamma camera E1 Artificial…
-€313.40
-€482.16
+Hikvision Value DS-2DE2C400MWG-E(2.8MM) - Hikvision PT Hikvision VALUE range Motorized IP PT…
+€103.61
+€159.41
 Domes PTZ/Motorized
 
 
@@ -695,10 +707,30 @@ Domes PTZ/Motorized
 
 Add to cart
 -35%
-Johansson 6700 Profiler Revolution Programmable terrestrial amplifier 5 inputs 4G 5G LTE
-€267.80
-€412.01
-Digital headends
+Paradox NV37M Dual outdoor curtain detector. 7.5x2m
+€56.26
+€86.55
+Detectors
+
+
+
+
+
+Add to cart
+Comelit 6701W MINI MONITOR WITH SIMPLEBUS2 HEADPHONE
+€90.99
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+-45%
+Bticino 343053. Rain protection visor for Line 3000 exterior panels - Purchased separately - Black finish.
+€47.97
+€87.22
+Accessories plates
 
 
 
@@ -716,11 +748,9 @@ Controllers
 
 
 Add to cart
--35%
-Visonic KF234PG2 Two-way radio control with 4 buttons.
-€41.20
-€63.39
-Intrusion /Alarms
+Fujikura One Click Cleaner SC/SC2, FC, STfor 2.5mm connectors (APC & UPC)
+€52.27
+Tools
 
 
 
@@ -728,41 +758,10 @@ Intrusion /Alarms
 
 Add to cart
 -35%
-Hikvision DS-K1T342MFWX-E1 - PoE access and presence control IP65, Facial,…
-€296.67
-€456.41
-Autonomous terminals
-
-
-
-
-
-Add to cart
-Comelit 2738W/A MINI PHONE WITH SIMPLEBUS2 HEARER
-€40.99
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
--43%
-Anker - Soundcore SNC-SPACE-ONE-B - Soundcore Wireless Headphones by Anker, 55 hours of…
-€69.80
-€122.45
-Sound
-
-
-
-
-
-Add to cart
--35%
-Jade Bird JBE-BOX-2102 - Protection box for Jade Bird push button, Transparent…
-€36.79
-€56.60
-Fire
+Hochiki ALN-EN(WHT) - Analog photoelectric smoke sensor, Twin LEDs allow a…
+€39.55
+€60.84
+Detectors
 
 
 
@@ -893,4 +892,7 @@ Browse the website and use its features.
 Allow
 Personalization
 PrestaShop
-Personalize the content of the website based on your browsi
+Personalize the content of the website based on your browsing.
+30 days
+Allow
+Preferenc

@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -40,6 +40,50 @@ termék
 Kosár
 Tovább a kosárhoz
 Legújabb termékek
+IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TOD-DN-304020
+Ár:
+23.709 Ft + ÁFA
+(30.110 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+IP66 kültéri ipari kapcsolószekrény 400x400x200 mm DN-404020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TOD-DN-404020
+Ár:
+26.100 Ft + ÁFA
+(33.147 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+IP66 kültéri ipari kapcsolószekrény 500x500x250 mm DN-505025
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TOD-DN-505025
+Ár:
+35.500 Ft + ÁFA
+(45.085 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+IP66 kültéri ipari kapcsolószekrény 600x600x200 mm DN-606020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TOD-DN-606020
+Ár:
+48.100 Ft + ÁFA
+(61.087 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
 8P8C Cat8.1 toolless mod. dugó DN-93838
 ÚJDONSÁG!
 Villámnézet
@@ -161,28 +205,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSST3624
-Ár:
-4.597 Ft + ÁFA
-(5.838 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSTD12024
-Ár:
-14.178 Ft + ÁFA
-(18.006 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
 ÚJDONSÁG!
 Villámnézet
@@ -260,35 +282,24 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
+Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651156
+Cikkszám: HDIGPWRSST3624
 Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
+4.597 Ft + ÁFA
+(5.838 Ft)
 Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
+Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651157
+Cikkszám: HDIGPWRSTD12024
 Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651161
-Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
+14.178 Ft + ÁFA
+(18.006 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -322,6 +333,17 @@ Cikkszám: HDIG-DN-651159
 Ár:
 150.393 Ft + ÁFA
 (190.999 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8-port Gigabit Switch DN-651108
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651108
+Ár:
+47.378 Ft + ÁFA
+(60.170 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -381,17 +403,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8-port Gigabit Switch DN-651108
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651108
-Ár:
-47.378 Ft + ÁFA
-(60.170 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial 8+2-Port Gigabit Switch DN-651150
 ÚJDONSÁG!
 Villámnézet
@@ -399,6 +410,39 @@ Cikkszám: HDIG-DN-651150
 Ár:
 59.314 Ft + ÁFA
 (75.329 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651156
+Ár:
+85.484 Ft + ÁFA
+(108.565 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651157
+Ár:
+99.034 Ft + ÁFA
+(125.773 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651161
+Ár:
+161.135 Ft + ÁFA
+(204.641 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -502,17 +546,6 @@ Cikkszám: K288542-EASY
 db
 Kosárba
 Részletek
-Fésűs panel mini szekrényhez fekete DN-10-ORG-1-2U-B
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: DFÉSMF
-Ár:
-1.550 Ft + ÁFA
-(1.969 Ft)
-8 db raktáron
-db
-Kosárba
-Részletek
 Gyűrűs panel mini szekrényhez 10" fekete DN-10-ORG-1U-B
 ÚJDONSÁG!
 Villámnézet
@@ -532,6 +565,17 @@ Cikkszám: TO-TÁL10F
 2.500 Ft + ÁFA
 (3.175 Ft)
 37 db raktáron
+db
+Kosárba
+Részletek
+Fésűs panel mini szekrényhez fekete DN-10-ORG-1-2U-B
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: DFÉSMF
+Ár:
+1.550 Ft + ÁFA
+(1.969 Ft)
+8 db raktáron
 db
 Kosárba
 Részletek
@@ -581,14 +625,4 @@ Az ügyfél-elégedettség kiemelten fontos számunkra, ezért folyamatosan azon
 Részletek
 Miért érdemes szünetmentes tápegységet használni otthon és az irodában?
 2026. 10. 01.
-Az áramszünetek és a hálózati feszültségingadozások egyre gyakrabban okoznak kellemetlenséget mind az otthoni, mind az üzleti felhasználók számára. Egy váratlan áramkimaradás nemcsak a munkát szakíthatja félbe, hanem adatvesztést, hardverkárosodást és költséges leállásokat is eredményezhet. Erre kínálnak megbízható megoldást a szünetmentes tápegységek, más néven UPS-ek (Uninterruptible Power Supply).
-Részletek
-X-Tech rackszekrények: hogyan válasszunk jól?
-2026. 08. 06.
-A megfelelő rackszekrény kiválasztása nem csak a jelenlegi eszközök elhelyezéséről szól. Érdemes előre tervezni, hogy a hálózat vagy a szerverpark későbbi bővítése se okozzon problémát.
-Termékek
-Részletek
-MPL | Energia-megtakarítási intézkedések bevezetése
-2026. 08. 04.
-Tisztelt Partnerünk!
-Ezúton tájékoztatjuk, hogy az energiahelyzetre tekintettel a Magyar Posta 2026. augusztus 01. napjától energia-megtakarítási intézkedéseket (például rö
+Az áramszünetek és a hálózati feszültségingadozások egyre gyakrabban okoznak kellemetlenséget mind az otthoni, mind az üzleti felhasználók számára. E

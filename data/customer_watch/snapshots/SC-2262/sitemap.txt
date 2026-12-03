@@ -1,4 +1,4 @@
-# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
 2026-11-06	https://1st-embedded.com/1st-embedded
 2026-12-01	https://1st-embedded.com/contactus
 2026-11-28	https://1st-embedded.com/datenschutzerklarung
@@ -31,8 +31,10 @@
 	https://1st-embedded.com/shop/edge-ki-computer-brav-7135-1154
 	https://1st-embedded.com/shop/edge-ki-computer-brav-7138-t-1177
 	https://1st-embedded.com/shop/edge-ki-computer-brav-7821-1174
+	https://1st-embedded.com/shop/edge-ki-computer-brav-7823-1145
 	https://1st-embedded.com/shop/embedded-box-pc-kmda-7611-t001-1134
 	https://1st-embedded.com/shop/industrie-poe-switch-is-dg306p-1132
+	https://1st-embedded.com/shop/industrie-touch-monitor-alad-151t-1117
 	https://1st-embedded.com/shop/industrie-touch-monitor-alad-191t-1118
 	https://1st-embedded.com/shop/industrie-touch-monitor-alad-211t-g-1148
 	https://1st-embedded.com/shop/is-dg205-industrie-ethernet-switch-is-dg205-864

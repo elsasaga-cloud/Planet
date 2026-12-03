@@ -1,4 +1,4 @@
-# SB-925 MIRAE SIGNAL CO.,LTD · sitemap · http://miraesignal.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-925 MIRAE SIGNAL CO.,LTD · sitemap · http://miraesignal.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
 	https://www.miraesignal.com/
 	https://www.miraesignal.com/company
 	https://www.miraesignal.com/company/history
@@ -17,6 +17,7 @@
 	https://www.miraesignal.com/cat/sfp
 	https://www.miraesignal.com/cat/long-range-bridge
 	https://www.miraesignal.com/cat/mas-switch
+	https://www.miraesignal.com/cat/power-supply
 	https://www.miraesignal.com/cat/network-switch
 	https://www.miraesignal.com/cat/optical
 	https://www.miraesignal.com/cat/media-converter
@@ -26,8 +27,10 @@
 	https://www.miraesignal.com/cat/patch-cord
 	https://www.miraesignal.com/cat/wireless
 	https://www.miraesignal.com/cat/mas-optical
+	https://www.miraesignal.com/cat/datalink
 	https://www.miraesignal.com/cat/cctv-iot
 	https://www.miraesignal.com/cat/security-switch
+	https://www.miraesignal.com/cat/accessory
 	https://www.miraesignal.com/solution/public-cctv
 	https://www.miraesignal.com/solution/industrial
 	https://www.miraesignal.com/solution/transport
@@ -37,6 +40,44 @@
 	https://www.miraesignal.com/solution/port
 	https://www.miraesignal.com/solution/energy
 	https://www.miraesignal.com/cases
+2026-12-02	https://www.miraesignal.com/case/wireless-9
+2026-12-02	https://www.miraesignal.com/case/wireless-10
+2026-12-02	https://www.miraesignal.com/case/wireless-11
+2026-12-02	https://www.miraesignal.com/case/wireless-12
+2026-12-02	https://www.miraesignal.com/case/wireless-13
+2026-12-02	https://www.miraesignal.com/case/wireless-14
+2026-12-02	https://www.miraesignal.com/case/wireless-15
+2026-12-02	https://www.miraesignal.com/case/wireless-16
+2026-12-02	https://www.miraesignal.com/case/wireless-17
+2026-12-02	https://www.miraesignal.com/case/wireless-18
+2026-12-02	https://www.miraesignal.com/case/wireless-19
+2026-12-02	https://www.miraesignal.com/case/wireless-22
+2026-12-02	https://www.miraesignal.com/case/wireless-23
+2026-12-02	https://www.miraesignal.com/case/wireless-24
+2026-12-02	https://www.miraesignal.com/case/wireless-25
+2026-12-02	https://www.miraesignal.com/case/wireless-26
+2026-12-02	https://www.miraesignal.com/case/wireless-27
+2026-12-02	https://www.miraesignal.com/case/wireless-28
+2026-12-02	https://www.miraesignal.com/case/wireless-29
+2026-12-02	https://www.miraesignal.com/case/wireless-30
+2026-12-02	https://www.miraesignal.com/case/wireless-31
+2026-12-02	https://www.miraesignal.com/case/wireless-32
+2026-12-02	https://www.miraesignal.com/case/wireless-33
+2026-12-02	https://www.miraesignal.com/case/wireless-34
+2026-12-02	https://www.miraesignal.com/case/wireless-35
+2026-12-02	https://www.miraesignal.com/case/wireless-36
+2026-12-02	https://www.miraesignal.com/case/wireless-37
+2026-12-02	https://www.miraesignal.com/case/wireless-38
+2026-12-02	https://www.miraesignal.com/case/wireless-39
+2026-12-02	https://www.miraesignal.com/case/wireless-40
+2026-12-02	https://www.miraesignal.com/case/wireless-42
+2026-12-02	https://www.miraesignal.com/case/wireless-43
+2026-12-02	https://www.miraesignal.com/case/wireless-44
+2026-12-02	https://www.miraesignal.com/case/wireless-47
+2026-12-02	https://www.miraesignal.com/case/wireless-48
+2026-12-02	https://www.miraesignal.com/case/wireless-49
+2026-12-02	https://www.miraesignal.com/case/wireless-50
+2026-12-02	https://www.miraesignal.com/case/wireless-51
 2026-10-18	https://www.miraesignal.com/tech/cctv-poe-switch-selection
 2026-10-18	https://www.miraesignal.com/tech/erps-vs-rstp
 2026-10-23	https://www.miraesignal.com/tech/sfp-module-selection
@@ -55,21 +96,10 @@
 2026-10-23	https://www.miraesignal.com/tech/wireless-bridge-poe-power
 2026-10-23	https://www.miraesignal.com/tech/wireless-bridge-installation-alignment
 2026-10-23	https://www.miraesignal.com/tech/wireless-bridge-sector-omni-mobile
-2026-10-18	https://www.miraesignal.com/product/MV-IG804MN-2BP
-2026-10-18	https://www.miraesignal.com/product/MV-IG804MN-4BP
-2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBTN-2BP
-2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBTN-4BP
 2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBTN
-2026-10-18	https://www.miraesignal.com/product/MV-IG804M2BP
-2026-10-18	https://www.miraesignal.com/product/MV-IG804M4BP
-2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBT2BP
-2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBT4BP
 2026-10-18	https://www.miraesignal.com/product/MV-IPG804M
-2026-10-18	https://www.miraesignal.com/product/MV-IPG804MBT
-2026-10-18	https://www.miraesignal.com/product/MV-IPG1602
+2026-12-02	https://www.miraesignal.com/product/MV-IPG804MBT
 2026-10-18	https://www.miraesignal.com/product/MV-IPG802
-2026-10-18	https://www.miraesignal.com/product/MV-IPG8
-2026-10-18	https://www.miraesignal.com/product/MV-IPG402
 2026-10-18	https://www.miraesignal.com/product/MV-G2404M
 2026-10-18	https://www.miraesignal.com/product/MV-G4804MK
 2026-10-18	https://www.miraesignal.com/product/MS2000-24T
@@ -177,3 +207,5 @@
 2026-10-18	https://www.miraesignal.com/product/SFP-MLCS20
 2026-10-18	https://www.miraesignal.com/product/SFP-MLCS20Q
 2026-10-18	https://www.miraesignal.com/product/SFP-MLCS20K
+2026-12-02	https://www.miraesignal.com/product/XDR-240E-48
+2026-12-02	https://www.miraesignal.com/produc

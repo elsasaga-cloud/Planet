@@ -1,4 +1,5 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+Wed, 02 Dec 2026 05:21:20 GMT	[ipTIME Extender] ipTIME Ext 앱을 이용한 Extender 설정 방법	https://iptime.com/support/faq/28042
 Tue, 01 Dec 2026 07:27:31 GMT	[펌웨어] ipTIME 유무선 공유기 펌웨어 16.01.6 배포	https://iptime.com/notices/28040
 Tue, 01 Dec 2026 07:27:31 GMT	[펌웨어] ipTIME 공유기 펌웨어 16.01.6	https://iptime.com/support/downloads/28039
 Mon, 30 Nov 2026 02:22:04 GMT	[무선랜카드] ipTIME AX2000T-UA2 사용설명서	https://iptime.com/support/downloads/28037
@@ -48,4 +49,3 @@ Fri, 20 Nov 2026 02:03:43 GMT	[ipTIME NAS] 외부 접속 사용 시 보안 설�
 Fri, 20 Nov 2026 01:32:52 GMT	[ipTIME NAS] 3-2-1 백업으로 데이터 지키는 방법	https://iptime.com/support/faq/27991
 Fri, 20 Nov 2026 01:11:40 GMT	[고객지원] 구매 직후 불량일 때 교환은 어디서 하나요?	https://iptime.com/support/faq/27990
 Fri, 20 Nov 2026 01:10:27 GMT	[ipTIME NAS] 사용자 계정 만들고 폴더별 권한 설정하기	https://iptime.com/support/faq/27989
-Fri, 20 Nov 2026 01:05:31 GMT	[ipTIME 공유기] 카페·식당 손님용 와이파이 운영 방법	https://iptime.com/support/faq/27988

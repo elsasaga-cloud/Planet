@@ -1,4 +1,4 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-01T19:35:38Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-03T00:43:43Z · HTTP 200
 01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99
 30.11.2026 15:37:45	50% Off Selected Oscilloscopes & DMMs	https://www.adeptor.no/tektronix/blackfriday-kampanje/50pcnt-off-selected-oscilloscopes--and--dmms
 30.11.2026 10:49:09	Hirschmann BOBCAT 20xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs30-2004oooos-07/hirschmann-bobcat-20xtx-4xsfp-brs30-2004oooo-stcy99hhsesxx-dot-x-dot-xx

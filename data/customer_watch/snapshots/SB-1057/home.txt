@@ -1,4 +1,4 @@
-# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Mondo Plast - Cabluri si echipamente pentru telecomunicatii
 Cariere
 Produse
@@ -44,174 +44,159 @@ Producatori
 Galerie foto
 Diplome si premii
 Curs valutar
-01-Dec-2026
-1 EURO = 5.3434 RON
-1 USD = 4.8743 RON
+03-Dec-2026
+1 EURO = 5.3394 RON
+1 USD = 4.9177 RON
 Mondo Plast
 fibra optica switch router poe gigabit router wireless switch gigabit ap sfp stabilizator de tensiune ceiling tavan cablu utp z-wave switch cu management industrial cabinet 19" 10g statie radio cb
 ANPC
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-Router AX6000 WiFi6, 2*2.5G ports & 3 *Giga, USB3.0, WPA3, TR069, Stonet App, 2025
-Stonet - NX62
-277.86 LEI
-pret per bucata
+Balun pasiv 1 canal video AHD, HDCVI, HDTVI, Video Balun VB108, cleme, IP68, blister/ pereche
+Braun Group - VB-108
+7.74 LEI
 pret fara TVA
-cuTVA: 336.21 LEI
-AC1200 Wi-Fi 4G LTE-Cat6 4 port Gigabit Router, built-in 4G/ nano SIM
-Cudy - LT700E
-299.23 LEI
-pret per bucata
-pret fara TVA
-cuTVA: 362.07 LEI
-AC1200 Wi-Fi 4G LTE-Cat4 Router, build-in SIM 4G LTE modem, 4 ports RJ45
-Cudy - LT500E-4G
-181.68 LEI
-pret per bucata
-pret fara TVA
-cuTVA: 219.83 LEI
-Router Wireless Gigabit CUDY WR3600H BE3600, Wi-Fi 7, Dual-Band 688 + 2882 Mbps
-Cudy - WR3600H
-242.00 LEI
-pret fara TVA
-cuTVA: 292.82 LEI
-Router Wireless Dual Band Cudy, 2.4-5 GHz, Wi-Fi 7, 3.6 Gbps, MU-MIMO
-Cudy - WR3600E
-293.89 LEI
+cuTVA: 9.37 LEI
+Set/ Kit PoE pasiv, injector & splitter pentru camere supraveghere IP, peste cablu cat5E, 10/100
+Braun Group - POE-KIT-F, POEKIT pasiv
+13.96 LEI
 fara TVA
-264.50 LEI
-pret per bucata
+9.93 LEI
 pret fara TVA
-cuTVA: 320.04 LEI
-Router Wireless 4G LTE CPE Stonet, 4 antene, 4G SIM, multi-carrier (2G/3G/4G LTE), 3*RJ45
-Stonet - MW5300-4G
-225.00 LEI
+cuTVA: 12.01 LEI
+Sursa alimentare DC12V/ 3A Full protection
+Braun Group - YK30-12V3A
+26.71 LEI
+pret fara TVA
+cuTVA: 32.32 LEI
+Sursa 15V 1200mA, tripla protectie, pt alimentare AP, camere, pe cablu la distante mari, 18W
+BraunGroup - EN-EU15V1200
+26.70 LEI
 fara TVA
-125.00 LEI
-pret per bucata
+13.88 LEI
 pret fara TVA
-cuTVA: 151.25 LEI
-AC1200 Dual Band Gigabit Stonet Fiber Router
-Stonet - N3F
-181.68 LEI
+cuTVA: 16.80 LEI
+Sursa alimentare 5V-2A cu mufa USB, full protection,2000-3000mA,15W,alb,5020
+Braun Group - PSU 5V/2A USB
+8.76 LEI
 pret fara TVA
-cuTVA: 219.83 LEI
-Router Wireless Stonet AC1200 Dual-Band Gigabit
-Stonet - NC66
-133.59 LEI
-pret per bucata
+cuTVA: 10.60 LEI
+Sursa alimentare 5V-1A cu mufa USB, full protection,1000-1600mA,8W,alb,5010
+Braun Group - PSU 5V/1A USB
+6.73 LEI
 pret fara TVA
-cuTVA: 161.64 LEI
-Mesh Router Gigabit AX3000, universal ISP, 4 gigabit ports, 3 ani garantie, meniu & manual Romana, Easy setup & App management
-Stonet - NX30- AX3000
-200.00 LEI
+cuTVA: 8.14 LEI
+Adaptor DC mama la microUSB
+Braun Group - DCMCRUSB
+3.15 LEI
+pret fara TVA
+cuTVA: 3.81 LEI
+720P HD Wireless P/T Cloud IP camera, night vision, mike
+Stonet - SEC110
+293.67 LEI
 fara TVA
-150.00 LEI
+85.43 LEI
 pret fara TVA
-cuTVA: 181.50 LEI
-Mesh Router AC1200 dual band, IPV6, TR069, Easy setup, meniu romana, 4*5dB power amplifier, negru antracit, slim
-Stonet - NC21-AC1200
-85.49 LEI
+cuTVA: 103.37 LEI
+Camera IP WiFi 1.0 Mpx, Audio, PIR
+Qihan - QH-NM311-WP
+504.28 LEI
 fara TVA
-72.14 LEI
-pret per bucata
+443.13 LEI
 pret fara TVA
-cuTVA: 87.28 LEI
-Mesh Router gigabit 4 ports Stonet AC1200 Dual-Band, ipv6, acoperire Mesh 200m, meniuri romana, garantie 3 ani
-Stonet - NC65
-117.55 LEI
+cuTVA: 536.19 LEI
+Camera dome AHD 1.3 Mpx LED Array
+Braun Group - AHD-PE20A-130
+203.06 LEI
 fara TVA
-80.15 LEI
-pret per bucata
+44.74 LEI
 pret fara TVA
-cuTVA: 96.98 LEI
-AX1800 Mesh Wi-Fi 6 System
-Stonet - M6 Mesh (2-pack)
-500.00 LEI
-pret fara TVA
-cuTVA: 605.00 LEI
-Router Wi-Fi 6 Stonet AX180 Gigabit Dual Band
-Stonet - N6T-AX1800
-187.87 LEI
+cuTVA: 54.14 LEI
+Camera de supraveghere IP senzor CMOS 2Megapixel IR
+Braun Group - BGIP-200P40
+577.30 LEI
 fara TVA
-170.99 LEI
+198.22 LEI
 pret fara TVA
-cuTVA: 206.90 LEI
-GPON Router stonet AC1200
-Stonet - AC1200
-192.36 LEI
+cuTVA: 239.84 LEI
+DVR Turbo HD Hikvision 8 canale
+Hikvision - DS-7108HQHI-F1N
+500.56 LEI
 pret fara TVA
-cuTVA: 232.76 LEI
-Netis 300Mbps Wireless N High Power Ceiling Access Point tavan, AP Router, Client, WDS, Repeater, and WISP
-Stonet - WF2520
-215.00 LEI
+cuTVA: 605.68 LEI
+DVR Turbo HD Hikvision 4 canale
+Hikvision - DS-7104HQHI-F1N
+317.57 LEI
+pret fara TVA
+cuTVA: 384.26 LEI
+KIT 4 Camere digitale AHD-720P+DVR
+Qihan - QH-D5004AHHC-M340 premium
+897.23 LEI
 fara TVA
-98.00 LEI
+422.92 LEI
 pret fara TVA
-cuTVA: 118.58 LEI
-Router Wireless Stonet N5 Dual Band AC 1200 - cu conexiune 3G/4G pe USB dongle ( compatibil toti operatorii de telefonie mobila)
-Stonet - N5-USB AC1200
-100.00 LEI
+cuTVA: 511.74 LEI
+KIT Wireless 4 Camere IP & NVR & HDD 1TB Seagate Surveillance preinstalat, SEK204KIT, plug & play
+Stonet - SEK204 & 1TB NVRKIT
+1,150.00 LEI
 fara TVA
-80.00 LEI
+680.00 LEI
 pret fara TVA
-cuTVA: 96.80 LEI
-Router Dual Band AC1200 Netis N3D, gigabit chipset, 4 port 10/100, WPS, 4*5dB antennas, Built in Amplifier
-Stonet - Stonet-N3D AC1200
-100.00 LEI
+cuTVA: 822.80 LEI
+NVR - WiFi Recorder retea 4 canale +HDD Seagate
+Stonet - SEV204+1TB
+694.12 LEI
 fara TVA
-59.00 LEI
+480.55 LEI
 pret fara TVA
-cuTVA: 71.39 LEI
-Router Wireless AC1200 Zigbee,Stonet
-Stonet - Stonet-N2S
-197.00 LEI
+cuTVA: 581.46 LEI
+CAB OUT-16U-600 INOX, Rack industrial outdoor (600x600x817mm), IP55, 19inch 16U , 2 fans, double layers, cu kit de montare pe stilpi
+Braun Group - CAB-OUT-16U-600 INOX
+2,456.12 LEI
+pret fara TVA
+cuTVA: 2,971.91 LEI
+CAB OUT-16U-600, Rack industrial outdoor (600x600x817mm), IP55, 19inch 16U , 2 fans, double layers, cu kit de montare pe stilpi
+Braun Group - CAB-OUT-16U-600 N
+1,308.15 LEI
+pret fara TVA
+cuTVA: 1,582.87 LEI
+Rack industrial pentru exterior 12U-600 IP55, montanti 19inch 12Unitati, 2 fans, double layers
+LMS Data - CAB-OUT-12U600
+918.22 LEI
+pret fara TVA
+cuTVA: 1,111.04 LEI
+Cutie distributie fibra optica pentru 12 conexiuni
+Braun Group - FDB-12M
+154.47 LEI
 fara TVA
-115.00 LEI
+128.15 LEI
 pret fara TVA
-cuTVA: 139.15 LEI
-4G LTE Router Wireless Stonet, 4 antene 5dB, port SIM 4G, antene 4G detasabile
-Stonet - MW5360-4G
-251.14 LEI
+cuTVA: 155.06 LEI
+Osciloscop digital
+Atten - ADS2202SA
+3,851.02 LEI
 fara TVA
-152.29 LEI
-pret per bucata
+2,936.08 LEI
 pret fara TVA
-cuTVA: 184.27 LEI
-Router Gigabit AC1200 cu amplificare de semnal, 128MB RAM, 4 High-Gain Antennas, 60 clienti
-Stonet - N3-AC1200 TR069
-117.55 LEI
+cuTVA: 3,552.65 LEI
+Osciloscop digital
+Atten - ADS2202CA
+4,291.37 LEI
 fara TVA
-98.85 LEI
+3,423.65 LEI
 pret fara TVA
-cuTVA: 119.61 LEI
-Router/ AP Mesh AX1800 5*Gigabit ports, WiFi 6, antene 4*6 dB, Beamforming, OFDMA, Airtime Fairness
-Stonet - N6-AX1800
-187.87 LEI
-fara TVA
-130.91 LEI
+cuTVA: 4,142.62 LEI
+Lupa cu iluminare 40 LED variabila pentru statii de lipit, alimentare 220V
+Yihua - YH-628
+164.46 LEI
 pret fara TVA
-cuTVA: 158.41 LEI
-300Mbps Wireless N Router , high gain Enhanced W4- antennas,
-Stonet - W4-Stonet
-77.30 LEI
+cuTVA: 199.00 LEI
+Cable USB 3.0 type c male to USB C,0.5m
+Braun Group - USB3-1A-05M
+0.80 LEI
 pret fara TVA
-cuTVA: 93.53 LEI
-Router miniatura Wireless Dual Band, AC1200, WISP, 3 ports, antene 5dB pliabile
-Stonet - N4-AC1200
-103.00 LEI
-fara TVA
-65.00 LEI
-pret fara TVA
-cuTVA: 78.65 LEI
-Mini Router repeater/ range extender/ radio bridge 300N , W1, 2*5dB antene, 3 ports 10/100
-Stonet - W1-300N
-52.90 LEI
-fara TVA
-46.01 LEI
-pret fara TVA
-cuTVA: 55.67 LEI
+cuTVA: 0.97 LEI
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-Pagina generata in : 0.163 s
+Pagina generata in : 0.139 s
 ©2004 - 2026 mondo plast srl (cod fiscal RO-12755240 / Reg. Com. J 11/53/2000) . Toate drepturile rezervate. Termeni si conditii .
 Pentru orice problema referitoare la acest site contactati webmaster
 Utilizăm cookie-uri pentru a îmbunătăți experiența site-ului și pentru a analiza traficul și publicul pe site. Continuând să navigați pe site-ul nostru, sunteți de acord cu acceptarea utilizării cookie-urilor în conformitate cu Politica de utilizare a cookie-urilor, de acord cu Politica de prelucrare a datelor personale și ați notat Notă de procesare a informațiilor personale. Accept

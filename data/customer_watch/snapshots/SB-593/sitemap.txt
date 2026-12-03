@@ -1,4 +1,4 @@
-# SB-593 ibdglobal.com · sitemap · https://www.ibdglobal.com/sitemap.xml · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-593 ibdglobal.com · sitemap · https://www.ibdglobal.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
 2026-04-28	https://www.ibdglobal.com/alta-nuevo-cliente
 2024-10-30	https://www.ibdglobal.com/aviso-legal
 2026-11-30	https://www.ibdglobal.com/calculadora-de-sais
@@ -7,6 +7,7 @@
 2025-06-11	https://www.ibdglobal.com/condiciones-legales
 2026-07-10	https://www.ibdglobal.com/contacto
 2026-10-30	https://www.ibdglobal.com/control-de-accesos
+2026-12-02	https://www.ibdglobal.com/declaracion-de-accesibilidad
 2025-09-10	https://www.ibdglobal.com/dmss-privicy-agrement
 2025-09-18	https://www.ibdglobal.com/dmss-software-license-and-service-agreement
 2020-10-08	https://www.ibdglobal.com/empresa
@@ -171,5 +172,4 @@
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-camaras-camaras-wifi-1558
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-grabadores-116
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-timbres-1559
-	https://www.ibdglobal.com/shop/category/video-ajax-servicios-114
 	https://www.ibdglobal.com/shop/c

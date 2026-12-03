@@ -1,5 +1,5 @@
-# SC-1339 econtroldevices.com · youtube · https://www.youtube.com/@econtroldevices1575 · fetched 2026-12-01T19:35:38Z · HTTP 200
-2026-12-01T12:11:29+00:00	3M 5571 Thermal Pad | Thermal Management for Electronic Components	https://www.youtube.com/watch?v=fkzcYwBbBRI
+# SC-1339 econtroldevices.com · youtube · https://www.youtube.com/@econtroldevices1575 · fetched 2026-12-03T00:43:43Z · HTTP 200
+2026-12-02T08:49:22+00:00	3M 5571 Thermal Pad | Thermal Management for Electronic Components	https://www.youtube.com/watch?v=oZw8_r19MKc
 2026-11-27T11:54:02+00:00	3M 5590H Thermal Interface Pad | Thermal Management Solutions | E Control Devices	https://www.youtube.com/shorts/19Y3t2juGlg
 2026-11-19T10:24:31+00:00	E Control Devices | Industrial Automation, Specialty Fluids & Connectivity Solutions	https://www.youtube.com/watch?v=xC6nOVR5maQ
 2026-11-14T07:51:54+00:00	E Control Devices | Industrial Sensors & Thermal Management Solutions	https://www.youtube.com/watch?v=KYOJ3ph07KE

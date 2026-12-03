@@ -1,7 +1,9 @@
-# SC-1335 discomp.cz · news_2 · https://www.discomp.cz/default.asp?Show=WebNews&WenId=-1&WenTagC=wnNews · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1335 discomp.cz · news_2 · https://www.discomp.cz/default.asp?Show=WebNews&WenId=-1&WenTagC=wnNews · fetched 2026-12-03T00:43:43Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
-The operation of our website www.discomp.cz we use so-called cookies. Cookies are files used to customize site content to measure its performance and generally to ensure your maximum satisfaction. By using this site, you agree with the way the cookie treat.
-OK
+May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
+About Saleskit cookies
+Decline
+Allow
 News and articles
 News
 Informations
@@ -81,4 +83,4 @@ News 19.4.2022
 The most affordable imaginary gateway to 100 Gigabit networks is coming to the market. The MikroTik manufacturer has released the CCR2216-1G-12XS-2XQ to the world, which has 4x higher power than the CCR1072 and is equipped with 12x SFP28 (25 Gbps), 2x QSFP28 (100 Gbps), 2 Hot-Swap power sources and 4 fans. Another key device for building such a fast network is the Switch CRS504-4XQ-IN with 4x QSFP28 (100 Gbps), in a rack design and 2 Hot-Swap power sources.
 MikroTik 60GHz news with 802.11ay support
 News 10.3.2022
-MikroTik has released 3 new 60GHz innovations to the world whic
+MikroTik has released 3 new 60GHz innovations to the world which have the latest 802.11ay standard and 5GHz backup (802.11a/n/ac) connectivity. These units have a

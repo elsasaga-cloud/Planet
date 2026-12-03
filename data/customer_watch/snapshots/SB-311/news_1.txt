@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-03T00:43:43Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -501,6 +501,24 @@ Máte nějaké dotazy nebo připomínky?
 Napište nám!
 Do košíku
 Náhled
+Kód: Q1265
+11345,73 Kč
+9376,64 Kč bez DPH
+17727,71 Kč
+Předchozí nejnižší cena: 17727,71 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0654
+8583,07 Kč
+7093,45 Kč bez DPH
+12261,54 Kč
+Předchozí nejnižší cena: 12261,54 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
 Držák se sloupovým adaptérem pro kompaktní a stropní kamery Dahua PFA152-E-B
 PFA152-E-B je držák se sloupovým adaptérem určený k montáži kompaktních a stropních kamer Dahua na sloup o průměru 80–150 mm.
 • Typ výrobku: sloupový držák
@@ -578,30 +596,6 @@ Kód: Q1755
 Předchozí nejnižší cena: 10736,91 Kč
 od 0,00 Kč
 Dostupný
-Náhled
-Konektor kategorie 6A (dvojitý opravný keyston) MP0041 Logilink
-LogiLink MP0041 je stíněný kabelový konektor kategorie 6A určený k rychlému připojení síťových kabelů bez nutnosti použití speciálního nářadí.
-• Přenosová kategorie: Cat.6A,
-• Stíněná konstrukce STP,
-• Montáž kabelů bez použití nářadí,
-• Kovové pouzdro ze zinkové slitiny,
-Kód: J22110
-120,73 Kč
-99,78 Kč bez DPH
-od 144,99 Kč
-Dočasně nedostupné
-Do košíku
-Náhled
-Konektor SMA do 6 GHz pro Tri-Lan 240/H-155 /úhlová/
-Vysoce kvalitní úhlový konektor SMA navržený pro kabel Tri-Lan 240. Konektor je určen pro použití v instalacích do 6 GHz.
-• Určeno pro kabely Tri-Lan 240 a Belden H-155
-• Pracovní pásmo do 6 GHz
-• VSVR
-Kód: E84181
-123,17 Kč
-101,79 Kč bez DPH
-od 144,99 Kč
-Dostupný
 Podpora
 Máte nějaké dotazy nebo připomínky?
 Napište nám!
@@ -610,4 +604,23 @@ Nové produkty
 Speciální Nabídky
 Ceník
 Jak koupit?
-Obchodní Pod
+Obchodní Podmínky
+Záruka
+a Reklamace
+Podpora
+Novinky knihovny
+Články
+Kurzy
+Newsletter
+Archiv Newsletteru
+schémata
+SatNet
+Download
+Feedback
+Společnost
+O firmě
+Kontakt
+Ochrana osobních údajů
+Týdenní přehled Dipol
+Pokud si přejete dostávat náš týdenní přehled každý týden e-mailem, uveďte prosím svou e-mailovou adresu:
+Souhlasím s tím, že obdržím e-mailem na e-mailovou adresu uvedenou mnou ve smyslu čl. 10 odst. 1 zákona ze dne 18. Července 2002 o poskytování elektronických služeb od DIPOL sp. z o. o. (dř

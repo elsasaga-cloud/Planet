@@ -1,13 +1,13 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
 Ventas 835
 Videovigilancia 772
 Radiocomunicación 745
-Sistemas de Seguridad 603
+Sistemas de Seguridad 605
 Networking 595
-Control de acceso 439
+Control de acceso 440
 Wireless 371
 Intrusión 308
 Acceso 300
@@ -23,22 +23,28 @@ Automatización 144
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog SYSCOM
+Control de acceso M2M Services
+M2MAXS: control de acceso con 4G incluido, sin red, sin software y sin obra
+Un controlador de 120 gramos que trae su propia conectividad celular, su nube y su app. Sin cableado de red, sin servidor, sin licencias y con el primer año de 4G LTE ilimitado incluido. La puerta que antes exigía una visita técnica ahora se administra desde el celular.
+VM
+VICTOR MANUEL VEGA GONZALEZ · Hoy
+Sistemas de Seguridad Automatización e Intrusión
+Ecosistema ALULA: panel, videoportero y automatización en una sola app
+VICTOR MANUEL VEGA GONZALEZ · Hoy
 Sistemas de Seguridad Automatización e Intrusión
 Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
-Diez comunicadores DX FULL WIFI sin licencias ni pago mensual por comunicación, más la licencia anual de Securithor STPLUS para 200 cuentas. El paquete con el que una empresa de alarmas deja de subcontratar la recepción de señales.
-JE
-JOSE ERNESTO ARMENDARIZ GONZALEZ · Hoy
+JOSE ERNESTO ARMENDARIZ GONZALEZ · Ayer
 Sistemas de Seguridad Wireless
 Caséta Wireless de Lutron: control de iluminación profesional sin obra
-MARVIN IRAM BARRIO GARCIA · Ayer
+MARVIN IRAM BARRIO GARCIA · hace 2 días
 Centrales de monitoreo Alarmas e Intrusión
 Cuántos operadores necesita tu central de monitoreo: cómo dimensionar Securithor
-JOSE ERNESTO ARMENDARIZ GONZALEZ · Ayer
+JOSE ERNESTO ARMENDARIZ GONZALEZ · hace 2 días
 Flex PON Huawei: migrar a XGS-PON de 10 Gbps sin cambiar de OLT
-Zaira Romero · Ayer
+Zaira Romero · hace 2 días
 Control de acceso Grandstream
 Serie GDS372x de Grandstream: videoportero IP, control de acceso y cámara 2K en un solo equipo
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 4 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 6 días
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
 Cecilia Martinez · hace 1 semana
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
@@ -53,10 +59,6 @@ BioStation 3 Max: rostro, huella, QR y tarjetas en una sola terminal de acceso
 Zaira Romero · hace 1 semana
 ROKU SmartTV QLED 58 pulgadas: 4K UHD y Dolby Audio para espacios que exigen presencia
 Cecilia Martinez · hace 1 semana
-Amplificador EPW240E de 240W: red, WiFi y Bluetooth para audio comercial
-Adan Corona · hace 1 semana
-LP1TVBOX: el set-top box Android TV 14 que lleva 4K y gestión remota a tu red IPTV
-Adan Corona · hace 1 semana
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM

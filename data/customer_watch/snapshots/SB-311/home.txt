@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -462,13 +462,13 @@ Kurzy
 Přihlaste se
 Zaregistrujte se
 Pomoc
-Signal Pro
-Multiswitche Signal Pro
-nová řada multiswitchů
-Dozvědět se více
 Signal Fire Welding Machines
 Signal Fire Welding Machines – which model is right for you?
 Which model is right for you?
+Dozvědět se více
+Signal Pro
+Multiswitche Signal Pro
+nová řada multiswitchů
 Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
@@ -503,17 +503,6 @@ Otočná PTZ IP kamera Dahua SD3D416NB-GNY (4 Mpix, 5–80 mm, optický zoom: 16
 Předchozí nejnižší cena: 10736,91 Kč
 12055,47 Kč
 9963,20 Kč bez DPH
-Kód: J22110
-Náhled
-Konektor kategorie 6A (dvojitý opravný keyston) MP0041 Logilink
-120,73 Kč
-99,78 Kč bez DPH
-Kód: E84181
-Do košíku
-Náhled
-Konektor SMA do 6 GHz pro Tri-Lan 240/H-155 /úhlová/
-123,17 Kč
-101,79 Kč bez DPH
 Zobrazit všechny
 Kód: A741026
 Do košíku
@@ -590,4 +579,5 @@ Pokračovat ve čtení
 Připojení přídavného zvonkového tlačítka k IP videodomofonu Hikvision.
 Připojení přídavného zvonkového tlačítka k IP videodomofonnímu monitoru Hikvision je možné u vybraných modelů vybavených alarmovými vstupy a výstupy, jako je například DS-KH6320-WTE1 G74001. Řešení spočívá v připojení standardního zvonkového tlačítka k příslušnému alarmovému vstupu monitoru. Po stisknutí tlačítka zařízení rozpozná změnu stavu vstupu a po odpovídající konfiguraci vygeneruje zvukový signál, který informuje obyvatele domu o přítomnosti návštěvníka. Toto řešení se osvědčuje v různý...
 Pokračovat ve čtení
-Ethernet a PoE přes koaxiální kabe
+Ethernet a PoE přes koaxiální kabel – ATTE GETH-COAX.
+Modernizace stávající síťové instalace často vyžaduje výměnu kabeláže. Problém nastává zejména v případě, kdy jsou do vzdálených budov nebo instalačních bodů vedeny pouze koaxiální kabely, ale je zapo

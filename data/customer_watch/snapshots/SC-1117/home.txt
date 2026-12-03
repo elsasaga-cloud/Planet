@@ -1,5 +1,6 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
+JUEVES DE HIK-MASTERS | Soluciones de Asistencia que Cumplen con la Nueva Reforma Laboral — Únete aquí Ver más
 Productos
 0
 Noticias 0 Especiales
@@ -170,39 +171,38 @@ Carrito
 Productos
 Noticias
 Ver todas
-Leopoldo · 3h · Audio e Intercom
-El proyector quedó a 40 metros del rack. Un CAT6 y listo.
-El kit TP-580TR de Kramer trae el transmisor TP-580T y el receptor TP-580R en la misma caja: 4K@60 Hz hasta 40 m (130 ft) y Full HD hasta 70 m (230 ft) sobre par trenzado. Audio de 32 canales sin compresión, RS-232 e IR bidireccional por el mismo cable. Aluminio DigiTOOLS sin ventilador, tres por 1U.
-Conoce el kit TP-580TR de Kramer
-Victor · 4h · Control de Acceso
-Si se cae el internet del sitio, la puerta no se queda trabada.
-El M2MAXS es controlador de acceso IP de una puerta con triple conexión: Wi-Fi, 4G LTE y Bluetooth. Si la red del inmueble falla, conmuta a su propia LTE, con un año de servicio ilimitado incluido en el equipo. Lee tarjeta RFID y smartphone por NFC, guarda hasta 4,000 credenciales con historial de 12 meses en la nube y expone Wiegand 26/34 y RS485 para integrar lectores existentes. La renovación del servicio va con VOUCHERAXS.
-Conoce el M2MAXS con LTE propio
-Rafael · 4h · Redes
-48 puertos PoE+ y 4 SFP+ para el headend que ya no tiene espacio
-El cnMatrix EX5052-P concentra 48 puertos Gigabit PoE+ y 4 uplinks SFP+ de 10G en 1U. Alimenta cámaras, APs y teléfonos sin inyectores, con gestión centralizada desde cnMaestro. Para ISP y sitios que crecieron por acumulación de switches.
-Conoce el cnMatrix EX5052-P
-Nicolas · 4h · Videovigilancia
-Una sola cámara cubre la esquina completa del patio.
-La DS-2CD2T47G2P-LSU/SL(C) es bala IP panorámica de 4 MP (3040 x 1368) con dos lentes de 2.8 mm que suman 180 grados de visión. ColorVu F1.0 para imagen a color 24/7 desde 0.0005 lux, más 40 m de luz blanca. AcuSense separa personas de vehículos y dispara estrobo y alarma audible. WDR 130 dB, IP67 y PoE 802.3af.
-Conoce la panorámica de 180 grados
-Adrian · 21h · Telefonía IP
-El pasillo del almacén no tiene pared para colgar un teléfono.
-Los Fanvil W611W, W610W y W620W son teléfonos IP Wi-Fi que caminan contigo: registro SIP con roaming 802.11k/v/r para cambiar de AP sin cortar la llamada. El W611W suma IP67 y Wi-Fi 6; el W620W, ocho líneas SIP, conferencia de seis vías y batería de 3,000 mAh para 13 horas de conversación. Bluetooth 5.0 y botón PTT en los tres.
-Conoce los Fanvil Wi-Fi W611W y W620W
-Nicolas · 22h · Videovigilancia
-El zoom que llega a la placa desde el otro extremo del estacionamiento.
-La DS-2AE4425ITG es PTZ TurboHD de 4 MP (2560 x 1440) con zoom óptico 25X, de 4.8 a 120 mm, más 16X digital. Paneo de 360°, tilt de -15° a 90° y 256 presets para dejar cubiertos los puntos fijos. 100 m de IR EXIR, WDR 120 dB, EIS, IP66 de -30 a 65 °C. Control por RS-485, con brazo de pared y fuente incluidos.
-Conoce la PTZ TurboHD de 25X
-Yohana · 1d · Audio e Intercom
-El micrófono que ya no necesita amplificador ni consola al lado.
-El DS-QAZ1MP7G1 de Hikvision transmite audio en tiempo real por red desde una pantalla táctil de 7" (1024 x 600). Seis teclas programables F1 a F6 para llamados directos, y una pulsación de 3 segundos dispara la llamada de emergencia a las terminales designadas. RJ45 10/100, 12 VCD y compatible con HikCentral Professional.
-Conoce el DS-QAZ1MP7G1 1
-Marvin · 1d · Alarmas e Intrusión
-Control de Iluminación rápido, fácil y profesional
-Caséta Wireless de Lutron controla luces, persianas y termostatos por RF Clear Connect, sin cableado especial. El Smart Bridge LBDG2WH maneja hasta 75 dispositivos desde la app Lutron, con Alexa, Google Assistant, Siri y HomeKit. Escenas, horarios y geofencing; los equipos siguen operando local si se cae el internet.
-Arranca tu primer cuarto inteligente
+Adrian · 2h · Audio e Intercom
+El intercom que se escucha sobre el tráfico
+Los Fanvil A11 y A11V entregan 90 dB a 1 metro con respuesta de 230 Hz a 15 kHz, más doble micrófono omnidireccional de 62 dBA y full-dúplex con cancelación de eco: la voz se entiende aunque haya motor, lluvia o viento. Acero inoxidable IP66 e IK10, de -40 a 70 °C. El A11V suma cámara 4 MP con IR y video H.264 hasta 2K.
+Escucha el audio de los Fanvil A11 y A11V
+Nicolas · 3h · Videovigilancia
+El disco se acababa antes que la semana. Ahora la IA decide qué guardar.
+El DS-7216HQHI-S1/XT graba 16 canales TurboHD 3K Lite más hasta 24 IP, y su Hik-IA Encoding (Guanlan) comprime el fondo estático mientras conserva a personas y vehículos en máxima nitidez: hasta 50% menos disco duro. AcuSearch en los 16 canales, HDMI 4K, audio bidireccional vía BNC y 1 bahía SATA de 12 TB. Pentahíbrido TVI, AHD, CVI, CVBS e IP.
+Conoce el DVR que estira tu disco
+Rafael · 9h · Redes
+24 puertos SFP+ de 10G para agregar fibra, no para improvisar
+El cnMatrix EX3024F concentra 24 enlaces ópticos de 10 Gbps en 1U, para nodos de agregación donde cada hilo cuenta. Gestión cloud con cnMaestro, VLANs y políticas por puerto. La capa donde se juntan los anillos de fibra de la ciudad.
+Conoce el cnMatrix EX3024F 2
+Nicolas · 10h · Videovigilancia
+La sirena y el estrobo azul y rojo salen de la misma cámara.
+La DS-2CD2T87G3-LIS2UY/SRB es bala IP de 8 MP (3840 x 2160) con lente fijo de 4 mm F1.0 y 93.3° de apertura. ColorVu 3.0 sostiene imagen a color 24/7 con 60 m de luz blanca, más 60 m de IR EXIR. AcuSense 3.0 separa personas de vehículos y dispara la sirena y el estrobo; AcuSeek busca por lenguaje natural desde un NVR compatible. WDR 130 dB, audio de dos vías, IP67 en metal NEMA 4X y PoE 802.3af.
+Conoce la bala 4K que ahuyenta sola
+Adrian · 1d · Audio e Intercom
+La junta empieza cuando alguien aprieta un botón, no cuando encuentra el cable.
+El Fanvil CA200 comparte pantalla en 4K a 30 fps por Wi-Fi 5 en banda de 5 GHz, sin instalar software ni drivers: el pod CP20L va por USB-C y transmite hasta 10 m. El receptor RC10 admite hasta 4 pods con cambio de fuente en un toque, y el modo Freeze congela la imagen mientras se revisa algo en privado.
+Conoce el kit CA200 de Fanvil
+Samuel · 1d · Videovigilancia
+El calor aparece antes que el humo. Y antes que la imagen.
+Las cámaras térmicas HIKMICRO de la línea HeatPro trabajan en dos frentes: protección perimetral con detección de intrusión a larga distancia, y medición de temperatura de -20 °C a 650 °C para alertamiento temprano de incendios. Modelos bi-espectrales que suman térmica 256 × 192 y óptica de 4 MP en el mismo cuerpo, con detección de fuego y humo por IA. IP67 para exterior.
+Conoce la línea térmica HeatPro de HIKMICRO
+Gregorio · 1d · Audio e Intercom
+Cuatro personas comparten pantalla a la vez. Nadie se levanta. Y no es flojera.
+El RoomCast E2 de Yealink acepta hasta 4 dispositivos simultáneos en 4K a 60 FPS, con casting preemptivo para que el último en entrar no espere turno. Wi-Fi 6 con MIMO 2x2 y modos STA/AP/P2P al mismo tiempo, emparejamiento por ultrasonido —acercas el teléfono y aparece— y alimentación por PoE 802.3af o 12 V. Miracast, AirPlay, YeaCast y Yealink Pod. Ya disponible en SYSCOM.
+Conoce el RoomCast E2 que no pide cables
+Nicolas · 1d · Videovigilancia
+El disco se llenaba de grabaciones de hojas moviéndose.
+El DS-7108HGHI-M1/T graba 8 canales TurboHD 1080p Lite más 2 IP, y su Motion Detection 2.0 filtra personas y vehículos antes de disparar el evento: solo se guarda cuando hay alguien. Audio bidireccional en todos los canales, H.265+, HDMI y VGA simultáneos y 1 HDD de hasta 4 TB. Pentahíbrido TVI, CVI, AHD e IP.
+Conoce el DVR que ignora las hojas
 Leopoldo · 1d · Audio e Intercom
-La mezcladora que cabe en la mochila y graba por USB.
-La MG10XU de Yamaha tiene 10 canales con 4 entradas de micrófono con D-PRE y phantom +48V, 3 estéreo y procesador SPX de 24 efectos. El USB saca audio a 24 bits/192 kHz directo a la laptop, sin interfaz aparte. Salidas XLR balanceadas y chasis metálico de 2.1 kg para llevarla a cada evento.
-Conoce la mezcladora que graba por 
+El proyector quedó a 40 metros del rack. Un CAT6 y listo.
+El kit TP-580TR de Kramer trae el transmisor TP-580T y 

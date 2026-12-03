@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 TVCenLínea.com Mayorista Soluciones de Seguridad Electrónica
 Ingresa a
 tu cuenta
@@ -11,20 +11,20 @@ Menú de navegación
 ⭐ Recomendados
 Eventos y certificaciones
 Ver todas
-2 de diciembre
+3 de diciembre
 -
 UNIARCH | GRAN LANZAMIENTO (1 DÍA)
 Capacitación Comercial
 Presencial
-JAL-GUADALAJARA
-PROGRESO 73, AMERICANA
-2 de diciembre
+VILLAHERMOSA
+1ERA CERRADA DE UNIVERSIDAD S/N, CASA BLANCA
+3 de diciembre
 -
 UNIARCH | TALLER: EXPLORA Y DOMINA LAS CONFIGURACIONES DE UNIARCH (1 DÍA)
 Capacitación Comercial
 Presencial
-MTY-SUR
-AV. LAZARO CARDENAS 2611, LA REPUBLICA
+JAL-ZAPOPAN
+INDUSTRIAL TEXTIL 2360, ZAPOPAN INDUSTRIAL
 3 de diciembre
 -
 DSC | LE4050M y HUB de video
@@ -61,16 +61,23 @@ Capacitación Técnico - Comercial
 En línea
 10 de diciembre
 -
+FIESTA DE ANIVERSARIO
+Evento
+Presencial
+QRO - QUERETARO
+AV 5 DE FEBRERO 1716, BENITO JUAREZ
+10 de diciembre
+-
 ZKTECO | CONFIGURACIONES BÁSICAS DE ZKBIOTIME CLOUD 2.0
 Capacitación Comercial
 En línea
-10 de diciembre
+11 de diciembre
 -
-FIESTA DE ANIVERSARIO
-evento1
+YONUSA | Certificación de cercas eléctricas (1 día)
+Capacitación Técnico - Comercial
 Presencial
-MEX-IZTACALCO
-CAFETAL 445, GRANJAS MEXICO
+CHIHUAHUA
+AV. DE LAS INDUSTRIAS 3704, NOMBRE DE DIOS
 17 de diciembre
 -
 ZKTECO | TU RECEPCIÓN, MÁS INTELIGENTE: DESCUBRE LA GESTIÓN DE VISITANTES CON ZKBIO ZLINK

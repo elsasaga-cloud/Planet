@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-03T00:43:43Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,9 +40,9 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2754)
-Wszystkie 2754
-Switche 1021
+Urządzenia (2755)
+Wszystkie 2755
+Switche 1022
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
@@ -61,8 +61,8 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5128)
-Wszystkie 5128
+Światłowody (5129)
+Wszystkie 5129
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1029
 Patchcordy światłowodowe 1342
@@ -71,7 +71,7 @@ Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 384
 Adaptery światłowodowe 128
 Budowa sieci optotelekomunikacyjnej 369
 Spawarki światłowodowe i akcesoria 50
-Urządzenia diagnostyczne 160
+Urządzenia diagnostyczne 161
 Mediakonwertery 91
 Mufy światłowodowe 216
 Multipatchcordy 50
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2305)
-Wszystkie 2305
+Zasilanie (2308)
+Wszystkie 2308
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 565
+Zasilacze impulsowe 568
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -178,13 +178,13 @@ Moduły SFP / QSFP MikroTik 26
 Zasilanie MikroTik 30
 Licencje MikroTik 6
 Usługi MikroTik 5
-Ubiquiti (507)
-Wszystkie 507
+Ubiquiti (500)
+Wszystkie 500
 UniFi Cloud Gateways 12
 UniFi rozwiązania Wi-Fi 36
 UniFi switche 9
 UniFi Cloud Key / Gateway 8
-UniFi monitoring 114
+UniFi monitoring 107
 UniFi Door Access 53
 Unifi VoIP 0
 UniFi nowe integracje 7
@@ -277,20 +277,20 @@ Naprawy pogwarancyjne 0
 Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
-W tym tygodniu polecamy
-LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
-W tym tygodniu polecamy
-Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na Intel I350)
-699.00 zł netto
+Promocje
+V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
+2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
+3399.00 zł netto
 Do koszyka
 Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
 W tym tygodniu polecamy
 Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
 845.00 zł netto
 Do koszyka
-V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
-2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
-3399.00 zł netto
+LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
+W tym tygodniu polecamy
+Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na Intel I350)
+699.00 zł netto
 Do koszyka
 Nowości
 Zasilacz LED MEAN WELL APV-35-36 36 V 1 A 36 W
@@ -305,17 +305,17 @@ Do koszyka
 Patchcord S/FTP kat. 6A 0,5 m szary BaseLink
 4.6 zł netto
 Do koszyka
+Patchcord światłowodowy ConnLink SILVER LC/UPC SC/UPC duplex 20 m
+42.5 zł netto
+Do koszyka
 Shelly Outdoor Plug S Gen3 inteligentne gniazdko zewnętrzne IP44
-66.04 zł netto
+92.53 zł netto
 Do koszyka
 Shelly Plug PM Gen3 inteligentna wtyczka z pomiarem energii biała
 104.38 zł netto
 Do koszyka
 Shelly Power Strip 4 Gen4 inteligentna listwa zasilająca 4 gniazda biała
 158.18 zł netto
-Do koszyka
-Shelly Plug M Gen3 inteligentne gniazdko z pomiarem energii, białe
-36.04 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja
@@ -326,10 +326,6 @@ telekomunikacyjne.
 Rzetelna firma
 LeaseLink
 Aktualności
-Inwentaryzacja magazynu (27–30.11) – zmiana harmonogramu wysyłek
-2026-11-25
-Szanowni Klienci,
-w związku z planowaną inwentaryzacją magazynu informujemy o tymczasowych zmianach w harmonogramie wy
 Spawarka światłowodowa Signal Fire AI-8C + skrzynka + zestaw narzędzi
 2019-10-02
 Spawarka światłowodowa Signal Fire AI-8C + skrzynka + zestaw narzędzi
@@ -346,6 +342,9 @@ Nowości w ofercie
 2019-07-17
 Media konwerter CBF 4x 10/100/1000Base-TX + 1 x GE SFP Port
 Media konwerter CBF-224-SFP. Urządzenie posiada 4 porty
+D-Link DGS-3130 - nowa seria przełączników zarządzalnych L3 Lite
+2019-05-09
+Chcielibyśmy Państwu przedstawić nową serię przełączników zarządzalnych firmy D-Link - DGS-3130. Seria ta jest na
 Testy, raporty
 Ubiquiti Unifi Cloudkeys, Gateways i Cloud Gateways - jakie są różnice?
 2024-09-16
@@ -370,10 +369,6 @@ Nie masz konta?
 Założenie konta zajmie Ci tylko chwilę.
 Stwórz nowe konto
 Aktualności
-Inwentaryzacja magazynu (27–30.11) – zmiana harmonogramu wysyłek
-2026-11-25
-Szanowni Klienci,
-w związku z planowaną inwentaryzacją magazynu informujemy o tymczasowych zmianach w harmonogramie wy
 Spawarka światłowodowa Signal Fire AI-8C + skrzynka + zestaw narzędzi
 2019-10-02
 Spawarka światłowodowa Signal Fire AI-8C + skrzynka + zestaw narzędzi
@@ -390,6 +385,9 @@ Nowości w ofercie
 2019-07-17
 Media konwerter CBF 4x 10/100/1000Base-TX + 1 x GE SFP Port
 Media konwerter CBF-224-SFP. Urządzenie posiada 4 porty
+D-Link DGS-3130 - nowa seria przełączników zarządzalnych L3 Lite
+2019-05-09
+Chcielibyśmy Państwu przedstawić nową serię przełączników zarządzalnych firmy D-Link - DGS-3130. Seria ta jest na
 Baza wiedzy, raporty
 Ubiquiti Unifi Cloudkeys, Gateways i Cloud Gateways - jakie są różnice?
 2024-09-16

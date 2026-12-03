@@ -1,4 +1,4 @@
-# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-03T00:43:43Z · HTTP 200
 2026-11-30T14:10:03+00:00	Автоматизация документооборота в Битрикс24	https://www.youtube.com/watch?v=zFVEP74xkRg
 2026-11-25T13:14:04+00:00	Эффективная совместная работа с использованием терминала с интерактивным дисплеем Yealink	https://www.youtube.com/watch?v=lvCPOP2PvcM
 2026-11-12T13:35:56+00:00	Новые SIP-интеркомы IPmatika i111 и i112	https://www.youtube.com/watch?v=lBDoSRbK8sc
