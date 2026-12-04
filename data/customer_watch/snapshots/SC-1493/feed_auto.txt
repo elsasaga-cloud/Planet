@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Wed, 02 Dec 2026 06:02:16 +0000	Duxbury expands WatchGuard firewall range for growing South African businesses	https://www.duxbury.co.za/duxbury-expands-watchguard-firewall-range-for-growing-south-african-businesses/
 Mon, 30 Nov 2026 05:49:19 +0000	SASE is becoming a sovereignty decision	https://www.duxbury.co.za/sase-is-becoming-a-sovereignty-decision/
 Mon, 23 Nov 2026 05:56:30 +0000	The help desk is now part of the security perimeter	https://www.duxbury.co.za/the-help-desk-is-now-part-of-the-security-perimeter/

@@ -1,4 +1,4 @@
-# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 ICO Innovative Computer GmbH- Server, Storage, Industrie-PC, Panel PCs, Embeddedsysteme, Barcodescanner, Kassensysteme, PC-Systeme
 Cookies & Datenschutz
 Um die ordnungsgemäße Funktion unserer Website sicherzustellen (z. B. Warenkorb, Merkzettel und Kundenkonto), verwenden wir Cookies (Notwendig).
@@ -256,6 +256,9 @@ Winmate
 Zebra
 News
 ★ ICO bei Google bevorzugen
+IP69K-geschützte Embedded PCs mit Intel Core i5 und i7 für Fahrzeuge und mobile Maschinen
+Staub, Nässe und wechselnde Temperaturen gehören bei mobilen Arbeitsmaschinen zum Alltag. Die Embedded PCs Hygrolion 45 und 47 von ICO Innovative Computer GmbH sind für diese Bedingungen...
+Mehr
 Lüfterloser Medical Panel PC mit drei wechselbaren Akkus für mobile Visiten
 Mit dem Medico 22P bietet ICO Innovative Computer GmbH einen 21,5 Zoll großen Medical Panel PC für den Einsatz in Krankenhäusern, Arztpraxen und Pflegeeinrichtungen. Drei mitgelieferte...
 Mehr
@@ -264,9 +267,6 @@ Wenig Einbauraum, mehrere Netzwerke und unterschiedliche Schnittstellen: In Masc
 Mehr
 Holz, Metall und KI: Zwei Workstations zum individuellen Konfigurieren
 Eine Front mit Echtholzlamellen, ein schwarzes Metallgehäuse und dahinter Rechenleistung für KI-Anwendungen: Die TensorMaster K55W und K55T von ICO Innovative Computer GmbH verbinden eine...
-Mehr
-Industrieller Embedded-PC für KI-Anwendungen direkt an der Maschine
-KI-Anwendungen benötigen Rechenleistung und Zugang zu den Daten aus dem laufenden Betrieb. Der PicoSYS 5662 von ICO Innovative Computer GmbH verbindet dafür einen Intel Core i7 mit industriellen...
 Mehr
 Verpassen Sie nichts mehr!
 Abonnieren Sie unseren Newsletter und seien Sie immer informiert über neue Produkte und tolle Angebote. Unser Newsletter ist natürlich kostenlos und jederzeit kündbar.

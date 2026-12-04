@@ -1,4 +1,4 @@
-# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Securame
 Contacte con nosotros
 Servicio al cliente
@@ -578,7 +578,6 @@ Retenedores
 Cables incendio bobinas
 Contacte con nosotros
 Inicio
-<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Video
 Intrusión
 Accesos
@@ -586,6 +585,7 @@ Software
 kits
 Accesorios
 INCENDIOS
+<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Más vendidos
 Ofertas
 Novedades
@@ -610,7 +610,7 @@ Precio
 0,74 €
 Añadir al carrito
 2
-DH-HAC-HDW1200CLQP-IL-A-0280B-S6 - Domo 4 en 1 de 2MP de exterior
+DH-HAC-HDW1200CLQP-IL-A-0280B-S6 - Domo 4 en 1 de 2MP de exterior 2.8mm micrófono IR20m
 Precio
 23,15 €
 Añadir al carrito
@@ -762,4 +762,4 @@ Propósito
 Caducidad
 PHP_SESSID
 www.securame.com
-La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de una cookie temporal, q
+La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de 

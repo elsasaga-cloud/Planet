@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-02	https://market-telecom.kz/blog
+2026-12-04	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-11-09	https://market-telecom.kz/about_shop
@@ -97,7 +97,7 @@
 2026-05-21	https://market-telecom.kz/blog/rabota-podavitelya
 2026-11-20	https://market-telecom.kz/blog/em-zamok
 2026-11-09	https://market-telecom.kz/blog/freeze-camera
-2026-10-06	https://market-telecom.kz/blog/ups-gaz
+2026-12-03	https://market-telecom.kz/blog/ups-gaz
 2026-11-17	https://market-telecom.kz/blog/ubiquiti-and-video
 2026-04-23	https://market-telecom.kz/blog/avtonomiya
 2026-04-13	https://market-telecom.kz/works/local-wifi-kvartira
@@ -125,7 +125,7 @@
 2026-11-25	https://market-telecom.kz/blog/server-cabinet
 2026-01-17	https://market-telecom.kz/blog/wizcolor
 2026-10-06	https://market-telecom.kz/blog/ups-runtime
-2026-01-12	https://market-telecom.kz/blog/trubl-wifi
+2026-12-03	https://market-telecom.kz/blog/trubl-wifi
 2026-01-10	https://market-telecom.kz/news/dahua-eco
 2026-01-09	https://market-telecom.kz/blog/turniket-dahua
 2026-01-06	https://market-telecom.kz/blog/correct-optic
@@ -146,7 +146,7 @@
 2025-11-19	https://market-telecom.kz/blog/build-wifi
 2025-11-17	https://market-telecom.kz/blog/dacha-ups
 2026-05-15	https://market-telecom.kz/blog/network-2026
-2026-10-20	https://market-telecom.kz/blog/lan-6a
+2026-12-03	https://market-telecom.kz/blog/lan-6a
 2026-11-20	https://market-telecom.kz/blog/smart-lan-switch
 2025-11-05	https://market-telecom.kz/blog/dahua5e
 2025-11-01	https://market-telecom.kz/blog/network-24
@@ -170,7 +170,7 @@
 2026-11-20	https://market-telecom.kz/blog/business-ups
 2026-04-25	https://market-telecom.kz/blog/speed-internet
 2026-05-28	https://market-telecom.kz/blog/skud-vybor
-2026-05-30	https://market-telecom.kz/blog/hdd-archive
+2026-12-03	https://market-telecom.kz/blog/hdd-archive
 2025-10-26	https://market-telecom.kz/blog/video-stroyka
 2026-11-10	https://market-telecom.kz/blog/mfu-str-laser
 2025-11-15	https://market-telecom.kz/blog/vpn-buh
@@ -195,7 +195,7 @@
 2026-10-19	https://market-telecom.kz/blog/price-pro
 2025-09-09	https://market-telecom.kz/blog/privat-video
 2025-09-09	https://market-telecom.kz/blog/extension-ats
-2026-09-03	https://market-telecom.kz/blog/wi-fi-7-2
+2026-12-03	https://market-telecom.kz/blog/wi-fi-7-2
 2026-04-25	https://market-telecom.kz/blog/mark-mikrotik
 2025-09-09	https://market-telecom.kz/blog/conference-business
 2025-01-06	https://market-telecom.kz/news/avantage-huawei

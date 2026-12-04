@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -462,16 +462,56 @@ Cursos
 Log in
 Inscrever-se | Sou Empresa Profissional
 Ajuda
+Máquinas de Soldar Signal Fire
+Qual o modelo ideal para si?
+Descobrir mais
 Sinal Pro
 Multiswitches Signal Pro
 nova linha de multiswitches
 Descobrir mais
-Máquinas de Soldar Signal Fire
-Qual o modelo ideal para si?
-Descobrir mais
 Produtos recomendados
 Novos Produtos Novos itens
 Promoção Promoção
+Código: Q0772
+Ao carrinho
+Visualização
+Câmara IP Dahua IPC-HFW2649S-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 20 m)
+€511.47
+Preço mais baixo anterior: €511.47
+€312.00
+€253.66 s/IVA
+Código: Q0712
+Ao carrinho
+Visualização
+Câmara IP Dahua IPC-HDW2449TM-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 30 m)
+€476.98
+Preço mais baixo anterior: €476.98
+€290.96
+€236.55 s/IVA
+Código: Q0758
+Ao carrinho
+Visualização
+Câmara IP tipo tubo Dahua IPC-HFW2449S-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 20 m)
+€476.98
+Preço mais baixo anterior: €476.98
+€290.96
+€236.55 s/IVA
+Código: Q0715
+Ao carrinho
+Visualização
+Câmara IP dome Dahua IPC-HDW2849TM-S-IL-0280B-S2 (8 Mpix, 2,8 mm, 0,008 lx, IR 30 m, luz branca 30 m)
+€606.93
+Preço mais baixo anterior: €606.93
+€370.23
+€301.00 s/IVA
+Código: Q0717
+Ao carrinho
+Visualização
+Câmara IP dome Dahua IPC-HDW2649TM-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 30 m)
+€511.47
+Preço mais baixo anterior: €511.47
+€312.00
+€253.66 s/IVA
 Código: Q1265
 Ao carrinho
 Visualização
@@ -480,6 +520,14 @@ Câmara IP bullet Dahua IPC-HFW3649T1-AS-PV-0280B-PRO (6 MP, 2,8 mm, 0,0002 lx, 
 Preço mais baixo anterior: €818.20
 €523.65
 €425.73 s/IVA
+Código: Q0654
+Ao carrinho
+Visualização
+Câmara IP tipo bullet Dahua IPC-HFW2449TL-S-LED-0280B-PROX (4 Mpix, 2,8 mm, 0,00007 lx, luz branca 20 m, WizColor X)
+€565.92
+Preço mais baixo anterior: €565.92
+€396.15
+€322.07 s/IVA
 Código: Q471520B
 Ao carrinho
 Visualização
@@ -488,28 +536,6 @@ Suporte com adaptador para poste para câmaras compactas e de teto Dahua PFA152-
 Preço mais baixo anterior: €38.12
 €26.68
 €21.69 s/IVA
-Código: N29816
-Ao carrinho
-Visualização
-Switch PoE Atte IP-5-11-M2 (5xPoE, 1xUplink, 802.3af/at, PASSIVO, 96W, IP56)
-€198.20
-€161.14 s/IVA
-Código: Q0658
-Ao carrinho
-Visualização
-Câmara bullet IP Dahua IPC-HFW2849TL-S-LED-0280B-PRO (8 Mpix, 2,8 mm, 0,0004 lx, luz branca 20 m, WizColor)
-€654.13
-Preço mais baixo anterior: €372.85
-€418.64
-€340.36 s/IVA
-Código: Q1755
-Ao carrinho
-Visualização
-Câmara IP PTZ Dahua SD3D416NB-GNY (4 Mpix, 5–80 mm, zoom ótico de 16x, IV de 80 m, PoE)
-€869.39
-Preço mais baixo anterior: €495.55
-€556.40
-€452.36 s/IVA
 Ver todos
 Código: A741026
 Ao carrinho
@@ -578,7 +604,4 @@ Preço mais baixo anterior: €50.10
 Ver todos
 Na última Revisão Semanal
 HCF – 64 Tb/s ao longo de 1000 km à velocidade da luz no vácuo.
-No início de novembro de 2026, foi realizada na China uma transmissão de dados a uma distância superior a 1000 km, utilizando fibra de núcleo oco (HCF). Na experiência, levada a cabo pela China Telecom, Yangtze Optical Fibre e ZTE, foi alcançada uma transmissão bidirecional com um débito de 64 Tb/s em cada sentido, ao longo de uma distância de 1007,48 km. Segundo os responsáveis ​​pelo teste, tratou-se de um recorde de distância numa transmissão em tempo real utilizando este tipo de fibra. O te...
-Continuar a ler
-Medidor certificado AS07STCA-4K para sinais de RF/SAT.
-Em edifícios residenciais, é necessário verificar se o sistema de RF/SAT foi corretamente instalado antes da sua aceitação pelo inspetor. Verifica-se se os dispositivos foram ligados da forma correta e se não foram cometidos erros na conceção da rede — por exemplo, no que respeita às distâncias a fontes de calor ou à instalação em compartimentos húmidos. Na 
+No início de novembro de 2026, foi realizada na China uma transmissão de dados a uma distância superior a 1000 km, utilizando fibra de núcleo oco (HCF). Na experiência, levada a cabo pela China Telecom, Yangtze Optical Fibre e ZTE, f

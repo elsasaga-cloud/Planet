@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · news_1 · https://www.ceragon.com/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-114 Siklu Communication · news_1 · https://www.ceragon.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 Backhaul Forum
 Markets
 Mobile Operators
@@ -166,13 +166,10 @@ Careers
 Worldwide Offices
 Contact Us
 Ceragon Blog
-Fiber vs. Wireless: Which Is Right for Your Network?
-ISPs/WISPs
+Rats Can't Chew Radio Waves: The Case for Wireless Redundancy Alongside Fiber
 Featured Post
-5G/LTE
 Wireless Backhaul
 Private Networks
-Millimeter Wave
 STAY UPDATED
 BY TOPIC
 Topic
@@ -206,6 +203,19 @@ The Network You Leave Behind: Rethinking the Legacy of Utility Modernization
 November 24, 2026
 Digital Transformation
 Smart Cities/Municipalities
+Fiber vs. Wireless: Which Is Right for Your Network?
+5G/LTE
+ISPs/WISPs
+Millimeter Wave
+Private Networks
+Wireless Backhaul
+Fiber vs. Wireless: Which Is Right for Your Network?
+November 5, 2026
+5G/LTE
+ISPs/WISPs
+Millimeter Wave
+Private Networks
+Wireless Backhaul
 Planning Ahead for 5G Advanced & 6G Mobile Backhaul
 Microwave
 Millimeter Wave
@@ -251,13 +261,6 @@ When Fiber Routes Fail: Why Wireless Backhaul Belongs in your 5G Security Strate
 July 16, 2026
 Digital Transformation
 ISPs/WISPs
-Smart Cities/Municipalities
-How mmWave Backhaul Revolutionizes Smart City Connectivity
-Digital Transformation
-Smart Cities/Municipalities
-How mmWave Backhaul Revolutionizes Smart City Connectivity
-July 14, 2026
-Digital Transformation
 Smart Cities/Municipalities
 Connect
 MARKETS

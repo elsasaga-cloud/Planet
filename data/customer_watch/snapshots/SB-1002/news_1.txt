@@ -1,4 +1,4 @@
-# SB-1002 amplicon.com · news_1 · https://www.amplicon.com/about/news-events/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1002 amplicon.com · news_1 · https://www.amplicon.com/about/news-events/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 News & Events
 Call us +44 (0)1273 570220 Email us [email protected] Support [email protected]
 Sign in
@@ -133,6 +133,10 @@ Home
 About Us
 News & Events
 Amplicon Newsroom
+3rd December 2026
+Amplicon raises £600 for Breast Cancer Now through Wear It Pink fundraising
+Amplicon has raised £600 for Breast Cancer Now following a day of fundraising activities organised by its team on Wednesday 2 December.
+Read news
 12th November 2026
 Unlock greater testing capabilities with your new Keysight HD3 oscilloscope
 Amplicon is offering customers the opportunity to get even more from their investment in a new Keysight InfiniiVision HD3 Series oscilloscope with a limited-time offer.
@@ -144,10 +148,6 @@ Read news
 16th September 2026
 A special visit from baby Amora
 Amplicon is delighted to welcome Ilir’s beautiful baby daughter, Amora, for her first visit since she was born.
-Read news
-2nd September 2026
-Amplicon successfully renews ISO 9001 certification
-We are delighted to share that we have, once again, successfully renewed our ISO 9001:2015 certification.
 Read news
 View more news
 Amplicon live chat service

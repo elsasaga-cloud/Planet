@@ -1,4 +1,4 @@
-# SB-831 actelis.com · news_2 · https://actelis.com/category/in-the-news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-831 actelis.com · news_2 · https://actelis.com/category/in-the-news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 In The News | Actelis Networks
 Skip to content
 [email protected]
@@ -151,6 +151,9 @@ In The News
 Home >
 Actelis News & Publications >
 In The News
+Actelis Networks Secures Two-Year Hardware and Software Support Contract for UK Motorways Network
+SUNNYVALE, Calif., Nov. 25, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that it has secured a new two-year support and maintenance contract for the hardware and software underpinning the Actelis hybrid networking systems running the UK’s national motorways network. Two-year renewal covers hardware, software and Meta-Assist EMS support and maintenance relied on for the day-to-day operation of the UK’s motorways network The contract extends Actelis’ multi-year support of the digital infrastructure behind England’s motorway network, in partnership with its long-time partner Kenton. The Actelis hardware connects more than 36,000
+Continue Reading »
 Actelis Networks Powers Broadband to Remote Alaska Schools and Healthcare Facilities Through Regional Carrier Orders
 SUNNYVALE, Calif, Aug. 10, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that it has recently received a series of orders valued at over $100,000 from regional broadband carriers serving communities across Alaska. The carriers will deploy Actelis’ hybrid fiber-copper networking solution to extend broadband services to remote school districts and healthcare service facilities across the State. Deployment over existing infrastructure delivers reliable and cyber-resilient connectivity in some of the most challenging rural environments in the United States “We’re proud to enable the critically necessary education and healthcare services across
 Continue Reading »
@@ -168,9 +171,6 @@ Sunnyvale, Calif., April 23, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (O
 Continue Reading »
 U.S. Air Force Successfully Deploys a Pilot with Actelis’ Technology to Modernize Mission Critical Networks Generating Over 85% Cost Savings Compared to SpaceX’s StarShield and 5G
 Sunnyvale, Calif., April 14, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTC: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that its hybrid-fiber Ethernet technology has been successfully deployed in a pilot by the U.S. Air Force (“USAF”) at an undisclosed base, delivering over 85% in combined upfront and recurring cost savings. Rapid Deployment Over Existing Infrastructure Positions Actelis as a Cost-Effective Solution for Mission-Critical Defense Networks The deployment supports mission-critical sensors in remote and hard-to-reach environments, where traditional approaches would have required new infrastructure buildouts, extended timelines, and substantially higher costs. These types of deployments are increasingly
-Continue Reading »
-Actelis Networks Secures Follow-On Order from Major North American Railway for Trackside Network Expansion Supporting Rail Safety Systems
-Sunnyvale, Calif., March 26, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (NASDAQ: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced it has received a follow-on order from a major North American railway operator to expand its trackside networking infrastructure supporting critical rail safety and control systems. Repeat order underscores demand for reliable, high-performance communications across remote rail networks This follow-on order builds on prior deployments and reflects the ongoing expansion of advanced rail safety and control systems across North American rail networks, where dependable communications infrastructure is a foundational requirement. The new order will support the continued rollout
 Continue Reading »
 Page 1
 Page 2

@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 JUEVES DE HIK-MASTERS | Soluciones de Asistencia que Cumplen con la Nueva Reforma Laboral — Únete aquí Ver más
 Productos
@@ -171,38 +171,41 @@ Carrito
 Productos
 Noticias
 Ver todas
-Adrian · 2h · Audio e Intercom
+Nicolas · 6h · Videovigilancia
+El patio queda a color sin dejar la luz encendida toda la noche.
+La DS-2CE16K0T-LFS es bala TurboHD 3K (2960 x 1665) con lente de 2.8 mm y 104.9° de apertura. Dual Light: 30 m de IR y 20 m de luz blanca que entra al detectar movimiento, con 0.01 lux para color. Micrófono integrado sin cable extra, audio por Coaxitron, IP67 en metal de -40 a 60 °C y 12 Vcc a 3.3 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
+Conoce la bala TurboHD 3K con Dual Light
+Cesar · 6h · Control de Acceso
+Control de acceso inteligente para todo tu edificio.
+Conoce el producto
+Adrián · 6h · Redes
+El Wi-Fi del hotel no es tuyo. Tu red, sí.
+El UniFi Travel Router (UTR) se conecta a la red del hotel, del Airbnb o del evento y crea tu propia red privada. Con VPN WireGuard u OpenVPN, todo tu tráfico sale cifrado por tu gateway, como si estuvieras en la oficina. Tiene 2 puertos GbE, pesa 89 g y se alimenta por USB-C desde tu laptop o un power bank.
+Ideal para ejecutivos, técnicos de campo y equipos que viajan. Ya disponible en SYSCOM.
+Conoce el UTR que arma tu red donde llegues 2
+Gregorio · 9h · Telefonía IP
+El ruido de la oficina no desapareció. Solo dejó de entrar a la llamada.
+La familia Yealink UH34 —Mono y Dual, UC y Microsoft Teams, estándar y Lite— trae micrófono con cancelación de ruido, audio HD de banda ancha y brazo que gira 320°. La luz de ocupado avisa por ti, así que ya no tienes que hacer señas. Plug-and-play USB, de 84 a 118 g, con Active Protection. Ya disponibles en SYSCOM.
+Conoce la familia UH34 de Yealink
+Leopoldo · 9h · Audio e Intercom
+El teclado quedó a siete metros del equipo. Y funciona.
+El CA-USB3/AAE-25 de Kramer extiende USB 3.0 a 5 Gbps hasta 7.6 m (25 ft) sin perder señal: lleva los puertos de entrada y salida dentro del propio cable. Se alimenta del bus, sin fuente externa ni drivers, y su blindaje de pares 24/26/22 AWG aguanta el tendido por canaleta. Clasificación CM-c (ETL) para instalación en plafón. Solo datos, no carga.
+Conoce el USB que llega a 7.6 m sin perder señal
+Jorge · 11h · Energía Solar
+Una planta solar se cae por una conexión, no por el panel.
+Panduit cubre el balance del sistema de punta a punta: del módulo fotovoltaico a la línea de transmisión. Cinchos de nylon 6.6 con resistencia UV hasta 10 veces mayor, colgadores de alambre sin herramienta, lugs lay-in sin perforar y cable cleats certificados a IEC 61914. Cada conexión respaldada con garantía de 20 años.
+Descubre qué necesita cada etapa de tu planta solar
+Rafael · 12h · Redes
+El TX1000 no tiene que vivir sobre una repisa
+El kit MXRACKTX1K0 lleva el switch cnMatrix TX1000 a un rack de 19 pulgadas, con los herrajes y tornillería del fabricante. Instalación firme, ventilación correcta y puertos accesibles. El detalle que separa una instalación de una ocurrencia.
+Conoce el kit de rack MXRACKTX1K0
+Nicolas · 12h · Videovigilancia
+La luz blanca solo se enciende cuando alguien llega.
+La DS-2CD2347G3-LI2UY es turret IP de 4 MP (2688 x 1520) con lente fijo de 2.8 mm y 111° de apertura. Dual Light: 30 m de IR EXIR toda la noche y 30 m de luz blanca que se dispara con el evento para dar la toma a color. AcuSense 3.0 separa personas de vehículos y detecta cruce de línea, intrusión y cambio de escena. Doble micrófono con Smart PA, WDR 130 dB, PoE 802.3af, IP67 en metal de -30 a 60 °C.
+Conoce la turret que alumbra solo el evento
+Adrian · 1d · Audio e Intercom
 El intercom que se escucha sobre el tráfico
 Los Fanvil A11 y A11V entregan 90 dB a 1 metro con respuesta de 230 Hz a 15 kHz, más doble micrófono omnidireccional de 62 dBA y full-dúplex con cancelación de eco: la voz se entiende aunque haya motor, lluvia o viento. Acero inoxidable IP66 e IK10, de -40 a 70 °C. El A11V suma cámara 4 MP con IR y video H.264 hasta 2K.
 Escucha el audio de los Fanvil A11 y A11V
-Nicolas · 3h · Videovigilancia
-El disco se acababa antes que la semana. Ahora la IA decide qué guardar.
-El DS-7216HQHI-S1/XT graba 16 canales TurboHD 3K Lite más hasta 24 IP, y su Hik-IA Encoding (Guanlan) comprime el fondo estático mientras conserva a personas y vehículos en máxima nitidez: hasta 50% menos disco duro. AcuSearch en los 16 canales, HDMI 4K, audio bidireccional vía BNC y 1 bahía SATA de 12 TB. Pentahíbrido TVI, AHD, CVI, CVBS e IP.
-Conoce el DVR que estira tu disco
-Rafael · 9h · Redes
-24 puertos SFP+ de 10G para agregar fibra, no para improvisar
-El cnMatrix EX3024F concentra 24 enlaces ópticos de 10 Gbps en 1U, para nodos de agregación donde cada hilo cuenta. Gestión cloud con cnMaestro, VLANs y políticas por puerto. La capa donde se juntan los anillos de fibra de la ciudad.
-Conoce el cnMatrix EX3024F 2
-Nicolas · 10h · Videovigilancia
-La sirena y el estrobo azul y rojo salen de la misma cámara.
-La DS-2CD2T87G3-LIS2UY/SRB es bala IP de 8 MP (3840 x 2160) con lente fijo de 4 mm F1.0 y 93.3° de apertura. ColorVu 3.0 sostiene imagen a color 24/7 con 60 m de luz blanca, más 60 m de IR EXIR. AcuSense 3.0 separa personas de vehículos y dispara la sirena y el estrobo; AcuSeek busca por lenguaje natural desde un NVR compatible. WDR 130 dB, audio de dos vías, IP67 en metal NEMA 4X y PoE 802.3af.
-Conoce la bala 4K que ahuyenta sola
-Adrian · 1d · Audio e Intercom
-La junta empieza cuando alguien aprieta un botón, no cuando encuentra el cable.
-El Fanvil CA200 comparte pantalla en 4K a 30 fps por Wi-Fi 5 en banda de 5 GHz, sin instalar software ni drivers: el pod CP20L va por USB-C y transmite hasta 10 m. El receptor RC10 admite hasta 4 pods con cambio de fuente en un toque, y el modo Freeze congela la imagen mientras se revisa algo en privado.
-Conoce el kit CA200 de Fanvil
-Samuel · 1d · Videovigilancia
-El calor aparece antes que el humo. Y antes que la imagen.
-Las cámaras térmicas HIKMICRO de la línea HeatPro trabajan en dos frentes: protección perimetral con detección de intrusión a larga distancia, y medición de temperatura de -20 °C a 650 °C para alertamiento temprano de incendios. Modelos bi-espectrales que suman térmica 256 × 192 y óptica de 4 MP en el mismo cuerpo, con detección de fuego y humo por IA. IP67 para exterior.
-Conoce la línea térmica HeatPro de HIKMICRO
-Gregorio · 1d · Audio e Intercom
-Cuatro personas comparten pantalla a la vez. Nadie se levanta. Y no es flojera.
-El RoomCast E2 de Yealink acepta hasta 4 dispositivos simultáneos en 4K a 60 FPS, con casting preemptivo para que el último en entrar no espere turno. Wi-Fi 6 con MIMO 2x2 y modos STA/AP/P2P al mismo tiempo, emparejamiento por ultrasonido —acercas el teléfono y aparece— y alimentación por PoE 802.3af o 12 V. Miracast, AirPlay, YeaCast y Yealink Pod. Ya disponible en SYSCOM.
-Conoce el RoomCast E2 que no pide cables
 Nicolas · 1d · Videovigilancia
-El disco se llenaba de grabaciones de hojas moviéndose.
-El DS-7108HGHI-M1/T graba 8 canales TurboHD 1080p Lite más 2 IP, y su Motion Detection 2.0 filtra personas y vehículos antes de disparar el evento: solo se guarda cuando hay alguien. Audio bidireccional en todos los canales, H.265+, HDMI y VGA simultáneos y 1 HDD de hasta 4 TB. Pentahíbrido TVI, CVI, AHD e IP.
-Conoce el DVR que ignora las hojas
-Leopoldo · 1d · Audio e Intercom
-El proyector quedó a 40 metros del rack. Un CAT6 y listo.
-El kit TP-580TR de Kramer trae el transmisor TP-580T y 
+El disco se acababa a

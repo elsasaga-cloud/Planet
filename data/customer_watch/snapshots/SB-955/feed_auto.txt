@@ -1,4 +1,4 @@
-# SB-955 omctech.com · feed_auto · https://omctech.com/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-955 omctech.com · feed_auto · https://omctech.com/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Sun, 29 Nov 2026 04:14:48 +0000	12G SDI Transceiver SFP+, 1310nm, 10km, MSA	https://omctech.com/12g-sdi-transceiver-sfp-1310nm-10km-msa-2/
 Sun, 29 Nov 2026 04:08:02 +0000	12G SDI Dual Receiver SFP+, 1260-1620nm, 10km, non-MSA	https://omctech.com/12g-sdi-dual-receiver-sfp-1260-1620nm-10km-non-msa-2/
 Sun, 29 Nov 2026 04:02:06 +0000	12G SDI Dual Transmitter SFP+, 1310nm, 10km, non-MSA	https://omctech.com/12g-sdi-dual-transmitter-sfp-1310nm-10km-non-msa-2/

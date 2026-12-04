@@ -1,4 +1,4 @@
-# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Cables N More
 Create Account
 Log in
@@ -353,9 +353,9 @@ $73.18
 Modular Adapter Kit - DB9 Female to RJ45 - Black
 These Networx® Modular Adapter Kit - DB9 Female to RJ45 - Black are unwired and are used to convert a DB connector to a modular Female connector.
 $1.96
-6u Vertical Wall Mount Bracket - Black
-Our 6u Vertical Wall Mount Bracket - Black are a convenient way to accomplish your rack mounting needs while you save space without bulky full sized racks. Designed for all 19 inch patch panel equipment.
-$57.09
+Fiber Optic Attenuator, Fixed - LC/UPC 20dB
+This Fiber Optic Attenuator, Fixed - LC/UPC 20dB is necessary to prevent over saturating an optical receiver when the optical power is too high. Using attenuators will ensure low bit error rates and prevent damage to receiving components. LC male-female, 20db
+$7.63
 Information
 Sitemap
 Conditions of use

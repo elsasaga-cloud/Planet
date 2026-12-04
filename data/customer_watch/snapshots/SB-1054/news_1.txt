@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 News
 Contact Us
 +44 1438 909168
@@ -86,6 +86,11 @@ Video Intercom Training
 Home > News
 Next Page
 News
+Do UK CCTV Installers Actually Need NDAA-Compliant Cameras?
+3 December 2026
+NDAA compliance is a US federal procurement rulenot a UK law. Find out when you actually need to specify NDAA-compliant cameras, how to avoid unnecessary 2040% hardware markups, and what genuinely keeps a commercial CCTV network secure.
+Posted in News
+Read more...
 Meet the New SPRO 4MP Battery Wi-Fi 6 Video Doorbell Kit (VI-DBKIT02-B)
 25 November 2026
 The SPRO VI-DBKIT02-B is a wire-free 4MP battery-powered Wi-Fi 6 video doorbell and indoor chime kit built for fast installation and zero ongoing costs. Combining a 180° head-to-toe fisheye lens, 10,000 mAh rechargeable battery, and local MicroSD storage up to 512GB, it delivers smart AI detection for people, vehicles, parcels, and loitering straight to the DMSS app without monthly cloud subscriptions. Paired with an offline-ready 868 MHz plug-in indoor chime, two-way audio, and an IP65 weatherproof housing, it gives trade installers and homeowners a reliable, all-in-one front-door security upgrade.
@@ -132,15 +137,11 @@ How to Fix a Frozen IP Camera Remotely in 60 Seconds with Ruijie Reyee PoE Switc
 Unbillable service calls for frozen IP cameras are a massive margin drain for security integrators. Ruijie Reyee Cloud-Managed PoE Switches eliminate routine truck rolls with a game-changing Remote Individual PoE Port Reboot feature. Via a lifetime-free cloud app, technicians can power-cycle a single malfunctioning camera in 60 seconds without interrupting the rest of the customer's network or NVR recording.
 Posted in News
 Read more...
-SPRO 4+2x4MP Duo Panoramic IP PTZ: The Ultimate All-in-One Solution for Specialised Surveillance
-16 April 2026 | Admin
-When a standard PTZ or a fixed panoramic camera isn't enough, the industry looks for a hybrid that can do it all. Introducing the "big cousin" of the SPRO range: the SPRO 4+2x4MP Duo Panoramic IP PTZ Camera. Designed for specialised applications where coverage and detail cannot be compromised, this unit is far more than a general-purpose security camera.
-Posted in News
-Read more...
 Next Page
-Page 1 of 4 (40 Posts)
+Page 1 of 5 (41 Posts)
 News Archives
 All Results
+December 2026
 November 2026
 October 2026
 September 2026
@@ -172,6 +173,8 @@ March 2022
 January 2022
 December 2021
 Recent Posts
+03/12/2026
+Do UK CCTV Installers Actually Need NDAA-Compliant Cameras?
 25/11/2026
 Meet the New SPRO 4MP Battery Wi-Fi 6 Video Doorbell Kit (VI-DBKIT02-B)
 16/11/2026
@@ -199,8 +202,6 @@ SPRO 2-Wire 2MP Intercom Kit: The Professional Choice for Seamless Retrofits Rel
 Ajax EN54 Fire Hub Jeweller: A Smarter, Wireless Fire Alarm Control Panel for Modern Installations
 30/01/2026
 SPRO 4MP Wi-Fi 6 Video Doorbell Kit: The Installers Choice for Smarter Front Door Security
-29/10/2025
-Effortless CCTV Network Separation with Ruijie Reyee
 Home
 About us
 Request a Trade Account

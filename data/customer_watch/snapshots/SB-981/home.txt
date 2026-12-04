@@ -1,4 +1,4 @@
-# SB-981 l-com.com · home · https://www.l-com.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-981 l-com.com · home · https://www.l-com.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Ethernet Cables Wi-Fi Antennas Amplifiers Adapters Coaxial Connectors Fiber Optic IoT NEMA Enclosures Surge Protectors USB RF Splitters Patch Panels and Racks for Sale | L-com
 Skip to main content
 0 items
@@ -399,23 +399,30 @@ International +1 (978) 682-6936
 mobile.header.customer.chat
 Search part numbers or descriptions
 L-com — Ethernet, RF, and Connectivity Products
-L-com
-div" data-cycle-prev=".prev" data-cycle-next=".next">
-DATA CENTER SOLUTIONS
-Meeting Critical Speed and Data Demands
-Learn More
-MILITARY DRONE CONNECTIVITY SOLUTIONS
-Speed | Reliability | Compliance
-From Prototype to Production
-Learn More
-Delivering Data Center Connectivity Solutions Across Asia-Pacific
-Regional Support | Fast Shipping | Custom Solutions
+Powering Data Centers
+with Reliable Connectivity
+Cabling, connectors, and enclosures
+engineered for high-performance data centers.
+Regional Support
+Fast Shipping
+Custom Solutions
 Explore
-NEW:
-HIGH-DENSITY FIBER ASSEMBLIES
-Built for data centers and network infrastructure
-Standard & Custom | Built-to-Order| Fast Turnaround
-Shop Fiber
+Military Drone Connectivity Solutions for Mission-Critical Applications
+Speed
+Reliability
+Production
+Explore
+Wireless Calculator
+Calculate range, signal loss,
+and antenna performance
+before you install
+Calculate Now
+New Products
+Built for speed, reliability,
+and performance.
+Discover
+Data Center Connectivity Solutions, Delivered Locally Across Asia‑Pacific
+Learn More
 Your Complete Source for Wired, Wireless and Industrial Infrastructure Connectivity Products
 Adapters
 Antennas
@@ -447,7 +454,4 @@ L-com specializes in the rapid delivery of high-quality wired, wireless, and ind
 Learn More
 Tools & Resources
 We offer a range of valuable resources to help you get your job done and to educate you on new developments in the industry.
-Blog
-White Papers
-Technical Documentation
-
+Blo

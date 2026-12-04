@@ -1,4 +1,4 @@
-# SB-984 olsontech.com · sitemap · https://olsontech.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-984 olsontech.com · sitemap · https://olsontech.com/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 2026-10-23	https://olsontech.com/aboutus
 2026-11-16	https://olsontech.com/add-ons
 2026-10-21	https://olsontech.com/bead
@@ -9,8 +9,8 @@
 2026-10-22	https://olsontech.com/contactus
 2026-10-21	https://olsontech.com/edfa
 2026-11-15	https://olsontech.com/edge-powering
-2026-11-16	https://olsontech.com/edgepon
-2026-11-04	https://olsontech.com/edgeswitch
+2026-12-02	https://olsontech.com/edgepon
+2026-12-02	https://olsontech.com/edgeswitch
 2026-11-04	https://olsontech.com/ethernetovercoaxsfp
 2026-10-24	https://olsontech.com/fiber-fundamentals
 2026-10-21	https://olsontech.com/fiber-history
@@ -20,7 +20,7 @@
 2026-10-21	https://olsontech.com/gpsoverfiber
 2026-10-30	https://olsontech.com/l-band
 2026-10-29	https://olsontech.com/laserplus
-2026-10-20	https://olsontech.com/mini-nodes
+2026-12-02	https://olsontech.com/mini-nodes
 2026-11-06	https://olsontech.com/mr-fiber/mr-fiber-index.html
 2026-10-20	https://olsontech.com/old-olsontech-com
 2026-11-10	https://olsontech.com/ont

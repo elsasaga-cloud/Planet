@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -17,7 +17,8 @@ Akuvox Outdoor Stations Indoor Monitors Access Terminals Mounts & Accessories
 Power & PoE
 Petenet PoE Switches 12V Power Supplies PoE Extenders PoE Splitters Injectors
 Door Automation
-Omega · MZE
+Omega |
+MZE Door Contols
 Door Operators Push Buttons Wave Switches Barrier-Free Kits Electric Strikes
 New Arrivals Clearance
 Become a Dealer

@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Technopc
 Destek
 Teknik Destek Talep Formu
@@ -230,37 +230,21 @@ Mini PC TS Serisi
 Masaüstü PC
 Pro PC Serisi
 SFF PC Serisi
-USFF PC Serisi
 Dizüstü Bilgisayar
 Technopc Notebook Magna Air 14N550
 Technopc Notebook TB154
-Technopc Nortex 15
-Technopc Valens 14
-Technopc Notebook TA15BR5
-Technopc Notebook TH15TU7
-Technopc Notebook TI15S3
-Technopc Notebook TW15TU
 Technopc Technobook TB15
 Tablet
-Technopc Ultrapad Tablet - UP07.S21GA
-Technopc Ultrapad Tablet - UP10.S43LA
-Technopc Ultrapad Tablet - UP10.SI21WA
-Technopc Ultrapad Piqsell 11LT01
-Technopc Ultrapad Tablet - UP10.SS23WA
-Technopc T80P Tablet
 Technopc Signtech 12NS İmza Tableti
 Technopc Ultrapad Tablet - UP10.S36LA
 Quantum Elise T80P Tablet
 Quantum Elise T90A Tablet
+Technopc T80P Tablet
 All In One
 Technopc Pro Velox D300- Intel i3
 Technopc Pro Velox D300- Intel i5
 Technopc Pro Velox D300- Intel i7
-Technopc AIO Luna D100- Intel i3
-Technopc AIO Luna D100- Intel i5
 Technopc AIO Luna D100- Intel i7
-AIO Green Terra Serisi
-AIO Pro Luna Serisi
 Technopc AIO Luna M24-L250B
 Technopc AIO Luna M27-L400B
 Monitör
@@ -273,25 +257,18 @@ Quantum Workstation QW1250
 Technopc Pro Workstation WS4125
 Technopc İş İstasyonu Intel Serisi
 Technopc İş İstasyonu AMD Serisi
-Dizayn - Mühendislik - Üretim
-Oyun - 3D - Sanal Gerçeklik
-Mobil Workstation Notebook
-Modelleme - Animasyon - Görsel Tasarım
-Video Düzenleme
 Server&Storage
-Technopc Pro Server R284-S
 Technopc Server SRV.72762400F
-Technopc Server SRV.72252408F
 Technopc Server SRV.72252402F
+Technopc Server SRV.72252408F
 Technopc SRV626448
 Technopc SRV512503
 TP Quantum PRO SRV 6448QS
+Technopc Pro Server R284-S
 POS PC
 Technopc POS - El Terminali TM-T05UR
-Technopc 5
 Technopc Pro Pos - 15MT20
 Technopc Pro Pos - 15PL10
-Technopc 17
 Technopc POS PC - PO15F20R04A1
 Technopc POS PC - TPP250T
 Technopc POS PC - TPJ663T
@@ -328,8 +305,6 @@ Technopc Endüstriyel PC TPC302B
 Technopc Endüstriyel PC TPC191
 Technopc Magic Touch Q200
 Endüstriyel Tablet
-Technopc Endüstriyel Tablet TM-T Serisi
-Technopc Endüstriyel Tablet Expad Serisi
 Technopc Rugtab RT1205
 Technopc RugTab TM-T08QM
 Technopc RugTab TM-T10QM
@@ -337,47 +312,21 @@ Technopc RugTab TM-T10TX
 Technopc RugTab TM-T08EJ
 Technopc RugTab TM-T08TX
 Technopc RugTab TM-T10EA
-Technopc Endüstriyel Tablet Genius TM-T08 Eco 332A
-Technopc Endüstriyel Tablet Platinium TM-T10
-Technopc Endüstriyel Tablet TM-T07WM
-Technopc Endüstriyel Tablet TM-T10WM-EX
-Technopc Expad 10TB10ICAZ8
-Technopc Expad 10TB10ICCN5
-Technopc Expad 08TB10ICAZ8
-Technopc TM-T08ZO
-Technopc Ultrapad Endüstriyel Tablet TM-T12EA
-Technopc Ultrapad Tablet TM-T08EJ
-Technopc Ultrapad Tablet TM-T08ER
-Technopc Ultrapad Tablet TM-T10EA
-Technopc Ultrapad Tablet TM-T10ER
-Technopc Ultrapad TM-T07
-Technopc Ultrapad TM-T07AT
-Technopc Ultrapad TM-T08QEM
-Technopc Ultrapad TM-T08SE9
-Technopc Ultrapad TM-T08ZS
-Technopc Ultrapad TM-T10E
-Technopc Ultrapad TM-T10EM
-Technopc Ultrapad TM-T10QEM
-Technopc Ultrapad TM-T10SE
-Technopc Ultrapad TM-T10SEV2
 Endüstriyel Notebook
+Technopc Endüstriyel Notebook TPN14AW
 Technopc Endüstriyel Notebook TPN14-EMX
 Technopc Endüstriyel Notebook TPN15-EMX
-Technopc Endüstriyel Notebook TPN14AW
-Technopc Endüstriyel Notebook TPN14TW
 Panel PC
 Technopc Panel PC TP Serisi
 Technopc Panel PC Unipane Serisi
 NAS/NVR
 Technopc NVR-48 HS
 Technopc NAS - 8HS
-Technopc NVR-24 HS
 Technopc NAS - 4HS
-Technopc NVR - 4HS
 Endüstriyel Araç PC Serisi
-Technopc Araç Yönetim Sistemi AKS 170
-Technopc Endüstriyel Box PC IND-9060
 Technopc Endüstriyel Box PC IND-7050
+Technopc Endüstriyel Box PC IND-9060
+Technopc Araç Yönetim Sistemi AKS 170
 Technopc Endüstriyel Box PC IND-760
 Technopc Endüstriyel Araç PC IND 20T
 Technopc Endüstriyel Araç PC IND 10T
@@ -391,11 +340,63 @@ Technopc Endüstriyel Monitör TPM2102
 Digital Signage Serisi
 Technopc OPS G5860S
 Technopc OPS PC TPOG12
-Technopc TE-625
-Technopc TE-525
-Technopc TE-325
 Rugged El Terminali
-Technopc Rugged El Terminali TM-T04 Serisi
-Technopc Rugged El Terminali TM-T05 Serisi
+Technopc Ultrapad TM-T05EM Endüstriyel El Terminali
 Technopc Endüstriyel Telefon RawPhone RP05NLA
-Technopc TM-T04 Genius Endüstriy
+Technopc TM-T04U20 Endüstriyel El Terminali
+Technopc Ultrapad El Terminali TM-T05U
+Network Çözümleri
+Technopc FW26-4F Firewall
+Technopc FW801 Firewall
+Technopc FW622 Firewall
+Technopc FW57 Firewall
+Technopc NSW 4500 SD-WAN
+Technopc NTSN 6500F SD-WAN
+Biyometrik Ürünler
+Technopc Geçiş Kontrol Sistemi TM-T10HO
+Technopc PASS TAB7
+İstanbul Genel Müdürlüğü
++90 216 329 39 99
+[email protected]
+Ferhatpaşa Mah. 53. Sk. Technopc Plaza No:41, 34764 Ataşehir/İstanbul
+Ankara Bölge Müdürlüğü
++90 549 737 11 70
+[email protected]
+Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 06510 Çankaya/Ankara
+Özbekistan
++99 877 707 22 20
+[email protected]
+29/2 Niyazbek Road ,Yunusabod, Tashkent, Uzbekistan
+Medikal İş İstasyonu
+Technopc MIDS Medikal İlaç Doğrulama Sistemi
+Technopc MIDS400 Medikal İş İstasyonu
+Technopc MIDS201 İlaç Doğrulama Sistemi
+Technopc MIDS200 Mobil İlaç Doğrulama Sistemleri
+Medikal Tablet
+Technopc Ultrapad M11
+Technopc Ultrapad MD-T14ES
+Technopc Ultrapad MD-T10ES
+Technopc Ultrapad MD-T08ES Android Medikal El Terminali
+Technopc Ultrapad MD80
+Technopc Ultrapad MD70A
+Technopc Ultrapad MD12A
+Technopc Ultrapad MED101A
+Medikal AIO
+Technopc MDA22 AIO
+Technopc Medikal Panel PC MED15P
+Technopc MedOne M20 AIO
+Technopc P24A Medikal Panel PC
+Technopc P24B Medikal Panel PC
+Technopc Pendant P100 AIO
+Technopc POS91
+Technopc POS71
+Medikal El Terminali
+Technopc Medikal 5
+Technopc Medikal MD50
+Technopc Medikal MED58A
+Technopc Medikal UT5BN-S
+İstanbul Genel Müdürlüğü
++90 216 329 39 99
+[email protected]
+Ferhatpaşa Mah. 53. Sk. Technopc Plaza No:41, 34764 Ataşehir/İstanbul
+Ankara Bölge Müdür

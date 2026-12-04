@@ -1,4 +1,4 @@
-# SC-1714 omniray.ch · home · https://www.omniray.ch:443/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1714 omniray.ch · home · https://www.omniray.ch:443/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Omni Ray AG | Ihr Automationspartner | E-Shop | Top Preise
 Schnelle Lieferung
 Kostenloser Versand ab 250 CHF
@@ -129,6 +129,9 @@ Bestellstatus im Blick und Favoriten speichern.
 Sparen Sie Zeit dank schnellerer Checkout.
 Jetzt anmelden
 Produkt-News
+Belden erweitert LioN-X Portfolio: Neue IO-Link Analog-Hubs binden analoge Sensoren einfach ins IO-Link-Netzwerk ein
+Bestehende Sensorik weiternutzen und gleichzeitig den Weg zur IIoT-fähigen Automatisierung ebnen – ohne zusätzliche Stromversorgung
+03.12.2026
 KNS Extended von di-soric: Kapazitive Sensoren für vielseitige Anwendungen
 Kapazitive Näherungssensoren KNS Extended von di-soric: Zuverlässige Detektion von Flüssigkeiten, Pulvern und Feststoffen – auch durch Behälterwände.
 23.11.2026
@@ -143,9 +146,6 @@ Der neue POSITAL TILTIX Neigungssensor mit SSI-Schnittstelle ermöglicht eine pr
 17.11.2026
 XELAN Extender: Single Pair Ethernet (SPE) Konverter von Etic Telecom
 Mit der XELAN-Produktfamilie bietet Etic Telecom eine kompakte und preiswerte Lösung zur Verlängerung von Ethernet-Netzwerken über bestehende 2-Draht Kupferleitungen. Die SPE-Ethernet-Extender ermöglichen die zuverlässige Verbindung.
-11.11.2026
-Cybersecurity für Endgeräte mit der Firewall EDF-G1002-BP von Moxa
-Die industrielle Firewall Moxa EDF-G1002-BP bietet hier eine wirkungsvolle Lösung. Sie schützt bestehende Geräte durch eine zusätzliche Sicherheit auf der Netzwerkebene, ganz ohne die Installation von Software auf den Endgeräten (Endpoint Protection).
 11.11.2026
 Previous slide
 Next slide
@@ -485,4 +485,7 @@ Zubehör Ventile
 Industrieautomation
 Antriebstechnik
 Frequenzumrichter
-Kostenoptimierte FR
+Kostenoptimierte FR-CS-Serie
+Standardumrichter FR-D-Serie
+Kompaktumrichter FR-E-Serie
+Ene

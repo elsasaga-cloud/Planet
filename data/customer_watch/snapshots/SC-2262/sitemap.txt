@@ -1,4 +1,4 @@
-# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 2026-11-06	https://1st-embedded.com/1st-embedded
 2026-12-01	https://1st-embedded.com/contactus
 2026-11-28	https://1st-embedded.com/datenschutzerklarung

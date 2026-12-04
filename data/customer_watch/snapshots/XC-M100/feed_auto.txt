@@ -1,4 +1,6 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-03T00:43:43Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-04T03:21:45Z · HTTP 200
+03.12.2026 15:46:47	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2020-05/grs2000-ethernet-switch-grs2020-b0000-m0000-000-skkz9hhe2s99
+03.12.2026 12:45:43	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-24/grs2000-ethernet-switch-grs2030-b0000-m0000-a00-skkz9hge2s99
 01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99
 30.11.2026 15:37:45	50% Off Selected Oscilloscopes & DMMs	https://www.adeptor.no/tektronix/blackfriday-kampanje/50pcnt-off-selected-oscilloscopes--and--dmms
 30.11.2026 10:49:09	Hirschmann BOBCAT 20xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs30-2004oooos-07/hirschmann-bobcat-20xtx-4xsfp-brs30-2004oooo-stcy99hhsesxx-dot-x-dot-xx
@@ -86,6 +88,4 @@
 17.09.2026 08:09:39	Orga Obstr. Light - L550-63B-IR-G-15	https://www.adeptor.no/orga-offshore/200100-orga/orga-obstr-dot--light-l550-63b-ir-g-15-eu-medium-intensity-red
 16.09.2026 15:55:35	Installed Option; 25 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-25000/installed-option-25-ghz-bandwidth-8-channels
 16.09.2026 15:55:35	Installed Option; 20 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-20000/installed-option-20-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 16 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-16000/installed-option-16-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 13 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-13000/installed-option-13-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 10 GHz Bandwidth	https://www.adeptor.no/tektroni
+16.09.2026 15:55:35	Installed Option; 16 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo7

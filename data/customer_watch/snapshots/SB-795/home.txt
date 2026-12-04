@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Your local boat and yacht supplier.
 – Yacht Gurus, inc
 Skip to content
@@ -279,8 +279,8 @@ French Southern Territories
 EUR
 €
 Gabon
-XOF
-Fr
+XAF
+CFA
 Gambia
 GMD
 D
@@ -1028,8 +1028,8 @@ French Southern Territories
 EUR
 €
 Gabon
-XOF
-Fr
+XAF
+CFA
 Gambia
 GMD
 D
@@ -1657,4 +1657,4 @@ Unit price
 per
 Choose options
 View full details
-Custom Branded Towels (Bat
+Custom Branded Towels (B

@@ -1,4 +1,4 @@
-# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Wed, 02 Dec 2026 11:31:00 +0000	How AI Workloads Are Changing Data Centre Network Design	https://comxus.com/how-ai-workloads-are-changing-data-centre-network-design/
 Mon, 30 Nov 2026 11:01:53 +0000	What Happens When a Data Centre Network Switch Fails?	https://comxus.com/what-happens-when-a-data-centre-network-switch-fails/
 Thu, 26 Nov 2026 10:38:12 +0000	What Is East-West Traffic in Data Centres and Why Does It Matter?	https://comxus.com/what-is-east-west-traffic-in-data-centres-and-why-does-it-matter/

@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-04T03:21:45Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,46 +66,49 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Audiokaapeli 3.5mm Stereo M/M 90° kulma, 1.00 m
-Laadukas Logilink audiokaapeli Väri: sininen...
-5,00 €
-Saatavilla 3 kpl
-Canon CRG 718 keltainen laserkasetti
-Canon 718 Yellow - Keltainen - alkuperäinen - väriainekasetti
-Yhteensopivuus: Canon...
-163,00 €
-Kahden näytön seinäteline, 17–32", kaasujousi, 90–540 mm
-Seinäteline kahdelle monitorille, 17–32", kaasujousi, 90–540...
-64,90 €
-Saatavilla 1 kpl
-HP Professional Business A4 Laser matta paperi 200g 150kpl
-Tuota ammattilaislaadun lehtisiä, esitteitä ja muita jaettavia materiaaleja. Tämä raskas...
-39,90 €
-Saatavilla 1 kpl
-Delock PCI Express x4 - 4 x RJ45 Intel i350 verkkokortti
-Verkkokortti jossa on neljä 1 Gigabit RJ45 liitäntää. Intel i350...
-225,00 €
-Brother TN-421C cyan laserkasetti
-Brother TN421C - Sinivihreä - alkuperäinen - väriainekasetti Käyttömäärä: Jopa 1 800 sivua ISO/IEC 19798
-Yhteensopivuus: Brother...
-127,00 €
-Virtajohto euro 2-napainen 90° uros - IEC C7 naaras 90° 0.50m
-Molemmat päät kulmalla Connection, type Euro male (Type C CEE 7/16) Connection 2, type Device socket C7...
-4,30 €
-Saatavilla 3 kpl
-Kutistesukka annostelulaatikolla, kutistumissuhde 4: 1, 5 m x 8 mm
-Tätä Delockin kutistesukkaa käytetään kaapeleiden, sähköputkien...
-15,40 €
-Ethernet asennuskaapeli Cat.7 600MHz AWG23 S/FTP LSZH 30m
-Cat.7 600 MHz Ethernet asennuskaapeli, 23 AWG CCA, S/FTP, LSZH
-Pituus...
-24,90 €
+Herma pyöreä etiketti irrotettava säänkestävä, ø30 (960kpl)
+Herma etiketti irrotettava säänkestävä, pyöreä ø30...
+35,90 €
 Saatavilla 2 kpl
+USB 3.0 -hub ja kortinlukija, 3 x USB-A, SD/microSD-korttipaikka, 2-in-1-liitäntäkaapeli
+Laajenna laitteesi toiminnallisuutta USB-C...
+19,90 €
+Saatavilla 0 kpl
+Delock Keystone Module RJ12 female > RJ12 female Cat.3 white
+Description This module by Delock can be used to extend a telephone...
+3,00 €
+Saatavilla 2 kpl
+Everki Onyx Premium 15,6" kannettavan Navy reppu
+Everki Onyx Premium 15,6" (25 L) Navy kannettavan tietokoneen reppu
+Täydellinen...
+345,00 €
+MicroBattery 49Wh Dell, 6 Cell Li-ion 11.1V 4.4Ah akku
+Yhteensopivuus
+Dell - Inspiron 13R
+- Inspiron...
+144,00 €
+Delock OCuLink PCIe SFF-8611 to OCuLink SFF-8611 1 m
+OCuLink SFF-8611 kaapeli. Pituus 1 m. • Connector:
+1...
+75,00 €
+BD-kotelo 2:lle Blu Ray levylle, 11mm, sininen 1 kpl
+BD-kotelo 2:lle Blu Ray levylle, 11mm, sininen
+1 kpl...
+1,50 €
+Saatavilla 9 kpl
+Tarvikemustekasetti BROTHER LC980 LC985 ja LC1100 magenta
+BROTHER LC980 LC985 ja LC1100 yhteensopiva tarvikemustekasetti, magenta...
+10,90 €
+Saatavilla 3 kpl
+Delock joustava PVC-kaapelikanava 50 x 14 mm – pituus 2 m, musta/keltainen
+Tätä Delockin kaapelikanavaa voidaan käyttää kaapeleiden, sähköputkien...
+15,00 €
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere
 Avoinna
 ma-pe 9.00-17.00
+Avaamme to 10.12 poikkeuksellisesti ko 12
 Yhteystiedot
 puh. 044 0272077
 myynti@triosoft.fi

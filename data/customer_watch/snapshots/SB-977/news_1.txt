@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -352,7 +352,28 @@ Měřiče tloušťky laku ,
 Nářadí do dílny ,
 Endoskopické kamery ,
 Elektrická dmychadla
-Novinky
+Novinky IP kamery pre uzavretý televízny okruh
+Uzavretý televízny okruh Kamery 4v1
+Automatizácia brán a parkovísk Riadiace jednotky
+Automatizácia budov Aktuátor Iné
+Automatizácia budov Príslušenstvo Ostatné
+Pre Domov Iné
+Automatizácia budov Termostaty
+Automatizácia budov Ovládacie zariadenie Ovládač roliet
+Interkomové a videointerkomové systémy Prijímače Monitory
+Uzavreté televízne okruhy IP DVR
+Automatizácia brán a parkovísk Pohony posuvných brán
+Elektrické príslušenstvo Rozvádzače
+Uzavretý televízny okruh Držiaky/adaptéry na kamery
+Elektrické príslušenstvo Nadprúdové ističe Nadprúdové ističe AC
+Automatizácia budov Ovládač SSR relé
+Elektrické príslušenstvo Zariadenia na zvyškový prúd
+Automatizácia budov Central
+Elektrické príslušenstvo Iné
+Elektrické príslušenstvo Zvodiče prepätia Zvodiče prepätia AC
+Automatizácia budov Príslušenstvo Montážny prvok
+IR osvetľovače pre uzavretý televízny okruh
+Relé pre automatizáciu budov
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -438,25 +459,25 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-272,06 Kč
+273,28 Kč
 ENGO Controls E30NC-230 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 230 V, normálně uzavřený
-248,29 Kč
+257,78 Kč
 OPTICKÝ KABEL DAC 12J
 14,19 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-306 Kč
+307 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
-248,29 Kč
+249,38 Kč
 Dálkové ovládání Echo Genius TX4 - 4 kanály
-227,81 Kč
+228,86 Kč
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+2 646,27 Kč
+Dvoukanálové dálkové ovládání NICE ERA INTI2
+327,79 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 58,76 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
-66 Kč
-Adata microSD Premier 128GB UHS1/CL10/A1+adaptér
-478,80 Kč
-Výstupní tlačítko VIDOS OP04
-437,78 Kč
+67,10 Kč
 Blog
 Výpis článků
 Jak doplnit otevírání dveří nebo branky kódem a čipem
@@ -470,16 +491,4 @@ Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
 Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadk...
 Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
 15.9.2026
-Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřebič a můžete jeho provoz ...
-Domovní telefon, interkom nebo videotelefon: co zvolit pro dům, byt či firmu
-10.9.2026
-Zazvoní návštěva u branky. Chcete ji jen slyšet, vidět na displeji, otevřít jí dveře, nebo vše vyřídit z telefonu, i když právě nejste doma? Právě pod...
-Detektory plynu do domu, bytu i karavanu: jak vybrat správný typ a kam ho umístit
-12.8.2026
-Pod označením „detektor plynu“ se skrývá několik různých zařízení. Jiný senzor potřebujete pro únik zemního plynu, jiný může být určený pro propan-but...
-Jak vybrat detektor oxidu uhelnatého: kam ho umístit a na co si dát pozor
-6.8.2026
-Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může při nedokonalém spalování v plynovém kotli, karmě, krbu...
-Solární kamera nebo kamera na SIM kartu: kdy dává smysl řešení bez pevné sítě
-8.7.2026
-Potřebujete hlídat chatu, zahradu, garáž, stavbu nebo vzdálený pozemek, ale na místě není klasická Wi-Fi nebo zás
+Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřeb

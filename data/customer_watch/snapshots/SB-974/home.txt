@@ -1,4 +1,4 @@
-# SB-974 b-plus.com · home · https://www.b-plus.com/de/home · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-974 b-plus.com · home · https://www.b-plus.com/de/home · fetched 2026-12-04T03:21:45Z · HTTP 200
 Die b-plus Gruppe ist Wegbereiter für neue Moblität seit 1996
 DE EN
 Suche
@@ -141,12 +141,12 @@ Di 25.05.2027
 -
 Mi 26.05.2027
 Svenska Mässan, Göteborg
-Intelligent Vehicle Expo
+Automotive Testing Expo, Europe
 Mi 02.06.2027
 -
 Do 03.06.2027
 Messegelände, Stuttgart
-Automotive Testing Expo
+Intelligent Vehicle Expo, Europe
 Mi 02.06.2027
 -
 Do 03.06.2027
@@ -156,6 +156,11 @@ Mi 09.06.2027
 -
 Do 10.06.2027
 Köln Messe
+Automotive Testing Expo, North America
+Di 26.10.2027
+-
+Do 28.10.2027
+Vibe Credit Union Showplace, Novi, Michigan
 PARTNER
 JETZT KOSTENLOS FÜR DEN NEWSLETTER REGISTRIEREN
 Mit dem b-plus Newsletter bleiben Sie up-to-date zu unseren Themen rund um die Validierung und Analyse von autonomen Fahrsystemen und der Entwicklung von Technologielösungen für autonomes Fahren.

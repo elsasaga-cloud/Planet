@@ -1,4 +1,4 @@
-# SB-1031 findcontrols.com · news_1 · https://ralakde.com/blogs/news · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1031 findcontrols.com · news_1 · https://ralakde.com/blogs/news · fetched 2026-12-04T03:21:45Z · HTTP 200
 News
 – Ralakde Automation
 Home
@@ -84,7 +84,7 @@ FJD
 EUR
 XPF
 EUR
-XOF
+XAF
 GMD
 GBP
 EUR
@@ -319,7 +319,7 @@ FJD
 EUR
 XPF
 EUR
-XOF
+XAF
 GMD
 GBP
 EUR

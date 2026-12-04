@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-04T03:21:45Z · HTTP 200
 Shopping, Novos produtos
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -499,35 +499,14 @@ Enviar mensagem
 Suporte
 Alguma pergunta ou comentário?
 Escreva-nos!
+«
+1
+2
+»
+Todos
 Ao carrinho
 Visualização
-Câmara IP bullet Dahua IPC-HFW3649T1-AS-PV-0280B-PRO (6 MP, 2,8 mm, 0,0002 lx, TiOC PRO, IR / luz branca até 40 m, WizColor)
-Câmara WizColor TiOC PRO com dissuasão ativa, SMD 4.0, AcuPick, Smart Dual Light, áudio bidirecional e classificação IP67.
-• Resolução de 6 MP – 3288 × 1850 píxeis a 25 fps
-• Sensor CMOS de grandes dimensões (1/1,8") e objetiva de distância focal fixa de 2,8 mm com grande abertura (F1.0)
-• WizColor – imagens a cores em condições de luminosidade muito reduzida
-• Iluminador híbrido (infravermelhos e luz branca) – alcance de até 40 m para ambos os tipos de iluminação
-• Quatro modos de funcionamento do iluminador – infravermelhos, luz branca, modo inteligente (Smart) e agendamento
-• TiOC PRO – dissuasão ativa através de luzes intermitentes vermelhas e azuis e alarme sonoro
-• SMD 4.0 – deteção inteligente de movimento com classificação de pessoas e veículos
-• Proteção perimetral – deteção de cruzamento de linhas virtuais, bem como de entrada e saída de uma zona definida
-• AcuPick – pesquisa inteligente de objetos específicos nas gravações (quando utilizada com um gravador compatível)
-• AI SSA – ajuste automático dos parâmetros de imagem de acordo com as condições da cena monitorizada
-• WDR de 130 dB – maior nitidez de imagem em cenas com elevado contraste
-• Áudio bidirecional – microfone e altifalante integrados
-• Conector de áudio (1 entrada / 1 saída) – possibilidade de ligar um microfone e um altifalante externos
-• Estrutura com classificação IP67 (resistente à água)
-• Possibilidade de guardar gravações num cartão microSD
-• Alimentação: 12 V DC ou PoE (802.3af)
-Código: Q1265
-€523.65
-€425.73 s/IVA
-€818.20
-Preço mais baixo anterior: €818.20
-Disponível
-Ao carrinho
-Visualização
-Código: Q0654
+Código: Q0635
 €396.15
 €322.07 s/IVA
 €565.92
@@ -535,29 +514,86 @@ Preço mais baixo anterior: €565.92
 Disponível
 Ao carrinho
 Visualização
-Suporte com adaptador para poste para câmaras compactas e de teto Dahua PFA152-E-B
-O PFA152-E-B é um suporte com adaptador para poste, concebido para montar câmaras compactas e de teto da Dahua em postes com um diâmetro de 80 a 150 mm.
-• Tipo de produto: suporte para poste
-• Capacidade de carga: 3 kg
-• Diâmetro do poste: 80–150 mm
-• Material: aço e alumínio
-Código: Q471520B
-€26.68
-€21.69 s/IVA
-€38.12
-Preço mais baixo anterior: €38.12
+Código: Q0786
+€450.61
+€366.35 s/IVA
+€738.70
+Preço mais baixo anterior: €738.70
 Disponível
 Ao carrinho
 Visualização
-Switch PoE Atte IP-5-11-M2 (5xPoE, 1xUplink, 802.3af/at, PASSIVO, 96W, IP56)
-Kit para até 5 câmaras IP, numa caixa exterior ABOX-M2, fonte de alimentação de 96W, switch PoE de 6 portas 10/100Mbps (5xPoE + 1xUplink), fusíveis eletrónicos, modo de longo alcance.
-• Capaz de alimentar 5 dispositivos 802.3at/af ou PoE PASSIVO
-• Transmissão de dados a distâncias até 280 m no modo Longo Alcance
-• Fusíveis eletrónicos independentes para cada canal PoE
-• Restauração automática de energia após a resolução de uma falha
-• Possibilidade de desativar a alimentação nas portas PoE selecionadas
-• Indicadores óticos para o estado de energia e transmissão de dados
-• Até 60 W de potência por porta LAN 5 PoE IN/OUT
-• Até 40 W de potência por porta PoE restante
-• Opera nos modos Standard e Longo Alcance
-• Alta eficiência do módulo de alim
+Câmara IP Dahua IPC-HFW2649S-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 20 m)
+Uma câmara de 6 megapixéis de gama básica. Possui um sistema inteligente de deteção de movimento SMD Plus, proteção perimetral inteligente e iluminador híbrido.
+• Resolução de 6 MP
+• Lente de distância focal fixa de 2,8 mm
+• Tecnologia Starlight – elevada sensibilidade
+• Iluminador híbrido com comutação inteligente
+• Microfone incorporado
+• Imagens a cores em condições de pouca luz
+• SMD Plus (Deteção Inteligente de Movimento Plus)
+• Proteção perimetral inteligente
+• Estrutura à prova de água (IP67)
+• Gravação em cartão microSD
+• Alimentação: 12 V DC ou PoE (802.3af)
+Código: Q0772
+€312.00
+€253.66 s/IVA
+€511.47
+Preço mais baixo anterior: €511.47
+Disponível
+Ao carrinho
+Visualização
+Câmara IP Dahua IPC-HDW2449TM-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 30 m)
+Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção perimetral inteligente e um iluminador híbrido.
+Código: Q0712
+€290.96
+€236.55 s/IVA
+€476.98
+Preço mais baixo anterior: €476.98
+Disponível
+Ao carrinho
+Visualização
+Câmara IP tipo tubo Dahua IPC-HFW2449S-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 20 m)
+Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção perimetral inteligente e um iluminador híbrido.
+• Resolução de 4 MP
+• Lente de foco fixo de 2,8 mm
+• Tecnologia Starlight – elevada sensibilidade
+• Iluminador híbrido com comutação inteligente
+• Microfone incorporado
+• Imagens a cores em condições de pouca luz
+• SMD Plus (Smart Motion Detection Plus)
+• Proteção perimetral inteligente
+• Estrutura à prova de água (IP67)
+• Gravação em cartão microSD
+• Alimentação: 12 V DC ou PoE (802.3af)
+Código: Q0758
+€290.96
+€236.55 s/IVA
+€476.98
+Preço mais baixo anterior: €476.98
+Disponível
+Ao carrinho
+Visualização
+Câmara IP dome Dahua IPC-HDW2849TM-S-IL-0280B-S2 (8 Mpix, 2,8 mm, 0,008 lx, IR 30 m, luz branca 30 m)
+Uma câmara de 8 megapíxeis da gama de entrada. Dispõe do sistema de deteção de movimento inteligente SMD Plus, proteção perimetral inteligente e um iluminador híbrido.
+• Resolução de 8 MP
+• Lente de distância focal fixa de 2,8 mm
+• Tecnologia Starlight – elevada sensibilidade
+• Iluminador híbrido com comutação inteligente
+• Microfone incorporado
+• Imagens a cores em condições de pouca luz
+• SMD Plus (Smart Motion Detection Plus)
+• Proteção perimetral inteligente
+• Estrutura à prova de água (IP67)
+• Gravação em cartão microSD
+• Alimentação: 12 V DC ou PoE (802.3af)
+Código: Q0715
+€370.23
+€301.00 s/IVA
+€606.93
+Preço mais baixo anterior: €606.93
+Disponível
+Ao carrinho
+Visualização
+Câmara IP dome Dahua IPC-HDW2649TM-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 30 m)
+Uma câmara de 6 megapíxeis da gama de entrada. Dispõe do sist

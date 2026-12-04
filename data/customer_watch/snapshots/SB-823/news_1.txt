@@ -1,4 +1,4 @@
-# SB-823 synchronet.net · news_1 · https://synchronet.net/blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-823 synchronet.net · news_1 · https://synchronet.net/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 IT Support Blog - SynchroNet
 Skip to content
 716-677-2677
@@ -62,6 +62,11 @@ Phishing
 Ransomware Protection
 SynchroNet Updates
 Tech
+Manufacturing Network Security: Protecting Connected Factories from Cyber Threats
+By SynchroNet Team
+|
+December 3, 2026
+Ten years ago, manufacturing looked different. Many machines and production systems operated more independently from the business network. Today, production...
 Is Your Small Business Ready for the Next Power Outage, Cyberattack or IT Failure? Building Operational Resilience in Western New York
 By SynchroNet Team
 |
@@ -102,11 +107,6 @@ By Jerry Sheehan
 |
 August 31, 2026
 Managed IT services are no longer just for large enterprises. For small businesses, outsourced IT offers expert support at a...
-What IT Infrastructure Needs to Be in Your Business Continuity Plan
-By Jerry Sheehan
-|
-July 16, 2026
-For businesses across Western New York, disruptions rarely come with a warning. A lake-effect snowstorm, power outage, cyberattack or hardware...
 1
 2
 3

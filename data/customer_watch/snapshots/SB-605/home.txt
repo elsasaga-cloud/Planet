@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -47,6 +47,7 @@ Hradec Králové
 Zavřeno · otevíráme v
 Hustopeče
 Zavřeno · otevíráme v
+18. 12. od 11.00 hod INVENTURA
 Chotěboř
 Zavřeno · otevíráme v
 Jevíčko
@@ -121,8 +122,8 @@ Solární svítidla exteriérová
 Svítidla s krytím IP65
 Příslušenství a náhradní díly pro exteriérová svítidla
 Interiérová svítidla
-Dle místnosti
 Bodová svítidla interiérová
+Dle místnosti
 Dětská interiérová svítidla
 Koupelnová interiérová svítidla
 Kuchyňská interiérová svítidla
@@ -137,7 +138,6 @@ Zápustná, vestavná interiérová svítidla
 Závěsná interiérová svítidla
 Ostatní interiérová svítidla
 Náhradní díly ke svítidlům
-Prokognitivní LED osvětlení
 Kancelářská svítidla
 Downlight svítidla
 Přisazená/závěsná svítidla
@@ -150,6 +150,7 @@ Eglo connect
 Immax Neo
 Ledvance
 Ostatní výrobci inteligentního osvětlení
+Prokognitivní LED osvětlení
 LED pásky a příslušenství
 LED pásky
 Napájecí zdroje LED pásky
@@ -170,8 +171,8 @@ Příslušenství k nouzovým svítidlům
 Průmyslová svítidla
 Do prostředí s nebezpečím výbuchu (Ex)
 LED průmyslová svítidla
-Zářivková svítidla
 Žárovková svítidla
+Zářivková svítidla
 Příslušenství a náhradní díly pro průmyslová svítidla
 Přenosná svítidla
 LED reflektory přenosné
@@ -199,10 +200,10 @@ Stožárové výzbroje
 Příslušenství a náhradní díly pro veřejné osvětlení
 Příslušenství a komponenty svítidel
 Ostatní příslušenství a komponenty svítidel
-Předřadníky
 Armatury a skla
 Kondenzátory
 Systémy řízení osvětlení
+Předřadníky
 Objímky a patice
 Další kategorie
 Tlumivky
@@ -219,8 +220,8 @@ Veřejné osvětlení
 Vánoční a dekorativní osvětlení
 Další kategorie
 LED pásky a příslušenství výprodej
-Reflektorová svítidla
 Lištový systém
+Reflektorová svítidla
 Kancelářská svítidla výprodej
 Nouzová svítidla
 Příslušenství a komponenty svítidel
@@ -287,19 +288,19 @@ Ochrana zraku
 Domovní spínače a zásuvky
 ABB spínače a zásuvky
 Přístroje
+Neo, Neo Tech ABB
 Zoni ABB
 Busch-axcent
 Levit, Levit M ABB
 Element ABB
-Time, Time Arbo
 Další kategorie
+Time, Time Arbo
 Tango ABB
 Swing, Swing L ABB
 Solo, Solo carat ABB
 Future linear ABB
 Classic ABB
 Decento ABB
-Neo, Neo Tech ABB
 Bezdrátové ovládání ABB
 Pohybová čidla ABB
 Přístroje do hořlavých podkladů
@@ -319,23 +320,23 @@ LOGUS90
 Hager spínače a zásuvky
 Berker WG UP IP44 Hager
 Berker Q.7 Hager
-Berker Serie Glas Hager
-Berker Serie R.classic Hager
 Berker W.1 Hager
 Berker - Přístroje
-Další kategorie
 Lumina Hager
+Berker Serie Glas Hager
+Další kategorie
+Berker Serie R.classic Hager
 Berker B.3 Hager
 Berker B.7 Hager
-Berker S.1 Hager
 Berker Serie 1930 Hager
-Berker R.3 Hager
 Berker R.1 Hager
+Berker S.1 Hager
+Berker R.3 Hager
 Berker Q.3 Hager
 Berker Q.1 Hager
 Berker K.5 Hager
-Berker K.1 Hager
 Berker Integro Flow Hager
+Berker K.1 Hager
 Legrand spínače a zásuvky
 Living Now Legrand
 Legrand Smart Home
@@ -351,8 +352,8 @@ Oteo Legrand
 Plexo IP55, IP66
 Suno
 Valena Legrand
-Valena Allure
 Valena LIFE Legrand
+Valena Allure
 Obzor spínače a zásuvky
 SEZ spínače a zásuvky
 Schneider spínače a zásuvky
@@ -360,11 +361,11 @@ Asfora Schneider
 Cedar plus
 Merten Schneider
 Mureva Styl - IP55
-Sedna Design & Elements
 Sedna Schneider
+Sedna Design & Elements
 Další kategorie
-Unica Schneider
 Nová Unica Schneider
+Unica Schneider
 Ostatní řady Schneider
 Mechanické časové spínače
 Šňůrové spínače
@@ -374,6 +375,10 @@ Zásuvky na povrch
 Kombinace spínače a zásuvky
 Příslušenství pro spínače a zásuvky na povrch
 Ostatní spínače a zásuvky
+Kliklap spínače a zásuvky
+Spínače Kliklap
+Rámečky Kliklap
+Zásuvky Kliklap
 Vybraní výrobci
 Pečlivě vybíráme výrobce, kteří splňují naše nároky na kvalitu, spolehlivost a inovace.
 O partnerství
@@ -394,12 +399,12 @@ Fotovoltaický ohřev vody
 Solární regulátory
 Příslušenství ke střídačům
 Baterie FVE
-Baterie Wattery
 Baterie Solax Triple Power
 Baterie PylonTech
 Baterie SofarSolar
 Baterie BYD
 Baterie Resacs
+Baterie Wattery
 Další kategorie
 Přenosná bateriová uložiště
 Propojení, ochrana a sledování baterií
@@ -463,10 +468,6 @@ Podpěry vedení
 Ostatní příslušenství pro hromosvody a uzemnění
 Vodiče HVI
 Chytrá domácnost
-Chytrá domácnost TP-Link Tapo
-Kamery a zabezpečení
-Chytrá domácnost
-Robotické vysávání
 Chytré osvětlení
 Chytré stmívače a spínače
 Chytré zásuvky
@@ -495,12 +496,12 @@ Pohony vrat a bran
 Pro dvoukřídlá vrata
 Příslušenství k pohonům vrat
 Pro posuvná vrata
+Chytré zámky Nuki
+Chytré termostaty tado°
 Chytrá domácnost Sonoff
 Inteligentní ovládání
 Home Assistant
 Chytrá domácnost Homey
-Chytré zámky Nuki
-Chytré termostaty tado°
 iNELS Smart Home
 Chytrá domácnost Shelly
 Chytré jističe
@@ -553,22 +554,21 @@ Autovodiče
 Vodiče speciální
 Holé vodiče
 Propojovací vodiče
+Přípojnicové systémy
 Kabelové příslušenství
 Značení vodičů kabelové příslušenství
 Ostatní kabelové příslušenství
-Kabelové vidlice
-Ochranné oplety
-Sady koncovek a konektorů
-Cupalové podložky a plechy
-Další kategorie
 Svazkovací spirály
 Kabelová oka
 Kabelové spojky
 Izolační pásky
+Další kategorie
+Kabelové vidlice
+Ochranné oplety
+Sady koncovek a konektorů
+Cupalové podložky a plechy
 Teplem smrštitelné trubice
 Izolační trubičky
 Kabelové dutinky
 Kabelové kolíky
-Kabelové konektory a fastony
-Přípojnicové systémy
-
+Kabelové ko

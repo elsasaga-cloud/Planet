@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-04T03:21:45Z · HTTP 200
 02.12.2026 09.41.12	Adapter hybrid SM/MM LC(F)-FC(F)	https://www.fiberworks.no/fiberworks-as/ada-lcufcuff/adapter-hybrid-sm-mm-lcf-fcf-lc-hunn-til-fc-hunn-sc-spx-footprint
 01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-pm-high-plus-/veex-fx82-opm-high-power-800-1700nm-50-til--plus-26dbm-lc-sc-st
 01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-ols--plus-26-50dbm-mm-850-1300nm-og-sm-1310-1550nm

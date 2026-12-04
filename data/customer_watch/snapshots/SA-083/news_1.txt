@@ -1,4 +1,4 @@
-# SA-083 kyma.it · news_1 · https://kyma.it/news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SA-083 kyma.it · news_1 · https://kyma.it/news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 News | Kyma - Soluzioni di networking
 +39 0522 232208
 info@kyma.it
@@ -272,8 +272,7 @@ EMBEDDED MODULES
 SFP TRANSCEIVERS
 SPF TRANSCEIVERS
 INTERFACE PROTECTORS
-Prodotti MEANWELL ▼
-Alimentatori
+Prodotti MEANWELL ▼ Alimentatori
 I nostri brand
 RMA
 RICHIEDI ASSISTENZA TECNICA

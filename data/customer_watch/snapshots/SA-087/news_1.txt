@@ -1,4 +1,4 @@
-# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 NSI | Blog
 English
 Français
@@ -113,6 +113,7 @@ Coaxial Cable
 Fiber Cable
 Fire Alarm Cable
 Reader/Access Control Cable
+Alarm Cable
 CCTV Security
 IP Video Surveillance
 IP Cameras
@@ -233,6 +234,7 @@ CORDATA CAT6
 Doorking
 Engenius
 Extreme Cable
+Fire Alarm Cable
 General / Prysmian Cable
 Gladstone
 Grandstream

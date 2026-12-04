@@ -1,4 +1,4 @@
-# SC-568 efb-elektronik.de · home · https://www.efb-elektronik.de/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-568 efb-elektronik.de · home · https://www.efb-elektronik.de/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 EFB-Elektronik: Wir sorgen für Verbindung
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -447,9 +447,9 @@ LWL Workshop - Grundlagen Glasfasertechnik
 LWL Workshop - Steckermontage und Spleißen
 LWL Messtechnik - OTDR Messungen
 LWL Workshops Kombipaket
-Glasfaser Workshops 2026 | Letzte Chance
+Glasfaser Workshops
 Jetzt Platz sichern
-Glasfaser Workshops 2026 | Letzte Chance
+Glasfaser Workshops
 Jetzt Platz sichern
 EFB-Elektronik Newsletter
 Jetzt anmelden
@@ -577,4 +577,5 @@ Noch nicht im Online Shop registriert?
 Sehen Sie exklusiv Verfügbarkeiten, Preise und Rabatte sowie Ihren persönlichen Ansprechpartner
 Lassen Sie sich Bestellungen ab 100€ Netto Auftragswert versandkostenfrei* liefern – sogar bis auf die Baustelle
 *Ausgenommen Express- und Speditionslieferungen
-Finden Sie Ihre Bestellübe
+Finden Sie Ihre Bestellübersicht und Versandinformationen
+Verwalten 

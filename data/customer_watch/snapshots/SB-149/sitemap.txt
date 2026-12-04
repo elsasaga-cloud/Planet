@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 	https://klasnet.com.tr
 	https://klasnet.com.tr/en
 	https://klasnet.com.tr/hakkimizda
@@ -23,6 +23,8 @@
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-iyilestirme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/micro-data-center
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/micro-data-center
+2026-12-03T17:53:16+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-03T17:53:16+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-ve-rack-sistemleri
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi
 2026-11-01T01:09:30+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fiber-optik-kablolama

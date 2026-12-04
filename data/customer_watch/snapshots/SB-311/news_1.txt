@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-04T03:21:45Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -499,6 +499,74 @@ Odeslat zprávu
 Podpora
 Máte nějaké dotazy nebo připomínky?
 Napište nám!
+«
+1
+2
+»
+Všechny
+Do košíku
+Náhled
+Kód: Q0635
+8583,07 Kč
+7093,45 Kč bez DPH
+12261,54 Kč
+Předchozí nejnižší cena: 12261,54 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0786
+9763,22 Kč
+8068,78 Kč bez DPH
+16005,28 Kč
+Předchozí nejnižší cena: 16005,28 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0772
+6759,89 Kč
+5586,69 Kč bez DPH
+11081,79 Kč
+Předchozí nejnižší cena: 11081,79 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0712
+6304,11 Kč
+5210,01 Kč bez DPH
+10334,61 Kč
+Předchozí nejnižší cena: 10334,61 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0758
+6304,11 Kč
+5210,01 Kč bez DPH
+10334,61 Kč
+Předchozí nejnižší cena: 10334,61 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0715
+8021,67 Kč
+6629,48 Kč bez DPH
+13150,28 Kč
+Předchozí nejnižší cena: 13150,28 Kč
+od 0,00 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: Q0717
+6759,89 Kč
+5586,69 Kč bez DPH
+11081,79 Kč
+Předchozí nejnižší cena: 11081,79 Kč
+od 0,00 Kč
+Dostupný
 Do košíku
 Náhled
 Kód: Q1265
@@ -532,70 +600,11 @@ Kód: Q471520B
 Předchozí nejnižší cena: 825,83 Kč
 od 144,99 Kč
 Dostupný
-Do košíku
-Náhled
-PoE switch Atte IP-5-11-M2 (5xPoE, 1xUpLink, 802.3af/at, PASIVNÍ, 96 W, IP56)
-Sada pro až 5 IP kamer, v exteriérovém krytu ABOX-M2, napájecí zdroj 96 W, 6portový PoE switch 10/100 Mb/s (5xPoE+1xUplink), elektronické pojistky, režim Long Range.
-• Možnost napájení 5 zařízení PoE 802.3at/af nebo PASSIVE
-• Přenos dat na vzdálenost až 280 m v režimu Long Range
-• Nezávislé elektronické pojistky pro každý kanál PoE
-• Automatické obnovení napájení po odstranění poruchy
-• Možnost vypnutí napájení na vybraných PoE portech
-• Optická signalizace stavu napájení a přenosu dat
-• Výkon až 60 W na LAN portu 5 PoE IN/OUT
-• Výkon až 40 W na ostatních PoE portech
-• Provoz ve standardním režimu a v režimu Long Range
-• Vysoká účinnost napájecího modulu nad 90 %
-• Modulární konstrukce usnadňující servis a rozšíření
-• Vnější kryt se stupněm ochrany IP56
-• Kabelové průchodky 6 × M16 a 1 × M20
-• Možnost montáže modulů v rastrovém systému
-• Není nutná konfigurace parametrů při uvedení do provozu
-Kód: N29816
-4294,29 Kč
-3549,00 Kč bez DPH
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-IP tube kamera Dahua IPC-HFW2849TL-S-LED-0280B-PRO (8 Mpix, 2,8 mm, 0,0004 lx, osvětlení bílým světlem 20 m, WizColor)
-Kamera WizColor zaznamenává barevný obraz 24 hodin denně, 7 dní v týdnu, nabízí technologii SMD+, perimetrickou ochranu a AI ISP pro inteligentní optimalizaci kvality obrazu.
-• Rozlišení 8 MPix – 3840 x 2160 při 20 snímcích za sekundu
-• Velký snímač 1/1,8" – citlivost 0,0004 lx
-• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
-• Bílé osvětlení s dosahem až 20 m
-• Inteligentní detekce pohybu SMD+ (Smart Motion Detection+)
-• Inteligentní události: detekce překročení čáry a pohybu v zóně (vstup a výstup) s filtrováním osob/vozidel
-• Vestavěný mikrofon
-Kód: Q0658
-9070,55 Kč
-7496,32 Kč bez DPH
-14172,73 Kč
-Předchozí nejnižší cena: 8078,46 Kč
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-Otočná PTZ IP kamera Dahua SD3D416NB-GNY (4 Mpix, 5–80 mm, optický zoom: 16x, IR 80 m, PoE)
-4 Mpix otočná IP kamera s inteligentními funkcemi: SMD 3.0, perimetrie. Optický zoom: 16x.
-• Rozlišení 4 MPix
-• Technologie Starlight – vysoká citlivost 0,005 lx
-• Objektiv s motorickým zoomem 5–80 mm, 16× optický zoom
-• Stabilizace obrazu EIS
-• Infračervený osvětlovač s dosahem až 80 m
-• Funkce zpracování obrazu: AWB, ATW, BLC, HLC, 2D/3D NR, WDR, defog
-• Inteligentní detekce pohybu SMD3.0 (Smart Motion Detection 3.0)
-• Inteligentní události: detekce překročení čáry a pohybu v zóně (vstup a výstup), klasifikace objektu (člověk/vozidlo)
-• Odolné pouzdro s krytím IP66
-• Možnost nahrávání na microSD kartu s kapacitou až 256 GB
-• Napájení DC 12 V nebo PoE+ (802.3at)
-Kód: Q1755
-12055,47 Kč
-9963,20 Kč bez DPH
-18836,68 Kč
-Předchozí nejnižší cena: 10736,91 Kč
-od 0,00 Kč
-Dostupný
+«
+1
+2
+»
+Všechny
 Podpora
 Máte nějaké dotazy nebo připomínky?
 Napište nám!
@@ -623,4 +632,54 @@ Kontakt
 Ochrana osobních údajů
 Týdenní přehled Dipol
 Pokud si přejete dostávat náš týdenní přehled každý týden e-mailem, uveďte prosím svou e-mailovou adresu:
-Souhlasím s tím, že obdržím e-mailem na e-mailovou adresu uvedenou mnou ve smyslu čl. 10 odst. 1 zákona ze dne 18. Července 2002 o poskytování elektronických služeb od DIPOL sp. z o. o. (dř
+Souhlasím s tím, že obdržím e-mailem na e-mailovou adresu uvedenou mnou ve smyslu čl. 10 odst. 1 zákona ze dne 18. Července 2002 o poskytování elektronických služeb od DIPOL sp. z o. o. (dříve: DIPOL Golaszewski, Wasniowski, registrované partnerství)
+Přihlásit se k odběru
+DODÁVÁME PROFESIONÁLŮM
+Jsme evropským distributorem systémů CCTV, WLAN, TV-SAT a výrobcem antén. Nabízíme více než 2000 položek zboží s plnou technickou podporou.
+Centrála:
+ul. Skopalova 2991/22
+750 02 Přerov, Česká Republika
+Email: dipolnet@t-cz.com
+Tel.: +420 734 310 460
+Naše prodejní síť
+AKTUALITY
+15. září 2025 – Zveme vás na druhý ročník akce Open Day ve společnosti DIPOL! Již 15. října 2026 zve společnost DIPOL instalační techniky k účasti na druhém ročníku akce DIPOL Open Day, která se...
+Signal PRO – multiswitchová instalace (2x TV -SAT + 1x TV/FM) na jednom optickém kabelu! Představujeme kompletní řešení určené k distribuci signálu satelitní a pozemní televize a rozhlasu v bytových...
+Kurzy
+Školení pro montážníky
+Veletrhy
+Energetab show 2023.
+DAYS OF 3D PRINTING, KIELCE, POLAND
+Newsletter
+Aktuální vydání
+Archiv Newsletteru
+VIDEO
+Reportáže
+Návody
+CCTV
+TV-SAT
+Optika
+Kabely
+Systémy GSM, LTE, 5G
+WLAN, LAN
+MPP i GTU /
+Cookies /
+Certyfikat ID
+© Copyright by DIPOL sp. z o.o. All rights reserved.
+×
+Napište nám!
+Jméno a Příjmení *
+E-mailem *
+Název firmy
+IČO
+Adresa
+PSČ
+Město
+Země
+Telefon
+Zpráva *
+Odeslat zprávu
+×
+Předchozí nejnižší cena: 1499zł
+Informace o nejnižší maloobchodní ceně tohoto výrobku za posledních 30 dní před aktuálním snížením.
+Zavřít

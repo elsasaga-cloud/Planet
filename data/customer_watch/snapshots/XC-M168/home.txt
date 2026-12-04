@@ -1,4 +1,4 @@
-# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Industrial Controls Distributor | Marshall Wolf Automation
 Free Shipping For Online Orders Over $350* Learn More!
 About Us
@@ -227,7 +227,7 @@ Baumer
 Weintek
 Autonics
 Featured Products
-Available Now!
+In Stock
 Patlite
 LA6-5DTNWB-POE
 Programmable, PoE, Multi-Color
@@ -236,7 +236,7 @@ $684.90
 Add to Cart
 $684.90
 Add to Cart
-Available Now!
+In Stock
 Dart Controls
 SA-STOK-WO
 5K Ohm Speed Pot Kit, 8.75" Leads, Knob, & Dial, Use When You Need an Input Device to Set Speed in VFD Applications, Ideal for Panel Mounting
@@ -244,7 +244,7 @@ $36.00
 Add to Cart
 $36.00
 Add to Cart
-Available Now!
+In Stock
 Novus
 8103000002
 N1030-PR, 100-240VAC/DC
@@ -253,7 +253,7 @@ $65.00
 Add to Cart
 $65.00
 Add to Cart
-Available Now!
+In Stock
 Dart Controls
 15DVE
 DC Speed Control, NEMA 4 Enclosed
@@ -262,7 +262,7 @@ $207.20
 Add to Cart
 $207.20
 Add to Cart
-Available Now!
+In Stock
 Leuze
 53800203
 RSL410-L/CU408-M12, | Limited Stock Savings: 10 units available at this price
@@ -271,7 +271,7 @@ $1,305.33
 Add to Cart
 $1,305.33
 Add to Cart
-Available Now!
+In Stock
 Pfannenberg
 18611600037
 186 1160 0037, 30167-035
@@ -280,7 +280,7 @@ $90.94
 Add to Cart
 $90.94
 Add to Cart
-Available Now!
+In Stock
 Weg
 MPW18-3-D063
 12429371
@@ -289,7 +289,7 @@ $48.41
 Add to Cart
 $48.41
 Add to Cart
-Available Now!
+In Stock
 Fuji Electric
 FRN0020C2S-2U
 FRENIC-Mini (C2) Compact 2nd Generation
@@ -298,7 +298,7 @@ $333.98
 Add to Cart
 $333.98
 Add to Cart
-Available Now!
+In Stock
 Teco Westinghouse
 F510-4050-C3-UE
 This is the Latest Version of F510-4050-C3-U
@@ -307,7 +307,7 @@ $2,141.56
 Add to Cart
 $2,141.56
 Add to Cart
-Available Now!
+In Stock
 Weg
 SSW070200T5SZ
 10233131
@@ -316,7 +316,7 @@ $2,730.35
 Add to Cart
 $2,730.35
 Add to Cart
-Available Now!
+In Stock
 Invertek
 ODE-3-120070-1F12
 Optidrive E3 Series
@@ -325,7 +325,7 @@ $318.06
 Add to Cart
 $318.06
 Add to Cart
-Available Now!
+In Stock
 Invertek
 ODE-3-440300-3F4B
 Optidrive E3 Series
@@ -391,6 +391,7 @@ $120.83
 Add to Cart
 $120.83
 Add to Cart
+In Stock at Supplier
 IDEC
 AP6M222-R
 Pilot Light, Ø16mm, 24VDC, Dome Lens, Red, LED, Solder Terminal, IP65
@@ -398,6 +399,7 @@ $9.59
 Add to Cart
 $9.59
 Add to Cart
+In Stock at Supplier
 Fuji Electric
 FRN0006E3S-2G
 VFD, 1hp/1.5hp, 200VAC, 3 Phase, Dynamic Torque Vector Control, High Performance
@@ -429,6 +431,7 @@ $2,061.81
 Add to Cart
 $2,061.81
 Add to Cart
+In Stock at Supplier
 Baumer
 USB-C Flex Adapter
 11729127-Replacement for 10260076
@@ -437,6 +440,7 @@ $698.94
 Add to Cart
 $698.94
 Add to Cart
+In Stock at Supplier
 Weg
 00518ET3YAL132S-W22
 13984838
@@ -452,6 +456,7 @@ $938.33
 Add to Cart
 $938.33
 Add to Cart
+In Stock at Supplier
 Teco Westinghouse
 DINE2-201
 DIN RAIL KIT, L510, FM50, JNEV Frame 2
@@ -459,6 +464,7 @@ $19.98
 Add to Cart
 $19.98
 Add to Cart
+In Stock at Supplier
 Teco Westinghouse
 JN5-DIN-L01
 L510 Accessory, DIN RAIL

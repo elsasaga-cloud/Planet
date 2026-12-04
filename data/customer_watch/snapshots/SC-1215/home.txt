@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-04T03:21:45Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -14,12 +14,12 @@ Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
-Karsts
-(S-RJ01) Mikrotik SFP S-RJ01 modulis
-€ 23.00 + PVN
 Jaunums
 (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
 € 72.00 + PVN
+Karsts
+(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+€ 154.80 + PVN
 Akcija!
 (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
 € 396.80
@@ -1704,4 +1704,4 @@ Noliktavā 13
 −
 +
 (RB924i-2nD-BT5&BG77) KNOT with RouterOS L4 license
-The newest addition to the MikroTik IoT product family – KNOT 
+The newest addition to the Mik

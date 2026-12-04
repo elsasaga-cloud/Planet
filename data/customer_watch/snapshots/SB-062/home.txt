@@ -1,4 +1,4 @@
-# SB-062 Aarya ITES Pvt. Ltd. · home · https://www.a-ites.com/ · fetched 2026-12-03T00:43:43Z · HTTP 500
+# SB-062 Aarya ITES Pvt. Ltd. · home · https://www.a-ites.com/ · fetched 2026-12-04T03:21:45Z · HTTP 500
 Requirements Not Met
 Your PHP installation appears to be missing the MySQL extension which is required by WordPress.
 Please check that the mysqli PHP extension is installed and enabled.

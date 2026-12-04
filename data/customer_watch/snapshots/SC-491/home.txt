@@ -1,4 +1,4 @@
-# SC-491 hisharp.com · home · https://www.hisharp.com/en · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-491 hisharp.com · home · https://www.hisharp.com/en · fetched 2026-12-04T03:21:45Z · HTTP 200
 HI SHARP INTELLIGENCE
 HI SHARP INTELLIGENCE HI SHARP INTELLIGENCE
 主選單
@@ -22,7 +22,8 @@ Value-Plus IP Camera
 PTZ Camera
 Network Video Recorder
 5M Thermal Camera
-Accessories Others
+Accessories Monitor
+Others
 AI SOLUTION
 SUSTAINABILITY
 SUPPORT Catalog
@@ -34,6 +35,9 @@ CONTACT US
 日文
 close
 Latest News
+Dec. 03, 2026
+HI SHARP Intelligence Named One of the Global Security 50 for the 17th Consecutive Year
+In 2026, HI SHARP Intelligence, a leading Taiwanese security solutions provider, was once again recognized in the Security 50, marking its 17th consecutive year on the list since 2010.
 Nov. 09, 2026
 How to Choose MIT Security Cameras? From Taiwan Manufacturing to Site Planning for Reliable Surveillance
 When choosing a security camera, most people first consider resolution, night-vision range, viewing angle, or price. However, the long-term reliability of a surveillance system depends on more than specifications. Manufacturing, quality control, product inspection, and the actual installation environment all matter.

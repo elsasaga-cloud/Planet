@@ -1,18 +1,18 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Wired Routers
 Alarms & Security
+Wired Routers
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
 Indoor Access Points
-Fibre Networking
 Outdoor Access Points
+Fibre Networking
 Audio Visual
 Switching
 Power & UPS
@@ -31,15 +31,15 @@ Login/Register
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Wired Routers
 Alarms & Security
+Wired Routers
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
 Indoor Access Points
-Fibre Networking
 Outdoor Access Points
+Fibre Networking
 Audio Visual
 Switching
 Power & UPS
@@ -231,7 +231,7 @@ Cudy Switches 14 products
 Shop All Cudy Products
 DTECH HDMI Extenders 6 products
 DTECH HDMI Cables 7 products
-DTECH HDMI Fibre Cables 5 products
+DTECH HDMI Fibre Cables 4 products
 DTECH HDMI Adapters 3 products
 DTECH HDMI Splitters 3 products
 DTECH HDMI Convertors 3 products

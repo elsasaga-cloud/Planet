@@ -9007,3 +9007,3226 @@
 - 更新 80 条：www.systerra.de（2026-11-30 → 2026-12-02）；Produkte.htm（2026-11-30 → 2026-12-02）；Boards_Systeme.htm（2026-11-30 → 2026-12-02）；CompactPCI.htm（2026-11-30 → 2026-12-02）；cPCI_Serial.htm（2026-11-30 → 2026-12-02）；cPCI_Serial_CPU_Karten.htm（2026-11-30 → 2026-12-02）；SC3-LARGO.html（2026-11-30 → 2026-12-02）；SC4-CONCERTO.html（2026-11-30 → 2026-12-02）
 - SB-1105 Suraj Katte · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
 - 本轮抓取失败 777：SA-012/home：ConnectTimeout: HTTPConnectionPool(host='www.widen.co.th', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.widen.co.th', port=80) at 0x7bfc34af0050>, 'Connection to；SA-020/sitemap：HTTP 404；SA-021/home：HTTP 429；SA-023/home：HTTP 404；SA-027/home：ReadTimeout: HTTPConnectionPool(host='alsalami.com', port=80): Read timed out. (read timeout=20)；SA-047/youtube：YouTube 404（对运行器 IP 的拦截，非频道不存在；设 YT_API_KEY 走官方 API 可绕过）；SA-071/home：HTTP 403；SA-076/home：ConnectTimeout: HTTPSConnectionPool(host='tbi.com.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tbi.com.tr', port=443) at 0x7bfc34b94110>, 'Connection to tbi.c；SB-027/home：HTTP 468；SB-047/home：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to；SB-047/sitemap：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed；SB-047/news_1：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: /blog (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl；SB-071/sitemap：HTTP 404；SB-071/news_1：HTTP 404；SB-079/home：SSLError: HTTPSConnectionPool(host='cansisteknoloji.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:；SB-103/intel_news_en：HTTP 503；SB-103/intel_news_de：HTTP 503；SB-104/intel_news_en：HTTP 503；SB-104/intel_news_it：HTTP 503；SB-109/intel_news_en：HTTP 503；SB-110/intel_news_en：HTTP 503；SB-1102/intel_news_en：HTTP 503；SB-1102/intel_news_vi：HTTP 503；SB-1114/intel_news_en：HTTP 503；SB-1115/intel_news_en：HTTP 503；SB-1116/intel_news_en：HTTP 503；SB-1116/feed_auto：ParseError: syntax error: line 1, column 0；SB-1122/intel_news_en：HTTP 503；SB-1122/intel_news_ru：HTTP 503；SB-1134/intel_news_en：HTTP 503；SB-1135/home：ConnectionError: HTTPSConnectionPool(host='raisecom.su', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='raisecom.su', port=443): Failed to establish a new connection: ；SB-1135/intel_news_en：HTTP 503；SB-1135/intel_news_ru：HTTP 503；SB-1136/intel_news_en：HTTP 503；SB-1138/intel_news_en：HTTP 503；SB-119/intel_news_en：HTTP 503；SB-122/intel_news_en：HTTP 503；SB-130/intel_news_en：HTTP 503；SB-130/intel_news_ro：HTTP 503；SB-131/intel_news_en：HTTP 503…
+
+## 2026-12-04T03:21:45Z（源 4280）
+
+### A 级
+- SA-009 coptek.com.tr · sitemap（sitemap）：新增 31 条：2021-01-11T14:01:38 www.coptek.com.tr；2021-01-11T14:01:38 index.html；2021-01-11T14:01:42 urunler.html；2021-01-11T14:01:40 referanslar.html；2021-01-11T14:01:39 omurgaswitch.html；2021-01-11T14:01:39 poeswitch.html；2021-01-11T14:01:39 layer3switch.html；2021-01-11T14:01:39 layer2switch.html…
+- SA-014 impulsecctv.com · home（html）：内容变化：+16 −16 行
+  - `-Enhancing Security at Sunrise Sports with Impulse CCTV`
+  - `-Enhancing Security at Sunrise Sports with Impulse CCTV In a bustling`
+  - `-Read More »`
+  - `-Impulse Secures Dr. Agarwal’s Eye Hospital with Smart Surveillance Solutions`
+  - `-Impulse Secures Dr. Agarwal’s Eye Hospital with Smart Surveillance Solutions Dr.`
+  - `-Read More »`
+- SA-015 megnet.co.uk · home（html）：内容变化：+22 −22 行
+  - `-CHT-CAB-SFP-SFP-2.5M`
+  - `-Rated 0 out of 5`
+  - `-Quick view`
+  - `-CHPC-LC/APC-LC/APC-6M-OM3-DPX`
+  - `-Rated 0 out of 5`
+  - `-Quick view`
+- SA-020 bitstream.pl · intel_news_en（rss）：新增 17 条：Tue, 07 Apr 2026 07 Aegis: a fully open-source FPGA, from the silicon up - Adafruit；Wed, 09 Mar 2022 08 Owner of Bitstream Mining to List on Nasdaq - CoinDesk；Mon, 07 Oct 2019 07 Is Bitstream Media’s $575K The Rochester Demo Theater the Best Ever? - CE Pro；Thu, 29 Jul 2021 16 Computing With Random Pulses Promises to Simplify Circuitry and Save Power - IEEE Spectrum；Mon, 25 Jul 2022 07 Tackling programmable device security - embedded.com；Tue, 04 Aug 2015 07 Linear Acoustic Analyzer for Testing and Monitoring Dolby-Encoded and PCM Signals Makes Eu；Mon, 20 Apr 2020 07 Starbleed vulnerability: Attackers can gain control over FPGAs - Help Net Security；Sun, 09 Jul 2006 07 Meridian 203 D/A processor Robert Harley page 2 - Stereophile.com…
+- 更新 1 条：Telkom’s ADSL Bitstream snub - MyBroadband（Tue, 19 Mar 2013 07 → Thu, 15 Dec 2016 22）
+- 消失 1 条（RSS 窗口滚动属正常）：IceStorm: Reverse-Engineering the Lattice iCE40 Bi
+- SA-020 bitstream.pl · intel_news_pl（rss）：更新 1 条：Polski Światłowód Otwarty ulepszył sieć. Operatorzy będą mie（Mon, 27 May 2024 07 → Thu, 19 Dec 2024 00）
+- SA-021 optiviewusa.com · intel_news_en（rss）：新增 7 条：Thu, 03 Dec 2026 19 SVG Digital Engagement Forum 2026: NBA, PGA TOUR, Fubo, MediaKind, and Dolby OptiView to E；Thu, 03 Dec 2026 14 Dolby OptiView Selected by Roberts Communications Network to Power Live Horse Racing Strea；Thu, 03 Dec 2026 14 Dolby OptiView Selected by Roberts Communications Network to Power Live Horse Racing Strea；Mon, 09 Nov 2026 08 Gallery of Anti-Reflective Glass - Pilkington OptiView™ - 3 - ArchDaily；Thu, 13 Aug 2026 07 Seattle Seahawks Become First Team to Bring Dolby OptiView with Dolby Vision to Fans - PR ；Tue, 20 Feb 2024 08 Vyta takes delivery of the first MANs in Northern Ireland with OptiView - Commercial Motor；Fri, 28 Aug 2026 07 OV to PGK: Convert Optiview to Papua New Guinean Kina | Live OV Price in PGK | MEXC - MEXC
+- 消失 13 条（RSS 窗口滚动属正常）：Seattle Seahawks Become First Team To Bring Dolby ；Gallery of Anti-Reflective Glass - Pilkington Opti；The Seahawks Are Streaming Football in Dolby Visio；Live From NAB 2026: Dolby's Giles Baker on the Gro；Medline introduces first-of-its-kind transparent w
+- SA-028 entasource.co.th · home（html）：内容变化：+1 −1 行
+  - `-Visitors: 131,427`
+  - `+Visitors: 131,846`
+- SA-028 entasource.co.th · sitemap（sitemap）：新增 12 条：2021-10-11T14:12:37 network；2020-06-17T14:44:46 4k-over-fiber； hd-over-fiber； fiber-adepter； fiber-connector； fiber-pigtail；2021-05-05T13:18:30 fiber-optic-odf；2021-04-06T14:06:33 fiber-optic-fttx…
+- SA-034 rfog.pl · sitemap（sitemap）：新增 820 条：2019-07-21T16:32:53 produkt,1101,mini-nadajnik-swiatlowodowy-catv-rf1t15tftth-mini；2019-07-21T16:32:53 produkt,678,odbiornik-optyczny-catv-rfg2291-z-agc-1wyjsciowy-47862mhz-ftth；2019-07-21T16:32:53 produkt,14,patchcordy-swiatlowodowe-w-oparciu-o-zlacza-scpc-scapc；2019-07-21T16:32:53 produkt,647,patchcord-swiatlowodowy-mpomtp-wielokabel；2019-07-21T16:32:53 produkt,37,patchcordy-swiatlowodowe-w-oparciu-o-zlacza-stpc；2019-07-21T16:32:53 produkt,246,pigtaile-swiatlowodowe-w-oparciu-o-zlacza-scpc-scapc；2019-07-21T16:32:53 produkt,1081,puszka-abonencka-zakonczenie-linii-swiatlowodowej-rfsock243hf；2019-07-21T16:32:53 produkt,635,przemyslowy-pieciozakresowy-router-ip-3glte--rfr5863glte…
+- SA-035 td-fe.com · sitemap（sitemap）：新增 26 条：2022-09-04T05:00:02 td-fe.ru；2022-09-04T05:00:02 naimenovanie；2022-09-04T05:00:02 uslugi；2022-09-04T05:00:03 certificates；2022-09-04T05:00:03 partenery；2022-09-04T05:00:03 contacts；2022-09-04T05:00:03 ups；2022-09-04T05:00:03 ups-120w-24v-din.html…
+- SA-036 svn-video.ru · home（html）：内容变化：+3 −3 行
+  - `-Популярный Хит Нет в наличии`
+  - `-Нет в наличии`
+  - `-Код товара: 000001 SVN-500TA60KPOE IP, 2.8 мм, 4Мп, ИК 30м + LED 40м, микрофон, 100°, 12В/POE`
+  - `+Популярный Хит`
+  - `+На складе`
+  - `+Код товара: 000001 SVN-500TA60KPOE IP, 2.8 мм, 4Мп, ИК 30м + LED 40м, микрофон, 84°, 12В/POE`
+- SA-036 svn-video.ru · sitemap（sitemap）：新增 360 条： svn-soul-kit-8-d5-na-5-ulichnye-wifi-kamery-8mp； svn-soul-kit-5-d6-na-6-ulichnye-wifi-kamery-5mp； svn-soul-kit-8-d6-na-6-ulichnye-wifi-kamery-8mp； svn-soul-kit-5-d7-na-7-ulichnye-wifi-kamery-5mp； svn-soul-kit-8-d7-na-7-ulichnye-wifi-kamery-8mp； svn-soul-kit-5-d8-na-8-ulichnye-wifi-kamery-5mp； svn-soul-kit-8-d8-na-8-ulichnye-wifi-kamery-8mp； akkumulyatornaya-batareya-etalon-fors-1207…
+- SA-036 svn-video.ru · news_1（html）：内容变化：+7 −7 行
+  - `-58`
+  - `+60`
+  - `-58`
+  - `+59`
+  - `-47`
+  - `+48`
+- SA-036 svn-video.ru · news_2（html）：内容变化：+3 −3 行
+  - `-519`
+  - `+521`
+  - `-1624`
+  - `+1628`
+  - `-600`
+  - `+601`
+- SA-043 direktronik.se · home（html）：内容变化：+549 −4 行
+  - `-5 970 SEK`
+  - `+6 120 SEK`
+  - `-744 SEK`
+  - `+762 SEK`
+  - `-737 SEK`
+  - `+755 SEK`
+- SA-048 ekhalas.com · home（html）：内容变化：+141 −139 行
+  - `-29%`
+  - `-Quick View`
+  - `-Wishlist`
+  - `-Add to cart`
+  - `-Linksys – Velop WHW0303 AC6600 Tri-Band Whole Home Mesh WiFi System – Pack of 3`
+  - `-⃁ 2,374.00 Original price was: ⃁2,374.00. ⃁ 1,689.00 Current price is: ⃁1,689.00.`
+- SA-050 impakt.com.pl · home（html）：内容变化：+4 −4 行
+  - `+02.12.2026`
+  - `+Podsumowanie roku 2026 - Lanberg`
+  - `+Intensywny rozwój i nowe możliwości!`
+  - `+Czytaj więcej >`
+  - `-Czytaj więcej >`
+  - `-17.09.2026`
+- SA-050 impakt.com.pl · intel_news_en（rss）：新增 2 条：Mon, 23 Aug 2021 07 Elisabeth Coudoux – Emißatett: Earis (Impakt 2021) ***** - The Free Jazz Collective；Thu, 23 Jun 2022 07 Stefan Schönegg - Enso: Strukturen (impakt Records, 2021) - The Free Jazz Collective
+- 更新 1 条：Lara Süß and Daniel Studer – luftgefaltet (impakt, 2026) - T（Tue, 24 Nov 2026 05 → Tue, 24 Nov 2026 08）
+- 消失 8 条（RSS 窗口滚动属正常）：Data Never Dies - UITagenda Utrecht；"Modern Love", the 2021 IMPAKT Festival explores o；IMPAKT Foundation: Open Call for Full Spectrum Cur；Western University building one-of-a-kind facility；Housebuilder donates £1,000 to help combat homeles
+- SA-050 impakt.com.pl · intel_news_pl（rss）：新增 4 条：Thu, 09 Apr 2026 07 HPN IMPAKT 2026: zgłoś projekt o realnym wpływie społecznym i środowiskowym - ESG Trends；Sat, 16 Aug 2025 07 Muzyczny Plener na OFF Piotrkowska - UMŁ；Tue, 27 Dec 2011 08 Mysz dla "Sim(s)patyków" - Interia Gry；Mon, 17 Jun 2013 07 Tamrac - nowa kolekcja toreb Jazz - Świat Obrazu
+- 消失 4 条（RSS 窗口滚动属正常）：Stowarzyszenie Impakt pomaga młodym w realizacji m；IIR2 - Morning again (b.art, Surmi, Fercik) - YouT；XIV Targi Edukacji i Pracy w Mosinie - Gazeta Mosi；Największym zagrożeniem dla naszego gatunku nie je
+- SA-051 Tecpro Solutions · home（html）：内容变化：+6 −67 行
+  - `-Business`
+  - `-IT Infrastructure and Application`
+  - `-Network Management`
+  - `+Business IT Infrastructure and Application Network Management`
+  - `-Smart Building Technologies`
+  - `-CCTV Surveillance System`
+- SA-051 Tecpro Solutions · news_1（html）：内容变化：+6 −14 行
+  - `-Business`
+  - `-IT Infrastructure and Application`
+  - `-Network Management`
+  - `+Business IT Infrastructure and Application Network Management`
+  - `-Smart Building Technologies`
+  - `-CCTV Surveillance System`
+- SA-051 Tecpro Solutions · news_2（html）：内容变化：+6 −14 行
+  - `-Business`
+  - `-IT Infrastructure and Application`
+  - `-Network Management`
+  - `+Business IT Infrastructure and Application Network Management`
+  - `-Smart Building Technologies`
+  - `-CCTV Surveillance System`
+- SA-054 softnetworks.net · home（html）：内容变化：+1 −1 行
+  - `-Your Name Your`
+  - `+Phone Your Email`
+- SA-059 data-connect.com · sitemap（sitemap）：新增 820 条：2018-01-09T15:47:06 Employment.htm；2018-01-09T15:46:33 Hot_Products.htm；2018-01-09T15:44:43 Sale_Items_Page.htm；2018-01-09T15:47:15 DCE_Repair_Maint_Contract.htm；2018-01-09T15:44:42 services.htm；2018-01-09T15:44:44 Returns.htm；2018-01-09T15:45:59 NON-NEW_EQUIPMENT.htm；2018-01-09T15:44:12 Warranty.htm…
+- SA-060 gofiberx.com · intel_news_en（rss）：新增 45 条：Wed, 29 Apr 2026 07 President Chiang named TechPoint’s 2026 Trailblazer - Purdue University；Mon, 24 Aug 2026 07 SunStar Davao. . OPM singer-songwriter Rob Deniel serenaded the crowd at Rio de Oro Boulev；Thu, 07 May 2026 07 Purdue Innovates, Boilermaker innovation win big at 2026 TechPoint Mira Awards - Purdue Re；Mon, 07 Jul 2025 07 PNW master’s student named to Conexus Indiana’s Rising 30 Class of 2025 - Purdue Universit；Tue, 15 Sep 2026 07 Converge turns Kadayawan into celebration of music - SunStar Publishing Inc.；Mon, 02 Feb 2026 08 Waiting for a sign to upgrade your connection? ‘Nine’s the Sign’ from Converge! - Philstar；Fri, 10 Jul 2026 07 Beyond connectivity: Converge unleashes ‘Limitless X’ in Cebu to kick off student league s；Thu, 28 May 2026 07 Converge hosts pickleball tournament in Pampanga - SunStar Publishing Inc.…
+- 消失 1 条（RSS 窗口滚动属正常）：Converge FiberX on Boost Mode: Gigabit internet sp
+- SA-066 ccs-msk.ru · home（html）：内容变化：+3 −3 行
+  - `-5/8 портовые промышленные Gigabit Ethernet коммутаторы, Entry Line, SFP слот (MS655200X)`
+  - `+Кабель 100G QSFP28 AOC - 30м`
+  - `-Угловой(SFF-8087) на прямойSATA(SFF-8448) - 1M ОПТ-$18`
+  - `+Кабель 100G QSFP28 AOC - 3м`
+  - `-7ZT7A00537`
+  - `+Трансивер 100G QSFP28 LR4`
+- SA-066 ccs-msk.ru · sitemap（sitemap）：新增 170 条：2013-03-20 news；2013-02-27 forclients；2013-02-19 sitemap；2013-07-09 polezno；2013-07-02 medicine；2017-01-11 micro_medicine；2017-01-11 new_poe；2017-01-11 sumitomo…
+- SA-066 ccs-msk.ru · news_1（html）：内容变化：+3 −3 行
+  - `-6 портовый промышленный Gigabit Ethernet коммутатор, PoE+, 2xSFP слота (MS655202PX)`
+  - `+7Y68A000WW`
+  - `-Защитный оптический коммутатор MICROSENS Fiber Protection Switch (MS650090)`
+  - `+Разнодлинный (SFF-8087) на Sata(SFF-8448). ОПТ- $17`
+  - `-Угловой(SFF-8087) на прямойSATA(SFF-8448) - 1M ОПТ-$18`
+  - `+Кабель 100G QSFP28 to 4x25G SFP28 AOC - 3м`
+- SA-070 Top Italia · intel_news_it（rss）：新增 47 条：Thu, 03 Dec 2026 15 Ancora più giga in Italia e UE con Iliad TOP 250 e TOP 280, attivabili da oggi - TuttoAndr；Thu, 03 Dec 2026 14 Licei top in Italia, al primo posto un Liceo nelle Marche - Sky TG24；Tue, 01 Dec 2026 11 Viaggi di Capodanno 2027, tra le mete top ce n'è una in Italia - Virgilio InItalia；Tue, 01 Sep 2026 07 HParts: l’intervista a Gaetano Riccio - PartsWeb；Thu, 29 Oct 2026 07 Camogli al top in Italia per il lavoro da “casa”. “E’ il posto dove lavorare in smart-work；Mon, 21 Sep 2026 07 ​Holding Parts rafforza la struttura commerciale - Notiziario Motoristico；Tue, 20 Oct 2026 08 Migliori viaggi in montagna in Europa, le mete top in Italia - Virgilio InItalia；Tue, 03 Jul 2018 07 Filtri abitacolo: Air top Italia verso quota 900 riferimenti - PartsWeb…
+- 更新 1 条：M&A, ecco i banchieri al top in Italia - Il Sole 24 ORE（Tue, 18 Feb 2025 08 → Wed, 19 Feb 2025 08）
+- 消失 2 条（RSS 窗口滚动属正常）：Sicurezza pensionistica: Svizzera il top, Italia p；Case di lusso: dalla Costa Smeralda alla Versilia,
+- SA-072 trans audio video group · intel_news_it（rss）：新增 3 条：Wed, 05 Jun 2024 07 Bruciasse il sole di Blanco, premiato il video: miglior direttore della fotografia il seni；Fri, 15 Dec 2023 08 Il Centro Sperimentale di Cinematografia adotta gli schermi LED di Alfalite - MonitoR maga；Tue, 01 Dec 2026 16 Napoli, alla Federico II l’incontro conclusivo di “Note in Pellicola”: focus sulle trasfor
+- 消失 4 条（RSS 窗口滚动属正常）：Una sala cinematografica nella savana del Ruanda p；La nuova camera Sony FR7, una PTZ con “qualità cin；Federico II, appuntamento con Note in Pellicola – ；Casertavecchia, «Un borgo di libri» con Michele Ca
+- SB-022 Desk Technologies · sitemap（sitemap）：更新 1 条：rescue-robotics-ugv-bispektralkamera（2026-11-12T00:16:28 → 2026-11-28T20:00:11）
+- SB-031 OM Telecom S.R.L. · intel_news_en（rss）：新增 1 条：Tue, 15 Nov 2022 22 Oman Telecommunications Company SAOG (MSM:OTEL) Dividend Yield, History and Growth - Simpl
+- 消失 1 条（RSS 窗口滚动属正常）：OM Telecom Logistics Private Limited - The Economi
+- SB-047 topica.mn · intel_news_en（rss）：新增 2 条：Thu, 26 Oct 2023 10 Kenjiro Okazaki – TOPICA PICTUS: Revisited Forty Red, White, And Blue Shoestrings And A Th；Thu, 29 Nov 2018 08 Topica closed the largest online Education funding round in South East Asia - Techsauce
+- 消失 2 条（RSS 窗口滚动属正常）：Video start-up founders' persistence pays off - Bá；On a mission to beat YouTube and Facebook in one i
+- SB-063 Avesta · home（html）：内容变化：+180 −446 行
+  - `-HiLook UK Authorised Distributor | Avesta Manchester Ltd – Wholesale Distributor of CCTV System in UK`
+  - `-Skip to navigation`
+  - `-Skip to content`
+  - `-Login / Register`
+  - `+CCTV Wholesale UK | CCTV Trade Supplier | Tenvo CCTV Skip to main content`
+  - `+0`
+- SB-063 Avesta · intel_news_en（rss）：新增 25 条：Fri, 21 Aug 2026 07 News - Hospital Corpsman Chief Avesta El Retires After 28 Years of Dedicated Service - DVI；Fri, 13 Nov 2026 08 How ‘Build America’ Requirements Stall Affordable Housing - Bloomberg.com；Fri, 26 Jun 2026 07 Avesta Housing expands leadership team - Mainebiz；Fri, 21 Aug 2026 07 Hospital Corpsman Chief Avesta El Retires After 28 Years of Dedicated Service [Image 1 of ；Mon, 01 Jun 2026 07 Avesta names housing projects for design, history and character - Mainebiz；Fri, 20 Mar 2026 07 Avesta Housing names four new board members - Mainebiz；Fri, 05 Jun 2026 07 Sozdar Avesta on the peace process: What is being said does not match what is being done -；Fri, 30 Oct 2026 07 KCK Says Peace Process With Türkiye Has Stalled, Warns Against Further Delays - Kurdistan2…
+- 消失 5 条（RSS 窗口滚动属正常）：Avesta Housing holds grand opening for new afforda；Allied Cook Construction is renovating Avesta hous；New development for seniors open in Gray - WGME；Avesta Housing’s Pearl Place II Achieves LEED Plat；Cesar Oscarsson - Stats, Contract, Salary & More -
+- SB-063 Avesta · feed_auto（rss）：抓取失败：ParseError: syntax error: line 1, column 0
+- SB-085 DIGI Group · sitemap（sitemap）：新增 384 条： 2-channel-professional-audio-encoder-with-asi-ip-output.html； dvb-s2-dvb-t-t2-rf-to-hdmi-decoder-set-top-box.html； ip-over-2-wire-copper-extender-with-poe.html； 5v-dc-2a-power-supply-adapter-with-5-5mm-x-2-1mm-8230.html； gps-gnss-over-fiber-in-building-distribution-system-up-8230.html； iptv-to-rf-modulator-with-qam-atsc-dvb-t-and-isdb-t-8230.html； smpte-st-2110-ip-to-sdi-dvp-video-converter-8230.html； 2-hdmi-iptv-low-latency-encoder-in-udp-rtp-via-unicast-multicast.html…
+- SB-085 DIGI Group · intel_news_en（rss）：新增 1 条：Sun, 12 Nov 2017 00 Telecast Fiber Systems intros fiber-optic system - SVG Europe
+- 消失 1 条（RSS 窗口滚动属正常）：Colorado will get at least $100 million, possibly 
+- SB-103 Grundig · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-103 Grundig · intel_news_de（rss）：恢复可达（上轮 HTTP 503）
+- SB-1031 findcontrols.com · home（html）：内容变化：+2 −2 行
+  - `-XOF`
+  - `+XAF`
+  - `-XOF`
+  - `+XAF`
+- SB-1031 findcontrols.com · news_1（html）：内容变化：+73 −3 行
+  - `-XOF`
+  - `+XAF`
+  - `-XOF`
+  - `+XAF`
+  - `-Day Hours (8AM-6PM UK) • 24/7 Glo`
+  - `+Day Hours (8AM-6PM UK) • 24/7 Global`
+- SB-104 STS Italia S.r.l. · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- 新增 1 条：Tue, 26 Nov 2024 08 Daniele Amoroso - unica.it
+- SB-104 STS Italia S.r.l. · intel_news_it（rss）：恢复可达（上轮 HTTP 503）
+- 新增 6 条：Sun, 25 Oct 2020 07 Il giallo degli studenti in viaggio studio all'estero: "Sts Education fallita, che fine fa；Fri, 04 Sep 2026 07 Cernusco Lombardone, in arrivo 50 nuove telecamere di sorveglianza - La Provincia Unica Tv；Thu, 20 Nov 2025 08 Appello per l’autonomia, il finanziamento e la dignità dell’università e della ricerca - S；Mon, 04 Jan 2016 08 Tre videocamere per leggere le targhe ai varchi del paese - Il Giornale di Vicenza；Sat, 14 Jan 2023 08 Stefano e Cristina Gheller, raccolta fondi da Pro Loco Alte Montecchio - ViPiù；Fri, 23 Oct 2026 07 I volontari Auser hanno a disposizione un nuovo mezzo per il trasporto protetto - Prima Mo
+- SB-110 itkati.com · home（html）：内容变化：+34 −34 行
+  - `-PG寿司之道软件`
+  - `+MT电游网`
+  - `-MG娱乐招财喵喵试玩`
+  - `+PP娱乐绝境重生十大平台`
+  - `-最信誉bb糖果缤纷`
+  - `+DT水晶之王`
+- SB-1102 vienthonggiatot.com · home（html）：内容变化：+193 −1 行
+  - `-Switch Công nghiệp là gì? Sự khác nhau giữa Switch Công nghiệp và Switch thườ`
+  - `+Switch Công nghiệp là gì? Sự khác nhau giữa Switch Công nghiệp và Switch thường? Ứng dụng Switch công nghiệp`
+  - `+|`
+  - `+Các chuẩn dây nguồn và Tiêu chuẩn dây nguồn trên thế giới`
+  - `+|`
+  - `+Infiniband là gì? So sánh Ethernet và Infiniband`
+- SB-1102 vienthonggiatot.com · sitemap（sitemap）：新增 369 条：2020-08-10T09:07:16 siemens-cable.html；2020-08-10T09:07:16 cap-ket-noi-hmi.html；2020-08-10T09:07:16 cap-quang-single-mode-12-soi.html；2020-08-10T09:07:16 cap-quang-multimode-12-soi-12-fo-12-core.html；2020-08-10T09:07:16 hop-phoi-quang-odf-8-fo-8-core-8-soi.html；2020-08-10T09:07:16 day-nhay-quang-om3-lc-lc-multimode.html；2020-08-10T09:07:16 cap-quang-treo-4-fo-4-soi-4-core.html；2020-08-10T09:07:16 cap-quang-amp-commscope-4-fo-4-soi-4-core-multimode.html…
+- SB-1114 Fikes Media · home（html）：内容变化：+1 −1 行
+  - `-FikesMedia © 202 5`
+  - `+FikesMedia © 202 6`
+- SB-1134 conexionderedes.com · sitemap（sitemap）：更新 7 条：conexionderedes.com（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；tienda（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；servicios（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；videos（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；novedades（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；quienes-somos（2026-12-03T00:50:43 → 2026-12-04T03:27:06）；contacto（2026-12-03T00:50:43 → 2026-12-04T03:27:06）
+- SB-1136 fiberoptics4sale.com · home（html）：内容变化：+116 −1 行
+  - `-Optical Reference C`
+  - `+Optical Reference Cells`
+  - `+Optical Windows`
+  - `+Optomechanics Laser Diode Collimation Tubes`
+  - `+Optical Breadboard Components`
+  - `+Optical Mounts`
+- SB-119 wirestar.net · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-130 Bonmag International · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-132 F.A.S.T · home（html）：内容变化：+23 −1 行
+  - `-Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanı`
+  - `+Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanılmadığını öğrenme,`
+  - `+Yurt içinde veya yurt dışında kişisel verilerin aktarıldığı üçüncü kişileri bilme,`
+  - `+Kişisel verilerin eksik veya yanlış işlenmiş olması hâlinde bunların düzeltilmesini isteme,`
+  - `+Kişisel verilerin silinmesini veya yok edilmesini isteme,`
+  - `+Kişisel verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme,`
+- SB-132 F.A.S.T · news_1（html）：内容变化：+46 −1 行
+  - `-Şirketimiz, 6698 sayılı Kişise`
+  - `+Şirketimiz, 6698 sayılı Kişisel Verilerin Korunması Kanunu ve kanuna bağlı ikincil düzenlemelere uygun biçimde, özel hayatın gizliliği ve temel hak ve hürriyet`
+  - `+Amacımız, kişisel verilerin toplanma şekilleri, işlenme amaç ve usulleri, verilerin toplanmasının hukuksal nedenleri ve veri sahiplerinin hakları konusunda en`
+  - `+1.KİŞİSEL VERİLERİN KORUNMASI KANUNU (KVKK) NEDİR?`
+  - `+Kişilerin, özel hayatının gizliliğini sağlayabilmek için üçüncü kişilerin eline geçmesinde sakınca bulunan verilerinin hukuken korunması için, 07.04.2016 tarih`
+  - `+2.TANIMLAR`
+- SB-134 Kassaba Systems · sitemap（sitemap）：新增 820 条： vanshna-ip-camera-s-mikrofon-4megapiksela-TRX-4B40ADL-POE-2.8； 8ip4b-poe-ip-tsifrov-komplekt-s-8br-poe-kameri-4mpx-dual-light-s-mikrofon-i-tsvetno-noshtn； 5-mp-ip-bullet-kamera-s-mikrofon-trx-3750dl-poe； vr-13ir-wifi-panoramna-360deg-wi-fi-kamera-1-3mpx-1012361637； 5MP-vanshna-ip-poe-kamera-s-mikrofon-i-cvetno-nostno-vizdane-TRX-5B40ADL-POE-2.8； ptz-kamera-ir-ptz10ahd13； trx-rds8adl-poe-4k-8mpx-ip-poe-dual-light-kupolna-kamera-s-analitichni-funktsii-i-mikrofon； trx-robot30-8mpx-4k-8mpx-wifi-kamera…
+- SB-143 broadstar.com · home（html）：内容变化：+1 −1 行
+  - `+Phone Property Date`
+  - `-Role Community Current`
+- SB-149 klasnet.com.tr · home（html）：内容变化：+5 −2 行
+  - `-4 hizmet`
+  - `+5 hizmet`
+  - `+Kabin ve Rack Sistemleri`
+  - `-03-12-2026`
+  - `+04-12-2026`
+  - `+Kabin ve Rack Sistemleri`
+- SB-149 klasnet.com.tr · sitemap（sitemap）：新增 2 条：2026-12-03T17:53:16 kabin-ve-rack-sistemleri；2026-12-03T17:53:16 kabin-ve-rack-sistemleri
+- SB-160 linx-com.com · home（html）：内容变化：+2 −2 行
+  - `-Views: 780`
+  - `+Views: 781`
+  - `-Views: 637`
+  - `+Views: 638`
+- SB-160 linx-com.com · news_1（html）：内容变化：+8 −8 行
+  - `-Views: 780`
+  - `+Views: 781`
+  - `-Views: 637`
+  - `+Views: 638`
+  - `-Views: 368`
+  - `+Views: 369`
+- SB-163 skeo.ru · sitemap（sitemap）：新增 658 条： skeo.ru；2020-05-12T14:07:22 10g-v-odnom-volokne；2020-05-20T09:02:46 400-gigabit-ethernet-form-faktory-opticheskikh-modulej；2020-06-16T14:20:10 400g-ethernet-uzhe-ne-za-gorami；2020-04-30T11:19:13 attenyuator-opticheskij；2020-07-14T14:22:53 bezopasnoe-i-bezotkaznoe-podklyuchenie-ustrojstv-iot-v-masshtabe-intel-sdo；2020-06-16T14:11:48 bidi-cwdm-systemy；2020-05-12T14:05:05 cwdm-technology…
+- SB-163 skeo.ru · news_1（html）：内容变化：+1 −1 行
+  - `-Главная / Новости / Open Networking Foundation (ONF) запустил проект SD-RAN`
+  - `+Главная / Новости / Подводный кабель Кюри с Ciena WaveLogic 5 Extreme`
+- SB-163 skeo.ru · news_2（html）：内容变化：+1 −1 行
+  - `-Главная / Технические материалы / Новые оптические коннекторы MPO и MTP`
+  - `+Главная / Технические материалы`
+- SB-167 ONSIS ELEKTRONIK · home（html）：内容变化：+151 −35 行
+  - `-Onsis Elektrik Elektronik Güvenlik Sistemleri – Kalite ve Üstün Hizmetle Teknolojiyi Size Getiriyoruz.`
+  - `-Ürünler`
+  - `+ONSİS | Güvenlik kamera, yangın, alarm ve elektronik sistemler, Ankara`
+  - `+İçeriğe geç`
+  - `+Anasayfa Hakkımızda Hizmetler Ürünler Referanslar Kalite İletişim B2B katalog`
+  - `+Keşif iste`
+- SB-167 ONSIS ELEKTRONIK · sitemap（sitemap）：状态变化：OK → HTTP 404
+- SB-167 ONSIS ELEKTRONIK · feed_auto（rss）：状态变化：OK → HTTP 410
+- 消失 10 条（RSS 窗口滚动属正常）：ufxwpn2sx；TVPaint Animation Activated；Install Photo Supreme Activated on x64；Movavi Video Converter Pre-Activated for Windows 1；SketchUp Full-Activated for Windows 11 x64 2026 — 
+- SB-185 Zeytek · sitemap（sitemap）：新增 19 条：2021-04-01T20:17:50 Zeytek_Katalog.pdf；2021-03-21T13:59:57 Zeytek_Premium.pdf；2021-03-21T13:59:31 Zeytek_ServerPlus.pdf；2021-03-21T13:58:58 Zeytek_AcikCati.pdf；2021-03-23T08:39:28 Zeytek_Promax.pdf；2021-03-21T19:28:47 Zeytek_Sohobox.pdf；2021-03-23T08:39:21 Zeytek_SecurityBox_SohoSlimnet.pdf；2021-03-23T08:39:35 Zeytek_Outbox.pdf…
+- SB-189 vintronsmartvision.com · home（html）：首轮基线
+- SB-189 vintronsmartvision.com · sitemap（sitemap）：首轮基线
+- SB-189 vintronsmartvision.com · news_1（html）：首轮基线
+- SB-193 Dema Vertriebs GmbH · home（html）：内容变化：+71 −22 行
+  - `+Produktnummer: 52898`
+  - `+Ackerschiene Dreipunktaufhängung Kat I`
+  - `+Original DEMA Ackerschiene Dreipunktaufhängung Kat I mit Zugmaulkupplung. Die ideale Kombi, um aus Ihrer Dreipunktaufnahme blitzschnell eine Zugmaulkupplung zu`
+  - `+Original DEMA Ackerschiene Dreipunktaufhängung Kat I - die Lösung!`
+  - `+Regulärer Preis:`
+  - `+69,99 €`
+- SB-243 hfcl.com · sitemap（sitemap）：新增 539 条：2026-08-21T18:47:11 defence-solutions；2026-08-21T18:47:11 blogs；2026-08-21T18:47:11 news；2026-08-21T18:47:11 case-studies；2026-08-21T18:47:11 white-papers；2026-08-21T18:47:11 newsletters；2026-08-21T18:47:11 newsletter；2026-08-21T18:47:11 public-sector…
+- SB-248 nellyssecurity.com · home（html）：内容变化：+1179 −1 行
+  - `-Regu`
+  - `+Regular price`
+  - `+$569.00`
+  - `+UNV 4MP Dual Lens, Dual Channel Non-Splicing IP Vandal Dome, 2 Lenses, NDAA, Deep Learning, Lighthunter (IPC3224SS-ADF28K-I1)`
+  - `+Translation missing: en.products.product.sku: SKU# 3722`
+  - `+Vendor:`
+- SB-256 tvprzemyslowa.pl · home（html）：内容变化：+1 −1 行
+  - `-EUR (1 zł = 0.2256EUR)`
+  - `+EUR (1 zł = 0.2251EUR)`
+- SB-256 tvprzemyslowa.pl · news_1（html）：内容变化：+1 −1 行
+  - `-EUR (1 zł = 0.2256EUR)`
+  - `+EUR (1 zł = 0.2251EUR)`
+- SB-315 stc-vietnam.com · home（html）：内容变化：+124 −3 行
+  - `-17`
+  - `+8`
+  - `-18841750`
+  - `+18862935`
+  - `-330101-01-39-10-01`
+  - `+330101-01-39-10-01-CN Bently Nevada Vietnam`
+- SB-315 stc-vietnam.com · sitemap（sitemap）：新增 820 条： stc-vietnam.com； gioi-thieu.html； danh-sach-san-pham.html； bang-gia.html； dich-vu.html； gioi-thieu.html； kho.html； thuong-hieu.html…
+- SB-343 Zekko Tech Private Limited · sitemap（sitemap）：新增 104 条：2018-07-30T20:27:42 www.zekko.co.in；2018-07-30T20:27:42 index.html；2018-07-30T20:29:54 products.html；2018-07-30T20:28:54 services.html；2018-07-30T20:28:42 about-us.html；2018-07-30T20:30:22 telecom-solutions.html；2018-07-30T20:29:28 enterprise-solutions.html；2018-07-30T20:29:36 industrial-automation-networking.html…
+- SB-392 makrosisas.com.tr · sitemap（sitemap）：新增 483 条：2026-12-04 wv-s66700-z3ln；2026-12-04 wv-s66700-z3l；2026-12-04 wv-s66700-z3；2026-12-04 wv-s66600-z3n；2026-12-04 wv-s66600-z3ln；2026-12-04 wv-s66600-z3l；2026-12-04 wv-s66600-z3；2026-12-04 wv-s66300-z4n…
+- 更新 80 条：makrosisas.com.tr（2026-12-03 → 2026-12-04）；hakkimizda.html（2026-12-03 → 2026-12-04）；contact.html（2026-12-03 → 2026-12-04）；products（2026-12-03 → 2026-12-04）；i-pro（2026-12-03 → 2026-12-04）；toa（2026-12-03 → 2026-12-04）；accessories（2026-12-03 → 2026-12-04）；network-cameras（2026-12-03 → 2026-12-04）
+- SB-487 npotelecom.ru · home（html）：首轮基线
+- SB-542 lanopia.de · sitemap（sitemap）：新增 35 条： audio-to-fiber-converter； 12g-3g-sdi-video-sfp； usb-to-fiber-converter； 5mp-1080p-720p； telephone-ehternet-to-fiber； data-contact-closure-to-fiber； services-of-oem-odm； accessoiries…
+- SB-630 CORE IT SOLUTIONS · sitemap（sitemap）：新增 900 条：2026-12-04 m0spms52-m5490432；2026-12-04 m03ps32x-m5694627；2026-12-04 mx0pppx5-m7599973；2026-12-04 msp0mpkc-m4950981；2026-12-04 mxp53ckc-m7936181；2026-12-04 m35cps32-m6319462；2026-12-04 m3mc2303-m6012656；2026-12-04 mxp2p3x5-m7929673…
+- 消失 80 条（RSS 窗口滚动属正常）：m32sm0kx-m6240587；m00sx22c-m5547221；m3sk2522-m6482322；mskmpm50-m4809035；m0pcsxp5-m5914793
+- SB-641 apolloinfoways.in · intel_news_en（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-692 Anda Telecom · home（html）：内容变化：+6 −80 行
+  - `-Anda Telecom Private Limited`
+  - `-Welcome to Anda Telecom Private Limited. Your one stop destination for high-quality Telecom grade and fiber optic products.`
+  - `-Home`
+  - `-Products`
+  - `-ACCESS SWITCHES`
+  - `-Managed`
+- SB-787 tccomm.com · sitemap（sitemap）：新增 400 条： BECOL； Serial-Over-T1-E1-Multiplexer； TDM-over-IP-Jumboswitch； Fiber； Network-Convergence； T1E1-Data-Voice-Ethernet-Fiber-Multiplexer； TC3020； Ethernet-Network-White-Papers…
+- SB-831 actelis.com · news_2（html）：内容变化：+3 −3 行
+  - `+Actelis Networks Secures Two-Year Hardware and Software Support Contract for UK Motorways Network`
+  - `+SUNNYVALE, Calif., Nov. 25, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid`
+  - `+Continue Reading »`
+  - `-Continue Reading »`
+  - `-Actelis Networks Secures Follow-On Order from Major North American Railway for Trackside Network Expansion Supporting Rail Safety Systems`
+  - `-Sunnyvale, Calif., March 26, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (NASDAQ: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rap`
+- SB-831 actelis.com · feed_auto（rss）：新增 1 条：Thu, 03 Dec 2026 12 Actelis Networks Secures Two-Year Hardware and Software Support Contract for UK Motorways 
+- 消失 1 条（RSS 窗口滚动属正常）：Actelis Networks Solutions Selected for Intelligen
+- SB-910 etictelecom.com · intel_news_fr（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-924 Intracom Middle East FZ-LLC · sitemap（sitemap）：新增 820 条：2026-06-30T15:26:00 turnkey_services；2026-06-30T15:26:00 wireless-network-systems；2026-06-30T15:26:00 wireless-transport；2026-06-10T14:05:27 rnd_production_labs；2026-06-01T00:00:00 neptuno；2026-05-28T12:00:00 climateactions；2026-05-28T12:00:00 professional_services；2026-05-26T15:00:54 enterprises…
+- SB-949 ksm.com.au · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-982 mcss.co.kr · home（html）：内容变化：+4 −4 行
+  - `-1364`
+  - `+1371`
+  - `-2049`
+  - `+2059`
+  - `-1544`
+  - `+1552`
+- SB-982 mcss.co.kr · sitemap（sitemap）：新增 491 条： index； 18； intro； notice； 22； system； 46； ito…
+- SB-984 olsontech.com · sitemap（sitemap）：更新 3 条：edgepon（2026-11-16 → 2026-12-02）；edgeswitch（2026-11-04 → 2026-12-02）；mini-nodes（2026-10-20 → 2026-12-02）
+- SC-097 Three Lines Company · sitemap（sitemap）：新增 28 条：2026-11-17T11:33:40 location；2026-11-17T11:33:40 location；2026-11-17T11:33:40 location；2026-11-17T11:33:40 location；2026-11-17T11:33:40 contact；2026-11-17T11:33:40 contact；2026-11-17T11:33:40 contact；2026-11-17T11:33:40 contact…
+- SC-1623 shopfiber.co.za · home（html）：内容变化：+65 −67 行
+  - `-Add to basket`
+  - `-Quick View`
+  - `-Active Equipment , Media Converters , Serial Communication`
+  - `-Media Converter – RS485/422/232 to FC Single Mode Simplex (Pair)`
+  - `-R 882.79 inc VAT`
+  - `-Buy now`
+- SC-190 Crontr Technology · home（html）：恢复可达（上轮 HTTP 403）
+- SC-2904 firsttech.co.za · home（html）：内容变化：+96 −1 行
+  - `-Advanced specialisation`
+  - `+Advanced specialisations solidify our expert capabilities, ensuring we’re equipped to implement industry-leading Microsoft solutions.`
+  - `+Learn more`
+  - `+`
+  - `+Transform with the right partner`
+  - `+Don't take our word for it... see what our customers have to say.`
+- SC-371 Visiotech · home（html）：内容变化：+0 −5 行
+  - `-Kilsen Central`
+  - `-Detectors`
+  - `-Sirens`
+  - `-Modules`
+  - `-Axendis`
+- SC-371 Visiotech · sitemap（sitemap）：新增 687 条： hiwatch-hikvision-40； cámaras-domo-85； cámaras-compactas； anviz； hiwatch-hikvision-92； almacenamiento； cámaras-hdcvi； cámaras-compactas-54…
+- SC-371 Visiotech · news_1（html）：内容变化：+0 −5 行
+  - `-Kilsen Central`
+  - `-Detectors`
+  - `-Sirens`
+  - `-Modules`
+  - `-Axendis`
+- SC-371 Visiotech · news_2（html）：内容变化：+0 −5 行
+  - `-Kilsen Centrales`
+  - `-Detectores`
+  - `-Sirenas`
+  - `-Módulos`
+  - `-Axendis`
+- SC-584 nambasoftware.com.br · home（html）：抓取失败：ConnectionError: HTTPSConnectionPool(host='nambasoftware.com.br', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='nambasoftware.com.br', port=443): Failed to resolve '
+
+### B 级
+- SA-018 Sewell · home（html）：内容变化：+40 −38 行
+  - `-★ Reviews`
+  - `-Let customers speak for us`
+  - `-4172 reviews`
+  - `-Write a review`
+  - `-78%`
+  - `-(3245)`
+- SA-018 Sewell · intel_news_en（rss）：新增 1 条：Thu, 25 Jul 2024 07 Sewell Family of Companies expands with Midland campus - Midland Reporter-Telegram
+- 消失 1 条（RSS 窗口滚动属正常）：Penei Sewell highest ranked OL in NFL top 100 list
+- SA-037 aeconnect.co.in · home（html）：内容变化：+2 −2 行
+  - `-Newsletter`
+  - `+Notify`
+  - `-Notify`
+  - `+Updates`
+- SA-037 aeconnect.co.in · news_1（html）：首轮基线
+- SA-040 success-network.co.th · home（html）：状态变化：OK → HTTP 403
+- SA-040 success-network.co.th · sitemap（sitemap）：状态变化：OK → HTTP 403
+- SA-040 success-network.co.th · news_1（html）：状态变化：OK → HTTP 403
+- SA-040 success-network.co.th · feed_auto（rss）：状态变化：OK → HTTP 403
+- 消失 10 条（RSS 窗口滚动属正常）：Smart Security Software by AI；บทบาทของกล้องวงจรปิดสาธารณะ ความเป็นส่วนตัว และการ；รวมประเภทของกล้องวงจรปิด ระบบรักษาความปลอดภัยแบบ R；กล้องอ่านป้ายทะเบียนรถยนต์ (LPR) คืออะไร? ทำไมต้อง；ข้อดี-ข้อเสียของกล้อง Analog กับ IP และความแตกต่าง
+- SA-041 lightoptics.pl · home（html）：恢复可达（上轮 HTTP 429）
+- SA-041 lightoptics.pl · news_1（html）：恢复可达（上轮 HTTP 429）
+- SA-041 lightoptics.pl · news_2（html）：恢复可达（上轮 HTTP 429）
+- SA-046 ipcampower.com · home（html）：内容变化：+0 −1 行
+  - `-$896.98`
+- SA-056 B&S electronics · home（html）：内容变化：+0 −1 行
+  - `-Αναμένεται`
+- SA-056 B&S electronics · sitemap（sitemap）：新增 820 条：2020-03-07T09:04:12 tcctv-1205-4c；2020-03-13T09:18:59 tcctv-1210-9c；2020-03-13T09:19:23 tcctv-1216-16c；2021-06-11T14:19:41 psdcep08128；2023-05-12T08:15:52 tps-12030；2024-01-17T16:10:32 tpspoe48050_4；2024-01-17T16:11:52 tpspoe48050_8；2021-02-10T10:26:22 tpswp-12030…
+- 更新 4 条：swan_pgb（2026-11-30T13:28:26 → 2026-12-03T13:20:54）；u1hs（2026-11-26T13:53:37 → 2026-12-03T13:20:39）；street_siren_wh（2026-12-01T10:39:21 → 2026-12-03T16:23:45）；street_siren_double_deck-wh（2026-09-24T13:23:16 → 2026-12-03T16:23:52）
+- SA-057 Born SPb LLC · home（html）：内容变化：+24 −24 行
+  - `-Удлинитель Detectortesters SOLO 101-001`
+  - `-25 138 ₽`
+  - `-В корзину`
+  - `-Дуплексер Ubiquiti AF-11-DUP-H AirFiber 11 High-Band Duplexer`
+  - `-30 794 ₽`
+  - `-В корзину`
+- SA-062 ipns-uae.com · home（html）：首轮基线
+- SA-081 4power.it · home（html）：内容变化：+30 −33 行
+  - `-Unmanaged`
+  - `-4Net 4N-08GTX: switch Gigabit unmanaged 8 porte RJ45 plug-and-play`
+  - `-Esegui l'accesso per visualizzare i prezzi`
+  - `-+`
+  - `-Esaurito`
+  - `-Antenne e Cavi`
+- SA-083 kyma.it · home（html）：内容变化：+5 −3 行
+  - `-Search Cerca tra i prodotti ×`
+  - `+Search`
+  - `+Cerca tra i prodotti ×`
+  - `+Search`
+  - `+Cerca tra i prodotti ×`
+  - `-Prodotti MEANWELL ▼`
+- SA-083 kyma.it · news_1（html）：内容变化：+1 −2 行
+  - `-Prodotti MEANWELL ▼`
+  - `-Alimentatori`
+  - `+Prodotti MEANWELL ▼ Alimentatori`
+- SA-084 Eds protection technology · sitemap（sitemap）：新增 486 条：2021-03-16 eds-elektronik-31-yasinda；2021-08-09 en54-sertifikalı-eds-konvansiyonel-yangin-algilama-paneli；2021-08-09 janus-hirsiz-alarm-sistemi-ile-guvendesin；2022-01-05 yil-sonu-senlikleri；2022-06-28 eds-ye-yaz-geldi；2022-06-16 janus-lansmani；2022-08-17 janus-lansmanimizi-gerceklestirdik；2022-08-18 asure-gunu-nu-karsiladik…
+- 更新 26 条：www.eds.com.tr（2026-12-03 → 2026-12-04）；kurumsal（2026-12-03 → 2026-12-04）；eds-elektronik（2026-12-03 → 2026-12-04）；tarihce（2026-12-03 → 2026-12-04）；ar-ge-merkezi（2026-12-03 → 2026-12-04）；kariyer（2026-12-03 → 2026-12-04）；genel-basvuru-formu（2026-12-03 → 2026-12-04）；haberler（2026-12-03 → 2026-12-04）
+- SA-087 norelcosafecam.com · home（html）：内容变化：+27 −24 行
+  - `+Alarm Cable`
+  - `+Fire Alarm Cable`
+  - `-Audio & Paging (248)`
+  - `-Bulk Cable (122)`
+  - `+Audio & Paging (245)`
+  - `+Bulk Cable (154)`
+- SA-087 norelcosafecam.com · news_1（html）：内容变化：+2 −0 行
+  - `+Alarm Cable`
+  - `+Fire Alarm Cable`
+- SA-088 ute.de · sitemap（sitemap）：新增 820 条： 16-port-dvi-video-splitter-vopex-dvis-16-von-nti.html； 16-port-kvm-over-ip-switch-kn9116-von-altusen.html； 16x16-vga-matrix-vm-1616t-von-aten.html； 17-lcd-kvm-konsole-slideaway-kl1100-von-aten-altusen.html； 19-lcd-kvm-konsole-kl1100-von-atenaltusen.html； 19-wall-pro-12-he-450mm-von-tecnoware.html； 19-wall-pro-15-he-450mm-von-tecnoware.html； 19-wall-pro-15-he-600mm-von-tecnoware.html…
+- SA-089 lancomat.cz · home（html）：内容变化：+189 −189 行
+  - `+Kód: ORN-48 SC`
+  - `+Nástěnný optický rozvaděč pro 48 spojek E2000/LC/SC, šedý`
+  - `+2 048 Kč 2 478 Kč s DPH / 1 ks`
+  - `+Skladem`
+  - `+Novinka`
+  - `+Kód: 1120303`
+- SB-011 greentechme.net · home（html）：首轮基线
+- SB-011 greentechme.net · sitemap（sitemap）：首轮基线
+- SB-011 greentechme.net · intel_news_en（rss）：新增 1 条：Thu, 09 May 2019 07 Draymond Green hit with technical foul after kneeing Chris Paul in the head - Yahoo Sports
+- 消失 30 条（RSS 窗口滚动属正常）：Chattogram programme promotes green skills in tech；SKYCTC names Corey Weaver as 2026 Distinguished Al；WT Deepens Kyorugi Reform: Safety, Transparency an；GGGI and Expertise France convene a workshop to va；Rwanda study assesses green building materials mar
+- SB-013 synchcom.com.pk · home（html）：首轮基线
+- SB-013 synchcom.com.pk · sitemap（sitemap）：首轮基线
+- SB-013 synchcom.com.pk · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-013 synchcom.com.pk · feed_auto（rss）：首轮基线
+- SB-017 Securitytec · sitemap（sitemap）：新增 478 条： www.securitytec.co.uk；2022-05-13T21:00:54 our-products.html；2022-05-01T16:45:39 featured-products.html；2022-04-15T15:56:16 kits-bundles.html；2022-05-12T20:49:54 ip-cctv-products.html；2022-02-26T17:48:14 tvi-hd-analogue.html；2022-05-12T20:49:54 ip-cctv.html；2021-12-09T11:15:34 hikvision-nvrs.html…
+- SB-019 aetektec.com · home（html）：内容变化：+1 −1 行
+  - `-2026/12/03`
+  - `+2026/12/04`
+- SB-019 aetektec.com · news_1（html）：内容变化：+1 −1 行
+  - `-2026/12/03`
+  - `+2026/12/04`
+- SB-021 LOOP TELECOM · sitemap（sitemap）：新增 266 条：2021-12-03T06:57:59 Mission_Critical_Communications；2021-12-03T06:57:59 product；2021-12-03T06:57:59 PDH-TDM-Multi-service-multiplexer--Cross-Connect-DACS；2021-12-03T06:57:59 SDH-SONET-MSTP-Multiplexer；2021-12-03T06:57:59 TDM-over-IP-Ethernet-Pseudowire-tdmoe；2021-12-03T06:57:59 PTN-MPLS-TP-Carrier-Ethernet-LSP；2021-12-03T06:57:59 Fiber-DSL-Line-Extension；2021-12-03T06:57:59 Network-Management…
+- SB-021 LOOP TELECOM · intel_news_en（rss）：新增 2 条：Wed, 02 Dec 2026 17 EDIMAX Technology Co., Ltd. (3047.TW) Seasonal returns chart - Yahoo Finance UK；Fri, 29 Dec 2017 00 2485 Stock Price and Chart — TWSE:2485 - TradingView
+- SB-021 LOOP TELECOM · intel_news_fr（rss）：新增 1 条：Thu, 03 Dec 2026 19 Graphique des rendements saisonniers Compal Broadband Networks, Inc. (6674.TW) - Yahoo Fin
+- 消失 1 条（RSS 窗口滚动属正常）：Graphique des rendements saisonniers AboCom System
+- SB-023 itk.co.th · sitemap（sitemap）：新增 820 条： 400g-aec-cable.html； tconnect-400gbps-transceiver.html； tconnect-40gbps-transceiver.html； tconnect-50-gbps-sfp56-bidi-transceiver.html； tconnect-50gbps-transceiver.html； 500-seires-managed-switch-layer-2-layer-3-stackable.html； tconnect-800gbps-transceiver.html； ablerex-evo-series.html…
+- SB-032 PIOLINK · sitemap（sitemap）：新增 25 条：2023-02-02T09:14:30 Web-Application-Firewall.php；2023-02-02T09:14:30 Comprehensive-Web-Security.php；2023-02-02T09:14:30 High-Availability-Mode.php；2023-02-02T09:14:30 Cloud-Managed-Networking.php；2023-02-02T09:14:30 Cloud-Security-Switch.php；2023-02-02T09:14:30 TiFRONT-AP.php；2023-02-02T09:14:30 Security-Switch.php；2023-02-02T09:14:30 Backbone-Switch.php…
+- SB-037 pulsar.kz · sitemap（sitemap）：新增 366 条： videokamera-s-ik-podsvetkoy-ds-tcg406-e； zkteco-terminal-raspoznavaniya-lits-s-izmereniem-temperatury-profacex-ch； smart-light-switch-sw12-eu； c1b2-kamera-videonablyudeniya； pult-upravleniya-remote-control-cmp200； schityvatel-zk8500； hikvision-ds-2cd1643g0-iz-c-videokamera； ?PAGEN_1=3…
+- SB-039 zelax.ru · sitemap（sitemap）：新增 548 条：2024-03-12T17:54:45 kompaniya-zelax-optimiziruet-linejku-kommutatorov-zes-32xx；2021-10-27T16:35:26 order-delivery；2018-11-02T15:02:17 routers-switches；2014-06-06T13:56:28 zelax-created-a-specialized-solution-for-the-organization-of-channels-ethernet-over-copper；2022-06-06T20:08:50 telecom；2014-06-06T14:57:36 ten-years-of-russian-modem；2017-11-12T14:39:11 mim-vlt32；2017-11-28T13:34:30 m-asp-pg-2-in-two-band-one-wire-systems…
+- SB-041 Telcam Fire&securoty Ltd · sitemap（sitemap）：新增 3 条： specialised-cctv-solutions； terms； vehicle-security
+- SB-045 advancedigital.co.in · intel_news_en（rss）：新增 5 条：Thu, 03 Dec 2026 09 Optitex and CLO Announce Strategic Partnership to Advance Digital Apparel Product Developm；Thu, 03 Dec 2026 06 Mastercard and Banque du Caire strengthen collaboration to advance digital payments innova；Thu, 03 Dec 2026 11 MTB, Momo Inn Park & Resort sign Strategic Partnership agreement to advance digital paymen；Tue, 01 Dec 2026 20 Kuwait advances social reforms, digital access - Kuwait Times；Sat, 29 Jun 2024 07 Recommendations to advance digital health equity: a systematic review of qualitative studi
+- 消失 8 条（RSS 窗口滚动属正常）：Circle Group and Adriafer advance digital freight ；Mastercard and Banque du Caire strengthen collabor；Circularo and Teyseer Holding Partner to Advance D；Kenya, EU advance digital ties - ITWeb Africa；Singapore to Advance ASEAN Integration and Global 
+- SB-046 domoticalia.es · home（html）：内容变化：+8 −8 行
+  - `-Detectores AJAX`
+  - `-AJAX LifeQuality Lite Jeweller - Monitor inalámbrico de temperatura y de humedad`
+  - `-€116.62`
+  - `-−`
+  - `-+`
+  - `-Add`
+- SB-061 megatelindustries.com · sitemap（sitemap）：新增 166 条：2026-11-28T07:18:58 itp800.html；2026-11-28T07:18:58 itp80800824.html；2026-11-28T07:18:58 sfp155155201.html；2026-11-28T07:18:58 itp500.html；2026-11-28T07:18:58 sfp-module1.html；2026-11-28T07:18:58 sppoe01.html；2026-11-28T07:18:58 ind.html；2026-11-28T07:18:58 norder.html…
+- SB-067 crec.com.ph · sitemap（sitemap）：新增 148 条：2025-08-06 citicore-solar-capacity-accelerates-to-13gw-early-next-year；2025-08-06 crec-levanta-to-form-joint-venture-for-wind-projects；2025-08-06 crec-smc-want-to-energize-bataan-solar-plant-by-2025；2025-08-06 her-word-is-power-change-the-way-you-look-at-her-success-and-mission；2025-08-06 uk-raises-stake-in-ph-devt；2025-08-06 uks-mobilist-invests-in-renewable-energy-ipo-in-the-philippines；2025-08-06 press-releases；2025-08-06 13-crec-projects-conferred-national-significance-certification…
+- SB-069 mutexsystemsltd.com · sitemap（sitemap）：新增 16 条：2026-11-13T18:17:58 virtual-ciso；2026-11-13T18:17:58 cloud-security-assessment；2026-11-13T18:17:58 microsoft-365-security；2026-11-13T18:17:58 security-awareness-training；2026-11-13T18:17:58 vendor-risk-management；2026-11-13T18:17:58 secure-code-review；2026-11-13T18:17:58 ot-ics-security；2026-11-13T18:17:58 uk-europe-cyber-threat-report…
+- SB-070 neowine · sitemap（sitemap）：新增 1 条：2021-04-07 counsel.php
+- SB-070 neowine · news_1（html）：内容变化：+11 −11 行
+  - `-268`
+  - `+274`
+  - `-261`
+  - `+266`
+  - `-409`
+  - `+414`
+- SB-070 neowine · news_2（html）：内容变化：+11 −11 行
+  - `-771`
+  - `+776`
+  - `-1297`
+  - `+1302`
+  - `-1490`
+  - `+1494`
+- SB-073 ANB rimex · sitemap（sitemap）：新增 146 条：2022-11-20 nouvelles；2023-09-21 anb-rimex-dahua；2023-09-21 integration-de-lintelligence-artificielle-des-cameras-dans-le-tricom；2024-10-21 une-nouvelle-image-qui-refletent-mieux-nos-engagements-envers-nos-clients；2024-10-21 systemes-dalarme；2024-10-21 controle-d-acces-videophonie；2023-12-07 vdp；2023-09-26 controle-dacces…
+- SB-083 MERIT LILIN ENT. CO., LTD. · sitemap（sitemap）：新增 820 条： tw； support； worldwide； solution； case-studies； blog； ndaa； where-to-buy-europe…
+- SB-086 TAILYN · home（html）：状态变化：OK → HTTP 403
+- SB-086 TAILYN · sitemap（sitemap）：状态变化：OK → HTTP 403
+- 消失 2 条（RSS 窗口滚动属正常）：favicon.ico；home
+- SB-086 TAILYN · news_1（html）：状态变化：OK → HTTP 403
+- SB-086 TAILYN · news_2（html）：状态变化：OK → HTTP 403
+- SB-086 TAILYN · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- 新增 4 条：Mon, 01 Jan 2018 21 Tailyn Technologies, Inc. (5353.TWO) company profile and facts - Yahoo Finance - Yahoo Fin；Wed, 29 Oct 2025 22 7854 Stock Price and Chart — TPEX:7854 - TradingView；Thu, 30 Sep 2021 15 7402 Stock Price and Chart — TPEX:7402 - TradingView；Wed, 22 Sep 2021 03 6465 Stock Price and Chart — TPEX:6465 - TradingView
+- SB-088 EDIMAX · intel_news_en（rss）：新增 1 条：Wed, 02 Dec 2026 17 EDIMAX Technology Co., Ltd. (3047.TW) Seasonal returns chart - Yahoo Finance UK
+- 消失 2 条（RSS 窗口滚动属正常）：2392 Stock Price and Chart — TWSE:2392 - TradingVi；Chengdu SIWI Science and Technology Company Limite
+- SB-092 spacetronik.pl · home（html）：内容变化：+67 −4 行
+  - `-Prices in zł (1 € = 4.3434zł)`
+  - `+Prices in zł (1 € = 4.353zł)`
+  - `-Kč (1 € = 24.3328Kč)`
+  - `-$ (1 € = 1.0973$)`
+  - `+Kč (1 € = 24.332Kč)`
+  - `+$ (1 € = 1.0945$)`
+- SB-095 mtechnology.it · sitemap（sitemap）：新增 132 条： speciali-e-per-applicazioni-industriali-ip-camera-light-hunt-megapixel-mtechnology-hd-1080； speciali-e-per-applicazioni-industriali-ip-camera-megapixel-mtechnology-hd-1080p30-day-nig； dome-ip-dome-4-megapixel-ai.1.83.505.gp.15032.uw； dome-ip-dome-4-megapixel-ottica-fissa-ai.1.83.289.gp.18646.uw； dome-ip-dome-4mp-ai-dual-light-ottica-motorizzata-2-7-13-5mm.1.83.505.gp.22747.uw； dome-ip-dome-ai-megapixel-true-day-night-zoom-autofocus-ir-array.1.83.505.gp.13564.uw； dome-e-turret-ip-dome-ai-8-megapixel-true-day-night-zoom-autofocus-ir-array.1.83.505.gp.18； panoramiche-ip-dome-fisheye-12-megapixel-ir-led.1.83.513.gp.20526.uw…
+- SB-099 rocstor.com · home（html）：内容变化：+0 −1 行
+  - `-Notice : Function WP_Styles::add was called incorrectly . The style with the handle "cf7msm_styles" was enqueued with dependencies that are not registered: con`
+- SB-100 telkolink.com · sitemap（sitemap）：新增 820 条：2015-03-30T11:00:21 1040G.pdf；2014-12-03T11:16:14 10G-SFP.pdf；2013-12-04T12:47:30 1100.pdf；2013-12-04T12:47:26 1200.pdf；2013-12-03T15:52:29 3012.pdf；2014-01-28T11:28:10 ACDC.pdf；2015-08-06T11:36:01 AHD-FO.pdf；2016-08-06T17:48:49 BFA.pdf…
+- SB-1000 alphaelettronica.com · home（html）：内容变化：+219 −1 行
+  - `-Famiglia VOL.01`
+  - `+Famiglia VOL.011`
+  - `+Famiglia VOL.012`
+  - `+Famiglia VOL.013`
+  - `+Famiglia VOL.014`
+  - `+Famiglia VOL.015`
+- SB-1000 alphaelettronica.com · sitemap（sitemap）：新增 820 条：2026-12-04 spine.html；2026-12-04 prese.html；2026-12-04 spine-vaschetta-d-sub.html；2026-12-04 prese-vaschetta-d-sub.html；2026-12-04 calotte.html；2026-12-04 spine-di-alimentazione-ac.html；2026-12-04 adattatori-vga.html；2026-12-04 adattatori-seriali.html…
+- 更新 80 条：elettrico.html（2026-12-02 → 2026-12-04）；illuminazione.html（2026-12-02 → 2026-12-04）；cavo-in-matassa.html（2026-12-02 → 2026-12-04）；componenti.html（2026-12-02 → 2026-12-04）；cavi-di-raccordo.html（2026-12-02 → 2026-12-04）；connettori.html（2026-12-02 → 2026-12-04）；adattatori.html（2026-12-02 → 2026-12-04）；cavi-per-solare.html（2026-12-02 → 2026-12-04）
+- SB-1002 amplicon.com · sitemap（sitemap）：新增 820 条：2026-07-02 process-control-system-improves-production-line-visibility-reduces-product-waste；2026-06-04 ots-program；2026-05-13 process-control-old；2026-09-02 remote-io；2026-07-02 solutions；2026-07-02 centralised-access-control-system-building-security；2026-03-19 process-control-system-chemical-liquid-tank；2026-03-19 cnc-machinery-health-monitoring-system…
+- SB-1002 amplicon.com · news_1（html）：内容变化：+4 −4 行
+  - `+3rd December 2026`
+  - `+Amplicon raises £600 for Breast Cancer Now through Wear It Pink fundraising`
+  - `+Amplicon has raised £600 for Breast Cancer Now following a day of fundraising activities organised by its team on Wednesday 2 December.`
+  - `+Read news`
+  - `-Read news`
+  - `-2nd September 2026`
+- SB-1003 aplusnet.de · intel_news_de（rss）：恢复可达（上轮 HTTP 503）
+- SB-1005 asit.it · news_1（html）：内容变化：+93 −2 行
+  - `-Promo (105)`
+  - `+Promo (106)`
+  - `-A/V Soluzioni Video Comme`
+  - `+A/V Soluzioni Video Commercial Display`
+  - `+Interactive Display`
+  - `+Ledwall`
+- SB-1006 audio.com.tr · home（html）：内容变化：+30 −1 行
+  - `+HIZLI TEKLİF AL`
+  - `+İçinizi rahatlatmaya hazır.`
+  - `+4.3", 7" ve 10.1" ekran boyutları,`
+  - `+siyah ve beyaz renk seçenekleri,`
+  - `+kullanımı kolay modern tasarımlarıyla Yeni Bus Plus Serisi`
+  - `+Yeni Bus Plus Görüntülü Diafonlar`
+- SB-1009 batna24.com · home（html）：内容变化：+7 −7 行
+  - `-Optical Modules MikroTik SFP Module S-31DLC20D, 1.25Gb/s, 1310nm, 2x LC, 20km, Single-Mode`
+  - `-83.79 zł gross`
+  - `-Add to basket`
+  - `-New`
+  - `-favorite`
+  - `-favorite_border`
+- SB-1010 bayiden.com.tr · home（html）：内容变化：+853 −0 行
+  - `+Uydu Sistemleri`
+  - `+Santral & Lnb & Çanak`
+  - `+Uydu Ekipmanları`
+  - `+Hemen İncele`
+  - `+Güvenlik Sistemleri`
+  - `+Wifi & Ahd & Ip`
+- SB-1010 bayiden.com.tr · sitemap（sitemap）：新增 823 条：2026-12-04 powermaster-pm-28738-1200w-20a-dc-dc-boost-step-up-voltaj-yukseltici-modul；2026-12-04 hightek-ht-1129-12-volt-16-5-amper-metal-slim-kasa-adaptor；2026-12-04 hightek-ht1107-12v-12-5a-slim-kasa-adaptor；2026-12-04 hightek-15v-1a-priz-tipi-adaptor；2026-12-04 hightek-ht1536-5-volt-2a-priz-tipi-plastik-adaptor；2026-12-04 hightek-ht1536-5volt-2a-priz-tipi-plastik-adaptor-3-5x1-35mm-ince-uc；2026-12-04 hightek-ht-1534-7-5v-1a-piriz-tipi-plastik-adaptor；2026-12-04 hightek-ht1535-5volt-1-amper-priz-tipi-adaptor…
+- 更新 77 条：www.bayiden.com.tr（2026-12-03 → 2026-12-04）；sss（2026-12-03 → 2026-12-04）；sinek-oldurucu-3w-siyah-asonic-s-23（2026-12-03 → 2026-12-04）；botech-mini-scart-hdmi-uydu-alicisi（2026-12-03 → 2026-12-04）；hightek-ht-1158-12v-10a-ultra-slim-orj-adaptor（2026-12-03 → 2026-12-04）；hightek-ht-1199-12v-16-5a-minidev-ultra-slim-orijinal-metal-（2026-12-03 → 2026-12-04）；hightek-ht-1156-12v-5a-60w-ultra-slim-orijinal-klemensli-met（2026-12-03 → 2026-12-04）；hightek-ht-1197-12v-10a-120w-minidev-slim-metal-kasa-adaptor（2026-12-03 → 2026-12-04）
+- 消失 3 条（RSS 窗口滚动属正常）：powermaster-relax-30-p50-su-gecirmez-zoomlu-flash-；sunup-sn-37923-modern-masaustu-mutfak-banyo-duzenl；powermaster-pm-24688-pratik-yuksek-basincli-arac-y
+- SB-1011 binarteknik.se · home（html）：内容变化：+11 −11 行
+  - `-13MP 4K Industrikamera Dual Band Wifi, PoE, Fast fokus med M12-linsfattning`
+  - `+Förstärkt fiberkabel, multi mode, sc-sc, 50m, 50 / 125my, OM3, Aqua Sharpen, LSZH`
+  - `+2 331,00 SEK`
+  - `+21,5" CPU I5, PCAP Panel PC FULL IP69K, SUS316/ASIS316 Rostfritt stål 250Nits eller 1500 nits version`
+  - `+15,6" bärbar dator, 12:e gen., Intel® Alder Lake-processor i5, TPM 2.0, RS232, 2xRJ45, 3xUSB 3.0, IP65 800 nit`
+  - `+0,00 SEK`
+- SB-1011 binarteknik.se · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1011 binarteknik.se · intel_news_sv（rss）：恢复可达（上轮 HTTP 503）
+- SB-1014 bluenote.ro · home（html）：内容变化：+3 −43 行
+  - `-Homepage - BlueNote Communications`
+  - `-Despre noi`
+  - `-Produsele noastre`
+  - `-BlueVoice`
+  - `-Sisteme de înregistrare a convorbirilor telefonice și radio pentru afaceri`
+  - `-Soluții SMART`
+- SB-1015 br-network-shop.de · home（html）：内容变化：+510 −232 行
+  - `+LWL Universalkabel U-DQ(ZN)BH 12G 50/125 OM4`
+  - `+2,54 €`
+  - `+zzgl. MwSt.`
+  - `+zzgl. Versand`
+  - `+Artikel-Nr.: 12-10-31210`
+  - `++ zum Warenkorb hinzufügen`
+- SB-1016 cae-groupe.com · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1016 cae-groupe.com · intel_news_fr（rss）：恢复可达（上轮 HTTP 503）
+- 新增 2 条：Wed, 10 Sep 2025 07 CAE Groupe est devenu Adaltra - Electroniques；Sat, 02 Dec 2023 08 TKH France désormais connecté en LBO - CFNEWS
+- SB-1017 cellco.com.pl · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1017 cellco.com.pl · intel_news_pl（rss）：恢复可达（上轮 HTTP 503）
+- 新增 1 条：Mon, 17 Jan 2022 15 Cellco - Forbes
+- SB-1019 connectixcablingsystems.com · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- 新增 13 条：Fri, 12 Jun 2026 07 The New Saints welcome Connectix Cabling Systems as new front-of-shirt sponsor - The New S；Tue, 16 Jul 2019 07 Connectix Quickcam Drivers: Lessons From a Retro Installation Failure - Tedium.co；Thu, 30 Mar 2023 07 A Look at Connectix QuickCam — One of the First Webcams in the World - HackerNoon；Tue, 27 May 2025 07 Spotlight Theatre creation shines in Miner Creativity Challenge - Missouri S&T；Sat, 25 Mar 2017 15 Connectix Survives Sony’s Lawsuit - GameSpot；Thu, 24 Jan 2019 08 25 Years Ago in TidBITS: RAM Doubler Debuts - TidBITS；Mon, 11 Nov 2024 08 Connectix moves UK manufacturing industry offshore after tax hikes - The Manufacturer；Thu, 04 Sep 1997 07 Connectix ships security software for Web-cams - ZDNET…
+- SB-1021 cyberbajt.pl · home（html）：内容变化：+7 −7 行
+  - `-V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)`
+  - `-2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)`
+  - `-3399.00 zł netto`
+  - `-Do koszyka`
+  - `+V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)`
+  - `+2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)`
+- SB-1022 danbit.dk · home（html）：内容变化：+10 −10 行
+  - `-2 x 1-Way Digital I/O over Single Mode eller Multi Mode Fiberkabel (simplex - 1 fiber) (Dry contact)`
+  - `-2.240,00 kr`
+  - `+Armeret fiberkabel, Multi mode, SC-SC, 50m, 50/125my, OM3, Aquafarvet, LSZH`
+  - `+1.457,00 kr`
+  - `+Wi-Fi 7 5100MBPS Dual Band Access Point, udendørs, Eksterne antenner, PoE`
+  - `+2.300,00 kr`
+- SB-1023 dipol.pt · home（html）：内容变化：+171 −26 行
+  - `+Máquinas de Soldar Signal Fire`
+  - `+Qual o modelo ideal para si?`
+  - `+Descobrir mais`
+  - `-Máquinas de Soldar Signal Fire`
+  - `-Qual o modelo ideal para si?`
+  - `-Descobrir mais`
+- SB-1023 dipol.pt · sitemap（sitemap）：新增 820 条：2024-05-15T13:04:57 antena_tv_dvb-t-t2_asp-8w_lux_br_com_amplificador_lna-177_A0024.htm；2024-05-15T13:04:57 antena_tv_dvb-t-t2_asp-8_br_com_transformador_de_impedancia_A0028.htm；2024-05-15T13:04:57 antena_tv_banda_larga_dvb-t-t2_asp-8w_br_com_amplificador_lna-169_A0029.htm；2024-05-15T13:04:57 antena_tv_banda_larga_dvb-t-t2_asp-4_a_br_com_transformador_de_impedancia_A0050.htm；2024-05-15T13:04:57 antena_tv_banda_larga_dvb-t_asp-8_pm_vhf_v_h-pol_uhf_h-pol_A0060.htm；2021-06-08T10:01:12 antena_dab-dvb-t-t2_dipol-1-5-12_A0110.htm；2021-06-08T10:01:12 antena_dab-dvb-t-t2_dipol-4-5-12_A0140.htm；2024-05-15T13:04:57 antena_fm_dipol_1-ruz_b_omnidireccional_A0210.htm…
+- SB-1023 dipol.pt · news_1（html）：内容变化：+205 −14 行
+  - `+«`
+  - `+1`
+  - `+2`
+  - `+»`
+  - `+Todos`
+  - `+Ao carrinho`
+- SB-1024 dowtechnologies.com · home（html）：内容变化：+3 −5 行
+  - `-Satellite Satellite Video`
+  - `-Satellite Broadband`
+  - `+Satellite Satellite Installation`
+  - `+Cellular Internet`
+  - `-Smart Home + Audio`
+  - `-Satellite Installation`
+- SB-1024 dowtechnologies.com · sitemap（sitemap）：新增 820 条：2026-05-21 12volt-closeouts；2026-08-31 12volt；2026-08-31 custom-integration；2026-07-24 marine；2026-07-27 satellite；2026-07-06 home-open-box-deals；2026-05-20 home-closeouts；2026-07-06 12volt-open-box-deals…
+- SB-1025 elfon.com.pl · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1025 elfon.com.pl · intel_news_pl（rss）：恢复可达（上轮 HTTP 503）
+- SB-1027 everbesthk.com · home（html）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='www.everbesthk.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.everbesthk.com', port=443) at 0x7e6fdb2074d0>, 'Con
+- SB-1027 everbesthk.com · sitemap（sitemap）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='www.everbesthk.com', port=443): Max retries exceeded with url: /sitemap_index.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.everbesthk.com', port=443) at 0x7e
+- SB-1027 everbesthk.com · news_1（html）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='www.everbesthk.com', port=443): Max retries exceeded with url: /portfolio-items/engenius-ews2910p/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.everbesthk.com', 
+- SB-1027 everbesthk.com · news_2（html）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='www.everbesthk.com', port=443): Max retries exceeded with url: /portfolio_category/7-sep-2026/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.everbesthk.com', port
+- SB-1029 fibersystem.com · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1029 fibersystem.com · intel_news_sv（rss）：恢复可达（上轮 HTTP 503）
+- SB-1038 icecom.is · intel_news_en（rss）：恢复可达（上轮 HTTP 503）
+- SB-1039 ico.de · home（html）：内容变化：+3 −3 行
+  - `+IP69K-geschützte Embedded PCs mit Intel Core i5 und i7 für Fahrzeuge und mobile Maschinen`
+  - `+Staub, Nässe und wechselnde Temperaturen gehören bei mobilen Arbeitsmaschinen zum Alltag. Die Embedded PCs Hygrolion 45 und 47 von ICO Innovative Computer GmbH`
+  - `+Mehr`
+  - `-Mehr`
+  - `-Industrieller Embedded-PC für KI-Anwendungen direkt an der Maschine`
+  - `-KI-Anwendungen benötigen Rechenleistung und Zugang zu den Daten aus dem laufenden Betrieb. Der PicoSYS 5662 von ICO Innovative Computer GmbH verbindet dafür ei`
+- SB-1039 ico.de · news_1（html）：内容变化：+4 −4 行
+  - `+IP69K-geschützte Embedded PCs mit Intel Core i5 und i7 für Fahrzeuge und mobile Maschinen`
+  - `+Staub, Nässe und wechselnde Temperaturen gehören bei mobilen Arbeitsmaschinen zum Alltag. Die Embedded PCs Hygrolion 45 und 47 von ICO Innovative Computer GmbH`
+  - `+(mehr …)`
+  - `+3.12.2026`
+  - `-Kompakter Embedded-PC für den Einbau auf engem Raum`
+  - `-ICO bietet lüfterlosen Industrierechner mit Intel Atom x7433RE und zwei 2,5-Gigabit-LAN-Anschlüssen.`
+- SB-1044 ipcctv.ch · sitemap（sitemap）：新增 820 条：2008-07-23T23:01:11 km8100mdw.pdf；2008-07-23T23:01:15 km8100mxw.pdf；2008-07-23T23:01:17 km8111mdw.pdf；2008-07-23T23:02:10 pt5100.pdf；2008-07-23T23:02:11 pt5111edw.pdf；2008-07-23T23:02:15 st7100mdw.pdf；2010-09-16T11:23:27 ACM-3701_3703.pdf；2010-09-16T11:28:14 ACTI_ACM-1232P.pdf…
+- SB-1046 ivolta.pl · home（html）：内容变化：+36 −38 行
+  - `+Moduł interfejsu IO - 4 wejścia 2 wyjścia FLM-430-I4R2 BOSCH`
+  - `+1 585,47 zł brutto`
+  - `+Dostępność: Dostępny`
+  - `+Dodaj do koszyka`
+  - `-Autonomiczna czujka dymu, bateria 9V SHS-05 SAFEMI`
+  - `-39,36 zł brutto`
+- SB-1049 kdelectronics.ie · home（html）：内容变化：+322 −1 行
+  - `-Favour`
+  - `+Favourited'`
+  - `+data-aria-add="Add Ajax BulletCam HL (8 Mp/2.8 mm) Black to favourites."`
+  - `+data-aria-added="Ajax BulletCam HL (8 Mp/2.8 mm) Black added to favourites."`
+  - `+data-aria-view="View your favourites.">`
+  - `+Add to Favourites`
+- SB-105 cenova.com.tr · home（html）：内容变化：+1 −1 行
+  - `-Lütfen SPEED DOME simgesini işaretleyiniz`
+  - `+Lütfen GRUP PRİZ simgesini işaretleyiniz`
+- SB-105 cenova.com.tr · news_1（html）：内容变化：+1 −1 行
+  - `-Lütfen KEDİ simgesini işaretleyiniz`
+  - `+Lütfen MATKAP simgesini işaretleyiniz`
+- SB-105 cenova.com.tr · news_2（html）：内容变化：+1 −1 行
+  - `-Lütfen MONİTÖR simgesini işaretleyiniz`
+  - `+Lütfen FİŞ simgesini işaretleyiniz`
+- SB-1052 lan.hu · home（html）：内容变化：+636 −178 行
+  - `+SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070`
+  - `+ÚJDONSÁG!`
+  - `+Villámnézet`
+  - `+Cikkszám: TA-PFTP070C6APU`
+  - `+Ár:`
+  - `+6.110 Ft + ÁFA`
+- SB-1052 lan.hu · sitemap（sitemap）：新增 820 条： lan.hu；2022-11-08T13:45:02 termekek-177；2026-12-04T03:56:24 kabelcsupaszito-fogo-1994；2026-12-04T03:56:24 blankolo-szerszam-digitus-dn-94001-1；2026-12-04T03:56:24 kes-narancss-szerelo-szerszamhoz-1996；2026-12-04T03:56:24 szereloszerszam-lsa-szerszam-1999；2026-12-04T03:56:24 szereloszerszam-110-es-hez-kes-kek-2002；2026-12-04T03:56:24 kes-lsa-tipusu-idc-hez-2003…
+- 更新 80 条：18u-rack-szekreny-600x1000-g7-3322（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；18u-rack-szekreny-600x600-g7-3324（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；18u-rack-szekreny-600x800-g7-3326（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；22u-rack-szekreny-600x600-g7-3328（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；22u-rack-szekreny-600x800-g7-3330（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；27u-rack-szekreny-600x1000-g7-3332（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；27u-rack-szekreny-600x600-a2-kulteri-3334（2026-12-03T01:30:25 → 2026-12-04T03:56:53）；27u-rack-szekreny-600x600-g7-3335（2026-12-03T01:30:25 → 2026-12-04T03:56:53）
+- SB-1054 luxritesecurity.com · sitemap（sitemap）：新增 820 条：2026-11-24T12:33:00 contact；2024-01-16T16:21:00 careers；2026-11-23T14:17:00 martyns-law-education；2026-05-06T15:16:00 about-us；2026-09-16T14:38:00 technical_support；2025-09-26T12:28:00 delivery；2025-10-21T15:55:00 remote_support；2026-07-29T11:04:00 terms_and_conditions…
+- 更新 1 条：spro-4mp-battery-wifi-6-video-doorbell-kit（2026-12-02T15:35:00 → 2026-12-03T14:51:00）
+- SB-1054 luxritesecurity.com · news_1（html）：内容变化：+9 −8 行
+  - `+Do UK CCTV Installers Actually Need NDAA-Compliant Cameras?`
+  - `+3 December 2026`
+  - `+NDAA compliance is a US federal procurement rulenot a UK law. Find out when you actually need to specify NDAA-compliant cameras, how to avoid unnecessary 204`
+  - `+Posted in News`
+  - `+Read more...`
+  - `-SPRO 4+2x4MP Duo Panoramic IP PTZ: The Ultimate All-in-One Solution for Specialised Surveillance`
+- SB-1057 mondoplast.ro · home（html）：内容变化：+148 −143 行
+  - `-03-Dec-2026`
+  - `-1 EURO = 5.3394 RON`
+  - `-1 USD = 4.9177 RON`
+  - `+04-Dec-2026`
+  - `+1 EURO = 5.3421 RON`
+  - `+1 USD = 4.9327 RON`
+- SB-1058 multiproject.com.pl · home（html）：内容变化：+57 −57 行
+  - `-Zasilacz impulsowy 12V 3,15A z kablem AC i filtrem`
+  - `-40,00 zł brutto 32,52 zł netto szt Do koszyka`
+  - `+Rura karbowana RKBFK 40/34 czerwona 25mb`
+  - `+170,00 zł brutto 138,21 zł netto 25m/rolka Do koszyka`
+  - `+zobacz szczegóły`
+  - `+Opaska zaciskowa 200/36 uv czarna`
+- SB-1059 neteon.net · sitemap（sitemap）：新增 100 条：2026-06-12T15:59:40 search；2026-06-12T15:59:40 moxa；2026-06-12T15:59:41 contact；2026-06-12T15:59:41 shop；2026-06-12T15:59:41 renewable-energy；2026-06-12T15:59:41 industrial-protocol-conversion；2026-06-12T15:59:41 white-paper-homepage；2026-06-12T15:59:41 secure-edge-connectivity…
+- 更新 5 条：upstream（2026-06-12T15:59:42 → 2026-12-01T08:46:10）；its-intelligent-transportation-systems（2026-09-29T02:42:13 → 2026-12-01T08:44:10）；data-center-landing（2026-11-06T05:49:06 → 2026-11-25T02:39:35）；moxa-bxp-a101-series-fanless-industrial-edge-computer（2026-08-31T04:53:26 → 2026-12-02T06:48:44）；its-transportation-tolling（2026-11-13T04:19:46 → 2026-12-03T06:48:30）
+- SB-106 citicalls.com · home（html）：内容变化：+213 −1 行
+  - `-Yeal`
+  - `+Yealink`
+  - `+Yealink BT50 1300003 Bluetooth USB Dongle for CP700/900 100ft/30m Range`
+  - `+Regular price`
+  - `+$38.51 USD`
+  - `+Sale price`
+- SB-1060 norteh.com · home（html）：内容变化：+976 −1 行
+  - `-Cards, ke`
+  - `+Cards, keyfobs, TAGs`
+  - `+Cards`
+  - `+Keyfobs`
+  - `+TAGs`
+  - `+Automation for gates`
+- SB-1061 obserwuj.pl · home（html）：首轮基线
+- SB-1061 obserwuj.pl · sitemap（sitemap）：首轮基线
+- SB-1062 odoo.com · home（html）：内容变化：+2 −2 行
+  - `-Accounting Academy - St. Louis, MO`
+  - `-Dec 4, 2026`
+  - `+Accounting Academy - Oklahoma City, Oklahoma`
+  - `+Dec 9, 2026`
+- SB-1062 odoo.com · news_1（html）：内容变化：+17 −17 行
+  - `-1816 result(s)`
+  - `+1821 result(s)`
+  - `-1816 result(s)`
+  - `+1821 result(s)`
+  - `+Customer Reviews`
+  - `+How Uinta Design Uses Odoo to Manage Custom Orders and Streamline Operations`
+- SB-1062 odoo.com · youtube（rss）：新增 8 条：2026-12-03T23:03:52 Stress-Free Month-End Reconciliation in Odoo；2026-12-03T17:52:53 Odoo Market Analysis for Florida；2026-12-03T17:44:29 Odoo Market Analysis for the Southwest；2026-12-03T17:35:45 Odoo Market Analysis for Ontario；2026-12-03T16:32:35 Odoo Market Analysis for the Mid-South；2026-12-03T14:52:58 Génération de leads B2B : combiner le chat en direct, le CRM et les automatisations d’Odoo；2026-12-03T11:27:28 Le novità di Odoo 20: Progetti e Pianificazione；2026-12-03T11:05:39 Odoo Insider - Questions-Réponses en français avec Louis
+- 消失 8 条（RSS 窗口滚动属正常）：Employee Basics | Odoo Human Resources；Unbuild Orders | Odoo MRP；Approvals Basics | Odoo Human Resources；Scrap Orders | Odoo MRP；Call for Tenders (Alternative RFQs) | Odoo Purchas
+- SB-1065 poznan.pl · home（html）：内容变化：+458 −10 行
+  - `-czwartek, 3 grudnia 2026`
+  - `--1 o C`
+  - `-POCHMURNIE`
+  - `+piątek, 4 grudnia 2026`
+  - `+0 o C`
+  - `+MOŻLIWA MGŁA`
+- SB-1065 poznan.pl · sitemap（sitemap）：新增 443 条： ngo； news； pozarzadowy-poznan,c,89414； czym-jest-rada-pozytku,p,16057,22197.html； sklad-osobowy,p,16057,22198.html； konkursy-ofert,p,16057,16069.html； male-granty,p,16057,18547.html； roczny-program-wspolpracy,p,16057,16080.html…
+- SB-1065 poznan.pl · news_1（html）：内容变化：+98 −9 行
+  - `-02.12.2026`
+  - `-Tramwaj na Naramowice - badania terenowe`
+  - `-- czytaj więcej`
+  - `-Postępują prace projektowe dotyczące drugiego etapu tramwaju na Naramowice. Powstająca dokumentacja umożliwi budowę odcinka prowadzącego z pętli Wilczak do cen`
+  - `-Czytaj artykuł`
+  - `-02.12.2026`
+- SB-1067 raytelsecurity.com · news_2（html）：内容变化：+2 −2 行
+  - `+Vimar WiFi Monitors 40515 and 40517 (Tab5S & Tab7S) User and installer configuration`
+  - `+Vimar Door Entry Overview`
+  - `-40510 Switchboard RSS Short Guide`
+  - `-Vimar WiFi Monitors 40515 and 40517 (Tab5S & Tab7S) User and installer configuration`
+- SB-1068 rbline.pl · home（html）：内容变化：+540 −2 行
+  - `+Skontaktuj się w sprawie dostępności`
+  - `+Produkty`
+  - `+HiRose TM21 RJ-45 St. 100er Pack, rot`
+  - `+HIROSE`
+  - `+21.17.3161`
+  - `+543,83 zł`
+- SB-1070 safeguard.se · home（html）：内容变化：+2 −0 行
+  - `+Fågelviksvägen 9`
+  - `+145 53 Norsborg`
+- SB-1072 securame.com · home（html）：内容变化：+23 −3 行
+  - `-<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>`
+  - `+<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>`
+  - `-DH-HAC-HDW1200CLQP-IL-A-0280B-S6 - Domo 4 en 1 de 2MP de exterior`
+  - `+DH-HAC-HDW1200CLQP-IL-A-0280B-S6 - Domo 4 en 1 de 2MP de exterior 2.8mm micrófono IR20m`
+  - `-La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de una cookie temporal, q`
+  - `+La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de una cookie temporal, que se conoce`
+- SB-1074 setik.biz · home（html）：内容变化：+8 −9 行
+  - `-SAME-DAY DELIVERY? Order by 3.00 pm`
+  - `-IN STOCK: 144`
+  - `+IN STOCK: 31`
+  - `-IN STOCK: 14`
+  - `+IN STOCK: 11`
+  - `-IN STOCK: 1`
+- SB-1074 setik.biz · sitemap（sitemap）：新增 820 条：2025-03-31 407-video-surveillance；2025-03-31 407-videosurveillance；2025-03-31 407-videosorveglianza；2025-03-31 407-videovigilancia；2025-03-31 407-videoueberwachung；2026-01-16 29-surveillance-kit；2026-01-16 29-kit-de-videosurveillance；2026-01-16 29-kit-videosorveglianza…
+- 更新 15 条：194-ricom-8mpcsfix-goal-8mm-3Mpx-f16-125-cs-HFOV-41.html（2026-12-01 → 2026-12-03）；194-ricom-8mpcsfix-obiettivo-8mm-3mpx-f16-125-cs-hfov-41.htm（2026-12-01 → 2026-12-03）；194-ricom-8mpcsfix-obiettivo-8mm-3mpx-f16-125-cs-hfov-41.htm（2026-12-01 → 2026-12-03）；194-ricom-8mpcsfix-meta-8mm-3Mpx-f16-125-CS-41-VAFO.html（2026-12-01 → 2026-12-03）；194-ricom-8mpcsfix-Ziel-8mm-3Mpx-f16-125-cs-HFOV-41.html（2026-12-01 → 2026-12-03）；995-setik-bat12v-7-12v-70ah-lead-acid-battery-accumulator-en（2026-11-19 → 2026-12-03）；995-setik-bat12v-7-batterieaccumulateur-au-plomb-acide-12-v-（2026-11-19 → 2026-12-03）；995-setik-bat12v-7-batteria-accumulatore-al-piombo-12v-70ah-（2026-11-19 → 2026-12-03）
+- SB-1076 simplifinetworks.com · sitemap（sitemap）：新增 806 条：2026-10-15T11:19:09 ruijie-reyee-rg-cs83-12gt4xs-p-12-port-1ge-rj45-layer-3-managed-access-switch-poe-plus-4-p；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-24gt4xs-p-24-port-1ge-rj45-layer-3-managed-access-switch-poe-plus-4-p；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-48gt4xs-48-port-1ge-rj45-layer-3-managed-access-switch-4-port-10ge-up；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-24gt4xs-24-port-1ge-rj45-layer-3-managed-access-switch-4-port-10ge-up；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-24gt4xs-pd-24-port-1ge-rj45-layer-3-managed-access-switch-poe-plus-4-；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-48gt4xs-p-48-port-1ge-rj45-layer-3-managed-access-switch-4-port-10ge-；2026-10-15T11:19:09 ruijie-reyee-rg-cs83-48gt4xs-pd-48-port-1ge-rj45-layer-3-managed-access-switch-poe-plus-4-；2026-10-15T11:19:09 ruijie-reyee-rg-cs85-24sfp-8gt8xs-d-24-port-1ge-sfp-layer-3-enterprise-class-core-or-aggre…
+- 更新 3 条：www.simplifinetworks.com（2026-12-03T00:49:13 → 2026-12-04T02:40:58）；products（2026-12-03T00:49:13 → 2026-12-04T02:40:58）；products-catalogs（2026-12-03T00:49:13 → 2026-12-04T02:40:58）
+- SB-1078 solimedia.net · home（html）：内容变化：+15 −15 行
+  - `-$ 40.34 CAD`
+  - `+$ 40.42 CAD`
+  - `-$ 203.16 CAD`
+  - `+$ 203.54 CAD`
+  - `-$ 84.77 CAD`
+  - `+$ 84.93 CAD`
+- SB-1080 sphinxcomputer.de · sitemap（sitemap）：新增 820 条：2025-09-02T13:40:47 rma.php；2025-09-02T13:40:47 ueber.php；2025-09-02T13:40:47 jobs_sel.php；2025-09-02T13:40:47 agbs.php；2025-09-02T13:40:47 impressum.php；2025-09-02T13:40:47 cookie.php；2025-09-02T13:40:47 produkte.php?id=85；2025-09-02T13:40:47 produkte.php?id=108…
+- SB-1084 targoncavilla.com · home（html）：首轮基线
+- SB-1084 targoncavilla.com · sitemap（sitemap）：首轮基线
+- SB-1084 targoncavilla.com · news_1（html）：首轮基线
+- SB-1086 teamtelecom.ro · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-1090 tramaweb.com.br · home（html）：内容变化：+5 −5 行
+  - `+Prêmios`
+  - `+Grupo Trama Reputale é Agência de RP do Ano 2026`
+  - `+Agência conquista o Prêmio Conrerp 2026 com case desenvolvido em parceria com o UNICEF para ampliar a cobertura jornalística sobre os direitos de crianças e ad`
+  - `+3 dezembro 2026`
+  - `-Comunicação Interna`
+  - `-Diversidade nas empresas: o papel da Comunicação Interna`
+- SB-1090 tramaweb.com.br · news_1（html）：内容变化：+11 −11 行
+  - `-Marketing Digital Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital`
+  - `+Prêmios Grupo Trama Reputale é Agência de RP do Ano 2026`
+  - `+Agência conquista o Prêmio Conrerp 2026 com case desenvolvido em parceria com o UNICEF para ampliar a cobertura jornalística sobre os direitos de crianças e ad`
+  - `+3 dezembro 2026 | Grupo Trama Reputale`
+  - `+Marketing Digital`
+  - `+Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital`
+- SB-1090 tramaweb.com.br · news_2（html）：内容变化：+2 −2 行
+  - `-Facebook`
+  - `+X/Twitter`
+  - `-Name`
+  - `+Instagram`
+- SB-1090 tramaweb.com.br · youtube（youtube_handle）：新增 1 条：2026-12-03T12:00:14 Como cadastrar sua empresa no ChatGPT Business Hub?
+- 消失 1 条（RSS 窗口滚动属正常）：Como colocar crianças e adolescentes no centro da 
+- SB-1118 Education HMO / CSPE · home（html）：内容变化：+1 −1 行
+  - `-Créez un site Web ou un blog gratuitement sur WordPress.com.`
+  - `+Propulsé par WordPress.com.`
+- SB-112 opax.com · home（html）：内容变化：+308 −2 行
+  - `+Cari İşlemler`
+  - `-Cari İşlemler`
+  - `+Yeni Ürünler`
+  - `+Yeni`
+  - `+OPAX-2747-4G GPRS/GSM/LAN Keypadli Kablolu ve Kablosuz 4G Alarm Paneli Stok Kodu: 2296`
+  - `+$450,00 (22.995,00 TL) +KDV`
+- SB-1123 connectec.uk · home（html）：内容变化：+12 −12 行
+  - `-ANDY`
+  - `-"Fast delivery, product well packaged and as described"`
+  - `-LEIN`
+  - `-"Will definitely shop here again"`
+  - `-CHRIS`
+  - `-"Arrived early. Highly recommended"`
+- SB-1123 connectec.uk · sitemap（sitemap）：新增 820 条：2022-11-24 networking；2022-05-11 network-devices；2022-11-24 network-switches；2026-08-13 ruijie-rg-es209mg-p-smart-8-port-poe-switch-1-x-10g-uplink；2026-08-14 ruijie-rg-es206mg-p-5-port-2-5g-cloud-managed-poe-switch-1-x-10g-uplink；2022-11-24 desktop-switches；2026-09-28 hikvision-ds-3e0106hp-e-6-port-poe-switch-with-dual-up-link；2026-09-28 hikvision-ds-3t0510hp-e-hs-8-port-gigabit-802-3at-af-bt-poe-switch…
+- SB-1123 connectec.uk · news_1（html）：内容变化：+10 −10 行
+  - `-51`
+  - `+61`
+  - `-765`
+  - `+775`
+  - `-1275`
+  - `+1285`
+- SB-1123 connectec.uk · news_2（html）：内容变化：+4 −4 行
+  - `-1572`
+  - `+1578`
+  - `-22325`
+  - `+22333`
+  - `-2147`
+  - `+2153`
+- SB-1124 fonex.pl · home（html）：内容变化：+186 −1 行
+  - `-myślą o wszystkich tych`
+  - `+myślą o wszystkich tych miejscach, gdzie liczy się zachowanie najwyższych standardów`
+  - `+bezpieczeństwa. Dzięki nim można zminimalizować straty związane z pożarem i nie`
+  - `+tylko.`
+  - `+Producenci`
+  - `+BCS BASIC`
+- SB-1128 losan.cz · home（html）：内容变化：+53 −65 行
+  - `-Skip to content`
+  - `-LOSAN`
+  - `-prodej a servis výpočetní a kancelářské techniky`
+  - `-Menu`
+  - `-SERVIS A OPRAVY`
+  - `-ZÁRUČNÍ OPRAVY`
+- SB-1128 losan.cz · news_1（html）：内容变化：+29 −44 行
+  - `-REFERENCE – LOSAN`
+  - `-Skip to content`
+  - `-LOSAN`
+  - `-prodej a servis výpočetní a kancelářské techniky`
+  - `-Menu`
+  - `-SERVIS A OPRAVY`
+- SB-1130 cnstech.gr · sitemap（sitemap）：新增 305 条：2025-10-17T12:31:08 ?page=10；2025-10-17T12:31:08 ?page=168；2025-10-17T12:31:08 ?product_cat=alarm-cctv；2025-10-17T12:31:08 ?product_cat=cctv；2025-10-17T12:31:08 ?product_cat=%25ce%25b1%25cf%2585%25cf%2584%25cf%258c%25ce%25bd%25ce%25bf%25ce%25bc%25ce%2；2025-10-17T12:31:08 ?product_cat=%25ce%25ba%25ce%25ac%25ce%25bc%25ce%25b5%25cf%2581%25ce%25b5%25cf%2582；2025-10-17T12:31:08 ?product_cat=4g_camera；2025-10-17T12:31:08 ?product_cat=analog-hybrid…
+- SB-1130 cnstech.gr · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-123 tdtorus.ru · home（html）：内容变化：+326 −159 行
+  - `-DH-IPC-HDW2249TP-S-IL-0280B IP-видеокамера купольная 2Мп Full-color с ИИ`
+  - `+DHI-NVR2108HC-W IP видеорегистратор 8 каналов с Wi-Fi`
+  - `-DH-IPC-HDW2249TP-S-IL-0280B IP-видеокамера купольная 2Мп Full-color...`
+  - `-Артикул: 99-00007473`
+  - `+DHI-NVR2108HC-W IP видеорегистратор 8 каналов с Wi-Fi`
+  - `+Dahua`
+- SB-124 telconet.net · news_1（html）：内容变化：+243 −4 行
+  - `+Premios y reconocimientos 3 de diciembre de 2026 Telconet Latam, nuevamente entre las 100 empresas con mejor reputación del Ecuador`
+  - `+Telconet Latam vuelve a integrar el Ranking de las 100 Empresas con Mejor Reputación del Ecuador 2026, elaborado por Merco Empresas Ecuador.`
+  - `-Premios y reconocimientos 26 de noviembre de 2026 Cámara de Comercio Ecuatoriano-Canadiense reconoce el liderazgo del CEO de Telconet Latam en el desarrollo te`
+  - `-El Ing. Tomislav Topic recibió una distinción por su visión y liderazgo en la transformación tecnológica del país, durante un encuentro empresarial que también`
+  - `-Todas 106 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 32 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 106 noticias`
+  - `+Todas 107 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 33 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 107 noticias`
+- SB-124 telconet.net · news_2（html）：内容变化：+243 −4 行
+  - `+Premios y reconocimientos 3 de diciembre de 2026 Telconet Latam, nuevamente entre las 100 empresas con mejor reputación del Ecuador`
+  - `+Telconet Latam vuelve a integrar el Ranking de las 100 Empresas con Mejor Reputación del Ecuador 2026, elaborado por Merco Empresas Ecuador.`
+  - `-Premios y reconocimientos 26 de noviembre de 2026 Cámara de Comercio Ecuatoriano-Canadiense reconoce el liderazgo del CEO de Telconet Latam en el desarrollo te`
+  - `-El Ing. Tomislav Topic recibió una distinción por su visión y liderazgo en la transformación tecnológica del país, durante un encuentro empresarial que también`
+  - `-Todas 106 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 32 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 106 noticias`
+  - `+Todas 107 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 33 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 107 noticias`
+- SB-126 cablewindow.com · sitemap（sitemap）：新增 420 条： seguridad-en-vehiculos-monitores-de-vehiculo-monitor-camara-marcha-atras-184； seguridad-en-vehiculos-monitores-de-vehiculo-monitores-de-vehiculo-185； seguridad-en-vehiculos-antenas-de-vehiculo-antenas-gps-gsm-241； seguridad-en-vehiculos-antenas-de-vehiculo-antenas-gps-wifi-gsm-3g-242； seguridad-en-vehiculos-antenas-de-vehiculo-antenas-wifi-gsm-3g-243； seguridad-en-vehiculos-localizadores-gps-localizadores-gps-224； seguridad-en-vehiculos-localizadores-gps-repetidor-gps-de-interiores-295； repetidores-gsm-3g-repetidores-de-cobertura-casa-oficina-205…
+- SB-127 izux.es · sitemap（sitemap）：新增 260 条：2026-03-29T11:03:33 2559-ipc-d121h-c-c%C3%A1mara-domo-ip-hilook-2mp-28mm.html；2026-03-29T11:03:33 2555-ipc-b121h-c-c%C3%A1mara-bullet-ip-hilook-2mp-28mm.html；2026-03-29T11:03:33 2553-ipc-t221h-c-c%C3%A1mara-turret-ip-hilook-2mp-28mm.html；2026-03-29T11:03:33 763-iz-551x100-conectores-bnc-crimpar-pack-100u.html；2026-03-29T11:03:33 581-compacta-ip.html；2026-03-29T11:03:33 186-cable-combinado-video-alimentacion-100-mt.html；2026-03-29T11:03:33 2167-c%C3%A1mara-wifi-imou-3-megapixel.html；2026-03-29T11:03:33 2166-router-4g-cat4-150mbps-descarga-50mbps-subida.html…
+- SB-128 orbitadigital.com · home（html）：内容变化：+210 −177 行
+  - `+-35%`
+  - `-Seagate Exos X24 ST24000NM001H 24TB SATA 6GB/S 3.5`
+  - `-€1,348.23`
+  - `+Ubiquiti UVC-AI-PTZ-PRECISION-B UniFi AI PTZ Precision Black`
+  - `+€3,317.36`
+  - `+€5,103.63`
+- SB-138 Volktek · sitemap（sitemap）：新增 50 条：2026-03-23 metro-ethernet-switches.html；2026-03-23 industrial-poe-switches.html；2026-03-23 accessories.html；2026-03-23 serial-to-fiber-converters.html；2026-03-23 100base-bi-di-sfp-series.html；2026-03-23 spe-converters.html；2026-03-23 copper-to-fiber-converters.html；2026-03-23 solutiondetail_en.php?id=9…
+- SB-156 cyberteam.pl · home（html）：内容变化：+1 −1 行
+  - `-0.0360`
+  - `+0.0391`
+- SB-156 cyberteam.pl · sitemap（sitemap）：新增 820 条：2016-08-22 25_skyeter18；2016-08-22 27_skyeter13；2016-04-18 28_kabel-h1000；2018-04-25 29_kabel-rf-5；2016-04-18 41_zaciskarka-ht-106n；2016-04-18 42_zaciskarka-ht-106s；2018-03-02 43_zaciskarka-ht-106d；2016-04-18 44_zaciskarka-ht-106c…
+- SB-158 diatrend.com · home（html）：首轮基线
+- SB-158 diatrend.com · sitemap（sitemap）：首轮基线
+- SB-162 optigo.net · news_1（html）：内容变化：+6 −6 行
+  - `+The OT Network Should Share IT’s Backbone, Not Its Segments`
+  - `+OT vs. IT: The Argument for Separation...`
+  - `+Read More >`
+  - `+Cybersecurity , Network Management`
+  - `-What’s In a BACnet Packet Capture?`
+  - `-Learn how to decode BACnet packet captures for network troubleshooting. Discover expert tips on using OptigoVN to resolve BACnet issues....`
+- SB-172 consteel-electronics.com · news_1（html）：内容变化：+12 −12 行
+  - `-173`
+  - `+178`
+  - `-1157`
+  - `+1180`
+  - `-802`
+  - `+854`
+- SB-174 karerguvenlik.com · home（html）：内容变化：+37 −34 行
+  - `-Bayi Girişi`
+  - `-Bayi Ol`
+  - `+Giriş Yap`
+  - `+Üye Ol`
+  - `+Bayilik Başvurusu`
+  - `-724 ADET`
+- SB-176 oksa.co.uk · home（html）：内容变化：+395 −1 行
+  - `-PROFINET to Modbus RTU/`
+  - `+PROFINET to Modbus RTU/TCP`
+  - `+Industrial LoRaWAN Gateways`
+  - `+RS-232/RS-485 Repeaters`
+  - `+RS-232/RS-485 Converters`
+  - `+PCIe Series – Multi-port Serial Cards`
+- SB-176 oksa.co.uk · sitemap（sitemap）：新增 820 条：2026-07-15T07:51:17 products；2026-07-14T10:38:50 cart；2026-07-14T10:48:27 checkout；2026-07-14T10:48:33 my-account；2026-07-29T22:01:06 terms-of-service；2026-07-29T22:08:58 privacy-policy；2026-07-29T21:23:41 1215244.eu11.myftpupload.com；2026-07-29T21:25:43 solutions…
+- SB-177 sklep-ecsystem.pl · home（html）：内容变化：+269 −1 行
+  - `-Szeroki asortym`
+  - `+Szeroki asortyment`
+  - `+Nasza oferta to ponad 23 tyś. produktów w kilkunastu kategoriach, a większość z nich dostępna jest od ręki.`
+  - `+Indywidualne doradztwo`
+  - `+Znamy się na zabezpieczeniach i chętnie dzielimy się wiedzą. Sprawdź, jak szybko jesteśmy w stanie Ci pomóc.`
+  - `+rabaty dla instalatorów`
+- SB-178 wisp.pl · home（html）：内容变化：+129 −55 行
+  - `-NOWOŚĆ WYPRZEDAŻ`
+  - `-Cudy RE3600`
+  - `-244,77 zł z VAT`
+  - `-289,00 zł`
+  - `-199,00 zł netto`
+  - `-szt`
+- SB-178 wisp.pl · sitemap（sitemap）：新增 820 条： k213,monitoring-rejestratory-sieciowe-nvr.html； k265,monitoring-urzadzenia-alarmowe.html； k308,monitoring-zestawy-do-monitoringu.html； k25,okablowanie.html； k10,okablowanie-kable-koncentryczne.html； k93,okablowanie-kable-sieciowe-skretka.html； k81,okablowanie-kable-telefoniczne.html； k66,okablowanie-kable-zasilajace.html…
+- SB-196 extradigital.eu · home（html）：内容变化：+114 −63 行
+  - `+Tools`
+  - `+Laser Tape Measurer 60m/5m`
+  - `+72.62€`
+  - `+Label printers and labels`
+  - `+Mobile Label Printer HiSmart WP9525`
+  - `+51.92€`
+- SB-196 extradigital.eu · sitemap（sitemap）：新增 820 条：2025-10-23T09:00:00 tempered-glass-screen-protectors；2024-11-18T09:00:00 apple-screen-protector；2024-11-18T09:00:00 tempered-glass-screen-protector-apple-iphone-se-5-5s-2-5d_DV00TS0015；2024-10-24T09:00:00 tempered-glass-screen-protector-apple-iphone-14-3d-clear_GL601353；2024-10-24T09:00:00 tempered-glass-screen-protector-apple-iphone-14-plus-3d-clear_GL601377；2024-10-24T09:00:00 tempered-glass-screen-protector-apple-iphone-14-pro-3d-clear_GL601391；2024-10-24T09:00:00 tempered-glass-screen-protector-apple-iphone-14-pro-max-3d-clear_GL601414；2024-09-23T09:00:00 tempered-glass-screen-protector-apple-iphone-16-pro-max-3d_GL604453…
+- 更新 2 条：www.extradigital.eu（2026-12-01T09:00:00 → 2026-12-03T09:00:00）；computers-and-accessories（2026-12-01T09:00:00 → 2026-12-03T09:00:00）
+- SB-198 katalita.lt · home（html）：内容变化：+69 −2 行
+  - `-MIKROTIK Compact Heavy-duty LTE Access Point LtAP LTE12 ax ( LtAP-2HnD&R11e-LTE7)`
+  - `+MIKROTIK Compact Heavy-duty LTE Access Point LtAP LTE12 ax ( LtAP-5HaxT2HaxD&EG120K-EA)`
+  - `-MIK`
+  - `+MIKROTIK IoT combo 617-5925 MHz antenna for both LTE and LoRa® frequencies (LGO-LTE-W)`
+  - `+Indoor/Outdoor antenna | Dual-band | 3 dBi antenna gain | 617–5925 MHz | Recommended for KNOT LR8G and LR9G kits`
+  - `+2026-10-29`
+- SB-198 katalita.lt · sitemap（sitemap）：新增 821 条：2026-12-03T23:29:00 mikrotik-compact-heavy-duty-lte-access-point-ltap-lte12-ax-ltap-5haxt2haxd.html；2026-12-03T23:29:00 ubiquiti-10g-poe-adapter-90w-uacc-poe-10g.html；2026-12-03T23:29:00 ubiquiti-unifi-cat-6-etherlighting-patch-cable-2-meter-uacc-cable-patch-el-2m-w.html；2026-12-03T23:29:00 extralink-1u-cable-organizer-with-metal-cover-el-cm-9700.html；2026-12-03T23:29:00 extralink-krone-punch-down-tool-with-lock-function-el-krone-nt-t002.html；2026-12-03T23:29:00 extralink-crimping-tool-for-connectors-1200-cable-terminal-sleeves-el-crimp-hsc8-6-4.html；2026-12-03T23:29:00 ubiquiti-airmax-litebeam-5ac-23dbi-gen2-5-pack-lbe-5ac-gen2-5.html；2026-12-03T23:29:00 mikrotik-wifi-7-802-11be-2-5-gigabit-dual-band-triple-chain-router-access-point-hap-be-lit…
+- 更新 79 条：www.katalita.lt（2026-12-02T21:52:55 → 2026-12-04T00:29:00）；tp-link-outdoor-dual-lens-pantilt-security-camera-tapo-c575d（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；imou-6mp-outdoor-wi-fi-pt-camera-titan-pro-6mp-ipc-u7lp-6t0n（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；tp-link-pantilt-home-security-wi-fi-camera-tapo-c212-tapoc21（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；tp-link-vigi-5mp-full-color-turret-network-camera-2-8mm-vigi（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；tp-link-omada-5-port-2-5g-base-t-and-1-port-10ge-sfp-easy-ma（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；tp-link-bluetooth-6-0-nano-usb-adapter-ub600.html（2026-12-02T20:52:55 → 2026-12-03T23:29:00）；tp-link-omada-access-10-port-gigabit-switch-with-8-port-poe-（2026-12-02T20:52:55 → 2026-12-03T23:29:00）
+- 消失 1 条（RSS 窗口滚动属正常）：mikrotik-compact-heavy-duty-lte-access-point-ltap-
+- SB-207 ccontrols.de · sitemap（sitemap）：新增 28 条：2024-05-16T15:05:18 odm.htm；2024-05-16T15:05:17 about.htm；2024-05-16T15:05:19 quality.htm；2024-05-16T15:05:18 privacy.htm；2024-05-16T15:05:18 csr.htm；2024-05-16T15:05:17 agb.htm；2024-05-16T15:05:17 contact.htm；2024-05-16T15:05:18 impressum.htm…
+- SB-208 delock.com · home（html）：内容变化：+37 −34 行
+  - `-Audiokaapeli 3.5mm Stereo M/M 90° kulma, 1.00 m`
+  - `-Laadukas Logilink audiokaapeli Väri: sininen...`
+  - `-5,00 €`
+  - `+Herma pyöreä etiketti irrotettava säänkestävä, ø30 (960kpl)`
+  - `+Herma etiketti irrotettava säänkestävä, pyöreä ø30...`
+  - `+35,90 €`
+- SB-211 een.com · home（html）：内容变化：+2 −2 行
+  - `-1 434 201 7733`
+  - `+1 571 336 0533`
+  - `-Comments`
+  - `+Name`
+- SB-211 een.com · news_1（html）：内容变化：+1 −1 行
+  - `-1 434 201 7733`
+  - `+1 571 336 0533`
+- SB-211 een.com · news_2（html）：内容变化：+1 −1 行
+  - `-1 434 201 7733`
+  - `+1 571 336 0533`
+- SB-214 level1.com · sitemap（sitemap）：新增 820 条： level1_en；2022-07-25T05:45:34 vga-cables；2022-07-25T05:45:34 smartphone-car-holder；2022-07-25T05:45:34 usb-light-fan；2022-07-25T05:45:34 hdmi-splitters；2022-07-25T05:45:34 hdmi-switches；2022-07-25T05:45:34 keyboard-mouse-combos；2022-07-25T05:45:34 keyboards…
+- SB-216 ltsecurityinc.com.au · home（html）：内容变化：+33 −32 行
+  - `-Cabling, Racks & Cable Management`
+  - `-Cable`
+  - `-Cable Management`
+  - `-Jacks & Couplers`
+  - `-Patch Panels`
+  - `-Racks & Cabinets`
+- SB-216 ltsecurityinc.com.au · news_1（html）：内容变化：+99 −97 行
+  - `-CCTV & Recorders`
+  - `-Ajax CCTV`
+  - `-Cameras`
+  - `-Camera Brackets`
+  - `-CCTV Kits`
+  - `-NVRs`
+- SB-216 ltsecurityinc.com.au · news_2（html）：内容变化：+207 −98 行
+  - `-CCTV & Recorders`
+  - `-Platinum`
+  - `-Camera Brackets`
+  - `-Cameras`
+  - `-CCTV Kits`
+  - `-NVR + HDD`
+- SB-218 nag.ru · home（html）：内容变化：+13 −13 行
+  - `-1478`
+  - `+1482`
+  - `-1326`
+  - `+1330`
+  - `-1153`
+  - `+1160`
+- SB-218 nag.ru · news_1（html）：内容变化：+5 −5 行
+  - `-400`
+  - `+401`
+  - `-590`
+  - `+591`
+  - `-370`
+  - `+372`
+- SB-218 nag.ru · telegram（html）：内容变化：+65 −13 行
+  - `-612 views`
+  - `+613 views`
+  - `-616 views`
+  - `+617 views`
+  - `-804 views`
+  - `+808 views`
+- SB-223 2mtechnology.net · home（html）：内容变化：+263 −4 行
+  - `-Parking Gate Barriers`
+  - `+Vehicle Access Control`
+  - `-Vehicle Access Control`
+  - `-Traffic Spikes`
+  - `+Careers`
+  - `-We adapted one`
+- SB-230 adin.it · sitemap（sitemap）：新增 820 条： adin.it； prodotti； k-new-2； yingjiao； soluzioni-termiche； thermal； uniview-linea-easy-2； uniview-prime…
+- SB-233 avycon.com · home（html）：内容变化：+3 −3 行
+  - `+AVYCON Counter Day at ADI Orlando (1210) Thus 9am-2pm`
+  - `+811 S Orlando Ave, Winter Park, FL 32789, USA`
+  - `+December 10, 2026,  –`
+  - `-Counter Day at ADI Las Vegas NV`
+  - `-5818 W Spring Mountain Rd Ste 207-211, Las Vegas, NV 89146, USA`
+  - `-October 30, 2026,  –`
+- SB-236 congtyminhphuoc.vn · home（html）：内容变化：+3 −3 行
+  - `-Online : 1079`
+  - `-Hôm nay : 1734`
+  - `-Tổng truy cập : 11496009`
+  - `+Online : 802`
+  - `+Hôm nay : 1586`
+  - `+Tổng truy cập : 11500795`
+- SB-236 congtyminhphuoc.vn · sitemap（sitemap）：新增 420 条：2024-11-13T01:28:51 kadita；2024-11-13T01:28:51 cap-mang-1；2024-11-13T01:28:51 phu-kien-commscope；2024-11-13T01:28:51 hang-ls；2024-11-13T01:28:51 hang-benka；2024-11-13T01:28:51 hang-alantek；2024-11-13T01:28:51 hang-golden-link；2024-11-13T01:28:51 hang-vcom…
+- SB-238 digimax.it · sitemap（sitemap）：新增 820 条：2025-09-17T00:06:23 14D-12D05NNL；2025-09-17T00:06:23 14D-12D05NNL；2025-09-17T00:06:23 19D-24D15NNL；2025-09-17T00:06:23 19D-24D15NNL；2026-12-03T11:06:21 27D-05D12RNL；2026-12-03T11:06:21 27D-05D12RNL；2025-09-17T00:06:23 27D-12D12RNL；2025-09-17T00:06:23 27D-12D12RNL…
+- 更新 12 条：sitemap.xml（2026-12-03T00:54:00 → 2026-12-04T03:29:50）；sitemap.xml（2026-12-03T00:54:00 → 2026-12-04T03:29:50）；MDR-60-12（2026-10-29T09:27:52 → 2026-12-01T14:36:30）；MDR-60-12（2026-10-29T09:27:52 → 2026-12-01T14:36:30）；PSC-100B-C（2026-11-24T00:07:14 → 2026-12-01T14:06:52）；PSC-100B-C（2026-11-24T00:07:14 → 2026-12-01T14:06:52）；RSP-3000-48（2026-11-29T00:07:00 → 2026-12-02T11:37:10）；RSP-3000-48（2026-11-29T00:07:00 → 2026-12-02T11:37:10）
+- SB-239 empicstar.com · home（html）：内容变化：+380 −64 行
+  - `-सालिबा की वापसी और आर्टेटा की 'सुखद सिरदर्दी': गब्रियल-कोंसा की अभेद्य दीवार तोड़ने का जोखिम कितना?`
+  - `-ट्रेनिंग कैंप का बुलावा मारुकावा की नागरिकता का सबूत नहीं: इंडोनेशिया की स्क्वाड गहराई की असली परीक्षा अभी बाकी`
+  - `-‘लॉर्ड्स ऑफ वॉर’: निकोलस केज के सामने बिल स्कार्सगार्ड, 22 साल बाद लौटेगी हथियारों के कारोबार की कहानी`
+  - `-'36 बार, 10 मिनट में': आर्टेटा का सबूत-संग्रह, 'सेंसर' वाला मज़ाक और तीसरे पीले कार्ड का साया`
+  - `-एक सीट, ग्यारह साल: भारतीय फुटबॉल की सीढ़ी का लेखा-जोखा`
+  - `-संस्कृति का दिन: साम्सुनस्पोर ने कोन्यास्पोर को हराया, लेकिन बेलिका ने स्वीकार किया—हमारा फुटबॉल अभी भी इच्छित स्तर पर नहीं था`
+- SB-240 frogfish.de · home（html）：内容变化：+2 −2 行
+  - `-What is the sum of 7 and 2?`
+  - `+What is the sum of 1 and 1?`
+  - `-Please calculate 3 plus 1.`
+  - `+Please calculate 3 plus 8.`
+- SB-242 grothe.de · home（html）：内容变化：+6 −0 行
+  - `+ALPHA black`
+  - `+Flexibilität trifft auf Design`
+  - `+Türstation ALPHA black`
+  - `+Individuelle Türkommunikation für jeden Anspruch`
+  - `+Zur ALPHA black`
+  - `+https://www.urmet.de/Produkte/Sprechanlagen/Tuerstationen/ALPHA-black/`
+- SB-242 grothe.de · news_1（html）：内容变化：+1 −0 行
+  - `+ALPHA black`
+- SB-244 innowatt.it · home（html）：内容变化：+14 −14 行
+  - `-803 articoli`
+  - `+798 articoli`
+  - `-642 articoli`
+  - `+633 articoli`
+  - `-341 articoli`
+  - `+340 articoli`
+- SB-247 jpg.lt · sitemap（sitemap）：新增 630 条： sma-male-uzspaudziama-jungtis-rg174-kabeliui； industrinis-4glte-marsrutizatorius-5500； industrinis-4glte-marsrutizatorius-5501； poe-sakotuvas-3220-16gt240； rj45-jungtis-utp-cat5e-ip68； rj45-jungtis-utp-cat6a-ip68； rj45-jungtis-ekranuota-utp-cat5e； rj45-jungtis-utp-cat5e…
+- SB-252 platinumcctv.com · sitemap（sitemap）：新增 217 条：2026-11-24 hd-8418ai-2k-smart-hd-ip-camera-ai.html；2026-11-24 hd-balun-pair-hd-tvi.html；2026-11-24 ndaa-5mp-2k-turret-ip-camera.html；2026-11-24 ndaa-8mp-4k-turret-ip-camera.html；2026-11-24 ndaa-8mp-2k-turret-zoom-ip-camera.html；2026-11-24 ndaa-5mp-2k-turret-zoom-ip-camera.html；2026-11-24 HD-8219-1080P-Resolution-NDAA-Approved-20-MegaPixel-HD-Turret-IP-camera-with-28mm-Lens-for；2026-11-24 12v-squid-camera-power-supply…
+- SB-254 sicurtecnicanapoli.it · home（html）：内容变化：+196 −1 行
+  - `-TruVision 360° IP`
+  - `+TruVision 360° IP camera, 12MP, 15m IR, audio, 360° fisheye lens, PoE-af, IK10, IP67`
+  - `+12MP 1/8″ progressive scan CMOS`
+  - `+H.265(+) compression`
+  - `+360° ImmerVision panomorph lens`
+  - `+180° and 360° panoramic views`
+- SB-263 TECside BV · sitemap（sitemap）：新增 112 条：2026-10-26 radio1-2022-studio-vrt；2026-10-26 villa-sporza；2026-10-26 villa-sporza；2026-10-26 villa-sporza；2026-10-26 turbo-antwerp；2026-10-26 turbo-antwerp；2026-10-26 turbo-antwerp；2026-10-26 split-screen…
+- SB-266 axilogi.com · home（html）：内容变化：+37 −25 行
+  - `+MEAN WELL HDR-60-15 Průmyslový zdroj na DIN lištu, 60W, 15V`
+  - `+509 Kč bez DPH`
+  - `+616 Kč s DPH`
+  - `+DEYE DL1000B-ETH, Ethernetový USB Data logger`
+  - `+1 205 Kč bez DPH`
+  - `+1 458 Kč s DPH`
+- SB-269 contradata.it · home（html）：内容变化：+6 −6 行
+  - `+CV-215-P1000 Serie`
+  - `+Leggi tutto`
+  - `+CV-210-P1000 Serie`
+  - `+Leggi tutto`
+  - `+CV-212-P1000 Serie`
+  - `+Leggi tutto`
+- SB-270 damixsat.pl · home（html）：内容变化：+597 −68 行
+  - `-Tachometry`
+  - `-Minisforum PC AMD Ryzen 9 7940HS 0+0`
+  - `-Mini komputer Minisforum UM790 PRO. Karta graficzna: Zintegrowana grafika AMD Radeon 780M, System operacyjny: Windows 11 Home, Procesor: AMD Ryzen 9 7940HS. Br`
+  - `-Spacetronik Moris 120BB Biurko elektrycz...`
+  - `-Biurko z elektryczną regulacją wysokości Spacetronik Moris SPE-O120 idealne do stosowania zarówno w biurze, jak i domu. Regulacja wysokości w zakresie: 720 ~ 1`
+  - `-Uchwyt na 2 monitory Spacetronik SPA-S12...`
+- SB-271 dodicelettronica.it · intel_news_it（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-272 electronikhouse.it · home（html）：内容变化：+31 −31 行
+  - `+Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.`
+  - `+Leggi tutto`
+  - `-Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.`
+  - `-Leggi tutto`
+  - `+TRASMETTITORE DAB+ CON VIVAVOCE INTEGRATO E FUNZIONE DI MP3 PLAYER D AUTO`
+  - `+Leggi tutto`
+- SB-275 gelecekbt.com · home（html）：内容变化：+684 −99 行
+  - `-POE Enjektör 48V 60W 802.3bt Hi-PoE @ GBT-PFT1200`
+  - `-Dahua PFT1200 POE Enjektör Hi-POE 60W 802.3bt 48VDC`
+  - `+İletişime Geçiniz`
+  - `+RGS200-12P Zyxel 12-port GbE Managed PoE Switch`
+  - `+Zyxel RGS200-12P Gigabit Managed Endüstriyel PoE Switch Zorlu ortamlar iç..`
+  - `+Sepete Ekle`
+- SB-276 hanelektronik.com · home（html）：内容变化：+70 −36 行
+  - `-BLOG DUYURULAR ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK`
+  - `-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!`
+  - `-7-8-9 Mart 2017 ISAF Exclusive’deyiz`
+  - `-2018 Yılına Çok Hızlı Giriyoruz`
+  - `+BLOG DUYURULAR Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!`
+  - `+ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK`
+- SB-276 hanelektronik.com · sitemap（sitemap）：新增 500 条：2023-01-03T15:45:46 banka-bilgileri； iletisim；2023-07-07T17:36:58 magazalar；2024-10-29T03:12:15 markalar；2026-05-18T08:47:04 hakkimizda；2026-04-17T12:08:54 belgelerimiz；2025-11-17T09:13:21 satis-sozlesmesi；2022-02-15T22:26:22 referanslarimiz…
+- 更新 17 条：www.hanelektronik.com（2026-12-03T02:00:17 → 2026-12-04T02:00:15）；averfire-af-1014b-akilli-adresli-tekrar-kurulabilir-kisa-dev（2026-12-01T15:01:13 → 2026-12-03T15:01:06）；averfire-af-2480p-akilli-adresli-yangin-alarm-paneli-2-loop（2026-12-01T15:01:13 → 2026-12-03T13:01:06）；averfire-af-1041fs-akilli-adresli-izolatorlu-flasorlu-yangin（2026-12-01T15:01:14 → 2026-12-03T15:01:06）；aku-12v-7-ah（2026-12-02T15:01:14 → 2026-12-03T18:01:05）；averfire-af-1011s-akilli-adreslenebilir-isiisi-artis-dedekto（2026-12-02T15:01:14 → 2026-12-03T15:01:06）；averfire-af-4508p-akilli-adresli-yangin-alarm-paneli-4-loop（2026-12-02T10:01:14 → 2026-12-03T11:01:05）；panasonic-fas-4433-dahili-izolatorlu-yangin-ihbar-butonu-ark（2026-12-01T12:01:09 → 2026-12-03T17:01:13）
+- SB-276 hanelektronik.com · news_1（html）：内容变化：+38 −38 行
+  - `-BLOG DUYURULAR ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK`
+  - `-MILESIGHT 2018 ÖDÜLLERİ`
+  - `+BLOG DUYURULAR 2020 ISAF Exclusive Ankara Güvenlik Fuarı`
+  - `+2021 ISAF Fuarını Başarıyla Tamamladık`
+  - `+Bültenimizin İlk Sayısı Yayınlandı`
+  - `+7-8-9 Mart 2017 ISAF Exclusive’deyiz`
+- SB-276 hanelektronik.com · news_2（html）：内容变化：+35 −35 行
+  - `-BLOG DUYURULAR Yeni Mobil Uygulamamız Yayında!`
+  - `-ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK`
+  - `-2020 ISAF Exclusive Ankara Güvenlik Fuarı`
+  - `-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!`
+  - `+BLOG DUYURULAR ISAF 2018 Fuarını Başarıyla Tamamladık`
+  - `+Bültenimizin İlk Sayısı Yayınlandı`
+- SB-277 instantbyte.com · home（html）：内容变化：+165 −18 行
+  - `-HILOOK THC-T223-P(6mm) 2MP, Plastic, IP66, 2MP CMOS Sensor, 50m IR, Outdoor EXIR Eyeball, ICR, 0.005 Lux/F1.2, 12 VDC, Smart IR, Ver precio −45 %`
+  - `-Cambium Networks C600510C031B 60GHz Bridge in a box 2Gb, Kit de dos cnWave V2000 preconfigurados para PtP hasta 1 Km. con cable EU Ver precio −17 %`
+  - `-Meraki MS220-8P-HW Meraki MS220-8P L2 Cloud Managed 8 Port GigE 124W PoE Switch Ver precio −86 %`
+  - `+Netgear WAG511 Tarjeta PC Card Wireless Dual Band 2.4 y 5 ghz Ver precio −30 %`
+  - `+Yealink USB-P8DH Telefono VoIP USB con pantalla lcd blue backlight y compatible con Skype, VoipBuster, MSN Messenger, Yahoo! Mes Ver precio −24 %`
+  - `+D-LINK DWM-222W/R Adaptador USB 4G LTE Cat.4 - LTE Bandas de frecuencia 1800/2600/800 MHz - Cuatribanda GSM/GPRS/EDGE - UMTS 900/2100 MHz - LTE 3GPP Rel-9 FDD-`
+- SB-277 instantbyte.com · news_1（html）：内容变化：+2040 −7 行
+  - `+Yealink SIP-T85W ya disponible en stock: telefonía IP para puestos exigentes`
+  - `+3 de diciembre de 2026`
+  - `+Conoce`
+  - `+El teléfono IP Yealink SIP-T85W ya está disponible en Instant Byte. Pantalla de 5,5 pulgadas, Wi-Fi 6, Bluetooth 5.0 y cancelación de ruido con IA para el escr`
+  - `+Read More`
+  - `-Grandstream GWN7671: Wi-Fi 7 de pared con dos salidas PoE para hoteles y oficinas`
+- SB-282 nfsteknoloji.com · sitemap（sitemap）：新增 413 条： nfs； p-iris-lens.html； 13-mp-ahd-ir-bullet-kamera.html； samsung-wisenet-x-serisi-dunyanin-en-iyisi.html； entegre-ip-cctv-sistem-cozumleri.html； data-network； 16-kanal-dvr-kayit-cihazi.html； 19-mayis-ataturku-anma-ve-genclik-spor-bayrami-kutlu-olsun.html…
+- SB-283 oncuguvenlik.com.tr · home（html）：内容变化：+3 −3 行
+  - `-$(USD): 50.8960`
+  - `+$(USD): 51.0084`
+  - `-€(EUR): 55.3216`
+  - `+€(EUR): 55.1984`
+  - `-$(USD): 50.8960 | €: 55.3216`
+  - `+$(USD): 51.0084 | €: 55.1984`
+- SB-283 oncuguvenlik.com.tr · sitemap（sitemap）：新增 820 条：2026-03-31 yeni-urunler；2026-04-06 urunlerimiz；2026-04-01 ip-kameralar；2026-03-31 hdtvi-kameralar；2026-03-31 network-kayit-cihazlari-nvr；2026-03-31 hdtvi-kayit-cihazlari-dvr；2026-03-31 mobil-urunler；2026-03-31 ip-kameralar-2…
+- SB-287 sea-srl.it · home（html）：内容变化：+7 −3 行
+  - `-Nessun corso in programma`
+  - `-Dicci quale corso ti interessa: ti avvisiamo quando lo organizziamo.`
+  - `-Mi interessa`
+  - `+14`
+  - `+DIC`
+  - `+20 posti liberi su 20`
+- SB-288 secomp-international.com · intel_news_en（rss）：状态变化：HTTP 503 → HTTP 429
+- SB-289 sisav.it · home（html）：内容变化：+10 −10 行
+  - `+Wincomm`
+  - `+Inputel`
+  - `+Dataforth`
+  - `+ADSTec`
+  - `+RTD`
+  - `+UEI`
+- SB-289 sisav.it · feed_auto（rss）：新增 1 条：Thu, 03 Dec 2026 11 Z14I
+- 消失 1 条（RSS 窗口滚动属正常）：SHD9000
+- SB-301 ebatek.com · home（html）：内容变化：+1 −1 行
+  - `-hhbhbY`
+  - `+LLGLGt`
+- SB-301 ebatek.com · news_1（html）：内容变化：+1 −1 行
+  - `-GGAGAn`
+  - `+zzuzug`
+- SB-301 ebatek.com · news_2（html）：内容变化：+1 −1 行
+  - `-44X4XK`
+  - `+GGAGAn`
+- SB-305 Bits&Byte CONSULTING PVT LTD · sitemap（sitemap）：新增 6 条： contact； faqs； privacy-policy； terms-conditions； shipping-returns-refunds； aup
+- SB-308 alconlink.com · sitemap（sitemap）：新增 210 条：2026-07-04T06:31:52 253；2026-07-04T06:31:52 219；2026-07-04T06:31:52 95；2026-07-04T06:31:52 284；2026-07-04T06:31:52 162；2026-07-04T06:31:52 163；2026-07-04T06:31:52 324；2026-07-04T06:31:52 326…
+- SB-309 alternetivo.cz · home（html）：内容变化：+61 −5 行
+  - `-Top novinka`
+  - `-Ve čtvrtek 3.12. mezi a dojde k cca. 5 minutovému výpadku B2B portálu`
+  - `-Ve čtvrek 3.12.2026 mezi a budou prováděny servisní práce na našich serverech, které způsobí výpadek B2B portálu cca. 5 minut - bohužel přesnější čas výpadku n`
+  - `-Celý text`
+  - `+15.07.2026`
+  - `+Pro dealery`
+- SB-311 dipolnet.cz · home（html）：内容变化：+118 −27 行
+  - `+Signal Pro`
+  - `+Multiswitche Signal Pro`
+  - `+nová řada multiswitchů`
+  - `+Dozvědět se více`
+  - `-Dozvědět se více`
+  - `-Signal Pro`
+- SB-311 dipolnet.cz · sitemap（sitemap）：新增 820 条：2024-03-25T13:57:01 antena_asp-8w_lux_dvb-t-t2_se_zesilovacem_lna-177_a_filtrem_5g_lte_A0024.htm；2024-03-25T13:57:01 sirokopasmova_tv_antena_asp-8_se_symetrizacnim_clenem_A0028.htm；2024-03-25T13:57:01 sirokopasmova_tv_antena_asp-8w_se_zesilovacem_lna-169_s_filtrem_lte_5g_A0029.htm；2024-03-25T13:57:01 sirokopasmova_tv_antena_asp-4_dvb-t-t2_se_symetrizacnim_clenem_A0050.htm；2025-04-29T05:01:59 sirokopasmova_antena_s_polarizaci_h-v_asp-8_pm_dvb-t-t2_A0060.htm；2024-05-06T05:01:05 antena_radiova_dipol-1-5-12_dab_dvb-t-t2_A0110.htm；2024-05-06T05:01:05 antena_radiova_dipol-4-5-12_dab_dvb-t-t2_A0140.htm；2024-03-25T13:57:01 fm_antena_dipol_1-rz_b_88-108mhz_A0200.htm…
+- SB-311 dipolnet.cz · news_1（html）：内容变化：+124 −65 行
+  - `+«`
+  - `+1`
+  - `+2`
+  - `+»`
+  - `+Všechny`
+  - `+Do košíku`
+- SB-313 intellcom.net · sitemap（sitemap）：新增 820 条：2025-12-01 Circuit-Breakers；2025-12-01 %E1%83%93%E1%83%98%E1%83%A4%E1%83%94%E1%83%A0%E1%83%94%E1%83%9C%E1%83%AA%E1%83%98%E1%83%90；2025-12-01 Residual-Circuit-Breaker-w-Overcurrent-Protection；2025-12-01 DC-%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E1%83；2025-12-01 DC-Circuit-Breakers；2025-12-01 Bypass-%E1%83%90%E1%83%95%E1%83%A2%E1%83%9D%E1%83%9B%E1%83%90%E1%83%A2%E1%83%A3%E1%83%A0%E；2025-12-01 Bypass-Circuit-Breakers；2025-12-01 %E1%83%93%E1%83%9C%E1%83%9D%E1%83%91%E1%83%90%E1%83%93%E1%83%98-%E1%83%9B%E1%83%AA%E1%83%9…
+- SB-314 rspotsolutions.com · sitemap（sitemap）：新增 23 条： blog； our-blog-1； feed； technoclear-fiber-optics-data-center-certification-training-2024-19； ai-expo-taiwan-2024-18； vsol-vivanco-ffth-training-workshop-cebu-2024-17； ustp-alubijid-structured-cabling-data-center-training-2024-14； scada-training-workshop-2024-15…
+- SB-316 swl.co.nz · home（html）：内容变化：+14 −14 行
+  - `-47878`
+  - `-Wi-Tek WI-IOTBOX03 V3: O/D Cabinet 500x 720x 286.5mm, Fan, Tamper, IP65, IK10`
+  - `-POA`
+  - `-More Info`
+  - `-27282`
+  - `-Vanderbilt GM730 Seismic: Detector Mounting Plate`
+- SB-328 advice.co.il · youtube（youtube_handle）：新增 1 条：2026-12-03T08:20:58 Advice Electronics digital business cards explainer
+- 消失 1 条（RSS 窗口滚动属正常）：עמדת טעינה במיני ישראל של חברת סונול
+- SB-333 yli.ro · home（html）：内容变化：+12 −12 行
+  - `-YK-BAR-TC(V3) - Telecomanda radio cu cod saritor pentru bariere`
+  - `-S563-DESKTOP.STAND - Suport montare pe birou pentru postul de videointerfonie S563`
+  - `+GL-KZQ-01 - Cabinet complet echipat pentru controlul a maxim 8 bolarzi hidraulici`
+  - `+CY-SOFT-ONPREM|UPGRADE - Upgrade software On-Premise, la cerere`
+  - `+S532(BRAK.S.RAIN) - Carcasa protectie ploaie pentru videointerfonul S532(IP), montaj aparent`
+  - `+S535 - Video interfon IP SIP, post de apel cu ecran touchscreen de 5”, Linux, BLE 5.0, recunoaștere facială, NFC, cod QR`
+- SB-338 MAX protect · home（html）：内容变化：+97 −97 行
+  - `-Support mural déporté 30 cm pour caméra de surveillance`
+  - `-35,000 TND`
+  - `-`
+  - `-`
+  - `-`
+  - `-`
+- SB-347 avcomm.us · home（html）：内容变化：+8 −7 行
+  - `-EV_Charging_Station`
+  - `+EV Charging`
+  - `-Industrial Routing`
+  - `+Industrial IoT`
+  - `-OT Cybersercurity`
+  - `+OT Cybersecurity`
+- SB-347 avcomm.us · sitemap（sitemap）：新增 820 条： inc.avcomm.us； help-1； faq； feed； feed； feed； feed； feed…
+- SB-347 avcomm.us · news_1（html）：内容变化：+13 −7 行
+  - `-EV_Charging_Station`
+  - `+EV Charging`
+  - `-Industrial Routing`
+  - `+Industrial IoT`
+  - `-OT Cybersercurity`
+  - `+OT Cybersecurity`
+- SB-347 avcomm.us · news_2（html）：内容变化：+9 −7 行
+  - `-EV_Charging_Station`
+  - `+EV Charging`
+  - `-Industrial Routing`
+  - `+Industrial IoT`
+  - `-OT Cybersercurity`
+  - `+OT Cybersecurity`
+- SB-352 fiberdyne.com · home（html）：内容变化：+1 −2 行
+  - `-MFG Services`
+  - `-- Fiber Optic Contract Manufacturing`
+  - `+Photo Gallery Custom Products`
+- SB-366 th-it.com · home（html）：内容变化：+1 −1 行
+  - `-6 days ago`
+  - `+7 days ago`
+- SB-368 welotec.com · news_1（html）：内容变化：+8 −12 行
+  - `+03 Dec, 2026`
+  - `+Whitepaper: Digital substations in 2026 and the outlook for 2027`
+  - `+Virtualized protection is gaining momentum. Who will integrate, test and support the complete system, and what will u...`
+  - `+0 min`
+  - `+Continue reading`
+  - `+substation`
+- SB-370 wildix.com · home（html）：内容变化：+332 −2 行
+  - `-Don't Let Another Day of Revenue Slip Away`
+  - `+Don’t Let Another Day of Revenue Slip Away`
+  - `-Mobil`
+  - `+Mobile Apps for iOS and Android`
+  - `+Video Meetings & Webinars (Wizyconf)`
+  - `+AI Solutions & Agentic AI`
+- SB-372 很多UK公司在卖他们的产品 · sitemap（sitemap）：新增 113 条： amg-help-digitise-cardiffs-traffic-monitoring-cctv-network； borough-of-barnet-public-cctv-at-its-best； amg-supports-security-upgrade-at-fustat-garden； amg-powering-security-connectivity-at-the-avenues-riyadh； a-new-chapter-for-egypts-tourism-journey； support； technical-support； remote-assistance…
+- SB-380 Yellowbox Co Pty Ltd · sitemap（sitemap）：新增 97 条： insignia-financial-sydney； intercontinental-hotel-melbourne； international-towers-sydney； ispt； liberty-brisbane； liberty-melbourne； lseg-gdynia； match-group-london…
+- SB-381 accessofranco.com · sitemap（sitemap）：新增 820 条：2026-12-03 333727752；2026-12-03 164103000；2026-12-03 509645384；2026-12-03 201477656；2026-12-03 121591432；2026-12-03 430520536；2026-12-03 248758472；2026-12-03 72804760…
+- 更新 80 条：271815176（2026-12-02 → 2026-12-03）；86837592（2026-12-02 → 2026-12-03）；125407816（2026-12-02 → 2026-12-03）；218294808（2026-12-02 → 2026-12-03）；352858248（2026-12-02 → 2026-12-03）；205527768（2026-12-02 → 2026-12-03）；302729928（2026-12-02 → 2026-12-03）；55565208（2026-12-02 → 2026-12-03）
+- SB-385 dtsdigitalcctv.co.uk · sitemap（sitemap）：新增 820 条：2020-03-30 proddetail.asp?prod=DCS-4701E；2020-03-30 proddetail.asp?prod=DCS-7000L；2020-03-30 proddetail.asp?prod=DCS-7010L-B；2020-03-30 proddetail.asp?prod=DCS-7413-B；2020-03-30 proddetail.asp?prod=DCS-7513-B；2020-03-30 proddetail.asp?prod=SEE875B；2020-03-30 proddetail.asp?prod=SEE875W；2020-03-30 proddetail.asp?prod=GAHDB21W…
+- SB-390 hunters-wholesalers.co.uk · home（html）：抓取失败：ReadTimeout: HTTPSConnectionPool(host='hunters-wholesalers.co.uk', port=443): Read timed out. (read timeout=20)
+- SB-391 inscapedata.com · sitemap（sitemap）：新增 382 条：2016-06-30T00:43:15 about.htm；2016-03-25T22:32:45 InscapeDataLineCard04112015.pdf；2016-06-14T19:05:01 solutions.htm； government.html； contact-form.html；2016-03-25T22:32:27 2009SecProdReadersChoice.pdf；2016-06-27T05:34:34 press.htm；2016-06-27T05:34:30 privacy.htm…
+- SB-397 netiks.rs · home（html）：内容变化：+66 −15 行
+  - `-Svi proizvodi (4017)`
+  - `-Kablovi (488)`
+  - `-UTP, FTP, SFTP (216)`
+  - `+Svi proizvodi (4003)`
+  - `+Kablovi (486)`
+  - `+UTP, FTP, SFTP (214)`
+- SB-399 petawise.com · sitemap（sitemap）：新增 125 条：2020-12-08T08:16:31 ipc314sr-dvpf2836；2020-12-08T08:16:31 ipc314sr-dvpf36；2020-12-08T08:16:31 ipc322er3-dvpf2840；2020-12-08T08:16:31 ipc322er3-duvpf40；2020-12-08T08:16:31 ipc322er3-duvpf2840；2020-12-08T08:16:31 ipc322sr3-duvpf40；2020-12-08T08:16:31 ipc3232er-vs；2020-12-08T08:16:31 ipc3232er3-duvz…
+- SB-401 securasound.co.uk · home（html）：内容变化：+1 −1 行
+  - `-On Friday 4th December our office will be closed, no orders will be dispatched or emails responded to - This is for a Family Funeral - Orders placed on the 4th`
+  - `+Friday 4th December our office is closed, no orders will be dispatched or emails responded to - This is for a Family Funeral - Orders placed on the 4th will be`
+- SB-401 securasound.co.uk · news_1（html）：内容变化：+1 −1 行
+  - `-On Friday 4th December our office will be closed, no orders will be dispatched or emails responded to - This is for a Family Funeral - Orders placed on the 4th`
+  - `+Friday 4th December our office is closed, no orders will be dispatched or emails responded to - This is for a Family Funeral - Orders placed on the 4th will be`
+- SB-402 sfpturkey.com.tr · home（html）：内容变化：+1 −1 行
+  - `-USD : 50.9355 TL`
+  - `+USD : 50.9614 TL`
+- SB-403 surveillance-video.com · home（html）：内容变化：+406 −156 行
+  - `-24/7 Full Color`
+  - `-AI-Triggered Light`
+  - `-180° Panoramic View`
+  - `-Siren & Strobe Deterrent`
+  - `+24/7 Full Color AI-Triggered Light 180° Panoramic View Siren & Strobe Deterrent`
+  - `-4 Cameras`
+- SB-405 tinycontrol.pl · sitemap（sitemap）：新增 218 条： accessories_boards_rj12-splitter-3xi2c1w-4x1w； accessories_boards_relays-board-1x； relay-board-1x-din； relays-board-4x16a； environmental-sensors； bme280； sps30； magnetic-contact…
+- SB-407 winnerintertech.com · home（html）：内容变化：+3 −3 行
+  - `-436,034`
+  - `+439,900`
+  - `-14`
+  - `+77`
+  - `-16`
+  - `+27`
+- SB-407 winnerintertech.com · news_1（html）：内容变化：+3 −3 行
+  - `-436,035`
+  - `+439,901`
+  - `-15`
+  - `+78`
+  - `-17`
+  - `+28`
+- SB-407 winnerintertech.com · news_2（html）：内容变化：+3 −3 行
+  - `-436,036`
+  - `+439,902`
+  - `-16`
+  - `+79`
+  - `-18`
+  - `+29`
+- SB-409 xlrsecurity.com · home（html）：内容变化：+2 −1 行
+  - `-Omega · MZE`
+  - `+Omega |`
+  - `+MZE Door Contols`
+- SB-409 xlrsecurity.com · sitemap（sitemap）：新增 517 条：2026-11-19T02:03:31 www.xlrsecurity.com；2026-08-16T20:13:21 blog； mze-door-controls；2026-12-03T17:24:39 omega-automatics；2026-11-19T02:04:28 hdd-calculator；2026-11-12T18:49:47 lysora-technology；2026-10-26T19:32:48 lens-preview；2026-10-14T05:13:22 privacy-policy…
+- 更新 7 条：how-to-share-devices-on-unv-link-for-android-ios（2026-12-01T15:18:33 → 2026-12-03T22:37:24）；how-to-add-nvr-via-ip-address-in-unv-link-app（2026-12-01T15:18:33 → 2026-12-03T22:23:42）；mze-wt01（2026-12-01T20:22:47 → 2026-12-03T19:11:54）；mze-wr12（2026-12-01T20:22:46 → 2026-12-03T18:53:13）；mze-wr-wave-kit（2026-12-01T20:22:47 → 2026-12-03T18:43:23）；mze-wr-eb-kit（2026-12-01T20:22:47 → 2026-12-03T18:43:23）；ipc3524sr-adf28km-wp-bk（2026-11-30T22:03:03 → 2026-12-03T18:05:00）
+- SB-409 xlrsecurity.com · news_1（html）：内容变化：+2 −1 行
+  - `-Omega · MZE`
+  - `+Omega |`
+  - `+MZE Door Contols`
+- SB-409 xlrsecurity.com · news_2（html）：内容变化：+8 −7 行
+  - `-Omega · MZE`
+  - `+Omega |`
+  - `+MZE Door Contols`
+  - `-How to Choose the Right Memory Card for Your Security Camera`
+  - `-When selecting a microSD card for your security camera, it's import to choose one with the right speed, capacity, and…`
+  - `-May 15, 2023`
+- SB-415 a2s.pl · home（html）：内容变化：+8 −8 行
+  - `+NPE X500`
+  - `+NPE X500 - Komputer przemysłowy, IoT Gateway,...`
+  - `+ZigBee Module ZM-10`
+  - `+Moduł przekaźnikowy wejść / wyjść ZigBee: 2...`
+  - `+ATC-1000`
+  - `+Konwerter Ethernet TCP/IP na RS-232/422/485, CPU...`
+- SB-415 a2s.pl · news_1（html）：内容变化：+112 −5 行
+  - `-Komputery przemysłowe NPE Kontrolery iMod Komputery przemysłowe BOX Serwery iModCloud Konwertery IoT Konwertery MBus Czujniki ZigBee Akcesoria`
+  - `-ZigBee Wi-Fi Modemy`
+  - `+Kontrolery iMod Komputery przemysłowe NPE Komputery przemysłowe BOX Serwery iModCloud Konwertery IoT Konwertery MBus Czujniki ZigBee Akcesoria`
+  - `+Wi-Fi ZigBee Modemy`
+  - `-Konwertery Moduły przekaźnikowe Sterowniki PLC Mierniki Serwery portów szeregowych Sterowniki komunikacyjne Modbus RTU TCP Moduły kondycjonujące Rozproszone we`
+  - `-Serwery portów Terminale Konwertery Switche`
+- SB-415 a2s.pl · news_2（html）：内容变化：+257 −5 行
+  - `-Komputery przemysłowe NPE Kontrolery iMod Komputery przemysłowe BOX Serwery iModCloud Konwertery IoT Konwertery MBus Czujniki ZigBee Akcesoria`
+  - `-ZigBee Wi-Fi Modemy`
+  - `+Kontrolery iMod Komputery przemysłowe NPE Komputery przemysłowe BOX Serwery iModCloud Konwertery IoT Konwertery MBus Czujniki ZigBee Akcesoria`
+  - `+Wi-Fi ZigBee Modemy`
+  - `-Konwertery Moduły przekaźnikowe Sterowniki PLC Mierniki Serwery portów szeregowych Sterowniki komunikacyjne Modbus RTU TCP Moduły kondycjonujące Rozproszone we`
+  - `-Serwery portów Terminale Konwertery Switche`
+- SB-416 abcv.pl · home（html）：内容变化：+1321 −0 行
+  - `+Gniazda pozostałe`
+  - `+Obudowy do rejestratorów`
+  - `+Metalowe natynkowe`
+  - `+Metalowe podtynkowe`
+  - `+Telekomunikacyjne`
+  - `+Obudowy z tworzywa`
+- SB-418 atel.com.pl · home（html）：内容变化：+75 −75 行
+  - `-Czwartek, 3 grudnia`
+  - `+Piątek, 4 grudnia`
+  - `+SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC`
+  - `+Przewody koncentryczne H155, RG174, RG213, RG58, RG59, RG6`
+  - `+Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS`
+  - `+Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"`
+- SB-418 atel.com.pl · sitemap（sitemap）：新增 820 条： www.atel.com.pl； ofirmie.php； partnerzy_handlowi.php； rekomendacje.php； wspolpraca.php； wspieramy.php； srodowisko.php； siedziba_glowna.php…
+- 更新 17 条：produkt.php?hash=08346（2026-12-01 → 2026-12-02）；produkt.php?hash=08861（2026-12-01 → 2026-12-02）；produkt.php?hash=08860（2026-12-01 → 2026-12-02）；produkt.php?hash=04702（2026-12-01 → 2026-12-02）；produkt.php?hash=04701（2026-12-01 → 2026-12-02）；produkt.php?hash=07760（2026-12-01 → 2026-12-02）；produkt.php?hash=04933（2026-12-01 → 2026-12-02）；produkt.php?hash=08347（2026-12-01 → 2026-12-02）
+- SB-420 cdr.pl · home（html）：内容变化：+33 −33 行
+  - `+185,67 zł`
+  - `+228,37 zł z VAT`
+  - `+MikroTik L41G-2axD hAP ax lite bezprzewodowy router AX574 (Wi-Fi 6), 4x GE`
+  - `+60,34 zł`
+  - `+74,22 zł z VAT`
+  - `+Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT`
+- SB-420 cdr.pl · sitemap（sitemap）：新增 820 条： k976,access-pointy-routery-systemy-bezprzewodowe-hotspot-ubiquiti-unifi-unifi-cloud-keys-g； k977,access-pointy-routery-systemy-bezprzewodowe-hotspot-ubiquiti-unifi-unifi-punkty-doste； k978,access-pointy-routery-systemy-bezprzewodowe-hotspot-ubiquiti-unifi-unifi-switche.html； k979,access-pointy-routery-systemy-bezprzewodowe-hotspot-ubiquiti-unifi-unifi-switche-unif； k980,access-pointy-routery-systemy-bezprzewodowe-hotspot-ubiquiti-unifi-unifi-switche-unif； k981,access-pointy-routery-systemy-bezprzewodowe-hotspot-grandstream-gwn.html； k982,access-pointy-routery-systemy-bezprzewodowe-hotspot-grandstream-gwn-gwn-punkty-dostep； k983,access-pointy-routery-systemy-bezprzewodowe-hotspot-grandstream-gwn-gwn-switche.html…
+- SB-423 es-france.com · home（html）：内容变化：+468 −1 行
+  - `-LITEMA`
+  - `+LITEMAX`
+  - `+LITEPOINT`
+  - `+LONGER PUMP`
+  - `+Longsys`
+  - `+LOVIBOND COLOUR`
+- SB-423 es-france.com · news_1（html）：内容变化：+19 −19 行
+  - `+Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz`
+  - `+Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour...`
+  - `+Comment analyser les défauts d'interopérabilité entre véhicules et bornes de recharge ?`
+  - `+Découvrez l'EVCA interop de comemso pour analyser les communications EV/EVSE, identifier les anomalies et vérifier la...`
+  - `-GRAS 246AQ : microphone acoustique avec vérification à distance`
+  - `-Découvrez le GRAS 246AQ, microphone acoustique à incidence aléatoire avec SysCheck2 pour vérifier à distance...`
+- SB-423 es-france.com · news_2（html）：内容变化：+4 −4 行
+  - `+Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz`
+  - `+Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour...`
+  - `+Comment analyser les défauts d'interopérabilité entre véhicules et bornes de recharge ?`
+  - `+Découvrez l'EVCA interop de comemso pour analyser les communications EV/EVSE, identifier les anomalies et vérifier la...`
+  - `-GRAS 246AQ : microphone acoustique avec vérification à distance`
+  - `-Découvrez le GRAS 246AQ, microphone acoustique à incidence aléatoire avec SysCheck2 pour vérifier à distance...`
+- SB-425 gsginternational.com · home（html）：内容变化：+7 −7 行
+  - `-KLIS IPCAM - 4K - USB`
+  - `-Bullet Camera`
+  - `-Scopri`
+  - `-Osmond Adaptive Recognition`
+  - `-Lettore automatico di passaporti con autenticazione`
+  - `+Security Center`
+- SB-425 gsginternational.com · sitemap（sitemap）：新增 147 条：2019-02-19T17:23:13 arh_smartcamera.pdf；2019-02-27T08:59:25 infosheet_thrulink_rev1603a.pdf；2019-03-07T10:09:57 lt_800gbtme_en.pdf；2019-04-02T11:00:15 security_center___programma_corsi.pdf；2019-05-13T10:12:14 specsheet_spb_series_rev1804.pdf；2019-04-17T10:09:28 the_swarm_module_rv2.0.pdf；2019-08-02T07:23:48 novita-security-center-5-7-n-157.html；2019-08-02T07:23:48 calendario-corsi-genetec-2018-n-156.html…
+- SB-427 longlinenetwork.com · home（html）：内容变化：+9 −9 行
+  - `-XFP CWDM LL 40KM-2`
+  - `-Indoor Fiber Cable`
+  - `-ST-LC MM DX Optical Patch Cord`
+  - `+LC/UPC-LC/UPC OM3/OM4 DX 2.0mm LSZH 5M`
+  - `+QSFP28 ER4 Lite LL 30KM`
+  - `+XFP LL 80KM`
+- SB-428 media-konwertery.pl · home（html）：内容变化：+100 −97 行
+  - `+Fibrain FGMS-S31L-020-E`
+  - `+261,74 zł`
+  - `+zoom`
+  - `+Gwarancja: 2 lata`
+  - `+Ilość:`
+  - `+Kup teraz`
+- SB-429 murrelektronik.de · youtube（youtube_handle）：新增 2 条：2026-12-03T16:17:02 uKonn-X Creaited Launch at SPS 2026；2026-12-03T16:02:46 uKonn-X Installation
+- 消失 2 条（RSS 窗口滚动属正常）：One for all – Modlight60 Pro RGB IO-Link signal to；IO-Link Hubs EN with Subtitles
+- SB-430 pro-tek.pro · home（html）：内容变化：+675 −71 行
+  - `-Sonar Громкоговорители`
+  - `-Моноблоки`
+  - `-Система на базе SRG-3220`
+  - `-Размещение оборудования`
+  - `-Системы обратной свзяи`
+  - `-IP система на SPC-8FN`
+- SB-432 qubix.it · home（html）：内容变化：+271 −1 行
+  - `-Multimo`
+  - `+Multimodali 50/125 OM3-OM4 (14)`
+  - `+Multimodali 62,5/125 (3)`
+  - `+Terminazione fibra ottica per cavi con armatura dielettrica (15)`
+  - `+Terminazione fibra ottica per cavi con armatura metallica (15)`
+  - `+FTTx (107)`
+- SB-432 qubix.it · news_1（html）：内容变化：+476 −1 行
+  - `-Aprile`
+  - `+Aprile 2019`
+  - `+Marzo 2019`
+  - `+Febbraio 2019`
+  - `+Dicembre 2018`
+  - `+Novembre 2018`
+- SB-434 s-connect.es · home（html）：内容变化：+7 −5 行
+  - `+Gateway LoRaWAN industrial serie WISE-6610 de Advantech`
+  - `+Gateway de red privada Advantech WISE-3610 Wireless IoT LoRa`
+  - `+Milesight UG65-L04EU-868M-EA - LoRaWAN Gateway semi-industrial`
+  - `+0,00 €*`
+  - `+Milesight UG63 - Mini LoRaWAN Gateway`
+  - `-Milesight UG63 - Mini LoRaWAN Gateway`
+- SB-438 CTCU · news_2（html）：内容变化：+4 −2 行
+  - `-中文 (繁體) English`
+  - `+中文 (繁體)`
+  - `+English`
+  - `-CTC Union 依據 CRA 規定，含數位元件產品 (Products with Digital Elements) 的製造商，在知悉遭積極利用的漏洞或符合規範的重大資安事件後，須依規定時限進行通報，包括24小時內提出早期預警，以及後續通知與最終報告。相關要求進一步將產品上市後的漏洞管理、事件應變與主管機關通報納`
+  - `+CTC Union`
+  - `+依據 CRA 規定，含數位元件產品 (Products with Digital Elements) 的製造商，在知悉遭積極利用的漏洞或符合規範的重大資安事件後，須依規定時限進行通報，包括24小時內提出早期預警，以及後續通知與最終報告。相關要求進一步將產品上市後的漏洞管理、事件應變與主管機關通報納入製造商的法定資安責`
+- SB-442 Optima Soft · sitemap（sitemap）：新增 818 条：2026-04-24T09:50:52 tr；2026-04-24T09:50:52 en；2026-04-24T09:50:52 fr；2026-04-24T09:50:52 ru；2026-04-24T09:50:52 es；2026-04-24T09:50:52 ar；2026-04-24T12:08:52 parking-barriers；2026-04-24T12:08:52 barrieres-de-parking-individuelles…
+- SB-444 Tritonsystems spol. s r.o. · home（html）：内容变化：+1 −0 行
+  - `+Terms and Conditions`
+- SB-444 Tritonsystems spol. s r.o. · news_1（html）：内容变化：+1 −0 行
+  - `+Terms and Conditions`
+- SB-445 aicom.pl · sitemap（sitemap）：新增 820 条：2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-lc-lc,list,601,1；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-lc-scapc,list,60；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-sc-lc,list,603,1；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-sc-sc,list,604,1；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-sc-scapc,list,60；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-jednomodowe-scapc-scapc,list；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-wielomodowe,list,586,1；2026-12-03 kable-i-przewody-kable-swiatlowodowe-polaczeniowe-patch-cordy-wielomodowe-lc-lc,list,607,1…
+- 更新 80 条：dla-data-center,list,317,1（2026-12-02 → 2026-12-03）；dla-data-center-system-hds,list,332,1（2026-12-02 → 2026-12-03）；dla-data-center-system-kasetowy,list,331,1（2026-12-02 → 2026-12-03）；drukarki-i-akcesoria-dymo,list,728,1（2026-12-02 → 2026-12-03）；drukarki-i-akcesoria-dymo-akcesoria,list,730,1（2026-12-02 → 2026-12-03）；drukarki-i-akcesoria-dymo-drukarki,list,729,1（2026-12-02 → 2026-12-03）；drukarki-i-akcesoria-dymo-tasmy,list,731,1（2026-12-02 → 2026-12-03）；inteligentny-system-zarzadzania-ipms,list,476,1（2026-12-02 → 2026-12-03）
+- SB-446 amatek.su · sitemap（sitemap）：新增 820 条：2015-09-01 nachalo_prodaz；2015-10-30 amatek_sfitex；2016-02-05 registratori_ar-hf164_ar-hf16164；2016-03-01 amatek_ac-as205v；2016-03-18 mips2016；2016-03-28 news-13；2016-03-28 news-14；2016-04-25 news-15…
+- 更新 7 条：amatek.su（2026-12-03 → 2026-12-04）；catalog（2026-12-03 → 2026-12-04）；new（2026-12-03 → 2026-12-04）；lens（2026-12-03 → 2026-12-04）；m12（2026-12-03 → 2026-12-04）；dopolnitelnoe（2026-12-03 → 2026-12-04）；ptz-controller（2026-12-03 → 2026-12-04）
+- SB-452 espuk.com · sitemap（sitemap）：新增 803 条：2026-12-04 RC228BW；2026-12-04 RC228TB；2026-12-04 RC228TW；2026-12-04 HC428BB；2026-12-04 HC428BW；2026-12-04 HC428TB；2026-12-04 HC428TW；2026-12-04 HC528FBW…
+- 更新 80 条：A1ECP（2026-12-03 → 2026-12-04）；A1ECPCVR（2026-12-03 → 2026-12-04）；A1ECPKEY（2026-12-03 → 2026-12-04）；A1EXIT（2026-12-03 → 2026-12-04）；A1IPDSM1（2026-12-03 → 2026-12-04）；A1IPKB（2026-12-03 → 2026-12-04）；A1IPKW（2026-12-03 → 2026-12-04）；A1IPMB（2026-12-03 → 2026-12-04）
+- SB-455 maxlink.cz · home（html）：内容变化：+9 −9 行
+  - `+ML-S31D-3-HPE MaxLink 1.25G SFP optický HP modul, SM, 1310nm, 3km, 2x LC konektor, DDM, HPE kompatibilní`
+  - `+Maxlink ML-S31D-3-HPE je 1.25G SFP modul s 1310nm vlnovou délkou, dvěmi LC konektory a maximální vzdáleností 3km po singlemode optickém vlákně. SFP modul podpo`
+  - `+10GBT-1-WM MaxLink aktivní PoE injektor 10G`
+  - `+Maxlink 10GBT-1-WM je jednoduchý aktivní PoE injektor s podporou standardů 802.3af/at/bt a také 10G ethernetu (10/100M/1/2.5/10G). Je vybaven dvojicí stíněných`
+  - `+ML-S+2733-10-HPE MaxLink 10G SFP+ optický HP modul, WDM(BiDi), SM, Tx 1270/Rx1330nm, 10km, 1x LC konektor, DDM, HPE kompatibilní`
+  - `+Maxlink ML-S+2733-10-HPE je 10G SFP+ WDM modul s vlnovou délkou Tx 1270 / Rx 1330, jedním LC konektorem a maximální vzdáleností 10km po singlemode optickém vlá`
+- SB-455 maxlink.cz · sitemap（sitemap）：新增 820 条： product； product； product； product； product； product； product； product…
+- SB-459 ssdcam.ru · home（html）：内容变化：+29 −31 行
+  - `-Домофония`
+  - `-Вызывная панель SSD-1190CR черный`
+  - `-Антивандальная вызывная панель`
+  - `-Матрица 1/2.7 CMOS 1080P`
+  - `-Считыватель ключей MIFARE`
+  - `-Кодонаборная панель`
+- SB-459 ssdcam.ru · telegram（html）：内容变化：+10 −10 行
+  - `-989 views`
+  - `+990 views`
+  - `-936 views`
+  - `+937 views`
+  - `-805 views`
+  - `+806 views`
+- SB-462 Eter biometric technologies Sr · youtube（youtube_handle）：新增 1 条：2026-12-03T05:45:44 Hikvision SMB Coverged Solution
+- 消失 1 条（RSS 窗口滚动属正常）：Hikvision Acoustic Lab
+- SB-465 Koza · sitemap（sitemap）：新增 820 条：2017-07-04T16:22:40 1-amper-adaptor；2017-07-25T14:24:29 bft-moovi-30-otopark-bariyer-sistemi；2017-06-08T15:20:45 everday-ev-1120-kartli-ve-sifreli-kapi-acma-cihazi；2017-08-04T17:11:50 gl-305-pan-motor；2017-07-27T11:39:15 gl-601-kamera-muhafazasi；2017-12-04T11:17:15 gl001；2017-06-14T14:44:51 fd-200-yuz-tanima-sistemi；2019-03-29T14:32:09 kodicom-kd-2104ts-c-4-kanal-xvr-kayit-cihazi…
+- SB-470 asm.cz · home（html）：内容变化：+178 −1 行
+  - `+CSAT - Nová značka v nabídce`
+  - `-Jsme vždy připraveni podat pomocnou ruku. Těžit můžete z maximální podpory či exkluzivní nabídky na míru, s ohledem n`
+  - `+Jsme vždy připraveni podat pomocnou ruku. Těžit můžete z maximální podpory či exkluzivní nabídky na míru, s ohledem na vaši marži v konečných cenách. Samozřejm`
+  - `+Kontaktovat obchodníka`
+  - `+Odborná školení`
+  - `+Na našich odborných školeních a workshopech získáte znalosti a dovednosti, které využijete jak ve stávajících, tak budoucích projektech.`
+- SB-475 cctvdepo.com · home（html）：内容变化：+2 −2 行
+  - `-50,89`
+  - `+51,00`
+  - `-© 2026 Dokuzbit™ All Rights Reserved. v3.0.0 @ 12/3/2026`
+  - `+© 2026 Dokuzbit™ All Rights Reserved. v3.0.0 @ 12/4/2026`
+- SB-478 eurocamguvenlik.com.tr · home（html）：内容变化：+401 −10 行
+  - `+PROXİMİTY MAVİ ANAHTARLIK 125Khz (BONCUK)`
+  - `+Bayilere Özel`
+  - `+−`
+  - `+1`
+  - `++`
+  - `+♥`
+- SB-478 eurocamguvenlik.com.tr · sitemap（sitemap）：新增 820 条：2026-12-04 urun.php?id=1718；2026-12-04 urun.php?id=1652；2026-12-04 urun.php?id=1651；2026-12-04 urun.php?id=1650；2026-12-04 urun.php?id=1649；2026-12-04 urun.php?id=1648；2026-12-04 urun.php?id=1647；2026-12-04 urun.php?id=1646…
+- 更新 80 条：eurocamguvenlik.com.tr（2026-12-02 → 2026-12-04）；urunler.php（2026-12-02 → 2026-12-04）；hizmetlerimiz.php（2026-12-02 → 2026-12-04）；markalarimiz.php（2026-12-02 → 2026-12-04）；hakkimizda.php（2026-12-02 → 2026-12-04）；vizyonumuz.php（2026-12-02 → 2026-12-04）；misyonumuz.php（2026-12-02 → 2026-12-04）；garanti.php（2026-12-02 → 2026-12-04）
+- SB-490 radioteknoloji.com.tr · sitemap（sitemap）：新增 243 条：2026-07-08T11:16:06 ilgaz-belediye-bakanmz-sayn-mehmet-ztrk-irketimizde-arladk；2026-07-08T08:13:19 saha-expo-2026-youn-katlmla-tamamland；2025-12-30T17:30:00 mutlu-yillar-happy-new-year；2025-10-25T14:12:29 akilli-mobil-haberlesme-cozumu-drive；2025-10-10T05:14:00 standmza-yogun-ilgi；2025-10-08T07:01:00 isp-internet-servis-salayc-firmalarn-tercihi-infinet-wireless；2025-09-15T19:25:00 endustriyel-mobil-kablosuz-ag-cozumu-astradrive-web-semineri-tamamlandi；2025-08-08T03:01:00 idef-2025-yogun-katilimla-tamamlandi…
+- 更新 15 条：www.radioteknoloji.com.tr（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；products（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；brands（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；categories（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；blog（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；news（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；solutions（2026-12-03T00:58:58 → 2026-12-04T03:34:47）；about（2026-12-03T00:58:58 → 2026-12-04T03:34:47）
+- SB-505 eso.co.th · home（html）：内容变化：+3 −3 行
+  - `-2,669,009`
+  - `+2,672,312`
+  - `-87`
+  - `+592`
+  - `-90`
+  - `+136`
+- SB-505 eso.co.th · sitemap（sitemap）：新增 793 条： www.eso.co.th；2022-08-13T00:00:24 contactus；2022-08-13T00:01:49 support；2022-08-14T14:09:23 service；2022-08-18T23:54:59 soleinoid；2022-08-23T00:55:10 solenoidpu220ar；2022-08-23T00:59:07 2-way-assisted-lift；2022-08-23T02:00:24 2-way-pilot-acting…
+- SB-505 eso.co.th · news_1（html）：内容变化：+3 −3 行
+  - `-2,669,011`
+  - `+2,672,313`
+  - `-89`
+  - `+593`
+  - `-92`
+  - `+137`
+- SB-505 eso.co.th · news_2（html）：内容变化：+3 −3 行
+  - `-2,669,012`
+  - `+2,672,314`
+  - `-90`
+  - `+594`
+  - `-93`
+  - `+138`
+- SB-505 eso.co.th · youtube（youtube_handle）：新增 1 条：2026-12-03T14:33:01 HMI WECON Tutorial EP28 | Multi Language สอนทำ HMI แสดงผลหลายภาษา พร้อมปุ่มเปลี่ยนภาษา
+- 消失 1 条（RSS 窗口滚动属正常）：HMI WECON Tutorial EP24 | แปลงไฟล์ Database จาก HM
+- SB-506 fibertek-ap.com · sitemap（sitemap）：新增 303 条：2024-09-23T11:46:54 ethernet-network-ethernet-cable-unshielded-category-6-ethernet-cable；2024-09-23T11:46:54 ethernet-network-ethernet-cable-unshielded-category-6a-ethernet-cable；2024-09-23T11:46:54 ethernet-network-ethernet-cable-shielded-category-6a-ethernet-cable；2024-09-23T11:46:54 ethernet-network-ethernet-patch-panel；2024-09-23T11:46:54 ethernet-network-ethernet-patch-panel-rack-mount-ethernet-patch-panel；2024-09-23T11:46:54 ethernet-network-ethernet-patch-panel-din-rail-mount-ethernet-patch-panel；2024-09-23T11:46:54 ethernet-network-ethernet-patch-cords；2024-09-23T11:46:54 ethernet-network-ethernet-patch-cords-cat-6-ethernet-patch-cords…
+- SB-511 rivershop.co.kr · home（html）：内容变化：+2 −2 行
+  - `-넥시 VGA to HDMI 케이블`
+  - `+넥시 USB 3.1 C타입 to HDMI MHL 케이블`
+  - `-판매가 : 7,600원`
+  - `+판매가 : 10,700원`
+- SB-511 rivershop.co.kr · sitemap（sitemap）：新增 820 条：2025-08-22T11:36:30 rivershop.co.kr；2025-08-20T15:16:15 company.html；2025-08-20T15:16:15 agreement.html；2025-08-20T15:16:15 privacy.html；2025-11-27T11:30:48 1；2025-08-22T10:37:14 51；2025-08-22T10:43:30 52；2025-05-20T14:03:53 57…
+- 更新 1 条：123（2026-11-23T17:34:39 → 2026-12-03T11:24:47）
+- SB-515 3tel.com.sg · sitemap（sitemap）：新增 155 条：2021-05-19T12:41:10 acm-k3r；2021-05-19T12:41:47 acm-y280-5bolts；2021-05-19T12:41:58 acm-y280u；2021-05-19T12:42:11 acm-y280zl；2021-05-19T12:42:31 acm-y806-7a；2021-05-19T12:42:49 acm-y806-7a-battery；2021-05-19T12:43:33 hus726t6tale6l4；2021-05-19T12:43:48 wd20purx-78…
+- SB-520 abctech.cz · home（html）：内容变化：+64 −64 行
+  - `-Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch kabel, 0.2m, černý, 10-pack`
+  - `-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Bal`
+  - `-487 Kč bez DPH`
+  - `-589 Kč s DPH`
+  - `-Novinka`
+  - `-Porovnat`
+- SB-521 aceonline.co.uk · sitemap（sitemap）：新增 820 条：2024-04-17 ace-44cm-zone-1-elliptical-dish-17-p.asp；2026-05-13 blake-adaptor-bracket-kit-for-mk4-dishes-19-p.asp；2026-05-13 blake-straight-6ft-x-125in-x-18g-aluminium-alloy-pole-23-p.asp；2026-05-13 blake-cranked-6ft-x-125in-x-18g-aluminium-alloy-pole-24-p.asp；2026-05-13 blake-straight-6ft-x-1in-x-18g-aluminium-alloy-pole-25-p.asp；2026-05-13 blake-straight-heavy-duty-6ft-x-125in-x-16g-aluminium-alloy-pole-26-p.asp；2026-05-13 blake-cranked-6ft-x-125in-x-16g-aluminium-alloy-pole-27-p.asp；2026-05-13 blake-straight-8ft-x-15in-x-16g-aluminium-alloy-pole-28-p.asp…
+- 更新 10 条：aceonline.co.uk（2026-12-02 → 2026-12-04）；sitemap.asp（2026-12-02 → 2026-12-04）；terms.asp（2026-12-02 → 2026-12-04）；about-us-1-w.asp（2026-12-02 → 2026-12-04）；contact-us-2-w.asp（2026-12-02 → 2026-12-04）；catalogue-downloads-4-w.asp（2026-12-02 → 2026-12-04）；new-customer-registration-25-w.asp（2026-12-02 → 2026-12-04）；online-user-registration-26-w.asp（2026-12-02 → 2026-12-04）
+- SB-524 armadi-rack.it · sitemap（sitemap）：新增 820 条：2025-02-18 149-quadri-elettrici；2026-11-03 311-attrezzi；2026-11-11 387-fibra-ottica；2026-11-11 ?p=2；2026-11-11 ?p=3；2026-11-11 ?p=4；2026-09-14 120-telai-subracks；2025-10-23 2-armadi-rack-19-pollici…
+- 更新 78 条：www.armadi-rack.it（2026-12-02 → 2026-12-04）；1-rack-19（2026-12-02 → 2026-12-04）；423-subrack（2026-12-02 → 2026-12-04）；240-box-per-elettronica（2026-12-02 → 2026-12-04）；278-networking（2026-12-02 → 2026-12-04）；279-periferiche-di-rete（2026-12-02 → 2026-12-04）；300-networking-wireless（2026-12-02 → 2026-12-04）；?p=2（2026-12-02 → 2026-12-04）
+- SB-526 automationstore.it · home（html）：内容变化：+2 −2 行
+  - `-One moment, please...`
+  - `-Please wait while your request is being verified...`
+  - `+请稍候…`
+  - `+正在验证您的请求，请稍候…`
+- SB-531 dynamode.co.uk · home（html）：内容变化：+522 −5 行
+  - `-XOF`
+  - `-Fr |`
+  - `+XAF`
+  - `+CFA |`
+  - `-XOF`
+  - `-Fr |`
+- SB-532 eclipsecctv.com · home（html）：内容变化：+1 −1 行
+  - `-0`
+  - `+-4`
+- SB-532 eclipsecctv.com · sitemap（sitemap）：新增 671 条：2026-11-25 ECL-ACC890-Sealed-EZ-PASS-Outdoor-Card-Reader_p_67.html；2026-11-25 ECL-ACC910-weigand-proximity-card-reader_p_68.html；2026-11-25 ECL-ACC960--Outdoor-Card-Reader-with-Keyboard-Display-Metal-Case_p_74.html；2026-11-25 ECL-ACC970-Advanced-Card-Reader-with-Keypad-LEDs-LCD-Display-Metal-CaseECL-ACC970_p_75.htm；2026-11-25 ECL-ACC980-Outdoor-Illuminated-Proximity-Card-Reader_p_76.html；2026-11-25 ECL-ACC220A-Proximity-Card_p_77.html；2026-11-25 ECL-ACC225-Proximity-Card_p_78.html；2026-11-25 ECL-ACC230-Keyfob-Proximity-Tag_p_79.html…
+- SB-534 elfcams.com · home（html）：内容变化：+43 −7 行
+  - `-66,66 € Le prix initial était : 66,66 €. 58,33 € Le prix actuel est : 58,33 €.`
+  - `+79,99 € Le prix initial était : 79,99 €. 69,99 € Le prix actuel est : 69,99 €.`
+  - `-208,33 € Le prix initial était : 208,33 €. 183,33 € Le prix actuel est : 183,33 €.`
+  - `+249,99 € Le prix initial était : 249,99 €. 219,99 € Le prix actuel est : 219,99 €.`
+  - `-249,99 € Le prix initial était : 249,99 €. 215,83 € Le prix actuel est : 215,83 €.`
+  - `+299,99 € Le prix initial était : 299,99 €. 258,99 € Le prix actuel est : 258,99 €.`
+- SB-534 elfcams.com · news_1（html）：内容变化：+5 −1 行
+  - `+Commandez sur iPhone`
+  - `+Elfcam`
+  - `+Achetez fibre, SFP & réseau`
+  - `+Obtenir sur l'App Store`
+  - `-©2018 - 2026 ELFCAM FR Tous droits réservés. v10.15.17`
+  - `+©2018 - 2026 ELFCAM FR Tous droits réservés. v10.17.9`
+- SB-537 htvision.ru · home（html）：首轮基线
+- SB-539 ipcomm.de · sitemap（sitemap）：新增 767 条： sheet.html； sheet.html； sheet.html； sheet.html； sheet.html； sheet.html； cs_Manual_2_2_DE.pdf； cs_Datenblatt_2_1_5_DE.pdf…
+- SB-541 kbcnetworks.com · home（html）：内容变化：+52 −8 行
+  - `-Navigating the IP Migration Challenge at Sea`
+  - `-KBC eCopper™ Ethernet over Coax provided the critical transmission layer, enabling IP video, PTZ control, and PoE++ over the ship’s existing coaxial cabling re`
+  - `+Real-Time Traffic Control and`
+  - `+Smart City Objectives`
+  - `+ThruLink™ provided a simple, secure, and cost-effective integrated solution for growth in Kuwait. Integration included traffic enforcement and ANPR camera syst`
+  - `-Real-Time Traffic Control and`
+- SB-541 kbcnetworks.com · news_1（html）：内容变化：+392 −2 行
+  - `-Message`
+  - `+Email`
+  - `-Luxem`
+  - `+Luxembourg`
+  - `+Macao`
+  - `+Macedonia`
+- SB-541 kbcnetworks.com · news_2（html）：内容变化：+2 −2 行
+  - `-Name`
+  - `+Last Name`
+  - `-Name`
+  - `+Email`
+- SB-546 ness.com.au · sitemap（sitemap）：新增 820 条：2024-11-07 home-security；2023-08-20 self-contained；2023-08-20 premium-security；2024-10-07 wireless-security；2024-06-05 tecom-all；2024-08-28 tecom-panels；2022-04-18 tecom-keypads；2022-04-18 tecom-interfaces…
+- 更新 4 条：ness.com.au（2026-12-01 → 2026-12-03）；search（2026-12-01 → 2026-12-03）；contactus（2026-12-01 → 2026-12-03）；blog（2026-12-01 → 2026-12-03）
+- SB-550 reichelt.com · home（html）：内容变化：+12 −10 行
+  - `-United States`
+  - `+United Kingdom`
+  - `-€25.76`
+  - `+€5.95`
+  - `-129. 90`
+  - `+36, 95`
+- SB-552 securevision.com.sg · sitemap（sitemap）：新增 168 条：2026-07-02 cctv-cable-upgrade；2026-07-02 cctv-pdpa-compliance；2026-07-02 cctv-retail-analytics；2026-07-02 cctv-system-components；2026-07-02 cctv-vs-alarm；2026-07-02 choose-intercom-for-home；2026-07-02 compare-security-integrators；2026-07-02 condo-intercom-upgrade…
+- SB-555 tacel.ca · sitemap（sitemap）：新增 670 条： en； fr； contact； contact； news； news； all； all…
+- SB-557 ubitron.co.kr · news_1（html）：内容变化：+4 −4 行
+  - `-3,351`
+  - `+3,353`
+  - `-920`
+  - `+922`
+  - `-896`
+  - `+901`
+- SB-560 womaster.eu · sitemap（sitemap）：新增 820 条：2025-09-09 download_51_186.htm；2025-09-09 download_51_187.htm；2025-09-09 download_51_190.htm；2025-09-09 download_51_192.htm；2025-09-09 download_52_114.htm；2025-09-09 download_52_119.htm；2025-09-09 download_52_129.htm；2025-09-09 download_52_130.htm…
+- SB-561 zoomlinenetwork.com · home（html）：内容变化：+93 −1 行
+  - `-Zoom line Networks Technology is one of the fastest growing IT, Networking & Security solutions distributor of Premium-quality products & renowned brands in th`
+  - `+Zoom line Networks Technology is one of the fastest growing IT, Networking & Security solutions distributor of Premium-quality products & renowned brands in th`
+  - `+Address List`
+  - `+P.O Box No: 242042, Computer Street IT Center-49, Dubai - United Arab Emirates`
+  - `++971 55 378 6444`
+  - `++971 4325 7866`
+- SB-561 zoomlinenetwork.com · news_1（html）：内容变化：+102 −1 行
+  - `-Ubiquiti for Small Business vs. Enterprise: Which Product L`
+  - `+Ubiquiti for Small Business vs. Enterprise: Which Product Line Actually Fits?`
+  - `+5 Structured Cabling Installation Mistakes That Cost Businesses Later`
+  - `+Why UAE Contractors Are Choosing Ramcro Over Other European Cable Brands`
+  - `+Aruba Instant On Access Points: An Affordable Wi-Fi Solution for Small Businesses in Dubai`
+  - `+Wall-Mount vs. Floor-Standing Racks: Which Fits Your Office or Data Center?`
+- SB-566 PCG Bilgisayar LTD.STI. · home（html）：内容变化：+253 −44 行
+  - `-PCG Bilgisayar | Gigabyte Enterprise Türkiye Distribütörü`
+  - `+GIGABYTE Enterprise Türkiye Distribütörü & NVIDIA Compute Partner | PCG Bilgisayar`
+  - `-Endüstriyel & AI`
+  - `+Edge AI & Endüstriyel`
+  - `-Destek`
+  - `+Destek Garanti Sorgula`
+- SB-566 PCG Bilgisayar LTD.STI. · news_1（html）：内容变化：+7 −4 行
+  - `-Endüstriyel & AI`
+  - `+Edge AI & Endüstriyel`
+  - `-Destek`
+  - `+Destek Garanti Sorgula`
+  - `-Endüstriyel & AI`
+  - `+Edge AI & Endüstriyel`
+- SB-566 PCG Bilgisayar LTD.STI. · news_2（html）：内容变化：+7 −4 行
+  - `-Endüstriyel & AI`
+  - `+Edge AI & Endüstriyel`
+  - `-Destek`
+  - `+Destek Garanti Sorgula`
+  - `-Endüstriyel & AI`
+  - `+Edge AI & Endüstriyel`
+- SB-569 cablematic.com · home（html）：首轮基线
+- SB-576 matrix.es · intel_news_es（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-581 sheildify.com · news_1（html）：内容变化：+458 −1 行
+  - `-M`
+  - `+Multimeters`
+  - `+Thermometers`
+  - `+Anemometers`
+  - `+Guages`
+  - `+Radiographic Accessories`
+- SB-589 bydemes.com · home（html）：内容变化：+16 −16 行
+  - `+DAHUA-5663`
+  - `+DHI-DSSUltimate8-IP Speaker-Device-License`
+  - `+Expansion licence for IP s...`
+  - `+View price`
+  - `+DAHUA-5662`
+  - `+DHI-DSSUltimate8-Video-Channel-License`
+- SB-593 ibdglobal.com · home（html）：内容变化：+2 −2 行
+  - `+Contact us`
+  - `+Contact us`
+  - `-​Ya está aquí el Black Friday en IBD Global`
+  - `-¡COMPRAR AHORA!`
+- SB-593 ibdglobal.com · sitemap（sitemap）：新增 818 条： video-dahua-ip-camaras-termicas-51； video-dahua-ip-camaras-termograficas-53； video-dahua-ip-camaras-posicionadores-60； video-dahua-ip-grabadores-1680； video-dahua-ip-grabadores-4ch-61； video-dahua-ip-grabadores-8ch-187； video-dahua-ip-grabadores-16ch-188； video-dahua-ip-grabadores-24-32ch-189…
+- SB-593 ibdglobal.com · news_1（html）：内容变化：+6 −4 行
+  - `+Contact us`
+  - `+Contact us`
+  - `-Ya está aquí el BlackFriday de IBD Global`
+  - `-Aprovecha nuestras ofertas exclusivas del 24 de noviembre al 2 de diciembre y equipa tus proyectos con las mejores marcas de seguridad al mejor precio. 10% des`
+  - `-Nov 24, 2026`
+  - `-Our Blog`
+- SB-593 ibdglobal.com · news_2（html）：内容变化：+5 −3 行
+  - `+Contact us`
+  - `+Contact us`
+  - `-Ya está aquí el BlackFriday de IBD Global`
+  - `-Aprovecha nuestras ofertas exclusivas del 24 de noviembre al 2 de diciembre y equipa tus proyectos con las mejores marcas de seguridad al mejor precio. 10% des`
+  - `-Nov 24, 2026`
+  - `+Disponible Dr. Net: Tu aliado definitivo en Networking para CCTV`
+- SB-594 kmsoltec.com · news_2（html）：内容变化：+11 −11 行
+  - `-383 Views`
+  - `+385 Views`
+  - `-486 Views`
+  - `+488 Views`
+  - `-646 Views`
+  - `+647 Views`
+- SB-595 mpcl.in · news_1（html）：内容变化：+2 −16 行
+  - `-Services Enterprise Computing Solutions`
+  - `-Hyper-Converged Infrastructure HCI`
+  - `-AI Solutions`
+  - `-Networking & Security Solutions`
+  - `-Cyber Security Solutions for Compliance`
+  - `-Data Center`
+- SB-596 optokon.pl · sitemap（sitemap）：新增 178 条：2020-08-04T11:31:37 panele.pdf；2021-02-09T19:05:21 52-sprzegacz-optyczny-sft-p.html；2021-02-09T19:05:21 57-patchcord_sc.html；2021-02-09T19:05:21 61-zlacze_sc.html；2021-02-09T19:05:21 78-adapter-fc.html；2021-02-09T19:05:21 58-patchcord_fc.html；2021-02-09T19:05:21 72-zlacze_lc.html；2021-02-09T19:05:21 80-adapter-sc.html…
+- SB-602 ANIL · home（html）：内容变化：+1 −1 行
+  - `-Lütfen MONİTÖR simgesini işaretleyiniz`
+  - `+Lütfen KEDİ simgesini işaretleyiniz`
+- SB-602 ANIL · news_1（html）：内容变化：+1 −1 行
+  - `-Lütfen MONİTÖR simgesini işaretleyiniz`
+  - `+Lütfen MATKAP simgesini işaretleyiniz`
+- SB-602 ANIL · news_2（html）：内容变化：+104 −1 行
+  - `-Dahua CS4010-8GT-110: Güçlü ve Yönl`
+  - `+Dahua CS4010-8GT-110: Güçlü ve Yönlendirilebilir PoE Switch`
+  - `+Dahua CS4010-8GT-110, 8 PoE bağlantı noktalı ve 110 W PoE bütçeli, kurumlar ve işletmeler için güçlü ve yönlendirilebilir bir PoE switchtir.`
+  - `+Hikvision Markasının Hastaneler İçin Çözümleri: Daha Güvenli ve Verimli Bir Sağlık Sistemi İçin`
+  - `+Hikvision, hastanelerin güvenliğini ve verimliliğini artırırken hastaların mahremiyetini korur.`
+  - `+Fabrikalar İçin Güvenlik ve Verimlilik: Dahua'nın Çözümleri`
+- SB-605 Elkov Elektro · home（html）：内容变化：+1250 −30 行
+  - `+18. 12. od 11.00 hod INVENTURA`
+  - `+Bodová svítidla interiérová`
+  - `-Bodová svítidla interiérová`
+  - `-Prokognitivní LED osvětlení`
+  - `+Prokognitivní LED osvětlení`
+  - `+Žárovková svítidla`
+- SB-607 JTOPTICS · home（html）：内容变化：+8 −8 行
+  - `-1118`
+  - `+1137`
+  - `-9522`
+  - `+9549`
+  - `-12047`
+  - `+12077`
+- SB-607 JTOPTICS · sitemap（sitemap）：新增 658 条：2024-08-02T14:35:58 cs-lc-sm-dx-optical-patch-cable,-4-fiber-cs-upc-lc-upc-single-mode；2024-09-26T04:37:49 1.6t-osfp-xd-dr8-optical-transceiver-pam4-1310nm-500m-2xmtp-mpo-1；2024-08-02T14:37:02 24-fiber-single-mode-breakout-mpo-trunk-cable-24f-mpo-(f)-to-3-x-；2024-01-02T02:13:08 3kw-type-1-portable-electric-car-charger-with-sae-j1772-and-nema-；2024-09-26T12:32:21 800g-qsfp-dd-to-qsfp-dd-dac-cable；2024-07-31T06:32:18 96-fiber-hd-fiber-enclosure-with-glass-cover-1u-rack-mount-hold-u；2023-12-31T04:32:21 ethernet-media-converter-10-100base-tx-to-100base-fx-industrial-grade-single-mode；2023-12-31T04:18:48 lc-connector-cleaning-pen-1.25mm-one-click-cleaner…
+- SB-607 JTOPTICS · news_1（html）：内容变化：+34 −34 行
+  - `-19403`
+  - `+19409`
+  - `-12928`
+  - `+12930`
+  - `-13055`
+  - `+13056`
+- SB-607 JTOPTICS · news_2（html）：内容变化：+154 −2 行
+  - `-12076 View(s)`
+  - `+12079 View(s)`
+  - `-The most common semiconductor photodetector is the pin photodiode, shown schematically in The device structure consists of p and n regions separated by a very`
+  - `+The most common semiconductor photodetector is the pin photodiode, shown schematically in The device structure consists of p and n regions separated by a very`
+  - `+The photodetector is normally designed so that these carriers are generated mainly in the depletion region (the depleted intrinsic region) where most of the in`
+  - `+Representation of a pin photodiode circuit with an applied reverse bias. An incident optical power level decays exponentially inside the device.`
+- SB-609 ablelink.co.th · sitemap（sitemap）：新增 820 条： mcc-mgw13-lfp-40； mc-sfp-t； mcc-mgw15-lfp-20； mcc-mgw13-lfp-20； mc-mgw15-lfp-80； fo-7408h； mc-mgw13-lfp-80； mc-mgw15-lfp-40…
+- SB-611 avanis.de · intel_news_en（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-611 avanis.de · intel_news_de（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-613 cozzmic.com · home（html）：内容变化：+3 −0 行
+  - `+OpenTier Wireless Internet`
+  - `+OpenTier Wireless Internet`
+  - `+OpenTier Wireless Internet`
+- SB-613 cozzmic.com · intel_news_en（rss）：状态变化：HTTP 429 → HTTP 503
+- SB-614 focomm-cabling.com · home（html）：状态变化：OK → HTTP 403
+- SB-614 focomm-cabling.com · sitemap（sitemap）：状态变化：OK → HTTP 403
+- SB-614 focomm-cabling.com · feed_auto（rss）：状态变化：OK → HTTP 403
+- 消失 1 条（RSS 窗口滚动属正常）：โฟคอมม์ ลงนาม MOU กับมหาวิทยาลัยกาฬสินธุ์ เสริมศัก
+- SB-616 intant.kz · home（html）：内容变化：+606 −1 行
+  - `-Полож`
+  - `+Положение фонового изображения:`
+  - `+Применить`
+  - `+Повторять фоновое изображение`
+  - `+no-repeat`
+  - `+repeat`
+- SB-621 lanshack.com · sitemap（sitemap）：新增 820 条： QuickTreX-PRO-System-Pre-Terminated-Fiber-Optic-Assemblies-C534； QuickTreX-PRO-System-Tool-Cases-C540； FlashLight-PAL-QuickTreX-Merchandise-C541； Hand-Tools-C545； Keystone-Jacks-C556； Modular-Plugs-with-Loadbar-C557； Boots-C558； Keystone-Couplers-C559…
+- SB-622 market-telecom.kz · sitemap（sitemap）：新增 820 条： market-telecom.kz；2026-11-09 services；2026-11-09 products；2026-11-09 about_shop；2026-11-09 dostavka；2026-11-09 brands；2026-11-09 oplata；2026-11-09 contact…
+- 更新 1 条：blog（2026-12-02 → 2026-12-04）
+- SB-623 smol-electro.ru · sitemap（sitemap）：新增 87 条：2020-10-16T15:26:57 magistral-70-premium-4-linzy；2020-10-21T14:15:01 svetilnik-prozhektor-prom-180vt；2020-10-21T14:15:31 svetodiodnyye-svetilniki-led；2020-10-21T14:15:31 vstraivayemyye-svetodiodnyye-svetilniki；2020-10-21T14:15:31 ob-ektivy-dlya-videokamer；2020-10-21T14:15:31 nakladnyye-led-svetilniki；2020-10-21T14:15:31 ofisnyye-svetodiodnyye-svetilniki；2020-10-21T14:15:31 aksessuary…
+- 更新 1 条：smol-electro.ru（2026-12-02T01:18:18 → 2026-12-03T01:19:52）
+- SB-624 ubwh.com.au · home（html）：内容变化：+12 −12 行
+  - `-Console Cable`
+  - `-$7.61 $4.57 inc-GST`
+  - `-$6.92 $4.15 ex-GST`
+  - `+UniFi Direct Attach Copper Cable, 3m`
+  - `+$45.01 $43.53 inc-GST`
+  - `+$40.92 $39.57 ex-GST`
+- SB-627 zonagsm.su · sitemap（sitemap）：新增 820 条：2021-10-30T10:59:26 ax-2411y-napravlennaya-vneshnyaya-antenna-wi-fi；2021-10-30T10:59:12 ax-2414y-napravlennaya-vneshnyaya-antenna-wi-fi；2022-07-25T13:45:36 ax-2417y-napravlennaya-vneshnyaya-antenna-wi-f；2022-07-25T13:46:29 ax-2513p-mimo-2x2-panelnaya-4g-lte2600-antenna；2022-07-26T09:11:42 atis-xvr-4104na；-0001-11-30T00:00:0 4g-modem-e3372h；2022-07-25T10:59:17 4g-modem-zte-mf79ru；2020-12-05T15:15:24 lidertelecom-lt-wrs1-3g-4g…
+- SB-634 Hoang Thien An Technology Trad · home（html）：内容变化：+3 −3 行
+  - `-: 2`
+  - `+: 1`
+  - `-: 13`
+  - `+: 9`
+  - `-: 211937`
+  - `+: 212038`
+- SB-638 OPATOV 之前联系过的客户 · home（html）：内容变化：+53 −60 行
+  - `++375 (29) 149-99-67`
+  - `++375 (29) 149-99-67 Офис продаж`
+  - `-По всему сайту`
+  - `-По каталогу`
+  - `-+375 (29) 149-99-67`
+  - `-+375 (29) 149-99-67 Офис продаж`
+- SB-638 OPATOV 之前联系过的客户 · news_1（html）：内容变化：+39 −93 行
+  - `++375 (29) 149-99-67`
+  - `++375 (29) 149-99-67 Офис продаж`
+  - `-По всему сайту`
+  - `-По каталогу`
+  - `-+375 (29) 149-99-67`
+  - `-+375 (29) 149-99-67 Офис продаж`
+- SB-646 artsistem.com · home（html）：内容变化：+13 −13 行
+  - `-Öne Çıkan Marka Intel`
+  - `-560 ürün`
+  - `-Intel Ürünleri`
+  - `-Son Haber Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi`
+  - `-1 Aralık 2026`
+  - `+Öne Çıkan Marka AMD`
+- SB-646 artsistem.com · sitemap（sitemap）：新增 820 条： baskan-mesaji； iletisim； banka-hesaplari； bayilik； kariyer； markalar； kategoriler； haberler…
+- SB-646 artsistem.com · news_1（html）：内容变化：+4 −4 行
+  - `-Sektörden güncel haberler ve analizler ( 77 içerik).`
+  - `+Sektörden güncel haberler ve analizler ( 78 içerik).`
+  - `+İnceleme Dell Pro Precision 9 T4: Çift RTX PRO 6000'li Canavar`
+  - `+Dell Pro Precision 9 T4, çift RTX PRO 6000 GPU ve Intel Xeon 698X ile yerel AI iş yüklerinde dikkat çekici sonuçlar veriyor.`
+  - `+03 Aralık 2026`
+  - `-Sektör Haberi Çin'de Posta Merkezinde İnsansı Robotlar İş Başında`
+- SB-647 arttelekom.com.tr · home（html）：内容变化：+17 −17 行
+  - `+Aastra BP Çağrı Merkezi Çözümleri`
+  - `+Çağrı merkezi uygulamaları müşteri hizmetleri otomasyonu ses iletişim teknolojisi çözümleri....`
+  - `+CCTV Kamera Görüntüleme Sistemleri`
+  - `+Ev, ofis gibi en küçük kapasiteden, kamu ve özel sektör kurumlarının en yüksek kapasitedeki CCTV Kamera çözümleri sunuyoruz....`
+  - `+Giriş Kontrol Sistemleri`
+  - `+Parmak izi giriş sistemi, parmak izi ile açılan kapı, parmak izli kapı kilidi, geçiş kontrol sistemleri çözümleri....`
+- SB-647 arttelekom.com.tr · sitemap（sitemap）：新增 12 条： guvenlik-kamera-sistemleri； apartman-konusma-sistemleri； hirsiz-alarm-sistemleri； goruntulu-iletisim-ve-guvenlik-sistemleri； ip-telefon-santralleri； sayisal-telefon-santrallari； analog-telefon-makineleri； sayisal-telefon-makineleri…
+- SB-648 atelekom.com.tr · home（html）：内容变化：+19 −19 行
+  - `-Hikvision DS-2CD1623G2-LIZSU 2 MP 2.8-12 mm Motorize Varifokal Smart Hybrid Light Bullet IP Kamera`
+  - `-Hikvision DS-2CD2T23G2-2I 2 MP 2.8 mm AcuSense IP Kamera`
+  - `-Hikvision AE-DC5313-C6PRO Araç İçi Kamera`
+  - `-Gigaset PURE 200 – Kablosuz DECT Telefon`
+  - `-Hikvision DS-2CD1T27G2H-LIUF 2 MP 2.8 mm ColorVu Smart Hybrid Light Bullet IP Kamera`
+  - `-Gigaset A415 – Modern Konfor ve Üstün Ses Kalitesi`
+- SB-651 biges.com · sitemap（sitemap）：新增 794 条： VG-8C1E-NVR-I； BLW-H5104-D1； GFE-SWR-LMP； BLW-506CP-R； DG75PLUS； DHI-DSSPRO-CASCADE-LICENS； APR-Z-280； VMS-UP-EVO-SUNL…
+- SB-652 comxus.com · home（html）：内容变化：+468 −124 行
+  - `-Name Name Company`
+  - `-Name *`
+  - `+Name *`
+  - `+Company Email Name`
+  - `-Email Name Name`
+  - `-Name *`
+- SB-652 comxus.com · news_1（html）：内容变化：+445 −247 行
+  - `-Company Name *`
+  - `-Email Name Company`
+  - `+Email Name Company`
+  - `+Company Name *`
+  - `-Name Email Name`
+  - `+Email Name Name`
+- SB-654 davantel.com · feed_auto（rss）：新增 220 条：Thu, 03 Dec 2026 09 Cómo segmentar una red industrial con VLAN y firewall en un router celular；Wed, 02 Dec 2026 09 Los 10 usos principales de los localizadores GPS Teltonika: guía técnica por escenario de ；Tue, 01 Dec 2026 09 Subestación eléctrica: guía de conectividad industrial；Mon, 30 Nov 2026 09 Soporte técnico en la era de la IA: por qué la experiencia humana sigue siendo insustituib；Fri, 27 Nov 2026 09 Seguridad de la conectividad del VDR en redes de puente alineadas con IEC 61162-460；Thu, 26 Nov 2026 09 ¿Qué router 4G industrial usar para la monitorización de sensores?；Tue, 24 Nov 2026 09 RMS Teltonika: guía de gestión remota de routers；Mon, 23 Nov 2026 15 Kyland SICOM3024P vs SICOM3024P-A: guía técnica y tabla comparativa…
+- SB-655 digisol.com · feed_auto（rss）：新增 7 条：Wed, 21 Oct 2026 16 Growth vs Value Stocks: Ratios, Valuation and Backtests；Wed, 21 Oct 2026 16 Good Growth Stocks: Revenue, Margins and Competitive Edge；Wed, 21 Oct 2026 16 Investment Broker Guide: Commissions, Tools and Screeners；Wed, 21 Oct 2026 16 Online Stock Brokerages: Commissions, Features, Security；Wed, 21 Oct 2026 16 Online Trading of Stocks: Brokers, Accounts and Orders；Wed, 21 Oct 2026 16 Options Trading Guide: Volatility, Indicators and Strategy；Wed, 21 Oct 2026 16 Is the Market Open Today? Stock Market Hours Explained
+- 消失 7 条（RSS 窗口滚动属正常）：Fiber-Ready Housing Societies: How Builders Can Pl；What Is a Managed Ethernet Switch?；Digisol Crowns Four System Integrator Champions Un；Digisol Systems Conducts Step Up Training for Part；Digisol Systems Strengthens Channel Footprint at C
+- SB-659 entpa.com.tr · home（html）：内容变化：+1 −1 行
+  - `-20.81.159.35)`
+  - `+172.214.47.244)`
+- SB-659 entpa.com.tr · sitemap（sitemap）：新增 28 条：2013-03-06T14:39:48 (EFM-DR-1A)--(EFM-AL-1A).pdf；2013-03-06T14:40:08 ayy_(EFS2000-ENS2000-EAS2000).pdf；2013-03-06T14:39:48 EA-LAN1.pdf；2013-03-06T14:40:22 EAN3120_Plus.pdf；2013-03-06T14:40:20 EAN3220_Plus.pdf；2013-03-06T14:40:20 EAN3300_Plus.pdf；2013-03-06T14:39:54 EBC900R-M.pdf；2013-03-06T14:39:54 EBC910R.pdf…
+- SB-659 entpa.com.tr · news_1（html）：内容变化：+1 −1 行
+  - `-20.81.159.35)`
+  - `+172.214.47.244)`
+- SB-663 hstn.co.th · home（html）：内容变化：+3 −3 行
+  - `-5,368,816`
+  - `+5,392,298`
+  - `-324`
+  - `+4,443`
+  - `-297`
+  - `+1,196`
+- SB-663 hstn.co.th · sitemap（sitemap）：新增 820 条： www.hstn.co.th； en；2016-11-24T10:07:27 history；2016-11-24T10:07:27 history；2019-07-20T16:41:58 customer-2；2019-07-20T16:41:58 customer-2；2016-11-24T10:14:17 vdo；2016-11-24T10:14:17 vdo…
+- SB-663 hstn.co.th · news_1（html）：内容变化：+58 −1 行
+  - `-ระบบการจัดระดับอันตรายจากไฟไหม้แห่งชาติ ( NFDRS ) ค`
+  - `+ระบบการจัดระดับอันตรายจากไฟไหม้แห่งชาติ ( NFDRS ) คืออะไร`
+  - `+เราใช้รหัสสี 5 ระดับเพื่อช่วยให้สาธารณชนเข้าใจถึงศักยภาพของการเกิดไฟไหม้ วัตถุประสงค์ของสิ่งนี้คือเพื่อให้ผู้เยี่ยมชมเข้าใจสภาพปัจจุบันและช่วยบรรเทาการดำเนินกา`
+  - `+ทำไมโรงแรมและรีสอร์ทถึงเลือกใช้โซลูชัน FRACARRO ในการกระจายสัญญาณทีวี?`
+  - `+ในยุคที่ธุรกิจโรงแรมและรีสอร์ทต่างแข่งขันกันเพื่อมอบประสบการณ์การพักผ่อนที่ดีที่สุดให้กับลูกค้า การมีระบบทีวีที่เสถียร ภาพคมชัด และตอบโจทย์การใช้งานได้อย่างครอ`
+  - `+กรณีฉุกเฉิน พนักงานโรงแรมควรทำอย่างไรเมื่อ Fire Alarm ทำงาน`
+- SB-663 hstn.co.th · news_2（html）：内容变化：+3 −3 行
+  - `-5,368,822`
+  - `+5,392,302`
+  - `-330`
+  - `+4,447`
+  - `-301`
+  - `+1,199`
+- SB-664 jm.pl · sitemap（sitemap）：新增 816 条： ochrona-danych-newsletter； uklady-scalone-i-mikrokontrolery-dla-urzadzen-z-wyswietlaczem； uklady-scalone-i-mikrokontrolery-holtek； uklady-scalone-i-mikrokontrolery-dla-branza-medyczna-termometry-holtek； uklady-scalone-i-mikrokontrolery-dla-ladowarek-powszechnego-uzytku-i-specjalizowane-ladowa； uklady-scalone-i-mikrokontrolery-holtek-dla-aplikacji-wykorzystujacych-wyswietlacze； uklady-scalone-i-mikrokontrolery-dla-urzadzen-z-wyswietlaczem-dalmierz-laserowy； uklady-scalone-i-mikrokontrolery-dla-ladowarek-powszechnego-uzytku-i-specjalizowane-ladowa…
+- SB-670 monkas.com.tr · home（html）：内容变化：+1 −1 行
+  - `-EUR: 55,40`
+  - `+EUR: 55,20`
+- SB-673 nodactechnology.com · sitemap（sitemap）：新增 820 条：2025-08-07 Personal%20Data%20Processing%20Policy.pdf；2025-10-03 brands?l=p；2025-10-03 brands?l=n；2025-10-03 brands?l=q；2025-10-03 brands?l=o；2025-10-03 products?brand=24；2025-10-03 brands?l=l；2025-10-03 brands?l=m…
+- SB-675 pandacomdirekt.de · sitemap（sitemap）：新增 188 条：2019-12-17T20:22:45 herstelleruebergreifende-orchestrierung.html；2019-12-17T20:22:45 technologien.html；2019-12-17T20:22:45 grundlagen-wdm.html；2019-12-17T20:22:45 grundlagen-richtfunk.html；2019-12-17T20:22:45 grundlagen-carrier-ethernet.html；2019-12-17T20:22:45 grundlagen-layer-2-verschluesselung.html；2019-12-17T20:22:45 beratung-planung.html；2019-12-17T20:22:45 support-installation.html…
+- SB-676 pctedarik.com · home（html）：内容变化：+65 −65 行
+  - `-$: 50,94 TL`
+  - `-€: 55,33 TL`
+  - `+$: 50,96 TL`
+  - `+€: 55,17 TL`
+  - `-1161,33 TL`
+  - `+1161,92 TL`
+- SB-676 pctedarik.com · youtube（youtube_handle）：新增 2 条：2026-12-03T18:37:18 Güvercin Kümesiniz Güvende - Dahua Apollo 6MP 4G Solar Kamera；2026-12-03T13:33:24 LIOREN OASIS G-36 AIRFRYER – SADECE 3.000₺
+- 消失 2 条（RSS 窗口滚动属正常）：DAHUA 27” Dokunmatik - Taşınabilir Tablet TV öneri；Anneler Bu Ürünü Çok Seviyor - OXPİ Akıllı Printer
+- SB-677 perkotek.com · sitemap（sitemap）：新增 815 条：2021-06-16T09:12:42 ariza-bildirimi；2021-06-16T09:12:42 teknik-destek-talebi；2021-06-16T09:12:42 musteri-yorumlari；2021-06-16T09:12:42 montaj-goruntuleri；2021-06-16T09:12:42 iletisim；2021-06-16T09:12:42 haberler；2021-06-16T09:12:42 referanslar；2021-06-16T09:12:42 yemekhane-takip-sistemi-…
+- SB-679 saratota.com · sitemap（sitemap）：新增 311 条：2021-09-27T11:28:55 patton-copperlink-2110eui-ethernet-booster-repeater-extender；2018-11-21T11:50:10 patton electronics-model-2110p-poe-powered-ethernet-and-poe-booster-8023af-poe；2018-11-27T10:34:18 BSP-300-Solar-Controller-Industrial-Renewable-Energy-2-Port-10-100-1000T-802.3at-PoE-Unman；2018-11-27T10:35:59 planet-bsp-360-solar-controller-industrial-renewable-energy-4-port-10-100-1000t-8023at-poe；2018-11-29T16:33:54 patton-copperlink-cl1101-rj45-poe-ethernet-extender-kit-rj45line-pd；2018-11-29T16:33:24 patton-industrial-copperlink-cl1101e-rj45-poe-ethernet-extender-kit-rj45line-pd；2018-11-22T15:19:18 patton-copperlink-cl1212-ultra-high-speed-copper-ethernet-extender-168mbps-cl1212eui-cl121；2019-10-04T13:25:53 patton-copperlink-cl1212e-industrial-ultra-high-speed-copper-ethernet-extender-168mbps-cl1…
+- SB-679 saratota.com · news_1（html）：内容变化：+5 −5 行
+  - `-8248`
+  - `+8249`
+  - `-9997`
+  - `+9999`
+  - `-8051`
+  - `+8053`
+- SB-680 schrack.cz · news_1（html）：内容变化：+1 −2 行
+  - `-Comelit Kamerové systémy a CCTV`
+  - `-Věrnostní program Comelit Jsem facility`
+  - `+Comelit Věrnostní program Comelit Jsem facility`
+- SB-681 serrackkabin.com.tr · sitemap（sitemap）：新增 115 条： 07U-Acik-Tip-Duvar-Kabinet--Moduler； 09U-Acik-Tip-Duvar-Kabinet--Moduler； 12U-Acik-Tip-Duvar-Kabinet--Moduler； 16U-Acik-Tip-Duvar-Kabinet--Moduler； 21U-Acik-Tip-Duvar-Kabinet--Moduler； Dynaframe-Acik-Kabinler； DYNAframe-Acik-Sistem-Catilar-Tekli-Cati-d80mm-Frame-Unitesi-W530-mm-D380mm； DYNAframe-Acik-Sistem-Catilar-Tekli-Cati-d160mm-Frame-Unitesi-W530-mm-D460mm…
+- SB-682 serverblink.com · home（html）：内容变化：+312 −1 行
+  - `-SMX3000HVT-New | APC | Smart-UPS`
+  - `+SMX3000HVT-New | APC | Smart-UPS X Line-Interactive 3 kVA 2700 W 11 AC outlet(s)`
+  - `+Price`
+  - `+$3,895.25`
+  - `+Now:`
+  - `+$2,995.00`
+- SB-682 serverblink.com · news_1（html）：内容变化：+2 −2 行
+  - `+The Growing Importance of Transceivers in Modern IT Infrastructure`
+  - `+read more`
+  - `-read more`
+  - `-All-in-One Printers in 2026: A Practical Guide to Choosing One`
+- SB-684 technics-india.com · sitemap（sitemap）：新增 95 条： rugged-pc-robust-pc.pdf； Rugged_ASP-1.pdf； Rugged_Monitor.pdf； Rugged_Server.pdf； TECH-7220-Final.pdf； ethernetip-modules； ethernet-io-modules； rs-485-io-modules…
+- SB-686 teknoktadestek.com · sitemap（sitemap）：新增 591 条：2026-06-15 category&path=69_78_85；2026-06-15 category&path=69_93_95；2026-06-15 category&path=69_103_113；2026-06-15 category&path=69_103_114；2026-06-15 category&path=69_103_115；2026-06-15 category&path=69_116；2026-06-15 category&path=69_116_117；2026-06-15 category&path=69_116_118…
+- SB-687 telkotim.com · sitemap（sitemap）：新增 420 条：2021-11-11T18:43:29 dahili-tight-buffer-fiber-optik-kablolar；2021-11-11T18:43:29 celik-zirhli-harici-tek-kilifli-cok-tuplu-fiber-optik-kablolar；2021-11-11T18:43:29 erat-gorsel-hata-bulucu-ghb；2021-11-11T18:43:29 fx-10-isik-kaynagi；2021-11-11T18:43:29 fx45-guc-olcer-ve-isik-kaynagi；2021-11-11T18:43:29 fx40-guc-olcer-ve-isik-kaynagi；2021-11-11T18:43:29 fx150-plus-fiber-optik-otdr；2021-11-11T18:43:29 mttplus-410-fiber-optik-otdr-modulu…
+- SB-689 tiscontrol.com · sitemap（sitemap）：新增 820 条：2022-05-05 air_venera_switch.html?cid=20；2022-05-05 air_venera_dimmer.html?cid=21；2022-05-05 air_venera_ther.html?cid=22；2022-05-05 air_ads_dimmer.html?cid=23；2022-05-05 air_acm_switch.html?cid=26；2022-05-05 air_socket.html?cid=27；2022-05-05 air_ir_emitter.html?cid=28；2022-05-05 air_trv_controller.html?cid=93…
+- SB-690 troyykontrol.com · news_1（html）：内容变化：+1 −1 行
+  - `-18060`
+  - `+18069`
+- SB-695 Leandro Roisenberg FI · home（html）：内容变化：+44 −40 行
+  - `+Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP`
+  - `+R$ 549,00`
+  - `+R$`
+  - `+532 , 53`
+  - `+à vista`
+  - `+com desconto Pix - Vindi`
+- SB-699 ccdact.com.au · home（html）：内容变化：+1 −1 行
+  - `-From $324.50 AUD`
+  - `+From $314.50 AUD`
+- SB-706 eworldme.com · home（html）：内容变化：+1772 −1 行
+  - `-DeviceNet Power Supply`
+  - `+DeviceNet Power Supply 2`
+  - `+C-Series 0`
+  - `+DC/DC Converter 12`
+  - `+Power Supply with Integrated Decoupling Function 9`
+  - `+DIN-Rail Power Supplies for 1-phase Systems 38`
+- SB-708 hyconext.com · home（html）：内容变化：+16 −7 行
+  - `-You might also like`
+  - `-Mounting Bracket 22*44*42mm, Compatible with NextWav PRO & NextWav Passive, Easy installation. 424322424400`
+  - `-$12.99`
+  - `-Mounting Bracket 47.4*44*42mm, Compatible with NextWav PRO & NextWav Passive, Easy Installation,424356440010`
+  - `-$12.99`
+  - `-HC-IESP Isolated Ethernet Surge Protector, Weatherproof Outdoor High-speed Networks Protection`
+- SB-709 ic-intracom.bg · sitemap（sitemap）：新增 820 条： apsc55123cdlb6-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1550-nm-lc-160-км-atop-25592； apsc55123cdl40-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1550-nm-lc-40-км-atop-25618； apsc55123cdl60-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1550-nm-lc-60-км-atop-25593； apsc55123cdl80-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1550-nm-lc-80-км-atop-25619； apsc57123cdlb2-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1570-nm-lc-120-км-atop-25010； apsc57123cdlb6-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1570-nm-lc-160-км-atop-25594； apsc57123cdl40-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1570-nm-lc-40-км-atop-25620； apsc57123cdl60-1-25g-cwdm-sfp-оптичен-модул-по-две-влакна-1570-nm-lc-60-км-atop-25595…
+- 更新 1 条：contactus（2026-12-01 → 2026-12-03）
+- SB-714 netsecurity.com.au · home（html）：内容变化：+3 −3 行
+  - `+BOSCH, Radion Series, Wireless detector, TriTech, 10.7 x 10.7m coverage, 2 - 2.4m mount height, Pet friendly up to 45kg, Integrated RF transmitter, 433MHz, Sui`
+  - `+RFDL-11`
+  - `+More Info`
+  - `-More Info`
+  - `-HIKVISION, Compact Series, 600 VA, 360 W, True line interactive UPS, Power filtering (lightning and surge protection), short circuit/overload protection, AC to`
+  - `-DS-UPS600-AU`
+- SB-716 radioparts.com.au · home（html）：内容变化：+1041 −1 行
+  - `-RESI`
+  - `+RESISTORS`
+  - `+Back`
+  - `+1/4 WATT METAL FILM`
+  - `+2 WATT`
+  - `+5 WATT`
+- SB-717 skyware.com.hk · news_1（html）：首轮基线
+- SB-718 teksarf.com · home（html）：内容变化：+2 −2 行
+  - `-$: 50.94 TL`
+  - `-€: 55.33 TL`
+  - `+$: 50.96 TL`
+  - `+€: 55.17 TL`
+- SB-726 Elettronica E Sicurezza · sitemap（sitemap）：新增 820 条： connettori-ballun.1.16.288.sp.uw； contatti-magnetici.1.16.289.sp.uw； tapparelle-vibrazione-inerziali.1.16.290.sp.uw； a-vista-c-m-.1.16.291.sp.uw； incasso-c-m-.1.16.292.sp.uw； incasso-per-interno.1.16.293.sp.uw； effetto-tenda-barriere-per-interno.1.16.294.sp.uw； radar-volumetrici-per-interno.1.16.295.sp.uw…
+- SB-734 SIGMA RECTRIX SYSTEMS (M) SDN  · sitemap（sitemap）：新增 31 条： jobs-30； internship-31； jobs-30； feed； feed； feed； nak-tahu-1-ap-boleh-cover-berapa-users-utk-apmm-projects-1； train-the-trainer-odoo-15-overview-3…
+- SB-739 arcdyn.com · sitemap（sitemap）：新增 786 条： arcdyn.com；2026-09-28T18:04:31 ip-cameras.html；2026-09-03T14:26:47 nvr.html；2026-09-28T18:05:12 surveillance-power-over-ethernet.html；2024-03-04T19:01:32 carbon-nvr.html；2024-03-04T19:01:36 obsidian-nvr.html；2024-03-04T19:01:46 titanium-nvr.html；2017-12-21T03:44:06 1080p.html…
+- SB-741 canarycom.com · home（html）：内容变化：+112 −1 行
+  - `-Contact Support`
+  - `+Home`
+  - `+About`
+  - `+Products and Datasheet Library Diode Data Sheets Current Listing PDF`
+  - `+Single-Point and Multi-Point Data Diode Characteristics PDF`
+  - `+Installation Category`
+- SB-744 commandonetworks.com · sitemap（sitemap）：新增 549 条：2026-11-25T13:27:48 www.commandonetworks.com；2026-11-25T13:27:48 switches；2026-11-25T13:27:48 managed；2026-11-25T13:27:48 unmanaged；2026-11-25T13:27:48 software_comparison；2026-11-25T13:27:48 wireless；2026-11-25T13:27:48 routers；2026-11-25T13:27:48 gateways…
+- SB-744 commandonetworks.com · telegram（html）：内容变化：+72 −1 行
+  - `-https://www.commandonetworks.com/catalog/swi`
+  - `+https://www.commandonetworks.com/catalog/switches`
+  - `+Channel Partners:`
+  - `+https://www.commandonetworks.com/partners/partner_locator`
+  - `+64 views`
+  - `+COMMANDO Networks`
+- SB-748 dnaelektro.cz · home（html）：内容变化：+1 −0 行
+  - `+Zpracovatelské nářadí`
+- SB-749 ecin.ca · sitemap（sitemap）：新增 228 条：2026-07-30 celestica；2026-06-23 contact-us；2026-07-31 cookie-policy；2026-07-28 network-cables；2026-08-04 network-transceivers；2026-08-07 noviflow；2026-05-15 packet-broker；2026-05-29 sonic…
+- SB-757 flyteccomputers.com · home（html）：内容变化：+1 −0 行
+  - `+Miami Warehouse Closed for Inventory | Dec. 4 at 3 PM.`
+- SB-758 fossfibreoptics.com · news_1（html）：内容变化：+233 −1 行
+  - `+Fiber Optic Rotary Joints for Demanding Environments`
+  - `+Fiber Optic Rotary Joints (FORJs) enable continuous data transmission between stationary and rotating equipment. Discover their applications in defence, offsho`
+  - `+Read more`
+  - `+GPON: Efficient and Future-Ready Fiber Networks`
+  - `+GPON technology reduces energy consumption, simplifies network infrastructure and supports high-capacity connectivity. Discover the benefits of passive optical`
+  - `+Read more`
+- SB-759 futurereadysolutions.com · news_1（html）：内容变化：+2 −2 行
+  - `-Category: Fiber , Connectivity`
+  - `+Category: Connectivity , Fiber`
+  - `-Category: Business , Press Release`
+  - `+Category: Press Release , Business`
+- SB-761 getscw.com · sitemap（sitemap）：新增 820 条： 4-port-5amp-power-box-ptc； dc-12v-5amp-power-adapter； dc-12v-1-amp-power-adapter； dc-12v-2amp-power-adapter； 500-feet-siamese-cable-rg59-u-95-braid-18-2-power-cable-black； 1000ft-network-cat5e-pvc-ccu-commercial-grade； 1000ft-cat6-ul-cmr； 50ft-premade-siamese-cable…
+- 更新 1 条：www.getscw.com（2026-12-03T00:38:36 → 2026-12-04T02:26:05）
+- SB-763 idome.uk · home（html）：内容变化：+18 −18 行
+  - `-security access control systems`
+  - `+magnetic lock door`
+  - `+analogue cctv`
+  - `+smart locks for front doors`
+  - `+security access controls`
+  - `+fire alarm kit`
+- SB-765 inv-technology.com · home（html）：内容变化：+1 −1 行
+  - `-2792 Hit`
+  - `+2797 Hit`
+- SB-765 inv-technology.com · sitemap（sitemap）：新增 228 条：2020-10-09T14:26:03 33-accessories；2020-10-09T14:26:03 34-access-control-kits；2020-10-09T14:26:03 345-portable-thermal-camera-.html；2020-10-09T14:26:03 136-centrale-alarme-.html；2020-10-09T14:26:03 294-radio-transmitter-receiver-kit.html；2020-10-09T14:26:03 131-bracelet-silicone-.html；2020-10-09T14:26:03 286-loop-isolator.html；2020-10-09T14:26:03 174-angled-wall-bracket.html…
+- SB-769 konturm.ru · sitemap（sitemap）：新增 550 条： tech.php?id=ods； tech.php?id=im； tech.php?id=nap； tech.php?id=rv； tech.php?id=pov； tech.php?id=dlv； tech.php?id=zpr； tech.php?id=hom…
+- SB-771 lanprosa.com · home（html）：内容变化：+38 −38 行
+  - `-Sensor contacto magnetico para puerta ventana, LANTEK SEN.210R`
+  - `-$ 11 + IVA`
+  - `-Cable de alarma 22/2 Solido CM CL2 1000FT Gris UL, VERTICAL 210-222SO/GY`
+  - `-$ 66 + IVA`
+  - `+Timbre Inal?mbrico para puerta, cuadrado para panel alarma 868mhz, LANTEK TB-206I`
+  - `+$ 10 + IVA`
+- SB-773 microseven.com · home（html）：内容变化：+1 −1 行
+  - `-Stream views: 13,043,078`
+  - `+Stream views: 13,043,162`
+- SB-775 patton.com · sitemap（sitemap）：新增 214 条：2021-05-04T20:56:46 www.patton.com；2021-05-04T20:56:53 contact-us.asp；2021-05-04T20:57:02 company；2021-05-04T20:57:13 careers；2021-05-04T20:57:18 services.asp；2021-05-04T20:57:23 environment；2021-05-04T20:57:29 legal；2021-05-04T20:57:34 press…
+- SB-777 proplex.com · sitemap（sitemap）：新增 20 条：2023-03-06 proplex-ethernet-cables-adopted-by-new-markets；2021-06-04 bbc-radio-1s-big-weekend-relies-on-proplex；2021-06-08 proplex-iq-network-tester-receives-third-industry-award-at-cine-gear-expo；2021-06-07 tmb-introduces-proplex-extended-length-ethernet-patch-cables；2021-06-04 proplex-ez-lan-helps-kia-light-up-the-holidays；2021-06-04 proplex-rock-solid-on-tv；2021-06-04 proplex-at-galway-international-arts-festival；2021-06-04 proplex-gigabit-switches-at-iheartsummer-17-weekend…
+- SB-778 pyramid.lt · home（html）：内容变化：+1335 −1 行
+  - `-Laikiklių`
+  - `+Laikiklių adapteriai`
+  - `+Kamerų nameliai ir laikikliai`
+  - `+Kameros transporto priemonėms`
+  - `+Vaizdo registratoriai`
+  - `+AHD kameros automobiliams`
+- SB-779 shop4power.nl · home（html）：内容变化：+4 −4 行
+  - `-PBQ LF64-24 LiFePo4 64Ah 24V batterij`
+  - `+Cellpower CPW270-12 - gebruikt`
+  - `+Op voorraad (40)`
+  - `+Cellpower CPW270-12 - gebruikt`
+  - `+€ 30,00 excl. btw € 36,30 incl. btw +`
+  - `-Op voorraad`
+- SB-782 simpleuk.com · sitemap（sitemap）：新增 820 条：2020-09-16 cfp-100g；2019-11-12 cisco-memory；2019-12-20 compact-flash；2019-11-12 dram-modules；2019-12-20 flash-modules；2019-12-20 pc-ata-flash-disk；2019-12-20 cwdm-and-wdm；2019-12-20 dwdm…
+- 更新 5 条：www.simpleuk.com（2026-12-01 → 2026-12-03）；search（2026-12-01 → 2026-12-03）；contactus（2026-12-01 → 2026-12-03）；news（2026-12-01 → 2026-12-03）；blog（2026-12-01 → 2026-12-03）
+- SB-783 sitech-bitdriver.com · sitemap（sitemap）：新增 212 条： t43.htm； t44.htm； t45.htm； t46.htm； t47.htm； t48.htm； t49.htm； t50.htm…
+- SB-784 sklep-bcs.pl · home（html）：内容变化：+30 −32 行
+  - `-Kamery monitoringu Kamery monitoringu (629)`
+  - `-Kamery IP (582) Kopułowe (239)`
+  - `+Kamery monitoringu Kamery monitoringu (626)`
+  - `+Kamery IP (580) Kopułowe (237)`
+  - `-Kamery analogowe HD 4w1 (41) Kopułowe (20)`
+  - `+Kamery analogowe HD 4w1 (40) Kopułowe (19)`
+- SB-785 smartsystems.jo · sitemap（sitemap）：新增 820 条： network-nf-801b-tester-rj11-rj45-lan-wire-tracker-fault-locator-and-cable-tester-lan-nf-80； apacer-as2280q4x-m-dot-2-pcie-1tb-gen4-x4-ssd-1tb-nvme-ssd-drives-as2280q4x； bolinia-15-dot-6-1080p-portable-ips-screen-display-laptop-mobile-gaming-pc-monitor-monitor； apacer-dimm-notebook-ddr5-5600mhz-16gb-pc-desktop-memory-ram-fl-dot-16g2c-dot-pkh； doogee-t30-max-tablet-12-dot-4-ips-4k-helio-g99-octa-core-8gb-ram-20gb-512gb-storage-andro； doogee-u11-pro-vip-tablet-11-ips-hd-t7200-octa-core-wifi-5-6gb-ram-30gb-256gb-storage-andr； doogee-u9-tablet-10-dot-1-ips-hd-quad-core-3g-ram-64gb-storage-android-13-gray-purple-tabl； tp-link-re200-ver5-dot-0-ac750-wifi-range-extender-dual-band-750mbps-802-dot-11bgn-routers…
+- SB-789 visarcctv.com · home（html）：内容变化：+80 −2 行
+  - `-Priedai Kietieji Diskai Laikikliai, Komutacinės Dėžutės Kabeliai Klaviatūros, Valdymo Svirtys Monitoriai`
+  - `+Priedai Kietieji Diskai Laikikliai, Komutacinės Dėžutės Kabeliai Klaviatūros, Valdymo Svirtys Monitoriai Garsiakalbiai`
+  - `-VSC-IPT4VDs4cF28 130 .68`
+  - `+VSC-IPT4VDs4cF28 130 .68 € /vnt.`
+  - `+pridėti į pasirinktus`
+  - `+Pridėti į krepšelį`
+- SB-793 worldstarsecuritycameras.com · home（html）：内容变化：+353 −1 行
+  - `-Discover the IPC3K28SE-ADF28`
+  - `+Discover the IPC3K28SE-ADF28KMC-DL-I0 8MP Security Camera, a cutting-edge surveillance solution designed for superior performance in any environment. With an 8`
+  - `+Buy Today`
+  - `+Auto-Tracking PTZ`
+  - `+Unleash the future of surveillance with our Auto Tracking PTZ 3MP camera. Capturing crystal-clear 3MP resolution, it goes beyond mere observation. Experience i`
+  - `+Order Today`
+- SB-793 worldstarsecuritycameras.com · feed_auto（rss）：新增 2 条：Fri, 04 Dec 2026 02 How to Install Door Strikes for Access Control；Thu, 03 Dec 2026 18 Hikvision US Exit 2026: FCC Ban, NDAA, and Dealer Options
+- 消失 2 条（RSS 窗口滚动属正常）：AI Surveillance Trends That Matter for 2026；A Retail Surveillance Example That Stops Shrink
+- SB-795 yachtgurus.us · home（html）：内容变化：+868 −5 行
+  - `-XOF`
+  - `-Fr`
+  - `+XAF`
+  - `+CFA`
+  - `-XOF`
+  - `-Fr`
+- SB-795 yachtgurus.us · news_1（html）：内容变化：+685 −5 行
+  - `-XOF`
+  - `-Fr`
+  - `+XAF`
+  - `+CFA`
+  - `-XOF`
+  - `-Fr`
+- SB-796 Destek Elektronik Tic. Ltd. · sitemap（sitemap）：新增 750 条： gecis-kontrol； sesli-uyari-sistemi； maskesiz-kisi-algilama-kameralari； ip-sistemler； ahd-sistemler； termal-sistemler； mobil-sistemler； aksesuarlar…
+- 更新 27 条：www.destekelektronik.com.tr（2026-12-03 → 2026-12-04）；kurumsal（2026-12-03 → 2026-12-04）；eds-elektronik（2026-12-03 → 2026-12-04）；tarihce（2026-12-03 → 2026-12-04）；ar-ge-merkezi（2026-12-03 → 2026-12-04）；kariyer（2026-12-03 → 2026-12-04）；genel-basvuru-formu（2026-12-03 → 2026-12-04）；haberler（2026-12-03 → 2026-12-04）
+- SB-800 acelink.com.tw · news_1（html）：内容变化：+35 −1 行
+  - `+Edimax Group`
+  - `-What more c`
+  - `+What more can be said about the latest 5G connectivity? Expect a drastic improvement over 4G in speed, low latency and capacity. The next generation performanc`
+  - `+2022-03-09`
+  - `+WiFi 6E - The Next Phase of Wireless Network Connectivity`
+  - `+WiFi 6E is the latest technology that operates in unlicensed frequency bands, making it easier to deploy, maintain, and scale interior coverage areas at a redu`
+- SB-800 acelink.com.tw · news_2（html）：内容变化：+2 −0 行
+  - `+Edimax Group`
+  - `+Edimax Group`
+- SB-801 aurcore.net · sitemap（sitemap）：新增 3 条：2026-03-06T17:28:16 aurcore-partners-with-dvcom-technology-to-accelerate-digital-transformation-across-middle-；2026-03-06T17:28:15 meet-the-aurcore-team-at-ofc-2026-west-hall-5151；2026-03-24T17:05:54 leveraging-sonic-for-scalable-high-performance-network-infrastructures
+- 更新 57 条：www.aurcore.net（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；about（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；partners（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；contact（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；terms（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；privacy（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；news（2026-12-03T01:03:58 → 2026-12-04T03:39:35）；blogs（2026-12-03T01:03:58 → 2026-12-04T03:39:35）
+- SB-802 baldota.co.in · home（html）：首轮基线
+- SB-802 baldota.co.in · news_1（html）：首轮基线
+- SB-802 baldota.co.in · news_2（html）：首轮基线
+- SB-803 bestpc.bg · home（html）：内容变化：+81 −67 行
+  - `-Тип: ръчна чанта`
+  - `-Размер: от 11 до 14.9 инча`
+  - `+Интерфейс: Кабел USB`
+  - `+Производител: A4Tech`
+  - `+СУПЕР ЦЕНА`
+  - `+64 90 € 80.39 €`
+- SB-805 cctvspot.co.uk · news_1（html）：内容变化：+1 −1 行
+  - `-16351 View(s)`
+  - `+16369 View(s)`
+- SB-805 cctvspot.co.uk · news_2（html）：内容变化：+1 −1 行
+  - `-6871 View(s)`
+  - `+6878 View(s)`
+- SB-809 econnet.it · sitemap（sitemap）：新增 820 条： endpoint-security-for-business-next-edr-optimum.1.32.25.sp.uw； telecamere-ip-professionali.1.22.258.sp.uw； lpr-license-plate-recognition.1.22.1289.sp.uw； network-video-recorder.1.22.264.sp.uw； accessori-per-telecamere-ip.1.22.265.sp.uw； sistemi-dect-yealink.1.30.453.sp.uw； yealink.1.22.454.sp.uw； g-data.1.32.279.sp.uw…
+- SB-811 esoft.fi · home（html）：内容变化：+102 −71 行
+  - `-Näytetään tulokset 1–24 / 1973`
+  - `+Näytetään tulokset 1–24 / 1971`
+  - `+30,90 € veroton hinta 24,62 €`
+  - `+Tuya Langaton WiFi ovi/ikkuna-anturi 2.4GHz`
+  - `+Tuya DWS-01 (Door Window Sensor) on langaton WiFi ovi/ikkuna-anturi, jonka avulla voidaan toteuttaa helposti varashälytin valvottavaan tilaan. Tamper-suojaukse`
+  - `+319,90 € veroton hinta 254,90 €`
+- SB-812 ethernetdirect-jp.com · sitemap（sitemap）：新增 7 条：2017-09-04T02:24:42 www.ethernetdirect-tw.com；2017-09-04T02:24:42 index.html；2017-09-01T08:09:59 sitemap.html；2017-09-01T08:09:59 privacy.html；2017-09-01T09:48:32 ED_CobraSeries_Industrial_PoE_Gigabit_Managed_Switch.pdf；2017-09-01T09:48:33 ED_CobraSeries_Industrial_PoE_Managed_Switch.pdf；2017-09-01T09:48:32 ED_CobraSeries_Industrial_PoE_Unmanaged_Switch.pdf
+- SB-813 ifocusshop.com · home（html）：内容变化：+53 −1 行
+  - `-เท`
+  - `+เทคนิคเลือกมุมติดตั้งกล้องวงจรปิด ตำแหน่งไหนดีที่สุดเพื่อความปลอดภัยสูงสุด`
+  - `+มุมติดกล้องวงจรปิดสำคัญกว่าที่คิด แนะนำวิธีเลือกมุมติดกล้องวงจรปิดให้เห็นชัด ลดมุมอับ พร้อมตอบคำถามกล้องวงจรปิด ติดตรงไหนดีสำหรับบ้านและออฟฟิศ`
+  - `+อ่านเพิ่ม »`
+  - `+กล้องวงจรปิดมีกี่ประเภท? เลือกแบบไหนดีสำหรับบ้านและออฟฟิศ`
+  - `+ประเภทกล้องวงจรปิด มีอะไรบ้าง? พร้อมเปรียบเทียบข้อดี ข้อเสีย และการใช้งานของกล้องแต่ละประเภท เหมาะทั้งบ้าน ออฟฟิศ`
+- SB-813 ifocusshop.com · feed_auto（rss）：首轮基线
+- SB-814 istream.by · sitemap（sitemap）：新增 808 条： nerezerviruemye-bloki-pitaniya； rezerviruemye-bloki-pitaniya； akkumulyatory； alternativnye-istochniki-energii； obsluzhivanie_i_razrabotka_1s； gotovye_komplekty； kamery_videonablyudeniya； videoregistratory…
+- 更新 1 条：istream.by（2026-12-03 → 2026-12-04）
+- SB-815 lendoux.com · home（html）：内容变化：+36 −38 行
+  - `-Review (0)`
+  - `-Review (0)`
+  - `-Review (0)`
+  - `-Review (0)`
+  - `-Review (0)`
+  - `-Dell PowerStore 3200`
+- SB-817 masstracktech.com · home（html）：首轮基线
+- SB-819 nabludenie.by · home（html）：内容变化：+3 −3 行
+  - `+03 декабря 2026`
+  - `+«Стандарт» или «Онлайн»: какой комплект автомобильного видеонаблюдения выбрать`
+  - `+Советы покупателям`
+  - `-Советы покупателям`
+  - `-24 октября 2025`
+  - `-Этапы установки системы видеонаблюдения: Руководство для заказчика`
+- SB-819 nabludenie.by · news_1（html）：内容变化：+6 −6 行
+  - `+3 декабря 2026`
+  - `+«Стандарт» или «Онлайн»: какой комплект автомобильного видеонаблюдения выбрать`
+  - `+Советы покупателям`
+  - `-Советы покупателям`
+  - `-19 сентября 2025`
+  - `-Hikvision SeeClear: инновации, меняющие правила игры в видеонаблюдении`
+- SB-819 nabludenie.by · news_2（html）：内容变化：+2 −2 行
+  - `+3 декабря 2026`
+  - `+«Стандарт» или «Онлайн»: какой комплект автомобильного видеонаблюдения выбрать`
+  - `-24 марта 2026`
+  - `-Правовое и техническое регулирование видеофиксации в сфере нерегулярных пассажирских перевозок Республики Беларусь`
+- SB-822 solidcable.com · sitemap（sitemap）：新增 702 条： Types.aspx?shelfBoardNo=2005； Types.aspx?shelfBoardNo=2006； Types.aspx?shelfBoardNo=2142； Types.aspx?shelfBoardNo=2016； Types.aspx?shelfBoardNo=2010； Types.aspx?shelfBoardNo=2011； Types.aspx?shelfBoardNo=2012； Types.aspx?shelfBoardNo=2013…
+- SB-823 synchronet.net · home（html）：内容变化：+67 −1 行
+  - `-Have been using SynchroNet for about 4 years. This has proven time and time again to be the best decision for our organization. The`
+  - `+Have been using SynchroNet for about 4 years. This has proven time and time again to be the best decision for our organization. The staff is extremely professi`
+  - `+read more read less`
+  - `+load more`
+  - `+IT Consulting Buffalo:`
+  - `+Real-World Solutions`
+- SB-823 synchronet.net · news_1（html）：内容变化：+5 −5 行
+  - `+Manufacturing Network Security: Protecting Connected Factories from Cyber Threats`
+  - `+By SynchroNet Team`
+  - `+|`
+  - `+December 3, 2026`
+  - `+Ten years ago, manufacturing looked different. Many machines and production systems operated more independently from the business network. Today, production...`
+  - `-What IT Infrastructure Needs to Be in Your Business Continuity Plan`
+- SB-823 synchronet.net · feed_auto（rss）：新增 1 条：Thu, 03 Dec 2026 13 Manufacturing Network Security: Protecting Connected Factories from Cyber Threats
+- 消失 1 条（RSS 窗口滚动属正常）：The Founding Fathers Needed an IT Department: From
+- SB-836 fiberworks.no · feed_auto（rss）：新增 20 条：02.12.2026 09.41.12 Adapter hybrid SM/MM LC(F)-FC(F)；01.12.2026 15.47.34 VeEX FX82 OPM High Power；01.12.2026 15.34.55 VeEX FX84 OLS +26/-50dBm；01.12.2026 12.53.25 SFP, 100/155Mbps FE, 40km；01.12.2026 12.26.11 QSFP28, 100G Active Optical Cable (AOC)；01.12.2026 12.21.17 QSFP28, 100G Active Optical Cable (AOC)；01.12.2026 10.53.21 Trunk SM 8xMPO12/APC(f)/(f) Pol B 17 m；01.12.2026 10.43.47 Trunk SM 4xMPO12/APC(f)/(f) Pol. B, 24 m…
+- SB-839 ilucoltd.com · sitemap（sitemap）：新增 169 条： %e9%82%84%e5%9b%9e%e6%b2%bb%e5%85%b7； %e8%b3%87%e8%a8%8a%e8%a8%ad%e5%82%99-it-equipment； arm-based-solution； arm-based-storage-server； arm-based-micro-server-development-kit； arm-based-in-vehicle-computer； ilu-storage-solution； arm-based-storage…
+- SB-842 kzn-gps.ru · home（html）：内容变化：+381 −36 行
+  - `-Видеонаблюдение и телевизионное оборудование (1422)`
+  - `-IP-видеокамеры (420)`
+  - `+Видеонаблюдение и телевизионное оборудование (1425)`
+  - `+IP-видеокамеры (423)`
+  - `-Активное сетевое оборудование (2819)`
+  - `+Активное сетевое оборудование (2827)`
+- SB-842 kzn-gps.ru · sitemap（sitemap）：新增 820 条：2026-12-01 smart-watch；2026-12-01 fitness；2026-12-01 materinskie-platy；2026-12-01 fan-trays-and-shelves；2026-12-01 ekholoty-rivotek；2026-12-01 kontrollery；2026-12-01 network-cards；2026-12-01 vch-kabeli…
+- SB-843 mir-sb.com · home（html）：内容变化：+6 −6 行
+  - `-Просмотров: 3864`
+  - `+Просмотров: 3873`
+  - `-Просмотров: 4673`
+  - `+Просмотров: 4685`
+  - `-Просмотров: 4207`
+  - `+Просмотров: 4219`
+- SB-843 mir-sb.com · sitemap（sitemap）：新增 456 条：2023-11-13T15:35:03 16-ti-kanalnyj-registrator-ip-svn-nvrc2616p；2022-03-03T18:43:28 4-h-kanalnyj-registrator-ip-nvr-svn-nvrs936；2024-09-12T12:39:29 product&product_id=207；2024-09-12T12:39:57 evc-nk20-s13-a-kupolnaya-ip-videokamera-1-3mp-f2-8-12mm-audio-vhod；2022-03-03T17:16:46 ip-videokamera-esvi-evc-dn-s10-f2-8mm-1-0mp；2024-09-12T12:41:08 sc3335xm535；2024-09-12T12:41:54 ipc-e-dn-3-0-p-a-kupolnaya-ulichnaya-ip-videokamera-3-0mp-poe-audio；2022-03-15T12:18:12 akkumulyatornaya-batareya-12-v-7-ach-dlya-priborov-ohranno-pozharnoj-signalizacii-ili-isto…
+- SB-843 mir-sb.com · news_1（html）：内容变化：+4 −4 行
+  - `-Просмотров: 3864`
+  - `+Просмотров: 3873`
+  - `-Просмотров: 4673`
+  - `+Просмотров: 4685`
+  - `-Просмотров: 4207`
+  - `+Просмотров: 4219`
+- SB-846 qualicam.de · home（html）：内容变化：+65 −65 行
+  - `-Video³berwachung, Sicherheitstechnik und Alarmanlagen`
+  - `-Video³berwachung`
+  - `+Videoüberwachung, Sicherheitstechnik und Alarmanlagen`
+  - `+Videoüberwachung`
+  - `-Zubeh÷r`
+  - `+Zubehör`
+- SB-846 qualicam.de · sitemap（sitemap）：新增 405 条： gsm-alarm-system-868-mhz-led-display-qc-alarmguard-11.html； decken-bewegungsmelder-360-grad-funk-868-mhz-qc-pd50.html； drahtloser-tuer-fensterkontakt-868-mhz-qc-ms10.html； funk-aussensirene-mit-blitzlicht-868-mhz-qc-sr60.html； funk-pir-bewegungsmelder-868-mhz-qc-pd20.html； funk-fernbedienung-868-mhz-yk-12.html； funk-rauchmelder-868-mhz-photoelektrisch-yg-05.html； funk-touch-keypad-868-mhz-mit-lcd-display-jp-08c.html…
+- SB-849 ssd.ru · home（html）：内容变化：+5 −3 行
+  - `+Новости`
+  - `+Новости`
+  - `+03.12.2026`
+  - `+Представители СВЯЗЬСТРОЙДЕТАЛЬ на форуме «Цифровой алмаз» в Якутске`
+  - `+С 3 по 5 декабря в Якутске проходит юбилейный V Федеральный форум «Цифровой алмаз» — ключевое ИТ‑событие на Дальнем Востоке России.`
+  - `-07.09.2026`
+- SB-849 ssd.ru · news_1（html）：内容变化：+5 −3 行
+  - `+Новости`
+  - `+Новости`
+  - `+03.12.2026`
+  - `+Представители СВЯЗЬСТРОЙДЕТАЛЬ на форуме «Цифровой алмаз» в Якутске`
+  - `+С 3 по 5 декабря в Якутске проходит юбилейный V Федеральный форум «Цифровой алмаз» — ключевое ИТ‑событие на Дальнем Востоке России.`
+  - `-07.09.2026`
+- SB-849 ssd.ru · news_2（html）：内容变化：+2 −0 行
+  - `+Новости`
+  - `+Новости`
+- SB-849 ssd.ru · telegram（html）：内容变化：+1 −1 行
+  - `-Forwarded from`
+  - `+Forwarded from Легенда Связи`
+- SB-851 tayle.ru · sitemap（sitemap）：新增 778 条： partner_register；2017-05-26 videos；2016-11-24 testpage；2017-11-10 rentarec；2021-09-27 qsan-knowledge-base；2020-10-26 payments；2023-08-23 partnership；2016-12-02 tlk…
+- SB-851 tayle.ru · telegram（html）：内容变化：+9 −9 行
+  - `-214 views`
+  - `+217 views`
+  - `-233 views`
+  - `+238 views`
+  - `-222 views`
+  - `+224 views`
+- SB-861 bimel.com.tr · news_2（html）：内容变化：+45 −10 行
+  - `-Latest News Latest News tr https://www.bimel.com.tr/ Endüstriyel Ağlar için Modüler PoE++ Güç Çözümü https://www.bimel.com.tr/news/view/endustriyel_aglar_icin_`
+  - `+Latest News Latest News tr http://www.bimel.com.tr/ Endüstriyel Ağlar için Modüler PoE++ Güç Çözümü http://www.bimel.com.tr/news/view/endustriyel_aglar_icin_mo`
+  - `-PLANET IMS-4P-E, IMS-6325-5&amp;nbsp;endüstriyel modüler yönetilebilir switch için tasarlanmış,&amp;nbsp;4 portlu 802.3bt PoE++&amp;nbsp;injector line kartıdır`
+  - `+PLANET IMS-4P-E, IMS-6325-5&amp;nbsp;endüstriyel modüler yönetilebilir switch için tasarlanmış,&amp;nbsp;4 portlu 802.3bt PoE++&amp;nbsp;injector line kartıdır`
+  - `-İki temel ağ teknolojisini bir araya getiren&amp;nbsp;Gigabit Ethernet&amp;nbsp;ve&amp;nbsp;VDSL2&amp;nbsp;(Very-high-data-rate Digital Subscriber Line 2) taba`
+  - `+İki temel ağ teknolojisini bir araya getiren&amp;nbsp;Gigabit Ethernet&amp;nbsp;ve&amp;nbsp;VDSL2&amp;nbsp;(Very-high-data-rate Digital Subscriber Line 2) taba`
+- SB-863 cmd-sec.ru · telegram（html）：内容变化：+3 −3 行
+  - `-Forwarded from ( Evgenia )`
+  - `+Forwarded from ТЕКО. Системы безопасности "Астра" ( Evgenia )`
+  - `-Forwarded from`
+  - `+Forwarded from Линия видеонаблюдение`
+  - `-Forwarded from`
+  - `+Forwarded from CMD Техподдержка`
+- SB-864 dacelsolutions.com · sitemap（sitemap）：新增 820 条：2021-07-19 99；2021-07-19 100；2021-07-19 100；2021-07-19 100；2021-07-19 100；2021-07-19 100；2021-07-19 100；2021-07-19 101…
+- SB-867 erete.com.tr · sitemap（sitemap）：新增 289 条：2017-10-31 60；2017-10-31 55；2017-10-31 54；2017-10-31 53；2017-10-31 59；2017-10-31 52；2017-10-31 58；2017-10-31 56…
+- SB-868 fiberden.com · home（html）：内容变化：+10 −4 行
+  - `+fiberden`
+  - `+4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET`
+  - `+452,40 TL KDV`
+  - `+% 0`
+  - `+yeni`
+  - `+Yeni`
+- SB-870 hunter-cctv.ru · sitemap（sitemap）：新增 565 条：2026-11-28 f-f-perehodnik-bochka；2026-11-28 rca-shteker-pod-vint；2026-11-28 rca-shteker-pod-klemmy；2026-11-28 rj-45-kolpachok；2026-11-28 rj-45-konnektor；2026-11-28 utp-5e-4h2h0-48-kabel-vitaya-para-expert-lite-1-m；2026-11-28 utp-5e-4h2h0-51-outdoor-kabel-vitaya-para-expert-1-m；2026-11-28 utp-5e-4h2h0-51-kabel-vitaya-para-expert-1-m…
+- SB-874 keno-cctv.ru · home（html）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='keno-cctv.ru', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='keno-cctv.ru', port=443) at 0x7e6fd0e09310>, 'Connection to k
+- SB-874 keno-cctv.ru · news_1（html）：抓取失败：ConnectTimeout: HTTPSConnectionPool(host='keno-cctv.ru', port=443): Max retries exceeded with url: /company/news/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='keno-cctv.ru', port=443) at 0x7e6fda027ad0>, 'Co
+- SB-875 lemaxguvenlik.com · home（html）：内容变化：+1 −1 行
+  - `-27.400,00 TL`
+  - `+29.400,00 TL`
+- SB-875 lemaxguvenlik.com · sitemap（sitemap）：新增 256 条： 181； 182； 183； 194； 197； 253； 325； 321…
+- SB-877 ltv-cctv.ru · home（html）：内容变化：+14 −16 行
+  - `-LTV-GICDM4-E901-F1(G), IP-видеокамера типа "шар"`
+  - `-Матрица: 1/2.7'' CMOS 5,49 мм X 3,09 мм Рабочая температура: -40°C…+60°C Интерфейс: Fast Ethernet (1x RJ45) Чувствительность: 0.011 лк (цвет, F1.2, АРУ вкл.) 0`
+  - `-Модель LTV-GICDM4-E901-F1(G)`
+  - `-Видео / Матрица "1/2.7'' CMOS 5,49 мм X 3,09 мм"`
+  - `+LTV-Зенит Х, профессиональное программное обеспечение`
+  - `+Поддержка Российского Linux и Windows Неограниченное количество серверов в распределенной системе User friendly интерфейс Поддержка всей видеоаналитики, в том`
+- SB-877 ltv-cctv.ru · sitemap（sitemap）：新增 820 条： ibp； g1； g2； g3； g4； prochie-tovary； prochie-tovary； prochie-tovary…
+- SB-877 ltv-cctv.ru · telegram（html）：内容变化：+56 −13 行
+  - `-912 photos`
+  - `+913 photos`
+  - `-550 links`
+  - `+552 links`
+  - `-409 views`
+  - `+439 views`
+- SB-881 nexlar.com · youtube（youtube_handle）：新增 2 条：2026-12-03T19:17:35 Upgrade your access control to video 📹 #security #innovation；2026-12-03T19:12:16 Your access control needs this upgrade 📹✨ #securitycamera #tech
+- 消失 2 条（RSS 窗口滚动属正常）：The easiest way to handle Fort Worth gate permits ；Fort Worth Access Control Permit: Step-by-step gui
+- SB-883 phuongdung.com · sitemap（sitemap）：新增 773 条：2026-12-04T10:40:50 phuongdung.com；2026-12-04T10:40:50 gioi-thieu.html；2026-12-04T10:40:50 san-pham.html；2026-12-04T10:40:50 tin-tuc.html；2026-12-04T10:40:50 tuyen-dung.html；2026-12-04T10:40:50 lien-he.html；2026-12-04T10:40:50 download.html；2026-12-04T10:40:50 kiem-tra-don-hang.html…
+- 更新 80 条：bo-mo-rong-cap-quang-hdmi-kvm-mtviki-mthk020（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；camera-ip-vantech-vp41090bp-40mp（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；camera-ip-wifi-2mp-uniarch-t1l2wt-kem-the-nho-imou-64gb-xem-（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；camera-ip-wifi-2mp-uniarch-uhos2e-kem-the-nho-imou-64gb-xem-（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；combo-camera-ip-wifi-uniarch-uhos2-2mp-kem-the-nho-imou-64gb（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；combo-camera-wifi-2mp-uniarch-uhos1-the-nho-imou-64gb-quan-s（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；chan-de-lap-camera-co-gian-thang-3060cm-sieu-chac-chan-linh-（2026-12-03T08:05:35 → 2026-12-04T10:40:50）；may-in-phun-da-chuc-nang-brother-dcpt830dw（2026-12-03T08:05:35 → 2026-12-04T10:40:50）
+- SB-884 polyvision.ru · sitemap（sitemap）：新增 820 条：2017-07-10T14:54:27 1881-obnovlenie-programmnogo-obespecheniya-cms；2018-08-28T07:14:52 1882-novaya-listovka-polyvision-2016；2018-08-15T07:01:29 4-kanala；2017-07-10T14:54:27 moskva；2018-09-19T08:21:53 2081-moduli-ip-kameryi-raspinovka-provodov；2017-07-10T14:54:27 2082-login-failed-pri-avtorizaczii-cherez-web-interfejs；2018-08-28T07:03:43 1876-v-prodazhu-postupil-mnogofunkczionalnyij-7-dyujmovyij-videodomofon-polyvision；2018-08-28T07:11:17 1877-seminar-v-ekaterinburge-resheniya-polyvision…
+- SB-887 stasanet.rs · home（html）：内容变化：+1 −1 行
+  - `-R3B03E1E ROBOT Ee V punjač 11 kW GSM`
+  - `+R3B03E1E ROBOT EV punjač 11 kW GSM`
+- SB-887 stasanet.rs · sitemap（sitemap）：新增 819 条： ja-110z-b-modul-za-spajanje-petlje； ja-110z-c-modul-za-spajanje-petlje； pt-tape02-bw-laminirana-traka-12mm； ja-152e-bezicni-rfid-citac； ja-153e-wh-bezicna-tastatura； ja-154e-wh-bezicna--tastatura； ja-150e-bez--tastatura； ja-192e-wh-kontrolni-segment--beli…
+- SB-889 teamon.com.tr · home（html）：内容变化：+1 −1 行
+  - `-55.38`
+  - `+55.24`
+- SB-889 teamon.com.tr · news_1（html）：内容变化：+1 −1 行
+  - `-55.38`
+  - `+55.24`
+- SB-890 technopc.com.tr · home（html）：内容变化：+200 −63 行
+  - `-USFF PC Serisi`
+  - `-Technopc Nortex 15`
+  - `-Technopc Valens 14`
+  - `-Technopc Notebook TA15BR5`
+  - `-Technopc Notebook TH15TU7`
+  - `-Technopc Notebook TI15S3`
+- SB-890 technopc.com.tr · sitemap（sitemap）：新增 438 条： endustriyel-arac-pc-serisi； endustriyel-monitor-serisi； digital-signage-serisi； rugged-el-terminali； technopc-pro-luna-d100； technopc-smartone-n24-m； technopc-technobook-tb15； tpl24v-serisi…
+- 消失 4 条（RSS 窗口滚动属正常）：technopc-ultrapad-tablet-up07.s21ga；technopc-ultrapad-tablet-up10.s43la；technopc-ultrapad-tablet-up10.si21wa；technopc-ultrapad-piqsell-11lt01
+- SB-890 technopc.com.tr · news_1（html）：内容变化：+114 −67 行
+  - `-USFF PC Serisi`
+  - `-Technopc Nortex 15`
+  - `-Technopc Valens 14`
+  - `-Technopc Notebook TA15BR5`
+  - `-Technopc Notebook TH15TU7`
+  - `-Technopc Notebook TI15S3`
+- SB-890 technopc.com.tr · news_2（html）：内容变化：+34 −72 行
+  - `-USFF PC Serisi`
+  - `-Technopc Nortex 15`
+  - `-Technopc Valens 14`
+  - `-Technopc Notebook TA15BR5`
+  - `-Technopc Notebook TH15TU7`
+  - `-Technopc Notebook TI15S3`
+- SB-893 trassir.ru · sitemap（sitemap）：新增 420 条：2025-03-10T12:38:05 trassir.ru；2025-03-10T12:38:05 products；2025-03-10T12:38:05 videonablyudenie；2025-03-10T12:38:05 programmnoe_obespechenie_trassir；2025-03-10T12:38:05 sistemy_kontrolya_dostupa_skud；2025-03-10T12:38:05 setevoe_i_kabelnoe_oborudovanie；2025-03-10T12:38:05 montazhnye_materialy；2025-03-10T12:38:05 news…
+- SB-907 besd.nl · home（html）：状态变化：OK → HTTP 406
+- SB-908 ctservicestore.it · home（html）：内容变化：+60 −61 行
+  - `-Accessori videocitofoni , Akuvox , Monitor , Videocitofoni`
+  - `-Cornetta videocitofono Akuvox – AK-S560-WHITE`
+  - `-97,60 € Il prezzo originale era: 97,60 €. 68,32 € Il prezzo attuale è: 68,32 €.`
+  - `+Imou , Telecamere IP , Tvcc ip , Videosorveglianza`
+  - `+Telecamera Imou PS70F – IPC-PS70FP-6M0- IMOU`
+  - `+120,00 € Il prezzo originale era: 120,00 €. 60,00 € Il prezzo attuale è: 60,00 €.`
+- SB-913 lanpro.com · sitemap（sitemap）：新增 370 条： products_list.asp?id=30； products_list.asp?id=33； products_list.asp?id=128； products_list.asp?id=129； products_list.asp?id=125； products_listing1.asp?id=57； products_list.asp?id=138； products_list.asp?id=135…
+- SB-914 mro-tek.com · sitemap（sitemap）：新增 22 条：2026-09-07 ecat-01l；2026-09-07 maple；2026-09-07 maple-1c-o；2026-09-07 maple-4c；2026-09-07 maple-4c-o；2026-09-07 maple-4cs；2026-09-07 modems；2026-09-07 pixie…
+- SB-915 radwin.com · sitemap（sitemap）：新增 164 条： auth； clear_country； alpha-pro-24； fiberinmotion-28； idu-s-26； idu-si-27； jet-air-16； jet-air-duo-17…
+- 更新 1 条：contactus（2026-12-02 → 2026-12-03）
+- SB-919 Bismon Co.,Ltd · sitemap（sitemap）：新增 820 条：2026-12-04 x764；2026-12-04 x763；2026-12-04 x757；2026-12-04 x756；2026-12-04 x755；2026-12-04 x754；2026-12-04 x753；2026-12-04 x752…
+- 更新 80 条：www.bismon.com（2026-12-03 → 2026-12-04）；about-us.php（2026-12-03 → 2026-12-04）；contact.php（2026-12-03 → 2026-12-04）；services.php（2026-12-03 → 2026-12-04）；download.php（2026-12-03 → 2026-12-04）；faq（2026-12-03 → 2026-12-04）；x99（2026-12-03 → 2026-12-04）；x957（2026-12-03 → 2026-12-04）
+- SB-925 MIRAE SIGNAL CO.,LTD · sitemap（sitemap）：新增 131 条： www.miraesignal.com； company； history； business； location； solutions； support； faq-qna…
+- SB-929 SOLTECH · home（html）：内容变化：+61 −25 行
+  - `+세이프네트워크 HPS-1200S 22U 1163H x 600W x D1000 전/후면문 타공 서버랙 블랙`
+  - `+상품요약정보 : 1163H*600W*D1000 / 22U / 78Kg / 팬2개 / PDU 8구 1개 / 바퀴포함`
+  - `+판매가 : 720,000원`
+  - `+LIKE IT ! 0`
+  - `+Sold Out`
+  - `-LIKE IT ! 0`
+- SB-930 Socra Spa. · news_1（html）：内容变化：+3 −3 行
+  - `-2198`
+  - `+2200`
+  - `-1953`
+  - `+1959`
+  - `-1794`
+  - `+1795`
+- SB-931 Wave1 Pty Ltd · home（html）：内容变化：+107 −1 行
+  - `-"With the introduction of government funding, the college was able to significantly upgrade its existing microwave solution from 36Mbps to 400Mbps. This will s`
+  - `+"With the introduction of government funding, the college was able to significantly upgrade its existing microwave solution from 36Mbps to 400Mbps. This will s`
+  - `+IT Dept`
+  - `+Keysborough College`
+  - `+View Case Study`
+  - `+"WAVE1 WERE ALWAYS PROMPT WHEN ASKED TO DESIGN A SOLUTION AND OFFERED SEVERAL POSSIBLE SOLUTIONS"`
+- SB-931 Wave1 Pty Ltd · news_1（html）：内容变化：+2 −2 行
+  - `-LinkedIn`
+  - `+Comments`
+  - `-URL`
+  - `+Name`
+- SB-931 Wave1 Pty Ltd · news_2（html）：内容变化：+2 −2 行
+  - `-Email`
+  - `+Facebook`
+  - `-Facebook`
+  - `+X/Twitter`
+- SB-932 acceed.com · sitemap（sitemap）：新增 820 条： cpu-embedded-celeron-pentium； cpu-embedded-celeron-pentium； ram； ram； ram-ddr3； ram-ddr3； ram-ddr3l； ram-ddr3l…
+- SB-933 airlive.com · sitemap（sitemap）：新增 459 条：2024-12-18 SMB；2021-02-24 Others---topology-top-introduce；2023-05-11 AirCloud-and-Wireless；2024-12-18 Telecom-XGPON-and-Cloud；2024-12-23 Enterprise-Campus-&-Multiport-Fiber-Switch；2024-12-23 Enterprise-L3-Switch；2025-01-06 PoE-Switch；2025-01-22 10G-Switch(NON-POE)…
+- 更新 10 条：index.php（2026-12-02 → 2026-12-03）；about.php（2026-12-02 → 2026-12-03）；trademark.php（2026-12-02 → 2026-12-03）；iso.php（2026-12-02 → 2026-12-03）；rma.php（2026-12-02 → 2026-12-03）；privacy.php（2026-12-02 → 2026-12-03）；sitemap.php（2026-12-02 → 2026-12-03）；product（2026-12-02 → 2026-12-03）
+- SB-937 anewtech.net · sitemap（sitemap）：新增 820 条：2026-03-30T09:36:01 wi-fi-24ghz5ghz-industrial-iot-wireless-io-modules；2026-03-30T09:22:55 supermicro-ai-servers-nvidia-gh200-grace-hoppertm-nvidia-h200；2026-03-30T09:34:48 iiot-lorawan-wireless-io-module-and-gateway-solution；2026-03-30T09:25:41 nb-iotlte-m-dual-mode-communication-wireless-io-module；2026-03-30T09:26:05 wireless-io-and-sensor-module-industrial-and-outdoor；2026-03-30T09:06:22 super-rugged-vs-semi-rugged-industrial-computers；2026-03-30T09:05:46 cost-effective-rs-485-remote-io-module-adam-4000；2026-03-30T09:17:29 secured-cloud-io-modules-adam-60006200-series…
+- SB-939 cleverkey.ru · home（html）：内容变化：+6 −6 行
+  - `-Dell R660`
+  - `+Lenovo SR630 V4`
+  - `+Цена по запросу`
+  - `+Dell R770`
+  - `+Цена по запросу`
+  - `+HPE ProLiant DL360 Gen12`
+- SB-940 cominet.co.kr · news_1（html）：内容变化：+14 −14 行
+  - `-133`
+  - `+135`
+  - `-243`
+  - `+246`
+  - `-250`
+  - `+255`
+- SB-942 dmtrade.pl · home（html）：内容变化：+457 −142 行
+  - `-TV-SAT TV-SAT`
+  - `-TV and Radio Antennas TV and Radio Antennas`
+  - `-Terrestrial Antennas`
+  - `-Satellite Antennas`
+  - `-Radio Antennas`
+  - `-Antenna Mounts`
+- SB-946 intrising.com.tw · sitemap（sitemap）：新增 88 条：2023-06-15T21:34:42 location_existed_prp_topology；2023-06-17T18:10:02 odm_ftto_networking_solution；2024-03-28T18:18:19 hannover_2024；2022-11-14T16:44:03 infocomm_2019；2022-12-08T10:01:19 infocomm_2020；2022-11-14T16:44:03 ise_2019；2022-11-14T16:44:03 ise_2020；2022-11-14T16:44:03 nab_2019…
+- SB-947 ison-tech.com · sitemap（sitemap）：新增 128 条：2021-03-01 home；2021-03-01 company；2021-03-01 core_value；2021-03-01 quality；2021-03-01 career；2021-03-01 green_promise；2021-03-01 factory_automation；2021-03-01 its…
+- 更新 2 条：www.ison-tech.com（2026-12-03 → 2026-12-04）；IS-RX628P-4XG-24 Series（2025-03-29 → 2026-12-03）
+- 消失 1 条（RSS 窗口滚动属正常）：IS-DX612 Series (MOQ:20)
+- SB-951 montavue.com · home（html）：内容变化：+331 −3 行
+  - `-Sold out`
+  - `+Save $827.76`
+  - `-Sold out`
+  - `++ Add to cart`
+  - `-My new cameras are an improvement over the cameras that I had from fi`
+  - `+My new cameras are an improvement over the cameras that I had from five years ago. These are plug N play and they have some newer features that I like.`
+- SB-954 netstar.in · home（html）：首轮基线
+- SB-954 netstar.in · sitemap（sitemap）：首轮基线
+- SB-958 sieuthivienthong.com · home（html）：内容变化：+472 −1 行
+  - `-Robot k`
+  - `+Robot kéo hàng CMR HIKROBOT`
+  - `+Robot tải trọng nặng HMR HIKROBOT`
+  - `+Vật tư-Thiết bị Điện Bộ Lưu Điện Bộ lưu điện UPS APC`
+  - `+Bộ lưu điện UPS SANTAK`
+  - `+Bộ lưu điện UPS ARES`
+- SB-959 silarius.com · home（html）：内容变化：+621 −2 行
+  - `-New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mobile DVRs for up to 8 cameras, AI dash cams, 4G/LTE body cameras, vehicle camer`
+  - `+New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mobile DVRs for up to 8 cameras, AI dash cams, 4G/LTE body cameras, vehicle camer`
+  - `-Dec 2, 2026 Fleet Dash Cam or Mobile DVR? How to Pick the Right Camera Setup for Trucks and Vans A fleet dash cam covers the road and the driver in one windshi`
+  - `+Dec 3, 2026 Wired PoE vs. Wi-Fi Security Cameras: Which Is Right for Your Property? Wired PoE or professional Wi-Fi cameras? Here's how to decide position by p`
+  - `+For installers and businesses`
+  - `+Dealer program`
+- SB-960 steren.com.mx · home（html）：内容变化：+4 −4 行
+  - `-2 baterías recargables USB Li-ion tipo C, de 3750 mWh`
+  - `+2 baterías recargables USB Li-ion tipo C, de 6300 mWh`
+  - `-Regalos para niños`
+  - `+Regalos desde $99.00`
+  - `-Audio 227`
+  - `+Audio 228`
+- SB-961 top-fa.com · news_1（html）：内容变化：+4 −4 行
+  - `-11186`
+  - `+11189`
+  - `-10634`
+  - `+10638`
+  - `-11326`
+  - `+11332`
+- SB-964 uplinker.ru · sitemap（sitemap）：新增 820 条： modul_opticheskiy_uplink_cwdm_sfp-10g_14_53； modul_opticheskiy_uplink_cwdm_sfp-10g_14_57； modul_opticheskiy_uplink_cwdm_sfp-10g_14_61； modul_opticheskiy_uplink_cwdm_sfp-10g_14_37； modul_opticheskiy_uplink_cwdm_sfp-10g_14_35； modul_opticheskiy_uplink_cwdm_sfp-10g_14_33； modul_opticheskiy_uplink_cwdm_sfp-10g_14_31； modul_opticheskiy_uplink_wdm_xfp_10g_20a…
+- SB-973 Multi Technology System · home（html）：首轮基线
+- SB-973 Multi Technology System · feed_auto（rss）：首轮基线
+- SB-974 b-plus.com · home（html）：内容变化：+7 −2 行
+  - `-Intelligent Vehicle Expo`
+  - `+Automotive Testing Expo, Europe`
+  - `-Automotive Testing Expo`
+  - `+Intelligent Vehicle Expo, Europe`
+  - `+Automotive Testing Expo, North America`
+  - `+Di 26.10.2027`
+- SB-974 b-plus.com · news_1（html）：内容变化：+6 −2 行
+  - `-Automotive Testing Expo`
+  - `+Automotive Testing Expo, Europe`
+  - `-Intelligent Vehicle Expo`
+  - `+Intelligent Vehicle Expo, Europe`
+  - `+Erfahren Sie mehr`
+  - `+Automotive Testing Expo, North America`
+- SB-977 eltrox.cz · home（html）：内容变化：+155 −31 行
+  - `-Novinky`
+  - `+Novinky IP kamery pre uzavretý televízny okruh`
+  - `+Uzavretý televízny okruh Kamery 4v1`
+  - `+Automatizácia brán a parkovísk Riadiace jednotky`
+  - `+Automatizácia budov Aktuátor Iné`
+  - `+Automatizácia budov Príslušenstvo Ostatné`
+- SB-977 eltrox.cz · sitemap（sitemap）：新增 820 条： be-quiet； beewell； belkin； bemko； beninca； bestway； bft； bigstren…
+- SB-977 eltrox.cz · news_1（html）：内容变化：+80 −12 行
+  - `-Novinky`
+  - `+Novinky IP kamery pre uzavretý televízny okruh`
+  - `+Uzavretý televízny okruh Kamery 4v1`
+  - `+Automatizácia brán a parkovísk Riadiace jednotky`
+  - `+Automatizácia budov Aktuátor Iné`
+  - `+Automatizácia budov Príslušenstvo Ostatné`
+- SB-981 l-com.com · home（html）：内容变化：+137 −16 行
+  - `-L-com`
+  - `-div" data-cycle-prev=".prev" data-cycle-next=".next">`
+  - `-DATA CENTER SOLUTIONS`
+  - `-Meeting Critical Speed and Data Demands`
+  - `+Powering Data Centers`
+  - `+with Reliable Connectivity`
+- SB-990 Precision · sitemap（sitemap）：更新 35 条：precisionsolutions.com.br（2026-12-02 → 2026-12-04）；produtos（2026-12-02 → 2026-12-04）；servicos（2026-12-02 → 2026-12-04）；solucoes（2026-12-02 → 2026-12-04）；ciberseguranca（2026-12-02 → 2026-12-04）；treinamentos（2026-12-02 → 2026-12-04）；contato（2026-12-02 → 2026-12-04）；fundacao（2026-12-02 → 2026-12-04）
+- SB-996 adj.it · home（html）：内容变化：+0 −6 行
+  - `-TASTIERA USB SMART CARD READER ADJ`
+  - `-38,92 €`
+  - `-Aggiungi alla lista`
+  - `-Occhiata veloce`
+  - `-Chiudi`
+  - `-Aggiungi al carrello`
+- SB-997 agmultivision.it · home（html）：内容变化：+1 −1 行
+  - `-Email`
+  - `+Company`
+- SB-997 agmultivision.it · news_1（html）：内容变化：+1 −1 行
+  - `-Instagram`
+  - `+URL`
+- SB-997 agmultivision.it · news_2（html）：内容变化：+1 −1 行
+  - `-LinkedIn`
+  - `+Instagram`
+- SB-998 akistechnologies.com · sitemap（sitemap）：新增 23 条：2022-08-30T11:18+00 make-customers-fall-in-love-with-you；2022-08-30T11:51+00 largest-queues-in-europe；2021-11-12T09:36+00 innovation-in-business；2022-08-30T11:32+00 feedbacks-it-is-a-key-to-success；2022-08-30T11:37+00 restarting-aviation；2022-08-30T11:46+00 akis-technology-vaccination；2022-08-30T11:52+00 famous-and-largest-queues；2022-08-30T12:00+00 akis-technology-covid-19…
+- 更新 23 条：www.akistechnologies.com（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；about-us（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；solutions（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；blog（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；partners（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；faq（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；customer-stories（2026-12-03T00:00+00 → 2026-12-04T00:00+00）；eu-projects（2026-12-03T00:00+00 → 2026-12-04T00:00+00）
+- SC-007 bornelectronics.com · home（html）：首轮基线
+- SC-012 LDZ Apsardze · home（html）：内容变化：+83 −3 行
+  - `-Vakances 24`
+  - `+Vakances 13`
+  - `-Vakances 24`
+  - `+Vakances 13`
+  - `-Seko mums`
+  - `+Seko mums sociālajos tīklos:`
+- SC-1009 arasvarel.com · home（html）：内容变化：+139 −1 行
+  - `-Sesli tahliye sistemlerinde kontrol ekipmanı ve hat altyapısı titizlikle projelendirilirken hoparlör çoğu zaman yalnızca fiyat üzerinden seçilir. Bu yazıda EN`
+  - `+Sesli tahliye sistemlerinde kontrol ekipmanı ve hat altyapısı titizlikle projelendirilirken hoparlör çoğu zaman yalnızca fiyat üzerinden seçilir. Bu yazıda EN`
+  - `+Devamını Oku arrow_forward`
+  - `+News`
+  - `+Acil Anons Sisteminde Güvenilirliğin Üç Şartı`
+  - `+Acil anons ve sesli uyarı sistemleri, bir binada yangın veya acil durum anında insanların güvenli şekilde tahliye edilmesini sağlayan kritik sistemlerdir. Bu s`
+- SC-1009 arasvarel.com · news_1（html）：内容变化：+4 −0 行
+  - `+News`
+  - `+Yeni Bina Yangın Yönetmeliği: Üretim Tesisleri için İlk Notlar`
+  - `+Bina Yangın Yönetmeliği 1 Ocak 2028'de yürürlüğe giriyor. Üretim tesisleri için sistem bütünlüğü, sorumluluk, kayıt ve mevcut yapılara dair ilk notlar.`
+  - `+Devamını Oku arrow_forward`
+- SC-1033 Bausch Datacom · sitemap（sitemap）：新增 44 条： proxima%2Disdn%2Dlite%2D24%2Dvdc； microlink%2Disdn%2Dtlv34； microlink%2Disdn%2Dtlpro； magnetic%2D2db%2Ddual%2Dband%2Dantenna； marine%2D6db%2Dquad%2Dband%2Dantenne； praxis%2Dcommunication%2Dmanagement； modems%2Drouters； 3105…
+- SC-1033 Bausch Datacom · news_1（html）：内容变化：+10 −10 行
+  - `-visibility Views: 709`
+  - `+visibility Views: 719`
+  - `-visibility Views: 1317`
+  - `+visibility Views: 1327`
+  - `-visibility Views: 2323`
+  - `+visibility Views: 2331`
+- SC-1053 casmarglobal.com · home（html）：内容变化：+226 −1 行
+  - `-Softwa`
+  - `+Software`
+  - `+Terminales para puertas de emergencia`
+  - `+Accesorios`
+  - `+Protectores`
+  - `+Avisadores acústicos para salidas emergencia`
+- SC-1117 syscom.mx · home（html）：内容变化：+216 −27 行
+  - `-Adrian · 2h · Audio e Intercom`
+  - `+Nicolas · 6h · Videovigilancia`
+  - `+El patio queda a color sin dejar la luz encendida toda la noche.`
+  - `+La DS-2CE16K0T-LFS es bala TurboHD 3K (2960 x 1665) con lente de 2.8 mm y 104.9° de apertura. Dual Light: 30 m de IR y 20 m de luz blanca que entra al detectar`
+  - `+Conoce la bala TurboHD 3K con Dual Light`
+  - `+Cesar · 6h · Control de Acceso`
+- SC-1117 syscom.mx · sitemap（sitemap）：新增 820 条：2026-09-23T00:00:00 syscomexpo2027； mapa；2026-12-04T00:50:54 66855；2026-12-04T00:50:54 66856；2026-12-04T00:50:54 66854；2026-12-04T00:50:54 66857；2026-12-04T00:50:54 66858；2026-12-04T00:50:54 66870…
+- 更新 80 条：www.syscom.mx（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；products（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；similar（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；66523（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；66524（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；66537（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；66534（2026-12-03T00:42:07 → 2026-12-04T00:50:54）；66535（2026-12-03T00:42:07 → 2026-12-04T00:50:54）
+- SC-1117 syscom.mx · news_1（html）：内容变化：+17 −16 行
+  - `+hikvision Audio e Intercom`
+  - `+DS-QAPPU1212-N de Hikvision: el DSP que ordena el audio de la sala de juntas`
+  - `+24 entradas y 8 salidas AES67, algoritmos 3A, mezcla matricial y tres puertos PoE en un solo DSP de rack. El DS-QAPPU1212-N resuelve el audio de la sala de jun`
+  - `+YL`
+  - `+YOHANA LISSET VALENZUELA BARRIO · Hoy`
+  - `+Almacenamiento Redes e IT`
+- SC-114 Siklu Communication · sitemap（sitemap）：新增 530 条：2026-04-21 connecting-unserved-underserved-communities；2026-08-25 energy；2024-09-25 backhaul-101；2026-07-16 scaling-urban-networks-without-starting-over；2020-03-11 unlock-your-5g-potential-any-service-complexity；2023-02-05 ceragon-confirms-receipt-of-letters-from-aviat-networks；2026-04-30 enabling-mission-critical-hd-multimedia-services-first-responders-rescuers；2024-07-10 the-hfwc-network…
+- 更新 20 条：algorithm-engineer-team-lead-70-f65（2026-12-02 → 2026-12-03）；software-applications-qa-engineer-p11278-65-567（2026-12-02 → 2026-12-03）；controller-91-37d（2026-12-02 → 2026-12-03）；mechanical-design-engineer-r-d-59-668（2026-12-02 → 2026-12-03）；product-engineering-e5-073（2026-12-02 → 2026-12-03）；oracle-functional-analyst-ebs-scm-r12-14-272（2026-12-02 → 2026-12-03）；sme-ceragon-b9-37f（2026-12-02 → 2026-12-03）；team-lead-rf-systems-46-37a（2026-12-02 → 2026-12-03）
+- 消失 2 条（RSS 窗口滚动属正常）：order-fulfillment-rma-logistic-coordinator-92-27f；accounts-receivable-and-finance-analyst-56-572
+- SC-114 Siklu Communication · news_1（html）：内容变化：+14 −11 行
+  - `-Fiber vs. Wireless: Which Is Right for Your Network?`
+  - `-ISPs/WISPs`
+  - `+Rats Can't Chew Radio Waves: The Case for Wireless Redundancy Alongside Fiber`
+  - `-5G/LTE`
+  - `-Millimeter Wave`
+  - `+Fiber vs. Wireless: Which Is Right for Your Network?`
+- SC-114 Siklu Communication · youtube（rss）：新增 1 条：2026-10-14T12:09:07 CERAGON IMS
+- 消失 1 条（RSS 窗口滚动属正常）：Telecom’s Next Big Shift: AI, 6G and Network Reali
+- SC-1215 router.lv · home（html）：内容变化：+63 −4 行
+  - `-Karsts`
+  - `-(S-RJ01) Mikrotik SFP S-RJ01 modulis`
+  - `-€ 23.00 + PVN`
+  - `+Karsts`
+  - `+(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version`
+  - `+€ 154.80 + PVN`
+- SC-1220 starelec.fi · home（html）：内容变化：+9 −3 行
+  - `+Uusimmat tuotteet`
+  - `+Tee löytöjä uutuuksissa`
+  - `+Katso kaikki`
+  - `+Cat6A-ulkokytkentäkaapeli U/UTP, RJ45–RJ45, PE-vaippa, musta 75m`
+  - `+SKU: CAT6A-PE-75M Tilattavissa, toimitusaika-arvio 3-8 päivää`
+  - `+89,92 € ALV. 25.5%`
+- SC-1220 starelec.fi · sitemap（sitemap）：新增 820 条：2026-10-27 yrityksille；2026-10-25 myymala；2026-08-12 palautusoikeus；2026-05-07 oppaat；2026-05-06 rekry；2026-04-14 tietosuojaseloste；2026-03-20 yhteystiedot；2026-01-25 toimitusehdot…
+- 更新 1 条：starelec.fi（2026-12-03 → 2026-12-04）
+- SC-1251 bolid.ru · home（html）：内容变化：+4 −4 行
+  - `-3 декабря`
+  - `-Онлайн-практикум: Особенности конфигурирования газового и порошкового АУПТ на базе ППКУП Сириус`
+  - `-Время проведения семинара: c до`
+  - `-Зарегистрироваться`
+  - `+Зарегистрироваться`
+  - `+11 декабря`
+- SC-1251 bolid.ru · sitemap（sitemap）：新增 820 条：2026-12-03T00:00:00 projectsview_5497.html；2026-12-03T00:00:00 assemblyorg_6363.html；2026-12-03T00:00:00 assemblyorg_1536.html；2026-12-03T00:00:00 assemblyorg_28606.html；2026-12-03T00:00:00 ?curPos=340；2026-12-03T00:00:00 projectsview_3483.html；2026-12-03T00:00:00 ?curPos=240；2026-12-03T00:00:00 projectsview_1865.html…
+- 更新 80 条：projectsview_1175.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；rip-12_116.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；projectsview_2549.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；assemblyorg_1529.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；proxy-usb-ma.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；events_1234.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；projectsview_120.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）；projectsview_119.html（2026-12-02T00:00:00 → 2026-12-03T00:00:00）
+- SC-1251 bolid.ru · telegram（html）：内容变化：+60 −20 行
+  - `-215 photos`
+  - `+216 photos`
+  - `-270 links`
+  - `+271 links`
+  - `-Болид`
+  - `-This media is not supported in your browser`
+- SC-1297 winncom.com · home（html）：内容变化：+883 −1 行
+  - `+North America and Canada`
+  - `+Caribbean and Latin America`
+  - `-Are you interested in learning more about [Manufacturer Name]? Please fill out your contact info, and our sales team will get back to you right away with mo`
+  - `+Are you interested in learning more about [Manufacturer Name]? Please fill out your contact info, and our sales team will get back to you right away with more`
+  - `+About Federated Wireless`
+  - `+Transform your business with private wireless`
+- SC-1332 dbg.co.za · home（html）：内容变化：+364 −6 行
+  - `+Alarms & Security`
+  - `-Alarms & Security`
+  - `+Outdoor Access Points`
+  - `-Outdoor Access Points`
+  - `+Alarms & Security`
+  - `-Alarms & Security`
+- SC-1335 discomp.cz · home（html）：内容变化：+161 −67 行
+  - `-Ubiquiti UACC-Cable-Patch-0.4M-W-24, UniFi patch cable, 0.4m, white, 24-pack`
+  - `-46.72 EUR excl. VAT`
+  - `-Ubiquiti UACC-Cable-Patch-1M-BK, UniFi patch cable, 1m, black`
+  - `-3.41 EUR excl. VAT`
+  - `-Ubiquiti UACC-Cable-Patch-0.4M-BK-50, UniFi patch cable, 0.4m, black, 50-pack`
+  - `-89.21 EUR excl. VAT`
+- SC-1335 discomp.cz · news_1（html）：内容变化：+243 −23 行
+  - `-193.71 EUR excl. VAT`
+  - `-234.46 EUR incl. VAT`
+  - `-Add to cart`
+  - `-stiqtyfree:0`
+  - `-_17:`
+  - `-avail:0`
+- SC-1335 discomp.cz · news_2（html）：内容变化：+445 −1 行
+  - `-MikroTik has released 3 new 60GHz innovations to the world which have the latest 802.11ay standard and 5GHz backup (802.11a/n/ac) connectivity. These units hav`
+  - `+MikroTik has released 3 new 60GHz innovations to the world which have the latest 802.11ay standard and 5GHz backup (802.11a/n/ac) connectivity. These units hav`
+  - `+New UniFi Access Point WiFi 6 Pro - U6-Pro`
+  - `+News 25.1.2022`
+  - `+The king is dead, long live the king! After a long time, there is a new and incredibly powerful model from the UniFi family from Ubiquiti Networks, a very popu`
+  - `+TP-Link News - January 2022`
+- SC-1352 globusinfocom.com · sitemap（sitemap）：新增 295 条： impact-86-v6； smart-tv； smart-television-32-inches； smart-television-full-hd-43-inches； smart-television-ultra-hd-43-inches； smart-television-55-inches； smart-television-65-inches； vertical-signage…
+- SC-1352 globusinfocom.com · feed_auto（rss）：新增 59 条：Mon, 18 Nov 2024 19 How IR Illuminators Enhance the Effectiveness of Your Security Cameras；Mon, 11 Nov 2024 19 Bhasha Learnia- India's best way to learn a language；Fri, 08 Nov 2024 19 The Bright Future of AIO LED Walls in School, Colleges, Universities Auditoriums；Mon, 04 Nov 2024 19 Network CCTV Cameras and the Future of Surveillance Technology；Mon, 28 Oct 2024 19 What is LMS Shaala, how it is best Learning Management System of 2024?；Mon, 12 Aug 2024 20 Best Digital Board for Teaching in 2024；Fri, 28 Jun 2024 20 6 most effective ways to improve your communication skills using Globus Language Learning ；Mon, 17 Jun 2024 20 Top extraordinary features of Digital Boards…
+- SC-1379 parks.com.br · youtube（youtube_handle）：新增 1 条：2026-12-03T14:27:28 Implantação sem custo: cálculo gratuito e treinamento sob medida #shorts
+- 消失 1 条（RSS 窗口滚动属正常）：TAITRONICS 2026 - Novas tecnologias com IA estão t
+- SC-1393 setko.uz · home（html）：内容变化：+21 −21 行
+  - `-Hitachi`
+  - `-Интеллектуальные решения для управления данными`
+  - `-на страницу`
+  - `-вендора`
+  - `-Представляем решения`
+  - `-на базе технологий Hikvision:`
+- SC-1450 nodexon.com · sitemap（sitemap）：新增 106 条：2021-10-17T09:22:47 nodexon-catalogue.pdf；2021-10-16T14:35:09 wifi6-brochure.pdf；2021-11-19T12:45:41 NX-AP8620-6；2021-11-19T12:45:41 NX-AP8530-5；2021-11-19T12:45:41 NX-AP8520-5；2021-11-19T12:45:41 NX-BR3810-CPE；2021-11-19T12:45:41 NX-BR3830-CPE；2021-11-19T12:45:41 NX-BR3850-CPE…
+- SC-1493 duxbury.co.za · news_1（html）：内容变化：+18 −58 行
+  - `-Press Release`
+  - `-+`
+  - `-Thought Leadership`
+  - `+Blog`
+  - `-Agriculture`
+  - `+access point`
+- SC-1493 duxbury.co.za · news_2（html）：内容变化：+18 −58 行
+  - `-Press Release`
+  - `-+`
+  - `-Thought Leadership`
+  - `+Blog`
+  - `-Agriculture`
+  - `+access point`
+- SC-1586 chuyendoiquang.com · sitemap（sitemap）：新增 820 条：2026-03-19 cap-dieu-khien.html；2026-03-19 switch-quang.html；2026-03-19 bo-chuyen-doi-audio-sang-quang.html；2026-03-19 module-quang.html；2026-03-19 phu-kien-quang-1.html；2026-03-19 hop-cap-dien-thoai.html；2026-03-19 cap-soi-quang.html；2026-03-19 bo-chuyen-doi-video-sang-quang-gnetcom-720-p.html…
+- SC-1586 chuyendoiquang.com · news_1（html）：内容变化：+2 −2 行
+  - `-166`
+  - `+168`
+  - `-322`
+  - `+324`
+- SC-1644 vienthonghoangthach.com · home（html）：内容变化：+2 −2 行
+  - `-EZVIZ H6c Pro 2K – H6C 3MP`
+  - `+EZVIZ H6c Pro 2K – H6C G1 3MP`
+  - `-1,290,000 ₫`
+  - `+5,000 ₫`
+- SC-1714 omniray.ch · home（html）：内容变化：+612 −4 行
+  - `+Belden erweitert LioN-X Portfolio: Neue IO-Link Analog-Hubs binden analoge Sensoren einfach ins IO-Link-Netzwerk ein`
+  - `+Bestehende Sensorik weiternutzen und gleichzeitig den Weg zur IIoT-fähigen Automatisierung ebnen – ohne zusätzliche Stromversorgung`
+  - `+03.12.2026`
+  - `-11.11.2026`
+  - `-Cybersecurity für Endgeräte mit der Firewall EDF-G1002-BP von Moxa`
+  - `-Die industrielle Firewall Moxa EDF-G1002-BP bietet hier eine wirkungsvolle Lösung. Sie schützt bestehende Geräte durch eine zusätzliche Sicherheit auf der Netz`
+- SC-1714 omniray.ch · sitemap（sitemap）：新增 820 条： railway-computer； panel-pc-tablets-display； moxa； prodvx； beijer-electronics； amplicon； mactron； touch-panel-pc…
+- SC-1714 omniray.ch · news_1（html）：内容变化：+898 −4 行
+  - `+Belden erweitert LioN-X Portfolio: Neue IO-Link Analog-Hubs binden analoge Sensoren einfach ins IO-Link-Netzwerk ein`
+  - `+Bestehende Sensorik weiternutzen und gleichzeitig den Weg zur IIoT-fähigen Automatisierung ebnen – ohne zusätzliche Stromversorgung`
+  - `+03.12.2026`
+  - `-Miniatur-Encoder BGE16wd für robuste Präzisionsanwendungen in rauen Einsatzumgebungen`
+  - `-Der Miniatur-Encoder BGE16wd von ebe zählt zu den fortschrittlichsten Lösungen für raue Bedienfeldumgebungen, in denen Präzision und Langlebigkeit höchste Prio`
+  - `-13.07.2026`
+- SC-1714 omniray.ch · news_2（html）：内容变化：+470 −5 行
+  - `-all about automation 26. + 27. August 26 Zürich`
+  - `-Planen Sie Ihren Besuch an der all about automation in Zürich und sichern Sie sich bereits heute Ihr Gratis-Ticket. Mit Ihrer Anmeldung erhalten Sie schnellen`
+  - `-Zum Ticket`
+  - `-Zur Messeseite`
+  - `+all about automation 2028`
+  - `+30. + 31. August 28 / Zürich`
+- SC-1715 onsite.pk · home（html）：内容变化：+36 −35 行
+  - `+Add to cart`
+  - `+Quick View`
+  - `+Industrial CAN to USB Converter HD67390-U-D1`
+  - `+₨ 198,500`
+  - `-Kaspersky Small Office Security, 50-Desktops, 50-Mobiles, 5-File Server, 50-Password Managers`
+  - `+Featured Document Signing Certificate Class-3`
+- SC-172 cop-security.com · sitemap（sitemap）：新增 420 条：2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=264；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=267；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=270；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=273；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=276；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=279；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=432；2019-04-17T03:44:24 product.php?lang=en&tb=3&cid=438…
+- SC-1793 axisindia.in · sitemap（sitemap）：新增 820 条：2025-12-31 about-us；2026-05-27 brand-story；2026-05-15 code-of-conduct；2026-03-17 vision-mission-values；2026-05-15 manufacturing-facilities；2026-05-19 rnd-center；2026-04-09 rd-snapshot；2026-05-07 contact-us…
+- SC-1797 cohesiveglobal.com · home（html）：首轮基线
+- SC-1797 cohesiveglobal.com · sitemap（sitemap）：首轮基线
+- SC-1797 cohesiveglobal.com · news_1（html）：首轮基线
+- SC-1797 cohesiveglobal.com · news_2（html）：首轮基线
+- SC-1804 indraheera.com · home（html）：内容变化：+4 −4 行
+  - `-1073309 +`
+  - `+1073310 +`
+  - `-1583 +`
+  - `+1584 +`
+  - `-51461 +`
+  - `+51471 +`
+- SC-1804 indraheera.com · sitemap（sitemap）：新增 285 条： sfp-transceiver-sf15tg100； sfp-transceiver-sf15tg40； sfp-transceiver-sf15tg60； sfp-transceiver-sf13tg40； sfp-transceiver-sf13tg20； sfp-transceiver-sf13tg10； sfp-transceiver-sf15tg80； fixed-cellular-terminal-pulse…
+- SC-185 dasannetworks.com · sitemap（sitemap）：新增 311 条： www.dasannetworks.com； en； sub01_01.php； sub01_01.php； sub01_02.php； sub01_02.php； sub01_03.php； sub01_03.php…
+- SC-1867 vienthonghanoi.vn · home（html）：内容变化：+31 −31 行
+  - `+Tủ ODF 144 core ngoài trời đặt bệ Full phụ kiện`
+  - `+5.800.000 ₫ 5.000.000 ₫`
+  - `+Sale!`
+  - `+Module Cisco SFP-10G-SR 2 sợi Multimode`
+  - `+1.150.000 ₫ 850.000 ₫`
+  - `+Sale!`
+- SC-1867 vienthonghanoi.vn · feed_auto（rss）：新增 7 条：Fri, 04 Dec 2026 03 Cách lựa chọn module quang SFP phù hợp với Switch；Fri, 04 Dec 2026 02 ODF khay trượt và ODF cố định khác nhau thế nào?；Thu, 03 Dec 2026 10 Module SFP Single Mode và Multimode khác nhau thế nào?；Thu, 03 Dec 2026 10 Module SFP 20km, 40km, 80km khác nhau thế nào?；Thu, 03 Dec 2026 07 Phân biệt tủ rack trong nhà và tủ rack ngoài trời；Thu, 03 Dec 2026 04 Cách lựa chọn ODF phù hợp cho hệ thống mạng；Thu, 03 Dec 2026 03 Bán kính uốn cong của cáp quang và lưu ý khi thi công
+- 更新 1 条：Phân biệt ODF trong nhà và ODF ngoài trời dễ dàng và chi tiế（Tue, 01 Dec 2026 10 → Thu, 03 Dec 2026 01）
+- 消失 7 条（RSS 窗口滚动属正常）：Cáp quang được làm từ vật liệu gì? Tìm hiểu cấu tạ；Dụng cụ hàn cáp quang gồm những gì? Các thiết bị c；Nguyên nhân suy hao mối hàn cáp quang cao và cách ；Cách đọc thông số kỹ thuật trên dây cáp quang chi ；Khay hàn quang có chức năng gì? Cấu tạo và ứng dụn
+- SC-1871 Bay datacom solutions pvt ltd · home（html）：首轮基线
+- SC-1871 Bay datacom solutions pvt ltd · news_1（html）：首轮基线
+- SC-1871 Bay datacom solutions pvt ltd · news_2（html）：首轮基线
+- SC-1883 anfatech.com.vn · sitemap（sitemap）：新增 174 条：2025-02-21T00:00:11 lien-he；2023-07-09T14:35:57 test-table-press；2022-11-19T05:45:03 anfa-group；2025-07-02T07:55:04 ts-453du；2025-07-02T07:51:02 ts-231p3；2025-07-02T07:43:51 tr-004u；2025-07-02T07:42:28 qsw-m804-4c；2025-07-02T07:19:46 qsw-m2108-2s…
+- SC-1900 konectsoluciones.com · sitemap（sitemap）：新增 391 条： camara-ip-seguridad-tiandy-tipo-domo-de-2mp-con-deteccion-de-movimiento-tc-c320n-2619； camara-ip-seguridad-tiandy-exteriores-tipo-domo-de-4mp-full-color-con-deteccion-de-movimie； camara-ip-seguridad-tiandy-exteriores-tipo-tubo-de-2mp-color-maker-con-deteccion-de-movimi； camara-ip-seguridad-tiandy-exteriores-de-2mp-tipo-ptz-23x-tc-h324s-2631； camara-ip-seguridad-de-2mp-tiandy-25x-tc-h324s-2939； ptdy22-camara-wifi-de-seguridad-tiandy-pro-tipo-ptz-de-3mp-tipo-domo-con-deteccion-y-segui； ptdy23-camara-wifi-de-seguridad-tiandy-de-3mp-tipo-domo-con-deteccion-humana-tc-c32kn-spec； ptdy24-camara-wifi-de-seguridad-tiandy-de-3mp-tipo-domo-con-ir-de-50m-y-deteccion-humana-t…
+- SC-1935 leunig.de · home（html）：内容变化：+40 −2 行
+  - `-Serviceverträge`
+  - `+Service-Pakete`
+  - `-Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fa`
+  - `+Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fa`
+  - `+Wir versprechen, immer ein offenes Ohr für Ihre Anliegen zu haben, sind bemüht, eine passende und ehrliche Lösung für Ihre Anwendung zu erarbeiten, und bilden`
+  - `+Unsere Expertise ist einzigartig und unsere Preise können sich sehen lassen: Sowohl in der Serverraum-Überwachung als auch bei ProAV- und Rechenzentrums-Lösung`
+- SC-1983 vietlongtelecom.com · home（html）：内容变化：+1 −1 行
+  - `-IP: 20.81.159.35`
+  - `+IP: 172.214.47.244`
+- SC-2021 distributor · home（html）：内容变化：+2 −2 行
+  - `+Phone Name Email`
+  - `-Custom Services or`
+  - `-Phone Custom Email`
+  - `+Phone Name Custom`
+- SC-2106 Optimal Cable Services · youtube（youtube_handle）：新增 1 条：2026-12-03T14:00:32 FlowScout® QUAD OLTS Certification Test Set - Test Data Transfer | Test Tips
+- 消失 1 条（RSS 窗口滚动属正常）：AFL's New OPGW Wire Strander
+- SC-2111 ami-com.ru · home（html）：内容变化：+122 −9 行
+  - `-Климатическое оборудование/отопление`
+  - `+Усилители`
+  - `-Аксессуары для климатического оборудования`
+  - `-Термометры`
+  - `+Дефицитный ходовой Hikvision и iFLOW в наличии`
+  - `+Оформите заказ и получите рюкзак Hikvision в подарок:`
+- SC-2111 ami-com.ru · news_1（html）：内容变化：+18 −21 行
+  - `-Климатическое оборудование/отопление`
+  - `+Усилители`
+  - `-Аксессуары для климатического оборудования`
+  - `-Термометры`
+  - `+Ограниченная распродажа Tiandy: скидки до 82%`
+  - `+2 декабря 2026`
+- SC-2111 ami-com.ru · news_2（html）：内容变化：+14 −17 行
+  - `-Климатическое оборудование/отопление`
+  - `+Усилители`
+  - `-Аксессуары для климатического оборудования`
+  - `-Термометры`
+  - `+Ограниченная распродажа Tiandy: скидки до 82%`
+  - `+Акции`
+- SC-2111 ami-com.ru · telegram（html）：内容变化：+8 −8 行
+  - `-144 views edited`
+  - `+145 views edited`
+  - `-116 views edited`
+  - `+119 views edited`
+  - `-108 views`
+  - `+109 views`
+- SC-2154 roundrobintech.com · home（html）：内容变化：+10 −0 行
+  - `+Check Point`
+  - `+Check Point`
+  - `+×`
+  - `+Get in Touch with Us`
+  - `+Name*`
+  - `+Company Name*`
+- SC-2255 poetexas.com · news_1（html）：内容变化：+1 −1 行
+  - `-10 + 5 =`
+  - `+7 + 8 =`
+- SC-2262 1st-embedded.com · sitemap（sitemap）：新增 29 条： embedded-motherboards-3-5-sbc-25； embedded-motherboards-mini-itx-boards-26； netzwerksicherheits-appliances-19； netzwerksicherheits-appliances-lan-module-31； industrie-mobilfunk-router-20； industrie-ethernet-switche-21； optische-transceiver-und-lwl-kabel-23； zubehor-27…
+- SC-2262 1st-embedded.com · news_1（html）：内容变化：+23 −23 行
+  - `-77`
+  - `+106`
+  - `+122`
+  - `+Rugged Industrial PoE Router What features does the Robustel Industrial PoE Router R2120 have? 5x GB-LAN with 4x PoE-PSE, Dual-SIM, 2x DI/DO, RS485 Reliable, r`
+  - `+Read more`
+  - `+Edge AI Computers: Energy-Efficient, Fast, Secure`
+- SC-2383 3grouterstore.co.uk · home（html）：内容变化：+98 −1 行
+  - `-Poynti`
+  - `+Poynting PUCK-2 IOT/M2M 4G/5G 2-IN-1 Transportation Puck Antenna`
+  - `+The Poynting PUCK-2 is a 2x2 MIMO 4G/5G transportation puck antenna with up to 6 dBi peak gain and 2 x SMA male connectors.`
+  - `+£ 49.75 ex VAT £ 59.70 inc VAT`
+  - `+Add to basket`
+  - `+LPBEM-6-60-2SP Low Profile Magnetic Mount 4G / 5G Antenna 8dBi Peak Gain - 2m cable`
+- SC-2402 sisegusa.com · sitemap（sitemap）：新增 821 条： hw-ap266-access-point-wifi-6-de-pared-ax3000-huawei-10062； hw-ap361-access-point-wifi-6-de-techo-ax1800-huawei-10063； hw-ap361h-access-point-wifi-6-de-techo-ax1800-huawei-10627； hw-ap362e-access-point-wifi-6-de-techo-ax3000-huawei-10065； hw-ap362h-access-point-wifi-6-de-techo-ax3000-huawei-10464； hw-ap761-access-point-wifi-6-exterior-ax1800-huawei-10070； hw-ap673-access-point-wifi-7-alta-densidad-de-techo-13-66gbps-doble-banda-huawei-10466； hw-ap371-access-point-wifi-7-de-techo-3-57gbps-doble-banda-huawei-10465…
+- 消失 1 条（RSS 窗口滚动属正常）：zk-dg01-a1p18-accesory-accesorios-para-pantalla-mo
+- SC-2418 streakwave.com · home（html）：内容变化：+2 −1 行
+  - `-Back Switches (348) Routers & Gateways (164) SFP & Transceivers (122) Controllers (7) Remote Management (0) Extenders & Converters (38) Network Attached Storag`
+  - `+Back Switches (350) Routers & Gateways (164) SFP & Transceivers (122) Controllers (7) Remote Management (0) Extenders & Converters (38) Network Attached Storag`
+  - `+Airspan`
+- SC-2418 streakwave.com · sitemap（sitemap）：新增 820 条：2026-08-06 promotions；2026-07-28 ubiquiti-enterprise；2026-07-28 memory-surcharge；2026-07-28 antennas；2026-07-28 omni-antennas；2026-07-28 directional-antennas；2026-07-28 sector-antennas；2026-07-28 antenna-accessories…
+- 更新 2 条：www.streakwave.com（2026-12-02 → 2026-12-03）；contact（2026-12-02 → 2026-12-03）
+- SC-2516 novuscctv.com · home（html）：内容变化：+93 −88 行
+  - `-8MPX panoramic IP camera with Deep Learning-based image analysis and active deterrence`
+  - `-NVIP-8PVE-4501/FWLAD`
+  - `-8 MPX IP Motor-zoom Camera with video content analysis based on Deep Learning`
+  - `-NVIP-8H-6522M/F-II/7043`
+  - `+Dual PTZ IP Camera (Thermal/Visual)`
+  - `+NVIP-5DPT-8703M/30/T/50`
+- SC-2516 novuscctv.com · news_1（html）：内容变化：+88 −83 行
+  - `-8MPX panoramic IP camera with Deep Learning-based image analysis and active deterrence`
+  - `-NVIP-8PVE-4501/FWLAD`
+  - `-8 MPX IP Motor-zoom Camera with video content analysis based on Deep Learning`
+  - `-NVIP-8H-6522M/F-II/7043`
+  - `+Dual PTZ IP Camera (Thermal/Visual)`
+  - `+NVIP-5DPT-8703M/30/T/50`
+- SC-2516 novuscctv.com · news_2（html）：内容变化：+84 −79 行
+  - `-8MPX panoramic IP camera with Deep Learning-based image analysis and active deterrence`
+  - `-NVIP-8PVE-4501/FWLAD`
+  - `-8 MPX IP Motor-zoom Camera with video content analysis based on Deep Learning`
+  - `-NVIP-8H-6522M/F-II/7043`
+  - `-8 MPX Vandal Proof IP Camera with white light and IR illuminator`
+  - `-NVIP-8VE-6101/WL/LITE`
+- SC-2606 logicbus.com · sitemap（sitemap）：新增 820 条：2026-11-23 DR-OAC_p_994.html；2026-11-23 6069-410-154_p_1147.html；2026-11-23 6069-410-077_p_1205.html；2026-11-23 6069-410-089_p_1208.html；2026-11-23 6069-410-096_p_1217.html；2026-11-23 6069-410-097_p_1218.html；2026-11-23 6069-410-072_p_1220.html；2026-11-23 6069-410-086_p_1224.html…
+- SC-2609 partizanstore.eu · home（html）：内容变化：+2 −2 行
+  - `-(17 ks)`
+  - `+(15 ks)`
+  - `-(2 ks)`
+  - `+(1 ks)`
+- SC-2718 mercasat.es · home（html）：内容变化：+56 −56 行
+  - `+RG-CS61-24GT4MS`
+  - `+Switch gestionable de 24 puertos Gigabit y 4 SFP 2,5G Ruijie Cybrey`
+  - `+Ruijie Cybrey`
+  - `+Switch de acceso gestionable de capa 3`
+  - `+24 p. GE de datos y 4 uplinks SFP 2,5G`
+  - `+Sin PoE: para puestos y cámaras`
+- SC-274 alcadon.no · feed_auto（rss）：新增 20 条：09.11.2026 09:51:13 ECS Fiberpatch OM1 62,5/125 LC-ST 6,0m；06.11.2026 10:53:53 Strømkabel C20 – C21, Sort, 3m；09.10.2026 09:46:12 NTT CLETOP-S LC/SC rensekassett；09.10.2026 00:15:37 Enoc vertikal kabelguide CT1 24HE Svart；08.10.2026 13:05:57 Austin Hughes IPDU 32A, 230V 1-fas, blå；08.10.2026 13:01:26 Austin Hughes IPDU 32A, 400V 3-fas, blå；08.10.2026 12:51:04 Austin Hughes IPDU 32A, 230V 1-fas, rød；07.10.2026 16:07:31 Austin Hughes IPDU 32A, 400V 3-fas, rød…
+- SC-2776 karel.com.tr · sitemap（sitemap）：新增 825 条： www.karel.com.tr；2024-01-24T11:33Z ve-ev-alarm-sistemleri；2024-01-24T10:40Z 2-el-guvenlik-kamerasi-fiyatlari-ne-kadar；2024-01-24T10:47Z guvenlik-kamerasi-kayit-cihazi-nedir；2024-01-24T10:47Z guvenlik-kamerasi-urunleri-ve-aksesuarlari-nelerdir；2024-01-24T10:46Z aydinlatma-siddeti-lux-nedir-ornekler-nelerdir；2024-01-24T10:46Z bilgi-teknolojileri-projeleri-icin-roi-analizi；2024-01-24T10:45Z open-compute-project-acik-bilisim-projesi…
+- 消失 5 条（RSS 窗口滚动属正常）：ip131-ip-telefon；ip132g-ip-telefon；ip136-ip-telefon；ip138-ip-telefon；vp129-android-video-telefon
+- SC-283 comonyx.com · sitemap（sitemap）：新增 245 条： videonablyudenie-s-udalennym-dostupom-cherez-telefon-vozmozhnosti-preimushchestva-i-rekome； videonablyudenie； kvk； comonyx.com?year=2022&PAGEN_1=1； licenses； grafik-raboty-v-mayskie-prazdniki-2025； za-oknom-zhara-a-u-nas-40； udlinitel-bnc-ahd-cvi-tvi-hdmi-ethernet…
+- SC-283 comonyx.com · telegram（html）：内容变化：+46 −4 行
+  - `-80 views edited`
+  - `+81 views edited`
+  - `-64 views edited`
+  - `+65 views edited`
+  - `-56 views edited`
+  - `+57 views edited`
+- SC-2834 Dipol · home（html）：内容变化：+1055 −0 行
+  - `+TV-SAT`
+  - `+CCTV`
+  - `+LAN`
+  - `+WLAN`
+  - `+Swiatłowody`
+  - `+TV-SAT`
+- SC-2834 Dipol · sitemap（sitemap）：新增 820 条：2024-03-22T14:27:06 antena_asp-8w_lux_dvb-t-t2_ze_wzmacniaczem_lna177-5g_i_filtrem_lte_5g_A0024.htm；2024-03-22T14:27:06 antena_asp-8_dvb-t-t2_z_symetryzatorem_A0028.htm；2024-03-22T14:27:06 antena_asp-8w_dvb-t-t2_ze_wzmacniaczem_lna169-5g_i_filtrem_lte_5g_A0029.htm；2024-03-22T14:27:06 antena_asp-4_dvb-t-t2_z_symetryzatorem_A0050.htm；2024-03-22T14:27:06 antena_telewizyjna_szerokopasmowa_z_polaryzacja_h-v_asp-8_pm_dvb-t-t2_A0060.htm；2024-03-22T14:27:06 antena_telewizyjno-radiowa_dipol-1-5-12_dab_dvb-t-t2_A0110.htm；2024-03-22T14:27:06 antena_telewizyjno-radiowa_dipol-4-5-12_dab_dvb-t-t2_A0140.htm；2024-03-22T14:27:06 antena_radiowa_dipol_1_rz_b_A0200.htm…
+- SC-2834 Dipol · news_1（html）：内容变化：+599 −1 行
+  - `-TV-S`
+  - `+TV-SAT`
+  - `+SIGNAL PROfessional - HYBRYDOWE INSTALACJE SMATV`
+  - `+NADAJNIKI OPTYCZNE`
+  - `+ODBIORNIKI OPTYCZNE`
+  - `+SPLITTERY OPTYCZNE`
+- SC-2891 trimatrikbd.com · sitemap（sitemap）：新增 801 条：2025-07-23 hundure-rac-520；2025-07-23 ahuja-dxa-2502-amplifiers-dual-channel-power-amplifier；2025-07-23 ahuja-dxa-3502-amplifiers-dual-channel-power-amplifier-2；2025-07-23 Grandstream-DP722-DECT-Cordless-IP-Phone-Requires-DP750DP752-Base-Station；2025-07-23 Grandstream-DP752-DECT-VoIP-Base-Station-Support-Up-to-5-DP-Series-DECT-Handsets；2025-07-23 ahuja-scm-30t-pa-column-speaker-bangladesh；2025-07-23 Grandstream-GHP611W-Wireless-Hotel-IP-Phone-with-Adapter；2025-07-23 Grandstream-HT812-Analog-Telephone-Adapter…
+- SC-292 fiberinstrumentsales.com · home（html）：内容变化：+0 −3 行
+  - `-AFL`
+  - `-Book Demo`
+  - `-Search Catalog Index`
+- SC-295 inline.uz · telegram（html）：内容变化：+6 −6 行
+  - `-551 subscribers`
+  - `+552 subscribers`
+  - `-551 subscribers`
+  - `+552 subscribers`
+  - `-Forwarded from`
+  - `+Forwarded from RuslanUz`
+- SC-2957 conexpro.com · home（html）：内容变化：+48 −49 行
+  - `-Conexpro GNT-ES20GDH2-P, PoE switch, 18x LAN, 16x PoE, 2x 1/2.5G SFP`
+  - `-The robust unmanaged PoE switch offers 18× gigabit LAN ports, of which 16 ports have PoE . Ports 1–14 support standards 802.3af/at with a power of up to 30 W p`
+  - `-Conexpro 10G SFP+ optical module, WDM/BiDi, SM, Tx1270/Rx1330nm, 60km, 1x LC, DDM`
+  - `-10-Gigabit WDM/Bidi Singlemode SFP+ module from the manufacturer Conexpro with a wavelength (Tx/Rx) of 1270/1330 nm, speed of 10 Gbps , equipped with one LC co`
+  - `-Conexpro kit of 4 rackmount plastic cable management ring 37 x 39mm, gray`
+  - `-The four-piece set of plastic cable management hooks Conexpro represents a simple solution for clear and secure cable routing in rack cabinets. Sturdy design m`
+- SC-2957 conexpro.com · sitemap（sitemap）：新增 648 条： product； product； product； product； product； product； product； product…
+- SC-2976 blake-uk.com · home（html）：内容变化：+242 −55 行
+  - `-Fibre Optical Isopropyl Alcohol Cleaning Kit`
+  - `-BFHYG-KIT-1`
+  - `-Contains 50 Sachet Wipes`
+  - `-Includes 25 Cleaning Sticks`
+  - `-High-Purity Solution`
+  - `-Versatile Application`
+- SC-2976 blake-uk.com · sitemap（sitemap）：新增 820 条： www.blake-uk.com；2026-12-03T09:27:21 3x1-18g-914x254x12mm-cranked-aluminium-alloy-mastpole.html；2026-12-03T12:33:33 6x125-18g-1828-x32-x12mm-cranked-alloy-pole.html；2026-12-03T09:16:55 5x1-18g-1524x254x12mm-cranked-aluminium-alloy-mastpole.html；2026-12-03T09:27:22 a13.html；2026-12-03T12:33:34 6x125-16g-1828x32x16mm-straight-alloy-pole.html；2026-12-03T09:16:55 3x1-18g-914x254x12mm-swaged-aluminium-alloy-mast-pole.html；2026-12-03T10:11:45 3-mast-pole-kit-middleextension-piece-pole.html…
+- 更新 80 条：3x1-18g-914x254x12mm-single-bend-aluminium-alloy-mastpole.ht（2026-12-02T11:27:11 → 2026-12-03T10:31:05）；10x2-16g-3048x508x16mm-straight-alloy-pole.html（2026-12-02T12:00:26 → 2026-12-03T10:26:44）；8x15-16g-2438x38x16mm-straight-aluminium-alloy-mastpole.html（2026-12-02T11:27:11 → 2026-12-03T09:16:57）；10x15-16g-3048x38x16mm-straight-alloy-pole.html（2026-12-02T11:52:51 → 2026-12-03T11:37:55）；2-black-round-plastic-pole-end-plug.html（2026-12-02T12:19:00 → 2026-12-03T11:00:07）；15-mast-coupler.html（2026-12-02T12:35:21 → 2026-12-03T09:20:10）；2-mast-coupler.html（2026-12-02T12:00:27 → 2026-12-03T12:30:58）；brown-ext-cab-entry-cover-brick-buster.html（2026-12-02T12:27:29 → 2026-12-03T09:03:48）
+- SC-299 nag.kz · home（html）：内容变化：+185 −57 行
+  - `-2 990 товаров`
+  - `+2 992 товара`
+  - `-SNR-20-428010-54-100`
+  - `-Шкаф серверный SNR 42U 800x1000x2000 мм (SNR-20-428010-54-100)`
+  - `-В наличии : 10+ шт`
+  - `-452 482 ₸`
+- SC-2993 cablesnmore.com · home（html）：内容变化：+3 −3 行
+  - `-6u Vertical Wall Mount Bracket - Black`
+  - `-Our 6u Vertical Wall Mount Bracket - Black are a convenient way to accomplish your rack mounting needs while you save space without bulky full sized racks. Des`
+  - `-$57.09`
+  - `+Fiber Optic Attenuator, Fixed - LC/UPC 20dB`
+  - `+This Fiber Optic Attenuator, Fixed - LC/UPC 20dB is necessary to prevent over saturating an optical receiver when the optical power is too high. Using attenuat`
+  - `+$7.63`
+- SC-2993 cablesnmore.com · sitemap（sitemap）：新增 820 条：2023-02-10 audio-video；2016-03-10 adaptersconverters；2016-03-10 usb-adapters；2016-03-10 hdmi-gender-changers；2016-03-10 vga-cable-adapters；2021-09-28 audio-video-cables；2019-01-15 xlr-cables；2016-03-10 coaxial…
+- 更新 3 条：www.cablesnmore.com（2026-12-03 → 2026-12-04）；search（2026-12-03 → 2026-12-04）；contactus（2026-12-03 → 2026-12-04）
+- SC-302 osnovo.ru · home（html）：内容变化：+5 −5 行
+  - `+03.12.2026`
+  - `+Подтверждена совместимость системы мониторинга Zabbix с web-управляемыми промышленными коммутаторами OSNOVO`
+  - `-29.10.2026`
+  - `-Неуправляемый коммутатор OSNOVO SW-5D1X с поддержкой 2.5G и SFP+10G - высокоскоростное соединение по оптике на расстояния до 100 км`
+  - `-Министерство образования Республики Дагестан`
+  - `-Роснефть`
+- SC-302 osnovo.ru · news_1（html）：内容变化：+6 −6 行
+  - `+Подтверждена совместимость системы мониторинга Zabbix с web-управляемыми промышленными коммутаторами OSNOVO`
+  - `+03.12.2026`
+  - `-Два удлинителя KVM HDMI с поддержкой PoC — передача сигнала по витой паре на расстояние до 60м`
+  - `-03.09.2026`
+  - `-Климатические испытания уличных коммутаторов OSNOVO при -60°C`
+  - `+Климатические испытания уличных коммутаторов OSNOVO при -60°C`
+- SC-3130 tvc.mx · home（html）：内容变化：+12 −24 行
+  - `-3 de diciembre`
+  - `--`
+  - `-UNIARCH | GRAN LANZAMIENTO (1 DÍA)`
+  - `-Capacitación Comercial`
+  - `-Presencial`
+  - `-VILLAHERMOSA`
+- SC-3130 tvc.mx · sitemap（sitemap）：新增 820 条： terms； privacy； our-brands； distributor-benefits； about； our-branches； loyalty-programs； environmental-awareness…
+- 更新 80 条：ys130no-yli-cerradura-electrica-para-control-de-acceso（2026-12-01 → 2026-12-02）；idcardn-paquete-con-10-tarjetas-id（2026-12-01 → 2026-12-02）；yli-yb300（2026-12-01 → 2026-12-02）；pbk812-boton-de-salida-mecanico（2026-12-01 → 2026-12-02）；tleb102-boton-de-salida-sin-contacto（2026-12-01 → 2026-12-02）；abk800a-boton-de-salida-mecanico（2026-12-01 → 2026-12-02）；vivotek-am114-soporte-para-montaje-en-techo-compatible-c（2026-12-01 → 2026-12-02）；wejoin-wjsbm45-brazo-recto-de-45-metros（2026-12-01 → 2026-12-02）
+- SC-3135 sphinxcomputer.fr · sitemap（sitemap）：新增 820 条：2025-09-02T13:03:13 dse.php；2025-09-02T13:03:13 cookie.php；2025-09-02T13:03:13 001-newsletter.php；2025-09-02T13:03:13 optio.php?gid=440&txt=Access%20Points&hst%5B%5D=49&hst%5B%5D=50&hst%5B%5D=51&hst%5B%5D=55&；2025-09-02T13:03:13 optio.php?gid=407&txt=Audio&hst%5B%5D=50&hst%5B%5D=51&ansicht=breit&pfs=0；2025-09-02T13:03:13 optio.php?gid=774&txt=Audio&hst%5B%5D=51&ansicht=breit&pfs=0；2025-09-02T13:03:13 optio.php?gid=748&txt=Audio&hst%5B%5D=51&hst%5B%5D=71&ansicht=breit&pfs=0；2025-09-02T13:03:13 optio.php?gid=668&txt=Audio&hst%5B%5D=51&ansicht=breit&pfs=0…
+- SC-323 comptek.ru · home（html）：内容变化：+37 −37 行
+  - `-3 декабря 2026 г.`
+  - `-Uncom`
+  - `-Вебинар «Демонстрация операционной системы Uncom OS и UNC ИИ-бокс»`
+  - `-3 декабря (четверг) в стартует вебинар, на котором рассмотрим функционал и особенности отечественной операционной системы Uncom OS от компании АДВИЛАБС-РУС`
+  - `-2 декабря 2026 г.`
+  - `-Premiumline`
+- SC-323 comptek.ru · telegram（html）：内容变化：+5 −5 行
+  - `-511 subscribers`
+  - `+510 subscribers`
+  - `-511 subscribers`
+  - `+510 subscribers`
+  - `-296 views`
+  - `+297 views`
+- SC-3302 niveoprofessional.com · home（html）：内容变化：+4 −0 行
+  - `+Follow Niveo`
+  - `+LinkedIn`
+  - `+YouTube`
+  - `+Instagram`
+- SC-3302 niveoprofessional.com · news_1（html）：内容变化：+8 −1 行
+  - `-All News News archive Design Guide Troubleshooting Design Evidence Historical article`
+  - `+All Field Notes News News archive Design Guide Troubleshooting Design Evidence Historical article`
+  - `+December 3, 2026 · Field Notes · Issue 01 The easy way to set up your AV switch`
+  - `+See NAS profiles, plan an ISE project review and keep three checks for your next install.`
+  - `+Read this issue`
+  - `+Follow Niveo`
+- SC-380 iptime.com · home（html）：内容变化：+2 −2 行
+  - `-Easy Mesh는 중앙에서 관리하는 컨트롤러 1대와 여기에 연결되는 에이전트 로 구성됩니다. 컨트롤러로 쓸 제품은 컨트롤러 항목에 "지원"이 있어야 하고, 에이전트를 무선으로 연결하려면 무선 백홀·무선 Agent를 지원해야 합니다.`
+  - `+Easy Mesh는 중앙에서 관리하는 컨트롤러 1대와 여기에 연결되는 에이전트 로 구성됩니다. 컨트롤러로 사용할 제품은 컨트롤러 항목에 "지원"이 있어야 하고, 에이전트를 무선으로 연결하려면 무선 백홀·무선 Agent를 지원해야 합니다.`
+  - `-RTSP가 켜지면 admin 계정과 만든 RTSP 비밀번호로 카메라에 접속할 수 있습니다. (계정 이름의 기본값은 admin이며, 하드디스크 녹화기(RTSP) 메뉴의 계정 설정에서 바꿀 수 있습니다. C300E는 NVR 연결의 [계정 변경]에서 바꿉니다. 계정을 바꿨다면 아래 주소와`
+  - `+RTSP가 켜지면 admin 계정과 만든 RTSP 비밀번호로 카메라에 접속할 수 있습니다. (계정 이름의 기본값은 admin이며, 하드디스크 녹화기(RTSP) 메뉴의 계정 설정에서 변경할 수 있습니다. C300E는 NVR 연결의 [계정 변경]에서 변경합니다. 계정을 변경했다면 아래 주`
+- SC-380 iptime.com · sitemap（sitemap）：新增 820 条： iptime.com； products； notices； news； event； fun； support； faq…
+- 更新 78 条：products?cat=cam（2026-12-03T00:41:59 → 2026-12-04T02:28:55）；products?cat=router_be（2026-12-02T02:19:21 → 2026-12-03T06:55:59）；products?cat=mesh（2026-12-02T08:11:10 → 2026-12-03T04:24:32）；299（2026-11-30T01:19:25 → 2026-12-04T01:46:59）；341（2026-11-30T01:19:25 → 2026-12-04T01:46:59）；377（2026-11-30T01:19:25 → 2026-12-04T01:46:59）；385（2026-11-30T01:19:25 → 2026-12-04T01:46:59）；447（2026-11-30T01:19:25 → 2026-12-04T01:46:59）
+- SC-380 iptime.com · news_1（html）：内容变化：+14 −14 行
+  - `-115`
+  - `+120`
+  - `-85`
+  - `+88`
+  - `-31`
+  - `+33`
+- SC-380 iptime.com · news_2（html）：内容变化：+1 −1 行
+  - `-ipTIME의 새로운 소식을 전해 드립니다.`
+  - `+진행 중인 이벤트와 당첨자 발표를 확인하세요.`
+- SC-380 iptime.com · feed_auto（rss）：新增 2 条：Thu, 03 Dec 2026 02 [ipTIME NAS] 통신사 공유기 사용 시 외부에서 NAS로 접속되지 않을 때；Tue, 01 Dec 2026 01 [ipTIME 카메라] 홈캠 앱 오류코드별 의미와 해결 방법 (9999, 8000, 40001 등)
+- 消失 2 条（RSS 窗口滚动属正常）：[고객지원] 구매 직후 불량일 때 교환은 어디서 하나요?；[ipTIME NAS] 사용자 계정 만들고 폴더별 권한 설정하기
+- SC-382 securitywarehouse.co.za · home（html）：内容变化：+2 −2 行
+  - `-Phone`
+  - `+X/Twitter`
+  - `-Phone`
+  - `+Name`
+- SC-387 DGTAS · home（html）：内容变化：+1 −0 行
+  - `+리퍼비시 현장`
+- SC-413 hifocuscctv.com · sitemap（sitemap）：新增 157 条：2024-12-09T12:24:26 hc-ipc-t4212-4xvf-ex；2024-12-09T12:24:26 hc-ipc-t4212-x25vf-ex-；2024-12-09T12:24:26 hc-ipc-t4214-x33vf-ex；2024-12-09T12:24:26 hc-ipc-tqa4114-0360-dls；2024-12-09T12:24:26 hc-ipc-dqa4115-0280-dls；2024-12-09T12:24:26 hc-ipc-dqa4114-0280-dls；2024-12-09T12:24:26 hc-ipc-dsa2200n3-pe-1；2024-12-09T12:24:26 8mp-ip-dome-camera-ingress-protection…
+- SC-485 fxc.jp · home（html）：内容变化：+4 −4 行
+  - `+2026/12/03/ ファームウェア`
+  - `+ProgressKemp LoadMaster：セキュリティの脆弱性について`
+  - `-2026/11/26/ お知らせ`
+  - `-年末年始の休業日並びに製品出荷日のお知らせ`
+  - `+【定番技術×セキュリティ】プライベートVLAN再入門`
+  - `+ソリューション`
+- SC-485 fxc.jp · news_1（html）：内容变化：+609 −1 行
+  - `+2026/12/03/ ファームウェア`
+  - `+ProgressKemp LoadMaster：セキュリティの脆弱性について`
+  - `-2024/05/14/ フ`
+  - `+2024/05/14/ ファームウェア`
+  - `+LoadMaster OS（LMOS）のセキュリティの脆弱性に対応したパッチリリースのお知らせ`
+  - `+2024/05/13/ イベント`
+- SC-490 hattelandtechnology.com · sitemap（sitemap）：新增 820 条：2026-11-12 p020518_accessory_488；2026-11-10 hd-24t21-mmd_monitor_226；2023-06-29 server-solution-for-precise-youniq；2026-11-16 hd-12brd-sx1_accessory_6；2026-06-09 sweden；2021-08-04 seahawk-unboxing-and-introduction；2026-11-10 hd-13t30-scm_monitor_466；2023-06-29 hatteland-display-employs-saltwater-for-worldwide-pr…
+- SC-491 hisharp.com · home（html）：内容变化：+5 −1 行
+  - `-Accessories Others`
+  - `+Accessories Monitor`
+  - `+Others`
+  - `+Dec. 03, 2026`
+  - `+HI SHARP Intelligence Named One of the Global Security 50 for the 17th Consecutive Year`
+  - `+In 2026, HI SHARP Intelligence, a leading Taiwanese security solutions provider, was once again recognized in the Security 50, marking its 17th consecutive yea`
+- SC-491 hisharp.com · sitemap（sitemap）：新增 249 条：2026-12-03 news.php?act=view&id=169；2026-12-03 news.php?act=view&id=168；2026-11-10 news.php?act=view&id=164；2026-11-11 news.php?act=view&id=163；2026-11-09 news.php?act=view&id=162；2026-11-03 news.php?act=view&id=161；2026-11-03 news.php?act=view&id=160；2026-10-14 news.php?act=view&id=159…
+- 更新 38 条：www.hisharp.com（2026-12-03 → 2026-12-04）；about.php（2026-12-03 → 2026-12-04）；history.php（2026-12-03 → 2026-12-04）；location.php（2026-12-03 → 2026-12-04）；business.php（2026-12-03 → 2026-12-04）；recruiting.php（2026-12-03 → 2026-12-04）；about_concept.php（2026-12-03 → 2026-12-04）；csr.php（2026-12-03 → 2026-12-04）
+- SC-491 hisharp.com · news_1（html）：内容变化：+7 −7 行
+  - `-Accessories Others`
+  - `+Accessories Monitor`
+  - `+Others`
+  - `+03 DEC`
+  - `+2026`
+  - `+HI SHARP Intelligence Named One of the Global Security 50 for the 17th Consecutive Year`
+- SC-491 hisharp.com · news_2（html）：内容变化：+2 −1 行
+  - `-Accessories Others`
+  - `+Accessories Monitor`
+  - `+Others`
+- SC-562 balticnetworks.com · home（html）：内容变化：+1471 −2 行
+  - `-In-stock gear ready to ship • Free shipping on orders $100+`
+  - `+In-stock gear ready to ship • Free shipping on orders $150+`
+  - `-Email Baltic Ne`
+  - `+Email Baltic Networks`
+  - `+Find us on Facebook`
+  - `+Find us on LinkedIn`
+- SC-568 efb-elektronik.de · home（html）：内容变化：+313 −3 行
+  - `-Glasfaser Workshops 2026 | Letzte Chance`
+  - `+Glasfaser Workshops`
+  - `-Glasfaser Workshops 2026 | Letzte Chance`
+  - `+Glasfaser Workshops`
+  - `-Finden Sie Ihre Bestellübe`
+  - `+Finden Sie Ihre Bestellübersicht und Versandinformationen`
+- SC-571 gsl.com.tr · news_1（html）：内容变化：+19 −19 行
+  - `+Kablosuz Haberleşme`
+  - `+Deniz Haberleşme Sistemlerinde Yeni IACS Düzenlemeleri`
+  - `+Deniz Haberleşme Sistemlerinde Yeni IACS Düzenlemeleri Denizcilik sektörü, küresel ticaretin ana damarını oluşturan, tarih boyunca stratejik önemini koruyan en`
+  - `+Devamını Oku`
+  - `+Eylül 4, 2024`
+  - `+Endüstriyel IoT`
+- SC-619 hdcabling.co.za · home（html）：内容变化：+184 −119 行
+  - `-R 1609.00 Original price was: R1609.00. R 990.00 Current price is: R990.00.`
+  - `-Add to cart`
+  - `-4k UltraHD HDMI 4x1 Quad Multi-viewer Switcher with IR Remote`
+  - `+R 879.00 Original price was: R879.00. R 590.00 Current price is: R590.00.`
+  - `+Add to cart`
+  - `+60 Meter HDMI Over Network Cable | 1080p | Micro USB Powered`
+- SC-623 industrialnets.ru · home（html）：内容变化：+4 −4 行
+  - `-США`
+  - `-Ваш город — США`
+  - `+Великобритания`
+  - `+Ваш город — Великобритания`
+  - `-США`
+  - `-Ваш город — США`
+- SC-623 industrialnets.ru · news_1（html）：内容变化：+4 −4 行
+  - `-США`
+  - `-Ваш город — США`
+  - `+Великобритания`
+  - `+Ваш город — Великобритания`
+  - `-США`
+  - `-Ваш город — США`
+- SC-625 ipmatika.ru · home（html）：内容变化：+2 −2 行
+  - `+3 декабря'2026`
+  - `+Обзор возможностей платформы FCMS в 2026 году. Подключаем домофоны Fanvil в ЖК к смартфонам жильцов через приложение Fanvil Link.`
+  - `-16 ноября'2026`
+  - `-Цены на VT9200 и VT9200-D в комплектациях с Bluetooth-адаптером снижены на 10% для всех партнёров независимо от статуса.`
+- SC-625 ipmatika.ru · news_2（html）：内容变化：+5 −4 行
+  - `+внутренний`
+  - `+Обзор приложения Fanvil Link на декабрь 2026 года`
+  - `+Обзор возможностей платформы FCMS в 2026 году. Подключаем домофоны Fanvil в ЖК к смартфонам жильцов через приложение Fanvil Link.`
+  - `-Мобильная стойка IPmatika TTF15-68FW для дисплеев 50–86 дюймов`
+  - `-Мобильная стойка IPmatika TTF15-68FW для дисплеев и интерактивных панелей 50–86″. Удобное перемещение оборудования для презентаций, обучения и видеоконференций`
+  - `-Новости`
+- SC-625 ipmatika.ru · telegram（html）：内容变化：+51 −30 行
+  - `-596 subscribers`
+  - `+595 subscribers`
+  - `-596 subscribers`
+  - `-IPmatika / АйПиМатика`
+  - `-CTI Модульный контроллер в портфеле компании АйПиМатики`
+  - `-CTI Модульный контроллер позволяет управлять AV-оборудованием и инженерными системами из единой точки. Решение подходит для оснащения переговорных, конференц-з`
+- SC-634 newtechindustries.com · home（html）：内容变化：+44 −44 行
+  - `-Trend Networks R151010 NaviTEK IE PROFINET Industrial Ethernet Tester`
+  - `-R151010`
+  - `-$2,975.00`
+  - `-The NaviTEK IE is a handheld tester for commissioning, maintaining and troubleshooting PROFINET industrial Ethernet networks, and it handles standard Ethernet`
+  - `-Add to Cart`
+  - `-Trend Networks R240 PMLS FiberMASTER Power Meter and Quad Light Source Kit`
+- SC-656 100mega.cz · news_1（html）：内容变化：+144 −3 行
+  - `-Flashdisky, Paměti, Paměťové karty, Periferie, Pevné disky`
+  - `+Flashdisky, Paměti, Paměťové karty, Pevné disky`
+  - `-Kabely, Nabíječky, Síťové prvky aktivní, Software, Záložní zdroje`
+  - `+Kabely, Nabíječky, Síťové prvky aktivní, Software, Telefony (IP, ISDN, analogové), Záložní zdroje`
+  - `-Barebony, Domácí elektro, Dům a zahrada, Hodinky, Kamery IP a CCTV, Mobilní telefony - příslušenství, Notebooky`
+  - `+Barebony, Domácí elektro, Dům a zahrada, Hodinky, Kamery IP a CCTV, Mobilní telefony - příslušenství, Notebooky, Osvětlení, Outdoor, Periferie, Počítače, Table`
+- SC-665 Civitas systems Srl · home（html）：内容变化：+0 −28 行
+  - `-Close GDPR Cookie Settings`
+  - `-Politica privind cookie-urile`
+  - `-Cookie-urile strict necesare`
+  - `-Cookie-uri terțe`
+  - `-Politica privind cookie-urile`
+  - `-Ce sunt cookie-urile?`
+- SC-683 VOYGAR SYSTEMS GmbH · sitemap（sitemap）：新增 807 条：2019-10-02T18:22:30 indoor-tight-buffered-900nm-optical-fibre-cable-lszh-multi-mode-50-125nm-om3-8-core；2019-10-02T18:22:30 outdoor-double-pe-jacket-double-armour-tape-1-steel-strengthen-member-24-core；2019-10-02T18:22:30 cat6a-f-utp-23awg-lszh-cable-305m-white；2019-10-02T18:22:30 cat6a-futp-23awg-lszh-cable-305m-grey；2019-10-02T18:22:30 cat6a-futp-23awg-lszh-cable-305m-orange；2019-10-02T18:22:30 fiber-optic-airblown-cables；2019-10-02T18:22:30 lc-apc-single-mode-pigtail-9-125-0-9-mm-1m；2019-10-02T18:22:30 lc-apc-single-mode-pigtail-9-125-0-9-mm-2m…
+- SC-683 VOYGAR SYSTEMS GmbH · news_1（html）：内容变化：+1 −1 行
+  - `-By Kevin Wheat Technology Trends 2810 Read more...`
+  - `+By Kevin Wheat Technology Trends 2816 Read more...`
+- SC-700 amc-systeme.de · sitemap（sitemap）：新增 820 条： digital-io-steuerkarten.html； messgeraete-karten.html； motorsteuer-und-zaehlerkarten.html； fpga-io-karten.html； mobile-messtechnik.html； cdaq-messsystem.html； idaq-messsystem.html； mobile-messtechnik-idaq-messsysteme-usb-30.html…
+- SC-708 armosystems.ru · telegram（html）：内容变化：+17 −17 行
+  - `-528 subscribers`
+  - `+527 subscribers`
+  - `-528 subscribers`
+  - `+527 subscribers`
+  - `-265 views`
+  - `+266 views`
+- SC-714 avant.by · telegram（html）：内容变化：+32 −15 行
+  - `-589 links`
+  - `+590 links`
+  - `-84 views`
+  - `+85 views`
+  - `-88 views`
+  - `+89 views`
+- SC-714 avant.by · youtube（rss）：新增 1 条：2026-12-03T12:56:14 🚨 Тревогу нашли | А что было за несколько секунд до неё?
+- 消失 1 条（RSS 窗口滚动属正常）：Как подключить электромагнитный замок к вызывной п
+- SC-722 bic-video.ru · home（html）：内容变化：+14 −14 行
+  - `+1 793.71 руб.`
+  - `+GF-VIR4306AXM2.0 v2 (2.8) 2 Мп антивандальная HD видеокамера`
+  - `+Есть в наличии`
+  - `+Арт. gf0556`
+  - `+В корзину`
+  - `+В корзине`
+- SC-729 brownbear.ru · news_2（html）：内容变化：+2 −2 行
+  - `-03.12.2026`
+  - `+04.12.2026`
+  - `-03.12.2026`
+  - `+04.12.2026`
+- SC-770 elmark.com.pl · home（html）：内容变化：+20 −20 行
+  - `+How to Standard IEC 61850 a transmisja danych – cz. 2: Konfiguracja PRP i HSR w sieciach energetycznych`
+  - `+27.02.2025`
+  - `+News Cyfrowy sabotaż w środku zimy: Analiza raportu CERT Polska z perspektywy użytkowników rozwiązań Moxa`
+  - `+10.02.2026`
+  - `+Informacje produktowe Moduły I/O Moxa – jak wybrać odpowiedni model do swojej aplikacji?`
+  - `+11.12.2025`
+- SC-770 elmark.com.pl · news_1（html）：内容变化：+12 −12 行
+  - `+Informacje produktowe`
+  - `+Nowy RealWear Navigator 520 z większym wyświetlaczem Hyperdisplay`
+  - `+13.02.2023`
+  - `+Informacje produktowe`
+  - `+Inteligentne przełączniki MOXA SDS-3000/G3000 – równowaga pomiędzy prostotą a funkcjonalnością w automatyce przemysłowej`
+  - `+10.04.2025`
+- SC-770 elmark.com.pl · news_2（html）：内容变化：+12 −12 行
+  - `+Informacje produktowe`
+  - `+Nowy RealWear Navigator 520 z większym wyświetlaczem Hyperdisplay`
+  - `+13.02.2023`
+  - `+Informacje produktowe`
+  - `+Inteligentne przełączniki MOXA SDS-3000/G3000 – równowaga pomiędzy prostotą a funkcjonalnością w automatyce przemysłowej`
+  - `+10.04.2025`
+- SC-770 elmark.com.pl · intel_news_en（rss）：状态变化：HTTP 429 → HTTP 503
+- SC-783 expressalarm.cz · home（html）：内容变化：+478 −1 行
+  - `+12MP`
+  - `+16MP`
+  - `+Dome kamery`
+  - `+Dome kamery`
+  - `-Požární a speciál`
+  - `+Požární a speciální detektory`
+- SC-783 expressalarm.cz · sitemap（sitemap）：新增 753 条：2026-03-03 12-internal34；2025-05-23 2n-produktove-skoleni-internal；2025-05-09 2n-produktove-skoleni-prihlaska；2026-06-24 2N；2021-04-16 acs；2026-08-20 ajax-brno；2026-06-23 ajax-cheb；2026-06-19 ajax-hradec…
+- 更新 80 条：www.expressalarm.cz（2026-12-02 → 2026-12-04）；bazar（2026-12-02 → 2026-12-04）；cctv（2026-12-02 → 2026-12-04）；kamery-ip--hikvision（2026-12-02 → 2026-12-04）；rada-standard（2026-12-02 → 2026-12-04）；16mp（2026-12-02 → 2026-12-04）；bullet-kamery（2026-12-02 → 2026-12-04）；dome-kamery（2026-12-02 → 2026-12-04）
+- SC-884 novicam.ru · home（html）：内容变化：+144 −8 行
+  - `-Узнать о поступлении`
+  - `+Купить`
+  - `-Купить`
+  - `+Узнать о поступлении`
+  - `-Узнать о поступлении`
+  - `+Купить`
+- SC-884 novicam.ru · sitemap（sitemap）：新增 820 条： lux-57m-v-1109v； lux-57mx-v-1048v； lux-58m-v-1110v； lux-58x-v-1049v； magic-4-hd-white-v-4851； magic-4-7-10-bracket-v-4150； magic-7-dark-hd； magic-7-white-hd-v-4821…
+- SC-884 novicam.ru · telegram_2（html）：内容变化：+75 −49 行
+  - `-948 photos`
+  - `+951 photos`
+  - `-671 links`
+  - `+672 links`
+  - `-Видеонаблюдение, усиление связи, репитеры, элекронные замки, домофония - NOVI.GROUP`
+  - `-⚡️ ДалСВЯЗЬ на связи! ⚡️`
+- SC-897 pixietech.uz · sitemap（sitemap）：更新 9 条：ru（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；switches（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；voip（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；fiber-cables（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；media-converters（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；sfp-modules（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；cabinets（2026-12-03T01:11:32 → 2026-12-04T00:59:35）；ups（2026-12-03T01:11:32 → 2026-12-04T00:59:35）
+- SC-956 systerra.de · sitemap（sitemap）：新增 820 条：2026-12-03 SRS-3201-BLUBOXX.html；2026-12-03 SRS-4401-SERIAL.html；2026-12-03 SRS-8401-SERIAL.html；2026-12-03 SRS-8442-SERIAL.html；2026-12-03 SRS-8493-CoolConduct.html；2026-12-03 CompactPCI-3HE.htm；2026-12-03 cPCI_PlusIO_Karten.htm；2026-12-03 P82-GBE.html…
+- 更新 80 条：www.systerra.de（2026-12-02 → 2026-12-03）；Produkte.htm（2026-12-02 → 2026-12-03）；Boards_Systeme.htm（2026-12-02 → 2026-12-03）；CompactPCI.htm（2026-12-02 → 2026-12-03）；cPCI_Serial.htm（2026-12-02 → 2026-12-03）；cPCI_Serial_CPU_Karten.htm（2026-12-02 → 2026-12-03）；SC3-LARGO.html（2026-12-02 → 2026-12-03）；SC4-CONCERTO.html（2026-12-02 → 2026-12-03）
+- SC-969 trueview.co.in · youtube（youtube_handle）：新增 1 条：2026-12-03T07:41:30 Something BIG Is Coming! Get Ready for TRUEVIEW NEXT at IFSEC India 2026. #trueview
+- 消失 1 条（RSS 窗口滚动属正常）：How to Protect Your Crops without Electricity? | S
+- SB-1105 Suraj Katte · intel_news_en（rss）：状态变化：HTTP 429 → HTTP 503
+- 本轮抓取失败 741：SA-012/home：ConnectTimeout: HTTPConnectionPool(host='www.widen.co.th', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.widen.co.th', port=80) at 0x7e6fd8c675f0>, 'Connection to；SA-020/sitemap：HTTP 404；SA-021/home：HTTP 429；SA-023/home：HTTP 404；SA-027/home：ReadTimeout: HTTPConnectionPool(host='alsalami.com', port=80): Read timed out. (read timeout=20)；SA-047/youtube：YouTube 404（对运行器 IP 的拦截，非频道不存在；设 YT_API_KEY 走官方 API 可绕过）；SA-071/home：HTTP 403；SA-076/home：ConnectTimeout: HTTPSConnectionPool(host='tbi.com.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='tbi.com.tr', port=443) at 0x7e6fd9fcb920>, 'Connection to tbi.c；SB-027/home：HTTP 468；SB-047/home：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to；SB-047/sitemap：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed；SB-047/news_1：SSLError: HTTPSConnectionPool(host='topica.mn', port=443): Max retries exceeded with url: /blog (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl；SB-063/feed_auto：ParseError: syntax error: line 1, column 0；SB-071/sitemap：HTTP 404；SB-071/news_1：HTTP 404；SB-079/home：SSLError: HTTPSConnectionPool(host='cansisteknoloji.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed:；SB-109/intel_news_en：HTTP 503；SB-110/intel_news_en：HTTP 503；SB-1102/intel_news_en：HTTP 503；SB-1102/intel_news_vi：HTTP 503；SB-1114/intel_news_en：HTTP 503；SB-1115/intel_news_en：HTTP 503；SB-1116/intel_news_en：HTTP 503；SB-1116/feed_auto：ParseError: syntax error: line 1, column 0；SB-1122/intel_news_en：HTTP 503；SB-1122/intel_news_ru：HTTP 503；SB-1134/intel_news_en：HTTP 503；SB-1135/home：ConnectionError: HTTPSConnectionPool(host='raisecom.su', port=443): Max retries exceeded with url: / (Caused by NewConnectionError("HTTPSConnection(host='raisecom.su', port=443): Failed to establish a new connection: ；SB-1135/intel_news_en：HTTP 503；SB-1135/intel_news_ru：HTTP 503；SB-1136/intel_news_en：HTTP 503；SB-1138/intel_news_en：HTTP 503；SB-119/intel_news_en：HTTP 429；SB-122/intel_news_en：HTTP 503；SB-130/intel_news_en：HTTP 429；SB-130/intel_news_ro：HTTP 503；SB-131/intel_news_en：HTTP 503；SB-131/intel_news_tr：HTTP 503；SB-132/intel_news_en：HTTP 503；SB-132/intel_news_tr：HTTP 503…

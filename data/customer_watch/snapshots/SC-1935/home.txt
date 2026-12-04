@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -20,7 +20,7 @@ KVM Konsole
 KVM over IP Switch
 Matrix / Mehrbenutzer Switch
 Secure KVM Switch
-Serviceverträge
+Service-Pakete
 Zubehör KVM Switch
 KVM Switch anzeigen
 Moxa
@@ -356,4 +356,4 @@ Serverraum-Überwachung
 IP Thermometer, Serverraumüberwachung, Sensorik und Cloudservices von AKCP und HW group
 Unterbrechungsfreie Stromversorgung USV
 USV-Anlagen von Line-Interactive bis hin zur Doppelwandleranlage, 1- und 3-phasig, auch Großanlagen
-Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen,
+Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen, 

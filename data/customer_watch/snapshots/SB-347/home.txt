@@ -1,4 +1,4 @@
-# SB-347 avcomm.us · home · https://www.avcomm.us/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-347 avcomm.us · home · https://www.avcomm.us/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Advanced Communication & Computing Solutions | Industrial Networking |
 ×
 Products
@@ -22,29 +22,30 @@ AVC-PSs AVC-SFPs
 View All Products
 Industries
 Aviation
-EV_Charging_Station
+EV Charging
 Oil and Gas
 Power Grid
 Technology
 Industrial AI
 Industrial Ethernet
-Industrial Routing
+Industrial IoT
 Industrial Wireless
 Robo Link Meshwork
-OT Cybersercurity
+OT Cybersecurity
 Resources
 Case Studies
 Comparison
-whitepaper
+Application Guides
+White Papers
 Support
 Documentation
-Product lecture
+Line Card
 Technical Gallery
 Video
-Resellers
-About Us
+Company
 Newsroom
 About Us
+Resellers
 Contact Us
 0
 Be Part of the Future

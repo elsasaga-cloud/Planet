@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-04T03:21:45Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,10 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 77 içerik).
+Sektörden güncel haberler ve analizler ( 78 içerik).
+İnceleme Dell Pro Precision 9 T4: Çift RTX PRO 6000'li Canavar
+Dell Pro Precision 9 T4, çift RTX PRO 6000 GPU ve Intel Xeon 698X ile yerel AI iş yüklerinde dikkat çekici sonuçlar veriyor.
+03 Aralık 2026
 İnceleme Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
 Lenovo ThinkPad X1 2-in-1 Gen 11 Aura Edition, Core Ultra 7 355 işlemci ve yeni Space Frame tasarımıyla StorageReview testlerinden geçti.
 01 Aralık 2026
@@ -139,9 +142,6 @@ RTX 5090 üretiminin durmasıyla RTX 5080 stokları hızla tükeniyor, GPU fiyat
 İnceleme Lenovo ThinkPad P1 Gen 9: Panther Lake ile güç arttı
 ThinkPad P1 Gen 9, Intel Panther Lake işlemci ve RTX PRO 2000 ekran kartıyla mobil workstation segmentinde öne çıkıyor.
 30 Ekim 2026
-Sektör Haberi Çin'de Posta Merkezinde İnsansı Robotlar İş Başında
-Çin'de dev bir posta merkezinde insansı robotlar paket taşıma ve sınıflandırma süreçlerinde görev almaya başladı.
-29 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp
 Kurumsal

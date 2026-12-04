@@ -1,4 +1,4 @@
-# SC-491 hisharp.com · news_1 · https://www.hisharp.com/en/news.php · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-491 hisharp.com · news_1 · https://www.hisharp.com/en/news.php · fetched 2026-12-04T03:21:45Z · HTTP 200
 News | HI SHARP INTELLIGENCE
 News News
 主選單
@@ -22,7 +22,8 @@ Value-Plus IP Camera
 PTZ Camera
 Network Video Recorder
 5M Thermal Camera
-Accessories Others
+Accessories Monitor
+Others
 AI SOLUTION
 SUSTAINABILITY
 SUPPORT Catalog
@@ -42,6 +43,11 @@ Press Center
 Company Activity
 Product Policy
 All
+03 DEC
+2026
+HI SHARP Intelligence Named One of the Global Security 50 for the 17th Consecutive Year
+In 2026, HI SHARP Intelligence, a leading Taiwanese security solutions provider, was once again recognized in the Security 50, marking its 17th consecutive year on the list since 2010.
+View More
 09 NOV
 2026
 How to Choose MIT Security Cameras? From Taiwan Manufacturing to Site Planning for Reliable Surveillance
@@ -63,12 +69,6 @@ View More
 Industry Coverage
 Shaping the Future — Industry Evolution and Value Creation Driven by AIoT Technology Development
 As industries worldwide accelerate their digital transformation, AIoT (Artificial Intelligence of Things) has emerged as one of the key technologies driving industrial advancement and intelligent transformation. Through the deep integration of artificial intelligence and the Internet of Things, connected devices are evolving beyond simple data collection and transmission. They are now equipped with real-time analytics, decision-making, and feedback capabilities, enabling IoT systems to transition from being merely “connected” to becoming truly “intelligent.” This evolution significantly enhances operational efficiency and improves the quality of decision-making across various applications.
-View More
-26 JUN
-2026
-Industry Coverage
-AI-ISP Technology Revolutionizes Imaging, Driving the Next Evolution of Visual Intelligence
-Traditional ISP (Image Signal Processing) primarily converts raw image data captured by image sensors into human-perceivable images through processes such as noise reduction, white balance adjustment, exposure control, and color correction.
 View More
 Prev 01 02 03 04 05 Next
 SUPPORT

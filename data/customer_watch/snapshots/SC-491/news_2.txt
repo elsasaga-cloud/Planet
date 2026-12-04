@@ -1,4 +1,4 @@
-# SC-491 hisharp.com · news_2 · https://www.hisharp.com/en/news.php?act=list&cid=2 · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-491 hisharp.com · news_2 · https://www.hisharp.com/en/news.php?act=list&cid=2 · fetched 2026-12-04T03:21:45Z · HTTP 200
 Press Center - News | HI SHARP INTELLIGENCE
 Press Center Press Center
 主選單
@@ -22,7 +22,8 @@ Value-Plus IP Camera
 PTZ Camera
 Network Video Recorder
 5M Thermal Camera
-Accessories Others
+Accessories Monitor
+Others
 AI SOLUTION
 SUSTAINABILITY
 SUPPORT Catalog

@@ -1,4 +1,4 @@
-# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Systemy zabezpieczeń i monitoringu CCTV - Sklep internetowy obserwuj.pl
 obserwujpl
 Zapraszamy na nasz kanał
@@ -163,7 +163,6 @@ Przejdź do koszyka »
 Promocje
 Wszystkie promocje
 0
-Nowość
 -15%
 Laskomex
 LASKOMEX MVC-9000 – monitor wideodomofonowy 8″ do systemu Bastion Gemini 2-wire IP, Wi-Fi i Tuya

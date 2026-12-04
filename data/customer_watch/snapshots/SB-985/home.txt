@@ -1,4 +1,4 @@
-# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Informática industrial, IA y automatización | QNV
 Saltar al contenido
 Buscar por:
@@ -128,26 +128,6 @@ ROS 2
 Robots Autónomos
 PRODUCTOS DESTACADOS
 Vista Rápida
-Comunicaciones Industriales
-EPS-9905 + EPS-6000
-Chasis EtherCAT con acoplador de bus Ethercat EPS-6000
-×
-Solicitar oferta para
-EPS-9905 + EPS-6000
-Nombre y apellidos
-Empresa
-Correo electrónico
-Teléfono de contacto
-Ciudad
-Código postal
-Consulta
-Acepto que mis datos sean utilizados por QNV,S.L. para el envío puntual de comunicaciones informativas.
-En cumplimiento al Reglamento (UE) 2016/679 del Parlamento Europeo de Protección de las Personas Físicas, accepto que QNV S.L. trate mis datos conforme a la Política de Privacidad .
-Send me a copy
-Enviar
-¡Gracias!
-Solicitar oferta
-Vista Rápida
 Visión artificial
 NEON-1040
 SmartCam basada en procesador Intel Atom Quad-Core E3845 a1.9GHz, con 4MP, 60fps y sensor con obturador global
@@ -194,6 +174,26 @@ Controlador EtherCAT Master basado en procesador Intel Atom E3845 a 1.9GHz
 ×
 Solicitar oferta para
 Talos-3012
+Nombre y apellidos
+Empresa
+Correo electrónico
+Teléfono de contacto
+Ciudad
+Código postal
+Consulta
+Acepto que mis datos sean utilizados por QNV,S.L. para el envío puntual de comunicaciones informativas.
+En cumplimiento al Reglamento (UE) 2016/679 del Parlamento Europeo de Protección de las Personas Físicas, accepto que QNV S.L. trate mis datos conforme a la Política de Privacidad .
+Send me a copy
+Enviar
+¡Gracias!
+Solicitar oferta
+Vista Rápida
+Comunicaciones Industriales
+EPS-9905 + EPS-6000
+Chasis EtherCAT con acoplador de bus Ethercat EPS-6000
+×
+Solicitar oferta para
+EPS-9905 + EPS-6000
 Nombre y apellidos
 Empresa
 Correo electrónico

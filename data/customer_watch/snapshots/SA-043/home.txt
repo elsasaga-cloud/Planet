@@ -1,4 +1,4 @@
-# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Direktronik - dataprodukter utöver det vanliga
 Varukorg
 Summa produkter:
@@ -608,13 +608,13 @@ Vi introducerar över 1000 nya produkter varje år. Flera av dem är helt nya p�
 Best.nr 20127449
 IP-styrd PDU med 8 uttag och mätning per uttag
 Planet IPM-8222 är en switchad PDU i 1U som ger dig kontroll över strömmen i racket även när du inte är på plats. Vart och ett av de åtta C13-uttagen kan mätas, slås av och på och startas om via webbläsare eller SNMP, och en inbyggd sensor håller koll på temperatur och luftfuktighet i skåpet.
-5 970 SEK
+6 120 SEK
 exkl. moms
 Lägg i varukorg
 Best.nr 20215901
 SFP+ Singlemode LC 1310nm 10km (LR) 10Gbps DDMI industriell
 För 10G-förbindelser mellan byggnader, noder och teknikutrymmen ger SFP+ LR en praktisk kombination av räckvidd och prestanda över singlemodefiber. Modulen når upp till 10 km och stöder 8,5–11,3 Gbit/s samt flera etablerade protokoll. Med temperaturområde från -5 till +85 °C och CDR på både sändar- och mottagarsidan är den anpassad för installationer där miljön är mer krävande än i ett temperaturkontrollerat datacenter.
-744 SEK
+762 SEK
 exkl. moms
 Ange konfiguration
 Nyheter
@@ -622,7 +622,7 @@ Vi introducerar mer än 600 nya produkter varje år. Här hittar du ett urval av
 Best.nr 20127266
 Fibertrunk prefab inomhus, LC-LC OM4 Yd 4,5mm
 Maximera kapaciteten i minimala utrymmen. Vår specialdesignade prefab fibertrunk för trånga kanaler är den perfekta lösningen för installationer där utrymmet är begränsat men kraven på prestanda är höga. Breakoutdelen (fanout/piska) kan fås i standardfiber, alternativt med en armering runt fibern för extra tålighet vid installation.
-737 SEK
+755 SEK
 exkl. moms
 Lägg i varukorg
 Logga in och upptäck...
@@ -640,7 +640,7 @@ Vi ser till att lösa dina problem genom vår expertis, nedan finner du ett urva
 Best.nr 20104379
 4-portars Gigabit PoE-injektorer
 Två DC/DC PoE-injektorer som tillhandahåller fyra olika spänningar för inkommande DC. Den utgående effekten är maximalt 35W per port för artikel 20104379 (aktiv PoE) eller 1A per port för 20104378 (passiv PoE)
-2 810 SEK
+2 880 SEK
 exkl. moms
 Lägg i varukorg
 Best.nr 188-1999

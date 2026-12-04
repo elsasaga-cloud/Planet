@@ -1,4 +1,4 @@
-# SC-485 fxc.jp · news_2 · https://www.fxc.jp/engineer_blog/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-485 fxc.jp · news_2 · https://www.fxc.jp/engineer_blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 エンジニアブログ
 Engineer Blog - index.txt
 _

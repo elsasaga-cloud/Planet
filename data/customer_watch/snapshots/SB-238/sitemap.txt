@@ -1,12 +1,12 @@
-# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
-2026-12-03T00:54:00+00:00	https://www.digimax.it/it/sitemap.xml
-2026-12-03T00:54:00+00:00	https://www.digimax.it/en/sitemap.xml
+# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+2026-12-04T03:29:50+00:00	https://www.digimax.it/it/sitemap.xml
+2026-12-04T03:29:50+00:00	https://www.digimax.it/en/sitemap.xml
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/19D-24D15NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/19D-24D15NNL
-2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/27D-05D12RNL
-2025-05-05T10:31:19+00:00	https://www.digimax.it/en/product/27D-05D12RNL
+2026-12-03T11:06:21+00:00	https://www.digimax.it/it/product/27D-05D12RNL
+2026-12-03T11:06:21+00:00	https://www.digimax.it/en/product/27D-05D12RNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/27D-12D12RNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/27D-12D12RNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/52D-05S05RNL
@@ -95,8 +95,8 @@
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/FKC05-24S33F
 2026-11-30T16:36:37+00:00	https://www.digimax.it/it/product/FKC08-24D15F
 2026-11-30T16:36:37+00:00	https://www.digimax.it/en/product/FKC08-24D15F
-2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/FKC08-24S05F
-2025-05-05T10:31:19+00:00	https://www.digimax.it/en/product/FKC08-24S05F
+2026-12-01T15:36:45+00:00	https://www.digimax.it/it/product/FKC08-24S05F
+2026-12-01T15:36:45+00:00	https://www.digimax.it/en/product/FKC08-24S05F
 2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/FKC08-24S05WF
 2025-05-05T10:31:19+00:00	https://www.digimax.it/en/product/FKC08-24S05WF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/FKC08-48D15F

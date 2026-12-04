@@ -1,4 +1,4 @@
-# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Fiber Optic Networking Products, Fiberdyne Labs, Inc.
 Search
 Home
@@ -31,8 +31,6 @@ Fiber Characterization
 - Contact Fiber Characterization
 Corporate
 - About Us
-MFG Services
-- Fiber Optic Contract Manufacturing
 Support
 - Technical Information
 - Application Notes
@@ -48,6 +46,7 @@ General Information
 - ISO Certification
 Digital Signage
 Fiber Optic Glossary
+Photo Gallery Custom Products
 FIBERDYNE LABS, INC Is Hiring!
 Click here to apply!
 Fiberdyne Labs, Inc. is a privately held, 100% U.S. owned, corporation located in Frankfort, New York.

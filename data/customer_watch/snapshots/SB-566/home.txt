@@ -1,12 +1,12 @@
-# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
-PCG Bilgisayar | Gigabyte Enterprise Türkiye Distribütörü
+# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+GIGABYTE Enterprise Türkiye Distribütörü & NVIDIA Compute Partner | PCG Bilgisayar
 İçeriğe atla GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
 +90 216 441 0 724 [email protected]
 Ana Sayfa
 Ürünler GIGABYTE
 NVIDIA
 E-View
-Endüstriyel & AI
+Edge AI & Endüstriyel
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -17,13 +17,13 @@ Gigabyte Haberleri
 Ürün Duyuruları
 Teknoloji Makaleleri
 Veri Merkezi
-Destek
+Destek Garanti Sorgula
 İletişim
 Ana Sayfa
 Ürünler GIGABYTE
 NVIDIA
 E-View
-Endüstriyel & AI
+Edge AI & Endüstriyel
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -34,59 +34,265 @@ Gigabyte Haberleri
 Ürün Duyuruları
 Teknoloji Makaleleri
 Veri Merkezi
-Destek
+Destek Garanti Sorgula
 İletişim
 Teklif İste
-Kurumsal BT Çözümlerinde PCG Güvencesiyle
-PCG Bilgisayar ile donanım, yazılım ve network çözümlerinde kesintisiz hizmet
-Hizmetlerimizi Keşfet
-Kurumsal Donanım Tedariği
-Sunucudan iş istasyonuna, tüm donanım ihtiyaçlarınız tek noktadan
-Ürünlerimizi Görün
-Güvenilir Teknik Destek
-Profesyonel ekibimizle her an yanınızdayız
-Bize Ulaşın
-Teklif Formu
-HAKKIMIZDA
-Gigabyte Enterprise Türkiye Distribütörü & NVIDIA Compute Partner
-PCG Bilgisayar, Gigabyte Enterprise ve NVIDIA tabanlı sunucu, workstation ve yapay zekâ altyapı çözümleriyle kurumlara yüksek performanslı sistemler sunar.
-27 YILI AŞKIN DENEYİMİMİZLE
-Kurumsal Çözümler, İleri Teknoloji
-PCG Bilgisayar, Gigabyte Enterprise ürünlerinin Türkiye distribütörü ve NVIDIA partneri olarak, ileri teknolojiye dayalı kurumsal çözümler sunar. Yapay zeka, yüksek performanslı bilgi işlem (HPC), veri merkezi altyapıları ve sunucu sistemleri alanlarında; güvenilir, ölçeklenebilir ve performans odaklı çözümler geliştiriyoruz.
-1998 yılından bu yana her projeye özel yaklaşıyoruz. Kurumsal ihtiyaçları analiz ediyor, doğru bileşenleri belirliyor ve uygulama sürecinden destek aşamasına kadar uçtan uca hizmet sunuyoruz.
-“Preferred Technology” yaklaşımımızla, teknolojiyi sadece temin etmiyor; işinizin bir parçası haline getiriyoruz.
-PCG Bilgisayar ile güçlü altyapılar kurun, geleceğe hazır olun.
+PCG Bilgisayar – GIGABYTE Enterprise Türkiye Distribütörü ve NVIDIA Compute Partner
+GIGABYTE · Yapay zekâ sunucuları
+8 GPU'lu yapay zekâ sunucuları
+Model eğitimi, çıkarım ve HPC için NVIDIA RTX PRO ve HGX tabanlı GIGABYTE GPU sunucuları; doğru konfigürasyonla, Türkiye distribütöründen.
+RTX PRO 6000 Server HGX B300 4U · 8 GPU
+GPU sunucularını incele → Teklif iste
+NVIDIA · Veri merkezi GPU'ları
+Doğru iş yüküne doğru GPU
+Ön eğitimden çıkarıma, render'dan sanal masaüstüne; iş yükünüze uygun NVIDIA GPU'yu ve sunucuyu birlikte belirliyoruz.
+H200 NVL RTX PRO 6000 Server L40S L4
+GPU seçim rehberi → Teklif iste
+GIGABYTE · Veri merkezi
+Rack'ten bulut altyapısına
+Sanallaştırma, depolama ve yoğun hesaplama için Intel Xeon ve AMD EPYC tabanlı rack, çok düğümlü ve GPU sunucular.
+Intel Xeon AMD EPYC 1U–4U Çok düğümlü
+Sunucuları incele → Projenizi konuşalım
+NVIDIA · Ağ ve DPU
+GPU'lar kadar hızlı bir ağ
+Yapay zekâ kümeleri ve veri merkezleri için ConnectX SuperNIC ve BlueField DPU kartları; 800 Gb/sn'ye kadar bağlantı.
+ConnectX-8 SuperNIC BlueField-3 InfiniBand · Ethernet
+Ağ kartlarını incele → Teklif iste
+ConnectX-8 SuperNIC BlueField-3 DPU
+E-View · PCG markası
+İhtiyacınıza göre tasarlanan sistemler
+Standart ürünlerin karşılamadığı projeler için, çoğunlukla GIGABYTE bileşenleriyle yapılandırdığımız iş istasyonu, sunucu, ağ güvenliği ve mini PC çözümleri.
+İş istasyonu Sunucu Firewall Mini PC
+E-View'i keşfet → Projenizi konuşalım
+E-VIEW · PROJE BAZLI
+CPU · GPU · NET · STORAGE
+Aetina · Edge AI
+Yapay zekâ sahada
+NVIDIA Jetson tabanlı Aetina edge AI sistemleri ve E-View endüstriyel bilgisayarlarla görüntü işleme, akıllı üretim ve saha uygulamaları.
+Edge AI çözümleri → Teklif iste
+DeviceEdge NVIDIA Jetson tabanlı edge AI sistemleri MegaEdge ve AI sunucuları Kenarda yüksek performanslı AI çıkarımı Endüstriyel mini PC E-View · PCG markası
+‹ › ‹ 01 / 06 ›
+1998 'den beri GIGABYTE Enterprise Türkiye Distribütörü NVIDIA Compute Partner E-View PCG markası
+01 · Markalarımız
+Güçlü markalar, tek adres
+GIGABYTE
+Enterprise Türkiye Distribütörü
+2016'dan beri Giga Computing sunucu, iş istasyonu ve sunucu anakartları.
+NVIDIA
+Compute Partner
+Veri merkezi GPU'ları, RTX PRO iş istasyonu kartları ve ConnectX ağ kartları.
+Aetina
+Nurture Partner
+Jetson tabanlı edge AI sistemleri, AI çıkarım platformları ve GPU hızlandırıcılar.
+E-View
+PCG markası
+Çoğunlukla GIGABYTE bileşenleriyle ürettirdiğimiz iş istasyonu, sunucu, firewall ve mini PC'ler.
+Tüm markalar →
+Her markayla ilişkimizi ve ürün gruplarını inceleyin.
+02 · Çözüm alanları
+Her iş yüküne doğru altyapı
+GPU yoğun yapay zekâ sunucusundan sahadaki edge cihazına kadar, ihtiyacı konfigürasyona çeviriyoruz.
+AI-01 GPU
+Yapay Zekâ ve GPU Sunucuları
+Model eğitimi, çıkarım ve HPC iş yükleri için çoklu GPU'lu GIGABYTE sistemler.
+RTX PRO 6000 Server H200 NVL L40S
+DC-02 RACK
+Veri Merkezi Sunucuları
+Sanallaştırma, veritabanı ve genel iş yükleri için rack sunucular.
+1U–4U Intel Xeon AMD EPYC
+WS-03 DESK
+İş İstasyonları
+Tasarım, simülasyon ve yapay zekâ geliştirme için profesyonel sistemler.
+RTX PRO Blackwell E-View WS
+NW-04 NET
+Ağ ve Güvenlik
+Yüksek bant genişlikli sunucu ağları ve kurum çevresi güvenliği.
+ConnectX-7 / 8 BlueField-3 E-View Firewall
+ED-05 EDGE
+Edge AI ve Endüstriyel
+Sahada ve fabrikada çalışan edge AI sistemleri ile kompakt, fansız bilgisayarlar.
+Aetina Edge AI NVIDIA Jetson E-View Mini PC
+ST-06 STORAGE
+Depolama
+Yedekleme, yazılım tanımlı depolama ve arşiv için yüksek kapasiteli depolama sunucuları.
+GIGABYTE S serisi NVMe E-View sunucu
+03 · Kurumsal
+Bir distribütörden fazlası
+1998'den bu yana kurumlara ve bayilere doğru donanımı, doğru konfigürasyonla ulaştırıyoruz.
+1998 Kuruluş yılı İstanbul merkezli, Türkiye geneline hizmet.
+28 yıl Sektör deneyimi Sunucu ve iş istasyonu odaklı.
+10 yıl GIGABYTE distribütörlüğü 2016'dan bu yana Enterprise ürünlerde.
+100 + Kurumsal müşteri Kamu, üniversite, savunma ve sanayi.
+04 · Nasıl çalışıyoruz
+İhtiyaçtan rafa
+Her projede aynı beş adım. Bir adıma tıklayın.
+01 İhtiyaç analizi 02 Konfigürasyon 03 Tedarik 04 Montaj ve test 05 Teslim ve destek
+İhtiyaç analizi
+İş yükünüzü, bütçenizi ve mevcut altyapınızı dinliyoruz. Model eğitimi mi, çıkarım mı, sanallaştırma mı? Doğru soru, doğru donanımın yarısıdır.
+Çıktı: iş yükü özeti ve ön gereksinim listesi
+05 · Kendi markamız
+E-View sistemleri
+Hazır kutuya sığmayan ihtiyaçlar için kendi markamızı oluşturduk. E-View sistemleri çoğunlukla GIGABYTE bileşenleriyle, ihtiyaca göre ürettirilir.
+E-View için teklif →
+EV-WS İş İstasyonu GPU yoğun tasarım ve AI geliştirme
+EV-SRV Sunucu İş yüküne göre ayarlanmış rack sistemler
+EV-NET Ağ / Firewall Kurum çevresi için güvenlik cihazları
+EV-MINI Mini PC Ofis, kiosk ve dijital tabela
+EV-IND Endüstriyel Fabrika ve saha koşullarına dayanıklı sistemler
+06 · Kimlerle çalışıyoruz
+Kurumlar ve iş ortakları
+Son kullanıcıya doğrudan, bayi ve entegratörlere ise proje ortağı olarak hizmet veriyoruz.
+Son kullanıcı
+Kurumlar
+Şirketler AI · SANALLAŞTIRMA
+Üniversiteler HPC · ARAŞTIRMA
+Kamu kurumları VERİ MERKEZİ
+Veri merkezleri YOĞUN GPU
+Proje görüşmesi →
+İş ortağı
+Bayiler ve entegratörler
+Proje bazlı tedarik GIGABYTE · NVIDIA
+E-View özel üretim MARKA
+Datasheet ve doküman ONAYLI KAYNAK
+Konfigürasyon desteği ÖN SATIŞ
+Bayi başvurusu →
+07 · Öne çıkan ürünler
+Stoktan projeye
+GIGABYTE Sunucular NVIDIA GPU ve Ağ E-View Edge AI
+Filtreler Gigabyte AI-AC-POD Intel Gaudi 3
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Gigabyte AI-AC-POD NVIDIA HGX B200
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Gigabyte AI-AC-POD NVIDIA HGX B300
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 Gigabyte G894-SG1-AAX1 GPU Sunucu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 Gigabyte G894-AD3-AAX7 GPU Sunucu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 Gigabyte G894-ZD3-AAX7 GPU Sunucu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 Gigabyte R283-Z92-AAV1 Sunucu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 Gigabyte R283-Z92-AAJ1 Sunucu
-Gigabyte R283-Z92-AAJ3 Sunucu
-Gigabyte W793-ZU0-LA71 GPU İş İstasyonu
-Gigabyte W773-W80-AAF1 GPU İş İstasyonu
-Gigabyte W753-W50-AA01 İş İstasyonu
-Gigabyte W533-W30-AA01 İş İstasyonu
-Gigabyte W774-W90-AAF1 İş İstasyonu
-Gigabyte W773-H5D-AAF1 GPU İş İstasyonu
-NVIDIA BlueField-3 DPU
-NVIDIA ConnectX-8 SuperNIC
-NVIDIA ConnectX-7
-NVIDIA ConnectX-6 Dx
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Filtreler NVIDIA BlueField-3 DPU
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 NVIDIA ConnectX-6 Lx
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+NVIDIA ConnectX-6 Dx
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+NVIDIA ConnectX-7
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+NVIDIA ConnectX-8 SuperNIC
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+NVIDIA L4 Tensor Core GPU
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
 NVIDIA L40S GPU
-HABERLER
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+NVIDIA H200 Tensor Core GPU
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Filtreler E-VIEW EVB-PB760N Mini PC
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-View EVS-7U-12B4N-2A 7U AMD EPYC Sunucu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-View EVN-1U4S Network Appliance
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-View EVW-AM5120 İş İstasyonu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-View EVM-D100K Mini Box PC
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-View EVW-MW34 İş İstasyonu
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-VIEW EVM-EAC803POE Mini Box PC
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-VIEW EVN-A1U2 1U Network Appliance
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Filtreler Aetina AIP-CR68 Mega Edge M.2 Serisi
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Aetina AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Aetina AEX-2UA1 NVIDIA MGX Short-Depth Edge Server
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+Aetina AIP-SQ67 MegaEdge MXM Serisi
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+E-VIEW EVM-EAC803POE Mini Box PC
+Teklif İste
+Bu ürün önceden teklif listesine eklenmiş
+Teklif listesini incele
+08 · Bilgi merkezi
+Teknolojiden notlar
+Tüm yazılar →
+Gigabyte Haberleri
 GIGABYTE AI TOP ATOM: Kişisel Yapay Zekâ Süper Bilgisayarı Dönemi Başlıyor
-Direct Liquid Cooling (DLC) Nedir? Veri Merkezlerinde Sıvı Soğutma Teknolojisi
-AI Factory Nedir? Yapay Zeka Fabrikaları Kurumları Nasıl Dönüştürüyor?
-VİDEOLAR
-GÜNCEL MAKALELER
-29 Eylül 2025 Yorum yapılmamış
-Teknolojide Yenilikler: Gigabyte ve NVIDIA ile Geleceği Şekillendirin Son yıllarda, teknoloji dünyasında yaşanan değişim ve gelişmeler, işletmelerin ve profesyonellerin çalışma şekillerini köklü bir şekilde değiştirmiştir.
+Yapay zekâ projelerinin büyümesiyle birlikte geliştiriciler, veri bilimcileri ve araştırma ekipleri yalnızca bulut servislerine bağımlı çalışmak istemiyor. Büyük
 Devamını Oku »
-Bülten Üyeliğimize Katılın
-Gelişmelerden Haberiniz Olsun
-Email
-Abone Olun
+24 Eylül 2026
+Veri Merkezi
+Direct Liquid Cooling (DLC) Nedir? Veri Merkezlerinde Sıvı Soğutma Teknolojisi
+Veri Merkezleri Yapay Zekâya Hazır mı? Yeni Nesil Soğutma Teknolojileri ve DLC’nin Yükselişi Doğrudan Sıvı Soğutma: Tasarımın İçinde
+Devamını Oku »
+18 Eylül 2026
+Yapay Zeka
+AI Factory Nedir? Yapay Zeka Fabrikaları Kurumları Nasıl Dönüştürüyor?
+Yapay Zekâ Çağının Yeni Veri Merkezi Yaklaşımı Yapay zekâ teknolojilerinin hızla gelişmesiyle birlikte veri merkezleri de dönüşüm geçiriyor.
+Devamını Oku »
+18 Eylül 2026
 Projeniz için doğru donanımı birlikte seçelim
 Sunucu, GPU, iş istasyonu ve endüstriyel çözümler için uzman ekibimize ulaşın.
 Teklif İste →
@@ -104,6 +310,9 @@ Hizmetlerimiz
 Kalite Politikası
 Kariyer
 Bilgi Merkezi
+İletişim
+Destek
+Garanti Sorgula
 İletişim
 Adres Baltacı Mehmet Paşa Sok. No:4
 Moment İstanbul B Blok D:77

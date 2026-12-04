@@ -1,4 +1,4 @@
-# SB-347 avcomm.us · news_1 · https://www.avcomm.us/latest-news-2 · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-347 avcomm.us · news_1 · https://www.avcomm.us/latest-news-2 · fetched 2026-12-04T03:21:45Z · HTTP 200
 Latest News | AVCOMM Technologies Inc--Industrial IT Expert
 ×
 Products
@@ -22,29 +22,30 @@ AVC-PSs AVC-SFPs
 View All Products
 Industries
 Aviation
-EV_Charging_Station
+EV Charging
 Oil and Gas
 Power Grid
 Technology
 Industrial AI
 Industrial Ethernet
-Industrial Routing
+Industrial IoT
 Industrial Wireless
 Robo Link Meshwork
-OT Cybersercurity
+OT Cybersecurity
 Resources
 Case Studies
 Comparison
-whitepaper
+Application Guides
+White Papers
 Support
 Documentation
-Product lecture
+Line Card
 Technical Gallery
 Video
-Resellers
-About Us
+Company
 Newsroom
 About Us
+Resellers
 Contact Us
 0
 Be Part of the Future
@@ -56,6 +57,11 @@ Latest News
 Solutions
 Comparison
 From SyncE to TSN: How Industrial Networks Achieve Time Synchronization
+Whitepaper
+FAA Ground Stop Highlights the Importance of Network Change Management
+Dec 3, 2026
+AP572W: Outdoor Dual-Band Wireless Access Point with IP66 Protection
+Dec 3, 2026
 AVCOMM 200/2000 Series DIP User Manual
 Aug 20, 2026
 Industrial Networking Documentation for Humans and AI

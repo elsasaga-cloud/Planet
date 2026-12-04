@@ -1,28 +1,28 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5008 › Monitoring IP
-Zobacz całą kategorię (5008) →
+▾ Monitoring IP 5000 › Monitoring IP
+Zobacz całą kategorię (5000) →
 Kamery IP 3122 Kamery IP zewnętrzne 2655
-Kamery IP PTZ 483
+Kamery IP PTZ 477
 Kamery samochodowe 70
 Kamery IP fisheye 44
 Kamery IP mini/ukryte 140
 Kamery IP wewnętrzne 727
 Kamery IP wandaloodporne 1028
-Rejestratory NVR 1249 AI 236
+Rejestratory NVR 1242 AI 236
 PoE: tak 271
-Kanały: 4 116
+Kanały: 4 109
 Kanały: 8 157
 Kanały: 16 202
-Switche PoE / Sieć 434 Typ: niezarządzalny 140
+Switche PoE / Sieć 433 Typ: niezarządzalny 141
 Typ: przemysłowe 77
-Prędkość: Gigabit 220
-Porty: 8 78
+Prędkość: Gigabit 219
+Porty: 8 79
 Porty: 16 52
 Porty: 24 71
 Oprogramowanie IP 751 Dahua software 30
@@ -104,10 +104,10 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 254
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2736 › Akcesoria
-Zobacz całą kategorię (2736) →
-Dyski do monitoringu 210 Dyski HDD CCTV 51
-Dyski HDD do NVR/DVR 119
+Akcesoria 2732 › Akcesoria
+Zobacz całą kategorię (2732) →
+Dyski do monitoringu 208 Dyski HDD CCTV 51
+Dyski HDD do NVR/DVR 117
 Dyski do NAS / archiwizacji 72
 Karty pamięci microSD 18
 Okablowanie 95 Patchcordy 3
@@ -118,26 +118,26 @@ Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
 Akcesoria pozostałe 325 Zobacz wszystkie →
-Zasilanie CCTV 385 Akumulatory 88
-Zasilacze impulsowe 112
-Zasilacze buforowe 91
-Zasilacze na szynę DIN 53
-UPS / zasilanie awaryjne 36
-Ochrona przepięciowa 110
+Zasilanie CCTV 386 Akumulatory 89
+Zasilacze impulsowe 113
+Zasilacze buforowe 92
+Zasilacze na szynę DIN 54
+UPS / zasilanie awaryjne 37
+Ochrona przepięciowa 109
 Montaż (uchwyty / puszki / obudowy) 1016 Uchwyty montażowe 692
 Puszki montażowe 217
 Adaptery montażowe 385
 Obudowy kamer 176
 Maszty / wysięgniki 42
-Szafy RACK 294 Szafy RACK wiszące 105
-Szafy RACK stojące 159
+Szafy RACK 292 Szafy RACK wiszące 104
+Szafy RACK stojące 158
 Półki / organizery / patch panele 107
-Złącza i drobnica 321 Wtyki RJ45 12
+Złącza i drobnica 320 Wtyki RJ45 12
 Wtyki DC 6
 Złącza BNC 35
 Przejściówki 63
 Gniazda / rozgałęźniki 14
-Drobne akcesoria instalacyjne 250
+Drobne akcesoria instalacyjne 249
 Monitory i podgląd 154 Monitory CCTV 90
 Uchwyty do monitorów 26
 Monitory CCTV 24/7 60
@@ -151,7 +151,7 @@ A
 Acar 8
 ACTi 111
 Axis 102
-Axon 79
+Axon 78
 B
 BCS 35
 Bosch 1643
@@ -173,7 +173,7 @@ H
 Hanwha Techwin 1107
 Hikvision 1890
 L
-LC Security 1576
+LC Security 1564
 M
 Mirasys 56
 P
@@ -201,7 +201,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5008 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2736 Marki
+Monitoring IP 5000 Zestawy monitoringu 197 Monitoring analogowy 966 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2732 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -310,7 +310,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5008 produktów
+5000 produktów
 → Zestawy monitoringu
 197 produktów
 → Monitoring analogowy
@@ -320,7 +320,7 @@ Monitoring IP
 → Wideodomofony i kontrola dostępu
 971 produktów
 → Akcesoria
-2736 produktów
+2732 produktów
 → Marki
 →
 Świeżo na półkach

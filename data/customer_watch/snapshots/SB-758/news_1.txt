@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-04T03:21:45Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -119,6 +119,12 @@ Sale and delivery conditions
 Data protection policy
 For Slovakia and Czech Republic
 NEWS AND ARTICLES
+Fiber Optic Rotary Joints for Demanding Environments
+Fiber Optic Rotary Joints (FORJs) enable continuous data transmission between stationary and rotating equipment. Discover their applications in defence, offshore, industry and automation.
+Read more
+GPON: Efficient and Future-Ready Fiber Networks
+GPON technology reduces energy consumption, simplifies network infrastructure and supports high-capacity connectivity. Discover the benefits of passive optical networks for modern buildings and facilities.
+Read more
 5G: Connecting Industry, Society and Defence
 From smart factories and autonomous systems to secure defence communications, 5G is enabling faster, more connected and data-driven operations across both civilian and military environments.
 Read more
@@ -201,9 +207,4 @@ Training at 3M: Expanded Beam Optical 3M™ EBO Connector
 Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The training gives Foss the competence to assemble and deliver these advanced connectors directly from our own production.
 Read more
 Foss Fibre Optics Presented at Enforce Tac 2026
-Foss Fibre Optics participated in the Enforce Tac exhibition in Nuremberg, Germany, where the company presented its latest fiber optic solutions for tactical and defense applications. The event provided an opportunity to showcase specialized technologies for military and security environments to an international audience.
-Read more
-Wall box DIN Mini (FPD66)
-FPD66 is a compact wall box for DIN rail and wall mounting of fiber optic cables. Despite its modest dimensions, the box is designed to maintain the correct fiber bend radius and provide enough working space for installers. For easier installation and service, both the lid and the adapter plate can be removed.
-Read more
-Foss successfully completes circuit integrity test according to Metro curve (7
+Foss Fibre Optics participated in the Enforce Tac exhibition in Nuremberg, Germany, where the company presented its latest fiber optic solutions for tactical and defense applications. The event provided an opportunity to showcase specialized tec

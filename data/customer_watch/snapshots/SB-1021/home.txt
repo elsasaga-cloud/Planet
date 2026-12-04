@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -278,14 +278,14 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Promocje
-V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
-2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
-3399.00 zł netto
-Do koszyka
 Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
 W tym tygodniu polecamy
 Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
 845.00 zł netto
+Do koszyka
+V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
+2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
+3399.00 zł netto
 Do koszyka
 LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
 W tym tygodniu polecamy
@@ -293,6 +293,9 @@ Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na In
 699.00 zł netto
 Do koszyka
 Nowości
+Przełącznik HPE Networking CX6200F 48G PoE 4SFP+ 740W JL728B
+20364.6 zł netto
+Do koszyka
 Zasilacz LED MEAN WELL APV-35-36 36 V 1 A 36 W
 40.96 zł netto
 Do koszyka
@@ -313,9 +316,6 @@ Shelly Outdoor Plug S Gen3 inteligentne gniazdko zewnętrzne IP44
 Do koszyka
 Shelly Plug PM Gen3 inteligentna wtyczka z pomiarem energii biała
 104.38 zł netto
-Do koszyka
-Shelly Power Strip 4 Gen4 inteligentna listwa zasilająca 4 gniazda biała
-158.18 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

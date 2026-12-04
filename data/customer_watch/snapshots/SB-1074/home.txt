@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -159,7 +159,6 @@ Hik-Partner Pro
 Hik-Connect
 JVSG
 SERVICES
-SAME-DAY DELIVERY? Order by 3.00 pm
 Wait for a moment!
 We are checking your email address
 WhatsApp Sales
@@ -373,7 +372,7 @@ SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
 
-IN STOCK: 144
+IN STOCK: 31
 Pieces
 *}
 IN PROMOTION
@@ -387,7 +386,7 @@ from
 35,09 €
 -10%
 
-IN STOCK: 14
+IN STOCK: 11
 Pieces
 *}
 BEST PRICE
@@ -449,7 +448,7 @@ VIEW PRICE
 €352.09
 -35%
 
-IN STOCK: 1
+IN STOCK: 2
 Pieces
 *}
 -57%
@@ -460,7 +459,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 101
+IN STOCK: 68
 Pieces
 *}
 IN PROMOTION
@@ -482,10 +481,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-Four Aces | Up to 20% off and free shipping
-FOUR ACES
-Up to 20% off and free shipping
-The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
+VIGI & OMADA | PROMOTIONS
+OMADA: SPEDIZIONE GRATUITA*
+* Su una selezione di prodotti e raggiungendo la spesa minima di 100€
+...
 FIND AN INSTALLER
 Looking for an installer
 near you?

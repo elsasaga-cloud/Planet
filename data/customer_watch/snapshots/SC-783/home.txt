@@ -1,4 +1,4 @@
-# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Express Alarm - Velkoobchod - autorizovaný distributor Hikvision | Kamery Hikvision | Express Alarm
 Toggle navigation
 0
@@ -237,6 +237,8 @@ Speed Dome (PT/PTZ)
 8MP
 4MP
 2MP(FullHD)
+12MP
+16MP
 Termokamery
 Příslušenství
 Do výbušného prostředí
@@ -265,6 +267,7 @@ Mini DOME kamery
 12MP
 Bullet kamery
 Turret kamery
+Dome kamery
 16MP
 Bullet kamery
 Turret kamery
@@ -293,6 +296,7 @@ Turret kamery
 12MP
 Bullet kamery
 Turret kamery
+Dome kamery
 8MP (4K)
 Bullet kamery
 DOME kamery
@@ -770,5 +774,4 @@ Radary
 Akustické detektory
 Termální detektory přítomnosti
 Otřesové detektory
-Tísňové hlásiče + PANIK
-Požární a speciál
+Tísňové

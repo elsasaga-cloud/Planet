@@ -1,4 +1,4 @@
-# SC-292 fiberinstrumentsales.com · home · https://www.fiberinstrumentsales.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-292 fiberinstrumentsales.com · home · https://www.fiberinstrumentsales.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 FIS - Your Fiber Optics Experts - Fiber Instrument Sales
 The store will not work correctly when cookies are disabled.
 Skip to Content
@@ -178,9 +178,6 @@ Rentals
 Calibration
 Videos
 Ask a Question
-AFL
-Book Demo
-Search Catalog Index
 Contact us
 1-800-500-0347
 Outside U.S. +1 315-736-2206

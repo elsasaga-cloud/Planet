@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
 YÜKLENİYOR…
 İçeriğe geç
@@ -9,7 +9,7 @@ Pazartesi – Cumartesi  –
 Hakkımızda
 Hizmetler
 Veri Merkezi
-4 hizmet
+5 hizmet
 Network & Altyapı
 6 hizmet
 UPS & Yedekleme
@@ -22,6 +22,7 @@ Anahtar Teslim Veri Merkezi Çözümleri
 Sistem Odası ve Kenar Nokta Çözümleri
 Sistem Odası ve Data Center İyileştirme
 Micro Data Center Çözümleri
+Kabin ve Rack Sistemleri
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
 Fiber Optik Kablolama
@@ -123,7 +124,7 @@ D2 OTOPARK
 D3 SİSTEM ODASI
 D4 ÇEVRE
 8 TB
-03-12-2026
+04-12-2026
 REC
 4/4
 IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.
@@ -150,6 +151,8 @@ Sistem Odası ve Data Center İyileştirme
 Karmaşık kablolamayı, verimsiz soğutmayı ve yetersiz enerji altyapısını mevcut sistemi durdurmadan düzenliyoru...
 Micro Data Center Çözümleri
 Soğutma, UPS, yangın söndürme ve izlemeyi tek kabinde birleştiren, hızlı kurulan kompakt veri merkezleri.
+Kabin ve Rack Sistemleri
+Rack kabin kurulumu: server ve network kabinlerinin seçimi, yerleşimi, montajı ve kabin içi kablo düzeni.
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
 Fiber Optik Kablolama

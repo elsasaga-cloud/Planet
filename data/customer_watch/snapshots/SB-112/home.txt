@@ -1,4 +1,4 @@
-# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Opax Alarm Sistemleri | Kablolu, Kablosuz, WiFi ve GSM Alarm Çözümleri - Kablosuz Yangın Sistemleri
 Alışveriş Sepetim ×
 Sepeti Boşalt Alışverişe Devam Et Sepete Git Kapat
@@ -104,8 +104,8 @@ Acil Çıkış Kapısı Alarm Sistemi
 Teknik Destek
 Bayimiz Olun
 Blog
-Eğitim Başvurusu
 Cari İşlemler
+Eğitim Başvurusu
 IBAN Bilgileri
 ÜYELİK İŞLEMLERİ
 Giriş Yap
@@ -221,6 +221,14 @@ Sepete Ekle
 OPAX-MCP Kablolu & Kablosuz Resetlenebilir Yangın İhbar Butonu | 868 MHz Manual Call Point Stok Kodu: 2371
 $104,00 (5.314,40 TL) +KDV
 $124,80 (6.377,28 TL)
+Sepete Ekle Ürünü İncele
+- + ADET
+Sepete Ekle
+Yeni Ürünler
+Yeni
+OPAX-2747-4G GPRS/GSM/LAN Keypadli Kablolu ve Kablosuz 4G Alarm Paneli Stok Kodu: 2296
+$450,00 (22.995,00 TL) +KDV
+$540,00 (27.594,00 TL)
 Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
@@ -404,4 +412,4 @@ Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
 Blog
-Manyetik Kontak Klimaya Nasıl Bağlanır? Pencere Açıldığında Klima Kapatma ve Enerji Tasarrufu Rehber Manyetik kontak klimaya nasıl bağlanır? Pencere veya balkon kapısı açıldığında klimanın otomatik olarak durdurulmasını sağlayan OPAX manyetik kontak ve Klima Enerji Tasarruf Röle Modülü uygulamalarını keşfedin. Split, Inverter, VRF, VRV, kaset tipi, gizli kanallı ve Fan Coil klima sistemleri için bağlantı prensipleri, kuru kontak (Dry Contact) kontrolü, röle modülü seçimi, otel enerji t
+Manyetik Kontak Klimaya Nasıl Bağlanır? Pencere Açıldığında Klima Kapatma ve Enerji Tasarrufu Rehber Manyetik kontak klimaya nasıl bağlanır? Pencere veya balkon kapısı açıldığında klimanın otomatik olarak durdurulmasını sağlayan OPAX manyetik kontak ve Klima Enerji Tasarruf Röle Modülü u

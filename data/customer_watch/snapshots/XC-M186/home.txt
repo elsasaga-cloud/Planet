@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-03T00:43:43Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-04T03:21:45Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -236,6 +236,7 @@ Hikvision
 Inim
 Inim Certified
 Orisec
+Paradox
 RISCO
 Venitem
 Emergency push buttons
@@ -291,6 +292,7 @@ Dahua
 Davantis
 Dell
 Digitus
+Dotworkz
 Eboo Solutions
 EIZO
 elbaC - Alpha
@@ -488,6 +490,7 @@ Mirasys
 Mobotix
 Netgear
 Network Optix
+Paradox
 Paxton
 Raytec
 Razberi
@@ -618,6 +621,7 @@ Akuvox
 Axis Communications
 Dahua
 EZVIZ
+Hanwha
 Hikvision
 Paxton
 RISCO
@@ -783,6 +787,7 @@ Hikvision
 Honeywell Security
 IZYX SYSTEMS
 Nedap
+Orisec
 Paxton
 Rosslare
 Snelpas
@@ -855,6 +860,7 @@ X-Sense
 Panels
 Ajax
 Bosch Fire
+Durán
 Honeywell Fire
 Inim
 Inim Addressable Fire
@@ -862,17 +868,6 @@ Kidde
 Morley
 Neutronic
 Notifier
-Interface modules
-Addsecure
-Ajax
-Bosch Fire
-Inim
-Inim Addressable Fire
-Kidde
-Morley
-Neutronic
-Notifier
-X-Sense
 Detection
 acre
 Alpha
@@ -880,6 +875,7 @@ Aritech
 Bosch Fire
 Bysecur
 Dahua
+Durán
 Gas Safe Europe
 Honeywell Fire
 Inim
@@ -919,6 +915,23 @@ Morley
 Neutronic
 Notifier
 STI
+Interface modules
+Addsecure
+Ajax
+Bosch Fire
+Durán
+Inim
+Inim Addressable Fire
+Kidde
+Morley
+Neutronic
+Notifier
+X-Sense
+Universal dialers
+Honeywell Fire
+Inim
+Inim Addressable Fire
+Neutronic
 Electro magnets
 Fulleon
 SEWOSY
@@ -931,10 +944,6 @@ Emergency lighting
 Bysecur
 Inim Addressable Fire
 Lixit Lighting
-Universal dialers
-Honeywell Fire
-Inim
-Inim Addressable Fire
 Emergency voice communication systems
 Eaton
 Honeywell Fire
@@ -943,6 +952,7 @@ Accessories
 Ajax
 Bosch Fire
 Bysecur
+Durán
 Fulleon
 Honeywell Fire
 Inim
@@ -1025,6 +1035,7 @@ Hikvision
 Infosec
 Inim
 Lixit Lighting
+Neutronic
 Paxton
 Politec
 Prodatec
@@ -1036,6 +1047,7 @@ Axis Communications
 Bosch Fire
 Bysecur
 Enersys
+Hikvision
 Infosec
 Inim
 IQsight
@@ -1072,6 +1084,7 @@ Digitus
 elbaC - Alpha
 Hanwha
 Hikvision
+Honeywell Fire
 Inim
 IQsight
 Mobotix
@@ -1212,24 +1225,6 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Dahua Basic Training & Hands-on
-3 December
-@ SmartSD Breda (NL)
-10 December
-@ SmartSD Saint-herblain (FR)
-Akuvox Intercom Basics
-3 December
-@ SmartSD Portet-sur-garonne (FR)
-13 January
-@ SmartSD Breda (NL)
-28 January
-@ SmartSD Lisses (FR)
-1 February
-@ SmartSD Merchtem (BE)
-1 February
-@ SmartSD Saint-herblain (FR)
-22 February
-@ SmartSD Merchtem (BE)
 Network Optix Nx Witness VMS
 4 December
 @ SmartSD Breda (NL)
@@ -1252,6 +1247,8 @@ Acre SPCevo
 @ SmartSD Saint-herblain (FR)
 20 January
 @ SmartSD Breda (NL)
+2 February
+@ SmartSD Lisses (FR)
 3 February
 @ SmartSD Merchtem (BE)
 9 March
@@ -1268,6 +1265,11 @@ acre Access Control Basics
 10 December
 @ SmartSD Merchtem (BE)
 12 January
+@ SmartSD Breda (NL)
+Dahua Basic Training & Hands-on
+10 December
+@ SmartSD Saint-herblain (FR)
+5 January
 @ SmartSD Breda (NL)
 Axis Webinars
 11 December
@@ -1300,6 +1302,17 @@ Basic Networking Knowledge
 @ SmartSD Merchtem (BE)
 Inim SmartLine
 17 December
+@ SmartSD Merchtem (BE)
+Akuvox Intercom Basics
+13 January
+@ SmartSD Breda (NL)
+28 January
+@ SmartSD Lisses (FR)
+1 February
+@ SmartSD Merchtem (BE)
+1 February
+@ SmartSD Saint-herblain (FR)
+22 February
 @ SmartSD Merchtem (BE)
 Stid Secard training
 19 January
@@ -1339,8 +1352,4 @@ E info@smartsd.com
 Spain - T +34961594646
 E info@smartsd.com
 France - T +33160914249
-E info@smartsd.fr
-Contact and Our stores
-Overview of our branches and contact form
-About SmartSD
-Ma
+E in

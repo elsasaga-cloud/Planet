@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tervetuloa uudistettuun verkkokauppaan! Voit kirjautua sisään samoilla tunnuksilla kuin ennen.
 Soita meille
@@ -46,14 +46,20 @@ Virtalähteet ja energiaratkaisut
 Uudistunut verkkokauppa on nyt avattu
 Fluke 754 -dokumentointikalibraattori nyt erikoishintaan: 8 000 €/kpl (alv. 0 %)
 Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittareilla
+Uusimmat tuotteet
+Tee löytöjä uutuuksissa
+Katso kaikki
+Cat6A-ulkokytkentäkaapeli U/UTP, RJ45–RJ45, PE-vaippa, musta 75m
+SKU: CAT6A-PE-75M Tilattavissa, toimitusaika-arvio 3-8 päivää
+89,92 € ALV. 25.5%
 Suositut brändit
 Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Digitaalinen termostaatti / paneelimittari 230Vac NTC
-SKU: STC-1000-230V (1-4 arkipäivässä)
-12,05 € ALV. 25.5%
+USB-C 3.1 / RJ45 Cat6 -liitäntäkaapeli 1m
+SKU: USBC-RJ45-1M (1-4 arkipäivässä)
+16,69 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

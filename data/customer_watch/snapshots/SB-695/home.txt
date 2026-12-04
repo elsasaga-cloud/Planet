@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 LRI Automação Industrial - Soluções em Automação Industrial
 Menu
 Projetos Especiais
@@ -421,6 +421,32 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
+Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
+R$ 549,00
+R$
+532 , 53
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
+R$ 499,00
+R$
+484 , 03
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+-50%
+LRI-PS6548 - Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 48V
+R$ 255,00
+R$ 127,50
+R$
+123 , 68
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 RS-25 Fonte CA CC 25W Miniatura Alta Eficiência MeanWell
 R$ 109,49
 R$
@@ -428,10 +454,19 @@ R$
 à vista
 com desconto Pix - Vindi
 Ver opções
-Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
-R$ 5.400,00
+Lançamentos
+Módulo IO Universal 4G LTE TCG140-4
+Sob consulta
+Saiba mais
+Pedir cotação
+1-Wire Sensor de Corrente TSC200-15
+Sob consulta
+Saiba mais
+Pedir cotação
+Módulo de Monitoramento de Energia TCW260
+R$ 3.703,08
 R$
-5.238 , 00
+3.591 , 99
 à vista
 com desconto Pix - Vindi
 Comprar
@@ -444,37 +479,6 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
--50%
-Fonte de Alimentação Chaveada Industrial para Trilho DIN de 24W, 24V - LRI-PS2424
-R$ 165,00
-R$ 82,50
-R$
-80 , 03
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Lançamentos
-Módulo de Entrada 60V TSA202-60
-Sob consulta
-Saiba mais
-Pedir cotação
-Módulo IO Universal 4G LTE TCG140-4
-Sob consulta
-Saiba mais
-Pedir cotação
-LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
-R$ 499,00
-R$
-484 , 03
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-1-Wire Sensor de Pressão Barométrica TSP200
-Sob consulta
-Saiba mais
-Pedir cotação
 Depoimentos
 Nome: Djalma Filho
 Avaliação: Positivo
@@ -542,5 +546,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.503 secs - 02-12-2026  - node: commerce-web1-tiny-lw - store
+Load time: 0.905 secs - 03-12-2026  - node: commerce-web4-tiny-lw - store
 ×

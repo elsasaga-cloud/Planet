@@ -1,4 +1,4 @@
-# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-04T03:21:45Z · HTTP 200
 News & Informations 1 페이지 | Cominet
 주메뉴
 Company
@@ -41,27 +41,27 @@ Date
 32
 New MJDS - Mobile Anti-Drone Jamming mutilayer Air Defense …
 Cominet
-133
+135
 09-02
 31
 MDDS, MADS 상표출원
 Cominet
-243
+246
 07-10
 30
 New "MDDS & 이동형 AI 드론기지 방공시스템" / New AI Drone Base Air Defen…
 Cominet
-250
+255
 07-10
 29
 Up-dated “P.Q & Company Introduction”
 Cominet
-1016
+1017
 01-23
 28
 (Norma - Cominet - Mets)_ Distributorship Certificate
 Cominet
-1113
+1115
 01-19
 27
 보안뉴스(20241111일자) 보도 기사 / 컴이넷, 사우디아라비아에 양자 CCTV 시스템 본격 진출
@@ -71,47 +71,47 @@ Cominet
 26
 보안뉴스(20241010일자) 보도 기사 / 컴이넷, 전기차 화재감시용 열적외선 카메라 출시
 Cominet
-1408
+1409
 10-11
 25
 보안뉴스(20240923일자) 보도 기사 / 컴이넷, 양자암호 CCTV 보안시스템 출시
 Cominet
-1342
+1343
 09-26
 24
 R&D Membership Certificate of ‘Quantum Security R&D Center”
 Cominet
-1392
+1393
 08-02
 23
 Invitation to “LEAP 2024 K.S.A"
 Cominet
-1759
+1761
 02-22
 22
 METS, Authorized Distributor in Saudi Arabia (K.S.A)
 Cominet
-2200
+2201
 01-22
 21
 Membership Certificate of KOITA (Quantum Security R&D Center…
 Cominet
-2077
+2078
 12-12
 20
 Quantum Security R&D Center : Cominet
 Cominet
-2171
+2172
 10-17
 19
 “이동형 무선 LTE CCTV 시스템”- 출시
 Cominet
-2155
+2157
 09-21
 18
 양자암호 네트워크 보안시스템 (Q.N.S.S) – 운영자 매뉴얼
 Cominet
-2357
+2359
 09-12
 열린 1 페이지
 2 페이지

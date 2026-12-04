@@ -1,4 +1,4 @@
-# SB-1006 audio.com.tr · home · https://www.audio.com.tr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1006 audio.com.tr · home · https://www.audio.com.tr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Audio Elektronik A.Ş.| Görüntülü Diafon, Akıllı Ev Sistemleri - İçinizi Rahatlatan Teknoloji
 EN
 Kurumsal
@@ -187,6 +187,12 @@ siyah ve beyaz renk seçenekleri,
 kullanımı kolay modern tasarımlarıyla Yeni Bus Plus Serisi
 Yeni Bus Plus Görüntülü Diafonlar
 HIZLI TEKLİF AL
+İçinizi rahatlatmaya hazır.
+4.3", 7" ve 10.1" ekran boyutları,
+siyah ve beyaz renk seçenekleri,
+kullanımı kolay modern tasarımlarıyla Yeni Bus Plus Serisi
+Yeni Bus Plus Görüntülü Diafonlar
+HIZLI TEKLİF AL
 AKILLI EV SİSTEMLERİ
 IP SİSTEMLER
 GÖRÜNTÜLÜ DİAFON
@@ -299,5 +305,4 @@ Fiili imkansızlık nedeniyle rızasını açıklayamayacak durumda bulunan veya
 bütünlüğünü koruması için zorunlu olması.
 Yukarıdakilere ek olarak kişisel veriler, Kurul tarafından yeterli korumaya sahip olduğu ilan edilen yabancı ülkelere (“Yeterli Korumaya Sahip Yabancı Ülke”) yukarıdaki şartlardan herhangi birinin varlığı halinde aktarılabilecektir. Yeterli korumanın bulunmaması durumunda ise mevzuatta öngörülen veri aktarım şartları doğrultusunda Türkiye’deki ve ilgili yabancı ülkedeki veri sorumlularının yeterli bir korumayı yazılı olarak taahhüt ettiği ve Kurul’un izninin bulunduğu yabancı ülkelere (“Yeterli Korumayı Taahhüt Eden Veri Sorumlusunun Bulunduğu Yabancı Ülke”) aktarılabilecektir.
 Kişisel verilerin silinmesi, yok edilmesi veya anonim hâle getirilmesi
-Bu Kanun ve ilgili diğer kanun hükümlerine uygun olarak işlenmiş olmasına rağmen, işlenmesini gerektiren sebeplerin ortadan kalkması hâlinde kişisel veriler resen veya ilgili kişinin talebi üzerine veri sorumlusu tarafından silinir, yok edilir veya anonim hâle getirilir.
-Kişisel verilerin silinmesi, yok edilmesi veya anonim hâle getirilmesine ilişkin di
+Bu Kanun ve ilgili diğer kanun hükümlerine uygun olarak işlenmiş olmasına rağmen, işlenmesini gerektiren sebeplerin ortadan kalkması hâlinde kişisel v

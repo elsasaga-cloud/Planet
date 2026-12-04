@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Fiberden
 Size Özel Fiyatlardan Yararlanmak İçin Bayimiz Olabilirsiniz!
 Siparişlerim/Kargo Takip
@@ -130,6 +130,11 @@ YENİ GELENLER
 Yeni gelen ürünleri bu alanda görebilirsiniz.
 % 0
 yeni
+fiberden
+4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET
+452,40 TL KDV
+% 0
+yeni
 V-SOL
 SİNGLE PON MİNİ GPON OLT (V-SOL V1600GS-R)
 7.997,60 TL KDV
@@ -206,6 +211,11 @@ PLC Splitter Kaset Tipi-1/16-SC/APC
 fiberden
 PLC Splitter Kaset Tipi-1/32-SC/APC
 1.114,36 TL KDV
+% 0
+Yeni
+fiberden
+4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET
+452,40 TL KDV
 % 0
 fiberden
 DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (BEYAZ)
@@ -540,10 +550,6 @@ Tükendi
 fiberden
 Fast Konnektör Sonlandırma Seti (25mm)
 668,72 TL KDV
-% 0
-fiberden
-DROP KABLO SOYUCU PENSE 3 MM (YEŞİL)
-676,00 TL KDV
 Güvenli̇ Alişveri̇ş
 256Bit SSL Sertifikası ile Güvenli Alışveriş
 Orijinal Ürün

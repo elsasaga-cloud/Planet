@@ -1,4 +1,6 @@
-# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-04T03:21:45Z · HTTP 200
+2026-12-03T16:17:02+00:00	uKonn-X Creaited Launch at SPS 2026	https://www.youtube.com/shorts/-SNL52N0xTk
+2026-12-03T16:02:46+00:00	uKonn-X Installation	https://www.youtube.com/shorts/bEfae9Apz5o
 2026-12-02T14:18:21+00:00	Partner Voices Episode 1: Herding x MURR	https://www.youtube.com/watch?v=JFj47QszPHA
 2026-11-30T15:12:43+00:00	Murrelektronik @ SPS 2026 – what a Greenxperience!	https://www.youtube.com/watch?v=i7L9NDp8xMc
 2025-05-28T08:10:56+00:00	Murrelektronik Connector Overview (with Subtitles)	https://www.youtube.com/watch?v=YJ_WJsVLVgo
@@ -12,5 +14,3 @@
 2025-02-11T14:39:52+00:00	Connectors connect everything - Connectivity solutions by Murrelektronik	https://www.youtube.com/watch?v=xprPt_XE5Sc
 2024-11-29T15:10:23+00:00	Vario-X rivoluziona l'automotive: i bloccaggi elettrici sostituiscono la pneumatica!	https://www.youtube.com/watch?v=Rsj2u4bcWes
 2024-09-16T12:19:16+00:00	Ausbildung in der MurrAcademy	https://www.youtube.com/watch?v=p_2eBPpZx9Y
-2024-07-25T14:13:18+00:00	One for all – Modlight60 Pro RGB IO-Link signal tower	https://www.youtube.com/watch?v=6pRvDC9IelU
-2024-06-12T08:33:46+00:00	IO-Link Hubs EN with Subtitles	https://www.youtube.com/watch?v=CgYOUDfn0rU

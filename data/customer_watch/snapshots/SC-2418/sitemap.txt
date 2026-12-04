@@ -1,6 +1,6 @@
-# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
-2026-12-02	https://www.streakwave.com/
-2026-12-02	https://www.streakwave.com/contact
+# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+2026-12-03	https://www.streakwave.com/
+2026-12-03	https://www.streakwave.com/contact
 2026-08-06	https://www.streakwave.com/promotions
 2026-11-19	https://www.streakwave.com/all-products
 2026-07-28	https://www.streakwave.com/ubiquiti-enterprise
@@ -68,6 +68,7 @@
 2026-07-28	https://www.streakwave.com/licenses-software
 2026-07-28	https://www.streakwave.com/warranties-support-plans
 2026-07-28	https://www.streakwave.com/power-supplies-adapters
+2026-12-02	https://www.streakwave.com/engenius-exclusive-december-partner-promotion
 2026-11-19	https://www.streakwave.com/closeout-deals
 2026-01-19	https://www.streakwave.com/9dot
 2026-01-19	https://www.streakwave.com/algo
@@ -194,4 +195,3 @@
 2026-10-20	https://www.streakwave.com/58-ghz-6-dbi-omni-antenna-with-n-male-connector
 2026-10-15	https://www.streakwave.com/ac-surge-protector-spd-i2r-din-rail-240-vac-single-phase-sasd-10-ka-hazloc
 2026-10-13	https://www.streakwave.com/uniview-ipc254eb-dx22gk-i0-4mp-lighthunter-wdr-network-ir-bullet-camera
-2026-10-13	https://www.streakwave.com/ubiquiti-uacc-ai-ptz-precision-pm-b-ai-ptz-pr

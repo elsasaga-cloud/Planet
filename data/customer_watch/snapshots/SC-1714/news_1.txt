@@ -1,4 +1,4 @@
-# SC-1714 omniray.ch · news_1 · https://www.omniray.ch:443/news-1 · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1714 omniray.ch · news_1 · https://www.omniray.ch:443/news-1 · fetched 2026-12-04T03:21:45Z · HTTP 200
 Omni Ray AG | Informieren Sie sich über die neusten Produktenews
 Schnelle Lieferung
 Kostenloser Versand ab 250 CHF
@@ -196,6 +196,9 @@ Die Serie CMIX3 ist ein magnetisches Messsystem für lineare und rotative Anwend
 Previous slide
 Next slide
 Elektromechanik
+Belden erweitert LioN-X Portfolio: Neue IO-Link Analog-Hubs binden analoge Sensoren einfach ins IO-Link-Netzwerk ein
+Bestehende Sensorik weiternutzen und gleichzeitig den Weg zur IIoT-fähigen Automatisierung ebnen – ohne zusätzliche Stromversorgung
+03.12.2026
 APEM PC-Serie: Ergonomische Joysticks für mobile und ferngesteuerte Anwendungen
 APEM PC-Serie Joysticks im ergonomischen Gamepad-Design mit Proportional-Daumenjoystick, USB- oder Analogausgängen und optional IP67. Für Robotik und mobile Anwendungen.
 26.10.2026
@@ -211,9 +214,6 @@ Haft- und Haltemagnete von KUHSE für sicheres Halten, präzises Positionieren u
 Staiger integriert Mikrosensor in Mikroventile
 Zur Demonstration seiner Kompetenzen in der Mikroventiltechnik, aber auch in der Elektronik, hat Staiger nun das weltweit kleinste Magnetventil mit integriertem Sensor zur Messung von Druck und Temperatur entwickelt.
 30.08.2026
-Miniatur-Encoder BGE16wd für robuste Präzisionsanwendungen in rauen Einsatzumgebungen
-Der Miniatur-Encoder BGE16wd von ebe zählt zu den fortschrittlichsten Lösungen für raue Bedienfeldumgebungen, in denen Präzision und Langlebigkeit höchste Priorität haben.
-13.07.2026
 Previous slide
 Next slide
 Mechanikkomponenten
@@ -276,4 +276,4 @@ Elektromechanik
 Beleuchtungen
 Lüften / Kühlen
 Verbindungstechnik
-Le
+Leiterplatt

@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -23,7 +23,7 @@ Back Point-to-Point (214) Point-to-Multipoint (164)
 Wi-Fi
 Back Indoor Access Points (170) Outdoor Access Points (42) Wi-Fi Accessories (24)
 Networking
-Back Switches (348) Routers & Gateways (164) SFP & Transceivers (122) Controllers (7) Remote Management (0) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
+Back Switches (350) Routers & Gateways (164) SFP & Transceivers (122) Controllers (7) Remote Management (0) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
 Cellular & LTE
 Back LTE/5G Routers & Gateways (212) Cellular Modems & Cards (21) Cellular Accessories (175)
 Power & PoE
@@ -50,6 +50,7 @@ See the Latest from MikroTik
 Our Network of Trusted Brands
 Brands You Trust
 Previous</button>","nextArrow":"<button type=\"button\" data-role=\"none\" class=\"slick-next\" aria-label=\"Next\" tabindex=\"0\" role=\"button\">Next</button>","responsive":[{"breakpoint":10000,"settings":{"slidesToShow":8}},{"breakpoint":1600,"settings":{"slidesToShow":8}},{"breakpoint":1280,"settings":{"slidesToShow":6,"dots":true}},{"breakpoint":1024,"settings":{"slidesToShow":4,"dots":true}},{"breakpoint":600,"settings":{"slidesToShow":2,"dots":true}}],"lazyLoad":"ondemand"}' data-numberofvisibleitems="8"> 9dot
+Airspan
 Algo
 ARC Wireless
 Baicells

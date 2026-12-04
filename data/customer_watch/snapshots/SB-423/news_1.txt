@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-04T03:21:45Z · HTTP 200
 Toutes les actualités d'ES France : Nouveaux et focus produits
 Close
 Menu
@@ -321,14 +321,28 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz
+Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour...
+Comment analyser les défauts d'interopérabilité entre véhicules et bornes de recharge ?
+Découvrez l'EVCA interop de comemso pour analyser les communications EV/EVSE, identifier les anomalies et vérifier la...
 Mesure du bruit, des vibrations et diagnostic auditif : quelle instrumentation choisir ?
 Sonomètres de classe 1 et 2, dosimètres de bruit, analyseurs de vibrations, équipements audiologiques et calibrateurs...
-GRAS 246AQ : microphone acoustique avec vérification à distance
-Découvrez le GRAS 246AQ, microphone acoustique à incidence aléatoire avec SysCheck2 pour vérifier à distance...
-Nettoyage et activation de surfaces par plasma basse pression : les solutions Harrick Plasma
-Nettoyeurs plasma Harrick Plasma jusqu'à 45 W, les systèmes de contrôle des gaz, les pompes à vide et les chambres de...
 Actualités
-Il y a 1448 Actualités.
+Il y a 1450 Actualités.
+Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz
+Posté le: 03/12/26
+|
+Catégories:
+Actualités , TESTS & MESURES
+Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour vos tests automatisés.
+Lire plus
+Comment analyser les défauts d'interopérabilité entre véhicules et bornes de recharge ?
+Posté le: 03/12/26
+|
+Catégories:
+Actualités , PUISSANCE ENERGIE
+Découvrez l'EVCA interop de comemso pour analyser les communications EV/EVSE, identifier les anomalies et vérifier la conformité des sessions de recharge.
+Lire plus
 Mesure du bruit, des vibrations et diagnostic auditif : quelle instrumentation choisir ?
 Posté le: 01/12/26
 |
@@ -384,20 +398,6 @@ Posté le: 25/11/26
 Catégories:
 Actualités , BIO-TESTS & INDUSTRIES
 Spectromètres, colorimètres, goniophotomètres et analyseurs d'éblouissement HOPOOCOLOR : sélectionnez votre instrument de mesure de la lumière.
-Lire plus
-Comment optimiser la sensibilité d’un récepteur RF ? Figure de bruit, gain et pertes d’insertion
-Posté le: 24/11/26
-|
-Catégories:
-Actualités , RF & HYPERFREQUENCES
-Optimisez votre chaîne de réception RF en maîtrisant la figure de bruit, le positionnement des filtres et le choix des amplificateurs LNA Marki Microwave.
-Lire plus
-Bras robotique SO-ARM101 Pro : IA et apprentissage
-Posté le: 24/11/26
-|
-Catégories:
-Actualités , MOBILITÉ & SYSTÈMES EMBARQUÉS
-Explorez les possibilités du bras robotique SO-ARM101 Pro de Seeed Studio : téléopération, LeRobot, apprentissage par démonstration et Physical AI.
 Lire plus
 1
 2

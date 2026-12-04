@@ -1,4 +1,4 @@
-# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Innowatt - Tecnologia innovativa al tuo servizio
 Vai direttamente ai contenuti
 Il tuo carrello è vuoto
@@ -169,19 +169,19 @@ Tutto il catalogo →
 Telecamere
 e video
 Telecamere IP e WiFi, videoregistratori, monitor
-803 articoli
+798 articoli
 Sicurezza
 e allarmi
 Antifurto Ajax, controllo accessi, videocitofoni
-642 articoli
+633 articoli
 Reti
 e smart home
 Switch PoE, WiFi, Shelly, Aqara, domotica
-341 articoli
+340 articoli
 Energia
 e accessori
 Fotovoltaico, alimentazione, materiale elettrico
-1289 articoli
+1280 articoli
 Kit già configurati
 Tutto in una scatola sola
 Tutti i kit →
@@ -198,6 +198,11 @@ Apriporte elettrico - Per porta semplice - Modo apertur...
 €20,15 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
+MARCA BLANCA
+Pannello Rack 19" - Guida din - Formato 3U - Ingresso c...
+€14,40 Disponibile
+Consegna in 48 ore
+Aggiungi al carrello
 REYEE
 Reyee Switch Cloud Layer 2+ - 24 porte RJ45 Gigabit - ...
 €316,35 Disponibile
@@ -231,11 +236,6 @@ Aggiungi al carrello
 AKUVOX
 Tettuccio per videocitofono - Specifica per Akuvox AK-R...
 €38,87 Disponibile
-Consegna in 48 ore
-Aggiungi al carrello
-AKUVOX
-Supporto per videocitofono - Specifico per Akuvox AK-S5...
-€23,03 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 MARCA BLANCA
@@ -248,6 +248,11 @@ Apriporte elettrico - Per porta semplice - Modo apertur...
 €20,15 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
+MARCA BLANCA
+Pannello Rack 19" - Guida din - Formato 3U - Ingresso c...
+€14,40 Disponibile
+Consegna in 48 ore
+Aggiungi al carrello
 REYEE
 Reyee Switch Cloud Layer 2+ - 24 porte RJ45 Gigabit - ...
 €316,35 Disponibile
@@ -281,11 +286,6 @@ Aggiungi al carrello
 AKUVOX
 Tettuccio per videocitofono - Specifica per Akuvox AK-R...
 €38,87 Disponibile
-Consegna in 48 ore
-Aggiungi al carrello
-AKUVOX
-Supporto per videocitofono - Specifico per Akuvox AK-S5...
-€23,03 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 3% di sconto

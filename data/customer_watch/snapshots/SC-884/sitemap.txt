@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -133,11 +133,10 @@
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-link-pv-t2m-ver-k91
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2rca-ver-2006
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mesh-sistemy/pv-wf25mesh2a1-v-2114
-	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-tochki-dostupa/pv-wf2ap-v-2110
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf2bcl-v-2136
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf5bcl-v-2139
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4620
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4621
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4620
 	https://www.novicam.ru/doorphones/doorphones_accessories/ip-box-v-4421
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/controllers/sb210-v-4020
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/complect-skud/sb210-v-4058
@@ -153,4 +152,5 @@
 	https://www.novicam.ru/tmp4114
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/locks/novicam-uh280-ver-4164
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-48lpr-v-1014v
-	https://
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1002v
+	https://www.novicam

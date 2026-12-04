@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -462,13 +462,13 @@ Kurzy
 Přihlaste se
 Zaregistrujte se
 Pomoc
-Signal Fire Welding Machines
-Signal Fire Welding Machines – which model is right for you?
-Which model is right for you?
-Dozvědět se více
 Signal Pro
 Multiswitche Signal Pro
 nová řada multiswitchů
+Dozvědět se více
+Signal Fire Welding Machines
+Signal Fire Welding Machines – which model is right for you?
+Which model is right for you?
 Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
@@ -481,28 +481,6 @@ Držák se sloupovým adaptérem pro kompaktní a stropní kamery Dahua PFA152-E
 Předchozí nejnižší cena: 825,83 Kč
 578,08 Kč
 477,75 Kč bez DPH
-Kód: N29816
-Do košíku
-Náhled
-PoE switch Atte IP-5-11-M2 (5xPoE, 1xUpLink, 802.3af/at, PASIVNÍ, 96 W, IP56)
-4294,29 Kč
-3549,00 Kč bez DPH
-Kód: Q0658
-Do košíku
-Náhled
-IP tube kamera Dahua IPC-HFW2849TL-S-LED-0280B-PRO (8 Mpix, 2,8 mm, 0,0004 lx, osvětlení bílým světlem 20 m, WizColor)
-14172,73 Kč
-Předchozí nejnižší cena: 8078,46 Kč
-9070,55 Kč
-7496,32 Kč bez DPH
-Kód: Q1755
-Do košíku
-Náhled
-Otočná PTZ IP kamera Dahua SD3D416NB-GNY (4 Mpix, 5–80 mm, optický zoom: 16x, IR 80 m, PoE)
-18836,68 Kč
-Předchozí nejnižší cena: 10736,91 Kč
-12055,47 Kč
-9963,20 Kč bez DPH
 Zobrazit všechny
 Kód: A741026
 Do košíku
@@ -580,4 +558,7 @@ Připojení přídavného zvonkového tlačítka k IP videodomofonu Hikvision.
 Připojení přídavného zvonkového tlačítka k IP videodomofonnímu monitoru Hikvision je možné u vybraných modelů vybavených alarmovými vstupy a výstupy, jako je například DS-KH6320-WTE1 G74001. Řešení spočívá v připojení standardního zvonkového tlačítka k příslušnému alarmovému vstupu monitoru. Po stisknutí tlačítka zařízení rozpozná změnu stavu vstupu a po odpovídající konfiguraci vygeneruje zvukový signál, který informuje obyvatele domu o přítomnosti návštěvníka. Toto řešení se osvědčuje v různý...
 Pokračovat ve čtení
 Ethernet a PoE přes koaxiální kabel – ATTE GETH-COAX.
-Modernizace stávající síťové instalace často vyžaduje výměnu kabeláže. Problém nastává zejména v případě, kdy jsou do vzdálených budov nebo instalačních bodů vedeny pouze koaxiální kabely, ale je zapo
+Modernizace stávající síťové instalace často vyžaduje výměnu kabeláže. Problém nastává zejména v případě, kdy jsou do vzdálených budov nebo instalačních bodů vedeny pouze koaxiální kabely, ale je zapotřebí rychlé ethernetové připojení a napájení PoE. Řešením jsou konvertory ATTE GETH-COAX-TX-OF J28411 a GETH-COAX-RX-OF J28412, které umožňují přenos dat a napájení s využitím stávajícího koaxiálního kabelu. V závislosti na délce a kvalitě kabelu je možné dosáhnout propustnosti až 1 Gb/s na vzdá...
+Pokračovat ve čtení
+Přenos signálu DVB-T2/C optickým kabelem.
+Poskytovatelé služeb přenosu signálu DVB-T2/C optickým kabelem nejčastěji využívají tradiční vysílače a optické přijímače, např. vysílač mo418 R82522 a přijímač OD-005P R81760. Taková připojení využí

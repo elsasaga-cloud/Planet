@@ -1,4 +1,4 @@
-# SB-974 b-plus.com · news_1 · https://www.b-plus.com/de/newsroom/events · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-974 b-plus.com · news_1 · https://www.b-plus.com/de/newsroom/events · fetched 2026-12-04T03:21:45Z · HTTP 200
 Events
 DE EN
 Suche
@@ -101,17 +101,21 @@ VECS
 25. - 26. Mai 2027
 Svenska Mässan, Göteborg
 Erfahren Sie mehr
-Automotive Testing Expo
+Automotive Testing Expo, Europe
 02. - 03. Juni 2027
 Messegelände, Stuttgart
 Erfahren Sie mehr
-Intelligent Vehicle Expo
+Intelligent Vehicle Expo, Europe
 02. - 03. Juni 2027
 Messegelände, Stuttgart
 Erfahren Sie mehr
 Industrial Vehicle Technologies Expo Europe
 09. - 10. Juni 2027
 Köln Messe
+Erfahren Sie mehr
+Automotive Testing Expo, North America
+26. - 28. Oktober 2027
+Vibe Credit Union Showplace, Novi, Michigan
 Erfahren Sie mehr
 b-plus GmbH
 Ulrichsberger Str. 17

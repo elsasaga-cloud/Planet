@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Sensor contacto magnetico para puerta ventana, LANTEK SEN.210R
-$ 11 + IVA
-Cable de alarma 22/2 Solido CM CL2 1000FT Gris UL, VERTICAL 210-222SO/GY
-$ 66 + IVA
+Timbre Inal?mbrico para puerta, cuadrado para panel alarma 868mhz, LANTEK TB-206I
+$ 10 + IVA
+Sirena con luz intermitente 2 vias 110db DC12V 868 MHZ incl bateria, LANTEK SIR.214R
+$ 30 + IVA
 OTROS
 ENERGIA
 Search
@@ -202,37 +202,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
+ACCESORIOS CCTV
+Extension coax RG59 + Corriente 20m, 65ft, EPCOM D...
+$ 16 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+CONTROL DE ACCESO
+Soporte ZL para chapas, LANTEK LTK-MAG600ZL
+$ 16 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
 CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 10mts Fibra Optica, LANTEK ...
-$ 37 + IVA
+Cable HDMI 4K Ultra HD 5 mts cobre macho a macho, ...
+$ 11 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 ESTRUCTURADO , FIBRA OPTICA
-Patch cord fibra optica SC/LC Multimodo OM4 3 metr...
+Medidor de potencia óptica y VFL Localizador visu...
+$ 85 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+CONTROL DE ACCESO
+Soporte U para chapas en puerta de vidrio s/marco,...
 $ 7 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ESTRUCTURADO , GABINETES Y RACKS
-DIN RAIL in para Gabiente, LANTEK LTK-DINRAIL (ACC...
-$ 3 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
-$ 51 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ACCESORIOS CCTV , ENERGIA
-Fuente de poder 12vdc 1amp, LANTEK LTK-PS01V2
-$ 3 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -266,36 +266,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch Acceso L2 / 24 GE / 4 SFP, REYEE RG-NBS3100...
-$ 192 + IVA
+Inyector POE 30W 802.3at, LANTEK LTK-4805G-AT
+$ 13 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L2 / 24 RJ45 x 1GE / 2 SFP x 2.5GE / Gestio...
-$ 142 + IVA
+Consola KVM VGA de 8 puertos para montaje en rack ...
+$ 1,193 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch Acceso L2 / 8 GE / 2 SFP, REYEE RG-NBS3100-...
-$ 125 + IVA
+Switch L2 / 8 RJ45 x 1GE / Gestion en la nube / DH...
+$ 39 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente de Alimentación AC/DC 120W 54VDC/2.2A Din-...
-$ 46 + IVA
+Switch L2 / 26 RJ45 x 1GE / 2 SFP x 1GE / Gestion ...
+$ 291 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 NeverDie / 48 GE PoE / 4 x SFP+ / NO inc...
-$ 1,415 + IVA
+Fuente 740w para RG-S5310-PoE, RUIJIE RG-PA1000I-P...
+$ 620 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

@@ -1,11 +1,11 @@
-# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Wed, 25 Nov 2026 10:00:25 +0000	Aheesa and Digisol partner to build networking products on indigenous VIHAAN chipset	https://www.digisol.com/aheesa-and-digisol-partner-to-build-networking-products-on-indigenous-vihaan-chipset/
 Thu, 05 Nov 2026 10:00:25 +0000	Digisol Launches Q3 GO MAX Scheme for T2 Channel Partners, offering a Chance to Win a Car, Motorcycle and Scooters Up to Worth ₹8 lakhs	https://www.digisol.com/digisol-launches-q3-go-max-scheme-for-t2-channel-partners
 Sun, 25 Oct 2026 04:46:05 +0000	Wi-Fi 6 vs Wi-Fi 7: Which Standard Should Indian SIs Deploy Next?	https://www.digisol.com/wifi-6-vs-wifi-7-which-standard-for-indian-networks/
-Thu, 15 Oct 2026 04:46:05 +0000	Fiber-Ready Housing Societies: How Builders Can Plan FTTH from Day One	https://www.digisol.com/ftth-solutions-housing-societies-builders/
-Tue, 06 Oct 2026 10:02:46 +0000	What Is a Managed Ethernet Switch?	https://www.digisol.com/what-is-managed-switch
-Fri, 04 Sep 2026 10:00:25 +0000	Digisol Crowns Four System Integrator Champions Under SI LOC 2025–26	https://www.digisol.com/digisol-crowns-four-system-integrator-champions-under-si-loc-2025-26/
-Wed, 12 Aug 2026 10:52:10 +0000	Digisol Systems Conducts Step Up Training for Partners in Siliguri	https://www.digisol.com/digisol-systems-conducts-step-up-training-for-partners-in-siliguri/
-Wed, 12 Aug 2026 10:31:41 +0000	Digisol Systems Strengthens Channel Footprint at CONFED-ITA Summit 2026, Forging New Sales Partnerships Across Southern India	https://www.digisol.com/digisol-systems-strengthens-channel-footprint-at-confed-ita-summit-2026-forging-new-sales-partnerships-across-southern-india/
-Wed, 12 Aug 2026 10:01:15 +0000	DIGISOL SYSTEMS SECURES DOUBLE RECOGNITION AT THE 18TH NCN INNOVATIVE PRODUCT AWARDS 2025	https://www.digisol.com/digisol-systems-secures-double-recognition-at-the-18th-ncn-innovative-product-awards-2025/
-Tue, 12 May 2026 06:17:04 +0000	Digisol Systems Hosts Sales and Distributors Business Meet FY 26-27 ‘Lead the Change 2.0’ in Goa	https://www.digisol.com/digisol-systems-hosts-sales-and-distributors-business-meet-fy-26-27-lead-the-change-2-0-in-goa/
+Wed, 21 Oct 2026 16:15:04 +0000	Growth vs Value Stocks: Ratios, Valuation and Backtests	https://www.digisol.com/growth-vs-value-stocks-ratios-valuation-and-backtests-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:59 +0000	Good Growth Stocks: Revenue, Margins and Competitive Edge	https://www.digisol.com/good-growth-stocks-revenue-margins-and-competitive-edge-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:53 +0000	Investment Broker Guide: Commissions, Tools and Screeners	https://www.digisol.com/investment-broker-guide-commissions-tools-and-screeners-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:47 +0000	Online Stock Brokerages: Commissions, Features, Security	https://www.digisol.com/online-stock-brokerages-commissions-features-security-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:42 +0000	Online Trading of Stocks: Brokers, Accounts and Orders	https://www.digisol.com/online-trading-of-stocks-brokers-accounts-and-orders-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:37 +0000	Options Trading Guide: Volatility, Indicators and Strategy	https://www.digisol.com/options-trading-guide-volatility-indicators-and-strategy-invest-stocktrading-03/
+Wed, 21 Oct 2026 16:14:31 +0000	Is the Market Open Today? Stock Market Hours Explained	https://www.digisol.com/is-the-market-open-today-stock-market-hours-explained-invest-stocktrading-03/

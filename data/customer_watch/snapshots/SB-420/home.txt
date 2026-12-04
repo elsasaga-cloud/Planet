@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 CDR.pl - Dystrybutor dla operatorów internetowych. MikroTIK, Ubiquiti, TPLink, Anteny, Kable, Zasilanie
 Szukaj w opisach
 Kontakt
@@ -177,44 +177,44 @@ ZTE ZXHN F6705
 Terminal GPON ONT z Wi-Fi 7, 1 portem 2.5G Ethernet oraz 3 porty 1G Ethernet.
 Przejdź do produktu
 Bestsellery
-313,22 zł
-385,26 zł z VAT
-MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
-459,54 zł
-565,23 zł z VAT
-MikroTik C53UiG+5HPaxD2HPaxD hAP ax3 bezprzewodowy router Wi-Fi 6 AX1800, 1x 2.5GE, 4x GE
-277,42 zł
-341,23 zł z VAT
-MikroTik wAP ax zewnętrzny punkt dostępowy Wi-Fi 6 AX3000, 2x GE, PoE IN
+185,67 zł
+228,37 zł z VAT
+MikroTik L41G-2axD hAP ax lite bezprzewodowy router AX574 (Wi-Fi 6), 4x GE
 60,34 zł
 74,22 zł z VAT
 Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT
+313,22 zł
+385,26 zł z VAT
+MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
+246,10 zł
+302,70 zł z VAT
+MikroTik RouterBOARD D52G 5HacD2HnD TC hAP ac2 bezprzewodowy router dual band
 Black Friday
+-30%
+199,00 zł
+139,00 zł
+170,97 zł z VAT
+ZTE ZXHN F670L terminal GPON ONT Wi-Fi 5 AC1200 4x GE, 1x POTS, 2x USB
 -45%
-224,87 zł
-124,16 zł
-152,72 zł z VAT
-Opton 1.25G CWDM SFP TX1331 SM LC 40km
--54%
-158,96 zł
-72,60 zł
-89,30 zł z VAT
-Opton 1.25G CWDM SFP TX1371 SM LC 40km
--31%
-17,08 zł
-11,82 zł
-14,54 zł z VAT
-BBS Power AGM6V5AH akumulator AGM VRLA 6 V, 5 Ah
--85%
-9,92 zł
-1,49 zł
-1,83 zł z VAT
-Opton rozdzielacz tub (mały) / organizer
+237,58 zł
+131,18 zł
+161,35 zł z VAT
+Opton 1.25G CWDM SFP TX1331 SM LC 80km
+-29%
+31,86 zł
+22,66 zł
+27,87 zł z VAT
+BBS Power AGM6V12AH akumulator AGM VRLA 6 V, 12 Ah
+-70%
+2,77 zł
+0,82 zł
+1,01 zł z VAT
+Adapter ST/APC SM SIMPLEX
 Promocja!
--20%
-25 000,00 zł netto
-19 999,00 zł netto
-100 sztuk Huawei EG8145B7N-50 (terminal GPON ONT Wi-Fi 7 BE3600) z wybraną nagrodą za 1 zł
+-3%
+19 000,00 zł netto
+18 500,00 zł netto
+100 sztuk Huawei EG8145X6-10 (terminal GPON ONT Wi-Fi 6 AX3000) z wybraną nagrodą za 1 zł
 O sklepie
 Regulamin
 Katalog
@@ -222,7 +222,7 @@ Otrzymane dotacje
 Znajdziesz nas:
 Najczęściej kupowane
 zł
-Aktualna data: 2026-12-03 Data Ostatniej Aktualizacji: 19.06.2023
+Aktualna data: 2026-12-04 Data Ostatniej Aktualizacji: 19.06.2023
 © www.cdr.pl.Wszelkie Prawa Zastrzeżone.
 Oprogramowanie: KQS.store
 Strona używa cookies do obsługi koszyka, statystyk i reklam

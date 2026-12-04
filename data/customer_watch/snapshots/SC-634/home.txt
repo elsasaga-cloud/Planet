@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,50 +283,50 @@ Fiber Optics
 Security
 Telephones
 New Products
-Trend Networks R151010 NaviTEK IE PROFINET Industrial Ethernet Tester
-R151010
-$2,975.00
-The NaviTEK IE is a handheld tester for commissioning, maintaining and troubleshooting PROFINET industrial Ethernet networks, and it handles standard Ethernet IP networks too. It finds the network's...
+Kaixuan KX EX2000PSA530 Explosion Proof Zoom Camera 5MP 30x 316L Stainless
+KX-EX2000PSA530-316L
+$6,572.50
+The Kaixuan KX-EX2000PSA530 is a 5MP explosion-proof zoom camera with 30x optical zoom, made from 316L stainless steel.5MP resolution with 30x zoomBracket and junction box included2T built-in...
 Add to Cart
-Trend Networks R240 PMLS FiberMASTER Power Meter and Quad Light Source Kit
-R240-PMLS
-$4,280.00
-Everything you need for two-ended fiber loss testing in one case: the FiberMASTER multimode/single-mode power meter and the FiberMASTER Quad light source, each with its own Visual Fault Locator and...
+Kaixuan KX EX600PW R Explosion Proof Thermal Camera Housing 304 Stainless
+KX-EX600PW-R
+$3,025.00
+The Kaixuan KX-EX600PW-R thermal camera housing is built from 304 stainless steel for hazardous and corrosive sites.Housing only, camera not includedGermanium window for thermal imagingInside size...
 Add to Cart
-Trend Networks R240 LSIV FiberMASTER Quad Light Source Multimode Singlemode
-R240-LSIV
-$2,785.00
-The FiberMASTER Quad light source is the sending end of a fiber loss test. Pair it with a FiberMASTER power meter, or with any FiberMASTER OTDR (which has a power meter built in), to measure link...
+Kaixuan KX EX2000PSB Explosion Proof Camera Housing 304 Stainless
+KX-EX2000PSB
+$687.50
+The Kaixuan KX-EX2000PSB is an explosion-proof camera housing made from 304 stainless steel. It is supplied as a housing only, with no camera inside.Housing only, camera not includedOne M20 x 1.5...
 Add to Cart
-Trend Networks R240 PMIV FiberMASTER Multimode Singlemode Optical Power Meter
-R240-PMIV
-$1,495.00
-A FiberMASTER optical power meter for measuring loss on multimode and single-mode fiber. Its high dynamic range also makes it useful for troubleshooting live LAN and telecom links, and swappable...
+Kaixuan KX EX707PW233 H Explosion Proof Helmet Detection Camera 2MP 33x Zoom 304 Stainless
+KX-EX707PW233-H
+$2,337.50
+The Kaixuan KX-EX707PW233-H is a 2MP explosion-proof camera from the KX-EX707 series, built with a 33x optical zoom lens for hazardous and corrosive locations.2MP resolution33x optical zoom...
 Add to Cart
-Trend Networks R166002 SignalTEK QT 10G Copper Qualification Tester
-R166002
-$2,445.00
-The SignalTEK QT is a cost-effective way to prove a copper link will carry the speed the customer is paying for, right up to 10Gb/s. Beyond cable qualification it handles PoE load testing, basic...
+Kaixuan KX EX2000PSA530 Explosion Proof Zoom Camera 5MP 30x 304 Stainless
+KX-EX2000PSA530
+$5,747.50
+The Kaixuan KX-EX2000PSA530 is a 5MP explosion-proof zoom camera with 30x optical zoom, made from 304 stainless steel.5MP resolution with 30x zoomBracket and junction box included2T built-in...
 Add to Cart
-Trend Networks R166001 SignalTEK QT Pro 10G Copper Fiber WiFi Qualification Tester
-R166001
-$3,565.00
-The SignalTEK QT Pro answers the question your customer actually cares about: will this link run at the speed I need? It qualifies copper up to 10Gb/s, fiber links up to 100Gb/s and checks Wi-Fi, all...
+Kaixuan KX EX707PWG4 Explosion Proof IR Camera 4MP Varifocal 304 Stainless
+KX-EX707PWG4
+$1,237.50
+The Kaixuan KX-EX707PWG4 is a 4MP explosion-proof camera from the KX-EX707 series, built with a 2.8 to 12mm varifocal lens for hazardous and corrosive locations.4MP resolution2.8 to 12mm varifocal...
 Add to Cart
-Trend Networks R164010 FiberTEK IV MM LED and SM Laser Kit Multimode and Singlemode Fiber Certification Adapters
-R164010
-$11,535.00
-Certify both multimode and single-mode fiber with one kit. You get two multimode FiberTEK IV modules with 850/1300nm LED sources and two single-mode modules with 1310/1550nm lasers, ready to plug...
+Kaixuan KX EX707PWHTD5 R Explosion Proof Thermal and Visible Dual Sensor Camera 304 Stainless
+KX-EX707PWHTD5-R
+$5,362.50
+The Kaixuan KX-EX707PWHTD5-R thermal and visible dual sensor camera is built from 304 stainless steel for hazardous and corrosive sites.5MP day camera with 8mm lens plus 256 x 192 thermal sensor (7mm...
 Add to Cart
-Trend Networks R164009 FiberTEK IV SM Laser Kit Singlemode Fiber Certification Adapters
-R164009
-$7,750.00
-Turn your LanTEK IV or LanTEK IV-S into a single-mode fiber certifier. The kit pairs two FiberTEK IV modules with laser sources at 1310 and 1550nm for Tier 1 loss and length testing on backbone and...
+Kaixuan KX EX707PWG2 4G Explosion Proof 4G Camera 2MP Varifocal 304 Stainless
+KX-EX707PWG2-4G
+$1,650.00
+The Kaixuan KX-EX707PWG2-4G is a 2MP 4G explosion-proof camera from the KX-EX707 series, built with a 2.8 to 12mm varifocal lens for hazardous and corrosive locations.2MP resolution2.8 to 12mm...
 Add to Cart
-Trend Networks R164008 FiberTEK IV MM LED Kit Multimode Fiber Certification Adapters
-R164008
-$6,080.00
-Add multimode fiber certification to your LanTEK IV or LanTEK IV-S cable certifier. This kit gives you a pair of FiberTEK IV multimode modules with LED sources at 850 and 1300nm, so you can certify...
+Kaixuan KX EX1000PPS Explosion Proof Pan Tilt Housing 316L Stainless
+KX-EX1000PPS-316L
+$5,005.00
+The Kaixuan KX-EX1000PPS is an explosion-proof pan tilt housing made from 316L stainless steel. It is supplied as a housing only, with no camera inside.Housing only, camera not includedEndless 360...
 Add to Cart
 From our blog
 How to Install a Data Network: A Step-by-Step Guide

@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,12 +25,12 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4017)
-Kablovi (488)
-UTP, FTP, SFTP (216)
+Svi proizvodi (4003)
+Kablovi (486)
+UTP, FTP, SFTP (214)
 Puna žica - solid (24)
 Patch - licnasti (12)
-Patch cordovi sa RJ-45 (124)
+Patch cordovi sa RJ-45 (122)
 Eksterni - industrijski (7)
 Samonoseći kablovi (2)
 Kablovi bez halogena (46)
@@ -80,9 +80,9 @@ PVC bužiri (5)
 Halogen free bužiri
 Pocinkovani regali (62)
 Potrošni materijal (26)
-Ormani i kućišta (176)
+Ormani i kućišta (175)
 Rek ormani 19" (110)
-Rek ormani 10" (8)
+Rek ormani 10" (7)
 Indoor kućišta (35)
 Eksterni ormani (19)
 Elektro materijal (823)
@@ -232,7 +232,7 @@ Ostali instrumenti (3)
 Fiber alati (2)
 Analizatori spektra
 ADSL oprema (17)
-Ekstenderi i modemi (43)
+Ekstenderi i modemi (42)
 VDSL, SHDSL, HPNA modemi (23)
 G.703, X.21, E1 itd (6)
 Telefonske centrale, Call centri (121)
@@ -395,7 +395,7 @@ Wireless minPCI
 Wireless 300Mb/s
 Wireless 802.11a 5GHz
 High Power kartice
-UPS-ovi, inverteri i ispravljači (302)
+UPS-ovi, inverteri i ispravljači (300)
 UPS-ovi standardni (126)
 On-line UPS-ovi (66)
 Rek UPS-ovi 19" (52)
@@ -430,11 +430,11 @@ Antenski spliteri (2)
 Prenaponske zaštite (4)
 Antenski kablovi (32)
 Konektori i adapateri (33)
-Wireless WiFi 2.4 - 5GHz (341)
-WiFi ruteri indoor (88)
-Access pointi indoor (83)
+Wireless WiFi 2.4 - 5GHz (338)
+WiFi ruteri indoor (87)
+Access pointi indoor (82)
 High Power oprema (25)
-Ekstenderi dometa (10)
+Ekstenderi dometa (9)
 WiFi adapteri (23)
 Eksterni HotSpot-ovi (32)
 WiFi CPE klijenti (24)
@@ -511,8 +511,8 @@ NETIKS d.o.o. Bregalnička 9a
 11000 Beograd
 Kursna lista
 EUR = 118
-USD = 110
-odnos USD/EUR 0.932
+USD = 111
+odnos USD/EUR 0.941
 Dinar
 Euro
 US Dollar
@@ -528,4 +528,4 @@ Skrećemo pažnju na MikroTik Cube 60Pro uređaje koji omogućavaju ultra brze v
 Wireless Wire Cube Pro 60GHz + 5GHz se isporučuje pojedinačno, ali i u paru kao u potpunosti spreman 'plug & play' gigabit AES kriptovani link dometa 1km na 60GHz i do 2.4km na 5GHz. Potrebno je samo da usmerite antene i uključite uređaje ! MikroTik CubeSA 60Pro ac je 802.11ay/ad 60GHz +ac 5GHz dual band RouterOS L4 bazna stanica sa sektor antenom 60° koja omogućava umrežavanje do osam lokacija udaljenih do 800m. Cene su više nego povoljne !
 Ovde možete pogledati detaljnu dokumentaciju, a ovde video sa srpskim prevodom (uključite cc). - https://www.youtube.com/watch?v=IRf0TRVwXG0
 TP-Link Omada cloud biznis mrežna rešenja
-TP-Link već dugo može 
+TP-Link već dugo može d

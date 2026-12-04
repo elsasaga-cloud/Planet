@@ -1,7 +1,7 @@
-# SB-174 karerguvenlik.com · sitemap · https://karerguvenlik.com/sitemap.ashx · fetched 2026-12-03T00:43:43Z · HTTP 404
+# SB-174 karerguvenlik.com · sitemap · https://karerguvenlik.com/sitemap.ashx · fetched 2026-12-04T03:21:45Z · HTTP 404
 Sayfa bulunamadı | Karer Güvenlik Sistemleri
-Bayi Girişi
-Bayi Ol
+Giriş Yap
+Üye Ol
 0
 Tüm Kategoriler
 AHD Kameralar
@@ -110,6 +110,7 @@ Ana Sayfa
 Biz Kimiz?
 Hesap Bilgileri
 Destek
+Bayilik Başvurusu
 İletişim
 Satış hattı 0216 397 33 88
 404
@@ -127,8 +128,9 @@ Hakkımızda
 Destek merkezi
 Banka hesapları
 İletişim
-Bayi
-Bayi girişi
+Üyelik
+Giriş yap
+Üye ol
 Bayilik başvurusu
 Sipariş takibi
 Yeni ürünler
@@ -142,8 +144,8 @@ Garanti şartları
 Yayalar Mahallesi Atasever Caddesi No 44 Pendik İstanbul
 0216 397 33 88 0552 294 72 40
 info@karerguvenlik.com
-$ Alış 50,8592 · Satış 50,8592
-€ Alış 55,2432 · Satış 55,2432
+$ Alış 51,1100 · Satış 51,1100
+€ Alış 53,0000 · Satış 53,0000
 © 2026 Karer Güvenlik Sistemleri · Tüm hakları saklıdır.
 Tasarım & Yazılım:
 ↗

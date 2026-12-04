@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
@@ -23,28 +23,36 @@ Automatización 144
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog SYSCOM
+hikvision Audio e Intercom
+DS-QAPPU1212-N de Hikvision: el DSP que ordena el audio de la sala de juntas
+24 entradas y 8 salidas AES67, algoritmos 3A, mezcla matricial y tres puertos PoE en un solo DSP de rack. El DS-QAPPU1212-N resuelve el audio de la sala de juntas sin sumar mezcladores ni cableado de audio, y entrega audio y video a la PC que corre Meet, Teams o Zoom.
+YL
+YOHANA LISSET VALENZUELA BARRIO · Hoy
+Almacenamiento Redes e IT
+Serie DXP de UGREEN: la familia NASync que escala desde tu primera nube privada hasta el almacenamiento empresarial
+ALBAMARIA MARQUEZ MARQUEZ · Hoy
+Fanvil CA200: compartir pantalla en 4K sin cables, sin software y sin fricción en la sala de juntas
+Adan Corona · Hoy
 Control de acceso M2M Services
 M2MAXS: control de acceso con 4G incluido, sin red, sin software y sin obra
-Un controlador de 120 gramos que trae su propia conectividad celular, su nube y su app. Sin cableado de red, sin servidor, sin licencias y con el primer año de 4G LTE ilimitado incluido. La puerta que antes exigía una visita técnica ahora se administra desde el celular.
-VM
-VICTOR MANUEL VEGA GONZALEZ · Hoy
+VICTOR MANUEL VEGA GONZALEZ · Ayer
 Sistemas de Seguridad Automatización e Intrusión
 Ecosistema ALULA: panel, videoportero y automatización en una sola app
-VICTOR MANUEL VEGA GONZALEZ · Hoy
+VICTOR MANUEL VEGA GONZALEZ · Ayer
 Sistemas de Seguridad Automatización e Intrusión
 Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
-JOSE ERNESTO ARMENDARIZ GONZALEZ · Ayer
+JOSE ERNESTO ARMENDARIZ GONZALEZ · hace 2 días
 Sistemas de Seguridad Wireless
 Caséta Wireless de Lutron: control de iluminación profesional sin obra
-MARVIN IRAM BARRIO GARCIA · hace 2 días
+MARVIN IRAM BARRIO GARCIA · hace 3 días
 Centrales de monitoreo Alarmas e Intrusión
 Cuántos operadores necesita tu central de monitoreo: cómo dimensionar Securithor
-JOSE ERNESTO ARMENDARIZ GONZALEZ · hace 2 días
+JOSE ERNESTO ARMENDARIZ GONZALEZ · hace 3 días
 Flex PON Huawei: migrar a XGS-PON de 10 Gbps sin cambiar de OLT
-Zaira Romero · hace 2 días
+Zaira Romero · hace 3 días
 Control de acceso Grandstream
 Serie GDS372x de Grandstream: videoportero IP, control de acceso y cámara 2K en un solo equipo
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 6 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 1 semana
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
 Cecilia Martinez · hace 1 semana
 UPS Hikvision DS-UPS600-X: 600 VA para que el apagón no apague la operación
@@ -52,13 +60,6 @@ Cecilia Martinez · hace 1 semana
 videoconferencia Jabra
 Jabra PanaCast 40 VBS: 180° de visión y Android 13 para salas pequeñas
 ADRIAN ALEJANDRO CHAVIRA LOPEZ · hace 1 semana
-Networking Wireless
-Caso de éxito: Wi-Fi para 45.000 personas en los estadios de Quito con Grandstream GWN
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 1 semana
-BioStation 3 Max: rostro, huella, QR y tarjetas en una sola terminal de acceso
-Zaira Romero · hace 1 semana
-ROKU SmartTV QLED 58 pulgadas: 4K UHD y Dolby Audio para espacios que exigen presencia
-Cecilia Martinez · hace 1 semana
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM

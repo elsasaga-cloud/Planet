@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 TVCenLínea.com Mayorista Soluciones de Seguridad Electrónica
 Ingresa a
 tu cuenta
@@ -11,32 +11,13 @@ Menú de navegación
 ⭐ Recomendados
 Eventos y certificaciones
 Ver todas
-3 de diciembre
--
-UNIARCH | GRAN LANZAMIENTO (1 DÍA)
-Capacitación Comercial
-Presencial
-VILLAHERMOSA
-1ERA CERRADA DE UNIVERSIDAD S/N, CASA BLANCA
-3 de diciembre
+4 de diciembre
 -
 UNIARCH | TALLER: EXPLORA Y DOMINA LAS CONFIGURACIONES DE UNIARCH (1 DÍA)
 Capacitación Comercial
 Presencial
-JAL-ZAPOPAN
-INDUSTRIAL TEXTIL 2360, ZAPOPAN INDUSTRIAL
-3 de diciembre
--
-DSC | LE4050M y HUB de video
-Capacitación Técnico - Comercial
-Presencial
-PUEBLA
-19 NORTE 1602, TAMBORCITO
-3 de diciembre
--
-ZKTECO | 2027: EL FUTURO DE LA SEGURIDAD COMIENZA AQUÍ
-Capacitación Comercial
-En línea
+LEÓN
+BLVD. VICENTE VALTIERRA 6606, SAM MIGUEL DE RENTERIA
 4 de diciembre
 -
 UNIARCH | SOLUCIONES ANALÓGICAS
@@ -47,6 +28,13 @@ En línea
 UNIARCH | PRESENTACIÓN DEL PORTAFOLIO
 Capacitación Comercial
 En línea
+8 de diciembre
+-
+UNIARCH | GRAN LANZAMIENTO (1 DÍA)
+Capacitación Comercial
+Presencial
+VERACRUZ
+AV. PINO SUAREZ 2488, VERACRUZ CENTRO
 8 de diciembre
 -
 ZKTECO | NUEVA REFORMA A LA LEY FEDERAL DEL TRABAJO: CONTROL DE ASISTENCIA (1 DÍA)
@@ -73,8 +61,8 @@ Capacitación Comercial
 En línea
 11 de diciembre
 -
-YONUSA | Certificación de cercas eléctricas (1 día)
-Capacitación Técnico - Comercial
+YONUSA | Certificacion de cercas electricas (1 dia)
+Certificación
 Presencial
 CHIHUAHUA
 AV. DE LAS INDUSTRIAS 3704, NOMBRE DE DIOS

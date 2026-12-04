@@ -1,6 +1,8 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 2026-11-19T02:03:31+00:00	https://www.xlrsecurity.com/
 2026-08-16T20:13:21+00:00	https://www.xlrsecurity.com/blog/
+	https://www.xlrsecurity.com/brands/mze-door-controls/
+2026-12-03T17:24:39+00:00	https://www.xlrsecurity.com/brands/omega-automatics/
 2026-11-30T23:19:37+00:00	https://www.xlrsecurity.com/uniview-tech-support/
 2026-11-19T02:04:28+00:00	https://www.xlrsecurity.com/hdd-calculator/
 2026-11-12T18:49:47+00:00	https://www.xlrsecurity.com/brands/lysora-technology/
@@ -27,7 +29,6 @@
 2026-06-09T12:57:07+00:00	https://www.xlrsecurity.com/brands/reyee/
 2026-06-09T12:55:25+00:00	https://www.xlrsecurity.com/security-distributor-in-toronto/
 2026-06-09T12:55:04+00:00	https://www.xlrsecurity.com/thx-form-submission/
-2026-01-06T16:49:39+00:00	https://www.xlrsecurity.com/mze-door-controls/
 2025-05-16T18:01:13+00:00	https://www.xlrsecurity.com/customer-focused-security-distributor/
 2025-04-17T20:43:11+00:00	https://www.xlrsecurity.com/parking-lots-plazas/
 2025-04-17T20:21:47+00:00	https://www.xlrsecurity.com/our-community/
@@ -35,6 +36,25 @@
 2025-04-17T20:02:36+00:00	https://www.xlrsecurity.com/restaurants/
 2025-04-17T19:27:42+00:00	https://www.xlrsecurity.com/warehouses-factories/
 2023-02-01T22:26:43+00:00	https://www.xlrsecurity.com/access-control/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-update-uniview-cameras-firmware/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-login-to-a-uniview-nvr/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-setup-uniview-ultra-motion-detection/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/is-uniview-compatible-with-hikvision/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/setting-the-date-time-on-your-uniview-nvr/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-enable-steady-light-on-uniview-colorhunter-cameras/
+2026-12-03T22:37:24+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-share-devices-on-unv-link-for-android-ios/
+2026-12-03T22:30:08+00:00	https://www.xlrsecurity.com/tutorials/uniview/finding-uniview-ip-cameras-with-auto-search-via-web-browser/
+2026-12-03T22:23:42+00:00	https://www.xlrsecurity.com/tutorials/uniview/uniview-cameras-nvr-default-ip-address/
+2026-12-03T22:23:42+00:00	https://www.xlrsecurity.com/tutorials/uniview/uniview-cameras-nvr-default-username-and-password/
+2026-12-03T22:23:42+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-add-nvr-via-ip-address-in-unv-link-app/
+2026-12-03T22:23:41+00:00	https://www.xlrsecurity.com/tutorials/uniview/installing-the-uniview-plugin-on-google-chrome/
+2026-12-03T22:23:41+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-add-a-hikvision-camera-on-a-uniview-nvr/
+2026-12-03T22:23:41+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-check-for-hard-drive-failure-on-an-nvr/
+2026-12-03T19:11:54+00:00	https://www.xlrsecurity.com/product/mze-wt01/
+2026-12-03T18:53:13+00:00	https://www.xlrsecurity.com/product/mze-wr12/
+2026-12-03T18:43:23+00:00	https://www.xlrsecurity.com/product/mze-wr-wave-kit/
+2026-12-03T18:43:23+00:00	https://www.xlrsecurity.com/product/mze-wr-eb-kit/
+2026-12-03T18:05:00+00:00	https://www.xlrsecurity.com/product/ipc3524sr-adf28km-wp-bk/
 2026-12-02T21:25:36+00:00	https://www.xlrsecurity.com/product/mw-lc24-uniview-24-inch-led-monitor/
 2026-12-02T21:25:36+00:00	https://www.xlrsecurity.com/product/xvr302-32q4/
 2026-12-02T17:36:06+00:00	https://www.xlrsecurity.com/blog/mze-door-controls-manufacturer-of-quality-push-buttons-switches/
@@ -47,13 +67,9 @@
 2026-12-01T20:44:07+00:00	https://www.xlrsecurity.com/product/oa100-sm-rh-push/
 2026-12-01T20:44:07+00:00	https://www.xlrsecurity.com/product/oa100-sm-lh-pull/
 2026-12-01T20:44:07+00:00	https://www.xlrsecurity.com/product/oa100-sm-rh-pull/
-2026-12-01T20:22:47+00:00	https://www.xlrsecurity.com/product/mze-wt01/
-2026-12-01T20:22:47+00:00	https://www.xlrsecurity.com/product/mze-wr-wave-kit/
-2026-12-01T20:22:47+00:00	https://www.xlrsecurity.com/product/mze-wr-eb-kit/
 2026-12-01T20:22:46+00:00	https://www.xlrsecurity.com/product/mze-pb55b/
 2026-12-01T20:22:46+00:00	https://www.xlrsecurity.com/product/mze-wb2501b/
 2026-12-01T20:22:46+00:00	https://www.xlrsecurity.com/product/mze-wb5501b/
-2026-12-01T20:22:46+00:00	https://www.xlrsecurity.com/product/mze-wr12/
 2026-12-01T20:21:54+00:00	https://www.xlrsecurity.com/product/mze-sd-wl-wave-kit/
 2026-12-01T20:21:54+00:00	https://www.xlrsecurity.com/product/mze-sd-wl-push-kit/
 2026-12-01T20:21:54+00:00	https://www.xlrsecurity.com/product/mze-wl-2tx1rx-kit/
@@ -67,8 +83,6 @@
 2026-12-01T20:21:49+00:00	https://www.xlrsecurity.com/product/mze-mrb301b/
 2026-12-01T19:25:21+00:00	https://www.xlrsecurity.com/product/ipc6324lwh-ax5c-vg2/
 2026-12-01T15:25:40+00:00	https://www.xlrsecurity.com/product/pkc2641z80-ir-p/
-2026-12-01T15:18:33+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-add-nvr-via-ip-address-in-unv-link-app/
-2026-12-01T15:18:33+00:00	https://www.xlrsecurity.com/tutorials/uniview/how-to-share-devices-on-unv-link-for-android-ios/
 2026-12-01T01:26:19+00:00	https://www.xlrsecurity.com/product/ipc2b18ss-adf28kmc-i1/
 2026-12-01T01:26:18+00:00	https://www.xlrsecurity.com/product/ipc94144sfw-x25-f40c/
 2026-11-30T22:25:22+00:00	https://www.xlrsecurity.com/product/nvr504-32e-im/
@@ -93,7 +107,6 @@
 2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc2k28se-adf40kmc-wl-i0/
 2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc3608sb-adf16km-i0/
 2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc3524sr-adf28km-wp/
-2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc3524sr-adf28km-wp-bk/
 2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc2b14se-adzkmc-wp-i1/
 2026-11-30T22:03:02+00:00	https://www.xlrsecurity.com/product/ipc816sb-adf16kmc-i1/
 2026-11-30T22:03:02+00:00	https://www.xlrsecurity.com/product/ipc876se-adf20kmc-i1/
@@ -132,23 +145,4 @@
 2026-11-20T19:25:22+00:00	https://www.xlrsecurity.com/product/ae-tr-jb07-in/
 2026-11-20T14:09:42+00:00	https://www.xlrsecurity.com/product/nvr508-64e-r-iq/
 2026-11-19T21:28:29+00:00	https://www.xlrsecurity.com/product/hdd-sg-sky8tb/
-2026-11-19T21:28:28+00:00	https://www.xlrsecurity.com/product/hdd-wd-pur8tb/
-2026-11-19T18:12:03+00:00	https://www.xlrsecurity.com/product/tr-se45-a/
-2026-11-19T18:09:25+00:00	https://www.xlrsecurity.com/product/ae-tr-ce45/
-2026-11-18T23:34:17+00:00	https://www.xlrsecurity.com/product/cpe5/
-2026-11-18T23:34:04+00:00	https://www.xlrsecurity.com/product/l6lite/
-2026-11-18T23:33:46+00:00	https://www.xlrsecurity.com/product/lcs-8gs-p/
-2026-11-18T00:41:06+00:00	https://www.xlrsecurity.com/product/ipc6612sr-x33-vg/
-2026-11-17T16:25:45+00:00	https://www.xlrsecurity.com/product/cab-lc2100a-cmp-wh-in/
-2026-11-17T08:26:14+00:00	https://www.xlrsecurity.com/product/ipc3618sr-adf28km-h/
-2026-11-17T08:26:14+00:00	https://www.xlrsecurity.com/product/pn-d5006-4p-60/
-2026-11-17T08:26:13+00:00	https://www.xlrsecurity.com/product/nvr502-16b-p16/
-2026-11-17T08:26:13+00:00	https://www.xlrsecurity.com/product/pn-e7005-4p-60/
-2026-11-16T20:36:44+00:00	https://www.xlrsecurity.com/product/cab-lc2100a-cmr-wh-in/
-2026-11-16T19:00:25+00:00	https://www.xlrsecurity.com/product/cpe3-p/
-2026-11-16T17:58:16+00:00	https://www.xlrsecurity.com/product/lr1500xs/
-2026-11-16T17:58:09+00:00	https://www.xlrsecurity.com/product/lr300g-p/
-2026-11-16T17:58:02+00:00	https://www.xlrsecurity.com/product/lr100g/
-2026-11-16T17:56:37+00:00	https://www.xlrsecurity.com/product/base5i/
-2026-11-16T17:48:52+00:00	https://www.xlrsecurity.com/product/ipc6612sr-x25-vg/
-2026-11-14T08:25:41+00:00	https://www.xlrsecurity.com
+2026-11-19T21

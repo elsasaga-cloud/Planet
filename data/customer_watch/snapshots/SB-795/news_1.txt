@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-04T03:21:45Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -279,8 +279,8 @@ French Southern Territories
 EUR
 €
 Gabon
-XOF
-Fr
+XAF
+CFA
 Gambia
 GMD
 D
@@ -1028,8 +1028,8 @@ French Southern Territories
 EUR
 €
 Gabon
-XOF
-Fr
+XAF
+CFA
 Gambia
 GMD
 D
@@ -1593,4 +1593,3 @@ Ascension Island
 SHP
 £
 Australia
-A

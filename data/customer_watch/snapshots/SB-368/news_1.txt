@@ -1,4 +1,4 @@
-# SB-368 welotec.com · news_1 · https://welotec.com/en-us/pages/blogs · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-368 welotec.com · news_1 · https://welotec.com/en-us/pages/blogs · fetched 2026-12-04T03:21:45Z · HTTP 200
 Energy and Productivity Solutions in Focus | Welotec Blog
 customer.current_location.name:
 customer.current_company.name:
@@ -212,22 +212,18 @@ Whitepaper
 substation
 substationautomation
 virtualization
+03 Dec, 2026
+Whitepaper: Digital substations in 2026 and the outlook for 2027
+Virtualized protection is gaining momentum. Who will integrate, test and support the complete system, and what will u...
+0 min
+Continue reading
+substation
+substationautomation
+virtualization
 09 Nov, 2026
 Q&A: Dedicated Hardware or Virtualized - Choosing the Right Substation Setup
 Missed the discussion? Don't miss the answers!
 Our webinar “Dedicated Hardware or Virtualized: Choosing the Right Sub...
-0 min
-Continue reading
-copadata
-digital substation
-substation
-substationautomation
-virtualization
-Zenon
-07 Oct, 2026
-Q&A: Station-Level Virtualization - A Practical Path for Substation Modernization
-What happens when the discussion about substation virtualization gets practical?
-Questions quickly move beyond “Can w...
 0 min
 Continue reading
 Alle anzeigen

@@ -1,4 +1,4 @@
-# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog: Lakeland Engineering Equipment Co. - Lakeland Engineering
 Skip to content
 855-544-0321
@@ -43,6 +43,9 @@ Contact
 Lakeland Engineering Blogs
 Discover the latest in industrial automation, electrical controls, and power solutions with the Lakeland Engineering blog. Whether you’re troubleshooting complex systems, exploring new technologies, or optimizing your operations, our blog delivers expert insights tailored to your needs.
 From product spotlights and application tips to updates on industry-leading brands like Fluke, Yaskawa, ABB, Eaton, and PULS, each article is designed to help you make informed decisions and stay ahead in a fast-moving industry.
+How to Choose the Right Temperature Sensor
+Temperature measurement is critical in many industrial processes, but choosing the right sensor can be confusing. With options like thermocouples, RTDs, and temperature transmitters, the best choice depends on your application. Here are a few key factors to consider when selecting a temperature sensor. 1. Choose the Right Sensor Type
+Read More
 What Keeps Your Thanksgiving Dinner Running? The Electrical Equipment Behind Food Production
 Thanksgiving dinner might look simple on the table, but there is a lot happening behind the scenes before that turkey, mashed potatoes, green beans, and pumpkin pie make it to your plate. Food and beverage manufacturers rely on electrical equipment and automation to keep production moving safely, efficiently, and consistently.
 Read More
@@ -69,9 +72,6 @@ Electrical receptacles are easy to overlook, but in a hospital, they play an ess
 Read More
 VFD Drives Brands Compared: ABB vs. Yaskawa vs. Eaton
 Most maintenance teams, plant engineers, and OEMs already know they need a variable frequency drive. The harder call is which of the major VFD drives brands to standardize on. ABB, Yaskawa, and Eaton all build dependable drives, and each brand pulls ahead in specific situations. This comparison breaks down where
-Read More
-DENT Instruments SPBL-Series Revenue-Grade Split-Core Current Transformers
-Accurate energy measurement is essential for managing electricity costs, allocating utility expenses, and monitoring building performance. Whether a facility is tracking energy consumption across multiple tenants or evaluating the results of an energy conservation project, reliable data is critical to making informed decisions. Current transformers (CTs) play an important role
 Read More
 « Previous
 Page 1

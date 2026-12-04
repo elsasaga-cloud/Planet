@@ -1,4 +1,4 @@
-# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 News & Blog | Niveo Professional
 Skip to content
 Menu
@@ -12,8 +12,11 @@ Where to Buy
 Get Design Help Subscribe
 Home / News & Blog FIELD NOTES News & Blog
 Niveo news, technical articles, and design evidence for AV and broadcast projects.
-All News News archive Design Guide Troubleshooting Design Evidence Historical article
+All Field Notes News News archive Design Guide Troubleshooting Design Evidence Historical article
 Subscribe via RSS
+December 3, 2026 · Field Notes · Issue 01 The easy way to set up your AV switch
+See NAS profiles, plan an ISE project review and keep three checks for your next install.
+Read this issue
 News · February 2–5, 2027 Meet Niveo at ISE 2027
 Meet Niveo Professional at ISE 2027 in Barcelona to discuss switching and network design for professional AV and broadcast.
 View event
@@ -97,4 +100,8 @@ Solutions
 Pro AV Pro Audio Broadcast Custom Integration Switch Selector Configurator App Instruction Videos Technical Guides
 Resources
 News & Blog RSS feed Product Archive Niveo Academy Where to Buy Contact engineering Stacking BattleSwitch Cablebite
+Follow Niveo
+LinkedIn
+YouTube
+Instagram
 © 2026 Netstar Ventures BV · Niveo Professional Privacy Statement Website Disclaimer

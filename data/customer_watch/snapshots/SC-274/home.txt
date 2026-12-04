@@ -1,4 +1,4 @@
-# SC-274 alcadon.no · home · https://www.alcadon.no/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-274 alcadon.no · home · https://www.alcadon.no/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Alcadon AS - Leverandør av infrastruktur for nettverk
 1005001
 /search

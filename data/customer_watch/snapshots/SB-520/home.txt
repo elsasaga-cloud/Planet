@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Individuální přístup
 Rychlé dodání
@@ -75,66 +75,50 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch kabel, 0.2m, černý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Balení 10 ks.
-487 Kč bez DPH
-589 Kč s DPH
+MikroTik HS-55DLC80D, SFP optický modul, Single-Mode, 80km, 2.5G, 1550nm
+Průmyslový optický SFP modul pro single-mode vlákno přenáší data rychlostí 1 nebo 2,5 Gb/s až na 80 km při 1550 nm. Dvojici LC konektorů s broušením UPC doplňuje diagnostika DDM sledující optický výkon, napětí, teplotu a proud laseru.
+644 Kč bez DPH
+779 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch kabel, 0.4m, bílý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, bílý. Balení 10 ks.
-568 Kč bez DPH
-687 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
-Ubiquiti Gigabitový 2.5G PoE Injektor, 24V 0.5A 12W - 5 pack
-Balení 5 pasivních PoE injektorů s datovým rozhraním 2,5G a výstupem 24 V / 0,5 A (12 W) pro napájení kompatibilních síťových zařízení přes ethernetový kabel. Vstupní napájení 100–230 V AC a 5 napájecích kabelů.
-816 Kč bez DPH
-987 Kč s DPH
+Ubiquiti UniFi Switch USW-Ultra-60W
+Gigabitový PoE switch s 8 LAN porty, z toho 7 s PoE výstupem až 30 W na port. Přiložený 60W adaptér umožňuje celkový PoE výkon až 52 W. Správa přes UniFi Network, napájení přes 54V DC konektor nebo PoE vstup 802.3at/bt, montáž na stůl či zeď.
+3 368 Kč bez DPH
+4 075 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-2M-BK, UniFi patch kabel, 2m, černý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, černý.
-108 Kč bez DPH
-131 Kč s DPH
+Ubiquiti UACC-WP-TH, Univerzální přetíratelná kabelová průchodka, 2-pack
+Přetíratelná nástěnná kabelová průchodka pro čisté zakončení kabeláže. Kryt z polykarbonátu a oceli o rozměrech 82 × 112 × 3,2 mm se hodí ke krabicím 2? × 4?, 86 × 86 mm i kulatým 60 mm. Balení 2 kusů.
+337 Kč bez DPH
+408 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-5M-W, UniFi patch kabel, 5m, bílý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, bílý.
-159 Kč bez DPH
-192 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
-Huawei OptiXstar EG8145B7N-50, GPON ONT Gateway, WiFi 7
-Optická GPON ONT brána s Wi-Fi 7 v pásmech 2,4 a 5 GHz. Konektor SC/APC, jeden 2,5Gb/s LAN port, tři gigabitové LAN porty, telefonní port POTS a USB. Podpora WPA3, MU-MIMO a Beamforming. Napájecí adaptér 12 V / 1,5 A.
-1 103 Kč bez DPH
-1 335 Kč s DPH
+Wiking WK-PS219GF 16x PoE+ Switch, 180W
+PoE+ switch s 16 porty 10/100 Mb/s, 2 gigabitovými uplinky a SFP slotem pro IP kamery. PoE rozpočet 180 W, první port Hi-PoE až 60 W, ostatní 802.3af/at. Režim Extend podporuje dosah 250 m při 10 Mb/s.
+2 017 Kč bez DPH
+2 441 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Huawei eKitOptiX FS600D, GPON ONT Gateway, Wi-Fi 6
-Optická GPON ONT brána s dvoupásmovou Wi-Fi 6 pro připojení domácnosti či firmy. Konektor SC/APC, čtyři gigabitové LAN porty a pásma 2,4 a 5 GHz s celkovou teoretickou rychlostí až 2,98 Gb/s. Součástí je adaptér 12 V / 1 A.
-656 Kč bez DPH
-794 Kč s DPH
+Ubiquiti UACC-Cable-Patch-12M-BL, UniFi patch kabel, 12m, modrý
+Ultratenký patch kabel Ubiquiti UniFi s podporou 10 GbE a PoE+++ je ideální pro propojení síťových zařízení v domácích i firemních instalacích. Cat5e kabel s měděným vodičem nabízí spolehlivý přenos dat, zatímco UTP provedení bez stínění usnadňuje instala
+394 Kč bez DPH
+477 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-W-10, UniFi patch kabel, 0.2m, bílý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý. Balení 10 ks.
-487 Kč bez DPH
-589 Kč s DPH
+Ubiquiti UACC-Cable-Patch-2M-W-10, UniFi patch kabel, 2m, bílý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, bílý. Balení 10 ks.
+1 004 Kč bez DPH
+1 215 Kč s DPH
 Novinka
 Porovnat
 Není skladem
@@ -147,13 +131,29 @@ Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-BK-50, UniFi patch kabel, 0.2m, černý, 50-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Balení 50 ks.
-2 136 Kč bez DPH
-2 585 Kč s DPH
+SOLARFAM AST-H5 Sodium-Ion autobaterie 12V 45Ah Start-Stop
+Sodíko-iontová startovací autobaterie 12 V / 45 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 850 A, rozměry 242 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
+3 750 Kč bez DPH
+4 538 Kč s DPH
 Novinka
 Porovnat
 Není skladem
+Přidat do košíku
+Teltonika PR1DCA70, Venkovní LTE a 5G/Wi-Fi/GPS anténa
+Venkovní kombinovaná anténa pro 4G/5G, Wi-Fi 2,4/5 GHz a GNSS má 4× SMA male pro mobilní modem, 2× RP-SMA male pro Wi-Fi a 1× SMA male pro GNSS. Anténní box zahrnuje montážní držák a průchodky pro dva ethernetové kabely i napájení.
+4 959 Kč bez DPH
+6 000 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-8M-BL, UniFi patch kabel, 8m, modrý
+Ultratenký patch kabel Ubiquiti UniFi s podporou 10 GbE a PoE+++ je ideální pro propojení síťových zařízení v domácích i firemních instalacích. Cat5e kabel s měděným vodičem nabízí spolehlivý přenos dat, zatímco UTP provedení bez stínění usnadňuje instala
+206 Kč bez DPH
+249 Kč s DPH
+Novinka
+Porovnat
+skladem
 Přidat do košíku
 Přejít do poradny
 Aktuality

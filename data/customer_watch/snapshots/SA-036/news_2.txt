@@ -1,4 +1,4 @@
-# SA-036 svn-video.ru · news_2 · https://svn-video.ru/shopblog/news · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SA-036 svn-video.ru · news_2 · https://svn-video.ru/shopblog/news · fetched 2026-12-04T03:21:45Z · HTTP 200
 Новости
 Меню
 0 ₽
@@ -155,15 +155,15 @@ RJ-45
 0
 AHD Камеры на 5Мп
 21 Февраля, 2018
-519
+521
 0
 Камера «Рыбий глаз»
 13 Мая, 2017
-1624
+1628
 0
 FreeIP Pro
 3 Апреля, 2017
-600
+601
 0
 Регистраторы на 32 AHD и 64 IP камеры
 17 Марта, 2017

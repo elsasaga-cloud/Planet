@@ -1,4 +1,4 @@
-# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-12-04T03:21:45Z · HTTP 200
 Bilgi Merkezi | PCG Bilgisayar
 İçeriğe atla GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
 +90 216 441 0 724 [email protected]
@@ -6,7 +6,7 @@ Ana Sayfa
 Ürünler GIGABYTE
 NVIDIA
 E-View
-Endüstriyel & AI
+Edge AI & Endüstriyel
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -17,13 +17,13 @@ Gigabyte Haberleri
 Ürün Duyuruları
 Teknoloji Makaleleri
 Veri Merkezi
-Destek
+Destek Garanti Sorgula
 İletişim
 Ana Sayfa
 Ürünler GIGABYTE
 NVIDIA
 E-View
-Endüstriyel & AI
+Edge AI & Endüstriyel
 Kurumsal Hakkımızda
 Hizmetlerimiz
 Kalite Politikası
@@ -34,7 +34,7 @@ Gigabyte Haberleri
 Ürün Duyuruları
 Teknoloji Makaleleri
 Veri Merkezi
-Destek
+Destek Garanti Sorgula
 İletişim
 Teklif İste
 Bilgi Merkezi
@@ -73,6 +73,9 @@ Hizmetlerimiz
 Kalite Politikası
 Kariyer
 Bilgi Merkezi
+İletişim
+Destek
+Garanti Sorgula
 İletişim
 Adres Baltacı Mehmet Paşa Sok. No:4
 Moment İstanbul B Blok D:77

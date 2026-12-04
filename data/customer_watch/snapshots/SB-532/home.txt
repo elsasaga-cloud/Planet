@@ -1,4 +1,4 @@
-# SB-532 eclipsecctv.com · home · https://www.eclipsecctv.com · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-532 eclipsecctv.com · home · https://www.eclipsecctv.com · fetched 2026-12-04T03:21:45Z · HTTP 200
 Eclipse CCTV - HD Security Cameras and CCTV Systems. IP, HD-CVI, HD-SDI, HD-TVI, AHD
 0
 888-422-8826
@@ -134,7 +134,7 @@ Select Options
 Quick View
 Eclipse ESG-IPBMS4F2 4 Megapixel Starlight Network IP Bullet Camera
 (0)
-0
+-4
 Call For Availability
 Select Options
 Quick View

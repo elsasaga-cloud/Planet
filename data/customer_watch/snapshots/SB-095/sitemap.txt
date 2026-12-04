@@ -1,4 +1,4 @@
-# SB-095 mtechnology.it · sitemap · https://www.mtechnology.it/sitemap.xml · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-095 mtechnology.it · sitemap · https://www.mtechnology.it/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
 	https://www.mtechnology.it/
 	https://www.mtechnology.it/app-mobile.1.99.uw
 	https://www.mtechnology.it/download.1.87.uw
@@ -83,6 +83,7 @@
 	https://www.mtechnology.it/speciali-e-per-applicazioni-industriali-ip-camera-megapixel-mtechnology-hd-1080p30-day-night-cmos-1-3-.1.83.334.gp.8887.uw
 	https://www.mtechnology.it/dome-ip-dome-4-megapixel-ai.1.83.505.gp.15032.uw
 	https://www.mtechnology.it/dome-ip-dome-4-megapixel-ottica-fissa-ai.1.83.289.gp.18646.uw
+	https://www.mtechnology.it/dome-ip-dome-4mp-ai-dual-light-ottica-motorizzata-2-7-13-5mm.1.83.505.gp.22747.uw
 	https://www.mtechnology.it/dome-ip-dome-ai-megapixel-true-day-night-zoom-autofocus-ir-array.1.83.505.gp.13564.uw
 	https://www.mtechnology.it/dome-e-turret-ip-dome-ai-8-megapixel-true-day-night-zoom-autofocus-ir-array.1.83.505.gp.18458.uw
 	https://www.mtechnology.it/panoramiche-ip-dome-fisheye-12-megapixel-ir-led.1.83.513.gp.20526.uw
@@ -122,5 +123,4 @@
 	https://www.mtechnology.it/monitor-monitor-led-full-hd-43-16-9-vga-hdmi.1.83.417.gp.8956.uw
 	https://www.mtechnology.it/accessori-monitor-tester-professionale-ip-video-e-hd-ahd-cvi-tvi.1.83.98.gp.8587.uw
 	https://www.mtechnology.it/monitor-tvcc-monitor-tvcc-bnc-10-.1.83.417.gp.8834.uw
-	https://www.mtechnology.it/accessori-mt-hdrepeater-ripetitore-segnale-hd-sdi.1.83.98.gp.4551.uw
-	https://www.mtechnology.it/extender-lan-mt-tp2wpoc-conv
+	https://www.mtechnology.it/accessori-mt-hd

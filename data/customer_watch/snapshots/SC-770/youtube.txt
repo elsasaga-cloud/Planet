@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-04T03:21:45Z · HTTP 200
 2026-12-01T08:01:33+00:00	Aktywna ochrona sieci OT w ciepłowni. Braki kadrowe a cyberbezpieczeństwo w dobie NIS2	https://www.youtube.com/shorts/DIqLO7mtHI8
 2026-11-30T08:45:19+00:00	Jak monitorować komunikację w automatyce stacyjnej IEC 61850?	https://www.youtube.com/watch?v=HZv88JS33HM
 2026-11-30T07:00:18+00:00	Serwonapęd z S7-1200 przez PTO: step i dir	https://www.youtube.com/shorts/_OcitHGLzUA

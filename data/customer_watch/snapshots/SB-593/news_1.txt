@@ -1,4 +1,4 @@
-# SB-593 ibdglobal.com · news_1 · https://www.ibdglobal.com/en/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-593 ibdglobal.com · news_1 · https://www.ibdglobal.com/en/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog Posts | IBD Global España mayorista CCTV y distribuidor oficial Dahua España.
 Skip to Content
 Guest
@@ -43,6 +43,7 @@ IBD Services
 IBD Solutions
 Recursos
 Hazte cliente
+Contact us
 Login
 0
 Wishlist
@@ -82,6 +83,7 @@ IBD Services
 IBD Solutions
 Recursos
 Hazte cliente
+Contact us
 My Cart
 ( 0 )
 My Wishlist
@@ -97,10 +99,6 @@ Calendario formaciones y eventos
 SAI para videovigilancia, seguridad y redes: cómo proteger tus instalaciones frente a cortes eléctricos
 La continuidad del suministro eléctrico es un elemento fundamental en cualquier instalación profesional. Un corte de corriente, una fluctuación de tensión o una incidencia en la red eléctrica pueden c...
 Dec 1, 2026
-Our Blog
-Ya está aquí el BlackFriday de IBD Global
-Aprovecha nuestras ofertas exclusivas del 24 de noviembre al 2 de diciembre y equipa tus proyectos con las mejores marcas de seguridad al mejor precio. 10% descuento Ajax videovigilancia Comprar 5% de...
-Nov 24, 2026
 Our Blog
 Cámaras serie 7 de Dahua: inteligencia artificial Xinghan y WizMind para una videovigilancia de alto rendimiento
 La nueva generación de cámaras IP de Dahua combina los modelos de IA a gran escala Xinghan, procesamiento de imagen avanzado y hardware preparado para los entornos más exigentes. Te explicamos sus cla...
@@ -142,6 +140,10 @@ IBD Global y TP-Link acercan la innovación en redes y videovigilancia a Bilbao,
 En IBD Global seguimos impulsando encuentros que permiten a nuestros partners conocer, probar y comprender las tecnologías que están transformando el mercado profesional. Tras nuestra cita en Bilbao, ...
 Oct 9, 2026
 Our Blog
+¡Acompáñanos en el próximo Tech Brunch en GRANADA de IBD Global y TP-Link!
+¡Acompáñanos en el próximo Tech Brunch en GRANADA de IBD Global y TP-Link! Te invitamos a conocer de primera mano las últimas soluciones de Omada y VIGI. Disfruta con nosotros de este desayuno tecnoló...
+Sep 23, 2026
+Calendario formaciones y eventos
 1
 2
 3

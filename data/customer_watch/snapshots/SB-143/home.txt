@@ -1,4 +1,4 @@
-# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 Bulk Fiber Internet, TV and Phone for Florida Communities | Broadstar
 Skip to content
 Menu
@@ -168,9 +168,9 @@ Fort Myers
 Panama City
 Proposal Request
 Please enable JavaScript in your browser to complete this form.
+Phone Property Date
 Your Name * First
 Last
-Role Community Current
 Email *
 Phone *
 Community or Property Name *

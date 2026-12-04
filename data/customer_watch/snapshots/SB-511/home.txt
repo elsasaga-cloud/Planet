@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -106,9 +106,9 @@ CAT6 UTP 1G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모�
 넥시 세미 RGB(VGA) 케이블
 상품요약정보 : 1.2M, 1.8M, 3M, 5M, 10M
 판매가 : 1,700원
-넥시 VGA to HDMI 케이블
+넥시 USB 3.1 C타입 to HDMI MHL 케이블
 상품요약정보 : 1.8M, 3M
-판매가 : 7,600원
+판매가 : 10,700원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

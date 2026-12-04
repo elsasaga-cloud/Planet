@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -176,9 +176,24 @@ Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1816 result(s)
+1821 result(s)
 Loading...
-1816 result(s)
+1821 result(s)
+Customer Reviews
+How Uinta Design Uses Odoo to Manage Custom Orders and Streamline Operations
+December 3, 2026
+Customer Reviews
+Proingenieros Connects Engineering and Construction Operations with Odoo
+December 3, 2026
+Customer Reviews
+Powering Skilled Trades Education: How North Park Innovations Group Uses Odoo
+December 3, 2026
+Odoo News
+CGI and Odoo Join Forces to Support the Digital Transformation of Small and Medium-Sized Businesses in Germany
+December 3, 2026
+Customer Reviews
+From homemade ERP to centralized management system: Laboratoire Lips France's digital transformation with Odoo
+December 3, 2026
 Business Hacks
 How to Choose an ERP Software for a Growing Business
 December 2, 2026
@@ -200,21 +215,6 @@ November 30, 2026
 Business Hacks
 How to do a fiscal year-end closing in Odoo: A guide to preparing your finances
 November 30, 2026
-Customer Reviews
-I-Grow built a powerful training hub and saved 30% of its time with Odoo’s management platform
-November 30, 2026
-Odoo News
-Odoo Signs Strategic Partnership MOU with Hitachi Solutions Create in Japan
-November 25, 2026
-Business Hacks
-What Odoo 20 Means for Philippine Businesses
-November 24, 2026
-Customer Reviews
-DL Wholesale Streamlines Wholesale Distribution with Odoo: Real-Time Inventory and Integrated Operations
-November 23, 2026
-Customer Reviews
-One Platform, Multiple Functions: How Radial Consulting Runs Its Business with Odoo
-November 23, 2026
 1
 2
 3

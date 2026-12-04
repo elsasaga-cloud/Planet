@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-04T03:21:45Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -244,16 +244,16 @@ Product description prepares.
 New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
-193.71 EUR excl. VAT
-234.46 EUR incl. VAT
+194.37 EUR excl. VAT
+235.26 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 31.1.2027
-Expected 31.1.2027
+shipmin: 30.3.2027
+Expected 30.3.2027
 Product description prepares.
 New product
 Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
@@ -286,8 +286,8 @@ The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switc
 New product
 Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
 UACC-OM-SM-1G-S-I-2
-29.75 EUR excl. VAT
-36.14 EUR incl. VAT
+29.83 EUR excl. VAT
+36.24 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -300,8 +300,8 @@ The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a
 New product
 Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
 UACC-OM-MM-1G-D-I
-12.74 EUR excl. VAT
-15.49 EUR incl. VAT
+12.78 EUR excl. VAT
+15.54 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -314,8 +314,8 @@ The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1G
 New product
 Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
 UACC-OM-SM-1G-D-I
-12.74 EUR excl. VAT
-15.49 EUR incl. VAT
+12.78 EUR excl. VAT
+15.54 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -328,8 +328,8 @@ The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1
 New product
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
 XS+31LC40D
-153.40 EUR excl. VAT
-185.69 EUR incl. VAT
+153.93 EUR excl. VAT
+186.33 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -342,8 +342,8 @@ The MikroTik XS+31LC40D is a single-mode SFP/SFP+/SFP28 module supporting data r
 New product
 MikroTik G1317-0600W, DC power supply for CRS320
 G1317-0600W
-163.59 EUR excl. VAT
-197.99 EUR incl. VAT
+164.17 EUR excl. VAT
+198.69 EUR incl. VAT
 Add to cart
 stiqtyfree:3
 _17:
@@ -356,8 +356,8 @@ The MikroTik G1317-0600W is a power supply/module with an input voltage of 36-72
 New product
 MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
 LtAP-5HaxT2HaxD&EG120K-EA
-241.34 EUR excl. VAT
-292.09 EUR incl. VAT
+242.16 EUR excl. VAT
+293.09 EUR incl. VAT
 Add to cart
 stiqtyfree:17
 _17:

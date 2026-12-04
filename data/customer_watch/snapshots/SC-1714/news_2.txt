@@ -1,4 +1,4 @@
-# SC-1714 omniray.ch · news_2 · https://www.omniray.ch:443/aktuelles/events · fetched 2026-12-03T00:43:43Z · HTTP 200
+# SC-1714 omniray.ch · news_2 · https://www.omniray.ch:443/aktuelles/events · fetched 2026-12-04T03:21:45Z · HTTP 200
 Events - Omni Ray | Besuchen Sie uns an Messen & Events
 Schnelle Lieferung
 Kostenloser Versand ab 250 CHF
@@ -115,10 +115,9 @@ Treffen Sie uns persönlich und erleben Sie unsere Innovationen live
 Willkommen auf unserer Event- und Messeseite! Hier finden Sie alle Informationen zu unseren kommenden Veranstaltungen, auf denen wir unsere neuesten Produkte und Lösungen präsentieren. Nutzen Sie die Gelegenheit, sich direkt vor Ort mit unseren Experten auszutauschen und sich von spannenden Innovationen inspirieren zu lassen.
 Aktuelles
 Events
-all about automation 26. + 27. August 26 Zürich
-Planen Sie Ihren Besuch an der all about automation in Zürich und sichern Sie sich bereits heute Ihr Gratis-Ticket. Mit Ihrer Anmeldung erhalten Sie schnellen Zugang zur Messe und können direkt in die Welt der neuesten Automatisierungslösungen eintauchen.
-Zum Ticket
-Zur Messeseite
+all about automation 2028
+30. + 31. August 28 / Zürich
+Zur Messeseite Omni Ray
 Brauchen Sie Unterstützung?
 Wir helfen Ihnen gerne!
 Unser Team steht Ihnen jederzeit zur Verfügung, um Ihre Fragen zu beantworten oder Sie bei Ihrem Anliegen zu unterstützen. Egal, ob es um technische Hilfe, Produktinformationen oder allgemeine Anfragen geht – wir sind für Sie da.
@@ -590,4 +589,17 @@ Temperaturregler
 Temperaturbegrenzer
 Thermostate
 Messumformer
-Anzeiger und Schreibe
+Anzeiger und Schreiber
+Zubehör Regeltechnik
+Software
+Software Steuerungen (SPS)
+Entwicklungsumgebung
+Kommunikationssoftware
+Software HMI / Bediengeräte
+Entwicklungsumgebung
+Runtime / Dongle
+SCADA Software
+Software Antriebstechnik
+Entwicklungsumgebung
+Parametrier-Software
+
