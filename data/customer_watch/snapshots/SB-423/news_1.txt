@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-05T10:56:13Z · HTTP 200
 Toutes les actualités d'ES France : Nouveaux et focus produits
 Close
 Menu
@@ -325,8 +325,8 @@ Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz
 Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour...
 Comment analyser les défauts d'interopérabilité entre véhicules et bornes de recharge ?
 Découvrez l'EVCA interop de comemso pour analyser les communications EV/EVSE, identifier les anomalies et vérifier la...
-Mesure du bruit, des vibrations et diagnostic auditif : quelle instrumentation choisir ?
-Sonomètres de classe 1 et 2, dosimètres de bruit, analyseurs de vibrations, équipements audiologiques et calibrateurs...
+Sécurité RF en défense : mesure des champs électromagnétiques
+Évaluez l’exposition aux champs électromagnétiques des radars, brouilleurs et systèmes de communication avec les...
 Actualités
 Il y a 1450 Actualités.
 Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz

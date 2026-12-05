@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-12-04T03:21:45Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-12-05T10:56:13Z · HTTP 200
 Centrale telefoniczne voip, Telefony ip i Bramki - voip24sklep.pl - Sklep telekomunikacyjny
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -341,8 +341,8 @@ Grandstream + CRM
 Slican + CRM
 Yeastar + CRM
 Moduły do central
-Głos damski
 Głos męski
+Głos damski
 Do 10 pracowników
 Do 20 pracowników
 Do 50 pracowników
@@ -361,14 +361,14 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
-Wzmacniacze
-Miksery
 Matryce
 Mikrofony
 Systemy mikrofonowe
 Źródła dźwięku
 Akcesoria
 Głośniki
+Wzmacniacze
+Miksery
 Kamery szerokokątne
 Wideobary
 Wideoterminale
@@ -381,50 +381,51 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
-Ekrany projekcyjne
 Systemy rezerwacji sal
 Bezprzewodowe prezentacje
 Telewizory
+Ekrany projekcyjne
 Projektory
 Monitory Wielkoformatowe
 Biznesowe
 Hotelowe
+Lampowe
 Laserowe
 Akcesoria
-Lampowe
 Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
-Statywy
-Mikrofony
 Mediakonwertery
 Grabbery
 Kamery PTZ Obrotowe
-Uchwyty do projektorów
-Kable
+Statywy
+Mikrofony
 Extendery
 Splittery HDMI
 Stacje dokujące
+Uchwyty do projektorów
+Kable
 Uchwyty do monitorów
-USB
-HDMI
-USB C
 USB A
-Uchylne
-Na ramieniu
+USB C
+HDMI
+USB A
+Przedłużacze USB A
 Mobilne wózki
 Stałe
+Uchylne
+Na ramieniu
 Zestawy głośnomówiące
 Telefony konferencyjne IP
-Dla obiektów handlowych
-Dla hoteli i gastronomii
 Dla placówek medycznych
 Dla obiektów sportowych
 Dla edukacji
+Dla obiektów handlowych
+Dla hoteli i gastronomii
+Stanowiskowe
 Powierzchniowe
 Akcesoria
-Stanowiskowe
 SŁUCHAWKI DO KOMUNIKACJI
 Wszystko z
 SŁUCHAWKI DO KOMUNIKACJI
@@ -442,25 +443,24 @@ Przewodowe
 Bezprzewodowe
 Jednouszne
 Dwuuszne
+Przewodowe
 Bezprzewodowe
 Jednouszne
-Dwuuszne
-Przewodowe
+Kable przyłączeniowe
 Gąbki
 Adaptery
-Kable przyłączeniowe
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
-Mikrofony
-Ładowarki
 Walizki/Torby Transportowe
 Higiena
 Słuchawki
-Słuchawki z bluetooth
-Słuchawki kablowe
+Mikrofony
+Ładowarki
 Akcesoria
 Słuchawki z radiotelefonem
+Słuchawki z bluetooth
+Słuchawki kablowe
 Panele akustyczne
 Budki akustyczne
 Ekrany akustyczne
@@ -492,10 +492,10 @@ Pokrowce
 Przewodowe
 Bezprzewodowe
 Słuchawki
-Cyfrowe
-Akcesoria
 Morskie
 Analogowe
+Cyfrowe
+Akcesoria
 Telefon przewodowy i przewodowe słuchawki
 Telefon przewodowy i bezprzewodowe słuchawki
 Telefon bezprzewodowy i słuchawki
@@ -511,18 +511,18 @@ LICENCJE
 UNIFONY IP
 AKCESORIA
 Wróć do:
-Wielorodzinne
 Jednorodzinne
+Wielorodzinne
+Przewodowe
 Bezprzewodowe
 Interkomy
-Przewodowe
-Ramki
-Moduły
 Daszki
 Karty i breloki
 Elektrozaczepy
 Przyciski wyjścia
 Elementy montażowe
+Ramki
+Moduły
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -552,35 +552,35 @@ MONITORING SERWEROWNI
 STORAGE/ARCHIWIZACJA
 AKCESORIA
 Wróć do:
+Na kartę SIM
 Bezprzewodowe
 Przewodowe
-Na kartę SIM
 Przemysłowe
-Wewnętrzne
 Zewnętrzne
+Wewnętrzne
 Zarządzalne
 Niezarządzalne
 Typu Smart
 Wkładki SFP
 Licencje
+Urządzenia
 Zestawy
 Licencje
-Urządzenia
+Tower
 Rack
 Compact
-Tower
 USB-A
 USB-C
 Lightning
 Drukarki Pos
 Drukarki etykiet
 Skanery kodów
+Jednostki główne
 Czujniki
 Akcesoria
-Jednostki główne
+NAS Desktop
 NAS Rack
 Dyski NAS
-NAS Desktop
 Komputery MiniPC
 Zasilacze POE
 MONITORING IP
@@ -622,37 +622,46 @@ Systemy alarmowe - przewodowe
 Systemy alarmowe - bezprzewodowe
 Systemy sygnalizacji pożarowej
 Gotowe zestawy alarmowe
-Panele krosowe
 Wtyki i gniazda sieciowe
+Panele krosowe
 Okablowanie
 Szafy rack
-Łączniki kabli
-Wtyki
-Gniazda Keystone
+Kategorii 5
+Kategorii 6
+Puste
 Kategorii 5
 Kategorii 6
 Kategorii 7
 Box
 Patchcord
 Na m
+Box
 Patchcord
 Na m
-Box
+Stojące
 Wiszące
 Akcesoria
-Stojące
 Puszki
 Uchwyty
 Dyski
 Switche POE
 Nowe produkty
 Nowość
+Jabra Perform 45 SE
+Producent Jabra
+Cena
+489,21 zł
+Cena
+397,73 zł
+bez VAT
+Do koszyka
+Nowość
 Jabra Perform Go 4
 Producent Jabra
 Cena
-474,65 zł
+545,23 zł
 Cena
-385,89 zł
+443,28 zł
 bez VAT
 Do koszyka
 Nowość
@@ -781,15 +790,6 @@ Cena
 649,59 zł
 bez VAT
 Do koszyka
-Nowość
-JABRA EVOLVE3 45 MONO MS USB-A + STACJA ŁADUJĄCA
-Producent Jabra
-Cena
-799,00 zł
-Cena
-649,59 zł
-bez VAT
-Do koszyka
 Promocje
 Blog
 Kontakt
@@ -874,4 +874,4 @@ W tym blogu rozważamy korzyści wynikające z używania projektora w porównani
 Czytaj całość
 18-11-2024
 Rozwiązanie konferencyjne CA400 od Fanvila
-Po pandemii hybrydowy model pracy stał się bardzo popularnym modelem dla przedsiębiorstw, CA400 to taki zestaw sprzętu zaprojektowany specjalnie do małych i średnich sal konferencyjnych. Składa się z trzech części: kamery CM70
+Po pandemii hybrydowy model pracy stał się bardzo popularnym modelem dla przedsiębiorstw, CA400 to taki zestaw sprzętu zaprojektowany specjalnie do małych i średnich sal konferencyjnych. Składa się z trzech części: kamery CM70 4K UHD, RC10, koncentrat

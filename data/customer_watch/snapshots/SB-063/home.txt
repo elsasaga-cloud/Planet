@@ -1,4 +1,4 @@
-# SB-063 Avesta · home · https://avestatek.co.uk/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-063 Avesta · home · https://avestatek.co.uk/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 CCTV Wholesale UK | CCTV Trade Supplier | Tenvo CCTV Skip to main content
 0
 sales@avestatek.co.uk
@@ -12,6 +12,14 @@ Ajax
 Conventional Fire Alarms
 Wireless Fire Alarms
 Customer Dashboard
+CCTV Kits
+Analogue CCTV Kits
+HiLook CCTV Kits
+IP PoE CCTV Kits
+Tenvo CCTV Cameras
+CCTV Hard Drive Guide
+ColorVu vs IR Night Vision
+PoE vs Analogue CCTV
 Sign In
 Sign Up
 My Profile

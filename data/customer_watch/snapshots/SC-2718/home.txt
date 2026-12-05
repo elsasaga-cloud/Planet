@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -373,6 +373,20 @@ Anterior
 Siguiente
 Mercasat distribuidor de productos de seguridad y telecomunicaciones
 Novedades
+RG-CS61-48GT4MS-P
+Switch gestionable PoE+ 48 puertos Gigabit y 4 SFP 2,5G Ruijie Cybrey
+Ruijie Cybrey
+Switch de acceso gestionable capa 3
+48 puertos GE con PoE+ de 370 W
+4 uplinks SFP de 1G/2,5G
+Apilamiento VSU de hasta 8 equipos
+Cybrey Cloud, eWeb y CLI
+Precio
+2.159,97 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CS61-24GT4MS
 Switch gestionable de 24 puertos Gigabit y 4 SFP 2,5G Ruijie Cybrey
 Ruijie Cybrey
@@ -467,20 +481,6 @@ Gestiona 32 AP y hasta 500 clientes
 Multifabricante y autenticación local
 Precio
 765,59 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CAP73-I
-Punto de acceso Wi-Fi 7 BE9300 tribanda 10G PoE Ruijie Cybrey
-Ruijie Cybrey
-Punto de acceso Wi-Fi 7 BE9300
-Tribanda 2,4/5/6 GHz, 9335 Mbps
-6 flujos espaciales, radio flexible y AI
-Uplink combo 10G RJ45/SFP+ y p. 2,5G
-Hasta 768 clientes; 100 recomendados
-Precio
-1.044,49 €
 
 Añadir al carrito
 Nuevo

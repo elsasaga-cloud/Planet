@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-04T03:21:45Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-05T10:56:13Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -92,6 +92,7 @@ Recogtech
 RISCO
 Rosslare
 RWA
+Sandisk
 Seagate
 SeeEyes
 Sensomag
@@ -421,6 +422,7 @@ Digitus
 EIZO
 Etherwan
 Foxstream
+Genetec
 Genetec Certified
 Hikvision
 Iiyama
@@ -460,6 +462,7 @@ Dahua
 Dell
 Hikvision
 IQsight
+Sandisk
 Seagate
 Western Digital
 Software and Cloud Licenses
@@ -1047,6 +1050,7 @@ Axis Communications
 Bosch Fire
 Bysecur
 Enersys
+Genetec
 Hikvision
 Infosec
 Inim
@@ -1216,23 +1220,15 @@ SmartSD Spain expands IP intercom and access control portfolio with 2N
 SmartSD Spain has added 2N to its portfolio of manufacturers, expanding its range of IP intercom and access control solutions for installers and systems integrators.
 SmartSD Spain strengthens its portfolio with Hanwha Vision
 This addition strengthens our offering in video surveillance, artificial intelligence, cybersecurity and advanced video management.
-Orisec Long Range DUAL
-New to the Orisec range is the Long Range DUAL Detector.
 The Inim Fire App supports critical alarm notifications
 With the updated Inim Fire App, alarm notifications will now also be delivered as critical alerts.
 Network Optix innovation in video management
 At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
+Inim Home 3.0: Faster and More User-Friendly
+Inim has launched Inim Home 3.0 for Android.
 SmartSD trainings
-Network Optix Nx Witness VMS
-4 December
-@ SmartSD Breda (NL)
-Bandit Fog Generators
-4 December
-@ SmartSD Merchtem (BE)
-18 December
-@ SmartSD Breda (NL)
 Ajax EN54 Hands-On Training
 8 December
 @ SmartSD Merchtem (BE)
@@ -1303,6 +1299,9 @@ Basic Networking Knowledge
 Inim SmartLine
 17 December
 @ SmartSD Merchtem (BE)
+Bandit Fog Generators
+18 December
+@ SmartSD Breda (NL)
 Akuvox Intercom Basics
 13 January
 @ SmartSD Breda (NL)
@@ -1352,4 +1351,6 @@ E info@smartsd.com
 Spain - T +34961594646
 E info@smartsd.com
 France - T +33160914249
-E in
+E info@smartsd.fr
+Contact and Our stores
+Overview of our b

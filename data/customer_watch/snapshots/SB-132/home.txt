@@ -1,6 +1,7 @@
-# SB-132 F.A.S.T · home · https://www.fasttr.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
-F.A.S.T A.Ş – Fabrika Aygıtları Sistem Teknolojisi
-support@fasttr.com
+# SB-132 F.A.S.T · home · https://www.fasttr.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+FAST – Fabrika Aygıtları Sistem Teknolojisi A.Ş – Endüstriyel Otomasyon
+Türkçe ⌄ Türkçe ✓ English 简体中文
+satis@fasttr.com
 +90 (216) 574 94 34
 Anasayfa
 Hakkımızda
@@ -108,39 +109,62 @@ Motor Koruma Şalteri Aksesuarları – MR Serisi MMS
 Kompakt Şalterler
 Kompakt Şalterler – BMA2 Serisi MCCB
 Kompakt Şalter Aksesuarları – BMA2 Serisi MCCB
-AC HIZ KONTROL CİHAZLARI
-PAC (AUTOMATION CONTROLLER)
-SICAKLIK VE PROSES KONTROL CİHAZI
-AC SERVO MOTOR VE SÜRÜCÜLER
-CNC KONTROL ÜNİTELERİ
-ALÇAK GERİLİM ŞALT ÜRÜNLERİ
-HMI DOKUNMATİK OPERATÖR PANELLERİ
-GÜÇ
-KAYNAKLARI
-PLC (PROGRAMMABLE LOGIC CONTROLLER)
-SERVO MOTOR REDÜKTÖRLERİ
+ENDÜSTRİYEL ETHERNET SWITCH
+RSH-UNM005
+RSH-UNM008
+Solar Pompa İnverter
+RS Serisi
+AC HIZ KONTROL CİHAZLARI AC SERVO MOTOR VE SÜRÜCÜLER HMI DOKUNMATİK OPERATÖR PANELLERİ PLC PROGRAMLANABİLİR LOJİK KONTROLÖR PAC OTOMASYON KONTROLÖR CNC KONTROL ÜNİTELERİ GÜÇ KAYNAKLARI SERVO MOTOR REDÜKTÖRLERİ SICAKLIK VE PROSES KONTROL CİHAZI ALÇAK GERİLİM ŞALT ÜRÜNLERİ ENDÜSTRİYEL ETHERNET SWITCH SOLAR POMPA İNVERTER
 Fiyat Listesi
-BAYİ GİRİŞİ
 Haberler
-Forum
+Forum ↗ (Dış bağlantı, yeni sekmede açılır)
+Destek ↗ (Dış bağlantı, yeni sekmede açılır)
+Bayi Portalı
 İletişim
+Türkçe ⌄ Türkçe ✓ English 简体中文
 Anasayfa
 Hakkımızda
 Ürünlerimiz
 Fiyat Listesi
-BAYİ GİRİŞİ
 Haberler
-Forum
+Forum ↗ (Dış bağlantı, yeni sekmede açılır)
+Destek ↗ (Dış bağlantı, yeni sekmede açılır)
+Bayi Portalı
 İletişim
 Anasayfa admin 2026-03-24T08:+
-Şirket Profili
-Fabrika Aygıtları Sistem Teknolojisi (FAST), 1994 yılında fabrika otomasyonu konusunda hizmet vermek üzere kuruldu. Kuruluş tarihinden itibaren adından söz ettirmeyi başaran firmamız, otomasyon pazarının önde gelen Meanwell, RASCH, Shihlin, Renu ve Texcomputer markalarının distribütörü olarak faaliyet göstermektedir.
-Devamı...
+F.A.S.T. / KURULUŞ 1994 Endüstriyel otomasyonda
+köklü deneyim
+BUGÜNE UZANAN DENEYİM
+30+ Teknik ekip
+16 Bölgede bayi ağı
+Distribütör Meanwell · RASCH
+Shihlin · Texcomputer
+KURUMSAL GÜÇLERİMİZ 32 yıldır aynı hedef:
+güvenilir teknoloji,
+güçlü destek.
+1994 yılında başlayan yolculuğumuzda, endüstriyel otomasyon ürünlerini teknik bilgi ve yaygın bayi ağımızla buluşturuyoruz. Üretim tesislerinin ihtiyaçlarına uygun çözümler sunuyoruz.
+Güçlü marka portföyü
+Meanwell, RASCH, Shihlin ve Texcomputer ürünleri.
+Deneyimli teknik ekip
+Yaklaşık 30 kişilik uzman kadro.
+Teknik destek
+Ürün seçimi ve uygulamalarda destek.
+Yaygın bayi ağı
+Türkiye genelinde 16 bölge.
 Ürünlerimiz
 Ürünlerimiz hakkında detaylı bilgi alabilmek için tıklayınız.
-FAST Forum ’a ulaşmak için tıklayınız!
-FAST Eğitim Formu ’na ulaşmak için tıklayınız!
-FAST TV ‘ye ulaşmak için tıklayınız!
+PLC Kontrolörleri RASCH · Makine ve otomasyon kontrolü
+PAC Otomasyon Kontrolörleri RASCH · Modüler otomasyon kontrolü
+CNC Kontrol Üniteleri Texcomputer · CNC makine kontrolü
+AC Hız Kontrol Cihazları Shihlin · AC motor hız kontrolü
+AC Servo Motor ve Sürücüler Shihlin · Hassas hareket kontrolü
+HMI Operatör Panelleri RASCH · Dokunmatik izleme ve kontrol
+Endüstriyel Güç Kaynakları Mean Well · Endüstriyel güç beslemesi
+Sıcaklık ve Proses Kontrolü RASCH - Sıcaklık izleme ve proses kontrolü
+Servo Motor Redüktörleri SKGR · Servo hareket aktarımı
+Alçak Gerilim Şalt Ürünleri Shihlin · Elektrik dağıtımı ve koruma
+Endüstriyel Ethernet Switchler RASCH · Endüstriyel ağ bağlantısı
+Solar Pompa İnverterleri RASCH · Solar pompa kontrolü
 2020 yılı FAST Bayi Toplantısı Gerçekleşti
 FAST, 2020 yılı bayi toplantısında iş ortakları ile bir [...]
 Daha fazla oku
@@ -196,7 +220,36 @@ Cumartesi
 -
 Facebook Twitter Youtube Instagram Linkedin
 © Copyright 2017. All Rights Reserved. Web Tasarım
-Bu web sitesi deneyiminizi geliştirmek için çerezler kullanmaktadır. Bu konuda iyi olduğunuzu varsayacağız, ancak isterseniz devre dışı bırakabilirsiniz. Çerez Ayarları KABUL ET
+İletişim Bilgileri
+0216 574 94 34
+Fabrika Aygıtları Sistem Teknolojisi A.Ş.
+Fast Plaza Küçükbakkalköy Mah.
+Dereyolu Sok. No: 4 – 34750
+Ataşehir / İstanbul
+support@fasttr.com
+Menü
+Anasayfa
+Hakkımızda
+Ürünlerimiz
+Fiyat Listesi
+Bayi Portalı
+Haberler
+İnsan Kaynakları
+Eğitim Başvuru Formu
+Forum
+KVKK Aydınlatma Metni
+Çalışma Saatleri
+Hafta içi  -
+Cumartesi  -
+Size nasıl yardımcı olabiliriz?
+Ürün seçimi, teknik destek ve teklif talepleriniz için ekibimizle iletişime geçin.
+İletişime Geç →
+© Copyright 1994-2026. All Rights Reserved
+Teknik Eğitim Başvurusu
+F.A.S.T. A.Ş. · PLC ve HMI eğitim talepleri
+×
+Form açılmazsa başvuruyu yeni sekmede açın .
+Çerez tercihleri Web sitemizde çerezler kullanıyoruz. Tercihlerinizi Çerez Ayarları üzerinden yönetebilirsiniz. Çerez Ayarları Kabul Et
 Gizlilik ve Çerez Politikası
 Gizliliğe Genel Bakış
 FABRİKA AYGITLARI SİSTEM TEKNOLOJİSİ A.Ş.
@@ -259,13 +312,4 @@ Veri Sorumlusu; Gerçek kişilerin kişisel verilerini toplayan, işleyen ve KVK
 KVKK uyarınca İstanbul Ticaret Sicil Müdürlüğü’nde 358519 sicil numarasıyla kayıtlı, “Küçükbakkalköy mahallesi Dereyolu Sokak No: 4 Ataşehir /İstanbul” adresinde mukim şirketimiz Fabrika Aygıtları Sistem Teknolojisi A. Ş.),Veri Sorumlusudur.
 4.KİŞİSEL VERİLERİN TOPLANMASI VE HUKUKİ SEBEP
 Fabrika Aygıtları Sistem Teknolojisi A. Ş. , tüketicilerden, müşterilerden, tedarikçilerden, çalışanlarından veya çalışan adaylarından her türlü sözlü ve yazılı veya elektronik iletişim kanalları ile
-yasal ve sözleşme yükümlülüklerin yerine getirilmesi için kişisel veri temin edebilmektedir.
-5.KİŞİSEL VERİLERİN HANGİ AMAÇLA İŞLENEBİLECEĞİ
-Fabrika Aygıtları Sistem Teknolojisi A. Ş. , bu kişisel verileri, ürün ve hizmetlerin yasal çerçevede sunulabilmesi, çalışanlarla ilgili yasal yükümlülüklerin yerine getirilmesi, ticari ilişkilerin yürütülmesi, sözleşmelerden kaynaklanan yükümlülüklerin ifası, müşteri memnuniyeti ve tüketici şikayetlerinin giderilmesi, vergisel yükümlülüklerin yerine getirilmesi, muhasebe kayıtlarının tutulması, hizmet kalitesinin arttırılması, veri sahipleri ile iletişime geçilmesi, ürün satışı, pazarlama ve bilgilendirme faaliyetlerinde bulunulması, müşteri edinimi, risk analizi, müşteri ve tüketici ihtiyaçlarına yönelik geliştirmeler yapılabilmesi, bülten ve davetiye gönderimi, risk analizi, iç denetim, raporlama, pazar araştırması ve modelleme çalışmalarının yürütülmesi amaçları kapsamında işleyebilmektedir.
-6.KİŞİSEL VERİLERİN AKTARILMASI
-Kişisel veriler, yasal olarak aktarılması gereken resmi makamlara, hukuki zorunluluklar nedeniyle ve yasal sınırlamalar çerçevesinde bağımsız denetim şirketlerine, Finansal Kiralama, Faktöring ve Finansman Şirketleri Kanunu ve diğer mevzuat hükümleri uyarınca bilgi aktarımına izin verilen kişi ve kuruluşlara, Türkiye Cumhuriyet Merkez Bankası, Kredi Kayıt Bürosu, Finansal Kurumlar Birliği, Şirketimiz yurt içi – yurt dışı iştiraklerine/bağlı ortaklıklarına, hizmet alınan ve verilen yurt içi-yurt dışı kuruluş ve bankalara, Fabrika Aygıtları Sistem Teknolojisi A. Ş. tarafından aktarılabilecektir.
-7.KVKK KAPSAMINDA VERİ SAHİBİNİN SAHİP OLDUĞU HAKLAR
-KVKK uyarınca Fabrika Aygıtları Sistem Teknolojisi A. Ş. ‘ye başvurarak kişisel verileriniz hakkında aşağıdaki haklarınızı kullanabilirsiniz:
-Kişisel veri işlenip işlenmediğini öğrenme,
-Kişisel verileri işlenmişse buna ilişkin bilgi talep etme,
-Kişisel verilerin işlenme amacını ve bunların amacına uygun kullanılıp kullanı
+yasal ve sözleşme yükümlülüklerin yerine getirilmesi için kişis

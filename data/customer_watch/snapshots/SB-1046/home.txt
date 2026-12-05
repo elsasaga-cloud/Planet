@@ -1,4 +1,4 @@
-# SB-1046 ivolta.pl · home · https://ivolta.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1046 ivolta.pl · home · https://ivolta.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Systemy alarmowe i monitoringu CCTV | iVolta.pl Logowanie
 ×
 22 295 06 06
@@ -54,28 +54,28 @@ W sklepie iVolta.pl znajdziesz bogatą ofertę rozwiązań z zakresu systemów a
 Współpracujemy z instalatorami, inwestorami oraz biurami projektowymi, aby dobierać systemy zabezpieczeń najlepiej dopasowane do Twoich potrzeb. Bogata oferta produktowa oraz rozbudowany magazyn gwarantują szeroki wybór rozwiązań z zakresu systemów alarmowych i monitoringu. Zapewnimy Ci również doradztwo oraz pomoc w zakupach. Nasz zespół to ponad 70 osób w centrali firmy w Warszawie oraz 10 oddziałach regionalnych, dbających o wysoki poziom obsługi na terenie całej Polski. Bezstresowy zwrot zakupionego towaru w ciągu 14 dni oraz własny dział serwisowy to gwarancja Twojej satysfakcji na każdym etapie realizacji zamówienia. Zapraszamy do zakupów.
 Nowości
 zobacz wszystkie
-Moduł interfejsu IO - 4 wejścia 2 wyjścia FLM-430-I4R2 BOSCH
-1 585,47 zł brutto
+Kabel wielożyłowy, YTDY 6x05, 100m YTDY 6x05 MROWIEC
+152,52 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-CZUJKA POGODOWA DESZCZ-WIATR CDW-04 AFG
-1 168,50 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-H01Z1Z1-U B2ca LSZH, SA-YTDY 8x0.5, 100m YTDY 8x05 B2ca (100m) SATEC
-418,20 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-Moduł interfejsu IO - 2 wejścia 1 wyjście FLM-430-I2M1 BOSCH
-1 316,10 zł brutto
+Autonomiczna czujka dymu, bateria 9V SHS-05 SAFEMI
+39,36 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Kurtynowa zew. czujka PIR wysokiego montażu do 4m TXI-ST OPTEX
 418,20 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Centrala systemu BE WAVE, moduł komórkowy (2G/4G) HYBRID 128 Plus SATEL
-1 709,70 zł brutto
+Centrala pożarowa EN54 Fire Hub (8EU) PL BLACK AJAX
+3 665,40 zł brutto
+Dostępność: Na zamówienie
+Dodaj do koszyka
+Moduł interfejsu IO - 2 wejścia 1 wyjście FLM-430-I2M1 BOSCH
+1 316,10 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Zestaw sys. alarm.: PRF16LTE, ANT-LTE-I, OPU-4 P PERFECTA 16 LTE SET-A SATEL
+662,97 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Akademia zabezpieczeń – szkolenia
@@ -92,10 +92,6 @@ Dzień Otwarty Hikvision - Warszawa
 Sprawdź
 Promocje
 zobacz wszystkie
-Stacja wewnętrzna 2-Wire, ekran 7 ", biała DS-KH6320-WTE2-W HIKVISION
-613,77 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
 Konwerter wyjściowy AVIO analog/Dante (1-kanałowy) ADP-DAO-0X1 MONACOR
 1 665,42 zł brutto
 Dostępność: Dostępny
@@ -104,14 +100,18 @@ Przycisk wyjścia podtynkowy YPW6DPL YOTOGI
 141,45 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Wyprzedaże
-zobacz wszystkie
-Wzmacniacz DSP PLENA MATRIX 220W, 4 kanały, OUTLET PLM-4P220 BOSCH
-4 797,00 zł brutto
+Stacja wewnętrzna 2-Wire, ekran 7 ", biała DS-KH6320-WTE2-W HIKVISION
+613,77 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
+Wyprzedaże
+zobacz wszystkie
 Programator do programu300,PCRS-232+USBsieć RS-485 IPC/301LR-PC CAME
 1 843,77 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Wzmacniacz DSP PLENA MATRIX 220W, 4 kanały, OUTLET PLM-4P220 BOSCH
+4 797,00 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Terminal rozpoznawania twarzy, pomiar temperatury YTT-301 YOTOGI
@@ -120,27 +120,29 @@ Dostępność: Dostępny
 Dodaj do koszyka
 W zestawie taniej
 zobacz wszystkie
+Zestaw OPTIVA IP 1080p, NVR + kamera IP ZZVOBNVR4104+VOBIP243M OPTIVA2B
+227,55 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Gotowy zestaw do monitoringu Tavio ZZTAVIO_45 TAVIO
+819,00 zł brutto
+Dostępność: Na zamówienie
+Dodaj do koszyka
+Zetaw do monitoringu ZZUNV_9 UNIVIEW
+400,00 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Gotowy zestaw do monitoringu Tavio ZZTAVIO_43 TAVIO
+1 279,00 zł brutto
+Dostępność: Na zamówienie
+Dodaj do koszyka
 Zestaw 10 x MC 270 ZZ_10x_MC 270 ALARMTECH
 769,98 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Gotowy zestaw do monitoringu Tavio ZZTAVIO_44 TAVIO
-309,00 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-Kontroler 6-sciu przejść, pamięć 20000 kart, moduł LAN w obudowie z zasilaczem QP600XIQLANPACK PCSC
-Szczegółowe informacje dostępne na karcie produktu
-Gotowy zestaw do monitoringu Tavio ZZTAVIO_41 TAVIO
-539,00 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-Zestaw 10 x MC 740-PEA ZZ_10x_MC 740-PEA ALARMTECH
-418,20 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-Zestaw 10 x MC 740-PE ZZ_10x_MC 740-PE ALARMTECH
-412,05 zł brutto
-Dostępność: Dostępny
+Zestaw 2xZW600R i 5xAPWK ZZ_2xZW600R_5xAPWK YOTOGI
+1 002,45 zł brutto
+Dostępność: Na zamówienie
 Dodaj do koszyka
 Zostań naszym
 partnerem handlowym!
@@ -148,6 +150,9 @@ Odkrywaj z nami systemy zabezpieczeń i zamawiaj produkty w cenach hurtowych! Je
 Dowiedz się więcej
 Producenci
 Aktualności produktowe
+Poszerzamy ofertę Cobiline w iVolta!
+Jeszcze więcej rozwiązań do budowy profesjonalnych sieci strukturalnych! Rozwijamy asortyment marki Cobiline, oferując instalatorom i integratorom sprawdzone produkty do realizacji instalacji teleinformatycznych.
+Czytaj więcej
 Elektroniczne depozytory kluczy ROGER
 Oferta została rozszerzona o elektroniczne depozytory kluczy ROGER z rodziny RKD32-SE. To rozwiązania przeznaczone do bezpiecznego przechowywania, wydawania oraz monitorowania obiegu kluczy w obiekcie.
 Czytaj więcej
@@ -156,9 +161,6 @@ Poszerzamy ofertę iVolta.pl o kolejną markę. Rozpoczynamy współpracę z Cob
 Czytaj więcej
 VIGI Designer Tool w praktyce – zaprojektuj monitoring, zanim zamontujesz pierwszą kamerę
 VIGI Designer Tool to narzędzie, które warto traktować nie jako efektowny dodatek do sprzedaży kamer VIGI, ale jako narzędzie pracy instalatora CCTV.
-Czytaj więcej
-Nowości SATEL: SLIM-PIR BUS, SLIM-DUAL BUS i SO-MF2 z INT-TSH210
-SATEL rozszerza ofertę urządzeń do systemów bezpieczeństwa o kolejne rozwiązania przygotowane z myślą o instalatorach i użytkownikach systemów BE WAVE.
 Czytaj więcej
 Zobacz wszystkie
 Dlaczego zakupy na ivolta.pl
@@ -252,4 +254,4 @@ Drogi Użytkowniku!
 Dziękujemy za udział w promocji. Twój kod zostanie aktywowany w koszyku.
 Zgadzam się
 Wstaw opis produktu do karty katalogowej
-×
+

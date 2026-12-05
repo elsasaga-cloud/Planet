@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-05T10:56:13Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,43 +66,38 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Herma pyöreä etiketti irrotettava säänkestävä, ø30 (960kpl)
-Herma etiketti irrotettava säänkestävä, pyöreä ø30...
-35,90 €
-Saatavilla 2 kpl
-USB 3.0 -hub ja kortinlukija, 3 x USB-A, SD/microSD-korttipaikka, 2-in-1-liitäntäkaapeli
-Laajenna laitteesi toiminnallisuutta USB-C...
-19,90 €
-Saatavilla 0 kpl
-Delock Keystone Module RJ12 female > RJ12 female Cat.3 white
-Description This module by Delock can be used to extend a telephone...
-3,00 €
-Saatavilla 2 kpl
-Everki Onyx Premium 15,6" kannettavan Navy reppu
-Everki Onyx Premium 15,6" (25 L) Navy kannettavan tietokoneen reppu
-Täydellinen...
-345,00 €
-MicroBattery 49Wh Dell, 6 Cell Li-ion 11.1V 4.4Ah akku
-Yhteensopivuus
-Dell - Inspiron 13R
-- Inspiron...
-144,00 €
-Delock OCuLink PCIe SFF-8611 to OCuLink SFF-8611 1 m
-OCuLink SFF-8611 kaapeli. Pituus 1 m. • Connector:
-1...
-75,00 €
-BD-kotelo 2:lle Blu Ray levylle, 11mm, sininen 1 kpl
-BD-kotelo 2:lle Blu Ray levylle, 11mm, sininen
-1 kpl...
-1,50 €
+Cat 8.1 U/FTP SLIM ethernetkaapeli 0,50 m, musta
+Korkealaatuinen, esikoottu, ohut, foliosuojattu...
+4,50 €
 Saatavilla 9 kpl
-Tarvikemustekasetti BROTHER LC980 LC985 ja LC1100 magenta
-BROTHER LC980 LC985 ja LC1100 yhteensopiva tarvikemustekasetti, magenta...
-10,90 €
-Saatavilla 3 kpl
-Delock joustava PVC-kaapelikanava 50 x 14 mm – pituus 2 m, musta/keltainen
-Tätä Delockin kaapelikanavaa voidaan käyttää kaapeleiden, sähköputkien...
-15,00 €
+Delock RF/EMI-häiriönvaimennussuodatin D-Sub 9-pin uros-naaras alipäästöinduktiivisella
+Delockin D-Sub-sovittimen RF/EMI-häiriönpoistosuodatin...
+6,90 €
+24" TFT Dell Professional P2425D QHD IPS 100Hz Pivot
+Dell P2425D on 23,8 tuuman QHD-näyttö, joka yhdistää korkean resoluution, silmäystävälliset ominaisuudet ja...
+260,00 €
+Delock lasikuitu vaippa 2 m x 8 mm valkoinen
+Tätä Delockin lasikuituputkea käytetään suojaamaan korkeilta lämpötiloilta ja...
+5,90 €
+Oki C612, 46507507 cyan (6000 sivua) värikasetti
+Oki C612, 46507507 cyan (6000 sivua) laservärikasetti
+Yhteensopiva C612dn, 612n...
+295,00 €
+Delock DVI manuaalinen kytkin 2-port bidectional
+DVI kytkin jolla voit liittää yhden tietokoneen kahteen näyttöön tai...
+27,00 €
+Delock PCI Express x16 4 x USB 20 Gbps USB Type-C Quad Channel
+Delockin PCI Express -kortti laajentaa PC:tä neljällä ulkoisella...
+415,00 €
+Delock Displayport 1.2 -> mini Displayport adapteri
+Uros Displayport -> naaras mini Displayport adapteri.
+Displayport 1.2...
+9,00 €
+Saatavilla 0 kpl
+Canon PGI-580 PGBK/CLI-581 CMYBK Multipack 5-väriä
+Canon PGI-580 PGBK/CLI-581 CMYBK Multipack - 5 pakettia - musta, keltainen, sinivihreä, magenta...
+74,00 €
+Saatavilla 0 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

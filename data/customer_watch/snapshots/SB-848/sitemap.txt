@@ -1,4 +1,2 @@
-# SB-848 setilend.ru · sitemap · https://setilend.ru/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 500
-Error #2002
-Cannot connect to database server.
-Please contact server administrator.
+# SB-848 setilend.ru · sitemap · https://setilend.ru/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+

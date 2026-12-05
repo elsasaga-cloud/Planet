@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
 YÜKLENİYOR…
 İçeriğe geç
@@ -9,38 +9,23 @@ Pazartesi – Cumartesi  –
 Hakkımızda
 Hizmetler
 Veri Merkezi
-5 hizmet
-Network & Altyapı
-6 hizmet
-UPS & Yedekleme
 2 hizmet
+Network & Altyapı
+0 hizmet
+UPS & Yedekleme
+0 hizmet
 İzleme & Güvenlik
-4 hizmet
+0 hizmet
 Veri Merkezi
 Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
-Anahtar Teslim Veri Merkezi Çözümleri
-Sistem Odası ve Kenar Nokta Çözümleri
-Sistem Odası ve Data Center İyileştirme
-Micro Data Center Çözümleri
-Kabin ve Rack Sistemleri
+Veri Merkezi Tasarımı Ve Projelendirme
+Kabin Ve Rack Sistemleri
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
-Fiber Optik Kablolama
-Fiber Optik Sonlandırma ve Fusion Ek
-Bakır Yapısal Kablolama (Cat6 / Cat6A)
-Elektrik Zayıf Akım Sistemleri
-UPS ve Şebeke Altyapı Çözümleri
-Kazı, Ankraj ve Yer Altı Kablolama
 UPS & Yedekleme
 Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
-Kesintisiz Güç Kaynağı (UPS) Sistemleri
-Network Yedekleme Sistemleri
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
-IP / CCTV Güvenlik Kamera Sistemleri
-Çevresel Koşulları İzleme Sistemleri
-Yangın Algılama Sistemleri
-Yangın Söndürme Sistemleri
 Keşif & teklif
 Projenizi yerinde görelim.
 Bursa ve çevresinde ücretsiz keşif; ölçüm ve raporla birlikte net teklif.
@@ -79,7 +64,7 @@ Fiber arızalarında Bursa genelinde hızlı müdahale
 Fusion ek işleminde iki fiberin çıplak uçları V-yatağa yerleştirilir; cihaz, çekirdekleri kamera ile hizalayarak elektrot arkıyla eritip birleştirir. Her ekin tahmini kaybı ekranda görüntülenir; ölçülen değer OTDR raporunda doğrulanır.
 Fusion ek
 Cat6 / Cat6A yapısal kablolama ve Fluke testi
-Bakır kablolamanızı kuruyor, sonlandırıyor ve Fluke sertifikasıyla teslim ediyoruz.
+Cat6 kablolamanızı kuruyor, sonlandırıyor ve Fluke sertifikasıyla teslim ediyoruz.
 Ofis, fabrika ve kampüs binalarında Cat6 / Cat6A yatay kablolama, patch panel ve priz sonlandırma, kabinet düzenleme ve etiketleme hizmetleri sunuyoruz. Her hat, teslimden önce Fluke DSX sertifika cihazıyla TIA-568 limitlerine göre test edilmekte; kablo haritası, uzunluk, NEXT ve geri dönüş kaybı değerleri raporlanmaktadır.
 Teklif Al
 +90 224 443 55 27
@@ -124,7 +109,7 @@ D2 OTOPARK
 D3 SİSTEM ODASI
 D4 ÇEVRE
 8 TB
-04-12-2026
+05-12-2026
 REC
 4/4
 IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.
@@ -143,46 +128,16 @@ Uçtan uca altyapı çözümleri
 Fiber optik omurgadan sistem odasına, kamera sistemlerinden yangın güvenliğine kadar bilişim altyapınızı tek elden kuruyoruz.
 Veri Merkezi
 Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
-Anahtar Teslim Veri Merkezi Çözümleri
-Kabin yerleşiminden enerji, soğutma, kablolama ve izlemeye kadar veri merkezinizi tek elden tasarlayıp kuruyor...
-Sistem Odası ve Kenar Nokta Çözümleri
-Ofis, fabrika ve şubeleriniz için güvenli, düzenli ve izlenebilir sistem odaları ve kenar (edge) noktaları kur...
-Sistem Odası ve Data Center İyileştirme
-Karmaşık kablolamayı, verimsiz soğutmayı ve yetersiz enerji altyapısını mevcut sistemi durdurmadan düzenliyoru...
-Micro Data Center Çözümleri
-Soğutma, UPS, yangın söndürme ve izlemeyi tek kabinde birleştiren, hızlı kurulan kompakt veri merkezleri.
-Kabin ve Rack Sistemleri
+Veri Merkezi Tasarımı Ve Projelendirme
+Veri merkezi tasarımı: TIA-942 ve EN 50600'e uygun yerleşim, güç, soğutma ve kablolama projelendirmesi, keşift...
+Kabin Ve Rack Sistemleri
 Rack kabin kurulumu: server ve network kabinlerinin seçimi, yerleşimi, montajı ve kabin içi kablo düzeni.
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
-Fiber Optik Kablolama
-Binalar, kampüsler ve fabrikalar arası yüksek hızlı, uzun mesafeli ve kesintisiz fiber optik omurga altyapısı.
-Fiber Optik Sonlandırma ve Fusion Ek
-Fusion ek makinesiyle düşük kayıplı ek, patch panel / ODF sonlandırma ve OTDR ölçümü.
-Bakır Yapısal Kablolama (Cat6 / Cat6A)
-Ofis ve fabrikalarınız için standartlara uygun, test edilmiş ve sertifikalandırılmış Cat6 / Cat6A / Cat7 kablo...
-Elektrik Zayıf Akım Sistemleri
-Data, telefon, kamera, kartlı geçiş, seslendirme ve diğer zayıf akım altyapılarının proje ve uygulaması.
-UPS ve Şebeke Altyapı Çözümleri
-Kritik yükleriniz için temiz, dengeli ve yedekli enerji dağıtım altyapısı.
-Kazı, Ankraj ve Yer Altı Kablolama
-Binalar ve sahalar arası fiber hatlar için kazı, boru döşeme, ek odası ve yer altı kablo çekimi.
 UPS & Yedekleme
 Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
-Kesintisiz Güç Kaynağı (UPS) Sistemleri
-Online UPS seçimi, kurulumu, akü değişimi ve periyodik bakım hizmetleri.
-Network Yedekleme Sistemleri
-Yedekli hat, yedekli omurga ve otomatik geçiş çözümleriyle ağınızın kesintisiz çalışması.
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
-IP / CCTV Güvenlik Kamera Sistemleri
-Keşif, proje, kurulum ve uzaktan izleme ile uçtan uca IP kamera güvenlik çözümleri.
-Çevresel Koşulları İzleme Sistemleri
-Sistem odanızda sıcaklık, nem, su baskını, duman ve kapı durumunu 7/24 izleyip anında alarm.
-Yangın Algılama Sistemleri
-Adresli ve konvansiyonel yangın algılama ve alarm sistemlerinin projelendirilmesi ve kurulumu.
-Yangın Söndürme Sistemleri
-Sistem odaları ve elektrik panoları için gazlı otomatik yangın söndürme çözümleri.
 Ekibimiz 15 + yıldır sahada görev yapmaktadır. Bugüne kadar 1.400 + proje tamamlanmış ve 700 + firmaya hizmet verilmiştir.
 Çalışma sürecimiz
 Keşiften teslimata dört adım
@@ -252,7 +207,6 @@ Veri Merkezi
 Network & Altyapı
 UPS & Yedekleme
 İzleme & Güvenlik
-Fiber Optik Sonlandırma
 İletişim
 Üçevler Mah. Dumlupınar Cad. No: 120 A, Nilüfer / BURSA
 +90 224 443 55 27 +90 546 546 37 43

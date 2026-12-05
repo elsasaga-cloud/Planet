@@ -1,4 +1,5 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-05T08:50:25+00:00	การติดตั้ง Dew Point Sensor | EYC-TECH THS88MAX Dew Point Sensor Installation Kit	https://www.youtube.com/watch?v=YQiQE9cU0cw
 2026-12-03T14:33:01+00:00	HMI WECON Tutorial EP28 | Multi Language สอนทำ HMI แสดงผลหลายภาษา พร้อมปุ่มเปลี่ยนภาษา	https://www.youtube.com/watch?v=Kzmcf02a1Qc
 2026-12-02T06:35:03+00:00	WECON HMI to API Server ส่งข้อมูลเครื่องจักรด้วย HTTP API	https://www.youtube.com/watch?v=dIJthGmuB4o
 2026-11-30T14:45:06+00:00	WECON IIoT-HD APP ติดตั้งบน Android TV และเชื่อมต่อ V-NET อย่างไร?	https://www.youtube.com/shorts/VX5RQi1y40k
@@ -13,4 +14,3 @@
 2026-10-28T12:35:38+00:00	HMI WECON Tutorial EP25 | ตั้งค่า Bit Alarm แจ้งเตือนและบันทึกประวัติเหตุการณ์ใน PI Studio	https://www.youtube.com/watch?v=AHeVHI4VbSk
 2026-10-28T11:31:18+00:00	V-BOX & V-NET WECON Tutorial EP08 | User Management สร้างบัญชีย่อยและกำหนดสิทธิ์ผู้ใช้งาน	https://www.youtube.com/watch?v=fucgXaylXnQ
 2026-10-28T11:17:48+00:00	V-BOX & V-NET WECON Tutorial EP07 | ตั้งค่า Historical Data บันทึกข้อมูลย้อนหลังบนระบบ IoT	https://www.youtube.com/watch?v=5dwss8n0l4E
-2026-10-25T19:17:02+00:00	V-BOX WECON Tutorial EP06 | สร้าง Alarm Tag และดู Alarm Records บนระบบ IoT	https://www.youtube.com/watch?v=-G4OXFTBfck

@@ -1,4 +1,4 @@
-# SB-462 Eter biometric technologies Srl · news_1 · https://www.eter.it/news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-462 Eter biometric technologies Srl · news_1 · https://www.eter.it/news/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 News - Eter Biometrics
 Vai al contenuto
 059-7874620
@@ -33,8 +33,9 @@ Area Clienti
 Contatti
 B2B Shop
 News
+Controllo Accessi
 Sicurezza aziendale e Privacy: cosa ci insegna la sanzione da oltre 2 milioni ad un colosso della vigilanza
-Multa da 2 milioni ad un colosso della vigilanza dal Garante Privacy per la geolocalizzazione dei dipendenti. Scopri come gestire
+Le soluzioni di cybersecurity svolgono un ruolo essenziale nella protezione delle informazioni. Ma chi può accedere fisicamente al luogo in
 approfondisci »
 Controllo Accessi
 La sicurezza dei dati aziendali inizia dalla protezione fisica del CED

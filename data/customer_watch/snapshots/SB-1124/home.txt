@@ -1,4 +1,4 @@
-# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Alarmy, Monitoring i Domofony › Sklep internetowy Fonex.pl
 Szukaj
 Konto
@@ -151,8 +151,9 @@ System ABAX 2 SATEL
 System BE WAVE SATEL
 System EvoLiNK GENEVO
 System Power NEO DSC
+System Qolsys IQ
 System Elmes
-BCS Alarm
+System BCS Alarm
 System ABAX SATEL
 Zestawy alarmowe
 Czujki
@@ -469,4 +470,4 @@ Są one niezbędne w wielu budynkach komercyjnych, ale także prywatnych. Produk
 jak czujniki dymu i ciepła, centrale oddymiania albo centrale przeciwpożarowe pozwalają
 szybciej wykryć zagrożenie, poinformować o nim konkretne służby, a co za tym idzie —
 skuteczniej radzić sobie z żywiołem. Kompleksowe rozwiązania przygotowane zostały z
-myślą o wszystkich tych 
+

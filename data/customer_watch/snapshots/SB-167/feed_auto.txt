@@ -1,7 +1,7 @@
-# SB-167 ONSIS ELEKTRONIK · feed_auto · https://onsis.com.tr/feed · fetched 2026-12-04T03:21:45Z · HTTP 410
+# SB-167 ONSIS ELEKTRONIK · feed_auto · https://onsis.com.tr/feed · fetched 2026-12-05T10:56:13Z · HTTP 410
 Sayfa bulunamadı | ONSİS
 İçeriğe geç
-Anasayfa Hakkımızda Hizmetler Ürünler Referanslar Kalite İletişim B2B katalog
+Anasayfa Hakkımızda Hizmetler Ürünler Şartname Referanslar Kalite İletişim B2B katalog
 Keşif iste
 Anasayfa / 404
 Bu sayfa artık yok
@@ -14,6 +14,7 @@ Referanslar
 Kalite politikamız
 Keşif formu
 Ürünler
+Şartname hazırla
 B2B ürün kataloğu
 Teklif listem
 Hizmetler

@@ -1,4 +1,4 @@
-# SC-1675 tekmodul.de · news_1 · https://www.tekmodul.de/news · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1675 tekmodul.de · news_1 · https://www.tekmodul.de/news · fetched 2026-12-05T10:56:13Z · HTTP 200
 News | Techniknachrichten aus dem Wireless-Sektor | tekmodul GmbH
 Zum Inhalt springen
 Suche nach:
@@ -31,9 +31,6 @@ Kurzes Update aus unserem Labor: Wir haben den ersten Proof of Concept (PoC) erf
 Funkmodule Lieferanten
 5G im M.2 Format, damit Router und Gateways auch bei hohen Datenraten nicht ins Funkloch geraten.
 5G ist längst kein Zukunftsversprechen mehr. Und mit dem Quectel RM520UA-EA hält es Einzug in genau die Anwendungen, wo es wirklich gebraucht wird: im industriellen Umfeld, in IoT-Gateways, in Systemen, die keine Kompromisse bei Bandbreite oder Latenz dulden. Das RM520UA-EA ist ein 5G sub-6GHz Modul [...]
-Messe
-tekmodul auf der electronica München 2026
-Es dauert nicht mehr allzu lange und die electronica München 2026 öffnet ihre Tore und tekmodul ist wieder dabei. In der Zeit vom 10. bis 13.11.2026 findet im Internationalen Congress Center München wieder die Weltleitmesse statt. Wir stehen Ihnen mit Rat, Tat und vielen neuen Produkten [...]
 Lieferanten News
 Quectel PCN: Wichtige Komponenten-Änderung für LTE-Modulserien
 Quectel hat eine Product Change Notification (PCN202608150002EN02) für mehrere LTE-Modulserien veröffentlicht, darunter EC20-CE, EC21, EC25, EG21-G/GL, EG25-G/GL, EG91, EG95 und EM05. Betroffen ist die Aufnahme einer alternativen Speicherlösung, um die Liefersituation angesichts angespannter Marktlage bei Speichern langfristig zu sichern und zu verbessern. Wichtig: Die geänderten [...]
@@ -55,6 +52,9 @@ Das IoT wächst kontinuierlich, aber mit ihm wächst ein oft übersehenes Proble
 Messe Neuheit News Technik Use Cases
 WRD/Probe: Das Ende von teuren Feldtests?
 Wer embedded Hardware entwickelt, kennt das Problem: Feldtests sind aufwändig. Entweder fährt jemand hin, sitzt vor Ort und debuggt – oder man wartet auf Logs und Screenshots von Hardware, die irgendwo im Feld läuft. Beide Varianten kosten Zeit und Geld. Die WRD/Probe von SSV löst [...]
+Funkmodule
+Ultradünne und transparente 5G-Antenne von Quectel
+Unser langjähriger Partner Quectel erweitert sein 5G-Antennenportfolio um eine selbstklebende und nahezu unsichtbare 5G-Lösung. Die omnidirektionale Antenne deckt einen breiten Frequenzbereich ab und richtet sich somit anspruchsvolle Anwendungen von Automotive bis hin zu Industrie- und Smart-City-Szenarien.​ Produktbeschreibung Die YFCX001WWAH ist eine transparente 5G-Antenne für die [...]
 1 2 Vor
 Unternehmen
 Über uns

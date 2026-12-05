@@ -1,4 +1,4 @@
-# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Industrial Controls Distributor | Marshall Wolf Automation
 Free Shipping For Online Orders Over $350* Learn More!
 About Us
@@ -245,15 +245,6 @@ Add to Cart
 $36.00
 Add to Cart
 In Stock
-Novus
-8103000002
-N1030-PR, 100-240VAC/DC
-Temperature Controller, 1/16 DIN, 1 Relay + Pulse Out, 100-240VAC/DC, IP65, 48x48mm, Only 35mm Depth
-$65.00
-Add to Cart
-$65.00
-Add to Cart
-In Stock
 Dart Controls
 15DVE
 DC Speed Control, NEMA 4 Enclosed
@@ -270,6 +261,15 @@ Safety Laser Scanner, 0-20m Operating Range, 24VDC, 4-Pin, M12, Non-Cancellable 
 $1,305.33
 Add to Cart
 $1,305.33
+Add to Cart
+In Stock
+Dart Controls
+153D-200C
+Replacement for 151D-100C
+DC Motor Speed Control, 120/240VAC Dual Supply Voltage, 50/60Hz, 0-90/180VDC Motor Voltage, 6 Amp, 1/50-1/2hp (90V), 1/25-1hp (180V), Open Chassis, 5K ohm Speed Potentiometer Kit Included, 150 Series
+$184.00
+Add to Cart
+$184.00
 Add to Cart
 In Stock
 Pfannenberg
@@ -376,6 +376,53 @@ SAM.gov Registered Federal Contractor
 Women's Business Enterprise
 New Products
 Learn More
+MTE
+MAPP0165D
+Matrix AP Series
+Harmonic Filters, 20.00 x 15.25 x 11.75", (Cannot Ship UPS, Drop Ship Only Via Truck)
+$7,060.95
+Add to Cart
+$7,060.95
+Add to Cart
+Teco Westinghouse
+EQX-4020-C
+EQ7 Series, Replaced EQ7-4020-C
+VFD, 20hp 30.5A VT / 15hp 24.5A CT, 460V, 3 Phase, Chassis Enclosure, Four Selectable Control Modes
+$1,506.60
+Add to Cart
+$1,506.60
+Add to Cart
+Weintek USA
+cMT3072XH3
+Advanced HMI (Optional WiFi w/ M02 Module Addition) 7"
+$723.45
+Add to Cart
+$723.45
+Add to Cart
+TCI
+KDRBA22L
+KDR Series - Replacement For KDRB22L
+KDR, 208V, 5HP, 16.7 Rated Amps, Open, Input Line Inductor, Low Impedance, UL Listed
+$152.10
+Add to Cart
+$152.10
+Add to Cart
+Bonfiglioli
+2G20011256
+W 63 U 19 P90 B5 B6, W63U19P90B5B6
+Right Angle Worm Reducer w/Universal Housing, W63U19P90B5B6,
+$565.80
+Add to Cart
+$565.80
+Add to Cart
+Pizzato
+FR 615-W3H0M3
+FR Series
+Position Switch
+$41.33
+Add to Cart
+$41.33
+Add to Cart
 Baumer
 OM20.GL-PLZZB.7WN
 11730859 - Replacement for OHDM 12P6901/S35A
@@ -422,55 +469,6 @@ Inductive Proximity Sensor, Ø12mm. Cylindrical, 3-Wire DC, Shielded, 12-24VDC, 
 $41.00
 Add to Cart
 $41.00
-Add to Cart
-Euchner
-8000220
-8000220, SW Electronic-Key-Manager EKM2 Single
-Software
-$2,061.81
-Add to Cart
-$2,061.81
-Add to Cart
-In Stock at Supplier
-Baumer
-USB-C Flex Adapter
-11729127-Replacement for 10260076
-Configuration Tool for Process Sensors, Operated from a PC, Supplied from the USB Port, Remote Operation, Supplied from a Battery, User Friendly Software with Help Menus
-$698.94
-Add to Cart
-$698.94
-Add to Cart
-In Stock at Supplier
-Weg
-00518ET3YAL132S-W22
-13984838
-Motor, 7.5hp, 1800rpm, 4-Pole, Three Phase, 460//380-415V, 60Hz, 132S Frame, Cast Iron NEMA MG-1, IC411-TEFC, Footed, No-Flange, Foot- Mounting, Right Position Terminal Box, IP55
-$829.48
-Add to Cart
-$829.48
-Add to Cart
-Carlo Gavazzi
-GTU8
-Test Unit, Handheld, for Dupline Fieldbus Networks, 128-Channel Monitoring and Control, 2x16 LCD Display, 12-Key Keypad, Powered by Dupline Bus, IP40, Includes Mini-Grip and ASIC Module Test Cables
-$938.33
-Add to Cart
-$938.33
-Add to Cart
-In Stock at Supplier
-Teco Westinghouse
-DINE2-201
-DIN RAIL KIT, L510, FM50, JNEV Frame 2
-$19.98
-Add to Cart
-$19.98
-Add to Cart
-In Stock at Supplier
-Teco Westinghouse
-JN5-DIN-L01
-L510 Accessory, DIN RAIL
-$14.58
-Add to Cart
-$14.58
 Add to Cart
 From the Blog View All Entries
 Posted by Theresa Hoffman on Nov 17th 2025

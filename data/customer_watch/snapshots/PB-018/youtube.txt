@@ -1,4 +1,5 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · youtube · https://www.youtube.com/@Powerbizt · fetched 2026-12-04T03:21:45Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · youtube · https://www.youtube.com/@Powerbizt · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-04T10:26:44+00:00	E-térkép műholdas térképpel és tervrajzokkal – Techson VideoLatte Extra	https://www.youtube.com/watch?v=mkOFErivRms
 2026-11-27T13:48:01+00:00	Porta és recepció video-kaputelefonokkal – Techson VideoLatte Extra	https://www.youtube.com/watch?v=SsrmTrmJhFE
 2026-11-20T12:50:00+00:00	Rendszámok és parkolókezelés tíz percben – Techson VideoLatte Extra	https://www.youtube.com/watch?v=fu3Sh1KxNTE
 2026-11-12T09:26:42+00:00	Hogyan segítsük a megfigyelőrendszer kezelőit az SOP-val? – Techson VideoLatte Extra	https://www.youtube.com/watch?v=ZsM96J9axjI
@@ -13,4 +14,3 @@
 2026-08-05T09:00:25+00:00	Vakrepülés helyett precíz mérés: WiFi hálózat felmérése Techson CCTV teszterrel	https://www.youtube.com/shorts/aSSH2PRTW-k
 2026-08-05T08:56:49+00:00	Vakrepülés helyett precíz mérés: WiFi hálózat felmérése Techson CCTV teszterrel	https://www.youtube.com/watch?v=Dw1w3cV2YD8
 2026-07-30T15:36:12+00:00	A biztonsági kamerák működése – Fizikai alapoktól a mesterséges intelligenciáig | Techson VideoLatte	https://www.youtube.com/watch?v=ZYw-XQsJpWA
-2026-07-28T12:40:15+00:00	Okos távelérés határok nélkül: Techson kaputelefon és ZeroTier VPN beállítás	https://www.youtube.com/shorts/WUeT5hVhE8M

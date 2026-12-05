@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-03T00:43:43Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-05T10:56:13Z · HTTP 200
 30.11.2026 10:39:57	Kramer MTX3-44-HSA	https://www.leteng.no/kramer/mtx3-44-hsa/kramer-mtx3-44-hsa-4x4-hdmi-2-dot-0-matrise-analog-lyd-4k60
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk
 27.11.2026 14:06:12	HighSecLabs Secure KVM 4p DP/HDMI	https://www.leteng.no/highseclabs/sk41phu-4t/highseclabs-secure-kvm-4p-dp-hdmi-niap-pp-4-dot-0-made-in-us-w-fusb

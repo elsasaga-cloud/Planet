@@ -1,4 +1,4 @@
-# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 YLI Control Acces
 HOME
 PRODUSE
@@ -150,21 +150,21 @@ suport
 Customer Service
 Formular Retur/Service
 contact
+S535(BRAK.S.RAIN) - Aparatoare ploaie pentru interfoanele Akuvox S535, neagra
+GNT-6F002 - Cutie de protectie etansa pentru exterior, IP65
+S535(BRAK.F.RAIN) - Aparatoare ploaie pentru interfoanele Akuvox S535
 GL-KZQ-01 - Cabinet complet echipat pentru controlul a maxim 8 bolarzi hidraulici
-CY-SOFT-ONPREM|UPGRADE - Upgrade software On-Premise, la cerere
-S532(BRAK.S.RAIN) - Carcasa protectie ploaie pentru videointerfonul S532(IP), montaj aparent
-S535 - Video interfon IP SIP, post de apel cu ecran touchscreen de 5”, Linux, BLE 5.0, recunoaștere facială, NFC, cod QR
-WR01-L - Modul de comanda IP cu 2 relee, 2 intrari digitale, comunicatie 4G LTE, Bluetooth si alimentare PoE
-PFM920I-5EU-C - Cablu UTP CAT5e, cupru, AWG24, rola 305m
-IPC-HFW1439TC1-A-LED-0280B-PRO - Camera supraveghere IP exterior Dahua WizColor, 4MP, 2.8mm, lumina alba 20m, microfon, POE
-BXB-S45CB01VF-H-wh-L - Corp bariera cu servomotor 24V, ciclu de utilizare industrial intensiv 100%, brat maxim 4.5m, 1-4 SECUNDE, MTBF 6 milioane
-BXB-S18NCB01VF-I-GY-L - Corp bariera de acces auto cu motor BRUSHLESS pe 24Vcc, viteza reglabila 2–6 secunde, brat de pana la 8 metri, reversibila
-EC33P - Centrala IP pentru controlul accesului la lift, 32 de etaje, extensibila pana la 128 de etaje, montaj pe sina DIN
-CY-SUNV3-4G-6100077 - Terminal portabil parcare, taxare parcare, ecran touch 5.5", Android, imprimanta termica 58mm inclusa, scanner QR inclus, POS MYPos NFC
-BXB-S18NDZ04-VF-OR-L - Corp bariera de acces auto cu motor BRUSHLESS pe 24Vcc, viteza reglabila 1.5–6 secunde, brat de pana la 6 metri, reversibila
-BXB-E30DZE-BL - Corp bariera de acces auto cu servomotor BRUSHLESS pe 24Vcc, viteza reglabila 1,5–6 secunde, brat de pana la 6 metri
 R20A(RC.SURFACE) - Carcasa protectie ploaie pentru videointerfoanele IP R20A, montaj aparent
-SMR-W007 - Receptor radio cu un releu si o telecomanda cu trei butoane, cod saritor, memorie detasabila, software PC
+IPC-HFW1439TC1-A-LED-0280B-PRO - Camera supraveghere IP exterior Dahua WizColor, 4MP, 2.8mm, lumina alba 20m, microfon, POE
+CY-SOFT-ONPREM|SUBSCRIPTION - Abonament anual On-Premise: acces la upgrade-uri software
+YP-902-24-3 - Sursa de alimentare neintreruptibila, pentru control acces, 24Vcc/3A
+SCP-200 - Buton iesire de urgenta resetabil, cu 3 comutatoare NC-COM-NO, IP54
+SMB-T025 - Telecomanda cu un buton, cod saritor, IP54, destinata receptoarelor radio PF009007A, SMR-W004 si SMR-W007
+XK2-BLE+WIFI - Controler de acces standalone cu tastatura mecanica, cititor RFID 13,56 MHz, Bluetooth, Wi-Fi, aplicatie TTLock, IP67
+S535(BRAK.S) - Suport montare aplicata pentru videointerfoanele IP Akuvox S535
+CY-SL-INT-EEC - Terminal intrare/iesire parcare interfon, scaner QR, ecran LCD 10", controler EEC, RJ45 10/100MBPS; IP54
+PDP-280 - Sablon pozitionare si gaurire pentru electromagnetii de 280 kgf seria YM-280
+S563-DESKTOP.STAND - Suport montare pe birou pentru postul de videointerfonie S563
 Noutati
 Supraveghere video Dahua
 YLI CONTROL ACCES anunță cu plăcere parteneriatul de distribuție cu Zhejiang Dahua Technology Co., Ltd. (Dahua Technology), unul din liderii mondiali furnizor de serv....

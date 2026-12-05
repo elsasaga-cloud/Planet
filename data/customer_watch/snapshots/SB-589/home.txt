@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,6 +111,22 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+DAHUA-5671
+DH-IPC-HDBW5842RP-ASE-0600B-S2
+Dahua WizMind 5 8MP IP min...
+View price
+DAHUA-5636
+DHI-TPC-SD2241-TB7F8-DW-S2-C
+Dahua Eureka Lite dual the...
+View price
+DAHUA-5625
+DH-IPC-HFW2449SP-S-IL-0280B-S2-Black
+Black Dahua WizSense 2 4MP...
+View price
+DAHUA-5573
+DHI-ARD2631E-W2(868)
+Dahua wireless dual-techno...
+View price
 DAHUA-5663
 DHI-DSSUltimate8-IP Speaker-Device-License
 Expansion licence for IP s...
@@ -126,21 +142,6 @@ View price
 OPTEX-243
 BXS-AM(BK)
 OPTEX BX Shield wired curt...
-View price
-DAHUA-5488
-DH-IPC-PFW31259SP-A180-E2-AS-PV-0280B-ATC
-View price
-DAHUA-5486
-DH-IPC-PDW31259P-A180-E2-AS-PV-0280B-ATC
-Dahua WizSense 3 TiOC Duo ...
-View price
-DAHUA-5483
-DH-IPC-HFW7459Z1P-Z-PV-2712-X-ATC
-Dahua WizMind 7 4MP IP cam...
-View price
-DAHUA-5482
-DH-IPC-HFW7859Z1P-Z-PV-0832-X-ATC
-Dahua WizMind 7 8MP IP cam...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

@@ -1,4 +1,4 @@
-# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 BCS - telewizja przemysłowa, cctv, monitoring, kamery przemysłowe
 x
 Ładowanie ...
@@ -41,9 +41,9 @@ Szkolenia
 Porównaj ( 0 )
 Kategorie
 Producenci
-Kamery monitoringu Kamery monitoringu (626)
-Kamery IP (580) Kopułowe (237)
-Tubowe (171)
+Kamery monitoringu Kamery monitoringu (627)
+Kamery IP (581) Kopułowe (237)
+Tubowe (172)
 Kompaktowe (7)
 Obrotowe (57)
 Fisheye (12)
@@ -95,14 +95,14 @@ Kontrola dostępu Kontrola dostępu (19)
 Kontrolery (3)
 Czytniki zbliżeniowe (15)
 Transpondery zbliżeniowe (1)
-Akcesoria Akcesoria (315)
+Akcesoria Akcesoria (316)
 obudowy i uchwyty (148) uchwyty do obudów (1)
 uchwyty do kamer (62)
 puszki do kamer (79)
 akcesoria do kamer (6)
 obiektywy megapikselowe (6)
 dyski twarde (16)
-monitory przemysłowe (3)
+monitory przemysłowe (4)
 oświetlacze podczerwieni IR (7)
 szafy rack (47)
 narzędzia (5)
@@ -125,10 +125,10 @@ Licencje BCS Manager
 BCS (75)
 BCS Basic (40)
 BCS Flex (35)
-BCS Line (549)
+BCS Line (550)
 BCS Point (273)
 BCS Ultra (74)
-BCS Universal (112)
+BCS Universal (113)
 BCS View (50)
 EVER (6)
 Seagate (8)
@@ -137,7 +137,7 @@ KONFIGURATOR
 Konfigurator zestawów monitoringu Oferta w 5 min Skomponuj zestaw dostosowany do Twoich potrzeb. Zyskasz darmowe wsparcie techniczne i atrakcyjny rabat na całe zamówienie.
 OK
 WYPRZEDAŻ (22)
-NOWOŚCI (3)
+NOWOŚCI (5)
 PROMOCJE (92)
 Informacje
 Oprogramowanie
@@ -164,6 +164,10 @@ BCS-L-TIP412FSR3L3-Ai1 kamera tubowa IP 12Mpx SkyLight mikrofon ...
 2 335,00 zł
 Do koszyka
 1 635,04 zł
+BCS-L-TIP48FSR6L5-Ai1 BCS Line kamera tubowa 8Mpx LED 60M WDR...
+Do koszyka
+2 035,00 zł
+BCS-L-KKD-J413D(4) kontroler kontroli dostępu RS-485 Wiegand ...
 pokaż więcej
 BCS-B-SP04G02G BCS switch PoE 6 portowy (4x PoE, 2x Uplink)
 293,00 zł
@@ -185,6 +189,10 @@ BCS-PN14 BCS Line aluminiowa obudowa z daszkiem natynkowa
 200,00 zł
 Do koszyka
 140,34 zł
+BCS-MON7600B-2 dwusystemowy wideomonitor głośnomówiący TCP/IP/SIP...
+1 789,00 zł
+Do koszyka
+1 252,76 zł
 BCS-B-SP2402G-1SFP BCS Basic switch PoE 24 portowy
 1 130,00 zł
 Do koszyka
@@ -193,31 +201,31 @@ BCS-B-TIP45VSR5(2.0) BCS Basic kamera tubowa IP 5Mpx IR 50M WDR ...
 638,00 zł
 Do koszyka
 478,78 zł
-BCS-B-SP1602G-1SFP BCS Basic 16 portowy switch PoE 16xRJ45 2x ...
-879,00 zł
-Do koszyka
-659,59 zł
 pokaż więcej
-BCS-B-SP1602G-1SFP BCS Basic 16 portowy switch PoE 16xRJ45 2x ...
-879,00 zł
+BCS-P-NVR0401-4KE-4P-III BCS Point sieciowy rejestrator 4 kanałowy ...
 Do koszyka
-659,59 zł
-BCS-MON7400B-S BCS Line wideomonitor głośnomówiący 7"
-Do koszyka
-1 519,00 zł
-BCS-P-TIP25FSR4-AI2-G BCS Point kamera tubowa IP 5Mpx IR 40M ...
-Zobacz warianty
-BCS-L-EIP12FSR3-AI1 BCS Line kamera kopułowa IP 2Mpx IR 30M
-Do koszyka
-906,00 zł
+731,00 zł
 BCS-B-NVR0801-8P(2.0) BCS Basic rejestrator 8 kanałowy IP PoE ...
 Do koszyka
 694,00 zł
-BCS-IP8/Z/E-S System zasilania do 8 kamer IP ze switchem PoE ...
+BCS-B-XVR0801(2.0) BCS Basic rejestrator 8 kanałowy 5w1 do 5Mpx...
 Do koszyka
-1 209,00 zł
-BCS-P-TIP25FSR4-AI2 BCS Point kamera tubowa IP 5Mpx IR 40M WDR...
-Zobacz warianty
+387,00 zł
+BCS-L-TIP14FCR3L3-AI1 BCS Line kamera tubowa IP NightColor 4Mpx ...
+1 511,00 zł
+Do koszyka
+599,00 zł
+BCS-P-TIP14FSR5-AI BCS Point kamera tubowa IP z mikrofonem 4Mpx ...
+547,00 zł
+Do koszyka
+269,00 zł
+BCS-B-SP2402G-1SFP BCS Basic switch PoE 24 portowy
+1 130,00 zł
+Do koszyka
+847,78 zł
+BCS-PAN1320B-S BCS Line Jednorodzinny panel zewnętrzny TCP IP ...
+Do koszyka
+1 100,00 zł
 BCS-IP4/Z/E-S System zasilania do 5 kamer IP ze switchem PoE ...
 Do koszyka
 847,00 zł
@@ -243,13 +251,13 @@ BCS-L-EIP402FIR3-LED-Ai1 BCS Line kamera kopułowa IP NightColor ...
 1 511,00 zł
 Do koszyka
 519,00 zł
-BCS-P-NVR0401-4KE-III BCS Point sieciowy rejestrator 4 kanałowy ...
-478,00 zł
+BCS-L-TIP14FCR3L3-AI1 BCS Line kamera tubowa IP NightColor 4Mpx ...
+1 511,00 zł
 Do koszyka
-235,00 zł
+599,00 zł
 pokaż więcej
 Aktualności
-Ponad tydzień temu, 2026-11-20 Black Week 2026: Kod rabatowy -10% na cały monitoring
+Ponad 2 tygodnie temu, 2026-11-20 Black Week 2026: Kod rabatowy -10% na cały monitoring
 Łącz okazje i kupuj sprzęt BCS jeszcze taniej! W dniach 20–30.11.2026 r. odbierz rabat -10% na całe zamówienie od 1 zł. Użyj kodu BLACKWEEK2026 podczas finalizacji zakupów.
 Czytaj więcej
 wtorek, 19 maja 2026r. Jaka kamera do monitoringu w nocy sprawdzi się najlepiej? Test BCS NightColor

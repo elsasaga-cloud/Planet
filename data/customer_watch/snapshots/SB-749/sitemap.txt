@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
 2026-09-23	https://www.ecin.ca/about-us
 2026-09-23	https://www.ecin.ca/ai-datacenter
 2026-11-03	https://www.ecin.ca/blog-400g-qsfpdd-to-100g-breakout-all-practical-options-explained
@@ -12,7 +12,7 @@
 2026-09-16	https://www.ecin.ca/blog-from-deployment-to-production-a-step-by-step-guide-to-implementing-optical-connectivity
 2026-09-16	https://www.ecin.ca/blog-how-microchips-bluesky-gnss-timing-solutions-are-powering-the-next-generation-of-critical-infrastructure
 2026-09-16	https://www.ecin.ca/blog-how-network-engineers-achieve-real-time-visibility-in-high-speed-complex-data-centers
-2026-11-13	https://www.ecin.ca/blog-how-packetmaestro-can-reduce-packet-broker-tco-by-up-to-52
+2026-12-04	https://www.ecin.ca/blog-how-packetmaestro-can-reduce-packet-broker-tco-by-up-to-52
 2026-09-16	https://www.ecin.ca/blog-how-tapstack-and-packetmaestro-fit-together
 2026-09-16	https://www.ecin.ca/blog-how-to-build-a-high-performance-data-center-network-using-connectivity-solutions
 2026-09-16	https://www.ecin.ca/blog-how-to-choose-the-right-optical-transceiver-a-practical-guide-for-data-centers-ai-and-telecom-networks
@@ -41,7 +41,7 @@
 2026-09-16	https://www.ecin.ca/blog-why-choose-disaggregated-packet-brokers-over-traditional-lockedin-solutions
 2026-09-16	https://www.ecin.ca/blog-why-network-visibility-is-critical-for-managing-modern-highperformance-data-centers
 2026-09-16	https://www.ecin.ca/blog-why-smart-data-centers-and-ai-networks-are-switching-to-third-party-optics
-2026-11-13	https://www.ecin.ca/blogs
+2026-12-04	https://www.ecin.ca/blogs
 2026-07-30	https://www.ecin.ca/celestica
 2026-06-23	https://www.ecin.ca/contact-us
 2026-09-15	https://www.ecin.ca/contactus
@@ -62,9 +62,9 @@
 2026-09-23	https://www.ecin.ca/open-connectivity
 2026-09-23	https://www.ecin.ca/open-smartswitch
 2026-09-08	https://www.ecin.ca/open-solutions
-2026-10-06	https://www.ecin.ca/open-visibility
+2026-12-04	https://www.ecin.ca/open-visibility
 2026-05-15	https://www.ecin.ca/packet-broker
-2026-11-17	https://www.ecin.ca/packetmaestro
+2026-12-04	https://www.ecin.ca/packetmaestro
 2026-09-08	https://www.ecin.ca/packetmaestro-pro
 2026-09-23	https://www.ecin.ca/partners
 2026-09-08	https://www.ecin.ca/partners-channel
@@ -94,6 +94,7 @@
 	https://www.ecin.ca/terms
 	https://www.ecin.ca/shop/en-sfp28-sr-10g-25g-sfp28-sr-850nm-100m-om4-mmf-duplex-lc-4817
 	https://www.ecin.ca/shop/en-sfp1g-ex-1-25g-sfp-1310nm-40km-duplex-lc-upc-smf-transceiver-4897
+	https://www.ecin.ca/shop/en-sfp-rj45-10-100-1000m-copper-sfp-rj45-100m-sgmii-without-rx-los-4893
 	https://www.ecin.ca/shop/en-qsfp28-bxu10-100g-bidi-pam4-qsfp28-single-lambda-xcvr-10km-1271nm-tx-1331nm-rx-8477
 	https://www.ecin.ca/shop/en-qsfp28-bxd10-100g-bidi-pam4-qsfp28-single-lambda-xcvr-10km-1331nm-tx-1271nm-rx-8478
 	https://www.ecin.ca/shop/en-qsfp28-bxu20-100g-bidi-pam4-qsfp28-single-lambda-xcvr-20km-1291nm-tx-1311nm-rx-8693
@@ -129,6 +130,7 @@
 	https://www.ecin.ca/shop/en-sfp28-esr-10g-25g-sfp28-esr-extended-reach-850nm-300m-mmf-duplex-lc-4818
 	https://www.ecin.ca/shop/en-mcrck-12s1ru-ac-12-slot-mini-media-converter-rack-with-dual-ac-psu-input-ac100-240v-10740
 	https://www.ecin.ca/shop/en-mcrck-12s1ru-dc-12-slot-mini-media-converter-rack-with-dual-dc-psu-8566
+	https://www.ecin.ca/shop/en-sfp1g-rj45-1g-copper-sfp-rj45-100m-serdes-with-rx-los-4894
 	https://www.ecin.ca/shop/en-sfp1g-zx-1g-sfp-1550nm-80km-duplex-lc-upc-smf-transceiver-4899
 	https://www.ecin.ca/shop/en-ymtp8f-om4-1-5m-1x-mtp-8f-female-to-2x-mtp-4-fibers-female-om4-polarity-b-breakout-length-0-5m-1-5m-10230
 	https://www.ecin.ca/shop/en-ymtp8f-om4-3m-1x-mtp-8f-female-to-2x-mtp-4-fibers-female-om4-polarity-b-breakout-length-0-5m-3m-84
@@ -141,6 +143,4 @@
 	https://www.ecin.ca/shop/en-sfp28-bxu40-25g-sfp28-bidi-u-tx1270-rx1310nm-40km-smf-simplex-lc-4823
 	https://www.ecin.ca/shop/en-sfp28-bxu10-25g-sfp28-bidi-u-tx1270-rx1330nm-10km-smf-simplex-lc-4821
 	https://www.ecin.ca/shop/en-sfp28-zr-25g-sfp28-zr-80km-smf-duplex-lc-8602
-	https://www.ecin.ca/shop/en-s28-dac-2m-co-25g-sfp28-to-sfp28-passive-dac-2m-cisco-1116
-	https://www.ecin.ca/shop/en-s28-dac-3m-co-25g-sfp28-to-sfp28-passive-dac-3m-cisco-1117
-	https://www.ecin.ca/shop/en-s28-dac-5m-co-25g-sfp28-to-sfp28-passive-dac-5m-c
+	https://www.ecin.ca/shop/en-s28-dac-2m-co-25g-sfp28-to-sfp28-passiv

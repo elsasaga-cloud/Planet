@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,26 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Aviso de seguridad crítico en las centralitas Yeastar Serie P: actualiza el firmware ya
+4 de diciembre de 2026
+Producto
+Yeastar ha detectado una vulnerabilidad crítica en las centralitas Serie P (PSE, PCE y PAE). Actualiza a la versión XX.25.0.27 o superior.
+Read More
+Webinar práctico: conecta edificios sin desplegar fibra con Grandstream GWN7302
+4 de diciembre de 2026
+Webinar
+Aprende a desplegar y configurar un enlace inalámbrico entre edificios con dos equipos Grandstream GWN7302, sin nuevas canalizaciones ni fibra óptica.
+Read More
+UniFi Network 11.1: Supernets, Blueprints y automatización de redes multisede
+4 de diciembre de 2026
+Conoce
+UniFi Network 11.1 incorpora Supernets para coordinar VLAN entre sedes, Blueprints para desplegar políticas comunes y automatización de puertos en switches. El Hotspot renovado y las claves PPSK privadas amplían las opciones para hospitality, campus y edificios multivivienda.
+Read More
+Auriculares Gigaset PRO OH3XX: cable o Bluetooth, próximamente disponibles en Instant Byte
+4 de diciembre de 2026
+Conoce
+Cuatro modelos para llamadas profesionales: OH31C y OH30C cableados; OH31B y OH30B Bluetooth. Tres llegan previsiblemente en diciembre; el OH31B, en marzo de 2027.
+Read More
 Yealink SIP-T85W ya disponible en stock: telefonía IP para puestos exigentes
 3 de diciembre de 2026
 Conoce
@@ -22,11 +42,6 @@ Huawei eKit AP361: Wi-Fi 6 por 39,95 € + IVA
 2 de diciembre de 2026
 Conoce
 El AP361 de Huawei eKit, un punto de acceso Wi-Fi 6 de techo para instalaciones interiores, está en oferta por 39,95 € + IVA. También repasamos el AP263 y las familias de Huawei eKit.
-Read More
-Webinar práctico: conecta edificios sin desplegar fibra con Grandstream GWN7302
-1 de diciembre de 2026
-Webinar
-Aprende a desplegar y configurar un enlace inalámbrico entre edificios con dos equipos Grandstream GWN7302, sin nuevas canalizaciones ni fibra óptica.
 Read More
 Yealink T74LTE ya en stock: telefonía de escritorio con 4G LTE
 30 de noviembre de 2026
@@ -57,21 +72,6 @@ Certificación oficial Grandstream GCPNS en Madrid: 25, 26 y 27 de noviembre
 18 de noviembre de 2026
 Formación
 Cuatro certificaciones oficiales Grandstream en un único curso presencial en Leganés (Madrid): GCPS, Routing & Switching, Wireless y Security.
-Read More
-Grandstream GWN7712P y GWN7713P: switches PoE L2 Lite de 16 y 24 puertos
-17 de noviembre de 2026
-Conoce
-Dos switches gestionables para pymes: 16/24 puertos GbE, 2/4 enlaces SFP y presupuestos PoE de 130/250 W, con VLAN, QoS y gestión local o centralizada.
-Read More
-Tres novedades MikroTik para redes exigentes: G1317-0600W, XS+31LC40D y S+RJ10 r3
-17 de noviembre de 2026
-Conoce
-Alimentación DC flexible para el CRS320, enlaces monomodo de hasta 40 km y cobre multigigabit desde SFP+: tres accesorios MikroTik para ampliar opciones de despliegue.
-Read More
-LtAP LTE12 ax de MikroTik: conectividad LTE y Wi-Fi 6 para flotas e instalaciones remotas
-17 de noviembre de 2026
-Conoce
-El nuevo LtAP LTE12 ax combina LTE Cat 12, Wi-Fi 6, eSIM, GNSS y tres puertos Gigabit en una carcasa IP66 diseñada para vehículos y entornos exigentes.
 Read More
 Paginación de entradas
 1
@@ -632,10 +632,4 @@ comunicacion unificada
 comunicacion unificada grandstream
 comunicaciones
 comunicaciones unificadas
-comunicado
-conectar gds con gswave
-conectividad
-conectividad inalámbrica
-conector de fibra
-conexión
-conexión alta capacid
+co

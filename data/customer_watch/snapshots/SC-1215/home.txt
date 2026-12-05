@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-05T10:56:13Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -11,15 +11,12 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
-€ 1555.74
-€ 1359.00 + PVN
+wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
+€ 118.80
+€ 102.00 + PVN
 Jaunums
 (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
 € 72.00 + PVN
-Karsts
-(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
-€ 154.80 + PVN
 Akcija!
 (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
 € 396.80
@@ -27,6 +24,21 @@ Akcija!
 Jaunums
 (IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
 € 72.00 + PVN
+Akcija!
+(FTC21) Fiber-to-Copper converter
+€ 49.20
+€ 49.20 + PVN
+Akcija!
+(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+€ 1555.74
+€ 1359.00 + PVN
+Karsts
+(E60iUGS) MikroTik hEX S
+€ 57.60 + PVN
+Akcija!
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 116.00 + PVN
 ‹
 ›
 Filtri
@@ -1666,6 +1678,16 @@ E2 Noliktavā 3
 Lūdzu zvaniet +371 67724000
 −
 +
+Jaunums (DPD0830AL08 ) LGO-LTE-W, 3dBi Cellular 5G Antenna, SMA Male 617-5925MHz
+A compact 617–5925 MHz, 3 dBi antenna for LTE and LoRa® connectivity. Its small footprint and SMA male connector make it an easy fit for compact IoT installations where space matters
+Jaunums
+Papildus informācija
+Cena on-line :
+€ 4.80
++ PVN
+Noliktavā 10
+−
++
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
 A 100 Gigabit switch for enterprise networks and data centers. Hot-swappable parts and insane port density with 1.2 Tbps switching capacity!
 Īsa rokasgrāmata
@@ -1678,30 +1700,15 @@ Cena on-line :
 Noliktavā 1
 −
 +
-(RBD53iG-5HacD2HnD) MikroTik RouterBoard hAP ac³
-A wireless dual-band router with 5 Gigabit Ethernet ports and external high gain antennas for more coverage.
-Forget about endless searching for the perfect router and scrolling through an eternity of reviews and specifications! We have created a single affordable home access point that has all the features you might need for years to come.
-Īsa rokasgrāmata
-User Manuals
+Jaunums (BIDI-10G-SFP-20A-MS) 10G BiDi SFP+ 20km Transceiver Overview
+The EdgeOptic 10G BiDi SFP+ 20km transceiver carries 10 Gigabit traffic over one strand of single-mode fiber using asymmetric wavelengths, transmitting at 1270nm and receiving at 1330nm. This is the Tx1270/Rx1330 (upstream) half of the matched 10GBASE-BX20 pair, deployed against a Tx1330/Rx1270 module at the far end.
+Jaunums
 Papildus informācija
 Cena on-line :
-€ 92.40
+€ 19.20
 + PVN
-E2 Noliktavā 27
-Lūdzu zvaniet +371 67724000
-Paziņot kad pieejams
-Vārds:
-E-pasts:
-Tālrunis:
-Pierakstīties
-(RBD52G-5HacD2HnD-TC) MikroTik RouterBoard hAP ac²
-The hAP ac² is a Dual-concurrent Access Point, that provides Wifi coverage for 2.4 GHz and 5 GHz frequencies at the same time. Five 10/100/1000 Ethernet ports provide Gigabit connections for your wired devices, and USB can be used for external storage or 4G/LTE modem.
-Papildus informācija
-Cena on-line :
-€ 66.55
-+ PVN
-Noliktavā 13
+Noliktavā 2
 −
 +
-(RB924i-2nD-BT5&BG77) KNOT with RouterOS L4 license
-The newest addition to the Mik
+Karsts (MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+A 

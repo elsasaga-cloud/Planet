@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,7 +8,7 @@ Payment Protected
 Call 08047641506 89% Response Rate
 SEND EMAIL
 X
-Windows Iot Core Operating System Based Single Board Computer Price: ₹ 8,500 / Piece
+INDUSTRIAL EMBEDDED BOX PC FWA 5104 Price: ₹ 24,000 / Piece
 Get Best Quote
 EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
 Get Best Quote
@@ -94,7 +94,6 @@ Touch Screen Monitor
 COM express Module
 Wifi Router
 Switch Mode Power Supply
-KVM EXTENDER
 Poe Injector
 RUGGED MILITARY DISPLAY
 Touch Screen Panel
@@ -107,19 +106,19 @@ Flat Panel Display
 INDUSTRIAL SWITCH
 Computer Servers
 ATM KEYPAD
+KVM EXTENDER
 Mobile Computer
 Control Card
 5G SIM DONGLE WITH DUAL SIM
 Ethernet Adapter
 Home Appliances
-Total Station
 PCI
 Profibus Connectors
 Computer Power Supply
 Control Panel
 New Items
 Contact Us
-Windows Iot Core Operating System Based Single Board Computer
+INDUSTRIAL EMBEDDED BOX PC FWA 5104
 EMBEDDED COMPUTING PRODUCTS PORTWELL
 GPIO Industrial PC
 Industrial Grade Fanless Embedded Computer with PCI slot / PCIe...

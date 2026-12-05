@@ -1,36 +1,60 @@
-# SC-345 pine-networks.com · news_2 · https://pine-networks.com/actualites/ · fetched 2026-12-04T03:21:45Z · HTTP 200
-News | Pine Networks
-Home
-Open Networking
+# SC-345 pine-networks.com · news_2 · https://pine-networks.com/actualites/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+Open Networking News | Pine Networks
+Home Products ▾ Switching 1G
+2.5G
+10G
+25G
+100G
+400G
+800G
+See all →
+Routing Access Router
+Aggregation Router
+Core Router
+BGP Border Router
+MPLS PE
+See all →
+Network Operating System Enterprise SONiC
+IP Infusion OcNOS SP
+IP Infusion OcNOS DC
+RTBrick RBFS
+See all →
+OLT Ciena XGS-PON MicroPlug OLT
+See all →
+Services ▾ Network Audit Network Design Network Training
+About Resources ▾ SONiC Configuration Guide OcNOS Configuration Guide Customer Stories Blog IP Infusion OcNOS Video Tutorials News
+🇺🇸 🇫🇷
+← Resources News
+Search
+Filter Tags Partnership STORDIS
+01
+News Pine Networks and Stordis Join Forces to Accelerate Open Networking Adoption
+Starting August 1st, 2025, Pine Networks and STORDIS are joining forces in a strategic partnership to serve the growing needs of French cloud, AI providers, and enterprises, bringing together global innovation and local expertise to deliver sovereign, open networking solutions tailored to the French market.
+STORDIS Partnership
 Products
-Access Routers
-Aggregation Routers
-Data Center Switches
-Campus & Management Switches
-MicroPlug OLT
-Network OS
+Switching
+Routing
+Network Operating System
+OLT
+Network OS guide
 Services
-Professional Services
-Support
+Network Audit
+Network Design
+Network Training
 Resources
-SONiC Video Tutorials
 SONiC Configuration Guide
-OcNOS Video Tutorials
+OcNOS Configuration Guide
 Customer Stories
 Blog
+IP Infusion OcNOS Video Tutorials
 News
-Legal Information
-Products T&C
-Services T&C
+Company
+About
+Contact
 Privacy Policy
-Terms and Conditions
-Linkedin
-Youtube
-Search for:
+Terms & Conditions
+Product Sales Terms & Conditions
+Professional Services Terms & Conditions
+Pine Networks SAS | 45 Rue Frédéric Joliot Curie, 13013 Marseille | SIREN 902297795 | VAT FR48902297795
+Pine Networks © 2026. All Rights Reserved · Cookie settings
 Contact us
-News
-Pine Networks > News
-Pine Networks and Stordis Join Forces to Accelerate Open Networking Adoption
-Linkedin-in
-Youtube
-Pine Networks © 2024. All Rights Reserved

@@ -1,8 +1,8 @@
-# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
-2026-12-03	https://ness.com.au/
-2026-12-03	https://ness.com.au/search
-2026-12-03	https://ness.com.au/contactus
-2026-12-03	https://ness.com.au/blog
+# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-05	https://ness.com.au/
+2026-12-05	https://ness.com.au/search
+2026-12-05	https://ness.com.au/contactus
+2026-12-05	https://ness.com.au/blog
 2026-10-06	https://ness.com.au/security-alarms
 2026-10-06	https://ness.com.au/alarm-control-panels
 2024-11-07	https://ness.com.au/home-security
@@ -192,7 +192,7 @@
 2020-04-23	https://ness.com.au/hikvision-2
 2020-04-23	https://ness.com.au/ubiquiti
 2020-04-23	https://ness.com.au/nx
-2026-12-02	https://ness.com.au/114-561-kit-hikvision-ds-kis612-p-talkvu-intercom-kit
+2026-12-03	https://ness.com.au/114-561-kit-hikvision-ds-kis612-p-talkvu-intercom-kit
 2026-11-30	https://ness.com.au/k-126-570-tp-link-kit-8ch-6camera-kit
 2026-11-30	https://ness.com.au/k-126-560-tp-link-4ch-4camera-kit
 2026-11-09	https://ness.com.au/k-110-980
@@ -202,8 +202,8 @@
 2026-10-08	https://ness.com.au/k-110-974
 2026-11-21	https://ness.com.au/114-800b-hilook-nvr-104mh-c4p-4ch-nvr-no-hdd-copy
 2026-09-28	https://ness.com.au/114-765b
-2026-11-09	https://ness.com.au/114-728-e-hikvision-ds-2dt8c442mxg-elwt-4mp-colorvu-polymer-ptz-42x
-2026-11-09	https://ness.com.au/114-728-hikvision-ds-2dt8c442mxg-lwt-4mp-colorvu-polymer-ptz-42x
+2026-12-03	https://ness.com.au/114-728-e-hikvision-ds-2dt8c442mxg-elwt-4mp-colorvu-polymer-ptz-42x
+2026-12-03	https://ness.com.au/114-728-hikvision-ds-2dt8c442mxg-lwt-4mp-colorvu-polymer-ptz-42x
 2026-11-09	https://ness.com.au/114-625-4-hikvision-ds-2cd2t86g2h-2i-8mp-bullet-60m-ir-4mm
 2026-11-09	https://ness.com.au/114-623-4
 2026-10-08	https://ness.com.au/106-018-ness-bridge-plus-gen2-internet-interface

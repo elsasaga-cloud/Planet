@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -40,6 +40,50 @@ termék
 Kosár
 Tovább a kosárhoz
 Legújabb termékek
+Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95450
+Ár:
+38.900 Ft + ÁFA
+(49.403 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 1fázis , 32A 24xC13, 4xC19 DN-95451
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95451
+Ár:
+58.100 Ft + ÁFA
+(73.787 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 3fázis , 16A 24xC13, 3xC19 DN-95452
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95452
+Ár:
+49.300 Ft + ÁFA
+(62.611 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95453
+Ár:
+49.900 Ft + ÁFA
+(63.373 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
 IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
 ÚJDONSÁG!
 Villámnézet
@@ -81,17 +125,6 @@ Cikkszám: TOD-DN-606020
 48.100 Ft + ÁFA
 (61.087 Ft)
 Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP070C6APU
-Ár:
-6.110 Ft + ÁFA
-(7.760 Ft)
-Előrendelhető h
 db
 Kosárba
 Részletek
@@ -183,6 +216,17 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP070C6APU
+Ár:
+6.110 Ft + ÁFA
+(7.760 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 Industrial Gigabit Media Converter SM SC, 1310nm, up to 20 km DN-652102-1
 ÚJDONSÁG!
 Villámnézet
@@ -202,17 +246,6 @@ Cikkszám: HDIG-DN-652103
 23.939 Ft + ÁFA
 (30.403 Ft)
 Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC DN-PWR12048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-PWR1204
-Ár:
-17.032 Ft + ÁFA
-(21.631 Ft)
-1 db raktáron
 db
 Kosárba
 Részletek
@@ -301,6 +334,17 @@ Cikkszám: HDIGPWRSTD24048
 24.746 Ft + ÁFA
 (31.427 Ft)
 Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Power Supply 48V DC DN-PWR12048
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-PWR1204
+Ár:
+17.032 Ft + ÁFA
+(21.631 Ft)
+1 db raktáron
 db
 Kosárba
 Részletek
@@ -458,17 +502,6 @@ Cikkszám: HOBHTC-0022
 db
 Kosárba
 Részletek
-2U panel for D-type modules, 24-port DN-97697
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-97697
-Ár:
-4.380 Ft + ÁFA
-(5.563 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 8P8C Cat6a UTP toolless mod. dugó DN-93633
 ÚJDONSÁG!
 Villámnézet
@@ -535,6 +568,17 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+2U panel for D-type modules, 24-port DN-97697
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-97697
+Ár:
+4.380 Ft + ÁFA
+(5.563 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 8P8C mod.dugasz,árnyékolt Cat.6 átmenő P88R5Z50V2ST
 ÚJDONSÁG!
 Villámnézet
@@ -543,50 +587,6 @@ Cikkszám: K288542-EASY
 110 Ft + ÁFA
 (140 Ft)
 690 db raktáron
-db
-Kosárba
-Részletek
-Fésűs panel mini szekrényhez fekete DN-10-ORG-1-2U-B
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: DFÉSMF
-Ár:
-1.550 Ft + ÁFA
-(1.969 Ft)
-8 db raktáron
-db
-Kosárba
-Részletek
-Gyűrűs panel mini szekrényhez 10" fekete DN-10-ORG-1U-B
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: DGYÜZMF
-Ár:
-1.990 Ft + ÁFA
-(2.527 Ft)
-4 db raktáron
-db
-Kosárba
-Részletek
-Fix tálca 10" szekrényhez fekete DN-10-TRAY-1-B
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TO-TÁL10F
-Ár:
-2.500 Ft + ÁFA
-(3.175 Ft)
-35 db raktáron
-db
-Kosárba
-Részletek
-Villamos elosztó 8-as 19" C14 piros DN-95410-R
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K50VE8C14DIGR
-Ár:
-6.900 Ft + ÁFA
-(8.763 Ft)
-12 db raktáron
 db
 Kosárba
 Részletek
@@ -626,6 +626,4 @@ Megértésüket és türelmüket köszönjük!
 Részletek
 Mondja el véleményét és ajándék ingyenes kiszállítás kupont adunk!
 2026. 10. 29.
-Az ügyfél-elégedettség kiemelten fontos számunkra, ezért folyamatosan azon dolgozunk, hogy szolgáltatásainkat az Ön igényeihez igazítsuk. Ennek egyik legfontosabb eszköze az ügyfeleinktől érkező visszajelzés.
-Részletek
-Miért érdemes szünetmentes tápegységet használni ottho
+Az ügyfél-elégedettség kiemelten fontos számunkra, ezért folyamatosan azon dolgozunk, hogy szolgáltatásainkat az Ön igényeih

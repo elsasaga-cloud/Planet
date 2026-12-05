@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -60,11 +60,11 @@ Stokta
 Yeni Geldi Hikvision Hikvision DS-2DE2A204IW-DE3(S6) 2MP 2.8-12MM Motorize Lens 20 Metre IR Darkfighter Dahili Mikrofon IP66 PTZ Kamera
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka AMD
-379 ürün
-AMD Ürünleri
-Son Haber Dell Pro Precision 9 T4: Çift RTX PRO 6000'li Canavar
-3 Aralık 2026
+Öne Çıkan Marka Tiandy
+184 ürün
+Tiandy Ürünleri
+Son Haber KAIST'ten SSD içinde çalışan yapay zeka mimarisi
+4 Aralık 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
@@ -85,7 +85,7 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-880 ürün
+881 ürün
 Güvenlik Ürünleri
 913 ürün
 Ağ Ürünleri
@@ -105,10 +105,10 @@ Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
 Leaderhub
 Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Leaderhub
-Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Seagate
 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
+Leaderhub
+Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Seagate
 6 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST6000VX009 (3 Yıl Resmi Dist Garantili)
 Leaderhub
@@ -200,6 +200,10 @@ Güncel
 Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
+Yapay Zekâ
+4 Aralık 2026
+KAIST'ten SSD içinde çalışan yapay zeka mimarisi
+KAIST, LLM dikkat hesaplamalarını SSD içinde çalıştıran MemLLM ile cihaz üstü RAG'de 4 kata yakın hızlanma sağladı.
 İnceleme
 3 Aralık 2026
 Dell Pro Precision 9 T4: Çift RTX PRO 6000'li Canavar
@@ -208,10 +212,6 @@ Dell Pro Precision 9 T4, çift RTX PRO 6000 GPU ve Intel Xeon 698X ile yerel AI 
 1 Aralık 2026
 Lenovo ThinkPad X1 2-in-1 Gen 11 incelendi
 Lenovo ThinkPad X1 2-in-1 Gen 11 Aura Edition, Core Ultra 7 355 işlemci ve yeni Space Frame tasarımıyla StorageReview testlerinden geçti.
-İnceleme
-30 Kasım 2026
-Dell Pro 7 13 2-in-1: 64GB RAM ile yerel AI testi
-Dell Pro 7 13 2-in-1 incelendi: Core Ultra 7 366H, 64GB bellek ve Gen5 SSD ile masaüstü performansına yaklaşıyor.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları

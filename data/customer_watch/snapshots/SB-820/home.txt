@@ -1,4 +1,4 @@
-# SB-820 prismwifi.com · home · https://www.prismwifi.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-820 prismwifi.com · home · https://www.prismwifi.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Prism Wi-Fi｜Enterprise Wi-Fi
 Skip to content
 語系
@@ -105,55 +105,6 @@ Blogs
 Support Program
 FAQ
 GET A DEMO!
-COMPANY
-About PRISM
-News & Events
-Careers
-Contact us
-PRODUCTS
-Wi-Fi 6
-Outdoor Wireless
-MO10
-Indoor Wireless
-MI10
-MI11
-MI12
-MI13
-MI14
-Wi-Fi 7
-MO20 Wi-Fi 7
-MI21 Wi-Fi 7
-MI22 Wi-Fi 7
-PRISMX Management
-MX100edge
-MX500
-MX5001
-PoE Switch
-MS8P8
-MS12P8
-MS18P16
-MS28P24
-MS52P48
-PoE Injector 802.3 at
-PoE Injector 802.3 bt
-Point-to-Point
-Point-to-Multipoint
-DOWNLOAD
-Documentation
-Catalog
-Quick Installation Guide
-Compliance Report
-User Manual
-Prism Wi-Fi Ebook
-Firmware
-PARTNERS
-Find a distributor
-Become a distributor
-RESOURCES
-Case studies
-Blogs
-Support Program
-FAQ
 APPLY NOW !
 Indoor
 PRISM WiFi 7

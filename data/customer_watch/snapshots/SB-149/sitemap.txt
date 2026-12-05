@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
 	https://klasnet.com.tr
 	https://klasnet.com.tr/en
 	https://klasnet.com.tr/hakkimizda
@@ -15,46 +15,16 @@
 	https://klasnet.com.tr/en/get-a-quote
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/anahtar-teslim-veri-merkezi
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/anahtar-teslim-veri-merkezi
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/sistem-odasi-kenar-nokta
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-kenar-nokta
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/sistem-odasi-iyilestirme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-iyilestirme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/micro-data-center
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi/micro-data-center
-2026-12-03T17:53:16+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-ve-rack-sistemleri
-2026-12-03T17:53:16+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-05T08:34:19+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/veri-merkezi-tasarimi
+2026-12-05T08:34:19+00:00	https://klasnet.com.tr/en/services/veri-merkezi/veri-merkezi-tasarimi
+2026-12-04T19:56:38+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-04T19:56:38+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-ve-rack-sistemleri
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi
-2026-11-01T01:09:30+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fiber-optik-kablolama
-2026-11-01T01:09:30+00:00	https://klasnet.com.tr/en/services/network-altyapi/fiber-optik-kablolama
-2026-11-01T01:09:30+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fiber-optik-sonlandirma
-2026-11-01T01:09:30+00:00	https://klasnet.com.tr/en/services/network-altyapi/fiber-optik-sonlandirma
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/bakir-yapisal-kablolama
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi/bakir-yapisal-kablolama
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/zayif-akim-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi/zayif-akim-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/ups-sebeke-altyapisi
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi/ups-sebeke-altyapisi
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/kazi-yeralti-kablolama
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi/kazi-yeralti-kablolama
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/ups-yedekleme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/ups-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/ups-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/network-yedekleme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/network-yedekleme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/ip-cctv-kamera-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/ip-cctv-kamera-sistemleri
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/cevresel-izleme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/cevresel-izleme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/yangin-algilama
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/yangin-algilama
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/yangin-sondurme
-2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/yangin-sondurme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/blog/single-mode-ve-multi-mode-fiber-farki
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/blog/single-mode-ve-multi-mode-fiber-farki
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/blog/cat6-mi-cat6a-mi

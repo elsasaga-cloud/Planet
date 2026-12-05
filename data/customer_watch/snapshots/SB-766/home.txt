@@ -1,4 +1,4 @@
-# SB-766 invidtech.com · home · https://invidtech.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-766 invidtech.com · home · https://invidtech.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 InVid Tech | AI-Driven Security Cameras, Surveillance Systems & Cloud — Invidtech
 Skip to content
 Menu
@@ -34,8 +34,9 @@ All Displays/Monitors
 HD Monitors
 4K Monitors
 Digital Signage
-Video Wall
+Outdoor Monitors
 PVM Monitors
+Video Wall
 Project Solutions
 Command Centers
 Defender Box
@@ -49,10 +50,10 @@ AV Accessories
 Camera Mounts
 Hard Drives
 Monitor Mounts
+PoE Switches
 Power Supplies
 Solar Lighting
 Speakers
-Switches
 Access Control
 Smart QR Code Intercom System
 Project Solutions
@@ -83,8 +84,9 @@ All Displays/Monitors
 HD Monitors
 4K Monitors
 Digital Signage
-Video Wall
+Outdoor Monitors
 PVM Monitors
+Video Wall
 Project Solutions
 Command Centers
 Defender Box
@@ -98,10 +100,10 @@ AV Accessories
 Camera Mounts
 Hard Drives
 Monitor Mounts
+PoE Switches
 Power Supplies
 Solar Lighting
 Speakers
-Switches
 Access Control
 Smart QR Code Intercom System
 Project Solutions
@@ -1523,11 +1525,4 @@ $)
 Tanzania
 (USD
 $)
-Thailand
-(USD
-$)
-Timor-Leste
-(USD
-$)
-Togo
-(US
+Tha

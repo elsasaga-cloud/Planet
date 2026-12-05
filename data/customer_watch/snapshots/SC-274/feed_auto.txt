@@ -1,4 +1,5 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-05T10:56:13Z · HTTP 200
+04.12.2026 10:31:13	Enoc Koblings kit F1 / F3 / S1 Hvit	https://www.alcadon.no/enoc/58281/enoc-koblings-kit-f1-f3-s1-hvit-pakker-med-2-stk-festes-i-tak
 30.11.2026 12:24:31	Buntband nat (100st/fp), 202x3,6mm	https://www.alcadon.no/alcadon/kct202x3-dot-6-n/buntband-nat-100st-fp-102x3-6mm
 23.11.2026 13:30:39	Outlet Switch & Metered Horisontal	https://www.alcadon.no/austin-hughes/iats-10xc13-wsi-c20/outlet-switch--and--metered-horisontal-10xc13-16a-m-2x3m-ledning-c20
 20.11.2026 10:40:48	Horisontal ATS-PDU	https://www.alcadon.no/austin-hughes/iats-8xc13-plus-2xc19/outlet-switch-horisontal-8xc13-plus-2xc19-16a-m-2x3m-ledning-c20
@@ -71,5 +72,4 @@
 18.08.2026 09:32:31	AH IPDU Vertikal Switched+Monitored, Rød	https://www.alcadon.no/austin-hughes/v18l13-6l19-en-3t-3/ah-ipdu-vertikal-switched-plus-monitored-r%c3%b8d-18xc13-plus-6xc19-16a-230v-1-fas-iec60309-3m
 18.08.2026 09:28:44	AH IPDU Vertikal Switched+Monitored, Blå	https://www.alcadon.no/austin-hughes/vp18l13-6l19-en-3t-4/ah-ipdu-vertikal-switched-plus-monitored-bl%c3%a5-18xc13-plus-6xc19-16a-400v-3-fas-iec60309-3m
 18.08.2026 09:25:10	AH IPDU Vertikal Switched+Monitored, Rød	https://www.alcadon.no/austin-hughes/vp18l13-6l19-en-3t-3/ah-ipdu-vertikal-switched-plus-monitored-r%c3%b8d-18xc13-plus-6xc19-16a-400v-3-fas-iec60309-3m
-13.08.2026 10:30:55	Festebånd med borrelås, 10mm/22,5m Hvit	https://www.alcadon.no/velcro/kbbr-10-22-dot-5-wh/festeb%c3%a5nd-med-borrel%c3%a5s-10mm-22-5m-hvit-kappes-etter-eget-%c3%b8nske
-13.08.2026 10:2
+13.08.2026 10:30:55	Festebånd med borrelås, 10mm/22

@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-48V DC
-PLANET PWR-240-48: alimentatore industriale 48 V DC 240 W su guida DIN
+2,5 GB
+2.5G Sfp Transceiver (Single Mode, 1310Nm, Ddm) – 20Km
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 800x1000
-Armadio Rack a Pavimento 42U 800×1000 Porte Cieche | 4Net
+Stabilizzatori OROY 4/175
+Stabilizzatore Di Tensione Elettromeccanico Trifase 15Kva ±20%
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 800x1000
-Armadio Rack a Pavimento 42U 800×1000 Porta in Vetro RAL 7035 | 4Net
+1 GB
+Modulo Mini Gbic Wdm Tx1550 – 10Km
 Esegui l'accesso per visualizzare i prezzi
 +
-Serial on Ethernet
-PLANET IMG-2102T: Modbus Gateway industriale RS232/422/485 con 100BASE-FX SC multimodale 2 km
+Passacavi, Pannelli ciechi e Barra di alimentazione
+Passacavi Laterale con Coprifilo per Armadi 47U L800 RAL 9004
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 600x600
-Armadio Rack a Pavimento 22U 600×600 Porte Cieche | 4Net
+Armadi 800x1200
+Armadio Rack a Pavimento 47U 800×1200 Porta Grigliata Alta Densità Doppia Anta | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Pigtail Monomodo fibra 9/125
-Pigtail fibra ottica SC OS2 9/125 µm 1,5 m | 4Net
+Rame
+Pinza a crimpare per plug RJ45 passanti 830063 | 4Net
+Esegui l'accesso per visualizzare i prezzi
++
+10/100
+Transceiver Fibra Sfp (20Km) 100Mbps Wdm Tx-1550 (-40 To 75 C)
 Esegui l'accesso per visualizzare i prezzi
 +
 Patch Cord Cat 6A
-4Net Patch Cord Cat 6A U/UTP 3 m LSZH giallo | CP6AUUTP30Y
-Esegui l'accesso per visualizzare i prezzi
-+
-Adattatori per inserti RJ45
-Adattatore Vimar Serie Linea Nero
+4Net Patch Cord Cat 6A U/UTP 5 m LSZH grigio | CP6AUUTP50G
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

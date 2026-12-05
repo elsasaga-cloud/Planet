@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-01T19:35:38Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -275,7 +275,7 @@ Ubiquiti U5G Max — Высокопроизводительный 5G-модем�
 Новый
 Уличный 5G модем Ubiquiti UniFi 5G Max Outdoor (U5G-Max-Outdoor)
 Ubiquiti UniFi 5G Max Outdoor — Мощный уличный 5G-модемОбзор UniFi 5G Max Outdoor — уличный 5G-модем, предназначенный для обеспечения быстрого и стаби..
-69900 руб.
+67500 руб.
 В корзину ">
 В корзину
 В закладки
@@ -353,7 +353,7 @@ Ubiquiti airFiber 5U — Радиорелейная станция PtPОбзор
 Модель: AF60-XG
 Радиомост Ubiquiti AirFiber 60 XG (AF60-XG)
 Ubiquiti airFiber 60 XG (AF60-XG) — магистральный радиомост 60 ГГц с резервным каналом 5 ГГц и пропускной способностью до 6 Гбит/сОбзорUbiquiti airFib..
-177700 руб.
+165800 руб.
 В корзину ">
 В корзину
 В закладки
@@ -444,9 +444,10 @@ Ubiquiti U7-Pro-Outdoor — Всепогодная точка доступа Wi�
 Модель: RBDisc-5nD
 MikroTik DISC Lite5 (RBDisc-5nD)
 MikroTik DISC Lite5 (RBDisc-5nD) — уличная точка доступа/клиент 5 ГГц с встроенной антенной 21 дБи и RouterOS L3ОбзорMikroTik DISC Lite5 (RBDisc-5nD) ..
-10500 руб.
-В корзину ">
-В корзину
+Купить сейчас ">
+Купить сейчас
+По запросу ">
+По запросу
 В закладки
 В сравнение
 Быстрый просмотр
@@ -491,7 +492,7 @@ Ubiquiti U6 Professional (U6-Pro) — Высокопроизводительна
 Бестселлер
 Радиомост Ubiquiti LiteBeam 5AC Gen2 (LBE-5AC-Gen2)
 Ubiquiti airMAX LiteBeam 5AC Gen2 (LBE-5AC-Gen2) — компактная направленная антенна-радио 5 ГГц airMAX AC с усилением 23 dBi, пропускной способностью 4..
-9300 руб.
+9200 руб.
 В корзину ">
 В корзину
 В закладки
@@ -499,7 +500,7 @@ Ubiquiti airMAX LiteBeam 5AC Gen2 (LBE-5AC-Gen2) — компактная нап
 Быстрый просмотр
 Коммутатор Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE)
 Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-коммутатор с 8 портами Gigabit и 4 портами PoE+ОбзорUbiquiti UniFi Switch Lite 8 Po..
-14100 руб.
+14500 руб.
 Купить сейчас ">
 Купить сейчас
 По запросу ">
@@ -508,6 +509,4 @@ Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-
 В сравнение
 Быстрый просмотр
 MikroTik hAP ax Lite (L41G-2axD)
-MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CОбзорMikroTik hAP ax lite — это идеа..
-Купить сейчас ">
-
+MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CОбзорMikroTik hAP ax lite — это ид

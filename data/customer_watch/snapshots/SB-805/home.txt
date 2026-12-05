@@ -1,4 +1,4 @@
-# SB-805 cctvspot.co.uk · home · https://cctvspot.co.uk/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-805 cctvspot.co.uk · home · https://cctvspot.co.uk/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 CCTV cameras, systems and dvr kits from Hikvision & Dahua - cctvspot.co.uk
 Menu
 Your Cart
@@ -51,8 +51,31 @@ Login
 Register
 Menu
 New from Turbo HD Hikvision
-Quickview
+Turbo HD cameras');""> Quickview
+Turbo HD cameras');" class="product-img ">
 New
+Brand: HiLook by Hikvision
+Model: THC-T120-PC
+Turbo HD cameras');">HiLook THC-T120-PC 2MP Full HD Turbo HD Dome Camera, 2.8mm, 20m IR
+The HiLook THC-T120-PC is a 2MP Full HD Turbo HD dome camera designed for reliable indoor video surveillance. With its versatile 4-in-1 technology, wi..
+20.00€
+VAT excl:20.00€
+Add to Cart "> Add to Cart
+Ask Question ">
+Ask Question
+Turbo HD DVRs');""> Quickview
+Turbo HD DVRs');" class="product-img ">
+New
+Brand: Hikvision
+Model: iDS-7208HQHI-M1/XT/A
+Turbo HD DVRs');">Hikvision iDS-7208HQHI-M1/XT/A 8-Channel DVR with Deep Learning
+The Hikvision iDS-7208HQHI-M1/XT/A is an intelligent 8-channel pentabrid DVR designed to provide more than conventional video recording. Featuring bui..
+244.00€
+VAT excl:244.00€
+Add to Cart "> Add to Cart
+Ask Question ">
+Ask Question
+Quickview
 Brand: Hikvision
 Model: DS-2CE16D0T-ITF(C)
 2MP TurboHD Hikvision DS-2CE16D0T-ITF(C), 2.8mm, IR 30m
@@ -140,27 +163,6 @@ VAT excl:95.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Turbo HD DVRs');""> Quickview
-Turbo HD DVRs');" class="product-img ">
-Brand: HiWatch by Hikvision
-Model: HWD-5104MH/T
-Turbo HD DVRs');">4CH Turbo HD DVR HiWatch HWD-5104MH/T
-4CH Turbo HD DVR HiWatch HWD-5104MH/T4-channel pentabrid HD-TVI/AHD/CVI/CVBS/IP digital video recorderSupports 4 HD-TVI/AHD/CVI/analog cameras in any ..
-73.00€
-VAT excl:73.00€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
-Quickview
-Brand: HiLook by Hikvision
-Model: THC-B150-P
-5MP HD-TVI HiLook by Hikvision THC-B150-P
-5MP HD-TVI HiLook by Hikvision THC-B150-PHigh quality imaging with 5 MP, 2560 × 1944 resolution.2.8 mm and 3.6 mm fixed focal lens.Up to 20 m IR dista..
-33.59€
-VAT excl:33.59€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
 New from Dahua HD-CVI
 HD-CVI DVRs');""> Quickview
 HD-CVI DVRs');" class="product-img ">
@@ -223,7 +225,6 @@ Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
 Quickview
-New
 Brand: Dahua
 Model: HAC-HFW1200CL-IL-A-0360
 Dahua HAC-HFW1200CL-IL-A-0360, 2MP, 3.6mm lens, IR 20m
@@ -279,117 +280,101 @@ NVR devices');""> Quickview
 NVR devices');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-9632NXI-I8/VPro
-NVR devices');">32CH NVR Hikvision DS-9632NXI-I8/VPro
-32CH NVR Hikvision DS-9632NXI-I8/VProHikvision DS-9632NXI-I8/VPro – Smart 16-Channel NVR with Next-Gen AI Intelligence32-channel 4K Network Video Reco..
-3,882.00€
-VAT excl:3,882.00€
+Model: iDS-7732NXI-M4/X
+NVR devices');">Hikvision iDS-7732NXI-M4/X 32-Channel AI NVR with Deep Learning
+The Hikvision iDS-7732NXI-M4/X is a professional 32-channel network video recorder designed for large IP surveillance systems that require advanced vi..
+3,298.00€
+VAT excl:3,298.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
-New
-Brand: Dahua
-Model: IPC-B1E40-A-0280B
-Dahua IPC-B1E40-A-0280B, 4MP IP camera, 2.8mm, IR 30m
-Dahua IPC-B1E40-A-0280B, 4MP IP camera, 2.8mm, IR 30m4 MP IP waterproof camera1/3” CMOS sensor, 0.03 Lux in color mode, 0 Lux (IR on)2560×1440 effecti..
-60.00€
-VAT excl:60.00€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
-Quickview
-New
-Brand: Dahua
-Model: IPC-HFW1439TC1-A-LED-0280B-PRO
-Dahua IPC-HFW1439TC1-A-LED-0280B-PRO, 4MP IP camera, 2.8mm, IR 30m
-Dahua IPC-HFW1439TC1-A-LED-0280B-PRO, 4MP IP camera, 2.8mm, IR 30m4 MP IP WizColor waterproof camera1/3” CMOS sensor, minimum illumination 0.0005 Lux,..
-117.00€
-VAT excl:117.00€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
-Quickview
-New
-Brand: Dahua
-Model: IPC-HFW2449TL-S-LED-0280B-PRO
-Dahua IPC-HFW2449TL-S-LED-0280B-PRO, 4MP IP camera, 2.8mm, IR 50m
-Dahua IPC-HFW2449TL-S-LED-0280B-PRO, 4MP IP camera, 2.8mm, IR 50m4 MP IP WizSense WizColor waterproof camera1/1.8” Progressive CMOS sensor, 0.0001 Lux..
-192.00€
-VAT excl:192.00€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
-Quickview
+NVR devices');""> Quickview
+NVR devices');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD2047G3-LI2UY
-Hikvision DS-2CD2047G3-LI2UY, IP 4MP ColorVu camera
-Hikvision DS-2CD2047G3-LI2UY, IP 4MP ColorVu cameraHikAI-ISP for excellent noise reduction effect24/7 colorful imaging via ColorVu technologyScene-ada..
-283.00€
-VAT excl:283.00€
+Model: iDS-7616NXI-M2/X
+NVR devices');">Hikvision iDS-7616NXI-M2/X 16-Channel AI NVR
+The Hikvision iDS-7616NXI-M2/X is a 16-channel network video recorder designed for advanced IP surveillance systems that require intelligent video ana..
+2,287.00€
+VAT excl:2,287.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD1383G2-LIUF
-Hikvision DS-2CD1383G2-LIUF, 8MP IP Hybrid ColorVu dome, 2.8mm, IR 30m
-Hikvision DS-2CD1383G2-LIUF, 8MP IP Hybrid ColorVu dome, 2.8mm, IR 30mHigh quality imaging with 8 MP resolutionSupport Human and Vehicle DetectionSmar..
-186.00€
-VAT excl:186.00€
+Model: DS-TCG406-E(S)(12V/Poe)(2812)
+IP cameras');">Hikvision DS-TCG406-E(S) 4MP ANPR IP Camera with Deep Learning LPR
+The Hikvision DS-TCG406-E(S) is a specialised 4MP ANPR IP camera designed for automatic vehicle license plate recognition and access control applicati..
+702.00€
+VAT excl:702.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD1083G2-LIUF
-Hikvision DS-2CD1083G2-LIUF, 8MP IP Hybrid ColorVu camera, 2.8mm lens, IR 30m
-Hikvision DS-2CD1043G2-LIUF, 4MP IP Hybrid ColorVu camera, 4mm lens, IR 30mFeatures:High quality imaging with 8 MP resolutionSupport Human Detect..
-186.00€
-VAT excl:186.00€
+Model: DS-2XS3Q47G1-LDH/4G/C18S40
+IP cameras');">Hikvision DS-2XS3Q47G1-LDH/4G/C18S40 4MP Solar 4G PT IP Camera with ColorVu
+The Hikvision DS-2XS3Q47G1-LDH/4G/C18S40 is an autonomous 4MP PT IP camera designed for remote surveillance locations without conventional power or wi..
+1,319.00€
+VAT excl:1,319.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD1T47G3H-LIU
-Hikvision DS-2CD1T47G3H-LIU ColorVu 3.0 4MP IP camera
-Hikvision DS-2CD1T47G3H-LIU ColorVu 3.0 4MP IP camera4 MP IP waterproof camera with dual illuminationfeaturing ColorVu 3.0 technology for color imagin..
-195.00€
-VAT excl:195.00€
+Model: DS-2DF8C442IXG1-EL
+IP cameras');">Hikvision DS-2DF8C442IXG1-EL 4MP PTZ IP Camera, 42x Optical Zoom, 400m IR
+The Hikvision DS-2DF8C442IXG1-EL is a professional 4MP PTZ network camera designed for large-scale video surveillance. Its powerful optical zoom, long..
+3,313.00€
+VAT excl:3,313.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD1347G3H-LIU
-Hikvision DS-2CD1347G3H-LIU ColorVu 3.0 4MP IP camera
-Hikvision DS-2CD1347G3H-LIU ColorVu 3.0 4MP IP camera4 MP IP dome camera with ColorVu Lite technology for color image in complete darkness1/3” Progres..
-180.00€
-VAT excl:180.00€
+Model: DS-2CFS04/4G
+IP cameras');">Hikvision DS-2CFS04/4G 4MP Solar 4G IP Camera
+The Hikvision DS-2CFS04/4G is a 4MP autonomous IP camera designed for locations where conventional power and wired internet connections are unavailabl..
+121.00€
+VAT excl:121.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Quickview
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-2CD1147G3H-LIU
-Hikvision DS-2CD1147G3H-LIU ColorVu 3.0 4MP IP camera
-Hikvision DS-2CD1147G3H-LIU ColorVu 3.0 4MP IP camera4 MP IP waterproof dome camera with dual illumination, featuring ColorVu 3.0 technology for color..
-180.00€
-VAT excl:180.00€
+Model: DS-2CD6825G0/C-IVS(B)
+IP cameras');">Hikvision DS-2CD6825G0/C-IVS(B) 2MP AI IP People Counting Camera
+The Hikvision DS-2CD6825G0/C-IVS(B) is a specialised 2MP AI IP camera designed for accurate visitor counting and people flow analysis. It provides mor..
+1,163.00€
+VAT excl:1,163.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-New CCTV accessories
-Network Accessories');""> Quickview
-Network Accessories');" class="product-img ">
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
 New
 Brand: Hikvision
-Model: DS-3E1506P-EI
-Network Accessori
+Model: DS-2CD3641G2-IZS
+IP cameras');">Hikvision DS-2CD3641G2-IZS 4MP Motorized Varifocal IP Camera
+The Hikvision DS-2CD3641G2-IZS is a professional 4MP bullet-style IP camera designed for demanding indoor and outdoor video surveillance applications...
+235.00€
+VAT excl:235.00€
+Add to Cart "> Add to Cart
+Ask Question ">
+Ask Question
+IP cameras');""> Quickview
+IP cameras');" class="product-img ">
+New
+Brand: Hikvision
+Model: DS-2CD2T47G3-LIY
+IP cameras');">Hikvision DS-2CD2T47G3-LIY 4MP ColorVu 3.0 IP Bullet Camer

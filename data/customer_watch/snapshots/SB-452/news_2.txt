@@ -1,4 +1,4 @@
-# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-05T10:56:13Z · HTTP 200
 ESP | Latest News
 Scolmore Group Sites
 Click
@@ -132,13 +132,13 @@ of
 results
 No events found.
 Scolmore Group
+Ovia
 Elucian
 ESP
-Ovia
-Operations Warehouse - Scolmore
-Technical/Quality
-IT
 External Sales
+Technical/Quality
+Operations Warehouse - Scolmore
+IT
 Procurement
 Operations - Warehouse
 View vacancy's with other Scolmore Group companies or departments
@@ -151,8 +151,12 @@ Showing -
 to
 12
 of
-13
+15
 results
+Group Key Account & Specification Manager - Northern Ireland
+Find out more
+Product Design Engineer
+Find out more
 Replenishment Control Coordinator
 Find out more
 Inventory Cycle Count Colleague - x2
@@ -173,10 +177,6 @@ Group Key Accounts & Specification Manager - South West & South Wales
 Find out more
 Operations Manager
 Find out more
-Group Specification Manager - London
-Find out more
-Area Sales Manager - South West
-Find out more
 Prev
 Next
 1
@@ -186,7 +186,7 @@ Showing -
 to
 12
 of
-13
+15
 results
 Your trusted partner for innovative and advanced fire &
 security solutions, ensuring protection, peace of mind,

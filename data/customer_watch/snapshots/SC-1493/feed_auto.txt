@@ -1,4 +1,5 @@
-# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+Fri, 04 Dec 2026 07:02:14 +0000	Why proven wireless technology matters in Africa	https://www.duxbury.co.za/why-proven-wireless-technology-matters-in-africa/
 Wed, 02 Dec 2026 06:02:16 +0000	Duxbury expands WatchGuard firewall range for growing South African businesses	https://www.duxbury.co.za/duxbury-expands-watchguard-firewall-range-for-growing-south-african-businesses/
 Mon, 30 Nov 2026 05:49:19 +0000	SASE is becoming a sovereignty decision	https://www.duxbury.co.za/sase-is-becoming-a-sovereignty-decision/
 Mon, 23 Nov 2026 05:56:30 +0000	The help desk is now part of the security perimeter	https://www.duxbury.co.za/the-help-desk-is-now-part-of-the-security-perimeter/
@@ -8,4 +9,3 @@ Mon, 02 Nov 2026 10:07:51 +0000	The next network bottleneck is hiding in the upl
 Wed, 28 Oct 2026 07:51:59 +0000	The network should remember what happened before the engineer arrives	https://www.duxbury.co.za/the-network-should-remember-what-happened-before-the-engineer-arrives/
 Mon, 26 Oct 2026 07:07:04 +0000	Finding video evidence is becoming a language task	https://www.duxbury.co.za/finding-video-evidence-is-becoming-a-language-task/
 Mon, 19 Oct 2026 05:41:51 +0000	Your backups may survive while stolen credentials keep attackers inside	https://www.duxbury.co.za/your-backups-may-survive-while-stolen-credentials-keep-attackers-inside/
-Mon, 12 Oct 2026 05:37:31 +0000	Duxbury expands wireless portfolio with Ceragon solutions in Southern Africa	https://www.duxbury.co.za/duxbury-expands-wireless-portfolio-with-ceragon-solutions-in-southern-africa/

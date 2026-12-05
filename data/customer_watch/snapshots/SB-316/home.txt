@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -192,20 +192,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-48250
-Wi-Tek WI-PCES206-O:4x 100Mbps PoE Ports+ 2x 100Mbps RJ45, 60W O/D Switch IP65
+13940
+Qolsys PowerManage Kit: 1x Hub, 1x 4 Button Remote, 1x Cam PIR, 2x Pet PIR's
 POA
 More Info
-07167
-Procell Intense Alkaline: AA Batteries - Box of 24
+47970
+Wi-Tek WI-PS305GH: 4x 1000Mbps PoE Ports + 1x 1000Mbps RJ45, 40W
 POA
 More Info
-51240
-Watchman WM-ND4300-4K: 43" LED Monitor, TFT, Steel Case, VESA 400 x 400mm
+31370
+Watchman AJ-K102: Relay Switch 6V-36V DC
 POA
 More Info
-47890
-Wi-Tek Replacement Key for the WI-IOTBOXMINI
+48350
+Wi-Tek WI-CPE110-KIT V2:100Mbps PoE Ports, 2.4GHz, 1Km, 24V PoE, Bridge
 POA
 More Info
 Products

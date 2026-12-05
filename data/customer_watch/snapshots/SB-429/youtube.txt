@@ -1,4 +1,12 @@
-# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-429 murrelektronik.de · youtube · https://www.youtube.com/user/Murrelektronik · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-04T15:24:04+00:00	Murr Switches at SPS 2026	https://www.youtube.com/shorts/ivr0vi02Zuw
+2026-12-04T13:02:25+00:00	Our Automation Rockstars at SPS 2026 – Co-Creation live with Murr	https://www.youtube.com/shorts/nnGMLRQXLWI
+2026-12-04T12:56:58+00:00	Murr Automotive Solutions at SPS 2026	https://www.youtube.com/shorts/ryo7XeWYH3w
+2026-12-04T12:52:16+00:00	Murr Packaging Solutions at SPS 2026	https://www.youtube.com/shorts/aDSTy9rfySA
+2026-12-04T08:02:57+00:00	Murr Hybrid Wall at #SPS2026	https://www.youtube.com/shorts/hZXSKYsVO2U
+2026-12-04T07:59:42+00:00	Murr Coffee Bike at #SPS2026	https://www.youtube.com/shorts/ElaLA2riJCU
+2026-12-04T07:56:39+00:00	Copy of Digitaler Zwilling	https://www.youtube.com/shorts/vANfhKX6ZNk
+2026-12-04T07:53:15+00:00	Green Night Murr at SPS 2026	https://www.youtube.com/shorts/AHfM_TIfouU
 2026-12-03T16:17:02+00:00	uKonn-X Creaited Launch at SPS 2026	https://www.youtube.com/shorts/-SNL52N0xTk
 2026-12-03T16:02:46+00:00	uKonn-X Installation	https://www.youtube.com/shorts/bEfae9Apz5o
 2026-12-02T14:18:21+00:00	Partner Voices Episode 1: Herding x MURR	https://www.youtube.com/watch?v=JFj47QszPHA
@@ -6,11 +14,3 @@
 2025-05-28T08:10:56+00:00	Murrelektronik Connector Overview (with Subtitles)	https://www.youtube.com/watch?v=YJ_WJsVLVgo
 2025-05-12T13:48:41+00:00	Murrelektronik Steckverbinder	https://www.youtube.com/watch?v=F4wtz3L-RmY
 2025-05-12T13:00:17+00:00	Murrelektronik Connector Overview	https://www.youtube.com/watch?v=M6DivbrH5DE
-2025-02-11T15:03:54+00:00	Electric over pneumatics	https://www.youtube.com/watch?v=mO_bknB90mU
-2025-02-11T15:01:06+00:00	Machine Vision - Smart Installation Solutions by Murrelektronik	https://www.youtube.com/watch?v=eQhOdf5cw_k
-2025-02-11T14:51:46+00:00	Vario-X - Decentralized automation without control cabinets	https://www.youtube.com/watch?v=L_wr6xWCuAw
-2025-02-11T14:45:35+00:00	uKonn-X - The future of electrical installation by Murrelektronik	https://www.youtube.com/watch?v=PjialSVMIjA
-2025-02-11T14:42:40+00:00	Future of control cabinets	https://www.youtube.com/watch?v=WgaW-fm6otg
-2025-02-11T14:39:52+00:00	Connectors connect everything - Connectivity solutions by Murrelektronik	https://www.youtube.com/watch?v=xprPt_XE5Sc
-2024-11-29T15:10:23+00:00	Vario-X rivoluziona l'automotive: i bloccaggi elettrici sostituiscono la pneumatica!	https://www.youtube.com/watch?v=Rsj2u4bcWes
-2024-09-16T12:19:16+00:00	Ausbildung in der MurrAcademy	https://www.youtube.com/watch?v=p_2eBPpZx9Y

@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Fiberden
 Size Özel Fiyatlardan Yararlanmak İçin Bayimiz Olabilirsiniz!
 Siparişlerim/Kargo Takip
@@ -544,7 +544,7 @@ Fiber Adaptör SC/UPC (Duplex)
 % 0
 fiberden
 Fast Konnektör Sonlandırma Seti (28mm)
-1.114,36 TL KDV
+1.190,80 TL KDV
 Tükendi
 % 0
 fiberden

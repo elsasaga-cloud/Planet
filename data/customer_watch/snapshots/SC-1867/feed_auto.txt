@@ -1,13 +1,13 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+Sat, 05 Dec 2026 09:59:45 +0000	Cáp quang có những loại nào phổ biến hiện nay?	https://vienthonghanoi.vn/cap-quang-co-nhung-loai-nao-pho-bien-hien-nay/
+Sat, 05 Dec 2026 08:44:23 +0000	Tại sao nên sử dụng cáp quang thay cho cáp mạng đồng?	https://vienthonghanoi.vn/tai-sao-nen-su-dung-cap-quang-thay-cho-cap-mang-dong/
+Sat, 05 Dec 2026 07:24:55 +0000	Hàn cáp quang là gì? Quy trình hàn cáp quang	https://vienthonghanoi.vn/han-cap-quang-la-gi-quy-trinh-han-cap-quang/
+Fri, 04 Dec 2026 10:20:30 +0000	Phân biệt cáp quang có kim loại và không kim loại: Nên chọn loại nào?	https://vienthonghanoi.vn/phan-biet-cap-quang-co-kim-loai-va-khong-kim-loai-nen-chon-loai-nao/
+Fri, 04 Dec 2026 08:29:15 +0000	Cấu tạo lõi sợi quang G.652D là gì? Tìm hiểu chi tiết	https://vienthonghanoi.vn/cau-tao-loi-soi-quang-g-652d-la-gi-tim-hieu-chi-tiet/
+Fri, 04 Dec 2026 07:26:21 +0000	Cáp quang trong nhà và cáp quang ngoài trời khác nhau như thế nào?	https://vienthonghanoi.vn/cap-quang-trong-nha-va-cap-quang-ngoai-troi-khac-nhau-nhu-the-nao/
+Fri, 04 Dec 2026 04:09:26 +0000	Phụ kiện treo néo cáp quang gồm những loại nào? Công dụng và cách lựa chọn	https://vienthonghanoi.vn/phu-kien-treo-neo-cap-quang-gom-nhung-loai-nao-cong-dung-va-cach-lua-chon/
 Fri, 04 Dec 2026 03:01:49 +0000	Cách lựa chọn module quang SFP phù hợp với Switch	https://vienthonghanoi.vn/cach-lua-chon-module-quang-sfp-phu-hop-voi-switch/
 Fri, 04 Dec 2026 02:07:12 +0000	ODF khay trượt và ODF cố định khác nhau thế nào?	https://vienthonghanoi.vn/odf-khay-truot-va-odf-co-dinh-khac-nhau-the-nao/
 Thu, 03 Dec 2026 10:14:14 +0000	Module SFP Single Mode và Multimode khác nhau thế nào?	https://vienthonghanoi.vn/module-sfp-single-mode-va-multimode-khac-nhau-the-nao/
 Thu, 03 Dec 2026 10:02:45 +0000	Module SFP 20km, 40km, 80km khác nhau thế nào?	https://vienthonghanoi.vn/module-sfp-20km-40km-80km-khac-nhau-the-nao/
 Thu, 03 Dec 2026 07:12:14 +0000	Phân biệt tủ rack trong nhà và tủ rack ngoài trời	https://vienthonghanoi.vn/phan-biet-tu-rack-trong-nha-va-tu-rack-ngoai-troi/
-Thu, 03 Dec 2026 04:52:50 +0000	Cách lựa chọn ODF phù hợp cho hệ thống mạng	https://vienthonghanoi.vn/cach-lua-chon-odf-phu-hop-cho-he-thong-mang/
-Thu, 03 Dec 2026 03:01:43 +0000	Bán kính uốn cong của cáp quang và lưu ý khi thi công	https://vienthonghanoi.vn/ban-kinh-uon-cong-cua-cap-quang-va-luu-y-khi-thi-cong/
-Thu, 03 Dec 2026 01:43:34 +0000	Phân biệt ODF trong nhà và ODF ngoài trời dễ dàng và chi tiết	https://vienthonghanoi.vn/phan-biet-odf-trong-nha-va-odf-ngoai-troi-chi-tiet/
-Tue, 01 Dec 2026 08:08:17 +0000	Dây mạng Cat5 và Cat6 khác nhau thế nào? Cách lựa chọn	https://vienthonghanoi.vn/day-mang-cat5-va-cat6-khac-nhau-the-nao-cach-lua-chon/
-Tue, 01 Dec 2026 08:03:07 +0000	Converter quang 1 sợi và 2 sợi khác nhau thế nào?	https://vienthonghanoi.vn/converter-quang-1-soi-va-2-soi-khac-nhau-the-nao/
-Tue, 01 Dec 2026 03:21:10 +0000	Những yếu tố ảnh hưởng đến chất lượng cáp quang có thể bạn chưa biết?	https://vienthonghanoi.vn/nhung-yeu-to-anh-huong-den-chat-luong-cap-quang-co-the-ban-chua-biet/
-Tue, 01 Dec 2026 03:11:27 +0000	Hạt mạng Cat5e và Cat6 khác nhau thế nào? Cách lựa chọn phù hợp	https://vienthonghanoi.vn/hat-mang-cat5e-va-cat6-khac-nhau-the-nao-cach-lua-chon-phu-hop/

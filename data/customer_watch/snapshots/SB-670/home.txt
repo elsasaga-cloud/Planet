@@ -1,7 +1,7 @@
-# SB-670 monkas.com.tr · home · https://www.apronx.com.tr/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-670 monkas.com.tr · home · https://www.apronx.com.tr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 apronX
-USD: 51,00
-EUR: 55,20
+USD: 51,05
+EUR: 55,30
 KATEGORİLER
 Kameralar
 Solar 4G Kameralar
@@ -125,161 +125,162 @@ Kategoriler
 Yeni Ürünler
 YENİ
 No:
+6786
+Stok:
+500+
+onmi 1Tb 2,5" SataIII (6Gb/s) 550Mb/s/450Mb/s SSD Harddisk
+$250,00 + KDV
+12.762,50 TL + KDV
+YENİ
+No:
+6785
+Stok:
+800+
+Joysee 128Gb Micro SD A1 U3 TF Hafıza Kartı
+$45,00 + KDV
+2.297,25 TL + KDV
+YENİ
+No:
+6784
+Stok:
+1000+
+Joysee 64Gb Micro SD A1 U3 TF Hafıza Kartı
+$23,00 + KDV
+1.174,15 TL + KDV
+YENİ
+No:
+6782
+Stok:
+800+
+Joysee 32Gb Micro SD A1 U3 TF Hafıza Kartı
+$15,00 + KDV
+765,75 TL + KDV
+YENİ
+No:
+6781
+Stok:
+1000+
+onmi PG1-SC-12 Fiber Pigtail (SC/PC/SM/1 Core/0.9/LSZH/1m/G657 A1)
+$0,45 + KDV
+22,97 TL + KDV
+YENİ
+No:
+6780
+Stok:
+100+
+onmi fa705 10G SFP Single Mode LC 10Km
+$40,00 + KDV
+2.042,00 TL + KDV
+YENİ
+No:
 6776
 Stok:
 20+
 Hilook DVR-208G-K1(S) 8 Kanal HD1080P Lite h265 Pro+ 1Hdd Dvr
-$42,00 + KDV
-2.142,00 TL + KDV
+$85,00 + KDV
+4.339,25 TL + KDV
 YENİ
 No:
 6774
 Stok:
 20+
 Nivatech NTC-5220 5"li 5m Akım Korumalı Priz
-$11,75 + KDV
-599,25 TL + KDV
-YENİ
-No:
-6773
-Stok:
-20+
-Nivatech NTC-5220 5"li 3m Akım Korumalı Priz
-$10,25 + KDV
-522,75 TL + KDV
-YENİ
-No:
-6772
-Stok:
-20+
-Nivatech NTC-5220 5"li 2m Akım Korumalı Priz
-$9,00 + KDV
-459,00 TL + KDV
-YENİ
-No:
-6771
-Stok:
-50+
-Nivatech NTC-3220 3"lü 5m Akım Korumalı Priz
-$10,25 + KDV
-522,75 TL + KDV
-YENİ
-No:
-6770
-Stok:
-50+
-Nivatech NTC-3220 3"lü 3m Akım Korumalı Priz
-$8,75 + KDV
-446,25 TL + KDV
-YENİ
-No:
-6769
-Stok:
-50+
-Nivatech NTC-3220 3"lü 2m Akım Korumalı Priz
-$7,50 + KDV
-382,50 TL + KDV
-YENİ
-No:
-6767
-Stok:
-20+
-25*35*15 ABS Pano
-₺600,00 + KDV
+$25,00 + KDV
+1.276,25 TL + KDV
 Fırsatı Kaçırma!
 apronx apx-cr45 rj45 Pense Seti Cat5/Cat6/Cat7
 $19,00 + KDV
-969,00 TL+ KDV
+969,95 TL+ KDV
 apronx apx-4k105 1,5m 4K Ultra HD 2.0v Hdmi Kablo
 $3,00 + KDV
-153,00 TL+ KDV
+153,15 TL+ KDV
 Apronx apx-wsp464 9Mp AOV 4G 2 Solar Panel Üç Kamera PTZ
 $99,00 + KDV
-5.049,00 TL+ KDV
+5.053,95 TL+ KDV
 Apronx apx-wsp465 12Mp AOV 4G 2 Solar Panel Dört Kamera PTZ
 $115,00 + KDV
-5.865,00 TL+ KDV
+5.870,75 TL+ KDV
 Apronx apx-wsp368 12Mp AOV 4G Aydınlatma + 2 Solar Panel Dört Kamera PTZ
 $129,00 + KDV
-6.579,00 TL+ KDV
+6.585,45 TL+ KDV
 Joysee SW3 9Mp AOV 3.6mm 2x2.8mm Solar Wifi Üç Kamera 19IR+18Led PTZ
 $89,00 + KDV
-4.539,00 TL+ KDV
+4.543,45 TL+ KDV
 Joysee SW4 12Mp AOV 2X3.6mm 2x3.6mm 2x2.8mm Solar Wifi Dört Kamera 22IR+12Led PZ
 $99,00 + KDV
-5.049,00 TL+ KDV
+5.053,95 TL+ KDV
 onmi X10 Araç Kamerası Ön ve Arka 2K+1K 2 Kamera
 $75,00 + KDV
-3.825,00 TL+ KDV
+3.828,75 TL+ KDV
 onmi X13 Araç Kamerası Ön ve Arka 4K+2K+2K 3 Kamera
 $99,00 + KDV
-5.049,00 TL+ KDV
+5.053,95 TL+ KDV
 onmi X16 Araç Kamerası Ön ve Arka 4K+2K+2K+2K 4 Kamera
 $119,00 + KDV
-6.069,00 TL+ KDV
+6.074,95 TL+ KDV
 onmi X18 Araç Kamerası Ön ve Arka 4K+2K+2K 3 Kamera
 $110,00 + KDV
-5.610,00 TL+ KDV
+5.615,50 TL+ KDV
 onmi 5V-3A Araç Kamera Çakmaklık Adaptör
 $8,00 + KDV
-408,00 TL+ KDV
+408,40 TL+ KDV
 apronx RJ-45 Cat6 UTP Kırmızı Yeni Nesil Bottle Modular Plug (100 Adet)
 $9,00 + KDV
-459,00 TL+ KDV
+459,45 TL+ KDV
 apx-fa201-12 Fiber Pigtail (SC/PC/SM/1 Core/0.9/1.5metre /G652D)
 $0,45 + KDV
-22,95 TL+ KDV
+22,97 TL+ KDV
 apx-fa202-12 Renkli Fiber Pigtail (SC/PC/SM/1 Core/0.9/1.5m/G652D)
 $0,45 + KDV
-22,95 TL+ KDV
+22,97 TL+ KDV
 Apronx apx-wp363oz 9Mp 10x Zoom 2.8mm-12mm İki Kamera Wifi PTZ
 $75,00 + KDV
-3.825,00 TL+ KDV
+3.828,75 TL+ KDV
 Apronx apx-wp373oz 9Mp 10x Zoom 2.8mm-12mm İki Kamera Wifi PTZ
 $78,00 + KDV
-3.978,00 TL+ KDV
+3.981,90 TL+ KDV
 Apronx AX-BW122S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
 $30,00 + KDV
-1.530,00 TL+ KDV
+1.531,50 TL+ KDV
 Apronx AX-BW124S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
 $29,00 + KDV
-1.479,00 TL+ KDV
+1.480,45 TL+ KDV
 Apronx AX-BW121S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
 $29,00 + KDV
-1.479,00 TL+ KDV
+1.480,45 TL+ KDV
 Apronx AX-DN150S 2Mp 2.8mm Full Color Mikrofonlu Dome Ahd Kamera
 $25,00 + KDV
-1.275,00 TL+ KDV
+1.276,25 TL+ KDV
 Apronx AX-BN130 3Mp 3.6mm Full Color Mikrofonlu WIFI Kamera
 $39,00 + KDV
-1.989,00 TL+ KDV
+1.990,95 TL+ KDV
 Apronx AX-DN230 3Mp 3.6mm Full Color Mikrofonlu PTZ WIFI Kamera
 $42,00 + KDV
-2.142,00 TL+ KDV
+2.144,10 TL+ KDV
 Apronx BS420 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. Wifi Set
 $250,00 + KDV
-12.750,00 TL+ KDV
+12.762,50 TL+ KDV
 Apronx DS440 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. PTZ Wifi Set
 $275,00 + KDV
-14.025,00 TL+ KDV
+14.038,75 TL+ KDV
 Apronx BSM400 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. + 10" Lcd Wifi Set
 $350,00 + KDV
-17.850,00 TL+ KDV
+17.867,50 TL+ KDV
 Apronx DSM600 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. + 10" Lcd Wifi Set
 $450,00 + KDV
-22.950,00 TL+ KDV
+22.972,50 TL+ KDV
 Apronx apx-wsp242 6Mp 2.8mm 4G Solar Çift Kamera 19 Led PTZ
 $99,00 + KDV
-5.049,00 TL+ KDV
+5.053,95 TL+ KDV
 apx-utp24 24 Port UTP Blank (Boş) Patch Panel EUTP24
 $13,00 + KDV
-663,00 TL+ KDV
+663,65 TL+ KDV
 apx-utp24b 24 Port FTP24 Blank (Boş) Zırhlı Patch Panel EBUTP24
 $17,00 + KDV
-867,00 TL+ KDV
+867,85 TL+ KDV
 Apronx AX-N116 16 Kanal 4K Nvr Kayıt Cihazı
 $89,00 + KDV
-4.539,00 TL+ KDV
+4.543,45 TL+ KDV
 MAİL BÜLTENİ
 Kampanyalardan anında haber olmak için
 E-Posta Adresi

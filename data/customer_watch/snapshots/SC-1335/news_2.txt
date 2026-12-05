@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_2 · https://www.discomp.cz/default.asp?Show=WebNews&WenId=-1&WenTagC=wnNews · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1335 discomp.cz · news_2 · https://www.discomp.cz/default.asp?Show=WebNews&WenId=-1&WenTagC=wnNews · fetched 2026-12-05T10:56:13Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies

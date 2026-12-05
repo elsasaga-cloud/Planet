@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -40,7 +40,7 @@ Monitorovací soupravy
 Příslušenství ke kamerám
 Napájecí zdroje ,
 LCD monitory ,
-PoE Switche ,
+PoE switche ,
 Videozesilovače ,
 Video transformátory ,
 Testery, měřiče ,
@@ -209,18 +209,15 @@ UPS 1-fázové zdroje napájení ,
 UPS 3-fázové ,
 Příslušenství, prodlužovací kabely, lišty ,
 Akumulátory, přenosné nabíječky
-Síťové vybavení, hardware
-PLC adaptéry ,
-Přístupové body, opakovače ,
-Antény ,
-Patchcordy a příslušenství ,
-Síťové karty USB a PCI ,
-Microtik routery, desky routerů ,
-Routery ,
+Síťové prvky
 Switche ,
-Síťové optické kabely a moduly SFP ,
-Ubiquiti Networks, antény ,
-PoE napájení, adaptéry
+PoE Switche ,
+Routery ,
+LTE a 5G routery ,
+Access pointy ,
+WiFi extendery ,
+Wifi antény a bezdrátové spoje ,
+PoE injektory a adaptéry
 Pevné disky, USB klíče, paměťové karty
 Pevné disky ,
 Paměťové karty SD a micro SD ,
@@ -230,6 +227,7 @@ Bezpečnostní tokeny ,
 Externí boxy a pouzdra ,
 Média CD, DVD...
 Kabely, konektory a příslušenství
+Patchcordy a příslušenství ,
 Propojovací síťové kabely - Patchcordy ,
 Síťové kabely ,
 Konektory RJ45 ,
@@ -237,6 +235,7 @@ Spojovací zásuvky ,
 Keystony
 Optická síť
 Strukturovaná kabeláž ,
+Síťové optické kabely a moduly SFP ,
 SFP, mini GBIC, SFP+ moduly ,
 Svářečky vláknové optiky ,
 Optické měniče ,
@@ -272,9 +271,11 @@ Adaptéry pro notebooky ,
 Mikrofony ,
 Webkamery ,
 USB huby ,
+Síťové karty USB a PCI ,
 Paměti RAM ,
 Tašky a batohy
 Pracovní nástroje
+Přetahovací pera na kabely
 Elektronika Akumulátory FAV
 AGM baterie ,
 Gelové baterie ,
@@ -374,6 +375,9 @@ Elektrické príslušenstvo Zvodiče prepätia Zvodiče prepätia AC
 Automatizácia budov Príslušenstvo Montážny prvok
 IR osvetľovače pre uzavretý televízny okruh
 Relé pre automatizáciu budov
+Poplachové systémy Poplachové súpravy
+Audio/video Iné
+Stmievače pre automatizáciu budov
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -398,36 +402,36 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 534,20 Kč bez DPH
-5 486,38 Kč
+4 541,40 Kč bez DPH
+5 495,09 Kč
 Do košíku
 Kód: 9118
 Tip
 Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
 Skladem
 (12 ks)
-2 762,10 Kč bez DPH
-3 342,14 Kč
+2 761,20 Kč bez DPH
+3 341,05 Kč
 Do košíku
 Kód: 7872
 Akce
 Videointerkomová sada PHILIPS WelcomeEye Touch 531101
 Vyprodáno
-6 390 Kč bez DPH
-7 731,90 Kč
+6 389,10 Kč bez DPH
+7 730,81 Kč
 Do košíku
 Kód: 27271
 Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
 Skladem
 (9 ks)
-4 752,96 Kč bez DPH
-5 751,08 Kč
+4 751,95 Kč bez DPH
+5 749,86 Kč
 Do košíku
 Kód: 8807
 Tip
 VOLT Polska SINUSPRO-1000E 12V 700/1000W
 Skladem
-(10 ks)
+(9 ks)
 2 603,34 Kč bez DPH
 3 150,04 Kč
 Do košíku
@@ -442,7 +446,7 @@ Kód: 7870
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(>50 ks)
+(46 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
@@ -465,7 +469,7 @@ Kód: 29602
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(>50 ks)
+(46 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
@@ -473,8 +477,8 @@ Kód: 7871
 Tip
 Baterie VOLT POLSKA AGM OPTI 12V 100Ah
 Vyprodáno
-2 663,10 Kč bez DPH
-3 222,35 Kč
+2 662,20 Kč bez DPH
+3 221,26 Kč
 Do košíku
 Kód: 20405
 Tip
@@ -488,8 +492,8 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 534,20 Kč bez DPH
-5 486,38 Kč
+4 541,40 Kč bez DPH
+5 495,09 Kč
 Do košíku
 Kód: 9118
 Tip
@@ -517,14 +521,14 @@ Tip
 Měřidlo tloušťky nátěru DX-13-S-AL
 Skladem
 (31 ks)
-1 538,02 Kč bez DPH
-1 861 Kč
+1 529,75 Kč bez DPH
+1 851 Kč
 Do košíku
 Kód: 20995
 Tip
 Měřič tloušťky laku GL-2+ AL a FE
 Skladem
-(22 ks)
+(19 ks)
 644,63 Kč bez DPH
 780 Kč
 Do košíku
@@ -546,5 +550,4 @@ Skladem
 Do košíku
 Kód: 21686
 Nové články
-Jak doplnit otevírání dveří nebo branky kódem a čipem
-Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pok
+Jak doplnit otevírání dveří nebo branky kódem a 

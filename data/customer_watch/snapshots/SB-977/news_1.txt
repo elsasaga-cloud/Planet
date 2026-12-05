@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -40,7 +40,7 @@ Monitorovací soupravy
 Příslušenství ke kamerám
 Napájecí zdroje ,
 LCD monitory ,
-PoE Switche ,
+PoE switche ,
 Videozesilovače ,
 Video transformátory ,
 Testery, měřiče ,
@@ -209,18 +209,15 @@ UPS 1-fázové zdroje napájení ,
 UPS 3-fázové ,
 Příslušenství, prodlužovací kabely, lišty ,
 Akumulátory, přenosné nabíječky
-Síťové vybavení, hardware
-PLC adaptéry ,
-Přístupové body, opakovače ,
-Antény ,
-Patchcordy a příslušenství ,
-Síťové karty USB a PCI ,
-Microtik routery, desky routerů ,
-Routery ,
+Síťové prvky
 Switche ,
-Síťové optické kabely a moduly SFP ,
-Ubiquiti Networks, antény ,
-PoE napájení, adaptéry
+PoE Switche ,
+Routery ,
+LTE a 5G routery ,
+Access pointy ,
+WiFi extendery ,
+Wifi antény a bezdrátové spoje ,
+PoE injektory a adaptéry
 Pevné disky, USB klíče, paměťové karty
 Pevné disky ,
 Paměťové karty SD a micro SD ,
@@ -230,6 +227,7 @@ Bezpečnostní tokeny ,
 Externí boxy a pouzdra ,
 Média CD, DVD...
 Kabely, konektory a příslušenství
+Patchcordy a příslušenství ,
 Propojovací síťové kabely - Patchcordy ,
 Síťové kabely ,
 Konektory RJ45 ,
@@ -237,6 +235,7 @@ Spojovací zásuvky ,
 Keystony
 Optická síť
 Strukturovaná kabeláž ,
+Síťové optické kabely a moduly SFP ,
 SFP, mini GBIC, SFP+ moduly ,
 Svářečky vláknové optiky ,
 Optické měniče ,
@@ -272,9 +271,11 @@ Adaptéry pro notebooky ,
 Mikrofony ,
 Webkamery ,
 USB huby ,
+Síťové karty USB a PCI ,
 Paměti RAM ,
 Tašky a batohy
 Pracovní nástroje
+Přetahovací pera na kabely
 Elektronika Akumulátory FAV
 AGM baterie ,
 Gelové baterie ,
@@ -374,6 +375,9 @@ Elektrické príslušenstvo Zvodiče prepätia Zvodiče prepätia AC
 Automatizácia budov Príslušenstvo Montážny prvok
 IR osvetľovače pre uzavretý televízny okruh
 Relé pre automatizáciu budov
+Poplachové systémy Poplachové súpravy
+Audio/video Iné
+Stmievače pre automatizáciu budov
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -459,25 +463,25 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-273,28 Kč
-ENGO Controls E30NC-230 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 230 V, normálně uzavřený
-257,78 Kč
+274,50 Kč
+Dvoukanálové dálkové ovládání NICE ERA INTI2
+329,97 Kč
 OPTICKÝ KABEL DAC 12J
 14,19 Kč
+Adata Flash disk UR340 32GB USB3.2 Gen1 Black
+188,60 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-307 Kč
-ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
-249,38 Kč
+300 Kč
 Dálkové ovládání Echo Genius TX4 - 4 kanály
-228,86 Kč
+229,90 Kč
+ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
+250,47 Kč
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 2 646,27 Kč
-Dvoukanálové dálkové ovládání NICE ERA INTI2
-327,79 Kč
-Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
-58,76 Kč
-Signální svítilna SL9 3-fázový SCHELINGER
-67,10 Kč
+Ozubená tyč CAME M4x1000mm - kovová
+95,58 Kč
+Adata microSD Premier 128GB UHS1/CL10/A1+adaptér
+559 Kč
 Blog
 Výpis článků
 Jak doplnit otevírání dveří nebo branky kódem a čipem
@@ -491,4 +495,4 @@ Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
 Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadk...
 Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
 15.9.2026
-Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřeb
+Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotř

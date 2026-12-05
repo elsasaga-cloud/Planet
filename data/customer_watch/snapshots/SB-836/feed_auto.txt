@@ -1,4 +1,7 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-05T10:56:13Z · HTTP 200
+04.12.2026 10.56.52	Strømforsyning 24-29VDC, 75W	https://www.fiberworks.no/planet/mc-planet-pwr-75-24/str%c3%b8mforsyning-24-29vdc-75w-for-din-skinne-montasje-125x116x30-mm
+04.12.2026 09.38.34	Preterm SM G2 SUPRA SC/UPC-SC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-scu-scu-270/preterm-sm-g2-supra-sc-upc-sc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
+04.12.2026 09.27.30	Preterm SM G2 SUPRA LC/UPC-LC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-lcu-lcu270/preterm-sm-g2-supra-lc-upc-lc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 02.12.2026 09.41.12	Adapter hybrid SM/MM LC(F)-FC(F)	https://www.fiberworks.no/fiberworks-as/ada-lcufcuff/adapter-hybrid-sm-mm-lcf-fcf-lc-hunn-til-fc-hunn-sc-spx-footprint
 01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-pm-high-plus-/veex-fx82-opm-high-power-800-1700nm-50-til--plus-26dbm-lc-sc-st
 01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-ols--plus-26-50dbm-mm-850-1300nm-og-sm-1310-1550nm
@@ -60,8 +63,4 @@
 17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c57-a/sfp28-25gbase-lr-ddm-10km-cwdm-1571nm-13db-sm-alcatel
 17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c55-a/sfp28-25gbase-lr-ddm-10km-cwdm-1551nm-13db-sm-alcatel
 17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c53-a/sfp28-25gbase-lr-ddm-10km-cwdm-1531nm-13db-sm-alcatel
-17.11.2026 13.24.48	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c51-a/sfp28-25gbase-lr-ddm-10km-cwdm-1511nm-13db-sm-alcatel
-17.11.2026 13.24.48	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c49-a/sfp28-25gbase-lr-ddm-10km-cwdm-1491nm-13db-sm-alcatel
-17.11.2026 13.24.45	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c47-a/sfp28-25gbase-lr-ddm-10km-cwdm-1471nm-13db-sm-alcatel
-17.11.2026 09.03.05	Snor SM DPX Armert LC/UPC-LC/UPC 25 m	https://www.fiberworks.no/fiberworks-as/p-7a1-uay-lcu-lcu-25/snor-sm-dpx-armert-lc-upc-lc-upc-25-m-9-os2-g-dot-657-dot-a1-%c3%b83mm-gul-lszh-lc-uniboot
-13.11.2026 14.05.43	Patch MPO12(m) - MPO12(f), pol. B, 1
+17.11.2026 13.24.48	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c51-a/sfp28-25gbase-lr-ddm-10km-cwdm-1511nm-13db-s

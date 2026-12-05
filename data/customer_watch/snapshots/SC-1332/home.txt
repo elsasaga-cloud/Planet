@@ -1,11 +1,11 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Alarms & Security
 Wired Routers
+Alarms & Security
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
@@ -31,8 +31,8 @@ Login/Register
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Alarms & Security
 Wired Routers
+Alarms & Security
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
@@ -306,7 +306,7 @@ Ubiquiti UISP Wired 5 products
 Ubiquiti UISP Wave 60GHz 7 products
 Ubiquiti UISP Fibre 11 products
 Ubiquiti PoE injectors 6 products
-Ubiquiti Accessories 1 products
+Ubiquiti Accessories 2 products
 Shop All Ubiquiti Products
 Screwdrivers & Tool Sets 7 products
 Ratchet Sets 3 products

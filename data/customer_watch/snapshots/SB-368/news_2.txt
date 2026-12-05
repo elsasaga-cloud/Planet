@@ -1,4 +1,4 @@
-# SB-368 welotec.com · news_2 · https://welotec.com/en-us/blogs/knowledge · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-368 welotec.com · news_2 · https://welotec.com/en-us/blogs/knowledge · fetched 2026-12-05T10:56:13Z · HTTP 200
 Welotec Knowledge Center: Energy & Machinery Insights
 customer.current_location.name:
 customer.current_company.name:
@@ -178,6 +178,7 @@ azure
 cigre
 cloud
 connectivity
+copadata
 CyberResilienceAct
 cybersecurity
 edge
@@ -223,6 +224,17 @@ vpac
 vpac-alliance
 vpn
 webinar
+Zenon
+copadata
+substation
+substationautomation
+virtualization
+Zenon
+04 Dec, 2026
+Station-Level Virtualization Starts with the Platform Underneath
+Station-level virtualization is transforming how substations manage computing resources, redundancy, and long-term...
+0 min
+Continue reading
 IEC61850
 substation
 substationautomation
@@ -270,16 +282,6 @@ vpac-alliance
 11 Aug, 2026
 RSAPC Mk2 or RSAVP? Choosing the Right vPAC Platform for Your Substation
 Choosing between the RSAPC Mk2 and the RSAVP is not a matter of selecting the "better" platform, but the right platf...
-0 min
-Continue reading
-cigre
-IEC61850
-substation
-vpac
-vpac-alliance
-05 Aug, 2026
-What is the difference between vPAC, the vPAC Alliance, LF Energy, and SEAPATH?
-The terms vPAC, vPAC Alliance, LF Energy, and SEAPATH are often used together, but they describe very different thin...
 0 min
 Continue reading
 1

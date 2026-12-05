@@ -1,4 +1,4 @@
-# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Systemy zabezpieczeń i monitoringu CCTV - Sklep internetowy obserwuj.pl
 obserwujpl
 Zapraszamy na nasz kanał
@@ -326,8 +326,8 @@ Najciekawsze oferty w kategoriach
 Monitoring CCTV
 0
 -75%
-Kamera kopułka 6M DAHUA IPC-HDW1639T-A-IL-0280B-S6
-DH-1914
+Kamera tuba 6M DAHUA IPC-HFW1639TC-A-IL-0280B-S6
+DH-1967
 1/2.7" 6Mpx PS CMOS
 Technologia Dual Illumination
 Obiektyw 2.8mm

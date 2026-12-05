@@ -1,4 +1,5 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+Thu, 03 Dec 2026 07:12:18 GMT	[ipTIME 공유기] 특정 사이트만 허용하고 나머지 인터넷 차단하는 방법	https://iptime.com/support/faq/28044
 Thu, 03 Dec 2026 02:47:57 GMT	[ipTIME NAS] 통신사 공유기 사용 시 외부에서 NAS로 접속되지 않을 때	https://iptime.com/support/faq/28043
 Wed, 02 Dec 2026 05:21:20 GMT	[ipTIME Extender] ipTIME Ext 앱을 이용한 Extender 설정 방법	https://iptime.com/support/faq/28042
 Tue, 01 Dec 2026 07:27:31 GMT	[펌웨어] ipTIME 유무선 공유기 펌웨어 16.01.6 배포	https://iptime.com/notices/28040
@@ -48,4 +49,3 @@ Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME NAS] NAS 소음이 크거나 전기요금�
 Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME 공유기] 스마트TV가 와이파이에 연결되지 않거나 끊길 때	https://iptime.com/support/faq/27994
 Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME 공유기] 펌웨어 16 주요 기능 한눈에 보기	https://iptime.com/support/faq/27993
 Fri, 20 Nov 2026 02:03:43 GMT	[ipTIME NAS] 외부 접속 사용 시 보안 설정 체크리스트	https://iptime.com/support/faq/27992
-Fri, 20 Nov 2026 01:32:52 GMT	[ipTIME NAS] 3-2-1 백업으로 데이터 지키는 방법	https://iptime.com/support/faq/27991

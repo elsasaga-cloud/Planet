@@ -1,63 +1,108 @@
-# SC-345 pine-networks.com · home · https://pine-networks.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
-Home - Pine Networks
-Home
-Open Networking
-Products
-Access Routers
-Aggregation Routers
-Data Center Switches
-Campus & Management Switches
-MicroPlug OLT
-Network OS
-Services
-Professional Services
-Support
+# SC-345 pine-networks.com · home · https://pine-networks.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+Open Networking for Sovereign Infrastructure | Pine Networks
+Home Products ▾ Switching 1G
+2.5G
+10G
+25G
+100G
+400G
+800G
+See all →
+Routing Access Router
+Aggregation Router
+Core Router
+BGP Border Router
+MPLS PE
+See all →
+Network Operating System Enterprise SONiC
+IP Infusion OcNOS SP
+IP Infusion OcNOS DC
+RTBrick RBFS
+See all →
+OLT Ciena XGS-PON MicroPlug OLT
+See all →
+Services ▾ Network Audit Network Design Network Training
+About Resources ▾ SONiC Configuration Guide OcNOS Configuration Guide Customer Stories Blog IP Infusion OcNOS Video Tutorials News
+🇺🇸 🇫🇷
+Open networking · Sovereign infrastructure
+Your network. Your choice of hardware and software.
+We design, test, supply and support open networking for data centers, service providers and campus networks, with no vendor lock-in.
+Talk to a network engineer Explore products
+Hardware and software we build with
+Why open networking
+Separate the hardware from the software, and keep the control.
+01
+Choose every layer
+Whitebox switches and routers from 20+ vendors, with the network OS that fits: SONiC, OcNOS or RtBrick.
+02
+Keep control
+Open, standards-based technology. You set the roadmap and the timeline, not your vendor.
+03
+Change without starting over
+Replace the hardware or the software on its own, when it suits you. No forklift upgrades.
+Where we help
+Open networking for every part of your network
+All products →
+Switching Data center fabrics Leaf-spine switching from 1G to 800G, running SONiC on merchant silicon. Explore switching →
+Routing IP/MPLS and BGP Access, core and border routers for service providers and mobile backhaul. Explore routing →
+Access Broadband and fibre Open OLTs and broadband network gateways for fibre access networks. Explore OLT →
+Software Network operating systems Community and Enterprise SONiC, IP Infusion OcNOS and RtBrick, tested on the hardware. Compare network OSs →
+What we do
+From design to production, and every day after
+Network engineers first. One team from the first architecture discussion to long-term support.
+01 Design An architecture built around your requirements.
+02 Prove A proof of concept in a real environment, before you commit.
+03 Supply Hardware and software, tested together.
+04 Deploy Integrated into your existing network.
+05 Support Hardware and software support for the life of the network.
 Resources
-SONiC Video Tutorials
+Learn from our engineers
+All resources →
+SONiC Configuration Guide SONiC Third-Party Containers: Running a DHCP Server
+Run your own applications on Enterprise SONiC with the third-party container framework. This guide installs a dnsmasq DHCP server with tpcm, explains why DHCP broadcasts do not reach the switch CPU by default and how to activate the DHCP trap, and validates a full DHCP exchange with a MikroTik client.
+OcNOS Configuration Guide OcNOS IS-IS Route Leaking (Level-2 into Level-1)
+Leak a selected Level-2 prefix into Level-1 on IP Infusion OcNOS to steer traffic to a chosen exit, with an access list and real lab outputs.
+OcNOS Configuration Guide OcNOS IS-IS Multi-Topology Configuration (IPv4 and IPv6)
+Run separate IPv4 and IPv6 SPF calculations with IS-IS Multi-Topology on IP Infusion OcNOS, on a network where one link carries only IPv6.
+Is open networking right for your network?
+Tell us about your plans. One of our network engineers will help you work it out.
+Talk to a network engineer
+Common questions
+What is open networking? +
+Are open networking solutions ready for production networks? +
+Do I get support with open networking solutions? +
+Are there open networking solutions for IP/MPLS networks? +
+Can open networking work alongside my existing Cisco, Juniper or Arista network? +
+What types of networks can be built with open networking? +
+Will my team need new skills to run open networking? +
+Is open networking cheaper than proprietary networking? +
+What is the difference between Community SONiC and Enterprise SONiC? +
+How does open networking support digital sovereignty? +
+Can I test an open networking solution before deploying it? +
+Products
+Switching
+Routing
+Network Operating System
+OLT
+Network OS guide
+Services
+Network Audit
+Network Design
+Network Training
+Resources
 SONiC Configuration Guide
-OcNOS Video Tutorials
+OcNOS Configuration Guide
 Customer Stories
 Blog
+IP Infusion OcNOS Video Tutorials
 News
-Legal Information
-Products T&C
-Services T&C
+Company
+About
+Contact
 Privacy Policy
-Terms and Conditions
-Linkedin
-Youtube
-Search for:
+Terms & Conditions
+Product Sales Terms & Conditions
+Professional Services Terms & Conditions
+Pine Networks SAS | 45 Rue Frédéric Joliot Curie, 13013 Marseille | SIREN 902297795 | VAT FR48902297795
+Pine Networks © 2026. All Rights Reserved · Cookie settings
 Contact us
-High-performance,
-low-latency
-800 GbE switches for AI/ML
-High-performance, aggregation routers
-with 400 GbE ports
-Transform any SFP+ port into an XGS-PON OLT
-MircoPlug OLT in SFP+ form factor
-What we do? We design, integrate and deploy next-generation open networks for our clients.
-Our team designs and delivers integrated networking solutions by leveraging best-of breed software and hardware solutions from an ecosystem of vendors providing open, disaggregated and cost-effective technology. The end results are solutions that increase scalability, improve efficiency while reducing Total Cost of Ownership.
-Explore our solutions
-Design
-We design IP networks based on open and disaggregated solutions.
-Integrate
-We integrate the various components of software and hardware to deliver fully working solutions.
-Deploy
-We deploy solutions so our customers can focus on their core business.
-We specialize in
-Open Networking
-Break vendor lock-in, reduce TCO, have greater flexibility and accelerate innovation with solutions for IP/MPLS, Cloud/AI and enterprises networks.
-Network Monitoring
-Gain visibility, reduce the risk of human error and reduce OPEX with our network monitoring solution PMO designed and developed for open networks.
-Pine Networks works with top end providers
-Want to learn how we can help you transform you network?
-Contact Us
-+33 (0)1 88 94 77 04
-Email Us
-contact@pine-networks.com
-Address
-219 Grande Rue Garches,
-92380 FRANCE
-Linkedin-in
-Youtube
-Pine Networks © 2024. All Rights Reserved

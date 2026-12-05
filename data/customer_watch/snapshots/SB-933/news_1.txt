@@ -1,4 +1,4 @@
-# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-05T10:56:13Z · HTTP 200
 wifi6 MESH Router|AirLive|Managed Switch|5G|Your best choice of Smart Network Solution - News 鑫志科技
 Open Navigation Search
 AirCloud
@@ -51,12 +51,12 @@ AirCore Windows Updates
 Press Review and Award
 Event
 EDM
-AirCore Windows 2.19.13
-2026/12/02
+AirCore Windows 2.19.14
+2026/12/04
 AirCore Windows Updates
-AirCore Windows Companion 2.19.13 (2026-12-02)
-Fixed
-- Device list: Guided Setup Switch / Camera CGI buttons are scoped to the selected device; Config History columns widened; Group C/E sections collapse correctly in Basic mode; wrapped Config Versi
+AirCore Windows Companion 2.19.14
+What's fixed:
+- Login window: the On-Prem Server section is now reachable at smaller window sizes (the panel used to be hidden/unreachable in certain window sizes). Verified with real win98 screenshots before/after.
 Social
 Facebook
 Youtube

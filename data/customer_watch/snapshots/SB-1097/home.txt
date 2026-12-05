@@ -1,4 +1,4 @@
-# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Domů | Yatun.cz
 CZK
 EUR
@@ -147,28 +147,16 @@ Přepínače
 Řízené zásuvky
 WiFi
 Příslušenství
-Yubii (Z-Wave smarthome) Yubii centrály
-Aktory
-Topení a chlazení
-Detektory a senzory
-Ovladače
-Domovní videotelefon MyBell
-Yubii Smart home
-Rithum Rithum Switch
-Rithum Switch Pro
-Příslušenství pro Rithum
 Intesis Intesis řízení klimatizací
 Intesis konverze protokolů
 Termopohony Moehlenhoff
 Smart elektroinstalace FutureNow
-Smart Home Fibaro (výprodej)
 Shelly – WiFi Smart Home Retrofit
 Montáž na DIN lištu
 Měření spotřeby a výroby
 Senzory a Plug&Play
-Žárovky
 Příslušenství
-Shelly Wave
+Z-Wave doprodej
 Podpora
 Školení
 Získat

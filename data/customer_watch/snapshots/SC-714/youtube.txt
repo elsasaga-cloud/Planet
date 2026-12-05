@@ -1,4 +1,5 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-04T10:32:24+00:00	Вечный спор монтажников: за кем правда? 😏	https://www.youtube.com/shorts/qCQ5fSZpjUE
 2026-12-03T12:56:14+00:00	🚨 Тревогу нашли | А что было за несколько секунд до неё?	https://www.youtube.com/shorts/3EUBh4wWNr8
 2026-12-02T09:53:00+00:00	🔐 Два реле в вызывной панели: какие возможности они дают?	https://www.youtube.com/shorts/Vc3r_0VMJA8
 2026-12-01T11:00:29+00:00	🚘 Что делать, если фары засвечивают номер автомобиля? | Функция HLC	https://www.youtube.com/shorts/0rOL6FohmvM
@@ -13,4 +14,3 @@
 2026-11-12T09:55:11+00:00	Камера реагирует на всё? | Обычная детекция или умная аналитика🧑🏻‍💻	https://www.youtube.com/shorts/LOptRIAZRfU
 2026-11-11T09:57:30+00:00	Хотите стать сертифицированным специалистом Hikvision? Приглашаем вас на курс HCSA!	https://www.youtube.com/shorts/AOEJmujDrWU
 2026-11-10T10:32:03+00:00	Как получить обзор 180°: две камеры или одна панорамная?	https://www.youtube.com/shorts/J6yZ841Mqq4
-2026-11-09T10:35:02+00:00	Блок питания и кабель для электрозамка: 3 важных нюанса | Часть 2	https://www.youtube.com/shorts/UqzzTUwnO4o

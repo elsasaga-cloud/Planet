@@ -1,4 +1,5 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-04T14:00:30+00:00	PLC Mühürleme Nedir? Start Bırakılınca Motor Neden Durmaz?	https://www.youtube.com/shorts/HKm9Em7fy8k
 2026-12-02T14:00:33+00:00	PLC Bellek Adresleme Nedir? PLC Bilgiyi Nerede Tutar?	https://www.youtube.com/shorts/EI9Gd3eJwg4
 2026-11-30T14:00:19+00:00	4-20 mA Nedir? Akım Neden Sıfırdan Değil Dörtten Başlar?	https://www.youtube.com/shorts/tlGaHQELrX4
 2026-11-27T14:00:07+00:00	PLC Analog Giriş Nedir? PLC Basıncın Ne Kadar Olduğunu Nasıl Bilir?	https://www.youtube.com/shorts/CAqQzH7MqTw
@@ -13,4 +14,3 @@
 2026-11-09T14:00:18+00:00	PLC Tozda Çalışır mı? Endüstriyel PLC Neden Panoya Konur?	https://www.youtube.com/shorts/152f6iPUI48
 2026-11-07T14:00:26+00:00	PLC Nasıl Çalışır? Butonun Sinyali Valfe Nasıl Ulaşır?	https://www.youtube.com/shorts/2cxHfSZZIs4
 2026-11-05T14:00:08+00:00	PLC Nedir? Makinede Kararı Hangi Cihaz Verir?	https://www.youtube.com/shorts/j_JzgqLAlR8
-2026-03-04T12:12:55+00:00	Tedarik Zincirinde Veri Görünürlüğü Nasıl Sağlanır? | AVEVA PI System	https://www.youtube.com/watch?v=IjQTQhTE9vw

@@ -1,4 +1,4 @@
-# SB-1022 danbit.dk · home · https://danbit.dk/da/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1022 danbit.dk · home · https://danbit.dk/da/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Danbit - Leverandør af IT-produkter til professionelle
 Velkommen til DANBIT - Dansk Binær Teknik A/S
 B2B – Kun handel med virksomheder
@@ -40,21 +40,21 @@ Vi tilbyder blandt andet:
 - Projektstøtte og projektarbejde
 - Faglig support gennem hele projektforløbet
 Kontakt Os
-15U Støjsvag 19" rackskab, 650 x 650 mm udv. mål, lydsvag Fan + Digital temp. regulering, sort
-14.924,00 kr
-Armeret fiberkabel, Multi mode, SC-SC, 50m, 50/125my, OM3, Aquafarvet, LSZH
-1.457,00 kr
-Wi-Fi 7 5100MBPS Dual Band Access Point, udendørs, Eksterne antenner, PoE
-2.300,00 kr
-15,6" 12. gen. notebook, Intel® Alder Lake-processo, i5, TPM 2.0, RS232, 2xRJ45, 3xUSB 3.0, IP65 800Nits
-0,00 kr
-NVIDIA® Jetson AGX Orin™ AI Embedded Computer, 2x Isolated CAN Bus, NVIDIA Ampere™ arkitektur GPU med 56 Tensor Cores
-0,00 kr
-21,5" CPU I5, PCAP Panel PC FULD IP69K, SUS316/ASIS316 rustfrit stål 250 nits eller 1500 nits version
-0,00 kr
 32" IP66 TFT-skærm 6 sider IP66 tæt, Optical Bonded, PCAP touch, 1000 nits i rustfrit stål
 30.578,00 kr
+2 x 1-Way Digital I/O over Single Mode eller Multi Mode Fiberkabel (simplex - 1 fiber) (Dry contact)
+2.240,00 kr
+Wi-Fi 7 5100MBPS Dual Band Access Point, udendørs, Eksterne antenner, PoE
+2.300,00 kr
 13MP 4K Industrikamera Dual Band Wifi, POE, Fast fokus med M12 linsefatning
+0,00 kr
+IP68 anti-bakteriel silikonetastatur med Track Point - USB - LED baggrundslys, Nordisk tegnsæt
+836,00 kr
+NVIDIA® Jetson AGX Orin™ AI Embedded Computer, 2x Isolated CAN Bus, NVIDIA Ampere™ arkitektur GPU med 56 Tensor Cores
+0,00 kr
+Wi-Fi-kamera 13 MP (4K) farve med AR1335-sensor, PoE, HDR og lavlys
+0,00 kr
+21,5" CPU I5, PCAP Panel PC FULD IP69K, SUS316/ASIS316 rustfrit stål 250 nits eller 1500 nits version
 0,00 kr
 Erfaring & ekspertise
 50+ års erfaring med tekniske løsninger og rådgivning.
@@ -103,10 +103,6 @@ Alarm ved strømsvigt med TSV101 og en Teracom controller
 Få besked på e-mail eller SMS når strømmen går. TSV101 melder spændingsfald til en Teracom controller eller PLC. Til UPS og pumper og fjerne anlæg.
 Teracom løsninger
 Nye produkter
-RFID-kortlæser 125KHz / 13.56MHz Dual Frekvens, USB, 0-80mm Læseafstand
-700,00 kr
-Netværkskabel-tracer og tester til RJ45/RJ11 med anti-interferens, PoE-test og scanning
-1.250,00 kr
 Mini dome-netværkskamera 8MP, IR 15 m, fast linse 2.8 mm, mikrofon, IP66
 1.830,00 kr
 19 Open Frame Touch Monitor, TFT-LCD med projiceret kapacitiv touch, 1x DisplayPort, 1x HDMI®, 1x VGA
@@ -122,6 +118,10 @@ Ring +45 56 66 20 20 for pris
 13MP 4K Industrikamera Dual Band Wifi, POE, Fast fokus med M12 linsefatning
 Ring +45 56 66 20 20 for pris
 Blæserløs embedded PC ATEX Zone 2 Intel Core i3-N305, C1D2 certificeret, 2x 2.5GbE M12, -40 °C til 70 °C, 8-35V DC
+Ring +45 56 66 20 20 for pris
+Rugged 8 Tablet IP65, Intel Celeron N5100, 4G LTE, 1920x1200
+Ring +45 56 66 20 20 for pris
+Edge AI HPC-platform med AMD EPYC™ Embedded 8004, understøttelse af 4x dual-slot GPU, DDR5 ECC
 Ring +45 56 66 20 20 for pris
 Levering
 Salgs og leveringsbetingelser

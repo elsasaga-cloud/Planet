@@ -1,4 +1,5 @@
-# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-05T10:56:13Z · HTTP 200
+Fri, 04 Dec 2026 19:41:19 +0000	Bulk Ethernet Cable Buyer’s Guide: A 10-Point Checklist to Avoid Fake, CCA and Non-Listed Cable	https://52networks.com/bulk-ethernet-cable-buyers-guide/
 Thu, 03 Dec 2026 15:19:49 +0000	Cat5e vs Cat6 vs Cat6A: Which Ethernet Cable Should You Buy in 2026?	https://52networks.com/cat5e-vs-cat6-vs-cat6a-ethernet-cable/
 Wed, 02 Dec 2026 17:54:20 +0000	Cat6 Plenum Cable 1000ft Cost: 2026 Price Guide	https://52networks.com/cat6-plenum-cable-1000ft-cost/
 Tue, 01 Dec 2026 19:00:43 +0000	Solid Copper vs CCA Ethernet Cable: What’s the Difference and Why It Matters	https://52networks.com/solid-copper-vs-cca-ethernet-cable/
@@ -8,4 +9,3 @@ Thu, 26 Nov 2026 04:03:52 +0000	How to Build a Reliable Network Infrastructure f
 Wed, 25 Nov 2026 18:27:29 +0000	Ethernet Cable Fire Ratings Explained: CMP, CMR & More	https://52networks.com/ethernet-cable-fire-ratings/
 Mon, 23 Nov 2026 20:22:39 +0000	CMP vs CMR Cable: Key Differences Explained	https://52networks.com/cmp-vs-cmr-cable/
 Thu, 19 Nov 2026 15:33:23 +0000	Plenum vs Riser Cable: What’s the Difference?	https://52networks.com/plenum-vs-riser-cable/
-Wed, 18 Nov 2026 18:13:41 +0000	Cat6A Plenum 1000ft Cost: What to Expect in 2026	https://52networks.com/cat6a-plenum-1000ft-cost/

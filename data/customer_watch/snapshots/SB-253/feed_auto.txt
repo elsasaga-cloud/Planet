@@ -1,4 +1,4 @@
-# SB-253 provision-isr.com · feed_auto · https://provision-isr.com/feed/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-253 provision-isr.com · feed_auto · https://provision-isr.com/feed/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Fri, 04 Sep 2026 07:51:32 +0000	YouTube	https://provision-isr.com/news/youtube/
 Mon, 30 Nov 2026 07:00:53 +0000	Cybersecurity. Built In.	https://provision-isr.com/news/cybersecurity-built-in/
 Fri, 27 Nov 2026 07:32:16 +0000	Going Black	https://provision-isr.com/news/going-black/

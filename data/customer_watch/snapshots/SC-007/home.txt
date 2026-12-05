@@ -1,4 +1,4 @@
-# SC-007 bornelectronics.com · home · https://bornelectronics.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-007 bornelectronics.com · home · https://bornelectronics.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Home | Born Electronics
 Home
 About Us
@@ -64,6 +64,9 @@ Products
 Global Clients
 0
 Projects
+Quality & Standards
+Certified & Globally Compliant .
+Our networking hardware meets strict international safety, environmental, and quality compliance standards.
 Why Choose Born Electronics
 High-performance switches
 built for reliable

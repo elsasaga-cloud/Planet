@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-05T10:56:13Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -176,9 +176,12 @@ Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1821 result(s)
+1822 result(s)
 Loading...
-1821 result(s)
+1822 result(s)
+Success Stories
+Paket24 GmbH in Germany: Once a jumble of data, now a reliable data structure thanks to Odoo
+December 4, 2026
 Customer Reviews
 How Uinta Design Uses Odoo to Manage Custom Orders and Streamline Operations
 December 3, 2026
@@ -211,9 +214,6 @@ Built for Flight, Backed by Clarity: Orbital UAV and Odoo
 November 30, 2026
 Customer Reviews
 Pesados Maipú Drives Its Digital Transformation and Connects Its E-commerce with Odoo
-November 30, 2026
-Business Hacks
-How to do a fiscal year-end closing in Odoo: A guide to preparing your finances
 November 30, 2026
 1
 2

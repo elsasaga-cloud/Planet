@@ -1,4 +1,4 @@
-# SB-744 commandonetworks.com · news_2 · https://commandonetworks.com/portfolio · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-744 commandonetworks.com · news_2 · https://commandonetworks.com/portfolio · fetched 2026-12-05T10:56:13Z · HTTP 200
 COMMANDO Portfolio - Product Portfolio
 Quick Portfolio
 Filters
@@ -92,26 +92,6 @@ E3000-8XGP
 COMMANDO Soldier E3000 8x10GbE Full PoE/PoE+, 150W, 10GbE L3 Routing Switch
 E3000-24XGP
 COMMANDO Soldier E3000 24x10GbE Full PoE/PoE+, 450W, 10GbE L3 Routing Switch
-E1300-4G-2SFP
-COMMANDO Soldier E1300 4x1GbE, 2x1G SFP, L2+ Smart Managed Switch
-E1300-8G-2SFP
-COMMANDO Soldier E1300 8x1GbE, 2x1G SFP, L2+ Smart Managed Switch
-E1300-16G-2SFP
-COMMANDO Soldier E1300 16x1GbE, 2x1G SFP, L2+ Smart Managed Switch
-E1300-24G-2SFP
-COMMANDO Soldier E1300 24x1GbE, 2x1G SFP, L2+ Smart Managed Switch
-E1300-4GP-2G
-COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1GbE, 65W, L2+ Smart Managed Switch
-E1300-4GP-2SFP
-COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, L2+ Smart Managed Switch
-E1300-8GP-2G
-COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, L2+ Smart Managed Switch
-E1300-8GP-2SFP
-COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1G SFP, 96W, L2+ Smart Managed Switch
-E1300-16GP-2SFP
-COMMANDO Soldier E1300 16x1GbE Full PoE/PoE+, 2x1G SFP, 200W, L2+ Smart Managed Switch
-E1300-24GP-2SFP
-COMMANDO Soldier E1300 24x1GbE Full PoE/PoE+, 2x1G SFP, 300W, L2+ Smart Managed Switch
 IE3000-8G-4X
 COMMANDO Soldier IE3000 8x1GbE, 4x10G SFP+, L3 Industrial Routing Switch
 IE3000-24G-4X
@@ -148,6 +128,56 @@ E2000-24GP-8CF
 COMMANDO Soldier E2000 24x1GbE Full PoE/PoE+, 4x1GbE/4x1G SFP Combo, 450W, L2+ Managed Switch
 E2000-48GP-8CF
 COMMANDO Soldier E2000 48x1GBE PoE/PoE+, 4x1GbE/4x1G SFP Combo, 600W, L2+ Managed Switch
+E1300-4G-2SFP
+COMMANDO Soldier E1300 4x1GbE, 2x1G SFP, L2+ Smart Managed Switch
+E1300-8G-2SFP
+COMMANDO Soldier E1300 8x1GbE, 2x1G SFP, L2+ Smart Managed Switch
+E1300-16G-2SFP
+COMMANDO Soldier E1300 16x1GbE, 2x1G SFP, L2+ Smart Managed Switch
+E1300-24G-2SFP
+COMMANDO Soldier E1300 24x1GbE, 2x1G SFP, L2+ Smart Managed Switch
+E1300-4GP-2G
+COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1GbE, 65W, L2+ Smart Managed Switch
+E1300-4GP-2SFP
+COMMANDO Soldier E1300 4x1GbE Full PoE/PoE+, 2x1G SFP, 65W, L2+ Smart Managed Switch
+E1300-8GP-2G
+COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1GbE, 130W, L2+ Smart Managed Switch
+E1300-8GP-2SFP
+COMMANDO Soldier E1300 8x1GbE Full PoE/PoE+, 2x1G SFP, 96W, L2+ Smart Managed Switch
+E1300-16GP-2SFP
+COMMANDO Soldier E1300 16x1GbE Full PoE/PoE+, 2x1G SFP, 200W, L2+ Smart Managed Switch
+E1300-24GP-2SFP
+COMMANDO Soldier E1300 24x1GbE Full PoE/PoE+, 2x1G SFP, 300W, L2+ Smart Managed Switch
+E1100-5M-2X
+COMMANDO Scout E1100 5x2.5GbE, 2x10G SFP+, Multi-Gig Unmanaged Switch
+E1100-8M-2X
+COMMANDO Scout E1100 8x2.5GbE, 2x10G SFP+, Multi-Gig Unmanaged Switch
+E1100-8M-2XG
+COMMANDO Scout E1100 8x2.5GbE, 2x10GbE, Multi-Gig Unmanaged Switch
+E1100-16M
+COMMANDO Scout E1100 16x2.5GbE Multi-Gig Unmanaged Switch
+E1100-5MP-2X
+COMMANDO Scout E1100 5x2.5GbE Full PoE/PoE+, 2x10G SFP+, 75W, Multi-Gig Unmanaged Switch
+E1100-8MP-2X
+COMMANDO Scout E1100 8x2.5GbE Full PoE/PoE+, 2x10G SFP+, 150W, Multi-Gig Unmanaged Switch
+E1100-8MP-2XG
+COMMANDO Scout E1100 8x2.5GbE Full PoE/PoE+, 2x10GbE, 150W, Multi-Gig Unmanaged Switch
+E1100-16MP
+COMMANDO Scout E1100 16x2.5GbE Full PoE/PoE+, 290W, Multi-Gig Unmanaged Switch
+E1000-16P-4CF
+COMMANDO Scout E1000 16x100M Full PoE/PoE+, 2x1GbE/2x1G SFP Combo, 260W, Unmanaged Switch
+E1000-24P-4CF
+COMMANDO Scout E1000 24x100M Full PoE/PoE+, 2x1GbE/2x1G SFP Combo, 450W, Unmanaged Switch
+E1000-8GP-4CF
+COMMANDO Scout E1000 8x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 150W, Unmanaged Switch
+E1000-16GP-4CF
+COMMANDO Scout E1000 16x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 260W, Unmanaged Switch
+E1000-24GP-4CF
+COMMANDO Scout E1000 24x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 450W, Unmanaged Switch
+IE1000-4GP-2SFP
+COMMANDO Scout IE1000 4x1GbE Full PoE+, 2x1G SFP, Unmanaged Industrial Switch
+IE1000-8GP-2SFP
+COMMANDO Scout IE1000 8x1GbE Full PoE+, 2x1G SFP, Unmanaged Industrial Switch
 E300-5
 COMMANDO Scout E300 5x100M, Unmanaged Switch
 E300-8
@@ -235,44 +265,16 @@ SF100-16D
 COMMANDO SF100 16x100M, Desktop, Unmanaged Switch
 SF300-4P+2FE
 COMMANDO SF300 4x100M PoE/PoE+, 2x100M, Unmanaged Switch
-E1100-5M-2X
-COMMANDO Scout E1100 5x2.5GbE, 2x10G SFP+, Multi-Gig Unmanaged Switch
-E1100-8M-2X
-COMMANDO Scout E1100 8x2.5GbE, 2x10G SFP+, Multi-Gig Unmanaged Switch
-E1100-8M-2XG
-COMMANDO Scout E1100 8x2.5GbE, 2x10GbE, Multi-Gig Unmanaged Switch
-E1100-16M
-COMMANDO Scout E1100 16x2.5GbE Multi-Gig Unmanaged Switch
-E1100-5MP-2X
-COMMANDO Scout E1100 5x2.5GbE Full PoE/PoE+, 2x10G SFP+, 75W, Multi-Gig Unmanaged Switch
-E1100-8MP-2X
-COMMANDO Scout E1100 8x2.5GbE Full PoE/PoE+, 2x10G SFP+, 150W, Multi-Gig Unmanaged Switch
-E1100-8MP-2XG
-COMMANDO Scout E1100 8x2.5GbE Full PoE/PoE+, 2x10GbE, 150W, Multi-Gig Unmanaged Switch
-E1100-16MP
-COMMANDO Scout E1100 16x2.5GbE Full PoE/PoE+, 290W, Multi-Gig Unmanaged Switch
-E1000-16P-4CF
-COMMANDO Scout E1000 16x100M Full PoE/PoE+, 2x1GbE/2x1G SFP Combo, 260W, Unmanaged Switch
-E1000-24P-4CF
-COMMANDO Scout E1000 24x100M Full PoE/PoE+, 2x1GbE/2x1G SFP Combo, 450W, Unmanaged Switch
-E1000-8GP-4CF
-COMMANDO Scout E1000 8x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 150W, Unmanaged Switch
-E1000-16GP-4CF
-COMMANDO Scout E1000 16x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 260W, Unmanaged Switch
-E1000-24GP-4CF
-COMMANDO Scout E1000 24x1GbE Full PoE/PoE+, 2x1GbE+2x1G SFP, 450W, Unmanaged Switch
-IE1000-4GP-2SFP
-COMMANDO Scout IE1000 4x1GbE Full PoE+, 2x1G SFP, Unmanaged Industrial Switch
-IE1000-8GP-2SFP
-COMMANDO Scout IE1000 8x1GbE Full PoE+, 2x1G SFP, Unmanaged Industrial Switch
-AIR-WA150
-COMMANDO AirBULLET 150Mbps, 802.11n, Driver-Free, Wireless USB Adapter
-AIR-WA300
-COMMANDO AirBULLET 300Mbps, 802.11n, Driver-Free, Dual Internal Antenna, Wireless USB Adapter
-AIR-WA1300
-COMMANDO AirBULLET 1300Mbps, 802.11ac, Dual Band, Wireless USB 3.0 Adapter
-AIR-WA1800AX
-COMMANDO AirBULLET 1800Mbps, 802.11ax, Dual Band, Built-in FEM (PA+LNA), Wi-Fi 6 USB 3.0 Adapter
+AIR-AP300
+COMMANDO AirONE 300Mbps, 2.4GHz, 802.11n, MIMO, Indoor Access Point
+AIR-AP300-PRO
+COMMANDO AirPRO 300Mbps, 2x2 MIMO Omni Ant, Cloud Access Point
+AIR-AP1800AX
+COMMANDO AirX 1775Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
+AIR-AP3000AX
+COMMANDO AirX 2976Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
+AIR-AP3600BE
+COMMANDO AirX 3600Mbps, 802.11be, Multi-Gig 1x2.5Gbps, PoE & DC, FIT/FAT, Wi-Fi 7 Cloud Access Point
 AIRY-AP1200
 COMMANDO AirY 1200Mbps, 802.11ac Wave 2 MU-MIMO, Access Point
 AIRY-AP1500AX
@@ -281,6 +283,10 @@ AIRY-AP3000AX
 COMMANDO AirY 3000Mbps, 802.11ax OFDMA+MU-MIMO, WiFi 6 Access Point
 AIRY-AP5000MB
 COMMANDO AirY 5000Mbps, 2.5G 802.11be, 4K-QAM MLO MRU, WiFi 7 Access Point
+AIR-APO1200
+COMMANDO AirX 1200Mbps, 2.4GHz+5GHz 802.11ac Wave 2, 128 Users, Cloud Outdoor Access Point
+AIR-APO3000AX
+COMMANDO AirX 3000Mbps, 2.4GHz+5GHz 802.11ax, 128 Users, Wi-Fi 6 Cloud Outdoor Access Point
 AIRY-APO1200
 COMMANDO AirY 1200Mbps, 802.11ac, 360° Outdoor Access Point
 AIRY-APO3000AX
@@ -289,6 +295,10 @@ AIRY-APO3600MB
 COMMANDO AirY 3600Mbps, 2.5G 802.11be, 360° WiFi 7 Outdoor Access Point
 AIRY-APO3000MAX
 COMMANDO AirY 3000Mbps, 2.5G 802.11ax, IP67, 360° WiFi 6 Outdoor Access Point
+AIR-WB900-10K
+COMMANDO AirX 900Mbps, 5.8GHz, 17dBi, MU-MIMO 802.11ac Wave 2, P2P/P2MP, 10KM Wireless Bridge
+AIR-CPE1K+
+COMMANDO AirONE 1KM+, 300Mbps, 2.4GHz, 802.11n, MIMO, Wireless Bridge
 AIRY-WB300-1K
 COMMANDO AirY 300Mbps, 2.4GHz, 6dBi, 802.11n, P2P/P2MP, 1KM Wireless Bridge
 AIRY-WB900-3K
@@ -299,18 +309,7 @@ AIRY-WB900P-5K
 COMMANDO AirY 900Mbps, 5.8GHz, 14dBi, 802.11ac Wave 2, P2P/P2MP, PoE, Disp, 5KM Wireless Bridge
 AIRY-WB900-8K
 COMMANDO AirY 900Mbps, 5.8GHz, 18dBi, 802.11ac Wave 2, P2P/P2MP, 8KM Wireless Bridge
-AIR-AP300
-COMMANDO AirONE 300Mbps, 2.4GHz, 802.11n, MIMO, Indoor Access Point
-AIR-CPE1K+
-COMMANDO AirONE 1KM+, 300Mbps, 2.4GHz, 802.11n, MIMO, Wireless Bridge
-AIR-AP300-PRO
-COMMANDO AirPRO 300Mbps, 2x2 MIMO Omni Ant, Cloud Access Point
-AIR-AP1800AX
-COMMANDO AirX 1775Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
-AIR-AP3000AX
-COMMANDO AirX 2976Mbps, 802.11ax Wave 2, FIT/FAT, Wi-Fi 6 Cloud Access Point
-AIR-AP3600BE
-COMMANDO AirX 3600Mbps, 802.11be, Multi-Gig 1x2.5Gbps, PoE & DC, FIT/FAT, Wi-Fi 7 Cloud Access Point
-AIR-APO1200
-COMMANDO AirX 1200Mbps, 2.4GHz+5GHz 802.11ac Wave 2, 128 Users, Cloud Outdoor Access Point
-AIR-APO3000
+AIR-WA150
+COMMANDO AirBULLET 150Mbps, 802.11n, Driver-Free, Wireless USB Adapter
+AIR-WA300
+COMMANDO AirBULLET 300Mbps, 802.11n, Driver-Free, Dual Internal Antenna, Wireless USB A

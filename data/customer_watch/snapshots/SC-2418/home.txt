@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -17,9 +17,9 @@ All Categories
 Menu Close
 All Categories
 Back Antennas
-Back Omni Antennas (85) Directional Antennas (392) Sector Antennas (92) Antenna Accessories (275)
+Back Omni Antennas (87) Directional Antennas (398) Sector Antennas (92) Antenna Accessories (277)
 Wireless
-Back Point-to-Point (214) Point-to-Multipoint (164)
+Back Point-to-Point (222) Point-to-Multipoint (209)
 Wi-Fi
 Back Indoor Access Points (170) Outdoor Access Points (42) Wi-Fi Accessories (24)
 Networking
@@ -29,19 +29,19 @@ Back LTE/5G Routers & Gateways (212) Cellular Modems & Cards (21) Cellular Acces
 Power & PoE
 Back PoE Injectors & Midspans (308) Solar & Remote Power (147) Surge & Lightning Protection (435) Power Management (70)
 Cables & Connectors
-Back Ethernet Cables (101) Coaxial Cables & Jumpers (110) Fiber Optic Cables (78) Connectors & Adapters (187) Cable Management (80)
+Back Ethernet Cables (101) Coaxial Cables & Jumpers (110) Fiber Optic Cables (78) Connectors & Adapters (189) Cable Management (81)
 Mounting & Enclosures
-Back Mounts & Brackets (259) Enclosures (110)
+Back Mounts & Brackets (261) Enclosures (111)
 Voice & Conferencing
 Back IP Phones (197) PBX & Gateways (67) Conferencing (47) Paging & Intercoms (39) Voice Accessories (282)
 Surveillance & Security
-Back Cameras (319) NVRs & Storage (98) Access Control (96) Surveillance Accessories (135) Sensors & IoT (37)
+Back Cameras (319) NVRs & Storage (98) Access Control (97) Surveillance Accessories (135) Sensors & IoT (37)
 Audio
 Back Speakers (34) Amplifiers & Controllers (4) Audio Accessories (16)
 Tools & Testers
 Back Cable Tools (59) Testing & Diagnostics (20) Spectrum Analyzers (74)
 Accessories
-Back Licenses & Software (674) Warranties & Support Plans (339) Power Supplies & Adapters (134)
+Back Licenses & Software (681) Warranties & Support Plans (359) Power Supplies & Adapters (135)
 Wireless
 Your Premier Spot for UniFi Enterprise Products
 View the Full Collection

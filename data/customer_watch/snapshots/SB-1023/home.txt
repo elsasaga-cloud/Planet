@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -462,16 +462,32 @@ Cursos
 Log in
 Inscrever-se | Sou Empresa Profissional
 Ajuda
-Máquinas de Soldar Signal Fire
-Qual o modelo ideal para si?
-Descobrir mais
 Sinal Pro
 Multiswitches Signal Pro
 nova linha de multiswitches
 Descobrir mais
+Máquinas de Soldar Signal Fire
+Qual o modelo ideal para si?
+Descobrir mais
 Produtos recomendados
 Novos Produtos Novos itens
 Promoção Promoção
+Código: Q0635
+Ao carrinho
+Visualização
+Câmara IP dome Dahua IPC-HDW2449TH-S-LED-0280B-PROX (4 Mpix, 2,8 mm, 0,00007 lx, luz branca 20 m, WizColorX)
+€565.92
+Preço mais baixo anterior: €565.92
+€396.15
+€322.07 s/IVA
+Código: Q0786
+Ao carrinho
+Visualização
+Câmara IP Dahua IPC-HFW21249T-AS-IL-0280B-S2 (12 Mpix, 2,8 mm, 0,008 lx, IR 30 m, luz branca 30 m)
+€738.70
+Preço mais baixo anterior: €738.70
+€450.61
+€366.35 s/IVA
 Código: Q0772
 Ao carrinho
 Visualização
@@ -596,12 +612,4 @@ Preço mais baixo anterior: €74.11
 Código: R68508
 Ao carrinho
 Visualização
-Multiswitch Signal MRP-508 (5-in/8-out, caminho de TV terrestre passivo)
-€50.10
-Preço mais baixo anterior: €50.10
-€47.59
-€38.69 s/IVA
-Ver todos
-Na última Revisão Semanal
-HCF – 64 Tb/s ao longo de 1000 km à velocidade da luz no vácuo.
-No início de novembro de 2026, foi realizada na China uma transmissão de dados a uma distância superior a 1000 km, utilizando fibra de núcleo oco (HCF). Na experiência, levada a cabo pela China Telecom, Yangtze Optical Fibre e ZTE, f
+Multiswitch Signal MRP-508 (5-in/8-out, caminho de 

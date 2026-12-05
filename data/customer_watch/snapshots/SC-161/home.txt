@@ -1,4 +1,4 @@
-# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 2direct
 UNTERNEHMEN
 DE | EN
@@ -314,6 +314,7 @@ Kopfhörer
 Powerbanks
 Walkie Talkie
 Kamera
+Lautsprecher
 Hinweis: Preise werden erst angezeigt, sobald Sie Kunde und eingeloggt sind. Jetzt anmelden oder als Händler registrieren.
 Cookie-Einstellungen
 Diese Website benutzt Cookies, die für den technischen Betrieb der Website erforderlich sind und stets gesetzt werden. Andere Cookies, die den Komfort bei Benutzung dieser Website erhöhen, der Direktwerbung dienen oder die Interaktion mit anderen Websites und sozialen Netzwerken vereinfachen sollen, werden nur mit Ihrer Zustimmung gesetzt.

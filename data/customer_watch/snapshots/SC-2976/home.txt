@@ -1,4 +1,4 @@
-# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 TV Signal, CCTV & Wi-Fi Products - Blake UK
 Free delivery available
 Google Reviews 4.9
@@ -598,31 +598,15 @@ View All
 Kits
 Perfectly Curated Bundles for You
 View All
-Wi-Fi Kit For 4 Rooms - Wall Mountable
-WIFIKIT-WALL-4
+Aerial Fixing Kit For Wall Mounting - Up To 2 TVs
+AERIALKIT-WALL-2
 Perfect for residential DIY
+Full system for up to 2 TVs
 Pre-made kit
 Includes all necessary parts
-Comes with 4x 100m and 1x 3m CAT6 patch lead
-£673.18 Inc VAT
-£560.98 Exc VAT
-Add To Basket More Info
-TV Extension Kit - Add Another TV To Your System
-TVEXTKIT-1
-Perfect for residential DIY
-Pre-made kit
-£24.20 Inc VAT
-£20.17 Exc VAT
-Add To Basket More Info
-4G Wi-Fi/Mi-Fi Kit Featuring Router and MiMo Panel Antenna
-BLA4GROUTER-KIT
-4G Class 4 150Mbps Mi-Fi Router
-5G MiMo Cross Polarised Panel Antenna
-Suitable for Caravans, Motorhomes, Rural Areas
-Includes Internal Aerials, Patch Lead, PSU
-Easy Installation
-£202.76 Inc VAT
-£168.97 Exc VAT
+Comes with 3x 10m of RG6 cable
+£269.95 Inc VAT
+£224.96 Exc VAT
 Add To Basket More Info
 Pole Mount Adaptor Kit for BLCAB1 and BLCAB2 Enclosures Mounts cabinet...
 BLCABPOLE1-2
@@ -632,37 +616,51 @@ Mount on up to a 4in pole
 £23.33 Inc VAT
 £19.44 Exc VAT
 Add To Basket More Info
-Fibre Optical Tool Kit
-BFTL-KIT-1
-7 Piece Tool Kit
-Preparation
-Cleaning
-Fault finding and testing
-£90.30 Inc VAT
-£75.25 Exc VAT
+6 Pressed Chimney Full Kit
+CHIMNEYFIXKIT1A
+Kit to install an aerial on a chimney
+Chimney plate, pole & U bolts
+Ideal for temporary installs
+Suitable for TV & Wi-Fi aerials
+£15.18 Inc VAT
+£12.65 Exc VAT
+Add To Basket More Info
+Wi-Fi Kit For 4 Rooms - Wall Mountable
+WIFIKIT-WALL-4
+Perfect for residential DIY
+Pre-made kit
+Includes all necessary parts
+Comes with 4x 100m and 1x 3m CAT6 patch lead
+£673.18 Inc VAT
+£560.98 Exc VAT
+Add To Basket More Info
+Fibre Optical Isopropyl Alcohol Cleaning Kit
+BFHYG-KIT-1
+Contains 50 Sachet Wipes
+Includes 25 Cleaning Sticks
+High-Purity Solution
+Versatile Application
+Portable and Economical
+£72.62 Inc VAT
+£60.52 Exc VAT
 Add To Basket More Info
 New
 View All
 New
 Explore Our Latest Innovations
 View All
-3m Black Shielded CAT6 Patch Lead
-BLASFTP-030M-BLACK
-Efficient CAT6 networking
-Slim for tight spaces
-Gold-plated connectors
-Easy length identification
-Red ends for quick setup
-£4.36 Inc VAT
-£3.63 Exc VAT
+100m Ultra High Speed and Grade UHD/HDR/8K HDMI Fibre. V2.1 Full 48Gbp...
+PROHDFIB100M
+8K HDMI Fibre V2.1
+HDCP 2.2 HDR10 Active Fibre
+Full Dolby and eARC compatibility
+All previous HDMI versions compatible
+48Gbits high speed
+£299.92 Inc VAT
+£249.93 Exc VAT
 Add To Basket More Info
-One Gang Half Square Edge Faceplate
-BLA-MOD-1G-HALF-SQ
-Supports 1 half-width Euro Module
-Standard 1 gang format
-Industry-Standard white finish
-Square edge plate design
-£3.28 Inc VAT
-£2.73 Exc VAT
-Add To Basket More Info
-1-Way 48V to 24v PoE 30W Power Converte
+Blank Euro Module
+BLA-MOD-BLANK
+Blank Euro Faceplate Module
+Industry‑Standard white finish
+Universal fit via stan

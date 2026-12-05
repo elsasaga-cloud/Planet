@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-05T10:56:13Z · HTTP 200
 Blog de Todo Telecom: novedades del sector, eventos y cursos
 965 784 463
 Envío gratuito*
@@ -437,9 +437,9 @@ VIDEOCONFERENCIA
 VARIOS
 GRANDSTREAM
 Teléfono IP 2 cuenta SIP y 2 teclas de línea, x4 Teclas XML, 132 x 48 (2.21 ) LCD display.
-46,00 €
+47,50 €
 IVA no incl
-55,66 € IVA inc
+57,48 € IVA inc
 Movilidad
 MOVILIDAD
 TRACKERS

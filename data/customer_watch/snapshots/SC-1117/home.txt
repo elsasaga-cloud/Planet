@@ -1,6 +1,5 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
-JUEVES DE HIK-MASTERS | Soluciones de Asistencia que Cumplen con la Nueva Reforma Laboral — Únete aquí Ver más
 Productos
 0
 Noticias 0 Especiales
@@ -171,41 +170,40 @@ Carrito
 Productos
 Noticias
 Ver todas
-Nicolas · 6h · Videovigilancia
-El patio queda a color sin dejar la luz encendida toda la noche.
-La DS-2CE16K0T-LFS es bala TurboHD 3K (2960 x 1665) con lente de 2.8 mm y 104.9° de apertura. Dual Light: 30 m de IR y 20 m de luz blanca que entra al detectar movimiento, con 0.01 lux para color. Micrófono integrado sin cable extra, audio por Coaxitron, IP67 en metal de -40 a 60 °C y 12 Vcc a 3.3 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
-Conoce la bala TurboHD 3K con Dual Light
-Cesar · 6h · Control de Acceso
-Control de acceso inteligente para todo tu edificio.
-Conoce el producto
-Adrián · 6h · Redes
-El Wi-Fi del hotel no es tuyo. Tu red, sí.
-El UniFi Travel Router (UTR) se conecta a la red del hotel, del Airbnb o del evento y crea tu propia red privada. Con VPN WireGuard u OpenVPN, todo tu tráfico sale cifrado por tu gateway, como si estuvieras en la oficina. Tiene 2 puertos GbE, pesa 89 g y se alimenta por USB-C desde tu laptop o un power bank.
-Ideal para ejecutivos, técnicos de campo y equipos que viajan. Ya disponible en SYSCOM.
-Conoce el UTR que arma tu red donde llegues 2
-Gregorio · 9h · Telefonía IP
-El ruido de la oficina no desapareció. Solo dejó de entrar a la llamada.
-La familia Yealink UH34 —Mono y Dual, UC y Microsoft Teams, estándar y Lite— trae micrófono con cancelación de ruido, audio HD de banda ancha y brazo que gira 320°. La luz de ocupado avisa por ti, así que ya no tienes que hacer señas. Plug-and-play USB, de 84 a 118 g, con Active Protection. Ya disponibles en SYSCOM.
-Conoce la familia UH34 de Yealink
-Leopoldo · 9h · Audio e Intercom
-El teclado quedó a siete metros del equipo. Y funciona.
-El CA-USB3/AAE-25 de Kramer extiende USB 3.0 a 5 Gbps hasta 7.6 m (25 ft) sin perder señal: lleva los puertos de entrada y salida dentro del propio cable. Se alimenta del bus, sin fuente externa ni drivers, y su blindaje de pares 24/26/22 AWG aguanta el tendido por canaleta. Clasificación CM-c (ETL) para instalación en plafón. Solo datos, no carga.
-Conoce el USB que llega a 7.6 m sin perder señal
-Jorge · 11h · Energía Solar
-Una planta solar se cae por una conexión, no por el panel.
-Panduit cubre el balance del sistema de punta a punta: del módulo fotovoltaico a la línea de transmisión. Cinchos de nylon 6.6 con resistencia UV hasta 10 veces mayor, colgadores de alambre sin herramienta, lugs lay-in sin perforar y cable cleats certificados a IEC 61914. Cada conexión respaldada con garantía de 20 años.
-Descubre qué necesita cada etapa de tu planta solar
-Rafael · 12h · Redes
-El TX1000 no tiene que vivir sobre una repisa
-El kit MXRACKTX1K0 lleva el switch cnMatrix TX1000 a un rack de 19 pulgadas, con los herrajes y tornillería del fabricante. Instalación firme, ventilación correcta y puertos accesibles. El detalle que separa una instalación de una ocurrencia.
-Conoce el kit de rack MXRACKTX1K0
-Nicolas · 12h · Videovigilancia
-La luz blanca solo se enciende cuando alguien llega.
-La DS-2CD2347G3-LI2UY es turret IP de 4 MP (2688 x 1520) con lente fijo de 2.8 mm y 111° de apertura. Dual Light: 30 m de IR EXIR toda la noche y 30 m de luz blanca que se dispara con el evento para dar la toma a color. AcuSense 3.0 separa personas de vehículos y detecta cruce de línea, intrusión y cambio de escena. Doble micrófono con Smart PA, WDR 130 dB, PoE 802.3af, IP67 en metal de -30 a 60 °C.
-Conoce la turret que alumbra solo el evento
-Adrian · 1d · Audio e Intercom
-El intercom que se escucha sobre el tráfico
-Los Fanvil A11 y A11V entregan 90 dB a 1 metro con respuesta de 230 Hz a 15 kHz, más doble micrófono omnidireccional de 62 dBA y full-dúplex con cancelación de eco: la voz se entiende aunque haya motor, lluvia o viento. Acero inoxidable IP66 e IK10, de -40 a 70 °C. El A11V suma cámara 4 MP con IR y video H.264 hasta 2K.
-Escucha el audio de los Fanvil A11 y A11V
-Nicolas · 1d · Videovigilancia
-El disco se acababa a
+Albamaria · 11h · Data Center
+El cuello de botella no era la red. Era el disco.
+El NASync DXP480T Plus de UGREEN es all-flash: 4 ranuras M.2 NVMe PCIe 4.0, Intel Core i5-1235U de 10 núcleos, DDR5 hasta 64 GB, 10GbE y dos Thunderbolt 4 a 40 Gbps. Edición 4K directa desde el NAS, sin proxies ni esperas. Ya disponible en SYSCOM.
+Conoce el NAS all-flash de UGREEN
+Albamaria · 12h · Data Center
+UGREEN lanza la serie iDX: NAS con IA local, seis bahías y doble 10GbE
+Los dos modelos, iDX6011 e iDX6011 Pro, ejecutan el modelo de lenguaje dentro del equipo: los archivos no salen de la red de la empresa. Comparten 64 GB LPDDR5X, dos Thunderbolt 4, HDMI 8K y hasta 208 TB. Cambia el procesador: Core Ultra 5 en el 75781 y Core Ultra 7 con 96 TOPS en el 70785.
+Conoce la serie iDX de UGREEN
+Gregorio · 13h · Telefonía IP
+El micrófono antiruido no es para que tú escuches mejor. Es para que del otro lado no escuchen tu oficina.
+La familia YHS —YHS34 Mono, Dual y Lite, más los YHS36 E2— suma audio HD de banda ancha, altavoz de 20 Hz a 20 kHz y brazo flexible de 300°. ActiveProtection cuida el oído y las almohadillas son de cuero. Conexión QD a RJ9: entra en Yealink, Fanvil y Grandstream sin adaptador adicional. Ya disponibles en SYSCOM.
+Conoce la diadema que silencia tu oficina
+Nicolas · 13h · Videovigilancia
+La cámara te escucha y te contesta por el mismo cable.
+La DS-2CE17K0T-LTS es bala TurboHD 3K (2960 x 1665) con lente de 3.6 mm y 87° de apertura. Micrófono y bocina van integrados: audio de dos vías hasta 5 metros sin cable extra, con el grabador a 150 m de distancia. Dual Light suma 40 m de IR y 40 m de luz blanca que entra al detectar el evento. IP67 en metal, de -40 a 60 °C.
+Conoce la bala TurboHD que te escucha
+Jorge · 15h · Herramientas
+Cuatro líneas de iluminación LED, cada una con su nicho.
+Lithonia Lighting entra con paneles CPX de 6,563 lúmenes, alta bahía de hasta 187 LPW con IK10 y reflectores IP66 certificados DLC. Tecnolite suma reflectores LQ, UFO high bay, tubos T8 y downlights para interior y retail. JWJ cubre alumbrado público con fotocelda y modelos solares con sensor de movimiento. EPCOM Industrial, el interior económico por volumen.
+Explora las cuatro líneas de iluminación 1
+Jorge · 15h · Alarmas e Intrusión
+Akubela y Shelly ahora hablan el mismo idioma.
+La pantalla PS52V2D1US de Akubela integra dispositivos Shelly de forma nativa, junto con Lutron Caséta, RadioRA3, Somfy, Yale y Aqara. Akubela aporta el control integral —pantalla con ZigBee 3.0, cerraduras, termostato de fancoil y sensores—; Shelly, la automatización sin hub que entra detrás del apagador existente. Dos ecosistemas que antes se cotizaban por separado, ahora en un solo tablero.
+Conoce la integración Akubela + Shelly 1
+Yohana · 17h · Audio e Intercom
+Kit amplificador + 4 altavoces tipo plafón. Lo tienes listo para montar en tu tienda.
+El DS-QAE0KA60206-4 de Hikvision llega completo: amplificador DS-QAE0A60G1-VB con 2 canales de 30 W, salidas de 100/70 V y Bluetooth, más 4 altavoces DS-QAE0206G1-V de 6 W y 96 dB con abrazadera de resorte. Volumen independiente por zona y por micrófono: música y voceo por separado. Ya disponible en SYSCOM.
+Conoce el kit listo para tu tienda
+Cesar · 18h · Alarmas e Intrusión
+Conoce el USL-FOB: 2 km de alcance y un botón.
+El llavero de UniFi Protect usa tecnología SuperLink para armar, desarmar y ejecutar hasta 18 acciones programables desde 6 botones. Batería de 10 años, placas frontales intercambiables e integración directa con UniFi Protect.
+Conoce el USL-FOB
+Gregorio · 18h · Audio e Intercom
+En esa sala ya nadie pregunta "¿me escuchas?". Y no es por miedo.
+La Yealink MeetingBar A40 tiene 8 micrófonos MEMS que distinguen tu voz del ruido de fondo, doble lente de 48 MP en 4K a 60 fps y Android 13 para abrir Teams, Zoom o RingCentral sin computadora. Suma modo BYOD por USB-C, Wi-Fi 6, Bluetooth 5.0 y control remoto VCR11. Ya disponible en SYSCOM.
+Conoce la barra que silenció las juntas
+Nicolas · 20h · 

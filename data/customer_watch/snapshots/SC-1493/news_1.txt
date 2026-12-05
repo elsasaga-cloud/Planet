@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 News – Duxbury Networking
 Have Any Questions?
 011 351 9800
@@ -110,6 +110,10 @@ Home / News
 In the News
 Browse through our latest Press Pieces
 Join us on this journey of discovery and insight as we explore the latest news and navigate the ever-changing IT landscape together.
+Thought Leadership
+Why proven wireless technology matters in Africa
+December 4, 2026
+Duxbury Networking
 Press Release
 Duxbury expands WatchGuard firewall range for growing South African businesses
 December 2, 2026
@@ -154,86 +158,126 @@ Thought Leadership
 The next constraint on MSP growth is security operations
 September 29, 2026
 Duxbury Networking
-Press Release
-Duxbury brings new HPE Networking Instant On 1840 and 1940 switches to South Africa
-September 15, 2026
-Duxbury Networking
 1 2 3 ... 15
 Category
-Blog
+Press Release
++
+Thought Leadership
 +
 Topics
 Choose an option
-access point
+AFrica
+Agriculture
 AI
-Audiovisual
+AP on a Stick
 Axis
+Backhaul
+Bandwidth
 Bestpractice
-Blog
+Broadband
 Business
 Cambium
+Campus Networking
 Cellular Connectivity
+Ceragon Networks
 Channel
 Cloud
 Cloud Control
 cnMaestro
-Compass XR
 Cybersecurity
+Cynet
+Dark Web Monitoring
 Data Centre
 Device Management
-Dux in a Row
 Duxbury
 Duxbury Cybersecurity
-Duxbury Networking
+Duxbury Services
 Duxbury Surveillance
 Duxbury Wireless
 DuxNet
 DuxNet Premium
+endpoint
 Enterprise Networking
 Extreme
+Extreme Agent One
+Extreme Networks
+Extreme Platform One
+Farming
+FF Group
+fibre
+Firewall
+Firewalls
+fixed wireless
 Hanwha
+healthcare sector
 Home
-hospitality
+HPE
+HPE Aruba Central
 HPE Aruba Networking
+HPE Juniper Networking
+HPE Mist
+HPE Networking Instant On
+ICASA
 ICT Skills
-Installers
+Indoor Wireless
 Integrated Surveillance Solutions
+IoT
+IP-50CX
+IP-50EX
 Ironlink
-MarketApps
-Marketing
+ISP
+logistics Sector
+Masterclass
 MDR
+Mesh WiFi
+Mikrotik
+Milesight
 Milestone
+Mining
 MSP
 Netgear
-NETGEAR AV
 Network Management
-Next Business Day
 Nextivity
+Northwest Towers
+Outdoor Wireless
 Passive Wireless Survey
-Pre-sales support
+POPIA
 Predictive Wireless Survey
-Resellers
+Rajant
 retail sector
+SAFR
 SASE
 SDWAN
+Secure Gateways
+Security
+Self-driving Networks
 Services
-SFP
 signal boosters
 SMB
 SME
+Solar
 Sophos
-SSE
 Surveillance
 Surveillance Camera
 switches
+Tachyon
 Technical
 Technical Services
 Technical Support
+unified security platform
 User Experience Monitoring
+Velasea
+VMS
+VPN
+WAPA
+Watchguard
 wi-fi
+WiFi6
 WiFi7
 Wireless
 WISP
+XDR
+Zero Trust
 ZTNA
 Subscribe Here to Receive
 Weekly Email Communication

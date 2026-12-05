@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,44 +41,40 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-MEAN WELL HDR-60-15 Průmyslový zdroj na DIN lištu, 60W, 15V
-509 Kč bez DPH
-616 Kč s DPH
-DEYE DL1000B-ETH, Ethernetový USB Data logger
-1 205 Kč bez DPH
-1 458 Kč s DPH
-Hikvision IP dome kamera DS-2CD1147G3-LIU(2.8mm), 6Mpx, 2.8mm, ColorVu 3.0
-MEAN WELL SCP-50-12 Spínaný zdroj s funkcí nabíječky (UPS) 50W 13,8 V, box
-587 Kč bez DPH
-710 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,4m, Cat5e, modrý, 24 pack
-1 250 Kč bez DPH
-1 513 Kč s DPH
-Teltonika Security LT4, Dálkové ovládání
-430 Kč bez DPH
-521 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 1m, 50 pack
-2 694 Kč bez DPH
-3 260 Kč s DPH
-Ubiquiti Outdoor Long Range Endpoint
-2 224 Kč bez DPH
-2 691 Kč s DPH
-D-F16G Držák do racku pro TP-Link Fusion 2.5G
-599 Kč bez DPH
-725 Kč s DPH
-Cudy M1300S Wi-Fi Mesh System, AC1200, 2 pack
-1 914 Kč bez DPH
-2 316 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2743G2-LIZS2U(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, AcuSense, Černá
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 5m
-93 Kč bez DPH
-113 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý, 50 pack
-2 222 Kč bez DPH
-2 689 Kč s DPH
-Seagate HDD Barracuda, 3.5", 24TB, 512e, SATA
-22 161 Kč bez DPH
-26 815 Kč s DPH
+Hikvision DS-1279ZJ Prodlužovací trubka 250mm pro stropní konzole DS-1271ZJ
+Teltonika Security BP2VA, Bezdrátový vnitřní PIR detektor pohybu
+994 Kč bez DPH
+1 203 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 2m, Cat6A, bílý, 24 pack
+3 560 Kč bez DPH
+4 308 Kč s DPH
+DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
+16 114 Kč bez DPH
+19 498 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2067G3-LI2UY/SL(4mm), 6Mpx, 4mm, ColorVu 3.0
+MEAN WELL DDR-60L-24 Step-down měnič napětí DC/DC, 60W
+743 Kč bez DPH
+899 Kč s DPH
+MEAN WELL LAD-120D Průmyslový zdroj se zálohováním, 120W, 55.2V
+1 117 Kč bez DPH
+1 351 Kč s DPH
+Samsung 9100 PRO NVMe SSD, M.2, 2TB
+11 271 Kč bez DPH
+13 638 Kč s DPH
+MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, šedá
+1 758 Kč bez DPH
+2 127 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 10m
+120 Kč bez DPH
+145 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1643G2-LIZSU(2.8-12mm), 4Mpx, 2.8-12mm
+MEAN WELL HDR-150-12 Průmyslový zdroj na DIN lištu, 136W, 12V
+774 Kč bez DPH
+936 Kč s DPH
+Hikvision IP bullet kamera DS-2CD20123G2-LIUY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
+D-F13G Držák do racku pro TP-Link Fusion G+
+380 Kč bez DPH
+460 Kč s DPH
 Aktuality
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026

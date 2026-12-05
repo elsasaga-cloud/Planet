@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,50 +283,59 @@ Fiber Optics
 Security
 Telephones
 New Products
-Kaixuan KX EX2000PSA530 Explosion Proof Zoom Camera 5MP 30x 316L Stainless
-KX-EX2000PSA530-316L
-$6,572.50
-The Kaixuan KX-EX2000PSA530 is a 5MP explosion-proof zoom camera with 30x optical zoom, made from 316L stainless steel.5MP resolution with 30x zoomBracket and junction box included2T built-in...
+Intellinet 760461 LC to SC UPC Duplex Single Mode Fiber Patch Cable 4m Yellow
+760461
+$10.99
+$13.99
+Connect LC and SC fiber ports with this single mode duplex patch cord.LC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR riser-rated jacket4 m (13 ft),...
 Add to Cart
-Kaixuan KX EX600PW R Explosion Proof Thermal Camera Housing 304 Stainless
-KX-EX600PW-R
-$3,025.00
-The Kaixuan KX-EX600PW-R thermal camera housing is built from 304 stainless steel for hazardous and corrosive sites.Housing only, camera not includedGermanium window for thermal imagingInside size...
+Intellinet 760454 LC to SC UPC Duplex Single Mode Fiber Patch Cable 3m Yellow
+760454
+$9.99
+$12.99
+A 3 m (10 ft) duplex fiber patch cable for clean, low-loss connections between LC and SC equipment.LC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
-Kaixuan KX EX2000PSB Explosion Proof Camera Housing 304 Stainless
-KX-EX2000PSB
-$687.50
-The Kaixuan KX-EX2000PSB is an explosion-proof camera housing made from 304 stainless steel. It is supplied as a housing only, with no camera inside.Housing only, camera not includedOne M20 x 1.5...
+Intellinet 760898 LC to LC UPC Duplex Multimode OM5 Fiber Patch Cable 3m Green
+760898
+$27.99
+$34.99
+A 3 m (9.8 ft) OM5 duplex fiber patch cable for clean, low-loss connections between LC and LC equipment.LC to LC connectors, UPC polishMultimode, 50/125 µm, OM5DuplexBend-insensitive fiberWideband...
 Add to Cart
-Kaixuan KX EX707PW233 H Explosion Proof Helmet Detection Camera 2MP 33x Zoom 304 Stainless
-KX-EX707PW233-H
-$2,337.50
-The Kaixuan KX-EX707PW233-H is a 2MP explosion-proof camera from the KX-EX707 series, built with a 33x optical zoom lens for hazardous and corrosive locations.2MP resolution33x optical zoom...
+Intellinet 760447 LC to SC UPC Duplex Single Mode Fiber Patch Cable 2m Yellow
+760447
+$8.99
+$11.99
+Use this yellow single mode duplex jumper to patch LC to SC in racks, closets and fiber enclosures.LC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
-Kaixuan KX EX2000PSA530 Explosion Proof Zoom Camera 5MP 30x 304 Stainless
-KX-EX2000PSA530
-$5,747.50
-The Kaixuan KX-EX2000PSA530 is a 5MP explosion-proof zoom camera with 30x optical zoom, made from 304 stainless steel.5MP resolution with 30x zoomBracket and junction box included2T built-in...
+Intellinet 760881 LC to LC UPC Duplex Multimode OM5 Fiber Patch Cable 2m Green
+760881
+$20.99
+$26.99
+Patch LC fiber ports together with this OM5 multimode duplex cord.LC to LC connectors, UPC polishMultimode, 50/125 µm, OM5DuplexBend-insensitive fiberWideband multimode fiber (WBMMF)OFNR riser-rated...
 Add to Cart
-Kaixuan KX EX707PWG4 Explosion Proof IR Camera 4MP Varifocal 304 Stainless
-KX-EX707PWG4
-$1,237.50
-The Kaixuan KX-EX707PWG4 is a 4MP explosion-proof camera from the KX-EX707 series, built with a 2.8 to 12mm varifocal lens for hazardous and corrosive locations.4MP resolution2.8 to 12mm varifocal...
+Intellinet 760430 LC to SC UPC Duplex Single Mode Fiber Patch Cable 1m Yellow
+760430
+$7.99
+$9.99
+A 1 m (3.3 ft) duplex fiber patch cable for clean, low-loss connections between LC and SC equipment.LC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
-Kaixuan KX EX707PWHTD5 R Explosion Proof Thermal and Visible Dual Sensor Camera 304 Stainless
-KX-EX707PWHTD5-R
-$5,362.50
-The Kaixuan KX-EX707PWHTD5-R thermal and visible dual sensor camera is built from 304 stainless steel for hazardous and corrosive sites.5MP day camera with 8mm lens plus 256 x 192 thermal sensor (7mm...
+Intellinet 752589 LC to LC UPC Duplex Multimode OM4 Fiber Patch Cable 3m Aqua
+752589
+$28.99
+$36.99
+Patch LC fiber ports together with this OM4 multimode duplex cord.LC to LC connectors, UPC polishMultimode, 50/125 µm, OM4DuplexBend-insensitive fiberOFNR riser-rated jacketUniboot connector with...
 Add to Cart
-Kaixuan KX EX707PWG2 4G Explosion Proof 4G Camera 2MP Varifocal 304 Stainless
-KX-EX707PWG2-4G
-$1,650.00
-The Kaixuan KX-EX707PWG2-4G is a 2MP 4G explosion-proof camera from the KX-EX707 series, built with a 2.8 to 12mm varifocal lens for hazardous and corrosive locations.2MP resolution2.8 to 12mm...
+Intellinet 760874 SC to SC UPC Duplex Single Mode Fiber Patch Cable 10m Yellow
+760874
+$15.99
+$19.99
+A 10 m (33 ft) duplex fiber patch cable for clean, low-loss connections between SC and SC equipment.SC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
-Kaixuan KX EX1000PPS Explosion Proof Pan Tilt Housing 316L Stainless
-KX-EX1000PPS-316L
-$5,005.00
-The Kaixuan KX-EX1000PPS is an explosion-proof pan tilt housing made from 316L stainless steel. It is supplied as a housing only, with no camera inside.Housing only, camera not includedEndless 360...
+Intellinet 760867 SC to SC UPC Duplex Single Mode Fiber Patch Cable 7m Yellow
+760867
+$12.99
+$16.99
+Use this yellow single mode duplex jumper to patch SC to SC in racks, closets and fiber enclosures.SC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
 From our blog
 How to Install a Data Network: A Step-by-Step Guide
@@ -378,11 +387,11 @@ Brands
 Hammond
 New Tech Industries
 Klein Tools
+Intellinet
 Jonard
 Altronix
 Trendnet
 West Penn Wire
-Quest Manufacturing
 View All
 All Categories
 Telecom

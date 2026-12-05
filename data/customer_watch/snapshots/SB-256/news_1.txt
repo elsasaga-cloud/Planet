@@ -1,4 +1,4 @@
-# SB-256 tvprzemyslowa.pl · news_1 · https://uniforce.pl/news-pol.phtml · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-256 tvprzemyslowa.pl · news_1 · https://uniforce.pl/news-pol.phtml · fetched 2026-12-05T10:56:13Z · HTTP 200
 Uniforce - Aktualności - Elektroniczne systemy zabezpieczeń i drony
 zł
 Język i waluta:
@@ -6,7 +6,7 @@ pl | zł
 Dostawa do:
 Polska
 Waluta zł
-EUR (1 zł = 0.2251EUR)
+EUR (1 zł = 0.2248EUR)
 Zastosuj zmiany
 Zaloguj się Listy zakupowe 0
 Dodaj do nich produkty, które lubisz i chcesz kupić później.
@@ -80,6 +80,10 @@ Konto
 Ustawienia
 Zaloguj się Zarejestruj się Sprawdź status zamówienia
 Aktualności
+2026-12-04
+Relacja z Warsaw Security Expo 2026
+Pole zastosowań dronów z roku na rok poszerza się, wraz z rosnącymi możliwościami tych urządzeń. Równolegle, biznes i instytucje dostrzegają kolejne obszary efektywnego zastosowania bezzałogowców. Tę ekspansję widać także w branży zabezpieczeń.
+Czytaj więcej
 2026-11-26
 Wieża do monitoringu, drony i systemy monitoringu na Security Expo 2026
 Już w przyszłym tygodniu będziemy na Warsaw Security Expo – specjalistycznych targach branży systemów zabezpieczeń i ochrony, organizowanych w Ptak Warsaw Expo, największym centrum targowym w Europie Środkowej.
@@ -115,10 +119,6 @@ Czytaj więcej
 2026-02-20
 Na Drone World Expo pokażemy drony FPV, ISR - i nie tylko
 Od 3 do 5 marca w Nadarzynie pod Warszawą odbywać się będzie premierowe Drone World Expo - jedna z imprez targowych realizowanych pod szyldem Warsaw Security and Defence Expo. Będzie można na nich zapoznać się także z naszą ofertą - i porozmawiać z naszymi specjalistami.
-Czytaj więcej
-2025-11-26
-Na Security Expo 2025 pokażemy drony, wieżę do monitoringu i systemy optoelektroniczne
-Już w przyszłym tygodniu wybrane produkty z naszej oferty będzie można zobaczyć na żywo na warszawskich targach Security Expo. Pokażemy m.in. nowości w naszej ofercie, czyli drony Orqa i mobilny zestaw ochrony perymetrycznej Sentinel.
 Czytaj więcej
 1
 2

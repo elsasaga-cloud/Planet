@@ -1,4 +1,4 @@
-# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 STORDIS - Network People · Open By Design
 Test SONiC Download GNS3 VM
 Test OcNOS® Download VM
@@ -191,7 +191,7 @@ Hot 2.8K+ sold
 Compare
 Switch2Open S-SFP-25G-SR | 25G SR Open Standard SFP28 Transceiver
 Switch2Open 25G SFP SR Transceiver, Dual CDR, NRZ, 850 nm, LC-Duplex, Multimode, 100 m
-Hot 3.1K+ sold
+Hot 3.2K+ sold
 Select options
 Compare
 Enterprise SONiC Distribution by Broadcom | Network Operating System (NOS)

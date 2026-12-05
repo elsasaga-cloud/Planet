@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Alarm Absolon - dodavatel bezpečnostních technologií | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -34,57 +34,36 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Akce
-DS-PM501Z8T4
+DS-PK501LTM-HWE
 Hikvision
 Skladem
-AX HYBRID PRO expander; 8 zón; 4x PGM výstup
-Pro zobrazení ceny se přihlaste
-Akce
-JA-156E
-Jablotron
-Skladem
-Bezdrátová dotyková klávesnice s čtečkou - bílý Jablotron JA-156E
-Pro zobrazení ceny se přihlaste
-Akce
-RWX107DT
-RISCO
-Skladem
-Obousměrně komunikující venkovní bezdrátový PIR + MW detektor Risco se záclonovou charakteristikou s dosahem 12m. Napájení 1x baterie CR123A (v balení).
+AX HYBRID PRO drátová klávesnice s LCD displejem a čtečkou čipů.
 Pro zobrazení ceny se přihlaste
 Akce
 TALKVU
 Novinka
-DS-KV6114-ME1
+DS-KV6124-WBE1
 Hikvision
 Skladem
-IP videovrátník DS-KV6114-ME1 určený pro rodinné domy nebo menší objekty. Je to venkovní "villa" jednotka s kamerou, čtečkou karet a funkcí odemčení dveří - tedy moderní domovní telefon / dveřní videotelefon.
+IP videovrátník DS-KV6124-WBE1 určený pro rodinné domy nebo menší objekty. Je to venkovní "villa" jednotka s kamerou, čtečkou karet a funkcí odemčení dveří - tedy moderní domovní telefon / dveřní...
 Pro zobrazení ceny se přihlaste
 Akce
-TALKVU
-DS-KH8381-WTE1/Flush
+DS-PWA96-M-WE/BLACK
 Hikvision
 Skladem
-7" IP bytový monitor Hikvision DS-KH8381-WTE1 s kovovým rámem + box DS-KABH8380-G pro zápustnou montáž. Jedno fyzické tlačítko k otevírání dveří + dotykový displej. Lze propojit s APP HikConnect.
+HIKVISION AXpro DS-PWA96-M-WE v černé barvě, Bezdrátová ústředna, 96 vstupů, Wi-Fi, TCP/IP, GPRS/3G/4G, AES-128, Tri-X. 96 bezdrátových vstupů, Až 48 připojitelných bezdrátových klíčenek, 4 opakovače, 6...
 Pro zobrazení ceny se přihlaste
 Akce
-TALKVU
-DS-KV6114-E1
-Hikvision
+6701W/8
+Comelit
 Skladem
-IP videovrátník DS-KV6114-E1 určený pro rodinné domy nebo menší objekty. Je to venkovní "villa" jednotka s kamerou, čtečkou karet a funkcí odemčení dveří - tedy moderní domovní telefon / dveřní videotelefon.
+Barevný 4,3" monitor Mini se sluchátkem a 8-mi tlačítky pro systém Comelit Simplebus včetně terminálu 1214/2C. Bílé provedení, 8 dotykových tlačítek. Rozměry: 175x160x22mm.
 Pro zobrazení ceny se přihlaste
 Akce
-DS-PR531-3A
+DS-PC502S
 Hikvision
 Skladem
-AX HYBRID PRO napájecí zdroj 3A v boxu, prostor pro aku 7Ah
-Pro zobrazení ceny se přihlaste
-Akce
-TALKVU
-DS-KH8381-WTE1
-Hikvision
-Skladem
-7" IP bytový monitor Hikvision DS-KH8381-WTE1 s kovovým rámem pro povrchovou montáž. Jedno fyzické tlačítko k otevírání dveří + dotykový displej. Lze propojit s APP HikConnect.
+Komunikační 4G modul DS-PC502S pro ústřednu řady AX Hybrid Pro. Podpora SMS, hlasových hovorů a mobilních dat. Sloty SIM 2
 Pro zobrazení ceny se přihlaste
 Akce
 TALKVU
@@ -95,22 +74,47 @@ Skladem
 IP videovrátník DS-KV6114-MWBE1 určený pro rodinné domy nebo menší objekty. Je to venkovní "villa" jednotka s kamerou, čtečkou karet a funkcí odemčení dveří - tedy moderní domovní telefon / dveřní videotelefon.
 Pro zobrazení ceny se přihlaste
 Akce
-RWX350D
-RISCO
-Skladem
-Venkovní obousměrně komunikující bezdrátový PIR + MW detektor s pet imunitou, IP65
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PA502-128
+TALKVU
+Novinka
+DS-KV8114-NWQE1
 Hikvision
 Skladem
-AX PRO hybridní ústředna DS-PA502-128, 128 vstupů, 64 oblastí, PIR CAM: max 48, Klávesnice max 32, Ethernet 10/100 Mbps , Wi-Fi 2,4GHz 802.11b/g/n, 1x Tamper
+Venkovní dveřní stanice Hikvision DS-KV8114-NWQE1 kombinuje pokročilé technologie kontroly vstupu s AI funkcemi a několika způsoby autentizace.
 Pro zobrazení ceny se přihlaste
 Akce
-DS-PZ501SHL-P
+DS-KIS202T
+Hikvision
+1 823 Kč bez DPH
+3 647 Kč bez DPH
+Skladem
+Analogová sestava video interkomu Hikvision pro 1 uživatele. Venkovní tablo s pinhole 1/2.7" CMOS kamerou 1920x1080, barevný LCD monitor 7" s rozlišením 800x480. Povrchová montáž, propojení venkovní stanice...
+Do košíku
+Akce
+TALKVU
+DS-KH8381-TE1
+Hikvision
+EU sklad, obvykle 7-10 dnů
+7" IP bytový monitor Hikvision DS-KH8381-TE1 s kovovým rámem pro povrchovou montáž. Jedno fyzické tlačítko pro otevření dveří doplňuje 7" dotykový IPS displej. Monitor podporuje vzdálené ovládání...
+Pro zobrazení ceny se přihlaste
+Akce
+DS-PR531-3A
 Hikvision
 Skladem
-AX HYBRID PRO plastový box, prostor pro aku 7Ah, 2x slot na expandér
+AX HYBRID PRO napájecí zdroj 3A v boxu, prostor pro aku 7Ah
+Pro zobrazení ceny se přihlaste
+Akce
+RKZ 121
+ASITA
+Skladem
+Montážní krabice pod omítku s 8 pájecími dvojsvorkami Asita RKZ 121
+Pro zobrazení ceny se přihlaste
+Akce
+TALKVU
+Novinka
+DS-KV8114-NWE1
+Hikvision
+Skladem
+Venkovní dveřní stanice Hikvision DS-KV8114-NWE1 kombinuje moderní video interkom s pokročilými funkcemi kontroly vstupu. Nabízí 4MP kameru, více způsobů ověření uživatele.
 Pro zobrazení ceny se přihlaste
 dalsi
 Novinky
@@ -119,76 +123,77 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Novinka
-Nastavitelná rušička WiFi signálu
-Cyber
-Na objednání
-Nastavitelná rušička WiFi signálu (2.4G/5.8G)
+DS-2CD27123G2-LIZS2UY(2.8-12mm)OSTDBLACK
+Hikvision
+EU sklad, obvykle 7-10 dnů
+12MPx IP AcuSense hybridní venkovní dome kamera Hikvision s varifokálním objektivem 2,8 - 12 mm, CMOS 1/1.8", citlivost 0,005lux, 4608×2592@20fps, H.265+/H.265/H.264+/H.264, 120dB WDR, Přísvit LED i IR až 40...
 Pro zobrazení ceny se přihlaste
 Novinka
-HL GRIP1
-HL system
-Na objednání
-Úchytka svazku kabelů 42x33x62 mm, certifikováno dle ČSN 73 0895, max. zatížení: 1 kg kabelů/1 metr trasy, uchycení až po 60 cm, pozinkováno metodou Sendzimir, S
-Pro zobrazení ceny se přihlaste
-Novinka
-TL-SG116P
-TP-Link
+JB-TS-NTC10K
+Jablotron
 Skladem
-16-portový gigabitový switch TP-link, 16x PoE+ do max. výkonu 120W (30W na port), Extend mode 250m, prioritizace portů, izolace portů. Napájení 53.5V DC
+JB-TS-NTC10K Externí senzor pro termostaty Jablotron
 Pro zobrazení ceny se přihlaste
 Novinka
-HM-TD2618-7/G0/T1A
+DS-2CE60DF0T-PTLXTS(2.8mm)
+Hikvision
+Na objednání
+2MPx TVI ColorVu hybridní venkovní PT kamera Hikvision s fixním objektivem a ohniskovou vzdáleností 2.8mm. 0,001lux, 1920 x 1080 @25fps. Digitální WDR, 3D DNR, BLC, HLC. IR a bílý LED až do 40m. Mikrofon,...
+Pro zobrazení ceny se přihlaste
+Novinka
+TL-SX3008F
+TP-Link
+Na objednání
+8 portový řízený optický switch zajišťuje vysoce rychlé připojení přes 8 SFP+ slotů s rychlostí 10 Gb/s a přepínací kapacitou 160 Gb/s. 1x RJ-45 a 1x Micro-USB. Napájení 230V AC. Rozměry 440 × 180 × 44 mm.
+Pro zobrazení ceny se přihlaste
+Novinka
+Patch kabel CAT5E SFTP PVC 10m šedý snag-proof C5E-315GY-10MB
+Solarix
+Na objednání
+Stíněný patch kabel Solarix CAT5E SFTP PVC 10m šedý snag-proof
+Pro zobrazení ceny se přihlaste
+Novinka
+HM-TD2638-8/G1/T3Y
 Hikmicro
 EU sklad, obvykle 7-10 dnů
-Termální bi-spektrální IP venkovní bullet kamera Hikmicro s objektivy 6,9 a 8 mm, CMOS 1/2.7", 0,0089lux, 160 x 120@25 a 2688 x 1944@25fps. H.265/H.264, 120 dB WDR, 3D DNR, AGC, DDE a NETD, bílý LED i IR až...
+Termální bi-spektrální IP venkovní bullet kamera Hikvision s objektivy 7,6 a 4,3 mm, CMOS 1/2.7", 0,0089lux, 384 x 288@25 a 2688 x 1520@25fps. H.265/H.264, 120 dB WDR, 3D DNR, AGC, DDE a NETD, IR až 30 m. SD...
 Pro zobrazení ceny se přihlaste
 Novinka
-RackMount Kit-19
-TP-Link
-Skladem
-Sada TP-link RackMount Kit-19 pro montáž 19palcových přepínačů do racku a dalších kompatibilních produktů. Kit je vyrobený ze spolehlivých kovových materiálů, které jsou robustní a odolné, a instalace je...
+iDS-2CD7A86G2/LM-IZHSY(8-32mm)
+Hikvision
+Na objednání
+8MPx IP DeepinViewX DarkFighter 2.0 venkovní bullet kamera Hikvision s varifokálním objektivem 8-32 mm, CMOS 1/1.8", citlivost 0,002lux, 3840x2160@25fps, H.265+/H.265/H.264+/H.264, 140dB WDR, Přísvit IR až...
 Pro zobrazení ceny se přihlaste
 Novinka
-iDS-2CD5T47G2/V-XHSY(2.8mm)
+iDS-7204HQHI-M1/XT
 Hikvision
 Skladem
-4MPx IP DeepinViewX DarkFighter 2.0 hybridní venkovní bullet kamera Hikvision s monofokálním objektivem 2,8 mm, CMOS 1/1.8", citlivost 0,0005lux, 2688x1520@25fps, H.265+/H.265/H.264+/H.264, 140dB WDR,...
+Digitální smart AcuSense videorekordér Hikvision pro připojení až 4 analogových kamer (5MPx) a 1 IP kamery (6MPx). Maximálně lze připojit 6 IP kamer. 1x HDD SATA 10TB. H.265 Pro+/H.265 Pro. 1x VGA,1x HDMI...
 Pro zobrazení ceny se přihlaste
 Novinka
-HIK100E TWIN
+RW432KPP2
+RISCO
+Skladem
+Obousměrně komunikující bezdrátová LCD klávesnice Panda s proximity čtečkou 13,56MHz ISO 15693. Kompatibilní pouze s LightSYS Plus od verze 3.0.1 a LightSYS Air. Bílé provedení. Rozměry (vxšxh): 180x115x35mm...
+Pro zobrazení ceny se přihlaste
+Novinka
+Síťový kabel VDE 220/230V, 1,8 m (napájecí 2 piny)
+GEMBIRD
+47 Kč bez DPH
+Na objednání
+Kabel síťový 1,8m VDE 220/230V napájecí notebook 2 pin
+Do košíku
+Novinka
+HIK170NH ALU
 CSAT
 Skladem
-Konzole HIK100E TWIN sloužící k uchycení dvou Hikvision kamer. Možnost instalace s položkou Z75DV75 na stožár. Konzole je vyrobena z hliníku. Rozměry: 99 x 331 x 3mm. Kompatibilní s paticí: DS-1280ZJ-XS, DS...
+Distanční konzole pro kamery Hikvision - uchycení na zeď, možnost vertikální nebo horizontální montáže s odsazením: 170 mm. Stříbrné provedení.
 Pro zobrazení ceny se přihlaste
 Novinka
-DS-3E0524-E(C)
-Hikvision
-EU sklad, obvykle 7-10 dnů
-24 portový gigabitový neřízený switch Hikvision DS-3E0524-E(C) pro připojení až 24 IP zařízení současně při přepínací kapacitě 48Gbps. Dále tento model disponuje ochranou proti přepětí do 6kV. Napájení je...
-Pro zobrazení ceny se přihlaste
-Novinka
-HL TSA8x75
-HL system
+EAP683 LR
+TP-Link
 Na objednání
-Průvlaková kotva M8x75 mm, galvanicky pozinkováno, GZ
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-96128NXI-S24R
-Hikvision
-Na objednání
-Síťový videorekordér Hikvision pro připojení až 128 IP kamer s max. rozlišením 32MPx. Datová propustnost I/O 1280/1024 Mb/s. 24x HDD SATA až 20TB. H.265+/H.265/H.264+/H.264. Síťové připojení: 4x RJ-45 až...
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-2CD3746G3T-LIZSUY(27135)eF BLACK
-Hikvision
-Skladem
-4MPx IP hybridní DarkFighter 2.0 venkovní Dome kamera Hikvision s varifokálním objektivem 2.7-13,5mm, CMOS 1/1.8, citlivost 0,0008lux, 2688x1520@25fps, H.265+/H.265/H.264+/H.264/ MJPEG, Adaptivní 130dB WDR,...
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-3E1310P-EI/M
-Hikvision
-Skladem
-10 portový řízený PoE Switch s možností napájet až 8 IP zařízení současně do maximálního výkonu 60W, 30W/port dosah 100m, extend mode až 300m, avšak při rychlosti 10Mbps pro UTP Cat5E. Napájení je 54V DC se...
+Stropní WI-Fi Access Point TP-link EAP683 LR s rychlostí 1148 Mb/s na 2.4GHz pásmu a až 4804 Mb/s v pásmu 5 GHz, až 512 souběžných připojení.1x 2,5 Gigabit RJ-45, Omada SDN, Napájení PoE 802.3at / 12V DC
 Pro zobrazení ceny se přihlaste
 dalsi
 Reference

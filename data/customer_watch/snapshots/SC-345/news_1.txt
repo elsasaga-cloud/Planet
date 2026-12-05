@@ -1,144 +1,100 @@
-# SC-345 pine-networks.com · news_1 · https://pine-networks.com/blog/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-345 pine-networks.com · news_1 · https://pine-networks.com/blog/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Blog | Pine Networks
-Home
+Home Products ▾ Switching 1G
+2.5G
+10G
+25G
+100G
+400G
+800G
+See all →
+Routing Access Router
+Aggregation Router
+Core Router
+BGP Border Router
+MPLS PE
+See all →
+Network Operating System Enterprise SONiC
+IP Infusion OcNOS SP
+IP Infusion OcNOS DC
+RTBrick RBFS
+See all →
+OLT Ciena XGS-PON MicroPlug OLT
+See all →
+Services ▾ Network Audit Network Design Network Training
+About Resources ▾ SONiC Configuration Guide OcNOS Configuration Guide Customer Stories Blog IP Infusion OcNOS Video Tutorials News
+🇺🇸 🇫🇷
+← Resources Blog
+Search
+Filter Tags Advanced Ansible Automation Cisco EVPN-MPLS GNS3 Interoperability IP Infusion MPLS OcNOS Open Networking OSPF SONIC SR-MPLS Troubleshooting
+01
+Blog Introduction to Network Disaggregation
+The way businesses handle their network infrastructure is being revolutionized by Network Disaggregation. Heavy Reading defines disaggregation as the separation of networking equipment into functional components, including hardware components, as well as the separation of the software operating system from the underlying hardware on which it runs. The concept of disaggregation started in the cloud
 Open Networking
+02
+Blog Is Open / Disaggregated Networking for everyone?
+This article delves into the transformative impact of open networking, emphasizing that it's not solely confined to tech giants. By unraveling the history and experiences of notable industry players the piece underscores the versatility and benefits of the open networking model.
+Open Networking
+03
+Blog Setting up SONiC on GNS3
+In this article I will explain how to run SONiC on GNS3 so you can check out its functionalities.
+GNS3 SONIC
+04
+Blog A Beginner’s Guide to OcNOS OSPF Routing
+In this hands-on article we will explain how to configure OSPF dynamic routing protocol on the IP Infusion OcNOS Network Operating System. To set up OSPF routing between 2 OcNOS routers, you need to follow the below steps: First, drag 2 OcNOS routers onto your topology, configure them as needed (RAM, vCPUs…) and connect them
+OSPF OcNOS IP Infusion
+05
+Blog Configuring MPLS L3VPN on IP Infusion OcNOS
+In this hands-on article, we will have a look at MPLS L3VPN configuration on the IP Infusion OcNOS Network Operating System. Multiprotocol Label Switching (MPLS) has become a fundamental technology for modern networks, used by a wide range of organizations including Internet Service Providers, mobile operators and large enterprises. The main benefit of MPLS is
+Advanced OcNOS IP Infusion MPLS
+06
+Blog How to use tcpdump on OcNOS?
+How can I perform packet captures on OcNOS? tcpdump works directly on Layer 3 interfaces; on switchports, configure a sniff interface first.
+OcNOS IP Infusion Troubleshooting
+07
+Blog Interoperability IP Infusion OcNOS and Cisco IOS XE
+In our previous post we talked about interoperability between IP Infusion's OcNOS and Cisco IOS XR. To continue our interoperability testing, in this article, we examine how well IP Infusion's OcNOS and Cisco's IOS XE work together, testing key protocols like ISIS, Segment Routing MPLS, MP-BGP, L3VPN, EVPN/VPWS, and EVPN/VPLS. We'll start by setting up the
+OcNOS IP Infusion MPLS Interoperability Cisco EVPN-MPLS
+08
+Blog Interoperability between IP Infusion OcNOS and Cisco IOS XE
+In the ever-evolving landscape of networking technologies, the demand for flexibility, scalability, and cost-efficiency has driven the rise of disaggregated solutions. Network operators are increasingly embracing the disaggregated approach to leverage the advantages it offers. However, in order to seamlessly integrate disaggregated solutions with existing network infrastructures, interoperability becomes a paramount consideration. This is particularly
+OSPF OcNOS IP Infusion MPLS Interoperability Cisco
+09
+Blog Interoperability IP Infusion OcNOS and Cisco IOS XR
+In our latest lab experiment, we investigate the interoperability between the IP Infusion OcNOS and Cisco IOS XR. In this exercise we test interoperability of the following protocols: ISIS, Segment Routing MPLS, MP-BGP, L3VPN, EVPN/VPWS, and EVPN/VPLS.Below is an illustration of the lab setup used for testing: We will first start by configuring the IGP,
+OcNOS IP Infusion MPLS SR-MPLS Interoperability Cisco +1 more
+10
+Blog Automate IP Infusion OcNOS configuration with ANSIBLE
+This article from Pine Networks will help you to get started automating IP Infusion OcNOS configuration with ANSIBLE.
+OcNOS Ansible Automation
+11
+Blog Ansible: Automating a Multi-vendor Network
+In this article, I continue what we started in the previous article Getting started with Ansible: Automating OcNOS configuration. In addition to automating OcNOS configuration, I will look into automating Cisco configuration. Let’s first start by editing our hosts file so that we can reference our routers by names instead of Ip addresses. Next, we
+OcNOS Ansible Automation
 Products
-Access Routers
-Aggregation Routers
-Data Center Switches
-Campus & Management Switches
-MicroPlug OLT
-Network OS
+Switching
+Routing
+Network Operating System
+OLT
+Network OS guide
 Services
-Professional Services
-Support
+Network Audit
+Network Design
+Network Training
 Resources
-SONiC Video Tutorials
 SONiC Configuration Guide
-OcNOS Video Tutorials
+OcNOS Configuration Guide
 Customer Stories
 Blog
+IP Infusion OcNOS Video Tutorials
 News
-Legal Information
-Products T&C
-Services T&C
+Company
+About
+Contact
 Privacy Policy
-Terms and Conditions
-Linkedin
-Youtube
-Search for:
+Terms & Conditions
+Product Sales Terms & Conditions
+Professional Services Terms & Conditions
+Pine Networks SAS | 45 Rue Frédéric Joliot Curie, 13013 Marseille | SIREN 902297795 | VAT FR48902297795
+Pine Networks © 2026. All Rights Reserved · Cookie settings
 Contact us
-Blog
-Pine Networks > Blog
-Open / Disaggregated Networking Blog
-Hadi Choueiry
-January 25, 2024
-IP Infusion
-Interoperability IP Infusion OcNOS and Cisco IOS XE
-In our previous post we talked about interoperability between IP Infusion's OcNOS and Cisco IOS XR. To continue our interoperability testing, in this article, we examine how well IP...
-Continue Reading
-Hadi Choueiry
-December 28, 2023
-IP Infusion
-Interoperability IP Infusion OcNOS and Cisco IOS XR
-In our latest lab experiment, we investigate the interoperability between the IP Infusion OcNOS and Cisco IOS XR. In this exercise we test interoperability of the following protocols:...
-Continue Reading
-Hadi Choueiry
-October 25, 2023
-Technology Discussion
-Is Open / Disaggregated Networking for everyone?
-Generally, in the realm of technology and innovation, there are individuals who identify problems and devise solutions using different approaches. Then, there are the early adopters who embrace...
-Continue Reading
-Hadi Choueiry
-October 17, 2023
-Events
-Pine Networks at FRnOG 38
-Pine Networks at FRnOG 38We are thrilled to share our exciting experience at the recent FRnOG 38 , where Pine Networks joined forces with our partner, IP Infusion....
-Continue Reading
-Hadi Choueiry
-September 7, 2023
-Automation
-Ansible: Automating a Multi-vendor Network
-In this article, I continue what we started in the previous article Getting started with Ansible: Automating OcNOS configuration. In addition to automating OcNOS configuration, I will look...
-Continue Reading
-Hadi Choueiry
-July 2, 2023
-Automation
-Getting started with Ansible: Automating OcNOS configuration
-Ansible is a powerful automation tool used to streamline network management tasks. Ansible revolutionizes network management, automates routine operations, and enhances scalability. In this article, we will explore...
-Continue Reading
-Hadi Choueiry
-June 9, 2023
-Configuration Guides
-Interoperability between IP Infusion OcNOS and Cisco IOS XE
-In the ever-evolving landscape of networking technologies, the demand for flexibility, scalability, and cost-efficiency has driven the rise of disaggregated solutions. Network operators are increasingly embracing the disaggregated...
-Continue Reading
-Hadi Choueiry
-May 25, 2023
-Configuration Guides
-Setting up SONiC on GNS3
-Setting up SONiC on GNS3 In this article I will explain how to run SONiC on GNS3 so you can check out its functionalities. SONiC stands for Software...
-Continue Reading
-Hadi Choueiry
-May 8, 2023
-Configuration Guides
-Configuring MPLS L3VPN on IP Infusion OcNOS
-In this hands-on article, we will have a look at MPLS L3VPN configuration on the IP Infusion OcNOS Network Operating System. Multiprotocol Label Switching (MPLS) has become a...
-Continue Reading
-Hadi Choueiry
-April 10, 2023
-Configuration Guides
-A Beginner’s Guide to OcNOS OSPF Routing
-In this hands-on article we will explain how to configure OSPF dynamic routing protocol on the IP Infusion OcNOS Network Operating System. To set up OSPF routing between...
-Continue Reading
-Posts pagination
-1
-2
-Next
-Search Search
-Recent Posts
-Interoperability IP Infusion OcNOS and Cisco IOS XE
-Interoperability IP Infusion OcNOS and Cisco IOS XR
-Is Open / Disaggregated Networking for everyone?
-Pine Networks at FRnOG 38
-Ansible: Automating a Multi-vendor Network
-Recent Comments
-No comments to show.
-Archives
-January 2024
-December 2023
-October 2023
-September 2023
-July 2023
-June 2023
-May 2023
-April 2023
-March 2023
-Categories
-Automation
-Configuration Guides
-Events
-IP Infusion
-Technology Discussion
-Search for:
-Categories
-Automation
-Configuration Guides
-Events
-IP Infusion
-Technology Discussion
-Recent Posts
-Interoperability IP Infusion OcNOS and Cisco IOS XE
-January 25, 2024
-Interoperability IP Infusion OcNOS and Cisco IOS XR
-December 28, 2023
-Is Open / Disaggregated Networking for everyone?
-October 25, 2023
-Pine Networks at FRnOG 38
-October 17, 2023
-Ansible: Automating a Multi-vendor Network
-September 7, 2023
-Follow us
-Linkedin-in
-Youtube
-Pine Networks © 2024. All Rights Reserved

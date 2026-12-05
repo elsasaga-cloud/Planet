@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-05T10:56:13Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -119,6 +119,9 @@ Sale and delivery conditions
 Data protection policy
 For Slovakia and Czech Republic
 NEWS AND ARTICLES
+Expanded Beam Connectivity for Data Centres
+Discover how 3M™ EBO ferrules and SENKO XBO EZ-Way™ connectors reduce sensitivity to contamination and mechanical wear, supporting reliable connectivity in high-density optical networks.
+Read more
 Fiber Optic Rotary Joints for Demanding Environments
 Fiber Optic Rotary Joints (FORJs) enable continuous data transmission between stationary and rotating equipment. Discover their applications in defence, offshore, industry and automation.
 Read more
@@ -207,4 +210,4 @@ Training at 3M: Expanded Beam Optical 3M™ EBO Connector
 Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The training gives Foss the competence to assemble and deliver these advanced connectors directly from our own production.
 Read more
 Foss Fibre Optics Presented at Enforce Tac 2026
-Foss Fibre Optics participated in the Enforce Tac exhibition in Nuremberg, Germany, where the company presented its latest fiber optic solutions for tactical and defense applications. The event provided an opportunity to showcase specialized tec
+Foss

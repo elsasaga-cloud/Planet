@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -43,7 +43,7 @@ Routery (185)
 Routery ADSL (5)
 Światłowody (1709)
 Switche (684)
-Szafy rack 10/19 cali (503)
+Szafy rack 10/19 cali (504)
 Telewizja cyfrowa DVB-T (69)
 VoIP (78)
 Zasilanie (832)
@@ -135,7 +135,7 @@ Joinwit (2)
 Kemot (2)
 Kingston (12)
 Kruger&Matz (4)
-Lanberg (157)
+Lanberg (158)
 LeoLabs (8)
 LH (1)
 Logitech (2)
@@ -196,7 +196,7 @@ Tenda (222)
 Tinycontrol (71)
 Tonze (1)
 TotoLink (23)
-TP-Link (589)
+TP-Link (590)
 Tracer (11)
 Tracom (45)
 Trans-Data (16)
@@ -292,48 +292,48 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 More
 Promocje
 WYPRZEDAŻ
-USR-M300-EW (Ethernet+WiFi)
-490,77 zł z VAT
-629,99 zł
-399,00 zł netto
+MikroTik LDF 5 (RBLDF-5nD)
+158,67 zł z VAT
+180,39 zł
+129,00 zł netto
 szt
-Najniższa cena z 30 dni: 629,99 zł
-Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
-2,34 zł z VAT
-6,77 zł
-1,90 zł netto
-szt
-Najniższa cena z 30 dni: 6,77 zł
-Wisnetworks WIS-L5820S Sector Base Station
-479,70 zł z VAT
-719,55 zł
-390,00 zł netto
-szt
-Najniższa cena z 30 dni: 719,55 zł
+Najniższa cena z 30 dni: 180,39 zł
 WYPRZEDAŻ
-Teltonika RUTX08 router (RUTX08000000)
-613,77 zł z VAT
-766,36 zł
-499,00 zł netto
+MikroTik wAP ac LTE kit (wAPGR-5HacD2HnD&EC200A-EU)
+564,57 zł z VAT
+645,04 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 766,36 zł
-Przejściówka (beczka) N/m - N/m kątowe
+Najniższa cena z 30 dni: 645,04 zł
+Wisnetworks WIS-ANS5819-120 MIMO Sector
+307,50 zł z VAT
+460,51 zł
+250,00 zł netto
+szt
+Najniższa cena z 30 dni: 460,51 zł
+Uchwyt kablowy KO12, na przewód okrągły ø 12 mm
+6,03 zł z VAT
+10,46 zł
+4,90 zł netto
+szt
+Najniższa cena z 30 dni: 10,46 zł
+Pigtail N/m kątowe - RP-SMA/m kątowe (25 cm)
 12,18 zł z VAT
-18,08 zł
+27,96 zł
 9,90 zł netto
 szt
-Najniższa cena z 30 dni: 18,08 zł
-Grandstream GWN7052
-195,57 zł z VAT
-242,09 zł
-159,00 zł netto
+Najniższa cena z 30 dni: 27,96 zł
+Uchwyt kablowy KO16, na przewód okrągły ø 16 mm
+4,80 zł z VAT
+14,76 zł
+3,90 zł netto
 szt
-Najniższa cena z 30 dni: 242,09 zł
+Najniższa cena z 30 dni: 14,76 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
-1 297,26 zł z VAT
-1 054,68 zł netto
+1 302,00 zł z VAT
+1 058,54 zł netto
 szt
 NOWOŚĆ
 Teltonika ATC774 (ATC774-QMA50)
@@ -344,11 +344,6 @@ NOWOŚĆ
 Teltonika KeepCam (KEPCAMAAAA01)
 1 198,09 zł z VAT
 974,06 zł netto
-szt
-NOWOŚĆ
-TP-Link SG5452X
-3 602,67 zł z VAT
-2 929,00 zł netto
 szt
 NOWOŚĆ
 TP-Link SM9220-1M Omada QSFP28 100G Direct Attach Cable
@@ -371,9 +366,14 @@ TP-Link VIGI adapter VMB-350
 112,40 zł netto
 szt
 NOWOŚĆ
+Ubiquiti Basic Capacity 3.5" HDD, 4 TB (UACC-HDD-S-4TB)
+1 081,81 zł z VAT
+879,52 zł netto
+szt
+NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-7 959,13 zł z VAT
-6 470,84 zł netto
+7 978,59 zł z VAT
+6 486,66 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania
@@ -389,7 +389,4 @@ Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (netto)
-Poczta: zgodnie z cennikiem
-Zlokalizuj przesyłkę DHL
-Zlokali
+Paczkomat: od

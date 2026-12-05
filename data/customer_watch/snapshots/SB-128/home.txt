@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,83 +546,80 @@ See all
 
 -35%
 New
-Ubiquiti UVC-AI-PTZ-PRECISION-B UniFi AI PTZ Precision Black
-€3,317.36
-€5,103.63
-IP Cameras
-
-
-
-
-
-Add to cart
-New
-Seagate IronWolf ST6000VN001 internal hard drive 6 TB 5400 RPM 256 MB 3.5" Serial ATA III
-€246.43
-Hard drives
+Dahua DH-IPC-PFW31259SP-A180-E2-AS-PV-0280B-ATC Cámara IP…
+€444.92
+€684.50
+Bullet
 More information
 -35%
 New
-Axis 03066-002 X1100
-€30,768.78
-€47,336.58
-IP Cameras
+Dahua DH-IPC-PDW31259P-A180-E2-AS-PV-0280B-ATC Dahua WizSense 3…
+€444.92
+€684.50
+Domo
 More information
 -35%
 New
-Axis 03445-001 Lens M12 3.6 mm F2.0 IR 10 pcs
-€320.89
-€493.68
-Lenses
+Dahua DH-IPC-HFW7459Z1P-Z-PV-2712-X-ATC Dahua WizMind 7…
+€842.11
+€1,295.55
+Bullet
 More information
 -35%
 New
-Axis 03444-001 Lens M12 2.8 mm F2.0 IR 10 pcs
-€320.89
-€493.68
-Lenses
+Dahua DH-IPC-HFW7859Z1P-Z-PV-0832-X-ATC Dahua WizMind 7…
+€1,015.64
+€1,562.52
+Bullet
 More information
 -35%
 New
-Axis 03373-021 M3945-R RJ45 3.6 mm 10P
-€8,042.76
-€12,373.47
-IP Cameras
+Dahua DH-IPC-HFW7459Z1P-Z-PV-0832-X-ATC Dahua WizMind 7…
+€865.53
+€1,331.58
+Bullet
 More information
 -35%
 New
-Axis 03372-021 M3945-R RJ45 2.8 mm 10P
-€8,042.76
-€12,373.47
-IP Cameras
+Dahua DH-IPC-HFW7859Z1P-Z-PV-0856-X-ATC Dahua WizMind 7…
+€1,052.90
+€1,619.85
+Bullet
 More information
 -35%
 New
-Axis 03373-001 M3945-R RJ45 3.6 mm
-€804.42
-€1,237.58
-IP Cameras
+Dahua DH-IPC-HFW7459Z1P-Z-PV-0880-X-ATC Dahua WizMind 7…
+€903.85
+€1,390.53
+Bullet
 More information
 -35%
 New
-Axis 03375-021 M3945-R M12 3.6 mm 10P
-€8,042.76
-€12,373.47
-IP Cameras
+Dahua DH-IPC-HFW5859ZP-ZHE-PV-2712-PRO-ATC Dahua WizMind 5 IP…
+€578.14
+€889.45
+Bullet
 More information
 -35%
 New
-Axis 03372-001 M3945-R RJ45 2.8 mm
-€804.42
-€1,237.58
-IP Cameras
+Dahua DH-IPC-HFW5659ZP-ZHE-PV-2712-PRO-ATC Dahua WizMind 5 IP…
+€497.70
+€765.69
+Bullet
+More information
+-35%
+New
+Dahua DH-IPC-HFW5859ZP-ZHE-PV-0832-PRO-ATC Dahua WizMind 5 IP…
+€624.64
+€960.98
+Bullet
 More information
 Featured products
 See all
 
 
-Comelit KAE5064 AUDIO KIT 5 WIRE FOUR EXTRA-MINI HOUSINGS
-€158.99
+Comelit 6721W SIMPLEBUS2 MINI HANDS-FREE MONITOR
+€112.98
 Video intercoms/intercoms
 
 
@@ -631,18 +628,18 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Dsc PG8939 WIRELESS REMOTE WITH 4 BUTTONS
-€36.65
-€56.39
-Intrusion /Alarms
+Hikvision Value DS-2CE72UF3T-E(2.8MM) - Hikvision Turret HDTVI camera Turret HDTVI PRO Range,…
+€79.23
+€121.90
+Dome
 
 
 
 
 
 Add to cart
-Comelit 4888C SIMPLEBUS MIXER 1
-€139.98
+Comelit 4680C SIMPLEBUS AUDIO/VIDEO GROUP 1
+€215.99
 Video intercoms/intercoms
 
 
@@ -651,10 +648,10 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Hochiki ALN-EN(WHT) - Analog photoelectric smoke sensor, Twin LEDs allow a…
-€39.55
-€60.84
-Detectors
+Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
+€41.15
+€63.31
+Magellan
 
 
 
@@ -662,10 +659,10 @@ Detectors
 
 Add to cart
 -35%
-Hikvision DS-PDPG12P-EG2-WE PIR and glass breakage detector via…
-€70.44
-€108.37
-Intrusion /Alarms
+Hikvision Value DS-2CD1123G0E-I(2.8mm)(C) - Hikvision, Value range IP camera, Resolution 1080p,…
+€74.49
+€114.60
+Domo
 
 
 
@@ -673,21 +670,39 @@ Intrusion /Alarms
 
 Add to cart
 -35%
-HIKVISION Hiwatch HW-HWD-5104MH/T DVR 5 in 1 HiWatch from…
-€86.26
-€132.71
-XVR/DVR Recorders
+Dahua DHI-ASC4204B-S Dahua stand-alone access controller
+€133.22
+€204.95
+Controllers
 
 
 
 
 
 Add to cart
--45%
-Shelly SH-PRO-EM-50 - Shelly PRO EM, 50, Measures 2 channels / 2 x 50A clamp…
-€85.00
-€154.54
-SmartHome / home automation
+Auta 751851 NEOS MAX MONITOR - COAX
+€147.02
+Displays
+
+
+
+
+
+Add to cart
+-43%
+Anker - Soundcore SNC-SPACE-ONE-B - Soundcore Wireless Headphones by Anker, 55 hours of…
+€69.80
+€122.45
+Sound
+
+
+
+
+
+Add to cart
+Formuler Z11 Pro BT1 Receiver Media Streamer 4K Android OTT with Bluetooth Voice Remote Control
+€141.99
+Android TV / IPTV
 
 
 
@@ -695,32 +710,10 @@ SmartHome / home automation
 
 Add to cart
 -35%
-Hikvision DS-PDSMK-S-WE Photoelectric smoke detector via radio…
-€65.23
-€100.36
-Detectors
-
-
-
-
-
-Add to cart
--40%
-Fermax 2984 LOCK RELEASE MOD.8000N WITH CHAIN
-€39.93
-€66.55
-Locks/door openers
-
-
-
-
-
-Add to cart
--35%
-Network Optix NX-PROFESSIONAL - Network Optix, NX-Professional, License to record 1 IP…
-€116.13
-€178.67
-IP solutions
+Alcad MVC-141 Hands-free 4.3'' enara monitor captur
+€144.36
+€222.10
+Video intercoms/intercoms
 
 
 
@@ -870,4 +863,4 @@ Expiry
 Allow
 Language Selector
 PrestaShop
-Cookie we use to offer you the possibility to switch the language of our contents. If cookie is disabled you'll see the site in the original 
+Cookie we use to offer you the 

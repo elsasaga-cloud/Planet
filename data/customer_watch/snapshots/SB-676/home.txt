@@ -1,7 +1,7 @@
-# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Toptan Harddisk - Toptan Güvenlik Kamerası - Toptan Bilgisayar
-$: 50,96 TL
-€: 55,17 TL
+$: 50,98 TL
+€: 55,07 TL
 Bayi Giriş
 Bayimiz Olun
 İletişim
@@ -151,12 +151,12 @@ Bayi Girişi
 Bayimiz Olun
 Hakkımızda
 Bize Ulaşın
-1161,92 TL
+1162,26 TL
 1
 Hdmi Video Capture Type-C + Usb3.0 4K 30Hz Gri
 1 Adet x 22,80 $
 Toplam:
-1161,92 TL
+1162,26 TL
 SEPETİME GİT
 ALIŞVERİŞE BAŞLA
 TÜM ÜRÜNLER
@@ -453,58 +453,6 @@ MONİTÖR LCD ASKI APARATI 22'' 55cm Hareketli Tek Kol UFIX-22KH
 İndirimli Ürünler
 Tümünü İncele
 %0
-BİX EDGE1 AKSİYON KAMERASI
-1
-Sepete Ekle
-%0
-YILAN KAMERA 5 Metre
-20+
-Sepete Ekle
-%0
-OTOMATİK AEROSOL YANGIN SÖNDÜRME CİHAZI - YANGIN SÖNDÜRÜCÜ
-20+
-Sepete Ekle
-%0
-G13 PRO MİNİ RETRO DİJİTL KAMERA 1080P - ÇİFTLENSLİ DÖNER EKRAN
-3
-Sepete Ekle
-%0
-FRENZİ ŞARJLI SU TABANCASI
-10+
-Sepete Ekle
-%0
-FL-2055 4+2W Çift Renkli Panel
-20+
-Sepete Ekle
-%0
-FL-2057 17+6W Çift Renkli Panel
-20+
-Sepete Ekle
-%0
-12W YUVARLAK SIVA ÜSTÜ LED PANEL
-20+
-Sepete Ekle
-%0
-6W YUVARLAK SIVA ÜSTÜ LED PANEL
-20+
-Sepete Ekle
-%0
-YCL YMA-1030 1.5W MAT KROM SIVA ALTI KARE LED MERDİVEN ARMATÜRÜ
-20+
-Sepete Ekle
-%0
-YCL YMA-1020 1.5W MAT KROM SIVA ALTI KARE LED MERDİVEN ARMATÜRÜ
-20+
-Sepete Ekle
-%0
-FORLIFE FL-1837 5W DUBAI KRİSTAL CAM SPOT
-20+
-Sepete Ekle
-%0
-DAHUA 27" LM27-U200PM 1920x1080 HDMI/USB3.0 6GB/128GB ANDROID SMART MONITOR +WIFI +SPEAKER +PIVOT
-1
-Sepete Ekle
-%0
 Philips G314 Işıklı Kablolu Oyuncu Mouse
 5+
 Sepete Ekle
@@ -532,6 +480,58 @@ Sepete Ekle
 O-KAM 3023 3MP WIFI PTZ KAMERA 3.5'' 23 PCS DUAL LİGHT LED
 20+
 Sepete Ekle
+%0
+O-KAM 6015 6MP Dual Lens Wifi PTZ Cameras, 3.5 inch Dual Screen Image, 15Pcs Leds Dual Light
+20+
+Sepete Ekle
+%0
+O-KAM 4047 4MP Dual Lens Wifi PTZ Cameras, 2.5 inch Dual Screen Image, 7Pcs Leds Dual Light
+20+
+Sepete Ekle
+%0
+Everest EWR-N501 300Mbps 2.4GHz 1*WAN+1*LAN+WPS Router+AP+Repeater Wifi Range Extender
+4
+Sepete Ekle
+%0
+GV ADP FUJIA - unitech 12V 2A ADAPTÖR 2 AMPER TEYP FİŞLİ PLASTİK
+20+
+Sepete Ekle
+%0
+O-KAM 3037 6MP WIFI PTZ KAMERA
+1
+Sepete Ekle
+%0
+Nood The Flasher 2.0 IPL Tüy Azaltma Epilasyon Cihazı - Beyaz
+20+
+Sepete Ekle
+%0
+HIKVISION DS-2CD1043G2-LIUF 4MP 2.8MM LENS IP BULLET KAMERA
+10+
+Sepete Ekle
+%0
+O-KAM 3014 6MP Dual Lens Wifi Kamera
+20+
+Sepete Ekle
+%0
+O-KAM 9090 4G Solar Camera 6MP Dual Lens Alert PTZ (KOLİ 12 ADET)
+0
+Sepete Ekle
+%0
+AIO PC Turbox TAx1525 i5 9400 16GB DDR4 256GB SSD 23.8" All In One Bilgisayar ( B250 )
+0
+Sepete Ekle
+%0
+WİRELESS POWERBANK PROMASYON 10.000MAH GP180
+20+
+Sepete Ekle
+%0
+Avenir Av-c231 Siyah 1080p Araç Içi 3 Kameralı Lcd Ekranlı Gece Görüşlü , G-sensör , Geri Görüş Kamera
+20+
+Sepete Ekle
+%0
+O-KAM 3920 4G Solar Camera 6MP Dual Lens Alert PTZ
+3
+Sepete Ekle
 Çok Satılanlar
 PC HD 500GB 3.5 HARDDİSK
 PC HD 8TB SEAGATE ST8000DM004 BARRACUDA 7200RPM 256MB SATA HARDDISK
@@ -539,12 +539,12 @@ PC HD 8TB SEAGATE ST8000DM004 BARRACUDA 7200RPM 256MB SATA HARDDISK
 PC HD 1TB SEAGATE ST1000DM010 BARRACUDA 7200RPM SATA3
 Hikvision DS-2CD1021G2-LIUF Sabit Lens 2.8 mm Hibrit Light 2mp Ir Bullet Ip Kamera
 Hikvision DS-2CD1121G2-LIUF 2MP 2.8MM Akıllı Hibrit Işık Fixed Dome Network Kamera
+Dahua DHI-LM27-U200PM 27 Inc Monitör
 PC HD 4TB SEAGATE ST4000VN000 5900 rpm 64 MB Cache NAS DEPOLAMA HARDDİSK
 HILOOK IPC-B140HA-LUFC 4MP 2.8MM 30M COLORVU DUALLIGHT SESLI POE IP BULLET
-PC HD 1TB HARDDİSK HARDDİSK SATA
-GV HD 2TB WD 3.5 PURPLE SATA3 5400RPM 64MB 7/24 GUVENLIK WD23PURZ (3 YIL RESMI DIST GARANTILI)
-ZIMMER 20" HDMI VGA LED HD SES MONiTOR
 PC HD 4TB SEAGATE ST4000VX000 SATA III 6Gb/s 5900 RPM 64MB GÜVENLİK HARDDİSK
+PC HD 1TB HARDDİSK HARDDİSK SATA
+ZIMMER 20" HDMI VGA LED HD SES MONiTOR
 Son Gezilen Ürünler
 Yeni Gelen Ürünler
 DAHUA IPC-PTS2649C-3E3Z-4GB20 3+3MP 2.8MM 4G SOLAR POWER WIZCOLOR PT KAMERA
@@ -565,31 +565,31 @@ PC Harddiskler
 Harici Harddiskler
 4 Ürün
 IP Bullet Kamera
-29 Ürün
+28 Ürün
 Ip Dome Kamera
 28 Ürün
 AHD Kayıt Cihazı
-17 Ürün
+16 Ürün
 Tabletler
 10 Ürün
-Küçük Ev Aletleri
-67 Ürün
 Monitörler
 6 Ürün
+Küçük Ev Aletleri
+67 Ürün
 Hobi Oyuncak
 16 Ürün
-IP Kayıt Cihazı
-16 Ürün
-Solar Kamera Sistemleri
-6 Ürün
 AHD Bullet Kameralar
 11 Ürün
+Solar Kamera Sistemleri
+6 Ürün
 Speed Dome PTZ
 33 Ürün
+IP Kayıt Cihazı
+15 Ürün
 AHD Dome Kamera
 11 Ürün
-Notebook Harddiskleri
-11 Ürün
+Poe Switch
+16 Ürün
 POPÜLER KATEGORİLER
 PC Harddiskler
 Harici Harddiskler
@@ -597,15 +597,15 @@ IP Bullet Kamera
 Ip Dome Kamera
 AHD Kayıt Cihazı
 Tabletler
-Küçük Ev Aletleri
 Monitörler
+Küçük Ev Aletleri
 Hobi Oyuncak
-IP Kayıt Cihazı
-Solar Kamera Sistemleri
 AHD Bullet Kameralar
+Solar Kamera Sistemleri
 Speed Dome PTZ
+IP Kayıt Cihazı
 AHD Dome Kamera
-Notebook Harddiskleri
+Poe Switch
 MÜŞTERİ HİZMETLERİ
 Gizlilik ve Güvenlik
 Mesafeli Satış Sözleşmesi

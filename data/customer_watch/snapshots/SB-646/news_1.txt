@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-05T10:56:13Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,10 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 78 içerik).
+Sektörden güncel haberler ve analizler ( 79 içerik).
+Yapay Zekâ KAIST'ten SSD içinde çalışan yapay zeka mimarisi
+KAIST, LLM dikkat hesaplamalarını SSD içinde çalıştıran MemLLM ile cihaz üstü RAG'de 4 kata yakın hızlanma sağladı.
+04 Aralık 2026
 İnceleme Dell Pro Precision 9 T4: Çift RTX PRO 6000'li Canavar
 Dell Pro Precision 9 T4, çift RTX PRO 6000 GPU ve Intel Xeon 698X ile yerel AI iş yüklerinde dikkat çekici sonuçlar veriyor.
 03 Aralık 2026
@@ -138,9 +141,6 @@ TSMC üretim maliyetlerini artırırken Intel işlemcilerine zam geldi. Yapay ze
 30 Ekim 2026
 Sektör Haberi RTX 5080 Stokları Eriyor, GPU Fiyatları Tırmanışta
 RTX 5090 üretiminin durmasıyla RTX 5080 stokları hızla tükeniyor, GPU fiyatları bir ayda belirgin şekilde yükseldi.
-30 Ekim 2026
-İnceleme Lenovo ThinkPad P1 Gen 9: Panther Lake ile güç arttı
-ThinkPad P1 Gen 9, Intel Panther Lake işlemci ve RTX PRO 2000 ekran kartıyla mobil workstation segmentinde öne çıkıyor.
 30 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp

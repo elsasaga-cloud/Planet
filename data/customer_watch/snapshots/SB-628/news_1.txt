@@ -1,4 +1,4 @@
-# SB-628 BRIGHTNET SERVICES SDN BHD · news_1 · https://bright.net.my/project-reference/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-628 BRIGHTNET SERVICES SDN BHD · news_1 · https://bright.net.my/project-reference/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 IT & Network Projects in Malaysia | BrightNet
 Skip to content
 www.bright.net.my
@@ -18,6 +18,8 @@ Cisco Switches
 EnGenius Switches
 HPE Switches
 Huawei Switches
+H3C Switches
+Ruijie Switches
 Router
 Cisco Routers
 Firewall
@@ -30,6 +32,8 @@ Access Point
 Huawei Access Points
 EnGenius Access Points
 Ubiquiti (UBNT) Access Points
+H3C Access Points
+Ruijie Access Points
 Cartridge Toner
 Canon Toner
 HP Toner
@@ -41,6 +45,7 @@ Cisco Transceivers
 HPE Transceivers
 Huawei Transceivers
 MediaConverter
+Ruijie Transceivers
 Surge Protectors
 Backup & NAS
 Synology NAS
@@ -49,6 +54,7 @@ IP Phone
 Project Reference
 Services
 Contact Us
+Promotion
 Quote 0
 0
 We quote every order personally. Add the products you need to your quote and send it to us on WhatsApp or as a quotation request. We reply Mon–Fri, 9am–6pm.

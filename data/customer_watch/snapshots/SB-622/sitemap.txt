@@ -1,4 +1,4 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
 	https://market-telecom.kz/
 2026-12-04	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
@@ -83,7 +83,7 @@
 2026-09-03	https://market-telecom.kz/blog/kolichestvi-tochek-dostupa-wi-fi
 2026-12-02	https://market-telecom.kz/blog/stabilizator-na-dom
 2026-09-08	https://market-telecom.kz/blog/kak-vybrat-videonablyudenie
-2026-11-20	https://market-telecom.kz/blog/invertor-akkumulyator-raschet
+2026-12-04	https://market-telecom.kz/blog/invertor-akkumulyator-raschet
 2026-08-15	https://market-telecom.kz/blog/uchet-vremeni-skud
 2026-09-02	https://market-telecom.kz/blog/stabilizatory
 2026-10-06	https://market-telecom.kz/blog/low-dc
@@ -111,7 +111,7 @@
 2026-04-23	https://market-telecom.kz/blog/video-wildberries
 2026-11-17	https://market-telecom.kz/blog/wifi-bridge-2026
 2026-09-28	https://market-telecom.kz/blog/vybor-ipphone2026
-2026-10-20	https://market-telecom.kz/blog/mnogozhilka
+2026-12-04	https://market-telecom.kz/blog/mnogozhilka
 2026-09-28	https://market-telecom.kz/blog/fxo-fxs-otlichie
 2026-02-15	https://market-telecom.kz/blog/vlan
 2026-10-20	https://market-telecom.kz/blog/provod-vs-wifi
@@ -168,7 +168,7 @@
 2025-10-01	https://market-telecom.kz/blog/ucheba-isss
 2025-11-27	https://market-telecom.kz/blog/raciya-pole
 2026-11-20	https://market-telecom.kz/blog/business-ups
-2026-04-25	https://market-telecom.kz/blog/speed-internet
+2026-12-04	https://market-telecom.kz/blog/speed-internet
 2026-05-28	https://market-telecom.kz/blog/skud-vybor
 2026-12-03	https://market-telecom.kz/blog/hdd-archive
 2025-10-26	https://market-telecom.kz/blog/video-stroyka
@@ -178,7 +178,7 @@
 2025-10-02	https://market-telecom.kz/blog/server-pc
 2026-05-30	https://market-telecom.kz/blog/podschet-dahua
 2026-09-26	https://market-telecom.kz/blog/pochemu-servernaya-komnata-nuzhdaetsya-v-nadezhnom-ups
-2026-11-09	https://market-telecom.kz/blog/videodomofon-faceid
+2026-12-04	https://market-telecom.kz/blog/videodomofon-faceid
 2025-10-03	https://market-telecom.kz/blog/buy-ssd
 2025-11-27	https://market-telecom.kz/blog/racii-building
 2026-11-09	https://market-telecom.kz/blog/switch-100-1000
@@ -202,7 +202,7 @@
 2025-09-09	https://market-telecom.kz/blog/vybor-camery
 2026-11-09	https://market-telecom.kz/news/avantage-hikvision
 2026-12-02	https://market-telecom.kz/blog/openvpn
-2024-12-19	https://market-telecom.kz/news/wp816-hotel
+2026-12-04	https://market-telecom.kz/news/wp816-hotel
 2025-09-02	https://market-telecom.kz/blog/virt-number
 2025-09-03	https://market-telecom.kz/blog/quality-voice
 2025-01-27	https://market-telecom.kz/news/gcc6000-grandstream

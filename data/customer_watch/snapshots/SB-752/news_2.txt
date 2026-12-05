@@ -1,4 +1,4 @@
-# SB-752 enika.cz · news_2 · https://www.enika.eu/articles/2/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-752 enika.cz · news_2 · https://www.enika.eu/articles/2/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 News - Enika Nová Paka
 Contact us
 Load
@@ -146,6 +146,7 @@ We support
 Take-back of old electrical equipment/batteries
 Legal guarantee
 Whistleblowing
+Cybersecurity and Product Support (CRA)
 Social networks
 © 2026 Enika.cz s.r.o. | phone: +420 493 773 331
 | enika@enika.cz

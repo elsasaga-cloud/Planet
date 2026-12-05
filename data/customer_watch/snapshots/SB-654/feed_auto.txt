@@ -1,4 +1,5 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-05T10:56:13Z · HTTP 200
+Fri, 04 Dec 2026 09:00:00 +0000	Seguridad en Edge Computing para IoT Industrial: Consideraciones de Gateway para Equipos de Proyecto	https://www.davantel.com/seguridad-en-edge-computing-para-iot-industrial-consideraciones-de-gateway-para-equipos-de-proyecto
 Thu, 03 Dec 2026 09:00:00 +0000	Cómo segmentar una red industrial con VLAN y firewall en un router celular	https://www.davantel.com/como-segmentar-una-red-industrial-con-vlan-y-firewall-en-un-router-celular
 Wed, 02 Dec 2026 09:00:00 +0000	Los 10 usos principales de los localizadores GPS Teltonika: guía técnica por escenario de aplicación	https://www.davantel.com/los-10-usos-principales-de-los-localizadores-gps-teltonika-guia-tecnica-por-escenario-de-aplicacion
 Tue, 01 Dec 2026 09:00:49 +0000	Subestación eléctrica: guía de conectividad industrial	https://www.davantel.com/subestacion-electrica
@@ -55,5 +56,4 @@ Wed, 09 Sep 2026 08:00:00 +0000	Tarjetas SIM IoT Prepago: Todo lo que necesitas 
 Mon, 07 Sep 2026 08:00:00 +0000	Kyland presenta la nueva generación de su switch modular para 19» SICOM3028GPT	https://www.davantel.com/kyland-presenta-la-nueva-generacion-de-su-switch-modular-para-19-sicom3028gpt
 Fri, 04 Sep 2026 08:00:00 +0000	WAN Bonding: La Guía Definitiva para una Internet Más Rápida y Segura	https://www.davantel.com/wan-bonding-la-guia-definitiva-para-una-internet-mas-rapida-y-segura
 Wed, 02 Sep 2026 08:00:00 +0000	Anuncio de fin de vida útil (EoL) para la serie de routers RUTX	https://www.davantel.com/anuncio-de-fin-de-vida-util-eol-para-la-serie-de-routers-rutx
-Mon, 31 Aug 2026 08:00:00 +0000	Cport3108 y Cport3208: Servidores de Terminales Serie Industriales de 8 Puertos de Come-Star	https://www.davantel.com/cport3108-y-cport3208-servidores-de-terminales-serie-industriales-de-8-puertos-de-come-star
-Fri, 28 Aug 2026 08:00:00 +0000	Módems 5G: La Guía Definitiva para Elegir el Cor
+Mon, 31 Aug 2026 08:00:00 +0000	Cport3108 y Cport3208: Servidore

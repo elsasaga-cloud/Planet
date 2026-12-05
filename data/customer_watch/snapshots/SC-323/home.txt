@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -225,44 +225,44 @@ Dell
 13" FHD Touch / Ultra 5 135U / 16GB / 256GB / Win 11 / RUS KB / vPro
 162 000 руб.
 80 500 руб.
-Dell Display 19.5" E2016HV
+Dell Display 21.5" E2221HN
 Dell
-19.5" / 1600x900 / LED / TN / VGA
-9 550 руб.
-4 025 руб.
-Dell Display 21.5" E2216HV
+21.5" / 1920х1080 / LED / TN / VGA / HDMI
+12 480 руб.
+5 750 руб.
+Dell Display 21.5" SE2222H
 Dell
-21.5" / 1920х1080 / LED / TN / VGA
-11 550 руб.
-5 175 руб.
-NVIDIA Quadro P6000
-24 GB / 1xDVI-D / 4xDisplayPort
-165 000 руб.
-115 000 руб.
-Dell Legacy Adapter LD17
+21.5" / 1920х1080 / LED / VA / VGA / HDMI
+10 550 руб.
+7 475 руб.
+Performance Dock WD19DCS, 240W
 Dell
-LPT parallel / RJ-45 / RS-232 / USB 2.0
-4 950 руб.
-2 250 руб.
-Logitech Wireless Combo MK270
-Wireless keyboard & mouse ENG+Рус
-3 750 руб.
+2xUSB-C 3.1 Gen 2 / USB-A 3.1 Gen 1 / 2xDP / HDMI / USB-C / 2xUSB-A 3.1 Gen1 / RJ45
+77 895 руб.
+13 800 руб.
+Dell Privacy Filter - 13.3"
+Dell
+3 200 руб.
 1 500 руб.
+Dell Wireless Mouse WM126
+Dell
+1 100 руб.
+500 руб.
 Dell Commercial Grade Case
 Dell
 Защитный чехол для планшета Latitude 7200 2-in-1
 780 руб.
 575 руб.
-Dell Work-In Case 11,6"
+Dell Premier Slim 14"
 Dell
-Кейс для планшетов и ноутбуков Dell Inspiron, Dell Chromebook, Dell Latitude
-1 200 руб.
-1 000 руб.
-Dell Premier Sleeve (M)
+Сумка-портфель для ноутбука
+2 200 руб.
+1 725 руб.
+Dell Targus Executive Topload 14"
 Dell
-Чехол-папка для ноутбука/документов
-1 700 руб.
-1 150 руб.
+Сумка-портфель для ноутбука
+4 650 руб.
+2 300 руб.
 Категории
 Все категории
 Российские

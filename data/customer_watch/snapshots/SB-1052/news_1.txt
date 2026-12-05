@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-12-05T10:56:13Z · HTTP 200
 DIGITUS CAT8 Kábelek és Keystone Modulok | CAT8.1, CAT8.2 | LAN.hu
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -331,6 +331,7 @@ Szerszámok réz hálózathoz
 DIGITUS shop
 Egyedi gyártású optikai patch kábelek | Árajánlatkérő
 Ipari megoldások
+Ipari PDU
 IP védett rack szekrények
 Kültéri , UV álló réz falkábelek
 Szerelt patchkábelek Ipari környezetbe

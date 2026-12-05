@@ -1,4 +1,5 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-05T10:56:13Z · HTTP 200
+2026-12-04T15:00:11+00:00	У каждого оператора своя частота - подберём усилитель правильно	https://www.youtube.com/shorts/CfrYv_l1nXg
 2026-12-02T15:00:28+00:00	Мгновенный вызов всех абонентов с SIP-сервером Novicam	https://www.youtube.com/shorts/JVVdpZIbRLA
 2026-11-30T15:00:04+00:00	Усилитель не работает? Антенны слишком близко - звоните в ДалСВЯЗЬ	https://www.youtube.com/shorts/JIKY2NZ2n78
 2026-11-27T15:00:25+00:00	Слабый сигнал? Мы подберём оборудование для усиления	https://www.youtube.com/shorts/X_WbvwV_FkQ
@@ -13,4 +14,3 @@
 2026-11-04T15:00:39+00:00	Гости не могут оплатить картой? Замерь сигнал в кафе! #далсвязь #усилениесвязи	https://www.youtube.com/shorts/5AjlO2Wc8to
 2026-11-03T15:00:01+00:00	Главное отличие врезной части Novilock Home: механизм, которого нет у других	https://www.youtube.com/shorts/s23CMK3pTXk
 2026-11-02T15:00:27+00:00	Не покупай цилиндр, пока не посмотришь это видео	https://www.youtube.com/shorts/g7K5oHxpH6A
-2026-10-30T15:00:01+00:00	В кафе не ловит интернет? Гости не могут оплатить? Замерь сигнал!	https://www.youtube.com/shorts/J734G1xn9wU

@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -106,12 +106,12 @@ Kable i wtyki CCTV 32
 Akcesoria instalacyjne CCTV 51
 Testery wideo z monitorem LCD 1
 Inne akcesoria CCTV 111
-LAN (4978)
-Wszystkie 4978
+LAN (4979)
+Wszystkie 4979
 Kable LAN 404
 Patchcordy RJ45 1874
 Szafy RACK 892
-Akcesoria do szaf RACK 901
+Akcesoria do szaf RACK 902
 Moduły keystone 236
 Gniazda, wtyki, łączniki LAN 295
 Organizacja kabli 97
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2308)
-Wszystkie 2308
+Zasilanie (2311)
+Wszystkie 2311
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 568
+Zasilacze impulsowe 571
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,21 +278,33 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Promocje
-Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
-W tym tygodniu polecamy
-Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
-845.00 zł netto
-Do koszyka
-V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
-2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
-3399.00 zł netto
-Do koszyka
 LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
 W tym tygodniu polecamy
 Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na Intel I350)
 699.00 zł netto
 Do koszyka
+V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
+2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
+3399.00 zł netto
+Do koszyka
+Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
+W tym tygodniu polecamy
+Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
+845.00 zł netto
+Do koszyka
 Nowości
+MEAN WELL APC-12-700 zasilacz stałoprądowy LED 700 mA
+22.86 zł netto
+Do koszyka
+MEAN WELL APC-12-350 zasilacz LED stałoprądowy 350 mA
+22.86 zł netto
+Do koszyka
+Półka rack Q-Fiber PRDIN4U DIN-3 4U
+172.5 zł netto
+Do koszyka
+MEAN WELL APC-8-350 zasilacz stałoprądowy LED 350 mA 8,05 W
+18.54 zł netto
+Do koszyka
 Przełącznik HPE Networking CX6200F 48G PoE 4SFP+ 740W JL728B
 20364.6 zł netto
 Do koszyka
@@ -304,18 +316,6 @@ Zasilacz LED MEAN WELL APV-35-24 24 V 1,5 A 36 W
 Do koszyka
 Zasilacz LED MEAN WELL APV-35-12 12 V 3 A
 42.65 zł netto
-Do koszyka
-Patchcord S/FTP kat. 6A 0,5 m szary BaseLink
-4.6 zł netto
-Do koszyka
-Patchcord światłowodowy ConnLink SILVER LC/UPC SC/UPC duplex 20 m
-42.5 zł netto
-Do koszyka
-Shelly Outdoor Plug S Gen3 inteligentne gniazdko zewnętrzne IP44
-92.53 zł netto
-Do koszyka
-Shelly Plug PM Gen3 inteligentna wtyczka z pomiarem energii biała
-104.38 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

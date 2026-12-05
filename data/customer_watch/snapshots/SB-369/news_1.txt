@@ -1,4 +1,4 @@
-# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-04T03:21:45Z · HTTP 200
+# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-05T10:56:13Z · HTTP 200
 Press & Public Relations | Wieland Electric WEBSITE SETTINGS
 We use cookies on our website. Some of them are essential, while others help us improve this site and your experience. You can update your settings at any time.
 Privacy Policy
@@ -152,6 +152,14 @@ Wind Power
 Horticulture
 EV Charging
 Prefab
+Digital Planning for Prefabricated Electrical Installations
+30.11.2026
+Plan charging infrastructure with a long-term perspective and expand it flexibly
+30.11.2026
+Wieland PREFAB®: Prefabricating Electrical Installations for modular Construction
+30.11.2026
+Wieland Electric at BAU 2027: Think big. Build modularly.
+30.11.2026
 NEW: RST® DIRECT
 06.03.2026
 NEW: RST® NRG flat cable system 2 x 2.5 mm
@@ -208,18 +216,4 @@ Full power for health
 13.07.2023
 Anniversary celebration at Wieland Electric
 05.07.2023
-More serenity in security matters
-29.06.2023
-An Important Piece of the Puzzle for Modular Building
-26.06.2023
-Advantage by knowledge
-19.06.2023
-Quickly and Safely Wired
-14.06.2023
-Hub for digital education
-12.06.2023
-Error-free and time-saving electrical installation
-18.04.2023
-IMMEDIATE SAFETY
-28.02.2023
-WITH WIELAND PLUG TO THE SAFE BALC
+More serenity in
