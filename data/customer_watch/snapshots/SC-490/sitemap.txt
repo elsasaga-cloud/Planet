@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
 2026-11-17	https://www.hattelandtechnology.com/view_product/hd-cmb-sx2_accessory_38
 2026-11-17	https://www.hattelandtechnology.com/view_product/ha-sdm-2m_accessory_397

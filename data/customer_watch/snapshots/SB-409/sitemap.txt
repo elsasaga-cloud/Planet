@@ -1,6 +1,7 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-11-19T02:03:31+00:00	https://www.xlrsecurity.com/
 2026-08-16T20:13:21+00:00	https://www.xlrsecurity.com/blog/
+2026-12-05T23:45:02+00:00	https://www.xlrsecurity.com/sd-card-snapshots/
 	https://www.xlrsecurity.com/brands/mze-door-controls/
 2026-12-03T17:24:39+00:00	https://www.xlrsecurity.com/brands/omega-automatics/
 2026-11-30T23:19:37+00:00	https://www.xlrsecurity.com/uniview-tech-support/
@@ -36,6 +37,8 @@
 2025-04-17T20:02:36+00:00	https://www.xlrsecurity.com/restaurants/
 2025-04-17T19:27:42+00:00	https://www.xlrsecurity.com/warehouses-factories/
 2023-02-01T22:26:43+00:00	https://www.xlrsecurity.com/access-control/
+2026-12-05T23:25:54+00:00	https://www.xlrsecurity.com/product/mze-mrb301b/
+2026-12-05T03:25:20+00:00	https://www.xlrsecurity.com/product/ipc3638ss-adf28kmc-i1-bk/
 2026-12-04T18:25:26+00:00	https://www.xlrsecurity.com/product/ipc94144sfw-x25-f40c/
 2026-12-04T16:25:22+00:00	https://www.xlrsecurity.com/product/ipc3635ss-adf28k-i1-bk/
 2026-12-04T15:26:29+00:00	https://www.xlrsecurity.com/product/ipc3608sb-adf16km-i0/
@@ -86,7 +89,6 @@
 2026-12-01T20:21:51+00:00	https://www.xlrsecurity.com/product/mze-al-so/
 2026-12-01T20:21:50+00:00	https://www.xlrsecurity.com/product/mze-pbl55b/
 2026-12-01T20:21:50+00:00	https://www.xlrsecurity.com/product/mze-pbl55bl/
-2026-12-01T20:21:49+00:00	https://www.xlrsecurity.com/product/mze-mrb301b/
 2026-12-01T19:25:21+00:00	https://www.xlrsecurity.com/product/ipc6324lwh-ax5c-vg2/
 2026-12-01T15:25:40+00:00	https://www.xlrsecurity.com/product/pkc2641z80-ir-p/
 2026-12-01T01:26:19+00:00	https://www.xlrsecurity.com/product/ipc2b18ss-adf28kmc-i1/
@@ -129,7 +131,6 @@
 2026-11-27T19:44:28+00:00	https://www.xlrsecurity.com/blog/uniview-tri-guard-series/
 2026-11-27T18:26:34+00:00	https://www.xlrsecurity.com/product/hdd-sg-sky6tb/
 2026-11-27T03:25:18+00:00	https://www.xlrsecurity.com/product/ed-r1/
-2026-11-26T22:10:03+00:00	https://www.xlrsecurity.com/product/ipc3638ss-adf28kmc-i1-bk/
 2026-11-26T22:09:45+00:00	https://www.xlrsecurity.com/product/ipc3638ss-adf28kmc-i1/
 2026-11-26T21:25:56+00:00	https://www.xlrsecurity.com/product/tr-jb12-in-outdoor-weatherproof-enclosure/
 2026-11-26T18:51:01+00:00	https://www.xlrsecurity.com/product/ipc3635sr3-adpz-f/
@@ -144,5 +145,4 @@
 2026-11-24T21:49:02+00:00	https://www.xlrsecurity.com/product/ipc6434lr-x16-vg1/
 2026-11-24T08:26:14+00:00	https://www.xlrsecurity.com/product/ipc3534sr4-adzk-h/
 2026-11-20T20:25:25+00:00	https://www.xlrsecurity.com/product/nvr502-08b-p8/
-2026-11-20T19:25:23+00:00	https://www.xlrsecurity.com/product/ipc3224ss-adf28k-i1/
-2026
+2026-11-20T19:

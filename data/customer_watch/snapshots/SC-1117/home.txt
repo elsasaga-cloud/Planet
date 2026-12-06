@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -170,40 +170,40 @@ Carrito
 Productos
 Noticias
 Ver todas
-Albamaria · 11h · Data Center
+Nicolas · 13h · Videovigilancia
+El pasillo quedó a color sin dejar las luces prendidas toda la noche.
+La DS-2CE72KF0T-FS es turret TurboHD 3K (2960 x 1665) en 16:9, con lente fijo de 3.6 mm y 80° de apertura. Su F1.0 baja a 0.001 lux y los 40 m de luz blanca sostienen la imagen a color 24/7. Micrófono integrado que viaja por el mismo par trenzado con videobaluns, dWDR, IP67 en metal de -40 a 60 °C y 12 Vcc a 3.5 W. Cuatro tecnologías: TVI, CVI, AHD y CVBS.
+Conoce la turret que ve a color sin luces
+Fernando · 18h · Redes
+La cámara quedó encendida. Y no había dónde conectarla.
+El WI-LTE117-O V2 se alimenta con corriente directa (DC 48-54 V) y de ahí mismo entrega 2 puertos PoE out 802.3af: la cámara cuelga del equipo que le da red y energía. Sin contacto en el poste, sin inyector extra. Consumo menor a 12 W, exterior de -30 a 55 °C y gestión en la nube.
+Conoce el router que alimenta la cámara
+Nicolas · 19h · Videovigilancia
+El domo ya no necesita reflector para dar la cara.
+La DS-2CD2147G3-LIS2UY es domo IP de 4 MP (2688 x 1520) con lente F1.0 de 2.8 mm y 111° de apertura. Dual Light: 30 m de IR EXIR toda la noche y 30 m de luz blanca que entra solo con el evento. AcuSense 3.0 separa personas de vehículos, doble micrófono con Smart PA, WDR 130 dB, PoE 802.3af, IP67 e IK10 en aluminio de -30 a 60 °C.
+Conoce el domo que se alumbra solo
+Albamaria · 20h · Data Center
+Cinco NAS, un solo sistema operativo.
+La serie DXP de UGREEN va del DXP2800 de dos bahías para el hogar al DXP8800 Plus de ocho bahías con doble 10GbE y Thunderbolt 4. Todos corren UGOS Pro: misma app, mismos permisos, mismo respaldo. Cambia la escala, no la curva de aprendizaje. Los cinco modelos ya están en SYSCOM.
+Compara los cinco modelos DXP
+Albamaria · 1d · Data Center
 El cuello de botella no era la red. Era el disco.
 El NASync DXP480T Plus de UGREEN es all-flash: 4 ranuras M.2 NVMe PCIe 4.0, Intel Core i5-1235U de 10 núcleos, DDR5 hasta 64 GB, 10GbE y dos Thunderbolt 4 a 40 Gbps. Edición 4K directa desde el NAS, sin proxies ni esperas. Ya disponible en SYSCOM.
 Conoce el NAS all-flash de UGREEN
-Albamaria · 12h · Data Center
+Albamaria · 1d · Data Center
 UGREEN lanza la serie iDX: NAS con IA local, seis bahías y doble 10GbE
 Los dos modelos, iDX6011 e iDX6011 Pro, ejecutan el modelo de lenguaje dentro del equipo: los archivos no salen de la red de la empresa. Comparten 64 GB LPDDR5X, dos Thunderbolt 4, HDMI 8K y hasta 208 TB. Cambia el procesador: Core Ultra 5 en el 75781 y Core Ultra 7 con 96 TOPS en el 70785.
 Conoce la serie iDX de UGREEN
-Gregorio · 13h · Telefonía IP
+Gregorio · 1d · Telefonía IP
 El micrófono antiruido no es para que tú escuches mejor. Es para que del otro lado no escuchen tu oficina.
 La familia YHS —YHS34 Mono, Dual y Lite, más los YHS36 E2— suma audio HD de banda ancha, altavoz de 20 Hz a 20 kHz y brazo flexible de 300°. ActiveProtection cuida el oído y las almohadillas son de cuero. Conexión QD a RJ9: entra en Yealink, Fanvil y Grandstream sin adaptador adicional. Ya disponibles en SYSCOM.
 Conoce la diadema que silencia tu oficina
-Nicolas · 13h · Videovigilancia
+Nicolas · 1d · Videovigilancia
 La cámara te escucha y te contesta por el mismo cable.
 La DS-2CE17K0T-LTS es bala TurboHD 3K (2960 x 1665) con lente de 3.6 mm y 87° de apertura. Micrófono y bocina van integrados: audio de dos vías hasta 5 metros sin cable extra, con el grabador a 150 m de distancia. Dual Light suma 40 m de IR y 40 m de luz blanca que entra al detectar el evento. IP67 en metal, de -40 a 60 °C.
 Conoce la bala TurboHD que te escucha
-Jorge · 15h · Herramientas
+Jorge · 1d · Herramientas
 Cuatro líneas de iluminación LED, cada una con su nicho.
 Lithonia Lighting entra con paneles CPX de 6,563 lúmenes, alta bahía de hasta 187 LPW con IK10 y reflectores IP66 certificados DLC. Tecnolite suma reflectores LQ, UFO high bay, tubos T8 y downlights para interior y retail. JWJ cubre alumbrado público con fotocelda y modelos solares con sensor de movimiento. EPCOM Industrial, el interior económico por volumen.
 Explora las cuatro líneas de iluminación 1
-Jorge · 15h · Alarmas e Intrusión
-Akubela y Shelly ahora hablan el mismo idioma.
-La pantalla PS52V2D1US de Akubela integra dispositivos Shelly de forma nativa, junto con Lutron Caséta, RadioRA3, Somfy, Yale y Aqara. Akubela aporta el control integral —pantalla con ZigBee 3.0, cerraduras, termostato de fancoil y sensores—; Shelly, la automatización sin hub que entra detrás del apagador existente. Dos ecosistemas que antes se cotizaban por separado, ahora en un solo tablero.
-Conoce la integración Akubela + Shelly 1
-Yohana · 17h · Audio e Intercom
-Kit amplificador + 4 altavoces tipo plafón. Lo tienes listo para montar en tu tienda.
-El DS-QAE0KA60206-4 de Hikvision llega completo: amplificador DS-QAE0A60G1-VB con 2 canales de 30 W, salidas de 100/70 V y Bluetooth, más 4 altavoces DS-QAE0206G1-V de 6 W y 96 dB con abrazadera de resorte. Volumen independiente por zona y por micrófono: música y voceo por separado. Ya disponible en SYSCOM.
-Conoce el kit listo para tu tienda
-Cesar · 18h · Alarmas e Intrusión
-Conoce el USL-FOB: 2 km de alcance y un botón.
-El llavero de UniFi Protect usa tecnología SuperLink para armar, desarmar y ejecutar hasta 18 acciones programables desde 6 botones. Batería de 10 años, placas frontales intercambiables e integración directa con UniFi Protect.
-Conoce el USL-FOB
-Gregorio · 18h · Audio e Intercom
-En esa sala ya nadie pregunta "¿me escuchas?". Y no es por miedo.
-La Yealink MeetingBar A40 tiene 8 micrófonos MEMS que distinguen tu voz del ruido de fondo, doble lente de 48 MP en 4K a 60 fps y Android 13 para abrir Teams, Zoom o RingCentral sin computadora. Suma modo BYOD por USB-C, Wi-Fi 6, Bluetooth 5.0 y control remoto VCR11. Ya disponible en SYSCOM.
-Conoce la barra que silenció las juntas
-Nicolas · 20h · 
+Jorge · 1d · Alarmas e Intru

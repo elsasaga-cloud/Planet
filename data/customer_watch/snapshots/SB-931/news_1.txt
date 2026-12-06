@@ -1,4 +1,4 @@
-# SB-931 Wave1 Pty Ltd · news_1 · https://wave1.com.au/news-media/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-931 Wave1 Pty Ltd · news_1 · https://wave1.com.au/news-media/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 News & Media | Wave1 | Telecommunications Australia
 Wave1
 Site Menu
@@ -137,7 +137,7 @@ MacGregor QLD 4109
 Call now
 +61 (07) 3343 0555
 Contact us
-URL
+Phone
 This field is for validation purposes and should be left unchanged.
 Name *
 Email *

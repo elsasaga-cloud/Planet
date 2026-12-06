@@ -1,4 +1,4 @@
-# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Toptan Harddisk - Toptan Güvenlik Kamerası - Toptan Bilgisayar
 $: 50,98 TL
 €: 55,07 TL
@@ -539,12 +539,12 @@ PC HD 8TB SEAGATE ST8000DM004 BARRACUDA 7200RPM 256MB SATA HARDDISK
 PC HD 1TB SEAGATE ST1000DM010 BARRACUDA 7200RPM SATA3
 Hikvision DS-2CD1021G2-LIUF Sabit Lens 2.8 mm Hibrit Light 2mp Ir Bullet Ip Kamera
 Hikvision DS-2CD1121G2-LIUF 2MP 2.8MM Akıllı Hibrit Işık Fixed Dome Network Kamera
+PC HD 4TB SEAGATE ST4000VX000 SATA III 6Gb/s 5900 RPM 64MB GÜVENLİK HARDDİSK
 Dahua DHI-LM27-U200PM 27 Inc Monitör
 PC HD 4TB SEAGATE ST4000VN000 5900 rpm 64 MB Cache NAS DEPOLAMA HARDDİSK
 HILOOK IPC-B140HA-LUFC 4MP 2.8MM 30M COLORVU DUALLIGHT SESLI POE IP BULLET
-PC HD 4TB SEAGATE ST4000VX000 SATA III 6Gb/s 5900 RPM 64MB GÜVENLİK HARDDİSK
-PC HD 1TB HARDDİSK HARDDİSK SATA
 ZIMMER 20" HDMI VGA LED HD SES MONiTOR
+PC HD 1TB HARDDİSK HARDDİSK SATA
 Son Gezilen Ürünler
 Yeni Gelen Ürünler
 DAHUA IPC-PTS2649C-3E3Z-4GB20 3+3MP 2.8MM 4G SOLAR POWER WIZCOLOR PT KAMERA
@@ -588,8 +588,8 @@ IP Kayıt Cihazı
 15 Ürün
 AHD Dome Kamera
 11 Ürün
-Poe Switch
-16 Ürün
+Notebook Harddiskleri
+11 Ürün
 POPÜLER KATEGORİLER
 PC Harddiskler
 Harici Harddiskler
@@ -605,7 +605,7 @@ Solar Kamera Sistemleri
 Speed Dome PTZ
 IP Kayıt Cihazı
 AHD Dome Kamera
-Poe Switch
+Notebook Harddiskleri
 MÜŞTERİ HİZMETLERİ
 Gizlilik ve Güvenlik
 Mesafeli Satış Sözleşmesi

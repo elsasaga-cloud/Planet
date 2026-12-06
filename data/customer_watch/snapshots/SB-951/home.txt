@@ -1,23 +1,19 @@
-# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Montavue - 4K & 2K Security Systems for Home and Business - No Fees
 Skip to content
 Shop Products
 DEALS
 Complete Camera Systems
-8 Channel Smart Systems
-8 Channel Pro Systems
-16 Channel Pro Systems
-32 Channel Pro Systems
+8 Camera Packages
+16 Camera Packages
+32 Camera Packages
 Security System by Feature
 Active Deterrence (Mic/Siren/Strobe)
 Vandal Proof Dome
 Advanced AI
 Add-On Cameras
 Network Video Recorders
-8 Channel NVRs
-16 Channel NVR
-32 Channel NVR
-Accessories
+PoE Switches & Accessories
 Hard Drives/MicroSD Cards
 Junction Boxes & Mounts
 PoE Switches/Injectors/Wireless Bridges/Power Adapters
@@ -347,4 +343,4 @@ Good people. Knowledgeable and good prices
 Nick Dolson
 01/05/2026
 New Camera - MTT4095 | 4MP 2K Turret Security Camera with SMD+ and Smart Dual Illumination
-My new cameras are an improvement over the cameras that I had from five years 
+My new cameras are an improvement over the cameras that I had from five years ago. These are plug N play and they have some newer features that 

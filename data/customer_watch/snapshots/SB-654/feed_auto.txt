@@ -1,4 +1,4 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-06T10:36:35Z · HTTP 200
 Fri, 04 Dec 2026 09:00:00 +0000	Seguridad en Edge Computing para IoT Industrial: Consideraciones de Gateway para Equipos de Proyecto	https://www.davantel.com/seguridad-en-edge-computing-para-iot-industrial-consideraciones-de-gateway-para-equipos-de-proyecto
 Thu, 03 Dec 2026 09:00:00 +0000	Cómo segmentar una red industrial con VLAN y firewall en un router celular	https://www.davantel.com/como-segmentar-una-red-industrial-con-vlan-y-firewall-en-un-router-celular
 Wed, 02 Dec 2026 09:00:00 +0000	Los 10 usos principales de los localizadores GPS Teltonika: guía técnica por escenario de aplicación	https://www.davantel.com/los-10-usos-principales-de-los-localizadores-gps-teltonika-guia-tecnica-por-escenario-de-aplicacion

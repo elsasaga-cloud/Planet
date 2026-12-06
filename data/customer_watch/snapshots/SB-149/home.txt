@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
 YÜKLENİYOR…
 İçeriğe geç
@@ -9,21 +9,49 @@ Pazartesi – Cumartesi  –
 Hakkımızda
 Hizmetler
 Veri Merkezi
-2 hizmet
+10 hizmet
 Network & Altyapı
-0 hizmet
+10 hizmet
 UPS & Yedekleme
-0 hizmet
+10 hizmet
 İzleme & Güvenlik
 0 hizmet
 Veri Merkezi
 Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
 Veri Merkezi Tasarımı Ve Projelendirme
+Sistem Odası Soğutma ve Hassas Klima
+Micro Data Center (Mikro Veri Merkezi)
+Sistem Odası İyileştirme ve Modernizasyon
+Sistem Odası Kurulumu
 Kabin Ve Rack Sistemleri
+Kabin Düzenleme ve Kablo Yönetimi
+Veri Merkezi Kablolama (MTP/MPO)
+Yükseltilmiş Döşeme (Raised Floor)
+Soğuk Koridor Sistemleri
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
+Fiber Optik Füzyon Ek ve Sonlandırma
+Binalar Arası ve Yer Altı Fiber Kablolama
+Kurumsal Wi-Fi Altyapısı ve Site Survey
+Fabrika ve OSB Network Altyapısı
+Yapısal Kablolama
+Cat6 ve Cat6A Bakır Kablolama
+Fiber Optik Kablolama
+Kablolama Test ve Sertifikasyonu
+Ofis Network Kurulumu
+Zayıf Akım Sistemleri
 UPS & Yedekleme
 Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
+Kesintisiz Güç Kaynağı (UPS)
+Modüler UPS Sistemleri
+Rack Tipi UPS Çözümleri
+UPS Kapasite Hesaplama
+UPS Akü Değişimi ve Akü Kabini
+UPS Bakım ve Servis
+Jeneratör ve UPS Entegrasyonu
+Akıllı PDU ve Enerji Dağıtımı
+Network Yedekleme ve Yedekli Ağ
+İnternet Yedekleme ve Failover
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
 Keşif & teklif
@@ -109,7 +137,7 @@ D2 OTOPARK
 D3 SİSTEM ODASI
 D4 ÇEVRE
 8 TB
-05-12-2026
+06-12-2026
 REC
 4/4
 IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.
@@ -130,12 +158,68 @@ Veri Merkezi
 Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
 Veri Merkezi Tasarımı Ve Projelendirme
 Veri merkezi tasarımı: TIA-942 ve EN 50600'e uygun yerleşim, güç, soğutma ve kablolama projelendirmesi, keşift...
+Sistem Odası Soğutma ve Hassas Klima
+Sistem odası kliması ve hassas klima: ısı yükü hesabı, doğru klima tipi seçimi, N+1 yedekli kurulum, sıcaklık...
+Micro Data Center (Mikro Veri Merkezi)
+Micro data center: soğutma, UPS, güç dağıtımı, yangın söndürme ve izlemeyi tek bir kapalı kabinde birleştiren,...
+Sistem Odası İyileştirme ve Modernizasyon
+Sistem odası iyileştirme: mevcut odanın enerji, soğutma, kablolama ve güvenlik altyapısını analiz ederek öncel...
+Sistem Odası Kurulumu
+Sistem odası kurulumu: rack kabin, enerji ve UPS, soğutma, kablolama, yangın ve izleme sistemleri tek elden, a...
 Kabin Ve Rack Sistemleri
 Rack kabin kurulumu: server ve network kabinlerinin seçimi, yerleşimi, montajı ve kabin içi kablo düzeni.
+Kabin Düzenleme ve Kablo Yönetimi
+Kabin düzenleme: dağınık rack kabinlerin toparlanması, kablo yönetimi, etiketleme ve dokümantasyon; çalışan si...
+Veri Merkezi Kablolama (MTP/MPO)
+Data center kablolama: fabrikada sonlandırılmış MTP/MPO fiber trunk kablolar, kaset ve panellerle hızlı kurula...
+Yükseltilmiş Döşeme (Raised Floor)
+Yükseltilmiş döşeme (raised floor): sistem odası ve veri merkezlerinde alttan soğutma, düzenli kablo altyapısı...
+Soğuk Koridor Sistemleri
+Soğuk koridor sistemi: kabin sıralarını kapı ve tavan panelleriyle kapatarak soğuk ve sıcak havanın karışmasın...
 Network & Altyapı
 Fiber optik ve bakır yapısal kablolama, sonlandırma, zayıf akım ve yer altı altyapı çözümleri.
+Fiber Optik Füzyon Ek ve Sonlandırma
+Fiber optik ek ve sonlandırma: düşük kayıplı füzyon ek, pigtail ve ODF montajı, dış ortam ek kutuları, kablo a...
+Binalar Arası ve Yer Altı Fiber Kablolama
+Binalar arası ve yer altı fiber kablolama: güzergâh planı, kazı, HDPE boru ve menhol altyapısı, hava hattı alt...
+Kurumsal Wi-Fi Altyapısı ve Site Survey
+Kurumsal Wi-Fi kurulumu: site survey ile ölçüme dayalı kapsama planı, erişim noktası yerleşimi ve PoE kablolam...
+Fabrika ve OSB Network Altyapısı
+Fabrika network kurulumu: üretim ortamına uygun ekranlı ve fiber kablolama, saha kabinleri, endüstriyel switch...
+Yapısal Kablolama
+Yapısal kablolama: data, telefon, kamera ve kablosuz ağ sistemlerini standartlara uygun, etiketli ve test edil...
+Cat6 ve Cat6A Bakır Kablolama
+Cat6 ve Cat6A bakır network kablolama: doğru kategori ve kablo tipi seçimi, PoE uyumlu kurulum, patch panel ve...
+Fiber Optik Kablolama
+Fiber optik kablolama: bina içi omurga, binalar arası ve sistem odası bağlantıları için doğru fiber ve kablo t...
+Kablolama Test ve Sertifikasyonu
+Kablolama test ve sertifikasyonu: bakır hatlar için Fluke sertifikasyon testi, fiber hatlar için OTDR ve optik...
+Ofis Network Kurulumu
+Ofis network kurulumu: yeni ofis ve taşınma projelerinde priz planı, Cat6/Cat6A kablolama, network kabini, Wi-...
+Zayıf Akım Sistemleri
+Zayıf akım sistemleri: data, telefon, kamera, kartlı geçiş, diyafon, anons ve yangın algılama altyapısının tek...
 UPS & Yedekleme
 Kesintisiz güç kaynakları ve network yedekleme sistemleriyle iş sürekliliği.
+Kesintisiz Güç Kaynağı (UPS)
+Kesintisiz güç kaynağı (UPS) kurulumu: online ve line-interactive UPS seçimi, kapasite ve akü hesabı, pano bağ...
+Modüler UPS Sistemleri
+Modüler UPS sistemleri: güç modülleri ekleyerek büyüyen, N+1 yedeklilik sunan ve çalışırken modül değişimine i...
+Rack Tipi UPS Çözümleri
+Rack tipi UPS çözümleri: network kabinleri, kat dağıtım kabinleri ve küçük sistem odaları için kabine monte ed...
+UPS Kapasite Hesaplama
+UPS kapasite hesaplama: yük ölçümü, kVA ve kW farkı, büyüme payı, doğru yük oranı ve akü süresi hesabıyla ihti...
+UPS Akü Değişimi ve Akü Kabini
+UPS akü değişimi ve akü kabini: akü ömrünün takibi, uyumlu akülerle kesintisiz değişim, eski akülerin geri dön...
+UPS Bakım ve Servis
+UPS bakım ve servis: periyodik bakım, akü ve fan kontrolleri, uzaktan izleme, arıza müdahalesi ve bakım sözleş...
+Jeneratör ve UPS Entegrasyonu
+Jeneratör ve UPS entegrasyonu: ATS ile otomatik geçiş, jeneratör ve UPS uyumu, bakım bypass panosu ve ortak te...
+Akıllı PDU ve Enerji Dağıtımı
+Akıllı PDU ve enerji dağıtımı: ölçümlü, izlenebilir ve anahtarlamalı PDU seçimi, A/B beslemeyle yedeklilik, pr...
+Network Yedekleme ve Yedekli Ağ
+Network yedekleme ve yedekli ağ tasarımı: çift omurga, çift uplink, farklı güzergâhlı fiber, halka topoloji, a...
+İnternet Yedekleme ve Failover
+İnternet yedekleme ve failover: ikinci operatör, 4G/5G ya da radyolink yedek hat, çoklu WAN firewall ile otoma...
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
 Ekibimiz 15 + yıldır sahada görev yapmaktadır. Bugüne kadar 1.400 + proje tamamlanmış ve 700 + firmaya hizmet verilmiştir.

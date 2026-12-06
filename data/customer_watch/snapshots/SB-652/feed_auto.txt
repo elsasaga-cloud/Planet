@@ -1,4 +1,4 @@
-# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Fri, 04 Dec 2026 11:36:47 +0000	Green Data Centre Networking: How to Improve Energy Efficiency	https://comxus.com/green-data-centre-networking-how-to-improve-energy-efficiency/
 Wed, 02 Dec 2026 11:31:00 +0000	How AI Workloads Are Changing Data Centre Network Design	https://comxus.com/how-ai-workloads-are-changing-data-centre-network-design/
 Mon, 30 Nov 2026 11:01:53 +0000	What Happens When a Data Centre Network Switch Fails?	https://comxus.com/what-happens-when-a-data-centre-network-switch-fails/

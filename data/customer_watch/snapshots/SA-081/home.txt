@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,37 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-2,5 GB
-2.5G Sfp Transceiver (Single Mode, 1310Nm, Ddm) – 20Km
+Esaurito
+Fire Protect OS2 G.657.A1
+4Net Cavo fibra Fire Protect OS2 G.657.A1 2 fibre armato LSZH B2ca | CF09BA02LSS2
 Esegui l'accesso per visualizzare i prezzi
 +
-Stabilizzatori OROY 4/175
-Stabilizzatore Di Tensione Elettromeccanico Trifase 15Kva ±20%
+Injector
+PLANET POE-2400G: Injector Hub managed 24 porte Gigabit PoE+ 440 W
 Esegui l'accesso per visualizzare i prezzi
 +
-1 GB
-Modulo Mini Gbic Wdm Tx1550 – 10Km
+L3
+PLANET GS-6311-48P6X: switch Layer 3 PoE+ 48 porte Gigabit + 6 SFP+ 10G
 Esegui l'accesso per visualizzare i prezzi
 +
-Passacavi, Pannelli ciechi e Barra di alimentazione
-Passacavi Laterale con Coprifilo per Armadi 47U L800 RAL 9004
+L3
+Planet IGS-6325-8T4X: Switch Managed L3 8-Porte 10/100/1000T + 4-Porte 10G SFP+ (-40 a 75°C)
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 800x1200
-Armadio Rack a Pavimento 47U 800×1200 Porta Grigliata Alta Densità Doppia Anta | 4Net
+Router
+Planet VR-300W6A: Router VPN Dual-WAN Wi-Fi 6 AX2400, 5 porte Gigabit
 Esegui l'accesso per visualizzare i prezzi
 +
-Rame
-Pinza a crimpare per plug RJ45 passanti 830063 | 4Net
+L2+
+PLANET IGS-20160HPT: switch industriale L3 16 porte PoE+ 360 W + 2 SFP 2.5G
 Esegui l'accesso per visualizzare i prezzi
 +
-10/100
-Transceiver Fibra Sfp (20Km) 100Mbps Wdm Tx-1550 (-40 To 75 C)
+Bypass Fibra Ottica
+Planet IFB-244-MSC: Bypass Industriale a 2 Canali in Fibra Ottica 4X Sc Mm (-40 A 75?C, Dual 9~48V Dc/24V Ac)
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Cord Cat 6A
-4Net Patch Cord Cat 6A U/UTP 5 m LSZH grigio | CP6AUUTP50G
+Bretelle Multimodali Zip Duplex 50/125 OM2
+Bretella Fibra OM2 LC-SC 10m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

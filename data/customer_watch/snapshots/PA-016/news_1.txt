@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-05T10:56:13Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-06T10:36:35Z · HTTP 200
 | voip24sklep.pl - Better communication
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -74,10 +74,10 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
+Ekrany projekcyjne
 Systemy rezerwacji sal
 Bezprzewodowe prezentacje
 Telewizory
-Ekrany projekcyjne
 Projektory
 Monitory Wielkoformatowe
 Biznesowe
@@ -89,26 +89,25 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
-Mediakonwertery
-Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
+Mediakonwertery
+Grabbery
+Uchwyty do projektorów
+Kable
 Extendery
 Splittery HDMI
 Stacje dokujące
-Uchwyty do projektorów
-Kable
 Uchwyty do monitorów
+HDMI
+USB
 USB A
 USB C
-HDMI
-USB A
-Przedłużacze USB A
-Mobilne wózki
 Stałe
 Uchylne
 Na ramieniu
+Mobilne wózki
 Zestawy głośnomówiące
 Telefony konferencyjne IP
 Dla edukacji
@@ -134,21 +133,22 @@ Dwuuszne
 Przewodowe
 Bezprzewodowe
 Jednouszne
+Dwuuszne
 Kable przyłączeniowe
 Gąbki
 Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
-Walizki/Torby Transportowe
-Higiena
 Słuchawki
 Mikrofony
 Ładowarki
-Akcesoria
+Walizki/Torby Transportowe
+Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
+Akcesoria
 Panele akustyczne
 Budki akustyczne
 Ekrany akustyczne
@@ -174,10 +174,10 @@ Pokrowce
 Przewodowe
 Bezprzewodowe
 Słuchawki
-Morskie
 Analogowe
 Cyfrowe
 Akcesoria
+Morskie
 Telefon przewodowy i przewodowe słuchawki
 Telefon przewodowy i bezprzewodowe słuchawki
 Telefon bezprzewodowy i słuchawki
@@ -196,13 +196,13 @@ Wróć do:
 Przewodowe
 Bezprzewodowe
 Interkomy
+Elementy montażowe
+Ramki
+Moduły
 Daszki
 Karty i breloki
 Elektrozaczepy
 Przyciski wyjścia
-Elementy montażowe
-Ramki
-Moduły
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -288,13 +288,13 @@ Systemy alarmowe - przewodowe
 Systemy alarmowe - bezprzewodowe
 Systemy sygnalizacji pożarowej
 Gotowe zestawy alarmowe
-Wtyki i gniazda sieciowe
 Panele krosowe
+Wtyki i gniazda sieciowe
 Okablowanie
 Szafy rack
-Kategorii 5
-Kategorii 6
-Puste
+Gniazda Keystone
+Łączniki kabli
+Wtyki
 Kategorii 5
 Kategorii 6
 Kategorii 7
@@ -361,14 +361,14 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
+Głośniki
+Wzmacniacze
+Miksery
 Matryce
 Mikrofony
 Systemy mikrofonowe
 Źródła dźwięku
 Akcesoria
-Głośniki
-Wzmacniacze
-Miksery
 Kamery szerokokątne
 Wideobary
 Wideoterminale
@@ -381,10 +381,10 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
+Ekrany projekcyjne
 Systemy rezerwacji sal
 Bezprzewodowe prezentacje
 Telewizory
-Ekrany projekcyjne
 Projektory
 Monitory Wielkoformatowe
 Biznesowe
@@ -396,26 +396,25 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
-Mediakonwertery
-Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
+Mediakonwertery
+Grabbery
+Uchwyty do projektorów
+Kable
 Extendery
 Splittery HDMI
 Stacje dokujące
-Uchwyty do projektorów
-Kable
 Uchwyty do monitorów
+HDMI
+USB
 USB A
 USB C
-HDMI
-USB A
-Przedłużacze USB A
-Mobilne wózki
 Stałe
 Uchylne
 Na ramieniu
+Mobilne wózki
 Zestawy głośnomówiące
 Telefony konferencyjne IP
 Dla edukacji
@@ -446,21 +445,22 @@ Dwuuszne
 Przewodowe
 Bezprzewodowe
 Jednouszne
+Dwuuszne
 Kable przyłączeniowe
 Gąbki
 Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
-Walizki/Torby Transportowe
-Higiena
 Słuchawki
 Mikrofony
 Ładowarki
-Akcesoria
+Walizki/Torby Transportowe
+Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
+Akcesoria
 Panele akustyczne
 Budki akustyczne
 Ekrany akustyczne
@@ -492,10 +492,10 @@ Pokrowce
 Przewodowe
 Bezprzewodowe
 Słuchawki
-Morskie
 Analogowe
 Cyfrowe
 Akcesoria
+Morskie
 Telefon przewodowy i przewodowe słuchawki
 Telefon przewodowy i bezprzewodowe słuchawki
 Telefon bezprzewodowy i słuchawki
@@ -516,13 +516,13 @@ Wielorodzinne
 Przewodowe
 Bezprzewodowe
 Interkomy
+Elementy montażowe
+Ramki
+Moduły
 Daszki
 Karty i breloki
 Elektrozaczepy
 Przyciski wyjścia
-Elementy montażowe
-Ramki
-Moduły
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -552,9 +552,9 @@ MONITORING SERWEROWNI
 STORAGE/ARCHIWIZACJA
 AKCESORIA
 Wróć do:
-Na kartę SIM
 Bezprzewodowe
 Przewodowe
+Na kartę SIM
 Przemysłowe
 Zewnętrzne
 Wewnętrzne
@@ -622,13 +622,13 @@ Systemy alarmowe - przewodowe
 Systemy alarmowe - bezprzewodowe
 Systemy sygnalizacji pożarowej
 Gotowe zestawy alarmowe
-Wtyki i gniazda sieciowe
 Panele krosowe
+Wtyki i gniazda sieciowe
 Okablowanie
 Szafy rack
-Kategorii 5
-Kategorii 6
-Puste
+Gniazda Keystone
+Łączniki kabli
+Wtyki
 Kategorii 5
 Kategorii 6
 Kategorii 7
@@ -1020,4 +1020,5 @@ Plantronics
 Sennheiser
 konftel
 konferencja
-słuchawki przewod
+słuchawki przewodowe
+słuc

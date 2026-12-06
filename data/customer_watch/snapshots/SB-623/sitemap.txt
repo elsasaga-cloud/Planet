@@ -1,5 +1,5 @@
-# SB-623 smol-electro.ru · sitemap · https://smol-electro.ru/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
-2026-12-04T12:38:30+03:00	https://smol-electro.ru
+# SB-623 smol-electro.ru · sitemap · https://smol-electro.ru/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+2026-12-05T01:16:09+03:00	https://smol-electro.ru
 2020-10-21T14:15:31+03:00	https://smol-electro.ru/rele-napryazheniya
 2020-10-21T14:15:31+03:00	https://smol-electro.ru/rele-napryazheniya-digitop
 2020-10-21T14:15:31+03:00	https://smol-electro.ru/legrand

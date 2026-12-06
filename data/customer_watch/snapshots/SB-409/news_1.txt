@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -59,7 +59,7 @@ Watch all
 Who is Lysora Technology and What Products Do They Offer?
 How to find the latest firmware for Uniview NVR and Cameras?
 Should you use a 2.8mm or 4mm lens for CCTV? (multiple scenarios tested)
-YouTube Channel Find an installer Lens Preview HDD Calculator
+YouTube Channel Find an installer Lens Preview HDD Calculator SD Card Export
 Contact us for technical support
 About
 Contact

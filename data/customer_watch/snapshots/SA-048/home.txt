@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 November 2026
@@ -335,13 +335,13 @@ Quick View
 Wishlist
 Add to cart
 Equipment’s
-MERCUSYS – AX1500 WIFI 6 Router
-⃁ 156.00
+Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
+MERCUSYS – AX1500 WIFI 6 Router
+⃁ 156.00
 Quick View
 Wishlist
 Add to cart
@@ -362,46 +362,36 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-CABCOMM – CAT6A U/UTP 23AWG 4 Pair Outdoor LSZH Cable ? 305M, Black
-⃁ 1,224.00
+Nexans Aginode LANmark-UTP CAT6A Patch Cord , LSZH 1m Orange
 Copper
-HUBBELL – Category 6 Shielded Patch Cord, Gray, 10ft (3m)
+RAMCRO – Security & Sound 3 Conductor 18 AWG BC Shielded CMR
+⃁ 1,100.00
 Copper
-COMMSCOPE – NETCONNECT? Cat 6 U/UTP RJ45 Patch Cord, LSZH, WHITE, 2M
+CABCOMM – Category 6 Shielded Keystone Jack
+⃁ 14.04
 Copper
-LEVITON – Cat 6A F/FTP Cable ? 23 AWG, LSZH Jacket, EuroClass Eca, Violet, 500m Reel
-⃁ 4,140.00
-Adaptors
-TP-Link – AV200 Mini Multi-Streaming Powerline Adapter
-⃁ 73.00
+ExTell – CAT6 U/UTP 23AWG LSZH Network Cable, Lilac, 305M
+⃁ 1,230.00
+Copper
+BUINE NETWORKS – 6A UTP Keystone Jack Toolless
+⃁ 4.89
+Copper
+COMMSCOPE – SYSTIMAX? 360? Evolve 24-Port Modular Patch Panel, 1U, Flat, Category 5e/6/6A
 Cabinet Accessories
-Cisco – CP-PWR-CORD-UK UK Power Cord for Cisco IP Phones and Network Devices
-⃁ 12.00
+CABCOMM Fixed Shelf for 1000mm Depth rack
 CCTV
-XRN-810S
-⃁ 3,720.00
+QND-6072R
 CCTV
-VIVOTEK – AT-CAS-001 Complete Surveillance-Cabinet Solution
-⃁ 1,072.50
+VIVOTEK – SD9368-EHL 2MP AI PTZ Camera
+⃁ 8,561.00
 CCTV
-VIVOTEK – AM-52A Mounting Adapter for Speed Dome
-⃁ 195.00
+VIVOTEK – AM-71B Waterproof Conduit Box
+⃁ 180.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
-Cabinet Accessories
-LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
-⃁ 360.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM Fixed Shelf for 800mm Depth rack
-Quick View
-Wishlist
-Add to cart
 Cabinet Accessories
 CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
 ⃁ 100.00
@@ -444,6 +434,18 @@ NORDEN – Single Fan 220V
 Quick View
 Wishlist
 Add to cart
+Cabinet Accessories
+HPE – AP-303H-MNTD Desk Mount Kit
+⃁ 151.58
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEGRAND – Patch Panel Cat6 24 Port UTP Unloaded
+⃁ 168.00
+Quick View
+Wishlist
+Add to cart
 Featured Products
 PA & Conference
 CP PLUS 16 Ch. Network Video Recorder(NVR) , 2 SATA Ports, 16 PoE Ports.
@@ -463,13 +465,13 @@ Quick View
 Wishlist
 Add to cart
 Equipment’s
-MERCUSYS – AX1500 WIFI 6 Router
-⃁ 156.00
+Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
+MERCUSYS – AX1500 WIFI 6 Router
+⃁ 156.00
 Quick View
 Wishlist
 Add to cart
@@ -499,72 +501,63 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-VIVOTEK – FD9367-EHTV-v2 Fixed Dome Network Camera
-⃁ 2,287.50
+HCD-7010RA
+⃁ 498.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – MS9390-EHV-V2 8MP Multi-sensor Panoramic AI Camera
+VIVOTEK – AT-CAB-002 Side-Mount Bracket for HLG Series Power Supply
+⃁ 270.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-51D Adapting Plate for 4″ Electrical Octagon Box
-⃁ 165.00
+VIVOTEK – AM-529 Mounting Adapter for Speed Dome
+⃁ 262.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-107 Recessed Kit for Speed Dome
-⃁ 667.50
+VIVOTEK – AM-11F J-shape Mounting Bracket for Enclosure
+⃁ 262.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-QND-6072R
+CP PLUS 8MP Network Bullet Camera – 40Mtr IR , SD card, WDR
+⃁ 480.00 Original price was: ⃁480.00. ⃁ 408.00 Current price is: ⃁408.00.
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – SD9368-EHL 2MP AI PTZ Camera
-⃁ 8,561.00
+VIVOTEK – CC9390-HV 8MP Compact Panoramic AI Camera
+⃁ 1,548.25
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – 10*GE ports, 2*10GE SFP+ ports
-⃁ 1,750.00
-Quick View
-Wishlist
-Add to cart
-Accessories
-Huawei – WLA220W01 kA Surge Protector
-⃁ 167.00
+Huawei – Optical Transceiver, eSFP ,GE, Single-mode Module(1310nm,10km,LC)
+⃁ 145.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – AC6508 Wireless Access Controller
-⃁ 5,125.00
+Huawei – AC650-512AP Gigabit Ethernet Switch
+⃁ 2,581.25
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
+Huawei eKitEngine – QSFP-100G-CU2M High-Speed Stack Cable
+⃁ 765.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-HUAWEI – 2*GE WAN 8*GE LAN up to 250 users
-⃁ 808.00
-Quick View
-Wishlist
-Add to cart
-Equipment’s
-Huawei – AR303 Router
-⃁ 706.00 Original price was: ⃁706.00. ⃁ 473.90 Current price is: ⃁473.90.
+Huawei – 10*GE ports, 2*10GE SFP+ ports, built-in 256 license
+⃁ 2,250.00
 Quick View
 Wishlist
 Add to cart

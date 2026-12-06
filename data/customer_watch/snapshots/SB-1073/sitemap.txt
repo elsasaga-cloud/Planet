@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · sitemap · https://sensoguard.com/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1073 sensoguard.com · sitemap · https://sensoguard.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-08-02	https://sensoguard.com/about
 2026-08-02	https://sensoguard.com/blog-50-ugs-sensors-mod-order-by-israel
 2026-08-02	https://sensoguard.com/blog-advantages-of-buried-intrusion-detection-systems
@@ -71,9 +71,8 @@
 2026-08-02	https://sensoguard.com/use-cases/prison-protection
 2026-08-02	https://sensoguard.com/use-cases/remote-sites
 2026-08-02	https://sensoguard.com/use-cases/residential-protection
-2026-08-02	https://sensoguard.com/use-cases/solar-farm-protection
+2026-12-01	https://sensoguard.com/use-cases/solar-farm-protection
 2026-11-15	https://sensoguard.com/blog-ai-camouflage-shirt-two-layer-seismic-detection
-2026-11-15	https://sensoguard.com/blog-solar-farm-security-seismic-perimeter-protection
 2026-11-15	https://sensoguard.com/blog-seismic-sensor-dsp-processing-architecture
 2026-11-15	https://sensoguard.com/blog-cctv-perimeter-security-cost
 2026-11-15	https://sensoguard.com/blog-sensei-how-seismic-detection-works

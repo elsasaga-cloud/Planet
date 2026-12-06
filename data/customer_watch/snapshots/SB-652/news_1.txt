@@ -1,4 +1,4 @@
-# SB-652 comxus.com · news_1 · https://comxus.com/knowledge-hub/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-652 comxus.com · news_1 · https://comxus.com/knowledge-hub/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Knowledge Hub - COMXUS
 Skip to content
 Home
@@ -106,7 +106,7 @@ Blogs
 CX-NCM-P1-OS DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Company Name Email
+Name Name Company
 Name *
 Company Name *
 Email *
@@ -114,16 +114,16 @@ Submit
 CX-NA-24GS40I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Name Name Email
 Name *
-Name Company Name
 Company Name *
 Email *
 Submit
 CX-NPA-48GS4D-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Email Name Company
 Name *
-Email Name Name
 Company Name *
 Email *
 Submit
@@ -131,39 +131,39 @@ CX-NPA-24GS4I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Name Email Name
 Company Name *
+Name Name Company
 Email *
 Submit
 CX-NPA-8GS40I-L3 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Company Name Name
 Name *
+Name Name Email
 Company Name *
 Email *
 Submit
 CX-NPA-16GS4I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Email Company Name
 Name *
-Company Email Name
 Company Name *
 Email *
 Submit
 CX-SPD01-40K2P DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Name Name Company
 Name *
-Email Company Name
 Company Name *
 Email *
 Submit
 CX-SPDP02-10KS1 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Name Company Email
 Name *
+Company Email Name
 Company Name *
 Email *
 Submit
@@ -176,33 +176,33 @@ Send
 CX-NMS DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Name Company Name
 Name *
 Company Name *
+Email Name Name
 Email *
 Submit
 CX-PS-485-D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Email Name Name
 Name *
+Company Name Email
 Company Name *
 Email *
 Submit
 CX-PS-487-R DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Company Email Name
 Name *
 Company Name *
+Company Name Email
 Email *
 Submit
 Get A Quote
 Please fill this form to get best price for projects.
 Please enable JavaScript in your browser to complete this form.
-Your Email Name
 Name *
 Company Name *
+Company Name Your
 Email *
 Your Message
 Submit
@@ -210,7 +210,7 @@ CX-ND-0GSF24S20-L3 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Company Email Name
+Email Company Name
 Company Name *
 Email *
 Submit
@@ -218,15 +218,15 @@ CX-PS-487-R DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Name Name Company
+Name Company Name
 Company Name *
 Email *
 Submit
 CX-PS-482-D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Name Name Email
 Name *
-Name Company Email
 Company Name *
 Email *
 Submit
@@ -235,15 +235,15 @@ Enter your details to receive the datasheet instantly in your email.
 CX-NPA-8GS4I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Name Company Name
 Name *
 Company Name *
+Name Email Name
 Email *
 Submit
 CX-NPA-16GS2I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Email Name Company
+Company Email Name
 Name *
 Company Name *
 Email *
@@ -253,90 +253,18 @@ Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
 Company Name *
-Name Company Email
+Name Email Name
 Email *
 Submit
 CX-NPA-1GS1l-MC DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Email Company Name
 Name *
-Name Name Company
 Company Name *
 Email *
 Submit
 CX-NPA-8GS2I-L2 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Company Name *
-Email Company Name
-Email *
-Submit
-CX-NA-0GSF12S0-L3 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Company Name *
-Name Email Company
-Email *
-Submit
-CX-NA-24GS60D-L3DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Company Name *
-Name Company Name
-Email *
-Submit
-CX-NA-0GSF48S60-L3 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name Email Company
-Name *
-Company Name *
-Email *
-Submit
-CX-NPA-4GS2D-L2 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Company Name *
-Name Email Company
-Email *
-Submit
-CX-NPA-8GS2D-L2 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Company Email Name
-Name *
-Company Name *
-Email *
-Submit
-CX-NPA-8GS4D-L2 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Email Name Company
-Name *
-Company Name *
-Email *
-Submit
-CX-NPA-16GS2D-L2 DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Company Name *
-Company Name Name
-Email *
-Submit
-CX-NPG-4GS2D DATASHEET DOWNLOAD
-Enter your details to receive the datasheet instantly in your email.
-Please enable JavaScript in your browser to complete this form.
-Name *
-Email Name Company
-Company Name *
-Email *
-Submit
-CX-NPG-8GS2D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Email Name Name
@@ -344,7 +272,63 @@ Name *
 Company Name *
 Email *
 Submit
-CX-NPG-8GS4D DATASHEET DOWNLOAD
+CX-NA-0GSF12S0-L3 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Company Name *
+Name Email Name
+Email *
+Submit
+CX-NA-24GS60D-L3DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Email Company Name
+Company Name *
+Email *
+Submit
+CX-NA-0GSF48S60-L3 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Company Name *
+Company Name Email
+Email *
+Submit
+CX-NPA-4GS2D-L2 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Company Name Email
+Name *
+Company Name *
+Email *
+Submit
+CX-NPA-8GS2D-L2 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Company Name *
+Company Name Name
+Email *
+Submit
+CX-NPA-8GS4D-L2 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Company Name *
+Name Email Company
+Email *
+Submit
+CX-NPA-16GS2D-L2 DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Company Name *
+Email Name Name
+Email *
+Submit
+CX-NPG-4GS2D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
@@ -352,18 +336,34 @@ Company Name Email
 Company Name *
 Email *
 Submit
+CX-NPG-8GS2D DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Email Company Name
+Company Name *
+Email *
+Submit
+CX-NPG-8GS4D DATASHEET DOWNLOAD
+Enter your details to receive the datasheet instantly in your email.
+Please enable JavaScript in your browser to complete this form.
+Name *
+Name Name Email
+Company Name *
+Email *
+Submit
 CX-NPG-16GS2D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Name Company Email
 Company Name *
+Name Company Name
 Email *
 Submit
 CX-NPG-24GS4D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Company Email Name
+Company Name Name
 Name *
 Company Name *
 Email *
@@ -371,8 +371,8 @@ Submit
 CX-NG-4GS2D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Name Email Name
 Name *
+Email Name Name
 Company Name *
 Email *
 Submit
@@ -388,16 +388,16 @@ CX-NG-8GS4D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
+Email Name Company
 Company Name *
-Name Email Company
 Email *
 Submit
 CX-NG-16GS2D DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Email Company Name
 Name *
 Company Name *
+Name Name Company
 Email *
 Submit
 CX-NG-24GS4D DATASHEET DOWNLOAD
@@ -405,22 +405,22 @@ Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
 Company Name *
-Name Company Email
+Email Name Company
 Email *
 Submit
 CX-NA-4GS2D-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Email Name Name
 Name *
+Company Email Name
 Company Name *
 Email *
 Submit
 CX-NA-16GS2D-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
+Name Email Name
 Name *
-Email Name Name
 Company Name *
 Email *
 Submit
@@ -428,27 +428,27 @@ CX-NA-24GS4D-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Name Company Email
 Company Name *
+Name Name Email
 Email *
 Submit
 CX-NA-24GS4S2-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
-Company Name Name
 Name *
 Company Name *
+Email Company Name
 Email *
 Submit
 CX-NA-4GS2I-L2 DATASHEET DOWNLOAD
 Enter your details to receive the datasheet instantly in your email.
 Please enable JavaScript in your browser to complete this form.
 Name *
-Company Name Slider
+Email Name Company
 Company Name *
 Email *
 Number Slider
 Selected Value: 0
 Submit
 CX-NA-8GS2I-L2 DATASHEET DOWNLOAD
-Enter your details to receive the dat
+Enter your details to receive the datasheet instantly

@@ -1,4 +1,4 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 Thu, 03 Dec 2026 07:12:18 GMT	[ipTIME 공유기] 특정 사이트만 허용하고 나머지 인터넷 차단하는 방법	https://iptime.com/support/faq/28044
 Thu, 03 Dec 2026 02:47:57 GMT	[ipTIME NAS] 통신사 공유기 사용 시 외부에서 NAS로 접속되지 않을 때	https://iptime.com/support/faq/28043
 Wed, 02 Dec 2026 05:21:20 GMT	[ipTIME Extender] ipTIME Ext 앱을 이용한 Extender 설정 방법	https://iptime.com/support/faq/28042

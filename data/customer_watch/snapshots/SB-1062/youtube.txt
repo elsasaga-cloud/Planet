@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-12-04T14:00:29+00:00	Odoo Payroll for US Businesses: Pay Employees, Track Time, and Stay on Schedule	https://www.youtube.com/watch?v=sRxZJGmPDeU
 2026-12-04T10:03:13+00:00	Webinaire - Boostez votre site web grâce à l’automatisation marketing : e-mails et promotions	https://www.youtube.com/watch?v=-Kaz5Ua9lB4
 2026-12-03T23:03:52+00:00	Stress-Free Month-End Reconciliation in Odoo	https://www.youtube.com/watch?v=mprwHm6jSKk

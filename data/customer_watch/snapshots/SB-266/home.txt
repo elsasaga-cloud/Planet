@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,40 +41,45 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-Hikvision DS-1279ZJ Prodlužovací trubka 250mm pro stropní konzole DS-1271ZJ
-Teltonika Security BP2VA, Bezdrátový vnitřní PIR detektor pohybu
-994 Kč bez DPH
-1 203 Kč s DPH
-Ubiquiti UniFi Premium Etherlighting patch kabel, 2m, Cat6A, bílý, 24 pack
-3 560 Kč bez DPH
-4 308 Kč s DPH
-DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
-16 114 Kč bez DPH
-19 498 Kč s DPH
-Hikvision IP bullet kamera DS-2CD2067G3-LI2UY/SL(4mm), 6Mpx, 4mm, ColorVu 3.0
-MEAN WELL DDR-60L-24 Step-down měnič napětí DC/DC, 60W
-743 Kč bez DPH
-899 Kč s DPH
-MEAN WELL LAD-120D Průmyslový zdroj se zálohováním, 120W, 55.2V
-1 117 Kč bez DPH
-1 351 Kč s DPH
-Samsung 9100 PRO NVMe SSD, M.2, 2TB
-11 271 Kč bez DPH
-13 638 Kč s DPH
-MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, šedá
-1 758 Kč bez DPH
-2 127 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 10m
-120 Kč bez DPH
-145 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD1643G2-LIZSU(2.8-12mm), 4Mpx, 2.8-12mm
-MEAN WELL HDR-150-12 Průmyslový zdroj na DIN lištu, 136W, 12V
-774 Kč bez DPH
-936 Kč s DPH
-Hikvision IP bullet kamera DS-2CD20123G2-LIUY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
-D-F13G Držák do racku pro TP-Link Fusion G+
-380 Kč bez DPH
-460 Kč s DPH
+Ubiquiti UACC-Adapter-PoE-24-12W, Gigabitový PoE Injektor, 24V/0.5A (12W), 5 pack
+870 Kč bez DPH
+1 053 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
+Ubiquiti UniFi patch kabel, 2m, Cat5e, černý, 10 pack
+1 074 Kč bez DPH
+1 300 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
+Ubiquiti UniFi Long Range Switch 8 PoE
+6 339 Kč bez DPH
+7 670 Kč s DPH
+SanDisk Micro SDXC Ultra GO 128GB
+748 Kč bez DPH
+906 Kč s DPH
+Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 1m
+228 Kč bez DPH
+276 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 30cm, Cat6A, bílý, 24 pack
+2 669 Kč bez DPH
+3 230 Kč s DPH
+Dahua LM24-C201P - LED monitor, 24"
+1 652 Kč bez DPH
+1 999 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 3m, 50 pack
+2 905 Kč bez DPH
+3 515 Kč s DPH
+TP-Link Omada VIGI Cloud VMS license pro 1 kameru na 1 rok
+497 Kč bez DPH
+601 Kč s DPH
+TP-Link EAP727 Omada Wi-Fi 7 Access Point
+4 029 Kč bez DPH
+4 875 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm), 4Mpx, 2.8mm
+Ubiquiti UniFi Premium Etherlighting patch kabel, 1m, Cat6A, bílý, 10 pack
+1 463 Kč bez DPH
+1 770 Kč s DPH
+SanDisk Micro SDHC Extreme 32GB (GN6MA) + SD adaptér
+640 Kč bez DPH
+775 Kč s DPH
 Aktuality
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026

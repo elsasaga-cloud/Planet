@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-06T10:36:35Z · HTTP 200
 Blog - SensoGuard Security Insights
 Home
 Products
@@ -63,11 +63,6 @@ Sensei Explains: How to Install Your AIO X Sensor
 Sensei shows how to install the AIO X sensor in 3 steps: dig 40–50 cm deep, place the base upright, and bury both parts for invisible 24/7 protection.
 October 7, 2026
 3 min read
-Use Cases
-Solar Farm Security: Early Detection for Large Renewable Energy Sites
-Discover how seismic perimeter security improves solar farm security by detecting intruders early while reducing cameras, infrastructure costs, and false alarms.
-September 30, 2026
-6 min read
 Articles
 The Hidden Cost of CCTV Perimeter Security Systems
 CCTV perimeter security systems often require large infrastructure, storage, and maintenance. Learn how modern sensor-driven architectures reduce costs.

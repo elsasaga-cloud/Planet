@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -357,10 +357,12 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-UPS READY FOR DELIVERY GIVE AWAY...
-FREE SHIPPING!
-Choose a UPS in stock and we will pay for shipping!
-Continuity of service for your systems, ze...
+HIKVISION | SPECIAL OFFERS
+```
+LOWEST PRICE IN EUROPE
+Hikvision DS-KIS604-S | The smart video intercom for your home
+```
+See who is at your door and manage ...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -483,10 +485,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-Flash Sale: 10% off hard drives
-FLASH PROMO!
-ONLY FOR A FEW DAYS!
-Buy one of the recorders on offer and get ...
+HIKVISION | SPECIAL OFFERS
+LOWEST PRICE IN EUROPE
+Hikvision DS-KIS604-S | Full HD IP Video Intercom Kit
+Monitor touch 7"...
 FIND AN INSTALLER
 Looking for an installer
 near you?

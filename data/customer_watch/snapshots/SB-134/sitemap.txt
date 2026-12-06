@@ -1,32 +1,30 @@
-# SB-134 Kassaba Systems · sitemap · https://kassabasystems.com/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-134 Kassaba Systems · sitemap · https://kassabasystems.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 	https://www.kassabasystems.com/ir-kamera-5mpx-cs-25fc5m
-	https://www.kassabasystems.com/4mpx-wifi-kamera-s-mikrofon-i-cvetno-nostno-vizdane
+	https://www.kassabasystems.com/vanshna-wifi-camera-trx-robot30-4mpx
 	https://www.kassabasystems.com/2fc-5mp-5mpx-ultra-hd-komplekt-za-videonablyudenie-na-doma-s-2-broya-5mpx-bulet-kameri-i-1-broi-ultra-hd-dvr
 	https://www.kassabasystems.com/trx-4d25sla-2-8-shirokoagalna-2-8mm-tsifrova-kamera-ultrahd-4mpx-ip-s-vgraden-mikrofon-i-starlight-matritsa
 	https://www.kassabasystems.com/2ip4mda-4mpx-tsifrova-sistema-za-videonablyudenie-s-2br-vandaloustoichivi-kameri-s-vgraden-mikrofon-i-10-kanalen-nvr
 	https://www.kassabasystems.com/ks-d5aoc-5mpx-ultra-hd-vandaloustoichiva-kupolna-kamera-4-v-1-za-vanshen-montazh
 	https://www.kassabasystems.com/16dir-videosistema-za-nablyudenenie-s-16-kameri
 	https://www.kassabasystems.com/8vf40-2mpx-variofokalna-sistema-za-videonablyudenie-s-8-vanshni-ir-bulet-kameri-i-hibriden-8-4ip-dvr-942328132
-	https://www.kassabasystems.com/sr100ahd2s
+	https://www.kassabasystems.com/6mp-vanshna-dvoina-icsee-wifi-kamera-s-tsvetno-noshtno-vizhdane-do-40-metra-mikrofon-i-prosledyavane-na-dvizhenie-trx-robot-dc-36-mpx
 	https://www.kassabasystems.com/8fchd-full-color-komplekt-s-8-broya-vanshni-5mpx-ir-kameri-s-tsvetno-noshtno-vizhdane-do-25m-i-pentabriden-ultra-hd-dvr-videorekorder
 	https://www.kassabasystems.com/ip-kamera-trx-3035az
-	https://www.kassabasystems.com/Wi-Fi-camera-TRX-ROBOT20
 	https://www.kassabasystems.com/8ir4mpx-ultra-hd-komplekt-za-videonablyudenie-s-8-ir-kameri-i-dvr
-	https://www.kassabasystems.com/ir-kamera-lia60ehtc200f
 	https://www.kassabasystems.com/6mp-wifi-dvoina-kamera-za-vanshen-montazh-s-tsvetno-noshtno-vizhdane-do-30m-i-visokochuvstvitelen-mikrofon-trx-robot-dc22
 	https://www.kassabasystems.com/ip-ptz-kamera-s-20x-optichen-zum-mikrofon-poe-i-slot-za-sd-karta-hi-easy-hi-ptz20x8m-a-sd-poe
 	https://www.kassabasystems.com/vanshna-ip-camera-s-mikrofon-4megapiksela-TRX-4B40ADL-POE-2.8
 	https://www.kassabasystems.com/4MP-kupolna-vandaloustoichiva-ip-kamera-s-mikrofon-cheren-cviat-TRX-RDS4ADL-PoE-BL
+	https://www.kassabasystems.com/solarna-kamera-s-sim-karta-i-solaren-panel-UB-15B3M-4G
 	https://www.kassabasystems.com/8lbpdn-4-4-komplekt-za-videonablyudenie-longse
 	https://www.kassabasystems.com/dvoina-solarna-4g-lovna-kamera-UB-38HUNT-6M-4G
-	https://www.kassabasystems.com/dvoina-vanshna-wifi-kamera-s-mikrofon-TRX-ROBOT25-DC
 	https://www.kassabasystems.com/kamera-s-neprekasnat-zapis-na-videonablyudenie-s-4g-vrazka-dvuposochno-audio-hi-dc4g6m-s
 	https://www.kassabasystems.com/trx-2bulb-pt-wifi-1080p-upravlyaema-s-vgradeni-mirkofon-govoritel-i-slot-za-sd-karta-kamera-krushka-icsee
 	https://www.kassabasystems.com/4g-lte-solarna-kamera-s-4-obektiva-20mp-rezolyutsiya-i-tsvetno-noshtno-vizhdane-hi-4cam4g-s
-	https://www.kassabasystems.com/chetvorna-wifi-kamera-s-mikrofon-i-detekcia-na-hora-hi-59gr4cam-wf
 	https://www.kassabasystems.com/solarna-4-g-chetvorna-kamera-s-sirena-hi-59aov16w16b-4g
-	https://www.kassabasystems.com/ir-kamera-lia60ea400
-	https://www.kassabasystems.com/2br25dc-paket-ot-2br-dvoini-6mpx-wifi-ai-kameri-za-vanshen-montazh-trx-robot25-dc
+	https://www.kassabasystems.com/chetvorna-wifi-kamera-s-mikrofon-i-proslediavane-na-dvijenie-HI-WF4CAM-S
+	https://www.kassabasystems.com/ip-kamera-lirdns400
+	https://www.kassabasystems.com/ip-kamera-lirdnts200
 	https://www.kassabasystems.com/kupolna-vandaloustoichiva-wifi-kamera-s-mikrofon-i-sd-karta-trx-50wca
 	https://www.kassabasystems.com/hik4da-5mpx-ultrahd-4-kanalen-komplekt-s-4-broya-kupolni-kameri-s-vgradeno-audio-i-hibriden-videorekorder-hikvision-2ip
 	https://www.kassabasystems.com/icm-4g4mpx-solarna-4g-ultrahd-4mpx-ip-upravlyaema-pt-kamera-sas-slot-za-sim-mikrofon-i-karta-pamet-do-128gb
@@ -37,16 +35,17 @@
 	https://www.kassabasystems.com/4k-komplekt-za-videonablyudenie-s-8-broya-8mpx-vanshni-bulet-kameri-i-dvr-8AHD8FC
 	https://www.kassabasystems.com/2AHD8FC-palen-komplekt-za-videonablyudenie-s-4-vanshni-bulet-kameri-i-hibriden-8-mp
 	https://www.kassabasystems.com/ub-dp37hunt-aov-wf-solarna-lovna-kamuflazhna-kamera-wifi-noshtno-vizhdane-mikrofon-govoritel
-	https://www.kassabasystems.com/chetvorna-wifi-kamera-s-mikrofon-i-proslediavane-na-dvijenie-HI-WF4CAM-S
-	https://www.kassabasystems.com/2br25dc-paket-ot-2br-6mpx-dvoini-wifi-ai-kameri-za-vanshen-montazh-trx-robot-25-dc
+	https://www.kassabasystems.com/trx-lbp40mpx4
 	https://www.kassabasystems.com/2ip4b-poe-ip-tsifrov-komplekt-s-2br-poe-kameri-4mpx-dual-light-s-mikrofon-i-tsvetno-noshtno-vizhdane-4k-10-kanalen-nvr-i-poe-suich
-	https://www.kassabasystems.com/paket-3-vanshni-wifi-kameri-3BR27-4
+	https://www.kassabasystems.com/2RDS5M-komplekt-kameri-za-videonabliudenie-s-nvr-i-switch
+	https://www.kassabasystems.com/trx-dcs20mpx-megapikselova-varifokalna-kamera-1080p
 	https://www.kassabasystems.com/3br45dc-paket-ot-2br-dvoini-wifi-kameri-6mpx-za-vanshen-montazh-s-mikrofon-i-tsvetno-noshtno-vizhdane-do-45-metra-trx-robot45-dc
 	https://www.kassabasystems.com/4caht-5mp-komplekt-s-4br-5mpx-lite-ir-varifokalni-kupolni-kameri-i-1br-4-kanalen-dvr-2ip-ultra-hd
 	https://www.kassabasystems.com/4mpx-poe-ip-komplekt-s-4-kameri-i-nvr
 	https://www.kassabasystems.com/4ip4mda-4mpx-profesionalen-ip-komplekt-za-videonablyudenie-s-4br-vandaloustoichivi-kameri-s-mikrofon-i-10-kanalen-nvr
 	https://www.kassabasystems.com/4robot27-4mp-4br-vanshni-wifi-kameri-4mpx-s-mikrofon-i-govoritel-i-full-color-funktsiya-10-kanalen-nvr-8mpx-4k
 	https://www.kassabasystems.com/komplekt-s-2-kupolni-wifi-kameri-5MP-i-10-kanalen-nvr-2br50wca
+	https://www.kassabasystems.com/4br-5b40adl-komlekt-ot-4-ip-kameri-po-poe-5mpx-rezolyutsiya-vgraden-mikrofon-tsvetno-noshtno-vizhdane
 	https://www.kassabasystems.com/trx-4980dl8a-poe-8mpx-4k-star-light-poe-ip-kamera-za-vanshen-montazh-s-mikrofon-i-tsvetno-noshtno-izobrazhenie
 	https://www.kassabasystems.com/ip-kamera-trx-3032mpx20-poe
 	https://www.kassabasystems.com/5mp-bullet-ip-kamera-trx-TRX-B3750ADL-PoE
@@ -55,6 +54,7 @@
 	https://www.kassabasystems.com/dvoina-kamera-TRX-ROBOT45-DC
 	https://www.kassabasystems.com/troina-vanshna-icsee-wifi-camera-s-mikrofon-TRX-TRIPLECAM
 	https://www.kassabasystems.com/lia90ahd2sw-varifokalna-full-hd-kamera-4-v-1
+	https://www.kassabasystems.com/ir-kamera-lia60ehtc200f
 	https://www.kassabasystems.com/ipc-c15p-1-3mpx-bezzhichna-wi-fi-kamera-za-domashno-nablyudenie
 	https://www.kassabasystems.com/komplekt-za-videonablyudenie-4k-s-6-vanshni-8mpx-bulet-kameri-vgraden-mikrofon-tsvetno-noshtno-vizhdane-i-8-kanalen-5-v-1-xvr-6ahd8fc
 	https://www.kassabasystems.com/troina-solarna-AOV-4G-kamera-sas-sim-karta-523-aov-UB-523AOV9M-4G
@@ -64,13 +64,13 @@
 	https://www.kassabasystems.com/2hik4kb-komplekt-s-2br-ip-kupolni-kameri-4k-8mpx-dual-light-mikrofon-i-tsvetno-noshtno-vizhdane-4-kanalen-nvr-ai-hikvision-i-poe-suich-1687742195
 	https://www.kassabasystems.com/cs-3241ahd2f
 	https://www.kassabasystems.com/2robot27-4mp-4mpx-wifi-vanshni-kameri-2br-s-dvuposochno-audio-i-full-color-funktsiya-mrezhovi-10-kanalen-nvr-8mpx
-	https://www.kassabasystems.com/trx-dcs20mpx-megapikselova-varifokalna-kamera-1080p
 	https://www.kassabasystems.com/3brdc22-paket-ot-3br-dvoini-wifi-6mpx-kameri-za-vanshen-montazh-s-ai-funktsii-i-mikrofon-trx-robot-dc22
 	https://www.kassabasystems.com/3brdc36-paket-ot-3br-6mpx-dvoini-wifi-ai-kameri-za-vanshen-montazh-trx-robot-dc36
 	https://www.kassabasystems.com/4ip4b-poe-ip-tsifrov-komplekt-s-4br-poe-kameri-4mpx-dual-light-s-mikrofon-i-tsvetno-noshtno-vizhdane-4k-10-kanalen-nvr-i-poe-suich-2054948328
 	https://www.kassabasystems.com/4K-8MPX-vanshna-AI-WiFi-kamera-TRX-80WiFi-DA
 	https://www.kassabasystems.com/4k-komplekt-za-videonablyudenie-s-4-broya-8mpx-vanshni-bulet-kameri-s-DVR-4AHD8FC
 	https://www.kassabasystems.com/4robot30-4mp-komplekt-za-videonablyudenie-s-4br-wifi-kameri-4mpx-za-vanshen-montazh-s-mikrofon-i-10-kanalen-4k-nvr
+	https://www.kassabasystems.com/4rds5m-komplekt-s-4-ip-poe-vandaloustoichivi-kupolni-dual-light-kameri-s-mikrofon-i-tsvetno-noshtno-vizhdane-i-10-kanalen-4k-nvr-i-poe-suich
 	https://www.kassabasystems.com/solarna-kamera-wifi-aov-s-zapis-24-7-dwa-obektiwa-dwa-solarni-panela-ub-dp37dc6m-aov-wf
 	https://www.kassabasystems.com/vanshna-bulet-dvubandova-wifi-kamera-tuya-s-mikrofon-TS-60WiFi-RX
 	https://www.kassabasystems.com/8ip4b-poe-ip-tsifrov-komplekt-s-8br-poe-kameri-4mpx-dual-light-s-mikrofon-i-tsvetno-noshtno-vizhdane-4k-10-kanalen-nvr-i-poe-suich
@@ -86,6 +86,7 @@
 	https://www.kassabasystems.com/5MP-vanshna-ip-poe-kamera-s-mikrofon-i-cvetno-nostno-vizdane-TRX-5B40ADL-POE-2.8
 	https://www.kassabasystems.com/ptz-kamera-ir-ptz10ahd13
 	https://www.kassabasystems.com/trx-rds8adl-poe-4k-8mpx-ip-poe-dual-light-kupolna-kamera-s-analitichni-funktsii-i-mikrofon-za-vanshen-montazh
+	https://www.kassabasystems.com/Wi-Fi-camera-TRX-ROBOT20
 	https://www.kassabasystems.com/trx-robot30-8mpx-4k-8mpx-wifi-kamera
 	https://www.kassabasystems.com/cs-3024-4k-4mpx-ir-kamera
 	https://www.kassabasystems.com/trx2db-komplekt-s-2br-4mpx-ip-kupolni-poe-kameri-s-mikrofon-dual-light-i-tsvetno-noshtno-vizhdane-10-kanalen-8mpx-nvr-i-poe-suich
@@ -93,11 +94,11 @@
 	https://www.kassabasystems.com/solarna-kamera-s-celodnewen-zapis-i-4g-wryzka-ub-dp37dc6m-aov-4g
 	https://www.kassabasystems.com/lovna-kamuflajna-4G-solarna-kamera-UB-17HUNT-3M-4G
 	https://www.kassabasystems.com/lia40ahd13-ahd-ir-kamera-s-rezolyutsiya-960p
+	https://www.kassabasystems.com/chetvorna-wifi-kamera-s-mikrofon-i-detekcia-na-hora-hi-59gr4cam-wf
 	https://www.kassabasystems.com/4g-solarna-kamera-s-4-obektiva-golyama-bateriya-i-dvuposochno-audio-hi-4c16w16b-aov-4g
 	https://www.kassabasystems.com/chetvorna-wifi-kamera-za-videonablyudenie-hi-58w4cam-wf
 	https://www.kassabasystems.com/2ahd5rv-komplekt-ot-2br-5mpx-bulet-ir-kameri-za-vanshen-montazh-s-noshtno-vizhdane-do-30-metra-i-5mpx-hibriden-xvr
 	https://www.kassabasystems.com/2BR45DC-paket-ot-2br-dvoini-6mpx-wifi-kameri-za-vanshen-montazh-s-mikrofon-i-ai-funktsii-TRX-ROBOT45-DC
-	https://www.kassabasystems.com/2br888-paket-ot-2broq-dvubandovi-2-4ghz-5ghz-dvoini-icsee-wifi-6mpx-kameri-za-vanshen-montazh-trx-dc888-5ghz
 	https://www.kassabasystems.com/2brdc22-paket-ot-2br-dvoini-6mpx-wifi-kameri-za-vanshen-montazh-s-mikrofon-i-ai-funktsii-trx-robot-dc22
 	https://www.kassabasystems.com/2ip8mpx-s-profesionalen-4k-8mpx-ultra-hd-ip-poe-komplekt-2-br-bulet-kameri-1-br-nvr-i-1-br-poe-suich
 	https://www.kassabasystems.com/ds-2ae4225t-d3-2mpx-ptz-kamera-za-vatreshen-montazh-hikvision
@@ -108,18 +109,19 @@
 	https://www.kassabasystems.com/4MPX-IP-komplekt-s-4-kameri-TRX-4IPDAW
 	https://www.kassabasystems.com/nov-4k-komplekt-s-4br-8mpx-ip-poe-vanshni-kameri-sony-imx412-matritsa-dual-light-podsvetka-4k-nvr-i-poe-suich-4ip8adl-poe
 	https://www.kassabasystems.com/8ip4mda-4mpx-komplekt-za-videonablyudenie-ot-visok-klas-s-8br-vandaloustoichivi-kameri-s-mikrofon-i-10-kanalen-4k-nvr
+	https://www.kassabasystems.com/8rds5adl-komplekt-8-kameri-nvr-sui4-poe
 	https://www.kassabasystems.com/komplekt-za-videonablyudenie-ot-4-broya-wifi-kameri-i-edin-nvr-4br50wca
 	https://www.kassabasystems.com/4dir4k-8mpx-komplekt-za-videonablyudenie-s-4-br-4k-ultra-hd-kameri-i-xibriden-xvr
 	https://www.kassabasystems.com/6ip4m-poe-tsifrov-ip-komplekt-s-6br-poe-kameri-4mpx-dual-light-s-mikrofoni-i-tsvetno-noshtno-vizhdane-4k-10-kanalen-nvr-i-poe-suich
 	https://www.kassabasystems.com/trx-robot-dc-3mpx-dvoina-vanshna-wifi-kamera-s-mikrofon
-	https://www.kassabasystems.com/8robot27-4mp-8br-upravlyaema-ptz-wifi-kamera-4mpx-s-tsvetno-noshtno-vizhdane-do-30m-10-kanalen-nvr-8mpx-4k
+	https://www.kassabasystems.com/8robot30-4mp-wi-fi-komplekt-za-videonablyudenie-s-8br-4mpx-kameri-s-mikrofon-i-tsvetna-kartina-v-noshten-rezhim-i-10-kanalen-4k-nvr
 	https://www.kassabasystems.com/2lbhipoe-ip-komplekt-s-2-broya-5mpx-kameri-s-poe
 	https://www.kassabasystems.com/trx-dbs20xm-full-hd-kupolna-ip-kamera-1080p-h-265
 	https://www.kassabasystems.com/ip-tsifrov-komplekt-s-6br-5mpx-poe-kameri-s-mikrofon-dual-light-i-tsvetno-noshtno-vizhdane-10-kanalen-4k-nvr-i-poe-suich-6b3750-poe
 	https://www.kassabasystems.com/komplekt-ot-8-ip-kameri-5mpx-s-10-kanalen-nvr-s-mikrofon-i-cvetno-nostno-vijdane-8IP5B40-POE
 	https://www.kassabasystems.com/ts-60wifi-dm-dvubandova-wifi-kupolna-kamera-vunshen-montazh-mikrofon-slot-sd
-	https://www.kassabasystems.com/solarna-kamera-s-sim-karta-i-solaren-panel-UB-15B3M-4G
 	https://www.kassabasystems.com/8irvf-sistema-za-videonablyudenie-s-8-vario-kameri
+	https://www.kassabasystems.com/sr100ahd2s
 	https://www.kassabasystems.com/trx-robot25-5mpx-wifi-kamera-s-5mpx-ultra-hd-rezolyutsiya-vgradeni-mikrofon-i-govoritel-slot-za-sd-karta-do-128gb
 	https://www.kassabasystems.com/dvoina-aov-solarna-4g-kamera-UB-38AOV10W-4G
 	https://www.kassabasystems.com/dvoina-4G-solarna-kamera-s-10x-optichen-zoom-mikrofon-i-20Ah-bateria-UB-99B6M4G20A-10Z
@@ -132,12 +134,10 @@
 	https://www.kassabasystems.com/ub-808ht-3m-4g-solarna-3mp-4g-kamera-s-pir-senzor-sim-karta-mikrofon-i-karta-pamet-do-128gb
 	https://www.kassabasystems.com/tsifrova-sistema-za-videonablyudenie-s-4-broya-5mpx-poe-ip-kameri-s-mikrofon-dual-light-ai-funktsii-10-kanalen-4k-nvr-i-suich-4dl3750
 	https://www.kassabasystems.com/ip-5mp-kamera-s-metalen-korpus-tsvetno-noshtno-video-zahranvane-po-poe-trx-50dfa-poe
-	https://www.kassabasystems.com/ip-kamera-lirdns400
 	https://www.kassabasystems.com/wifi-kamera-trx-j015mpx
 	https://www.kassabasystems.com/2robot25-3mp-wifi-3mpx-ultra-hd-komplekt-s-2br-upravlyaemi-wifi-kameri-i-9-kanalen-nvr-videorekorder-ultra-hd
+	https://www.kassabasystems.com/2br25dc-paket-ot-2br-dvoini-6mpx-wifi-ai-kameri-za-vanshen-montazh-trx-robot25-dc
 	https://www.kassabasystems.com/3brdc3m-paket-ot-3br-dvoini-vanshni-6mpx-wifi-kameri-s-mikrofon-i-ai-funktsii-trx-robot-dc-3mpx-1997399203
 	https://www.kassabasystems.com/2hik4kb-komplekt-s-2br-ip-kupolni-kameri-4k-8mpx-dual-light-mikrofon-i-tsvetno-noshtno-vizhdane-4-kanalen-nvr-ai-hikvision-i-poe-suich
 	https://www.kassabasystems.com/trx-1350-1-3mpx-ip-ir-kamera-za-vanshno-videonablyudenie
-	https://www.kassabasystems.com/4k-ip-komplekt-za-videonablyudenie-s-4-vanshni-8mpx-poe-kameri-s-vgraden-mikrofon-i-tsvetno-noshtno-vizhdane-10-kanalen-nvr-i-poe-suich-4ip8dl-poe-1644408339
-	https://www.kassabasystems.com/ip-kamera-trx-dcs13-a
-	https://www.kassabasystems.com/4robot25-3mp-wifi-bezzhichen-tsifrov-komplekt-s-4br-wifi-3mpx-upravlyaemi-vanshni-kameri-i-nvr-videor
+	https://www.kassabasystems.com/4k-ip-komplekt-za-videonablyudenie-s-4-vanshni-8mpx-poe-kameri-

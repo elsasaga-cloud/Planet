@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tervetuloa uudistettuun verkkokauppaan! Voit kirjautua sisään samoilla tunnuksilla kuin ennen.
 Soita meille
@@ -57,9 +57,9 @@ Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-USB-C 3.1 / RJ45 Cat6 -liitäntäkaapeli 1m
-SKU: USBC-RJ45-1M (1-4 arkipäivässä)
-16,69 € ALV. 25.5%
+Työ-/taukorele DIN-kiskoon 24Vdc/24-240Vac
+SKU: DCB51CM24 (1-4 arkipäivässä)
+65,54 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

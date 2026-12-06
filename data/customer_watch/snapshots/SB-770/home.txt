@@ -1,4 +1,4 @@
-# SB-770 lanode.com · home · https://lanode.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-770 lanode.com · home · https://lanode.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Home | don4L's hobbies
 Skip to main content
 don4L's hobbies
@@ -113,8 +113,8 @@ NGC1893 - Tadpoles and Flaming Star
 NGC1907 - Auriga Mosaic
 NGC1931 - Auriga Mosaic
 NGC2236 - Cone and Rosette
-NGC2238 - Cone and Rosette
 NGC2238 - The Rosette Nebula
+NGC2238 - Cone and Rosette
 NGC2239 - The Rosette Nebula
 NGC2239 - Cone and Rosette
 NGC2248 - Cone and Rosette

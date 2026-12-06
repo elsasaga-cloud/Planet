@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-12-04T10:50:30+00:00	Zasilacze SPWM w KNX. Konfiguracja, ukryte funkcje i pokaz DEMO	https://www.youtube.com/shorts/6_nlVg-7T4w
 2026-12-04T10:24:10+00:00	Bezpieczna sieć OT bez przestojów. Jak chronić komunikację i zachować ciągłość działania?	https://www.youtube.com/watch?v=SCHEJdPtFbQ
 2026-12-01T08:01:33+00:00	Aktywna ochrona sieci OT w ciepłowni. Braki kadrowe a cyberbezpieczeństwo w dobie NIS2	https://www.youtube.com/shorts/DIqLO7mtHI8

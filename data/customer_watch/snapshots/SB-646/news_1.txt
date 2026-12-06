@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-06T10:36:35Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,10 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 79 içerik).
+Sektörden güncel haberler ve analizler ( 80 içerik).
+Ürün Lansmanı HPE Nonstop'a Intel Xeon 6 ile yeni nesil geldi
+HPE, Nonstop Compute X6 serisinde Intel Xeon 6 işlemcilere geçti. T40, T50 ve T90 modelleri Ethernet omurgasıyla geliyor.
+06 Aralık 2026
 Yapay Zekâ KAIST'ten SSD içinde çalışan yapay zeka mimarisi
 KAIST, LLM dikkat hesaplamalarını SSD içinde çalıştıran MemLLM ile cihaz üstü RAG'de 4 kata yakın hızlanma sağladı.
 04 Aralık 2026
@@ -138,9 +141,6 @@ NVIDIA, JUPITER süper bilgisayarında 8.192 GH200 GPU kullanarak 104-qubit'lik 
 02 Kasım 2026
 Sektör Haberi İşlemci Üreticilerinde Zam Dalgası Kapıda
 TSMC üretim maliyetlerini artırırken Intel işlemcilerine zam geldi. Yapay zeka talebi tüm sektörü etkiliyor.
-30 Ekim 2026
-Sektör Haberi RTX 5080 Stokları Eriyor, GPU Fiyatları Tırmanışta
-RTX 5090 üretiminin durmasıyla RTX 5080 stokları hızla tükeniyor, GPU fiyatları bir ayda belirgin şekilde yükseldi.
 30 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp

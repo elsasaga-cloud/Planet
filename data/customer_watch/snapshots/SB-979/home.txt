@@ -1,10 +1,12 @@
-# SB-979 iOneresources · home · https://ioneresources.net/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-979 iOneresources · home · https://ioneresources.net/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 iOne Resources, Inc | Solutions That Drive Progress
 sales@ioneresources.net
 About Us
 What’s New
+Satellite for LGUs
 Contact Us
 Submit Ticket
+Privacy Policy
 Select Page
 Mission-Critical Operations Readiness
 iOne Resources supports organizations that require reliable ICT infrastructure for high-impact and time-sensitive operations. Our team is equipped to plan, stage, deploy, secure, monitor, and support technology solutions across government, education, healthcare, enterprise, and remote field environments.
@@ -92,8 +94,10 @@ We are happy to serve. Please don’t hesitate to reach out
 Book An Appointment
 About Us
 What’s New
+Satellite for LGUs
 Contact Us
 Submit Ticket
+Privacy Policy
 From Polling Sites to Data Centers: iOne’s Role in the First BARMM Parliamentary Elections
 Mission-Critical Connectivity Infrastructure for Government
 Beyond Installation: How Reliable Connectivity Can Power Digital Learning in GIDAs

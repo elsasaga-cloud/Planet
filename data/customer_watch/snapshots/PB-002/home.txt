@@ -1,4 +1,4 @@
-# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Caméras de surveillance, alarmes & interphones | W3CAM
 Spécialiste en vidéosurveillance, caméra de surveillance, alarme et contrôle d’accès
 Depuis plus de 20 ans
@@ -257,6 +257,9 @@ Accès Pro
 Menu
 Mon compte
 0
+Placez vos caméras sur le plan de votre site
+NOUVEAU SITE DESIGNER
+Concevoir mon projet
 Créez votre système vidéo facilement, étape par étape
 NOUVEAU CONFIGURATEUR VIDÉOSURVEILLANCE
 Système d'alarme sans fil
@@ -271,6 +274,9 @@ Protection contre les intrusions
 GAMME AJAX BASELINE
 Intelligentes & durables avec de puissantes capacités d'imagerie
 NOUVELLE GAMME DE CAMÉRAS TP-LINK
+Nouveau Site Designer
+Placez vos caméras sur le plan de votre site
+Concevoir mon projet
 Nouveau configurateur Vidéosurveillance
 Créez votre système vidéo facilement, étape par étape
 Lancer le configurateur
@@ -378,6 +384,4 @@ Depuis 2005, W3CAM équipe en caméras de surveillance, alarmes et contrôle d�
 Nouveau
 Composez facilement votre système avec nos configurateurs
 Répondez à quelques questions, en quatre étapes : le configurateur choisit le matériel compatible dans notre catalogue et le chiffre aux prix du jour.
-Configurateur Vidéosurveillance Caméras, enregistreur, stockage et accessoires
-Configurateur Alarme radio Centrale, détecteurs, sirènes et clavier
-Configurateur Interphone et contrôle d’accès Platine de rue, écrans, lecteurs et bad
+Configurateur Vidéosurveillance Caméras, enregistreur, 

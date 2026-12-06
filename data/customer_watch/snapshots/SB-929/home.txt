@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -163,11 +163,6 @@ Sold Out
 판매가 : 8,300원
 LIKE IT ! 0
 Sold Out
-광 패치코드 SC-SC-SM-2C-03M
-상품요약정보 : 광장비와 광장비간, 광장비와 분배함 간 연결 케이블
-판매가 : 8,800원
-LIKE IT ! 0
-Sold Out
 SFC8000 19인치 랙장착 4U 솔텍 스위칭허브 브라켓
 상품요약정보 : 광스위치 제품을 효율적으로 정리할 수 있는 19인치 랙장착 브라켓
 판매가 : 33,000원
@@ -178,14 +173,20 @@ Sold Out
 판매가 : 206,250원
 LIKE IT ! 0
 Sold Out
-솔텍 SFP-LXH 산업용 광모듈
-상품요약정보 : 산업용 1.25Gbps 싱글모드 SFP 광모듈 전송거리 20km, 1310nm, LC커넥터
-판매가 : 29,000원
+인네트워크 IN-MINI FDF SC-4C 국산 SC 4CORE 광분배함 INO074
+상품요약정보 : Mini FDF / 4회선 접속
+소비자가 : 17,200원
+판매가 : 13,700원
 LIKE IT ! 0
 Sold Out
 솔텍 SFC200-SCS 싱글모드 100Mbps 광컨버터
 상품요약정보 : 싱글모드, 20km, 1310nm, SC 커넥터 / 71(W) x 94(D) x 26(H)mm
 판매가 : 57,200원
+LIKE IT ! 0
+Sold Out
+유비큐넷 스타링크 SL-I225T1 2.5G 기가비트 유선랜카드 인텔 i225v3
+상품요약정보 : PCI-EX / RJ-45 / 유선랜카드 / 기가비트 / 1G,2.5G 전송속도 지원 / 슬림 LP 지원 / 인텔 i225v3 칩셋
+판매가 : 17,500원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -541,8 +542,4 @@ SOLTECH 전 회원 10% 할인 EVENT
 상호 (주)솔텍네트웍스
 대표 이정원
 주소 07217 서울특별시 영등포구 당산로41길 11 (당산동4가), 당산SKV1center w동 15층 1507호
-통신판매업신고번호 2018-서울영등포-1417
-사업자등록번호 813-88-00758
-[사업자정보확인]
-개인정보관리책임자 이정원
-이메일 yji@soltec
+통신판매업

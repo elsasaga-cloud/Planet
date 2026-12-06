@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -277,21 +277,6 @@ Naprawy pogwarancyjne 0
 Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
-Promocje
-LR-Link LREC9054PF-4SFP PCIe x4 Quad-port 100M Fiber SFP Ethernet Network Adapter (Intel Chip Based)
-W tym tygodniu polecamy
-Karta sieciowa PCIe x4 100FX z czterema portami SFP Fiber Ethernet (oparta na Intel I350)
-699.00 zł netto
-Do koszyka
-V1600XG02 2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS (do 512 użytkowników)
-2-portowy XGS 10G PON OLT, zasilanie AC, 2x SFP XGS, 2*XGS-PON, 2*GE(RJ45)+2*GE(SFP)/10GE(SFP+)
-3399.00 zł netto
-Do koszyka
-Grandway FHM2A01 miernik mocy i źródło światła 1310/1550nm (-70 do 10 dBm)
-W tym tygodniu polecamy
-Miernik Grandway FHM2A01 (źródło światła 1310/1550nm i miernik mocy optycznej zakres -70dBm + 10dBm)
-845.00 zł netto
-Do koszyka
 Nowości
 MEAN WELL APC-12-700 zasilacz stałoprądowy LED 700 mA
 22.86 zł netto

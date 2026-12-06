@@ -1,4 +1,6 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-06T10:36:35Z · HTTP 200
+2026-12-06T06:20:01+00:00	HMI WECON Tutorial EP30 | สร้าง Gauge Meter สำหรับแสดงข้อมูลเพื่อตรวจสอบในรูปแบบเข็มอนาล็อก	https://www.youtube.com/watch?v=zDOueANj7FQ
+2026-12-06T05:52:58+00:00	HMI WECON Tutorial EP29 | สร้าง Bar Chart แสดงผลข้อมูลหลายข้อมูลในรูปแบบกราฟแท่ง	https://www.youtube.com/watch?v=30Y_Me6t_NA
 2026-12-05T08:50:25+00:00	การติดตั้ง Dew Point Sensor | EYC-TECH THS88MAX Dew Point Sensor Installation Kit	https://www.youtube.com/watch?v=YQiQE9cU0cw
 2026-12-03T14:33:01+00:00	HMI WECON Tutorial EP28 | Multi Language สอนทำ HMI แสดงผลหลายภาษา พร้อมปุ่มเปลี่ยนภาษา	https://www.youtube.com/watch?v=Kzmcf02a1Qc
 2026-12-02T06:35:03+00:00	WECON HMI to API Server ส่งข้อมูลเครื่องจักรด้วย HTTP API	https://www.youtube.com/watch?v=dIJthGmuB4o
@@ -12,5 +14,3 @@
 2026-10-28T15:46:51+00:00	HMI WECON Tutorial EP27 | สร้าง Real Time Trend Chart พล็อตกราฟติดตามค่าระบบควบคุม	https://www.youtube.com/watch?v=boOHfuk5jgg
 2026-10-28T15:33:37+00:00	HMI WECON Tutorial EP26 | ตั้งค่า Word Alarm แจ้งเตือนค่าเซนเซอร์และบันทึกประวัติเหตุการณ์	https://www.youtube.com/watch?v=eLGMMas91_8
 2026-10-28T12:35:38+00:00	HMI WECON Tutorial EP25 | ตั้งค่า Bit Alarm แจ้งเตือนและบันทึกประวัติเหตุการณ์ใน PI Studio	https://www.youtube.com/watch?v=AHeVHI4VbSk
-2026-10-28T11:31:18+00:00	V-BOX & V-NET WECON Tutorial EP08 | User Management สร้างบัญชีย่อยและกำหนดสิทธิ์ผู้ใช้งาน	https://www.youtube.com/watch?v=fucgXaylXnQ
-2026-10-28T11:17:48+00:00	V-BOX & V-NET WECON Tutorial EP07 | ตั้งค่า Historical Data บันทึกข้อมูลย้อนหลังบนระบบ IoT	https://www.youtube.com/watch?v=5dwss8n0l4E

@@ -1,4 +1,4 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Sat, 05 Dec 2026 09:59:45 +0000	Cáp quang có những loại nào phổ biến hiện nay?	https://vienthonghanoi.vn/cap-quang-co-nhung-loai-nao-pho-bien-hien-nay/
 Sat, 05 Dec 2026 08:44:23 +0000	Tại sao nên sử dụng cáp quang thay cho cáp mạng đồng?	https://vienthonghanoi.vn/tai-sao-nen-su-dung-cap-quang-thay-cho-cap-mang-dong/
 Sat, 05 Dec 2026 07:24:55 +0000	Hàn cáp quang là gì? Quy trình hàn cáp quang	https://vienthonghanoi.vn/han-cap-quang-la-gi-quy-trinh-han-cap-quang/

@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -544,82 +544,102 @@ New products
 See all
 
 
--35%
 New
-Dahua DH-IPC-PFW31259SP-A180-E2-AS-PV-0280B-ATC Cámara IP…
-€444.92
-€684.50
-Bullet
-More information
--35%
+Optex VXS BACK BOX ASSY VXS Replacement back box (black color) Subgrupo Detección Tipo Accesorios de montaje Color…
+€23.40
+Accessories
+
+
+
+
+
+Add to cart
 New
-Dahua DH-IPC-PDW31259P-A180-E2-AS-PV-0280B-ATC Dahua WizSense 3…
-€444.92
-€684.50
+Hanwha XNV-A8084R Hanwha, 5MP AI IR Outdoor Vandal Dome Serie Serie X de Wisenet Tecnología Wisenet 9 Tipo de…
+€2,017.68
 Domo
+
+
+
+
+
+Add to cart
+New
+Hanwha QNV-C6083R Hanwha, 'Q Core' 2 MP IP fixed dome camera with AI object classification, 3.2 - 10.2 mm motorized…
+€987.97
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Milesight MS-WT401 - LoRaWAN Thermostat with E-Ink Display 2,7\',…
+€180.90
+€278.30
+IoT LoRaWan
 More information
 -35%
 New
-Dahua DH-IPC-HFW7459Z1P-Z-PV-2712-X-ATC Dahua WizMind 7…
-€842.11
-€1,295.55
-Bullet
+Milesight MS-UC511-DI-868M - Remote control for 2 solenoides latch 12 V,…
+€235.16
+€361.79
+IoT LoRaWan
 More information
 -35%
 New
-Dahua DH-IPC-HFW7859Z1P-Z-PV-0832-X-ATC Dahua WizMind 7…
-€1,015.64
-€1,562.52
-Bullet
+Milesight MS-UC502-868M - Acquisition of 2 analog 4-20 mA/0-10 V, 2 GPIO as DI,…
+€244.21
+€375.71
+IoT LoRaWan
 More information
 -35%
 New
-Dahua DH-IPC-HFW7459Z1P-Z-PV-0832-X-ATC Dahua WizMind 7…
-€865.53
-€1,331.58
-Bullet
+Milesight MS-C8477-HPKG1/4MM/F1.0/NX - IP camera 8Mpx TrueColor Panoramic 180º, 1/1.8\'…
+€770.34
+€1,185.13
+IP Cameras
 More information
 -35%
 New
-Dahua DH-IPC-HFW7859Z1P-Z-PV-0856-X-ATC Dahua WizMind 7…
-€1,052.90
-€1,619.85
-Bullet
+Milesight MS-C2973-PD2/2.8MM/F1.6/M - Cámara IP Mini Domo, Resolución 2 Mpx (1920x1080) |…
+€198.98
+€306.13
+IP Cameras
 More information
 -35%
 New
-Dahua DH-IPC-HFW7459Z1P-Z-PV-0880-X-ATC Dahua WizMind 7…
-€903.85
-€1,390.53
-Bullet
+Milesight MS-C2963-RPE/2.8MM/F1.6/M - Mini Bullet IP Camera, Resolution 2 Mpx | 60 fps,…
+€280.39
+€431.37
+IP Cameras
 More information
 -35%
 New
-Dahua DH-IPC-HFW5859ZP-ZHE-PV-2712-PRO-ATC Dahua WizMind 5 IP…
-€578.14
-€889.45
-Bullet
-More information
--35%
-New
-Dahua DH-IPC-HFW5659ZP-ZHE-PV-2712-PRO-ATC Dahua WizMind 5 IP…
-€497.70
-€765.69
-Bullet
-More information
--35%
-New
-Dahua DH-IPC-HFW5859ZP-ZHE-PV-0832-PRO-ATC Dahua WizMind 5 IP…
-€624.64
-€960.98
-Bullet
+Milesight MS-C2941-X42RPE/W/M1 - Cámara IP AI 42X Speed Dome, 2MP (1920x1080) | 90…
+€2,803.87
+€4,313.65
+IP Cameras
 More information
 Featured products
 See all
 
 
-Comelit 6721W SIMPLEBUS2 MINI HANDS-FREE MONITOR
-€112.98
+-35%
+Paradox SD360 Smoke detector via radio 868MHz for ceiling mount
+€112.57
+€173.19
+Detectors
+
+
+
+
+
+Add to cart
+Comelit CR7721 HANDS-FREE CHRONOS MONITOR 4.3. 2 WIRE
+€148.50
 Video intercoms/intercoms
 
 
@@ -628,18 +648,29 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Hikvision Value DS-2CE72UF3T-E(2.8MM) - Hikvision Turret HDTVI camera Turret HDTVI PRO Range,…
-€79.23
-€121.90
-Dome
+HIKVISION Hiwatch HW-HWD-5104MH/T DVR 5 in 1 HiWatch from…
+€86.26
+€132.71
+XVR/DVR Recorders
 
 
 
 
 
 Add to cart
-Comelit 4680C SIMPLEBUS AUDIO/VIDEO GROUP 1
-€215.99
+-35%
+Notifier SD-851EA SD-851E A Detector óptico de humo
+€45.15
+€69.47
+Detectors
+
+
+
+
+
+Add to cart
+Comelit 6701W MINI MONITOR WITH SIMPLEBUS2 HEADPHONE
+€90.99
 Video intercoms/intercoms
 
 
@@ -648,20 +679,9 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
-€41.15
-€63.31
-Magellan
-
-
-
-
-
-Add to cart
--35%
-Hikvision Value DS-2CD1123G0E-I(2.8mm)(C) - Hikvision, Value range IP camera, Resolution 1080p,…
-€74.49
-€114.60
+Dahua DH-IPC-HDW1439VP-A-IL-0280B-S6-QH Dahua Entry Series IP…
+€55.64
+€85.60
 Domo
 
 
@@ -670,39 +690,25 @@ Domo
 
 Add to cart
 -35%
-Dahua DHI-ASC4204B-S Dahua stand-alone access controller
-€133.22
-€204.95
-Controllers
+Kidde commercial DP721RTA 700 series conventional multidetector…
+€52.55
+€80.84
+Detectors
+More information
+Comelit 6741W HANDS-FREE MINI WI-FI MONITOR. SB2
+€179.00
+Video intercoms/intercoms
 
 
 
 
 
 Add to cart
-Auta 751851 NEOS MAX MONITOR - COAX
-€147.02
-Displays
-
-
-
-
-
-Add to cart
--43%
-Anker - Soundcore SNC-SPACE-ONE-B - Soundcore Wireless Headphones by Anker, 55 hours of…
-€69.80
-€122.45
-Sound
-
-
-
-
-
-Add to cart
-Formuler Z11 Pro BT1 Receiver Media Streamer 4K Android OTT with Bluetooth Voice Remote Control
-€141.99
-Android TV / IPTV
+-45%
+Shelly SH-PRO-EM-50 - Shelly PRO EM, 50, Measures 2 channels / 2 x 50A clamp…
+€85.00
+€154.54
+SmartHome / home automation
 
 
 
@@ -710,10 +716,10 @@ Android TV / IPTV
 
 Add to cart
 -35%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€144.36
-€222.10
-Video intercoms/intercoms
+Hikvision Value Limited DS-2CD1341G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
+€68.32
+€105.11
+Domo
 
 
 
@@ -848,19 +854,4 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
-(Check all)
-(Uncheck all)
-Name
-Provider
-What it does
-Expiry
-Allow
-Name
-Provider
-What it does
-Expiry
-Allow
-Language Selector
-PrestaShop
-Cookie we use to offer you the 
+Preference cookies enabl

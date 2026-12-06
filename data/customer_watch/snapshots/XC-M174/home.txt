@@ -1,4 +1,4 @@
-# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Control Technologies UK | Webshop
 Skip to content 🎓 The CT-UK Academy is LIVE! Our first specialist course, CAN Physical Layer, is now available. Develop your CAN expertise. Explore now →
 Menu
@@ -653,7 +653,7 @@ From $550.00 (Excl VAT)
 CANedge3: 2x CAN Bus Data Logger (SD + 3G/4G + GPS/IMU)
 From $946.00 (Excl VAT)
 CANedge2: 2x CAN Bus Data Logger (SD + WiFi + GPS/IMU)
-From $923.00 (Excl VAT)
+From $922.00 (Excl VAT)
 Explore all Topcon products
 Opus A8 Standard Basic with CoDeSys Programming
 Opus A6 2nd Generation Standard Full with CoDeSys programming
@@ -667,7 +667,7 @@ Regular price $753.00 (Excl VAT)
 PCAN Repeater DR
 Regular price $346.00 (Excl VAT)
 PCAN-Explorer 7
-From $813.00 (Excl VAT)
+From $812.00 (Excl VAT)
 PCAN-Explorer 7: Bus Descriptions Add-in 7
 From $246.00 (Excl VAT)
 PCAN-Explorer 7: License Dongle

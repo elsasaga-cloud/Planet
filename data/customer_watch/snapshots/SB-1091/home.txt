@@ -1,4 +1,4 @@
-# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 TRIOTRONIK - der Netzwerkdistributor
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -639,7 +639,6 @@ UniFi Express 7 superkompaktes 10G Cloud Gateway mit integriertem WiFi 7
 UX7-3
 Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um die Anzahl zu erhöhen oder zu reduzieren.
 Stk
-Neu
 Lightwin Optics
 25GBit SFP28 AOC-Kabel (Active Optical Cable)
 LWO-AOC-SFP28-1M
@@ -647,4 +646,4 @@ Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um
 Stk
 Neu
 Hikvision
-DS-2CD2387G
+DS-2CD2387G3P-L

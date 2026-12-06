@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -59,7 +59,7 @@ Watch all
 Who is Lysora Technology and What Products Do They Offer?
 How to find the latest firmware for Uniview NVR and Cameras?
 Should you use a 2.8mm or 4mm lens for CCTV? (multiple scenarios tested)
-YouTube Channel Find an installer Lens Preview HDD Calculator
+YouTube Channel Find an installer Lens Preview HDD Calculator SD Card Export
 Contact us for technical support
 About
 Contact
@@ -226,7 +226,9 @@ Lens Preview
 Use our lens preview tool to see how clear a Uniview camera sees faces and license plates at a distance. You can use it to compare 2.8 vs 4.0mm lens, as well as varifocal lenses.
 Open Lens Preview → HDD Calculator
 How much storage space do you need to record 16 cameras for 30 days? This tool helps you answer that question clearly. It's based on real data from 50+ Uniview sites.
-Open HDD Calculator →
+Open HDD Calculator → SD Card Snapshot Export
+Pull the snapshots off a Uniview camera's microSD card and save them as normal JPEG files, ready for a timelapse. It runs in your browser, so nothing is uploaded.
+Open SD Card Export →
 Our Company
 About Us Contact Us Our Partners Warranty & Returns Uniview Distributor Information
 Blog Gallery FAQ Security Camera Installers My Account

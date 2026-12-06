@@ -1,3 +1,2 @@
-# SB-087 ASSMANN ASIA · home · https://assmann.com.tw/ · fetched 2026-12-05T10:56:13Z · HTTP 403
-403 - Forbidden
-Access to this page is forbidden.
+# SB-087 ASSMANN ASIA · home · https://assmann.com.tw/ · fetched 2026-12-06T10:36:35Z · HTTP 202
+

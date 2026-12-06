@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,44 +291,43 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
+Wisnetworks WIS-L520AC Sector Base Station
+479,70 zł z VAT
+805,90 zł
+390,00 zł netto
+szt
+Najniższa cena z 30 dni: 805,90 zł
+Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
+153,75 zł z VAT
+184,32 zł
+125,00 zł netto
+szt
+Najniższa cena z 30 dni: 184,32 zł
 WYPRZEDAŻ
-MikroTik LDF 5 (RBLDF-5nD)
-158,67 zł z VAT
-180,39 zł
-129,00 zł netto
+Cudy HS105
+121,77 zł z VAT
+209,00 zł
+99,00 zł netto
 szt
-Najniższa cena z 30 dni: 180,39 zł
-WYPRZEDAŻ
-MikroTik wAP ac LTE kit (wAPGR-5HacD2HnD&EC200A-EU)
-564,57 zł z VAT
-645,04 zł
-459,00 zł netto
+Najniższa cena z 30 dni: 209,00 zł
+Wireless Instruments ISA5-14V
+84,87 zł z VAT
+210,71 zł
+69,00 zł netto
 szt
-Najniższa cena z 30 dni: 645,04 zł
-Wisnetworks WIS-ANS5819-120 MIMO Sector
-307,50 zł z VAT
-460,51 zł
-250,00 zł netto
+Najniższa cena z 30 dni: 210,71 zł
+DishEter PRO 28 HV
+613,77 zł z VAT
+1 159,89 zł
+499,00 zł netto
 szt
-Najniższa cena z 30 dni: 460,51 zł
-Uchwyt kablowy KO12, na przewód okrągły ø 12 mm
-6,03 zł z VAT
-10,46 zł
-4,90 zł netto
+Najniższa cena z 30 dni: 1 159,89 zł
+Quectel EM160R-GL Modem M.2 LTE Cat.16
+736,77 zł z VAT
+1 105,77 zł
+599,00 zł netto
 szt
-Najniższa cena z 30 dni: 10,46 zł
-Pigtail N/m kątowe - RP-SMA/m kątowe (25 cm)
-12,18 zł z VAT
-27,96 zł
-9,90 zł netto
-szt
-Najniższa cena z 30 dni: 27,96 zł
-Uchwyt kablowy KO16, na przewód okrągły ø 16 mm
-4,80 zł z VAT
-14,76 zł
-3,90 zł netto
-szt
-Najniższa cena z 30 dni: 14,76 zł
+Najniższa cena z 30 dni: 1 105,77 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -367,8 +366,8 @@ TP-Link VIGI adapter VMB-350
 szt
 NOWOŚĆ
 Ubiquiti Basic Capacity 3.5" HDD, 4 TB (UACC-HDD-S-4TB)
-1 081,81 zł z VAT
-879,52 zł netto
+1 081,54 zł z VAT
+879,30 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
@@ -389,4 +388,6 @@ Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od
+Paczkomat: od 14 PLN (netto)
+Poczta: zgodnie z cennikiem
+

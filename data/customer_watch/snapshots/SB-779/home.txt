@@ -1,7 +1,7 @@
-# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Shop4Power - Power Supply, Switches & Planet Ethernet Specialist
 Ga naar inhoud
-Maandag verzonden
+Morgen verzonden
 Gratis verzending in NL vanaf € 150
 Verzending door de hele EU
 Prijzen tonen
@@ -132,7 +132,7 @@ Vraag een offerte aan
 Exclusief Scodeno in de Benelux
 ± 2 weken als iets niet voorradig is
 VOLGENDE VERZENDING
-Maandag
+Morgen
 Bestel nu, wij verzenden de eerstvolgende werkdag.
 Op een werkdag vóór uur besteld, verzenden we dezelfde dag nog.
 Na uur of in het weekend verzenden we de volgende werkdag.
@@ -181,7 +181,7 @@ Alle Planet producten
 Op voorraad (16)
 Cellpower CP2.9-12
 € 16,50 excl. btw € 19,97 incl. btw +
-Op voorraad (40)
+Op voorraad (36)
 Cellpower CPW270-12 - gebruikt
 € 30,00 excl. btw € 36,30 incl. btw +
 Op voorraad
@@ -209,8 +209,8 @@ UPS-batterij
 48V 33
 60V 15
 72V 1
-12V 13
-12V 16
+12V 14
+12V 17
 24V 11
 36V 1
 48V 4

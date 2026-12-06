@@ -1,4 +1,4 @@
-# SB-613 cozzmic.com · home · https://cozzmic.com/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-613 cozzmic.com · home · https://cozzmic.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Cozzmic Communications & Security | Trusted Solutions Skip to content 20 Ryan Place, Unit #3, Brantford, Ontario N3S 7S1
 519-752-3553
 1-800-521-4837
@@ -11,9 +11,9 @@ Cellular Booster
 Security/Safety Menu Toggle Alarm System
 Video Surveillance
 Access Control
-Infrastructure Menu Toggle Structured Cabling
+Infrastructure Menu Toggle OpenTier Wireless Internet
+Structured Cabling
 Support for IT Teams
-OpenTier Wireless Internet
 Starlink
 WIFI
 Solutions Menu Toggle Health and Safety
@@ -39,9 +39,9 @@ Cellular Booster
 Security/Safety Menu Toggle Alarm System
 Video Surveillance
 Access Control
-Infrastructure Menu Toggle Structured Cabling
+Infrastructure Menu Toggle OpenTier Wireless Internet
+Structured Cabling
 Support for IT Teams
-OpenTier Wireless Internet
 Starlink
 WIFI
 Solutions Menu Toggle Health and Safety
@@ -64,7 +64,7 @@ Security
 Security is paramount for any organization to safeguard its assets and employees. Our alarm systems, alarm monitoring, access control, and video surveillance solutions ensure that your business is protected against theft, vandalism, and other security threats. Our solutions provide real-time monitoring, access restriction, and video evidence, ensuring that your business is secure at all times. Trust us to keep your
 business safe and secure. Access Control Alarm Systems Video Surveillance
 Infrastructure
-A solid network infrastructure is the backbone of any organization’s IT system. We work closely with your IT team to ensure that your business has a reliable network infrastructure whether you need wired data cables, fibre, WiFi, long distance wireless, or some capable people to install your network hardware for remote IT teams. Trust us to provide the network solutions your business needs to succeed. Structured Cabling Support For IT Teams Starlink Install WIFI
+A solid network infrastructure is the backbone of any organization’s IT system. We work closely with your IT team to ensure that your business has a reliable network infrastructure whether you need wired data cables, fibre, WiFi, long distance wireless, or some capable people to install your network hardware for remote IT teams. Trust us to provide the network solutions your business needs to succeed. OpenTier Wireless Internet Structured Cabling Support For IT Teams Starlink Install WIFI
 Telecommunication, technology, and security for both residential and businesses
 View service areas
 At Cozzmic, we are committed to providing the highest quality products and services, at a highly competitive rate. We bring exceptional communications, technology and security solutions to our customers. Our team of experts and professionally trained specialists are here to provide superior customer service and to allow businesses to run their businesses and not worry about the rest of it. Your success is our success.
@@ -131,11 +131,11 @@ Communications Menu Toggle VoIP
 Phone Systems
 Overhead Paging
 SMS
-Cell Phones
+Cellular Booster
 Security and Safety Menu Toggle Alarm System
 Video Surveillance
 Access Control
-Infrastructure Menu Toggle Cellular Booster
+Infrastructure Menu Toggle OpenTier Wireless Internet
 Structured Cabling
 Support for IT Teams
 Starlink
@@ -161,11 +161,11 @@ Communications Menu Toggle VoIP
 Phone Systems
 Overhead Paging
 SMS
-Cell Phones
+Cellular Booster
 Security and Safety Menu Toggle Alarm System
 Video Surveillance
 Access Control
-Infrastructure Menu Toggle Cellular Booster
+Infrastructure Menu Toggle OpenTier Wireless Internet
 Structured Cabling
 Support for IT Teams
 Starlink
@@ -195,9 +195,9 @@ Cellular Booster
 Security and Safety Alarm System
 Video Surveillance
 Access Control
-Infrastructure Structured Cabling
+Infrastructure OpenTier Wireless Internet
+Structured Cabling
 Support for IT Teams
-OpenTier Wireless Internet
 Starlink
 WIFI
 About Why Choose Cozzmic

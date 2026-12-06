@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-05T10:56:13Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-06T10:36:35Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -626,6 +626,7 @@ Dahua
 EZVIZ
 Hanwha
 Hikvision
+Paradox
 Paxton
 RISCO
 TVT
@@ -661,6 +662,7 @@ Dahua
 Hanwha
 Hikvision
 Mobotix
+Paradox
 Paxton
 RISCO
 TVT
@@ -1353,4 +1355,4 @@ E info@smartsd.com
 France - T +33160914249
 E info@smartsd.fr
 Contact and Our stores
-Overview of our b
+O

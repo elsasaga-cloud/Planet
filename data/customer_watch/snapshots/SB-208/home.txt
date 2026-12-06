@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-06T10:36:35Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,38 +66,39 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Cat 8.1 U/FTP SLIM ethernetkaapeli 0,50 m, musta
-Korkealaatuinen, esikoottu, ohut, foliosuojattu...
-4,50 €
-Saatavilla 9 kpl
-Delock RF/EMI-häiriönvaimennussuodatin D-Sub 9-pin uros-naaras alipäästöinduktiivisella
-Delockin D-Sub-sovittimen RF/EMI-häiriönpoistosuodatin...
-6,90 €
-24" TFT Dell Professional P2425D QHD IPS 100Hz Pivot
-Dell P2425D on 23,8 tuuman QHD-näyttö, joka yhdistää korkean resoluution, silmäystävälliset ominaisuudet ja...
-260,00 €
-Delock lasikuitu vaippa 2 m x 8 mm valkoinen
-Tätä Delockin lasikuituputkea käytetään suojaamaan korkeilta lämpötiloilta ja...
-5,90 €
-Oki C612, 46507507 cyan (6000 sivua) värikasetti
-Oki C612, 46507507 cyan (6000 sivua) laservärikasetti
-Yhteensopiva C612dn, 612n...
-295,00 €
-Delock DVI manuaalinen kytkin 2-port bidectional
-DVI kytkin jolla voit liittää yhden tietokoneen kahteen näyttöön tai...
-27,00 €
-Delock PCI Express x16 4 x USB 20 Gbps USB Type-C Quad Channel
-Delockin PCI Express -kortti laajentaa PC:tä neljällä ulkoisella...
-415,00 €
-Delock Displayport 1.2 -> mini Displayport adapteri
-Uros Displayport -> naaras mini Displayport adapteri.
-Displayport 1.2...
-9,00 €
-Saatavilla 0 kpl
-Canon PGI-580 PGBK/CLI-581 CMYBK Multipack 5-väriä
-Canon PGI-580 PGBK/CLI-581 CMYBK Multipack - 5 pakettia - musta, keltainen, sinivihreä, magenta...
-74,00 €
-Saatavilla 0 kpl
+Aten VE901 Displayport ethernet laajennin
+VE901 DisplayPort HDBaseT-Lite -laajennin pystyy laajentamaan DisplayPort-näytön jopa...
+349,00 €
+Tarvikemustekasetti Epson T2433 24XL magenta
+Laadukas yhteensopiva tarvikemustekasetti Epson T2433 24XL magenta
+Yhteensopivuus...
+12,90 €
+Saatavilla 2 kpl
+Delock HD Audio litteä emolevyn jatkokaapeli 9-pin uros - naaras 20 cm, musta
+Delockin HD Audio -litteä kaapeli takaa luotettavan...
+4,00 €
+Saatavilla 1 kpl
+TARVIKELASERKASETTI CANON 045 H M (1244C002) MAGENTA
+Yhteensopivuus: Canon...
+59,90 €
+Saatavilla 1 kpl
+Delock Kaapeliteline pöydän alle kiinnitettäväksi musta 2 kpl setti
+Delockin kaapelipidikettä voidaan käyttää niputtamaan...
+39,90 €
+Saatavilla 1 kpl
+Lenovo Preferred Pro II USB näppäimistö
+Lenovo Preferred Pro II USB -näppäimistö on täydellinen valinta perinteistä kirjoitustuntumaa arvostaville. Tyylikäs muotoilu, miellyttävät...
+42,00 €
+Saatavilla 1 kpl
+Epson 202XL Multipack 5-väriä
+Kuvaus: Epson Multipack 202XL - 5 pakettia - suuri kapasiteetti - musta, keltainen, sinivihreä, magenta, valokuvamusta...
+147,00 €
+Uusiotietokone HP Elitebook 845 G8 - AMD Ryzen 3 - 5400U - Win 11 Home - Radeon Graphics - 8 Gt RAM - 256 GB SSD - 14" IPS (Full HD)
+Tyylikäs...
+360,00 €
+Uusiotietokone LENOVO ThinkPad T14S G4 I5-1335U / 14WUXGA / 16GB / 256SSD / W11P
+Upcycle laatuluokitus A: Kahden vuoden nouto-korjaus-palautustakuu...
+895,00 €
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

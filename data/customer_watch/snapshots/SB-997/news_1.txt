@@ -1,4 +1,4 @@
-# SB-997 agmultivision.it · news_1 · https://www.agmultivision.it/project/digital-signage/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-997 agmultivision.it · news_1 · https://www.agmultivision.it/project/digital-signage/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 AGMultivision – DIGITAL SIGNAGE, totem interattivi, tavoli touch
 Facebook
 X
@@ -85,7 +85,7 @@ DISPLAY TOUCH SCREEN
 MIRROR DISPLAY
 Focus Partner
 Vuoi scoprire cosa possiamo fare per te?
-Instagram
+X/Twitter
 Questo campo serve per la convalida e dovrebbe essere lasciato inalterato.
 Nome *
 Cognome *

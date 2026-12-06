@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -89,15 +89,15 @@ Portable Monitors
 Projection screens
 Magnetic Boards
 Projection Sets
-Voice Amplifiers
 Webcams
 Keyboards and mice
+Voice Amplifiers
 Microphones
 Power Strips
 Wall Chargers
+Cleaning and Maintenance
 Floor Sockets
 Furniture Power Sockets
-Cleaning and Maintenance
 + Show all
 LAN and GSM Network devices Routers
 Switches
@@ -130,6 +130,7 @@ Cable Organizers
 Blanking Plates and Panels
 Cooling and Accessories
 Keystone Connectors
+Promotions
 Mounts Monitor Mounts Single Monitor Mounts
 Mounts for 2 Monitors
 Mounts for 3 Monitors
@@ -212,8 +213,8 @@ Conference armchairs
 Lounge & Work
 Sit & Stand Armchairs
 Active chairs
-Recliner chairs
 Office chairs
+Recliner chairs
 Chair accessories
 Protective floor mats
 Children's and Youth Furniture Children's desks
@@ -245,7 +246,6 @@ Cable covers and organizers
 Under-desk cabinets
 Recovery zone
 Acoustic and privacy booths
-Promotions
 Shopping lists 0
 Back Shopping lists
 Shopping list number of products: 0

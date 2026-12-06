@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -215,49 +215,50 @@ CyberPower - широкий выбор энергетических решени
 КомпТек расширяет портфель решений для защиты электропитания и объявляет о начале сотрудничества с компанией CyberPower https://www.cyberpower.com/ru/ru — одним из ведущих мировых производителей источников бесперебойного питания и решений для обеспечения энергетической безопасности ИТ-инфраструктуры.
 Распродажа складских остатков
 Все предложения
+Dell Precision 5570
+Dell
+15" FHD / i7-12800H / 32Gb / 1Tb / Nvidia A1000 / Ubuntu / RUS KB / vPro
+280 000 руб.
+143 750 руб.
 Dell Latitude 5450
 Dell
 14" FHD / Ultra 5 135U / 8GB / 1TB / Ubuntu / Eng KB /
 110 000 руб.
 51 750 руб.
-Dell Latitude 7350
+Dell Display 19.5" E2016HV
 Dell
-13" FHD Touch / Ultra 5 135U / 16GB / 256GB / Win 11 / RUS KB / vPro
-162 000 руб.
-80 500 руб.
-Dell Display 21.5" E2221HN
+19.5" / 1600x900 / LED / TN / VGA
+9 550 руб.
+4 025 руб.
+Dell Display 21.5" E2216HV
 Dell
-21.5" / 1920х1080 / LED / TN / VGA / HDMI
-12 480 руб.
-5 750 руб.
-Dell Display 21.5" SE2222H
+21.5" / 1920х1080 / LED / TN / VGA
+11 550 руб.
+5 175 руб.
+Dell Display 23.8" P2422H
 Dell
-21.5" / 1920х1080 / LED / VA / VGA / HDMI
-10 550 руб.
-7 475 руб.
-Performance Dock WD19DCS, 240W
+23.8" / 1920х1080 / LED / IPS / VGA / HDMI / DP / USB
+22 300 руб.
+11 500 руб.
+Dell Legacy Adapter LD17
 Dell
-2xUSB-C 3.1 Gen 2 / USB-A 3.1 Gen 1 / 2xDP / HDMI / USB-C / 2xUSB-A 3.1 Gen1 / RJ45
-77 895 руб.
-13 800 руб.
+LPT parallel / RJ-45 / RS-232 / USB 2.0
+4 950 руб.
+2 250 руб.
 Dell Privacy Filter - 13.3"
 Dell
 3 200 руб.
 1 500 руб.
-Dell Wireless Mouse WM126
+Dell Premier Sleeve 15"
 Dell
-1 100 руб.
-500 руб.
-Dell Commercial Grade Case
-Dell
-Защитный чехол для планшета Latitude 7200 2-in-1
-780 руб.
-575 руб.
-Dell Premier Slim 14"
-Dell
-Сумка-портфель для ноутбука
-2 200 руб.
+Чехол-папка для ноутбука/документов
+2 420 руб.
 1 725 руб.
+Dell Premier Sleeve (M)
+Dell
+Чехол-папка для ноутбука/документов
+1 700 руб.
+1 150 руб.
 Dell Targus Executive Topload 14"
 Dell
 Сумка-портфель для ноутбука

@@ -1,4 +1,4 @@
-# SB-134 Kassaba Systems · home · https://kassabasystems.com/__superjs/challenge?u=%2F · fetched 2026-12-05T10:56:13Z · HTTP 404
+# SB-134 Kassaba Systems · home · https://kassabasystems.com/__superjs/challenge?u=%2F · fetched 2026-12-06T10:36:35Z · HTTP 404
 Заявената страница не бе намерена!
 Вход и регистрация
 Вашата количка
@@ -95,6 +95,7 @@ POE Суичове
 Ново
 Промоции
 Топ
+Коледна акция
 Промоции
 Услуги
 Изграждане на видеонаблюдение

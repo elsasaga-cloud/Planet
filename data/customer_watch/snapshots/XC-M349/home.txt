@@ -1,4 +1,4 @@
-# XC-M349 SIA "EURO DK"（LSEZ；现以 Getic 品牌运营） · home · https://www.getic.lv/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# XC-M349 SIA "EURO DK"（LSEZ；现以 Getic 品牌运营） · home · https://www.getic.lv/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Bezvadu Wi-Fi aprīkojums no Ubiquiti, Mikrotik | Getic
 lv EUR ar PVN 21% , Latvija
 Konts
@@ -13,26 +13,17 @@ Balts
 1 m
 noliktavā
 2.13 €
-UACC-SFP-Wizard
-Ubiquiti SFP Wizard
+UVC-G6-Turret
+Ubiquiti kamera G6 Turret
+Melns
 noliktavā
-71.44 €
-TLV2.0
-Tedee GO Smart Lock
-Sudrabs
+242.99 €
+SF-S-RC10-GD
+Komutācijas skapis 10", stikla durvis
+Pelēks
+6U 300mm
 noliktavā
-234.79 €
-192.39 €
-RUT976
-Teltonika RUT976 Redcap 5G rūteris
-noliktavā
-408.96 €
-UC-Cast
-Ubiquiti Display Cast
-EU
-jauns
-noliktavā
-223.78 €
+52.93 €
 5.0
 AP5G2-G
 QuPanel 5G LTE Global MIMO Antena
@@ -40,52 +31,59 @@ QuPanel 5G LTE Global MIMO Antena
 5 m
 noliktavā
 185.63 €
+UDB
+Ubiquiti Device Bridge
+jauns
+noliktavā
+121.82 €
 5.0
-U7-Pro-XGS
-Ubiquiti UniFi U7 Pro XGS
-Balts
-noliktavā
-362.29 €
-4.8
-UDR7
-Ubiquiti UniFi Dream Router 7
+U7-Lite
+Ubiquiti UniFi U7 Lite
 jauns
 noliktavā
-336.99 €
-UMR-Ultra
-Ubiquiti Mobile Router Ultra
-jauns
+120.55 €
+SXTR&R11e-LTE7
+MikroTik SXT LTE7 kit
+EU
 noliktavā
-122.79 €
+104.51 €
+UTP-G3-Touch-Enterprise
+Ubiquiti UniFi G3 Touch Enterprise
+noliktavā
+359.15 €
+TRB256
+Teltonika TRB256 industriālā NB-IoT vārteja
+noliktavā
+157.26 €
+4.9
+UCG-Fiber
+Ubiquiti UniFi Cloud Gateway Fiber
+noliktavā
+337.80 €
 5.0
-UA-G3-Intercom
-Ubiquiti Access G3 Intercom
+UACC-DAC
+UniFi tiešā savienojuma kabelis
+100Gbps
+3 m
 noliktavā
-467.51 €
-Wave-MLO5
-Ubiquiti Wave MLO5
-jauns
+62.87 €
+USW-Pro-XG-10-PoE
+Ubiquiti UniFi Switch Pro XG 10 PoE
 noliktavā
-435.54 €
-UVC-G6-Bullet
-Ubiquiti kamera G6 Bullet
-Balts
-jauns
-noliktavā
-242.41 €
+859.84 €
 parādiet man vairāk
 Viss ar atlaidi, pasteidzies
 -23 %
 UISP-Console
 Ubiquiti UISP Console
 noliktavā
-291.68 €
+292.38 €
 224.60 €
 -20 %
 UACC-G5-Enhancer
 Ubiquiti G5 Prof Vision Enhancer
 noliktavā
-111.34 €
+111.61 €
 89.16 €
 -29 %
 5.0
@@ -93,15 +91,15 @@ UISP-R
 Ubiquiti UISP Router
 jauns
 noliktavā
-125.32 €
+125.61 €
 89.16 €
--58 %
+-59 %
 4.9
 SAW30-240-1200GR2A
 MikroTik barošanas bloks 24V 1.2A
 EU
 noliktavā
-12.20 €
+12.22 €
 5.07 €
 -26 %
 MS-Cxx64-UPD
@@ -114,29 +112,21 @@ noliktavā
 UVC-AI-Dome-B
 Ubiquiti kamera AI Dome
 noliktavā
-479.50 €
+480.65 €
 382.60 €
--35 %
+-36 %
 R11e-LR2
 MikroTik R11e-LR2
 noliktavā
-68.16 €
+68.33 €
 44.02 €
 -29 %
 CRS305-1G-4S+OUT
 MikroTik FiberBox Plus
 EU
 noliktavā
-204.87 €
+205.36 €
 145.59 €
--31 %
-5.0
-UACC-OFC-MM
-Ubiquiti 10Gbps OM3 Dupleksais LC kabelis
-3 m
-noliktavā
-10.12 €
-6.99 €
 -19 %
 MS-S02xx-GL
 Milesight Industrial PoE Switch
@@ -144,20 +134,28 @@ Milesight Industrial PoE Switch
 noliktavā
 214.11 €
 173.80 €
+-31 %
+5.0
+UACC-OFC-MM
+Ubiquiti 10Gbps OM3 Dupleksais LC kabelis
+3 m
+noliktavā
+10.14 €
+6.99 €
 -26 %
 5.0
 cAPGi-5HaxD2HaxD&EG12-EA
 MikroTik cAP LTE12 ax
 EU
 noliktavā
-211.58 €
+212.09 €
 156.88 €
 -28 %
 UVC-G4-BULLET-3
 Ubiquiti Camera G4 Bullet 3-pack
 jauns
 noliktavā
-626.01 €
+627.52 €
 450.33 €
 parādiet man vairāk
 Ieskatieties katalogā un atradīsiet

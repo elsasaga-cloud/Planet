@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 	https://klasnet.com.tr
 	https://klasnet.com.tr/en
 	https://klasnet.com.tr/hakkimizda
@@ -17,12 +17,68 @@
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/veri-merkezi
 2026-12-05T08:34:19+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/veri-merkezi-tasarimi
 2026-12-05T08:34:19+00:00	https://klasnet.com.tr/en/services/veri-merkezi/veri-merkezi-tasarimi
-2026-12-04T19:56:38+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-ve-rack-sistemleri
-2026-12-04T19:56:38+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-05T16:50:09+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/sistem-odasi-sogutma
+2026-12-05T16:50:09+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-sogutma
+2026-12-05T16:50:21+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/micro-data-center
+2026-12-05T16:50:21+00:00	https://klasnet.com.tr/en/services/veri-merkezi/micro-data-center
+2026-12-05T16:50:32+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/sistem-odasi-iyilestirme
+2026-12-05T16:50:32+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-iyilestirme
+2026-12-05T16:50:44+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/sistem-odasi-kurulumu
+2026-12-05T16:50:44+00:00	https://klasnet.com.tr/en/services/veri-merkezi/sistem-odasi-kurulumu
+2026-12-05T16:50:55+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-05T16:50:55+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-ve-rack-sistemleri
+2026-12-05T16:51:08+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/kabin-duzenleme
+2026-12-05T16:51:08+00:00	https://klasnet.com.tr/en/services/veri-merkezi/kabin-duzenleme
+2026-12-05T16:51:19+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/veri-merkezi-kablolama
+2026-12-05T16:51:19+00:00	https://klasnet.com.tr/en/services/veri-merkezi/veri-merkezi-kablolama
+2026-12-05T16:51:31+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/yukseltilmis-doseme
+2026-12-05T16:51:31+00:00	https://klasnet.com.tr/en/services/veri-merkezi/yukseltilmis-doseme
+2026-12-05T16:51:42+00:00	https://klasnet.com.tr/hizmetler/veri-merkezi/soguk-koridor-sistemleri
+2026-12-05T16:51:42+00:00	https://klasnet.com.tr/en/services/veri-merkezi/soguk-koridor-sistemleri
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/network-altyapi
+2026-12-05T18:21:04+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fiber-optik-ek-sonlandirma
+2026-12-05T18:21:04+00:00	https://klasnet.com.tr/en/services/network-altyapi/fiber-optik-ek-sonlandirma
+2026-12-05T18:21:16+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/yer-alti-fiber-kablolama
+2026-12-05T18:21:16+00:00	https://klasnet.com.tr/en/services/network-altyapi/yer-alti-fiber-kablolama
+2026-12-05T18:21:28+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/kurumsal-wifi-altyapisi
+2026-12-05T18:21:28+00:00	https://klasnet.com.tr/en/services/network-altyapi/kurumsal-wifi-altyapisi
+2026-12-05T18:21:40+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fabrika-network-altyapisi
+2026-12-05T18:21:40+00:00	https://klasnet.com.tr/en/services/network-altyapi/fabrika-network-altyapisi
+2026-12-05T18:21:51+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/yapisal-kablolama
+2026-12-05T18:21:51+00:00	https://klasnet.com.tr/en/services/network-altyapi/yapisal-kablolama
+2026-12-05T18:22:03+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/bakir-network-kablolama
+2026-12-05T18:22:03+00:00	https://klasnet.com.tr/en/services/network-altyapi/bakir-network-kablolama
+2026-12-05T18:22:15+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/fiber-optik-kablolama
+2026-12-05T18:22:15+00:00	https://klasnet.com.tr/en/services/network-altyapi/fiber-optik-kablolama
+2026-12-05T18:22:26+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/kablolama-test-sertifikasyon
+2026-12-05T18:22:26+00:00	https://klasnet.com.tr/en/services/network-altyapi/kablolama-test-sertifikasyon
+2026-12-05T18:22:37+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/ofis-network-kurulumu
+2026-12-05T18:22:37+00:00	https://klasnet.com.tr/en/services/network-altyapi/ofis-network-kurulumu
+2026-12-05T18:19:48+00:00	https://klasnet.com.tr/hizmetler/network-altyapi/zayif-akim-sistemleri
+2026-12-05T18:19:48+00:00	https://klasnet.com.tr/en/services/network-altyapi/zayif-akim-sistemleri
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/ups-yedekleme
+2026-12-05T19:30:29+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/ups-kurulumu
+2026-12-05T19:30:29+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/ups-kurulumu
+2026-12-05T19:32:09+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/moduler-ups
+2026-12-05T19:32:09+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/moduler-ups
+2026-12-05T19:33:37+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/rack-tipi-ups
+2026-12-05T19:33:37+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/rack-tipi-ups
+2026-12-05T19:35:04+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/ups-kapasite-hesaplama
+2026-12-05T19:35:04+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/ups-kapasite-hesaplama
+2026-12-05T19:36:32+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/ups-aku-degisimi
+2026-12-05T19:36:32+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/ups-aku-degisimi
+2026-12-05T19:38:00+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/ups-bakim-servis
+2026-12-05T19:38:00+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/ups-bakim-servis
+2026-12-05T19:39:27+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/jenerator-ups-entegrasyonu
+2026-12-05T19:39:27+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/jenerator-ups-entegrasyonu
+2026-12-05T19:40:55+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/akilli-pdu
+2026-12-05T19:40:55+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/akilli-pdu
+2026-12-05T19:42:23+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/network-yedekleme
+2026-12-05T19:42:23+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/network-yedekleme
+2026-12-05T19:43:50+00:00	https://klasnet.com.tr/hizmetler/ups-yedekleme/internet-yedekleme
+2026-12-05T19:43:50+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/internet-yedekleme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/blog/single-mode-ve-multi-mode-fiber-farki

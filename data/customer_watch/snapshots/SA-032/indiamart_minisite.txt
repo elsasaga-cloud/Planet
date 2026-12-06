@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,7 +8,14 @@ Payment Protected
 Call 08047641506 89% Response Rate
 SEND EMAIL
 X
-INDUSTRIAL EMBEDDED BOX PC FWA 5104 Price: ₹ 24,000 / Piece
+STAINLESS STEEL IP65 KEYBOARD WITH TRACK BALL Price: ₹ 12,500 / Piece
+Get Best Quote
+Brand name: STS MODEL NO: STS-IMTKB-65 USAGE: INDUSTRIAL/MEDICAL ...
+Waterproof Full-Size Industrial Metal Keyboard with Trackball Wired Keypad Price: ₹ 22,000 / Piece
+Get Best Quote
+ATEX Metal trackball mouse Price: ₹ 25,200 / Piece
+Get Best Quote
+Windows Iot Core Operating System Based Single Board Computer Price: ₹ 8,500 / Piece
 Get Best Quote
 EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
 Get Best Quote
@@ -17,12 +24,6 @@ Get Best Quote
 Industrial Grade Fanless Embedded Computer with PCI slot / PCIe slot Box PC Price: ₹ 45,000 / Piece
 Get Best Quote
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX PC Price: ₹ 90,000 / Piece
-Get Best Quote
-STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch Price: ₹ 32,750 / Piece
-Get Best Quote
-FZ55 Panasonic Toughbook Rugged Laptop 13th Generation Price: ₹ 1.90 Lakh / Piece
-Get Best Quote
-STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP Price: ₹ 5.95 Lakh / Piece
 Get Best Quote
 About Us »
 Corporate Video
@@ -56,9 +57,9 @@ Industrial POE Switch
 Embedded Industrial BOX PC
 Unmanaged Industrial Grade Ethernet Switch
 INDUSTRIAL EMBEDDED BOX PC
+Industrial Keyboard
 Industrial Ethernet Switches
 mini-ITX Industrial Grade Mother Board
-Industrial Keyboard
 INDUSTRIAL Embedded Computer
 Network Appliance Processor
 IOT GATEWAY
@@ -67,11 +68,11 @@ Modules
 INDUSTRIAL MOTHER BOARD
 ABB PRODUCTS
 HMI
+Computer Mouse
 COM Express Carrier Board
 Profinet Switch
 Sensors
 Lite Managed Switch
-Computer Mouse
 Toughpad Panasonic
 Human Machine Interface
 PLC System
@@ -97,11 +98,11 @@ Switch Mode Power Supply
 Poe Injector
 RUGGED MILITARY DISPLAY
 Touch Screen Panel
+Keyboard
 embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
-Keyboard
 Flat Panel Display
 INDUSTRIAL SWITCH
 Computer Servers
@@ -118,14 +119,14 @@ Computer Power Supply
 Control Panel
 New Items
 Contact Us
-INDUSTRIAL EMBEDDED BOX PC FWA 5104
+STAINLESS STEEL IP65 KEYBOARD WITH TRACK BALL
+Waterproof Full-Size Industrial Metal Keyboard with Trackball Wired...
+ATEX Metal trackball mouse
+Windows Iot Core Operating System Based Single Board Computer
 EMBEDDED COMPUTING PRODUCTS PORTWELL
 GPIO Industrial PC
 Industrial Grade Fanless Embedded Computer with PCI slot / PCIe...
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX...
-STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch
-FZ55 Panasonic Toughbook Rugged Laptop 13th Generation
-STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP
 About Company
 Nature of Business Manufacturer
 GST Registration Date 20-01-2019

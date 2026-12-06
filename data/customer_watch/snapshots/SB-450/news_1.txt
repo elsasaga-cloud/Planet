@@ -1,4 +1,4 @@
-# SB-450 comtech.net.pk · news_1 · https://comtech.net.pk/events/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-450 comtech.net.pk · news_1 · https://comtech.net.pk/events/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Events - COMTECH ASSOCIATES
 Services
 CyberSecurity
@@ -29,6 +29,10 @@ Leadership
 Events
 Blogs
 Events
+GITEX Global 2026
+Comtech Associates is attending GITEX Global 2026 in Dubai. Schedule an executive meeting with
+our CEO
+Explore More
 Cisco Partner Summit 2026
 From Pakistan to Vancouver: Comtech’s CEO joins Cisco’s global partner community to talk…
 Explore More

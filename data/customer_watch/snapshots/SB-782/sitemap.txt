@@ -1,4 +1,4 @@
-# SB-782 simpleuk.com · sitemap · https://www.simpleuk.com/sitemap.xml · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-782 simpleuk.com · sitemap · https://www.simpleuk.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-12-05	https://www.simpleuk.com/
 2026-12-05	https://www.simpleuk.com/search
 2026-12-05	https://www.simpleuk.com/contactus

@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-06T10:36:35Z · HTTP 200
 04.12.2026 10.56.52	Strømforsyning 24-29VDC, 75W	https://www.fiberworks.no/planet/mc-planet-pwr-75-24/str%c3%b8mforsyning-24-29vdc-75w-for-din-skinne-montasje-125x116x30-mm
 04.12.2026 09.38.34	Preterm SM G2 SUPRA SC/UPC-SC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-scu-scu-270/preterm-sm-g2-supra-sc-upc-sc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 04.12.2026 09.27.30	Preterm SM G2 SUPRA LC/UPC-LC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-lcu-lcu270/preterm-sm-g2-supra-lc-upc-lc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m

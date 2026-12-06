@@ -1,4 +1,4 @@
-# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-06T10:36:35Z · HTTP 200
 2026-12-01T13:30:39+00:00	How to export your IP Security Camera settings as a backup #securitytips #securitycamera #ipcamera	https://www.youtube.com/shorts/aAdFXSasRPM
 2026-12-01T12:00:34+00:00	Cloud Managed PoE Switches from Uniview	https://www.youtube.com/watch?v=0TCi2Zmmerc
 2026-11-27T17:00:34+00:00	Pan, Tilt, and Zoom to any spot in view, faster than ever before. #security #cctv	https://www.youtube.com/shorts/aacSqIos7x8

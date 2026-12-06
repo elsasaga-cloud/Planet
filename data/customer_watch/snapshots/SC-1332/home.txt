@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-06T10:36:35Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -308,9 +308,9 @@ Ubiquiti UISP Fibre 11 products
 Ubiquiti PoE injectors 6 products
 Ubiquiti Accessories 2 products
 Shop All Ubiquiti Products
+Miscellaneous Tools 2 products
 Screwdrivers & Tool Sets 7 products
 Ratchet Sets 3 products
-Miscellaneous Tools 2 products
 Shop All UF-Tools Products
 Fibre Relocation Kits 4 products
 UltraLAN Antennas 5 products

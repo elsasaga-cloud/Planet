@@ -1,4 +1,7 @@
-# SB-1073 sensoguard.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCQEnbPoXQxNF-agnbc6dHsQ · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SB-1073 sensoguard.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCQEnbPoXQxNF-agnbc6dHsQ · fetched 2026-12-06T10:36:35Z · HTTP 200
+2026-12-06T10:14:50+00:00	CovertEye 4G Demo	https://www.youtube.com/watch?v=9ucu9w7cptM
+2026-12-06T10:14:41+00:00	Seismic Shield Pro Demo	https://www.youtube.com/watch?v=b8Jwrn-EdC4
+2026-12-06T10:13:39+00:00	Seismic Shield Demo	https://www.youtube.com/watch?v=mZT8Nh71KYg
 2026-11-25T10:26:00+00:00	Sensei AI Support Chat	https://www.youtube.com/watch?v=dSsz-CHWSok
 2026-11-12T09:42:25+00:00	T4 Firmware Update and Password Change - AI Bridge Tool	https://www.youtube.com/watch?v=gEvHprA8UvQ
 2026-11-12T09:41:44+00:00	T3 Configure Cameras and Sensors from Your PC - AI Bridge Tool	https://www.youtube.com/watch?v=ngnbCWJiYCc
@@ -11,6 +14,3 @@
 2026-11-12T09:32:59+00:00	01 First Setup with the Setup Wizard - Seismic Shield Setup Guide	https://www.youtube.com/watch?v=7NxMjkknLi4
 2026-03-11T14:37:00+00:00	Seismic Shield Wireless | Part 2 - System Configuration	https://www.youtube.com/watch?v=q3LGHPDHIy4
 2026-03-11T14:33:13+00:00	Seismic Shield Wireless | Part 1 - What's in The Box?	https://www.youtube.com/watch?v=-hEvKwKan08
-2026-03-11T14:31:33+00:00	Seismic Shield Wireless | Part 4 - Sensor Calibration	https://www.youtube.com/watch?v=w58jz6hgmus
-2025-12-15T08:00:42+00:00	Invisible Perimeter Security for Private Properties	https://www.youtube.com/watch?v=YuxJ9iCDfHk
-2025-10-29T09:12:12+00:00	30 Seconds About SensoGuard Sensors	https://www.youtube.com/watch?v=oBMZyl-3gPA

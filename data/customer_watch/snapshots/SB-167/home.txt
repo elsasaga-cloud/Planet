@@ -1,156 +1,204 @@
-# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-05T10:56:13Z · HTTP 200
-ONSİS | Güvenlik kamera, yangın, alarm ve elektronik sistemler, Ankara
-İçeriğe geç
-Anasayfa Hakkımızda Hizmetler Ürünler Şartname Referanslar Kalite İletişim B2B katalog
-Keşif iste
-Ankara, 1992'den beri
-Kurduğumuz sistemler, Türkiye'nin dört bir yanında ekranda.
-1992'den beri Ankara'dan kamu kurumlarına, hastanelere, demiryolu hatlarına ve iş yerlerine kamera, yangın, alarm ve geçiş kontrol sistemleri kuruyoruz.
-Ücretsiz keşif iste Referansları gör
-Canlı
-32 referans proje
-16 il
-9 sistem alanı
-1992'den beri
-Bir binanın ihtiyaç duyduğu bütün zayıf akım sistemleri, tek kabinde.
-Her sistemi ayrı firmadan almak yerine tek projede, birbiriyle konuşan ve tek servis sorumluluğu olan bir altyapı kuruyoruz. Detay için bir panele dokunun.
-CCTV Kamera kontrol sistemleri 8 alt sistem
-IP ve analog kamera, NVR/DVR kayıt, izleme merkezi ve video wall. Hastane koridorundan demiryolu istasyonuna kadar, gece de gündüz de net görüntü.
-IP kamera 83
-Analog / HD kamera 13
-PTZ ve speed dome 15
-Termal kamera 3
-Plaka tanıma (LPR)
-Kayıt cihazları (NVR / DVR) 55
-İzleme merkezi ve video wall 16
-Görüntü analizi
-YAS Yangın ihbar ve algılama 6 alt sistem
-Adresli ve konvansiyonel yangın algılama, ışın (beam) dedektör, ihbar paneli kurulumu ve periyodik bakım.
-Adresli sistem
-Konvansiyonel sistem
-Işın (beam) dedektör
-Yangın ihbar paneli
-Sesli tahliye
-Gazlı söndürme
-HAS Hırsız alarm sistemleri 5 alt sistem
-Kablolu ve kablosuz alarm, çevre güvenliği, uzaktan bildirim. Ev, iş yeri ve kurumlar için.
-Kablolu alarm
-Kablosuz alarm
-Çevre güvenliği (bariyer, lazer)
-Panik butonu
-Uzaktan bildirim (GSM / IP)
-GKT Görüntülü kapı ve diafon 3 alt sistem
-Apartman, site ve iş yerleri için görüntülü kapı telefonu, diafon ve IP intercom altyapısı.
-Görüntülü diafon
-IP intercom
-Kapı açma ve kilit
-GKS Geçiş kontrol ve PDKS 5 alt sistem
-Kartlı ve şifreli geçiş, turnike, personel devam kontrolü ve bunların raporlanması.
-Kartlı ve şifreli okuyucu
-Parmak izi ve yüz tanıma
-Turnike ve bariyer
-Personel devam kontrolü
-Ziyaretçi ve araç geçişi
-UYDU Merkezi uydu ve kablo TV 4 alt sistem
-Bina ve kampüsler için merkezi uydu anten, kablo TV dağıtımı ve IPTV.
-Merkezi uydu
-Kablo TV dağıtımı
-IPTV
-Otel TV sistemi
-SES Ses yayın sistemleri 4 alt sistem
-Anons, fon müziği ve acil anons; okul, üniversite ve kamu binaları için.
-Anons ve acil anons
-Fon müziği
-Okul ve kampüs zil sistemi
-Konferans ve toplantı sesi
-OTO Akıllı ev otomasyonu 3 alt sistem
-Aydınlatma, iklim, perde ve güvenliği tek ekrandan yöneten otomasyon.
-Perde
-Güvenlik entegrasyonu
-Ses ve görüntü
-NET Network ve fiber altyapı 7 alt sistem
-Yapısal kablolama, PoE ve yönetilebilir switch, fiber optik hat, kablosuz köprü ve kabinet montajı.
-Yapısal kablolama (CAT6) 5
-Fiber optik hat 4
-PoE ve yönetilebilir switch 64
-Kablosuz köprü 16
-Wi-Fi erişim noktası ve router 13
-Kabinet ve rack
-Enerji (UPS) 4
-Keşiften teslime
-Her proje aynı dört adımdan geçer; hangi adımda olduğunuzu her zaman bilirsiniz.
-Keşif
-Yerinde inceleme yapar, ihtiyacı ve mevcut altyapıyı tespit ederiz.
-Proje ve teklif
-Şartnameye uygun ürün seçimi, proje çizimi ve net fiyat teklifi.
-Kurulum
-Kablolama, montaj, programlama ve devreye alma; planlanan sürede.
-Bakım ve servis
-Eğitim, garanti, periyodik bakım ve arıza servisi.
-Bayiler ve kurumlar için 200'den fazla ürün
-Kamera, switch, monitör, video wall, kablo ve test cihazlarını B2B kataloğumuzda inceleyin. Ürünleri listenize ekleyin, adet ve metreyi seçin, teklifi tek mesajla WhatsApp'tan alın.
-Ürün kataloğunu aç
-Güvenlik kameraları PoE switch Monitörler Video wall Network ekipmanları Fiber test Kabinet
-Haritadaki noktaların arkasındaki kurumlar
-Demiryolu hatlarından devlet hastanelerine, müzelerden plazalara; şehir şehir tamamladığımız projeler.
-Ankara 20 proje
-Askeri Yüksek İdare Mahkemesi Kamera
-Cumhuriyet-Başkent Vergi Dairesi Kamera
-Hacettepe Üniversitesi Diş Hekimliği Fakültesi Kamera
-TCDD Malıköy İstasyon Müzesi Alarm
-Türk Hava Yolları Kargo Binası Yangın
-Sayıştay Binası Uydu
-Çağıl İnşaat Mühendislik Kamera, Yangın, Diafon
-Palme Yayıncılık Kamera
-Ankara İl Defterdarlığı Kamera, Sıramatik
-Ankara Mühendislik Kamera
-Avcıoğlu Elektrik Yangın, Kamera, Diafon
-Ata Plaza Kamera
-Uludağ Kebap Kamera
-Yatırım İzleme ve Koordinasyon Başkanlığı Kamera
-Onur Mühendislik Kamera, Alarm
-Gözüm Taşhanlar Kamera
-Rafi Yatırım Kamera, Geçiş kontrol, Alarm
-MFZ Grup Yapı İnşaat Kamera, Diafon, Uydu
-Ankara Vakıflar Bölge Müdürlüğü Kamera
-Sıhhiye Orduevi Kamera, Uydu
-Demiryolu hattı 1 proje
-TCDD 7. Bölge Müdürlüğü Kamera
-Kocaeli 3 proje
-Çayırova Sevgi Evleri Kamera
-Kocaeli İli Kamu Hastaneleri Birliği Kamera
-Darıca Farabi Devlet Hastanesi Kamera
-Niğde 3 proje
-Niğde Gümüşler Manastırı Kamera
-Niğde İl Özel İdaresi Kamera
-Niğde Üniversitesi Ses yayın
-Zonguldak 1 proje
-Zonguldak Atatürk Devlet Hastanesi Kamera
-Sakarya 1 proje
-Sakarya Halk Sağlığı Müdürlüğü Kamera
-Çorum 1 proje
-Hattuşaş Yazılıkaya Açık Hava Müzesi Kamera
-Kayseri 1 proje
-TEİAŞ 11. Bölge Müdürlüğü Kamera
-Antalya 1 proje
-Manavgat Devlet Hastanesi Yangın
-Projeniz için keşif planlayalım
-Formu doldurun ya da doğrudan arayın. Ankara merkezliyiz, tüm Türkiye'de çalışıyoruz.
-Keşif formu WhatsApp 0312 435 67 53
-1992'den beri Ankara'dan; kamera, yangın, alarm, geçiş kontrol ve network sistemlerinde proje, kurulum ve servis.
-Kurumsal
-Hakkımızda
-Referanslar
-Kalite politikamız
-Keşif formu
-Ürünler
-Şartname hazırla
-B2B ürün kataloğu
-Teklif listem
-Hizmetler
-İletişim
+# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+ONSİS | Security systems supply, installation and integration
+Skip to content
 0312 435 67 53
-WhatsApp 0532 637 86 81
 info@onsis.com.tr
-Emek Mah. Kırım Cad. No:78 B/28, Çankaya / Ankara
-© 2026 ONSİS Elektrik Elektronik Güvenlik Sistemleri İnşaat Sanayi ve Ticaret Ltd. Şti.
+Emek Mah. Kırım Cad. No:78 B/28, Çankaya / Ankara, Türkiye
+Türkçe
+English
+Deutsch
+Русский
+العربية
+Electrical and Electronic Security Systems Ankara, since 1992
+Quote list 0
+Log in
+Menu
+Search by model code or product name
+Search
+Products
+Solutions
+Build a specification ( 0 )
+Knowledge base
+References
+Company
+Türkçe
+English
+Deutsch
+Русский
+العربية
+0312 435 67 53
+Security system supply, installation and integration for institutions and facilities
+Sales of camera, recording, network and fire detection products; site survey, installation and commissioning.
+Browse products
+Build a specification
+Facility video
+Sample system diagram
+Pause
+Find a product
+Find Hikvision, Dahua, Uniview and ONSİS products by model code and add them to your cart or quote list.
+Search by model code or product name
+Find a product
+Part of the model code is enough: IPC2324LB , HFW2441 , DS-2CD2043
+Request a quote for a project
+Product categories
+All products
+Camera systems 354 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
+Recorders 131 products NVR 4–256 channels, DVR and XVR, video analytics
+Network and fibre 128 products PoE switches, managed switches, wireless bridges, SFP
+Fire detection 1 products Beam detectors
+Alarm systems Catalogue in preparation
+Access control Catalogue in preparation
+Intercom systems 6 products IP intercom units, intercom PoE switches
+Audio and public address Catalogue in preparation
+Featured products
+IP camera, PTZ camera and recorder with PoE ports.
+All camera systems
+Uniview
+IPC2324LB-ADEZK-H
+4 MP Motorize Lensli Bullet IP Kamera
+4 MP
+Bullet
+Motorised lens
+256,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Dahua
+IPC-HFW2441T-ZAS-27135
+4 MP WizSense Motorize Lensli Bullet IP Kamera
+4 MP
+Bullet
+Motorised lens
+312,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Hikvision
+DS-2CD2047G3-LI2UY/SL
+4 MP ColorVu Smart Hybrid Light Bullet IP Kamera
+4 MP
+Bullet
+Fixed lens
+353,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Uniview
+NVR301-08S3-P8
+8 Kanal PoE Portlu NVR Kayıt Cihazı
+NVR 8 channels
+397,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Dahua
+NVR4216-16P-4KS3
+16 Kanal 16 PoE Portlu NVR Kayıt Cihazı
+NVR 16 channels
+633,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Uniview
+IPC6412LR-X16-VG
+2 MP LightHunter 16x Optik Zoomlu PTZ IP Kamera
+2 MP
+PTZ
+Optical zoom lens
+595,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Dahua
+IPC-HDW2449T-S-IL
+4 MP WizSense Akıllı Çift Işıklı Sabit Lensli Turret IP Kamera
+4 MP
+Turret
+Fixed lens
+177,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Uniview
+IPC3614LB-AF28K-DL2
+4 MP ColorHunter Sabit Lensli Turret IP Kamera
+4 MP
+Turret
+Fixed lens
+136,00 USD + VAT
+Add to cart Request a quote
+Add to specification
+Specification builder
+Prepares specification clauses, free of brand and model names, from the technical data of the products you select.
+Select products
+Use the Add to specification button on product pages. Add items outside the catalogue, such as cable, poles, field cabinets and excavation, from the list.
+Edit the clauses
+Each item comes with ready clause text. Change the values, quantities and clause order.
+Download the document
+Download the specification as Word, PDF or CSV.
+Build a specification
+Sample output: 4 MP bullet IP camera with motorised lens
+The camera shall have a CMOS image sensor of at least 1/3".
+The camera shall produce images at a resolution of at least 4 MP (2688 × 1520) and at least 25 frames per second.
+The camera shall support the H.265 and H.264 video compression standards.
+The camera shall have a motorised lens with a focal length remotely adjustable between 2,8 mm and 12 mm.
+The built-in infrared (IR) illumination range of the camera shall be at least 50 m.
+First 5 of 11 clauses. Full clause text
+Brands we sell
+Hikvision 228 products
+Dahua 175 products
+Uniview 128 products
+ONSİS 87 products
+Brands to be added to the catalogue: Hanwha, Teknim, Mavigard, Honeywell, Siemens.
+Knowledge base
+All articles
+Recorders NVR disk kapasitesi: kamera sayısı, bit hızı ve kayıt süresinden hesaplama
+Kayıt diski hacmi çözünürlükten değil bit hızından hesaplanır. Formül, örnek hesap, TB ve TiB farkı, RAID payı ve şartnameye yazım.
+Network and fibre PoE bütçesi hesabı: IEEE 802.3af, 802.3at ve 802.3bt port güçleri
+PoE standartlarının port ve cihaz tarafı güçleri, switch toplam bütçesinin kamera tüketimiyle karşılaştırılması ve switch seçiminde bakılacak değerler.
+Camera systems IP66, IP67 ve IK10: dış ortam kameralarında koruma sınıfları
+IEC 60529 IP kodundaki iki rakamın anlamı, IP66 ile IP67 farkı, IEC 62262 IK kodu ve bu değerlerin şartnamede nasıl yazılacağı.
+Our certificates
+Certificate numbers and validity dates are taken from the certificates themselves.
+Certificate
+Scope
+Certificate no.
+Valid until
+TSE Service Competence Certificate
+Authorised service for security system devices, computers and peripherals, computer network components and cabling (TS 12540, TS 12498, TS 13242, TS 13164). ONSİS, Hikvision and Uniview brands.
+06-HYB-8606
+06.05.2027
+ISO 9001:2015 Quality Management System
+Installation, sales and service of security and video distribution systems. TÜRKAK accredited.
+NS.KS.131/2025
+17.06.2027
+ISO 14001:2015 Environmental Management System
+Installation, sales and service of security and video distribution systems. TÜRKAK accredited.
+NS.ÇS.146/2025
+05.01.2027
+Trademark registration certificate
+ONSİS trademark, Turkish Patent and Trademark Office, classes 07 and 35.
+2019 128826
+18.12.2029
+Products
+Camera systems
+Recorders
+Network and fibre
+Fire detection
+Intercom systems
+Tools
+Build a specification
+Knowledge base
+Calculation tools
+Quote list
+Dealer and institution login
+Company
+About us
+Solutions
+References
+Quality policy
+Contact
+Emek Mah. Kırım Cad. No:78 B/28
+Çankaya / Ankara, Türkiye
+Phone 0312 435 67 53
+Fax 0312 433 61 02
+info@onsis.com.tr
+Distance sales agreement
+Preliminary information
+Returns and cancellation
+Privacy and data protection
+© 2026 ONSİS Elektrik Elektronik Güvenlik Sistemleri İnşaat Sanayi ve Ticaret Limited Şirketi
+Prices are USD list prices, excluding VAT.

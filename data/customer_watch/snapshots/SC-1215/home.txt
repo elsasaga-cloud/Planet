@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-05T10:56:13Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-06T10:36:35Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -18,27 +18,27 @@ Jaunums
 (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
 € 72.00 + PVN
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 376.80 + PVN
-Jaunums
-(IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
-€ 72.00 + PVN
-Akcija!
 (FTC21) Fiber-to-Copper converter
 € 49.20
 € 49.20 + PVN
+Jaunums
+(IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
+€ 72.00 + PVN
 Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
 Karsts
-(E60iUGS) MikroTik hEX S
-€ 57.60 + PVN
+(SXTR&R11e-LTE7) SXT LTE7 kit with RouterOS L3, International version
+€ 91.20 + PVN
 Akcija!
 (FTC11XG) Smart Fiber-to-Copper Converter (EU)
 € 116.00
 € 116.00 + PVN
+Akcija!
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 376.80 + PVN
 ‹
 ›
 Filtri
@@ -1678,12 +1678,12 @@ E2 Noliktavā 3
 Lūdzu zvaniet +371 67724000
 −
 +
-Jaunums (DPD0830AL08 ) LGO-LTE-W, 3dBi Cellular 5G Antenna, SMA Male 617-5925MHz
-A compact 617–5925 MHz, 3 dBi antenna for LTE and LoRa® connectivity. Its small footprint and SMA male connector make it an easy fit for compact IoT installations where space matters
+Jaunums (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
+It's surprisingly difficult to judge ventilation by feel. Cracking a window can make a room feel fresher without telling you how much CO₂ remains. CLAIRÉ Lite replaces the guesswork with a number. Open the window and watch it fall. Close it when you're satisfied.
+Consider this: you take around 20 000 breaths every day. Better input, better output: deal with the air quality in your home, and pretty soon you might notice better sleep & focus, more energy – as your lungs finally get the fresh air you thought they were getting all along!
 Jaunums
-Papildus informācija
 Cena on-line :
-€ 4.80
+€ 72.00
 + PVN
 Noliktavā 10
 −
@@ -1701,14 +1701,4 @@ Noliktavā 1
 −
 +
 Jaunums (BIDI-10G-SFP-20A-MS) 10G BiDi SFP+ 20km Transceiver Overview
-The EdgeOptic 10G BiDi SFP+ 20km transceiver carries 10 Gigabit traffic over one strand of single-mode fiber using asymmetric wavelengths, transmitting at 1270nm and receiving at 1330nm. This is the Tx1270/Rx1330 (upstream) half of the matched 10GBASE-BX20 pair, deployed against a Tx1330/Rx1270 module at the far end.
-Jaunums
-Papildus informācija
-Cena on-line :
-€ 19.20
-+ PVN
-Noliktavā 2
-−
-+
-Karsts (MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
-A 
+The EdgeOptic 10G BiDi SFP+ 20km transceiver carries 10 Gigabit t
