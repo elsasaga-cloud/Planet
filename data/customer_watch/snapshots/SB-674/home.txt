@@ -1,4 +1,4 @@
-# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Noxel.pl | Monitoring IP, szafy rack, termowizja, wideodomofony
 Zwroty i reklamacje: reklamacje@noxel.pl
 Skorzystaj z darmowej dostawy powyżej 299zł
@@ -112,7 +112,7 @@ Dahua
 2249,00 zł
 Zestaw monitoringu Dahua 8MPx IP PoE 4 kamery IPC-HFW1839TC-A-IL-0280B-S6-BLACK
 Dahua
-1920,00 zł
+2599,00 zł
 Zestaw monitoringu Dahua 8MPx IP PoE 6 kamer IPC-HFW1839TC-A-IL-0280B-S6
 Dahua
 2639,00 zł

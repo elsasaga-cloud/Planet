@@ -1,4 +1,4 @@
-# SB-833 comtime-com.de · news_1 · https://comtime-com.de/news/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-833 comtime-com.de · news_1 · https://comtime-com.de/news/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Über comtime | comtime Produkte Mobilfunk-Router CT-Router NG 5G
 CT-Router NG LTE Cat 6
 CT-Router LTE 450
@@ -88,7 +88,7 @@ Standort
 Norderstedt, Deutschland
 Industrierouter und Modems für Mobilfunk, DSL und LAN. Entwicklung und Fertigung in Deutschland.
 Produkte
-Alle Produkte
+Alle Industrierouter
 Mobilfunk-Router
 DSL-Router
 LAN-WAN Router

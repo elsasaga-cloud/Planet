@@ -1,4 +1,5 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-07T11:47:34Z · HTTP 200
+07.12.2026 11:00:12	Lindy HUB 2-port DisplayPort HUB	https://www.leteng.no/lindy/38430/lindy-hub-2-port-displayport-hub-displayport-1-dot-2-mst-hub-4k30hz
 30.11.2026 10:39:57	Kramer MTX3-44-HSA	https://www.leteng.no/kramer/mtx3-44-hsa/kramer-mtx3-44-hsa-4x4-hdmi-2-dot-0-matrise-analog-lyd-4k60
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk
 27.11.2026 14:06:12	HighSecLabs Secure KVM 4p DP/HDMI	https://www.leteng.no/highseclabs/sk41phu-4t/highseclabs-secure-kvm-4p-dp-hdmi-niap-pp-4-dot-0-made-in-us-w-fusb
@@ -98,4 +99,3 @@
 15.09.2026 14:31:18	SFTP Patch Cat.7 - Rull 100 m Grå LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100g/sftp-patch-cat-dot-7-rull-100-m-gr%c3%a5-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
 15.09.2026 14:29:46	SFTP Patch Cat.7 - Rull 100 m Blå LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100bl/sftp-patch-cat-dot-7-rull-100-m-bl%c3%a5-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
 14.09.2026 10:58:34	DFY Bordgjennomføring, Hvit	https://www.leteng.no/leteng-as/kde-wht-cf22/dfy-bordgjennomf%c3%b8ring-hvit-%c3%b822mm
-14.09.2026 10:57:49	DFY Bordgjennomføring, Sort	https://www.leteng.no/leteng-as/kde-blk-cf22/dfy-bordgjennomf%c3%b8ring-sort-%c3%b822mm

@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -73,7 +73,7 @@ Systémy GSM, LTE, 5G
 Kategorie sekce Novinky
 Antény
 Konektory a redukce
-Mierniki
+Měřáky
 Repeatery GSM, LTE
 Příslušenství
 Koaxiální kabely 50 Ohm
@@ -109,6 +109,7 @@ HIKVISION
 DAHUA
 Bezkontaktní měření tělesné teploty
 Počítání lidí
+Napájení
 Základní vlastnosti
 Jak vybrat zařízení?
 Technická podpora
@@ -285,7 +286,7 @@ Systémy GSM, LTE, 5G
 Kategorie sekce
 Antény
 Konektory a redukce
-Mierniki
+Měřáky
 Repeatery GSM, LTE
 Příslušenství
 Koaxiální kabely 50 Ohm
@@ -321,6 +322,7 @@ HIKVISION
 DAHUA
 Bezkontaktní měření tělesné teploty
 Počítání lidí
+Napájení
 Základní vlastnosti
 Jak vybrat zařízení?
 Technická podpora
@@ -462,17 +464,89 @@ Kurzy
 Přihlaste se
 Zaregistrujte se
 Pomoc
-Signal Fire Welding Machines
-Signal Fire Welding Machines – which model is right for you?
-Which model is right for you?
-Dozvědět se více
 Signal Pro
 Multiswitche Signal Pro
 nová řada multiswitchů
 Dozvědět se více
+Signal Fire Welding Machines
+Signal Fire Welding Machines – which model is right for you?
+Which model is right for you?
+Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
 Akční cena Akční cena
+Kód: Q0635
+Do košíku
+Náhled
+Dahua IPC-HDW2449TH-S-LED-0280B-PROX IP dome camera (4 Mpix, 2.8 mm, 0.00007 lx, white light 20 m, WizColorX)
+12261,54 Kč
+Předchozí nejnižší cena: 12261,54 Kč
+8583,07 Kč
+7093,45 Kč bez DPH
+Kód: Q0786
+Do košíku
+Náhled
+Dahua IPC-HFW21249T-AS-IL-0280B-S2 IP camera (12 Mpix, 2.8 mm, 0.008 lx, IR 30 m, white light 30 m)
+16005,28 Kč
+Předchozí nejnižší cena: 16005,28 Kč
+9763,22 Kč
+8068,78 Kč bez DPH
+Kód: Q0772
+Do košíku
+Náhled
+Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
+11081,79 Kč
+Předchozí nejnižší cena: 11081,79 Kč
+6759,89 Kč
+5586,69 Kč bez DPH
+Kód: Q0712
+Do košíku
+Náhled
+Dahua IPC-HDW2449TM-S-IL-0280B-S2 IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 30 m)
+10334,61 Kč
+Předchozí nejnižší cena: 10334,61 Kč
+6304,11 Kč
+5210,01 Kč bez DPH
+Kód: Q0758
+Do košíku
+Náhled
+Dahua IPC-HFW2449S-S-IL-0280B-S2 tube-type IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 20 m)
+10334,61 Kč
+Předchozí nejnižší cena: 10334,61 Kč
+6304,11 Kč
+5210,01 Kč bez DPH
+Kód: Q0715
+Do košíku
+Náhled
+Dahua IPC-HDW2849TM-S-IL-0280B-S2 IP dome camera (8 Mpix, 2.8 mm, 0.008 lx, IR 30 m, white light 30 m)
+13150,28 Kč
+Předchozí nejnižší cena: 13150,28 Kč
+8021,67 Kč
+6629,48 Kč bez DPH
+Kód: Q0717
+Do košíku
+Náhled
+Dahua IPC-HDW2649TM-S-IL-0280B-S2 IP dome camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 30 m)
+11081,79 Kč
+Předchozí nejnižší cena: 11081,79 Kč
+6759,89 Kč
+5586,69 Kč bez DPH
+Kód: Q1265
+Do košíku
+Náhled
+Dahua IPC-HFW3649T1-AS-PV-0280B-PRO IP bullet camera (6 MP, 2.8 mm, 0.0002 lx, TiOC PRO, IR / white light up to 40 m, WizColor)
+17727,71 Kč
+Předchozí nejnižší cena: 17727,71 Kč
+11345,73 Kč
+9376,64 Kč bez DPH
+Kód: Q0654
+Do košíku
+Náhled
+Dahua IPC-HFW2449TL-S-LED-0280B-PROX IP bullet camera (4 Mpix, 2.8 mm, 0.00007 lx, white light 20 m, WizColor X)
+12261,54 Kč
+Předchozí nejnižší cena: 12261,54 Kč
+8583,07 Kč
+7093,45 Kč bez DPH
 Kód: Q471520B
 Do košíku
 Náhled
@@ -548,17 +622,7 @@ Předchozí nejnižší cena: 1085,37 Kč
 852,15 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
-HCF – 64 Tb/s na 1 000 km rychlostí světla ve vakuu.
-Na začátku listopadu 2026 proběhlo v Číně přenos dat na vzdálenost přes 1 000 km s využitím optického vlákna s dutým jádrem (Hollow-Core Fiber, HCF). V experimentu realizovaném společnostmi China Telecom, Yangtze Optical Fibre a ZTE bylo dosaženo obousměrného přenosu s propustností 64 Tb/s v každém směru na úseku 1007,48 km. Podle organizátorů testu se jednalo o rekordní vzdálenost přenosu v reálném čase s využitím tohoto typu vlákna. Jednosměrná doba šíření signálu na vzdálenost 1 000 km činil...
+Nová metoda může zvýšit životnost perovskitových článků bez ztráty účinnosti.
+Vědci z Hongkongské univerzity vědy a technologie (HKUST) vyvinuli technologii spojování vrstev v perovskitových solárních článcích, která může vyřešit jeden z hlavních problémů této technologie, a to omezenou životnost. Toto řešení využívá speciální nanospojky, které posilují spojení mezi jednotlivými vrstvami článku. Díky tomu je konstrukce odolnější vůči mechanickému poškození, které je jednou z hlavních příčin degradace tohoto typu zařízení. Výsledky výzkumu byly publikovány v časopise Natu...
 Pokračovat ve čtení
-Certifikovaný měřák AS07STCA-4K pro signály RTV/SAT.
-V obytných budovách musí být před převzetím ověřeno inspektorem, zda byla instalace RTV/SAT provedena správně. Zda byla zařízení připojena správným způsobem a zda nedošlo k chybám v návrhu sítě, které se týkají například vzdáleností od zařízení vytvářejících teplo nebo ve vlhkých místnostech. V první fázi kontroly se také zjišťuje, zda nedošlo k viditelnému mechanickému poškození, a kontroluje se stav kabelů a spojů. Všechny tyto informace by měly být zahrnuty do protokolu, který se vypracuje p...
-Pokračovat ve čtení
-Připojení přídavného zvonkového tlačítka k IP videodomofonu Hikvision.
-Připojení přídavného zvonkového tlačítka k IP videodomofonnímu monitoru Hikvision je možné u vybraných modelů vybavených alarmovými vstupy a výstupy, jako je například DS-KH6320-WTE1 G74001. Řešení spočívá v připojení standardního zvonkového tlačítka k příslušnému alarmovému vstupu monitoru. Po stisknutí tlačítka zařízení rozpozná změnu stavu vstupu a po odpovídající konfiguraci vygeneruje zvukový signál, který informuje obyvatele domu o přítomnosti návštěvníka. Toto řešení se osvědčuje v různý...
-Pokračovat ve čtení
-Ethernet a PoE přes koaxiální kabel – ATTE GETH-COAX.
-Modernizace stávající síťové instalace často vyžaduje výměnu kabeláže. Problém nastává zejména v případě, kdy jsou do vzdálených budov nebo instalačních bodů vedeny pouze koaxiální kabely, ale je zapotřebí rychlé ethernetové připojení a napájení PoE. Řešením jsou konvertory ATTE GETH-COAX-TX-OF J28411 a GETH-COAX-RX-OF J28412, které umožňují přenos dat a napájení s využitím stávajícího koaxiálního kabelu. V závislosti na délce a kvalitě kabelu je možné dosáhnout propustnosti až 1 Gb/s na vzdá...
-Pokračovat ve čtení
-Přenos signálu DVB-T2/C optickým kabelem.
-Poskytovatelé služeb přenosu signálu DVB-T2/C optickým kabelem nejčastěji využívají tradiční vysílače a optické přijímače, např. vysílač mo418 R82522 a přijímač OD-005P R81760. Taková připojení využí
+Integrace venkovní kamer

@@ -1,4 +1,4 @@
-# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://jpg.lt/
 	https://jpg.lt/gps-sekliai-priedai/
 	https://jpg.lt/vaizdo-stebejimo-sistemos/

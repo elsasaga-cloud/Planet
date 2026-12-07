@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-07T11:47:34Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -180,6 +180,10 @@ Devamını Oku arrow_forward
 News
 Yeni Bina Yangın Yönetmeliği: Üretim Tesisleri için İlk Notlar
 Bina Yangın Yönetmeliği 1 Ocak 2028'de yürürlüğe giriyor. Üretim tesisleri için sistem bütünlüğü, sorumluluk, kayıt ve mevcut yapılara dair ilk notlar.
+Devamını Oku arrow_forward
+News
+Kurulu sisteminiz yeni döneme hazır mı? Bakım, test ve aşamalı modernizasyon
+Yeni Bina Yangın Yönetmeliği, yangın algılama sistemini kurulduğu günle sınırlı görmüyor. Kurulu sistemi olan tesisler için durum tespiti, periyodik bakım ve aşamalı modernizasyon üzerine notlar.
 Devamını Oku arrow_forward
 A member of
 VAG Group

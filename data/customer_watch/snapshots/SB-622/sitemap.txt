@@ -1,15 +1,15 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-06	https://market-telecom.kz/blog
+2026-12-07	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
-2026-11-09	https://market-telecom.kz/about_shop
+2026-12-07	https://market-telecom.kz/about_shop
 2026-11-09	https://market-telecom.kz/dostavka
 2026-11-09	https://market-telecom.kz/brands
 2026-11-09	https://market-telecom.kz/oplata
-2026-11-09	https://market-telecom.kz/contact
+2026-12-07	https://market-telecom.kz/contact
 2026-11-26	https://market-telecom.kz/asterisk
-2026-11-19	https://market-telecom.kz/office_ats
+2026-12-07	https://market-telecom.kz/office_ats
 2026-11-09	https://market-telecom.kz/virtual-ats
 2026-11-23	https://market-telecom.kz/ivr
 2026-12-02	https://market-telecom.kz/mailserver
@@ -84,7 +84,7 @@
 2026-12-02	https://market-telecom.kz/blog/stabilizator-na-dom
 2026-09-08	https://market-telecom.kz/blog/kak-vybrat-videonablyudenie
 2026-12-04	https://market-telecom.kz/blog/invertor-akkumulyator-raschet
-2026-08-15	https://market-telecom.kz/blog/uchet-vremeni-skud
+2026-12-07	https://market-telecom.kz/blog/uchet-vremeni-skud
 2026-09-02	https://market-telecom.kz/blog/stabilizatory
 2026-10-06	https://market-telecom.kz/blog/low-dc
 2026-10-20	https://market-telecom.kz/blog/trubl-1c

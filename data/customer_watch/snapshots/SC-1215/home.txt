@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-07T11:47:34Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -11,34 +11,42 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
-€ 118.80
-€ 102.00 + PVN
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 116.00 + PVN
+⇄
 Jaunums
 (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
 € 72.00 + PVN
-Akcija!
-(FTC21) Fiber-to-Copper converter
-€ 49.20
-€ 49.20 + PVN
-Jaunums
-(IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
-€ 72.00 + PVN
+⇄
 Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
-Karsts
-(SXTR&R11e-LTE7) SXT LTE7 kit with RouterOS L3, International version
-€ 91.20 + PVN
+⇄
+Jaunums
+(IAQM-THC2V-W) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, White
+€ 72.00 + PVN
+⇄
 Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 116.00 + PVN
+(FTC21) Fiber-to-Copper converter
+€ 49.20
+€ 49.20 + PVN
+⇄
 Akcija!
 (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
 € 396.80
 € 376.80 + PVN
+⇄
+Akcija!
+wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
+€ 118.80
+€ 102.00 + PVN
+⇄
+Karsts
+(CRS354-48G-4S+2Q+RM) Cloud Router Switch 354-48G-4S+2Q+RM with RouterOS L5 license
+€ 493.35 + PVN
+⇄
 ‹
 ›
 Filtri
@@ -1663,6 +1671,7 @@ Filtrēt
 ☰ Saraksts
 ▦ Režģis
 (CCR2216-1G-12XS-2XQ) Mikrotik Cloud Core Router 2216-1G-12XS-2XQ with RouterOS L6 license
+⇄
 NEVAR PIEGĀDĀT AR PAKOMĀTU, JĀIZVĒLAS KURJERPAKALPOJUMS VAI router.lv PAKOMĀTS
 The most powerful Mikrotik router on the market at the moment, capable of 100 Gigabit networking
 with L3 Hardware Offloading!
@@ -1678,17 +1687,20 @@ E2 Noliktavā 3
 Lūdzu zvaniet +371 67724000
 −
 +
-Jaunums (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
-It's surprisingly difficult to judge ventilation by feel. Cracking a window can make a room feel fresher without telling you how much CO₂ remains. CLAIRÉ Lite replaces the guesswork with a number. Open the window and watch it fall. Close it when you're satisfied.
-Consider this: you take around 20 000 breaths every day. Better input, better output: deal with the air quality in your home, and pretty soon you might notice better sleep & focus, more energy – as your lungs finally get the fresh air you thought they were getting all along!
-Jaunums
+Karsts (MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+⇄
+A powerful Wi-Fi 7 home router and media hub combining triple-band wireless, five 2.5G Ethernet ports, built-in Matter/Thread smart home support, and a quad-core ARM CPU for containers, storage, and advanced networking.
+Karsts
+Papildus informācija
 Cena on-line :
-€ 72.00
+€ 154.80
 + PVN
-Noliktavā 10
+Noliktavā 42
+Nākamā piegāde: 2027-01-04
 −
 +
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
+⇄
 A 100 Gigabit switch for enterprise networks and data centers. Hot-swappable parts and insane port density with 1.2 Tbps switching capacity!
 Īsa rokasgrāmata
 User Manuals
@@ -1701,4 +1713,7 @@ Noliktavā 1
 −
 +
 Jaunums (BIDI-10G-SFP-20A-MS) 10G BiDi SFP+ 20km Transceiver Overview
-The EdgeOptic 10G BiDi SFP+ 20km transceiver carries 10 Gigabit t
+⇄
+The EdgeOptic 10G BiDi SFP+ 20km transceiver carries 10 Gigabit traffic over one strand of single-mode fiber using asymmetric wavelengths, transmitting at 1270nm and receiving at 1330nm. This is the Tx1270/Rx1330 (upstream) half of the matched 10GBASE-BX20 pair, deployed against a Tx1330/Rx1270 module at the far end.
+Jaunums
+

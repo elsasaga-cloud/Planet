@@ -1,4 +1,4 @@
-# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-07T11:47:34Z · HTTP 200
 Wir sind Experte für Automatisierungslösungen | Murrelektronik
 Kundenportal
 Start
@@ -135,6 +135,10 @@ Keine Zeit für die Messe? Wir kommen zu Ihnen!
 Erleben Sie unsere Lösungen unkompliziert bei sich vor Ort. Mit unseren voll ausgerüsteten Solution Vans kommen wir direkt zu Ihnen. Ein Parkplatz und ein Stromanschluss reichen völlig aus – den Kaffee bringen wir mit.
 Messen und Events
 News Neuigkeiten rund um Automatisierung mit Murrelektronik
+26.11.2026
+Das war die SPS 2026: MURR macht dezentrale Automatisierung erlebbar
+Dezentrale Automatisierung erleben und gemeinsam Ideen für die Zukunft entwickeln: Unter dem Motto „Decentralized Automation“ präsentierte Murrelektronik auf der SPS 2026 in Nürnberg, wie sich Automatisierungskonzepte für den Maschinen- und Anlagenbau ganzheitlich gestalten lassen
+Erfahren Sie mehr
 24.11.2026
 uKonn-X Creaited: Wegweisendes Tool für die schnellere Elektroplanung
 Elektroplanung in wenigen Stunden statt in Tagen: Murr erweitert seine Softwarelösung uKonn-X um ein wegweisendes Tool für die automatisierte Planung der elektrischen Installationsstruktur. uKonn-X Creaited wird als Teil der uKonn-X Suite auf der SPS 2026 vorgestellt. Das Software-as-a-Service- Produkt erstellt auf Knopfdruck Installationskonzepte auf Basis der gewünschten Sensoren und Aktoren.
@@ -142,10 +146,6 @@ Erfahren Sie mehr
 24.11.2026
 Murrelektronik auf der SPS 2026: Decentralized Automation
 Weniger Verdrahtung, kürzere Installationszeiten und mehr Flexibilität: Dezentrale Automatisierung schafft neue Möglichkeiten für den Maschinen- und Anlagenbau. Auf der SPS 2026 in Halle 9, Stand 325 zeigt Murrelektronik unter dem Motto „Decentralized Automation“, wie sich Automatisierungskonzepte mit dezentralen Lösungen und digitalen Tools von der Planung über die Installation bis zum Betrieb durchgängig umsetzen lassen.
-Erfahren Sie mehr
-22.09.2026
-Murrelektronik und Danfoss setzen neue Maßstäbe in der Roboterautomatisierung
-Gemeinsam mit Danfoss entwickelte Murrelektronik ein Robotikkonzept, das zeigt, wie Robotik in eine dezentrale Automatisierungsarchitektur integriert werden kann. Das Unternehmen autonox Robotics leistete Unterstützung in den Bereichen Mechanik und Inbetriebnahme.
 Erfahren Sie mehr
 Murrelektronik weltweit Unsere Standorte
 Wählen Sie ein Land in der Liste, um die Kontaktdaten für den Ansprechpartner in ihrer Region zu finden.

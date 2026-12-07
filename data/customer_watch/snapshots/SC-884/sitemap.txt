@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -48,7 +48,6 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/freedom-10-night-fhd-wifi-v-4480
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/freedom-7-fhd-wifi-v-4477
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/freedom-7-fhd-wifi-kit-v-4227
-	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/freedom-7-night-fhd-wifi-kit-v-4228
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/freedom-7-night-fhd-wifi-v-4478
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/forward-xrk-ip-black-v-4534
 	https://www.novicam.ru/sistemy-videonablyudeniya/hybrid/hit-22ml-v-1166v
@@ -68,7 +67,6 @@
 	https://www.novicam.ru/doorphones/doorphones_accessories/msk-v-4289
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/legend-black-v-4602
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/legend-bronze-v-4601
-	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/legend-silver-v-4600
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/locks/lh280-v-4418
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/lux-22m-v-1105v
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/lux-22m-black-v-6040s
@@ -92,7 +90,6 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-kit-white-v-4221
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-white-v-4776
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/mask-fhd-black-v-4484
-	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/mask-fhd-silver-v-4483
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mc11-4037
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mt10-4038
 	https://www.novicam.ru/camcorder/ip-old/basic-52-v-4247
@@ -135,8 +132,8 @@
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mesh-sistemy/pv-wf25mesh2a1-v-2114
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf2bcl-v-2136
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf5bcl-v-2139
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4621
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4620
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4621
 	https://www.novicam.ru/doorphones/doorphones_accessories/ip-box-v-4421
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/controllers/sb210-v-4020
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/complect-skud/sb210-v-4058
@@ -153,4 +150,7 @@
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/locks/novicam-uh280-ver-4164
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-48lpr-v-1014v
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1002v
-	https://www.novicam
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1006v
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1001v
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1007v
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-54m-v-1005v

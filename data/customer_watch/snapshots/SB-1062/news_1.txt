@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -179,7 +179,7 @@ Loading...
 1822 result(s)
 Loading...
 1822 result(s)
-Success Stories
+Customer Reviews
 Paket24 GmbH in Germany: Once a jumble of data, now a reliable data structure thanks to Odoo
 December 4, 2026
 Customer Reviews

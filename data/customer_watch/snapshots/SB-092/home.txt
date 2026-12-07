@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.36zł)
+Prices in zł (1 € = 4.3507zł)
 €
-Kč (1 € = 24.3848Kč)
-$ (1 € = 1.0916$)
+Kč (1 € = 24.401Kč)
+$ (1 € = 1.0961$)
 Country of collecting the order Austria
 Belgium
 Bułgaria
@@ -95,9 +95,9 @@ Voice Amplifiers
 Microphones
 Power Strips
 Wall Chargers
-Cleaning and Maintenance
 Floor Sockets
 Furniture Power Sockets
+Cleaning and Maintenance
 + Show all
 LAN and GSM Network devices Routers
 Switches
@@ -213,8 +213,8 @@ Conference armchairs
 Lounge & Work
 Sit & Stand Armchairs
 Active chairs
-Office chairs
 Recliner chairs
+Office chairs
 Chair accessories
 Protective floor mats
 Children's and Youth Furniture Children's desks
@@ -262,9 +262,6 @@ Log in Register Check order status
 A new deal every day.
 A new discount every day.
 Check it out
-Don’t wait for the chimney.
-Boss Santa drops discounts straight into your cart!
-See the deals
 Winter price reset
 on kids' desks and chairs.
 Promotion valid from 1 Dec 2026 at to 31 Dec 2026 at
@@ -366,4 +363,6 @@ Does a TV tire your eyes? How a big screen and reflected light soothe the nervou
 2026-12-02
 Gift Guide 2026: Gift Ideas for Everyone – for the Home Office, for a Gamer, a Child, and Loved Ones (for Every Budget)
 2026-11-18
-Smart home sensors and detectors: a guide to technologies, install
+Smart home sensors and detectors: a guide to technologies, installation and protocols
+2026-11-04
+Every gamer's must-have: a complete guide to accessories that 

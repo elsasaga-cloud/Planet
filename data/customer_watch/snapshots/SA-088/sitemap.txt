@@ -1,4 +1,4 @@
-# SA-088 ute.de · sitemap · https://www.ute.de/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SA-088 ute.de · sitemap · https://www.ute.de/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://www.ute.de/
 	https://www.ute.de/adder-produkte
 	https://www.ute.de/adder-produkte/adderlink-kvm-extender

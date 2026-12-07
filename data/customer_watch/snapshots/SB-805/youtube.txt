@@ -1,4 +1,4 @@
-# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-07T11:47:34Z · HTTP 200
 2026-12-01T15:28:09+00:00	Hikvision VALKI – нова серия соларни Wi-Fi и 4G камери	https://www.youtube.com/shorts/6Gf1eueCRdk
 2026-11-27T16:28:20+00:00	Ezviz & Hikvision: Камерите са на позиция. Остава да събудим системата!🔥	https://www.youtube.com/shorts/lYsW6C_snR8
 2026-11-22T10:33:27+00:00	Камера зад стъкло? Valki вече има решение!	https://www.youtube.com/shorts/rGf-Cm3smqM

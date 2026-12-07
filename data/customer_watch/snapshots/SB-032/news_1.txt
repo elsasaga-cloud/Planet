@@ -1,4 +1,4 @@
-# SB-032 PIOLINK · news_1 · https://www.piolink.com/en/company/News.php · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-032 PIOLINK · news_1 · https://www.piolink.com/en/company/News.php · fetched 2026-12-07T11:47:34Z · HTTP 200
 PIOLINK - News
 Skip to main content
 Skip to main menu
@@ -86,6 +86,16 @@ No.
 분류
 제목
 작성일
+207
+PIOLINK and MangoBoost Partner on "AI Factory Security" to Jointly Target the AI Infrastructure Market - MOU signed to combine high-performance AI infrastructure with network and security technology
+- Partnership to strengthen the security competitiveness of on-premises AI infrastructure and AI inference services
+2026-12-07
+Press Releases
+206
+PIOLINK Wins "$7 Million Export Tower" Award, Accelerating Its Push to Become a Global Company - Award comes three years after the $5 million Export Tower, with sales in Japan up 50% in two years
+- Global growth accelerates through overseas market diversification and a growing export share
+2026-12-04
+Press Releases
 205
 PIOLINK Signs Strategic MOU with Vietnam's VSEC to Expand Its Business in Vietnam - Partners with a local provider of internationally accredited security operations to drive market development and technology collaboration
 - Combines application and network security technologies with local SOC and penetration testing expertise to open
@@ -140,14 +150,6 @@ Event
 193
 PIOLINK Hosts 'PIOLINK Resilience Summit 2026'… Resilience is the Future of Management
 2026-04-24
-Press Releases
-192
-PIOLINK and VICSTechnology Launch Full-Scale Attack on 'AI-Based Autonomous Security' Market
-2026-04-20
-Press Releases
-191
-PIOLINK Appoints Ex-IBM Executive Myung-ki Jang as Head of Business Division to Bolster Sales Competitiveness
-2026-01-07
 Press Releases
 1 2 3 4 5 6 7 8 9 10
 Share this page

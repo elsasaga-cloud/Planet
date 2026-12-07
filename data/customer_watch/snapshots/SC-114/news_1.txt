@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · news_1 · https://www.ceragon.com/blog · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-114 Siklu Communication · news_1 · https://www.ceragon.com/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
 Backhaul Forum
 Markets
 Mobile Operators
@@ -175,11 +175,11 @@ BY TOPIC
 Topic
 ISPs/WISPs (238)
 5G/LTE (237)
-Wireless Backhaul (167)
+Wireless Backhaul (168)
 Product/Technology (99)
 Network Management & Services (52)
 Millimeter Wave (49)
-Private Networks (40)
+Private Networks (41)
 Public Safety (39)
 Smart Cities/Municipalities (28)
 Digital Transformation (27)

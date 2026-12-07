@@ -1,6 +1,547 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-06T10:36:35Z · HTTP 403
-Access temporarily blocked
-has been temporarily blocked because of suspicious activity that looked like an attack. The block will be lifted automatically within a few hours.
-If you think this is a mistake, please contact support at info@shoptet.cz and include the details below.
-Details for support :
-IP 100.62.139.158 · ·
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
+Cookie consent
+Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
+Nastavení
+Odmítnout
+Souhlasím
+Přejít na obsah
+Přihlášení k vašemu účtu
+E-mail
+Heslo Nevyplňujte toto pole Surname
+Přihlásit se
+Nová registrace Zapomenuté heslo
+Pokračovat do košíku
+Zákaznická podpora: +420 721 143 829 info@eltrox.cz
+Obchodní podmínky
+Ochrana osobních údajů
+Blog
+Kontakty
+Přihlášení
+Hledat
+Nákupní košík
+Prázdný košík
+Monitorování Kamery FAV
+IP kamery ,
+Analogove kamery ,
+WiFi kamery ,
+Rotační kamery ,
+Domácí kamery ,
+4K kamery ,
+Solární kamery ,
+Kamery na SIM kartu ,
+Mini špionážní kamery ,
+Termokamery
+Záznamová zařízení
+Analogové záznamníky ,
+IP záznamníky ,
+IP záznamníky s PoE
+Monitorovací soupravy
+Příslušenství ke kamerám
+Napájecí zdroje ,
+LCD monitory ,
+PoE switche ,
+Videozesilovače ,
+Video transformátory ,
+Testery, měřiče ,
+Video oddělovače ,
+Rozbočovače, rozdělovače videa ,
+Klávesnice ,
+Mikrofony, audio moduly ,
+Rádiové vysílače a přijímače, soupravy ,
+Svodiče přepětí, chrániče ,
+Infra reflektory, přísvity ,
+Nářadí ,
+Kabelové lišty a kanály ,
+Stahovací pásky ,
+Ostatní příslušenství ,
+Instalační krabice ,
+Kryty ,
+Držáky, konzole a montážní patice pro kamery ,
+Konektory, zástrčky, zásuvky ,
+Příslušenství pro montáž ,
+Kabely ,
+Instalační trubky a chráničky
+Paměťové karty
+Pevné disky
+Ostatní kamery
+Fotopasti ,
+Tělové kamery
+Atrapy kamer
+Alarmy Senzory alarmu
+Příslušenství a držáky ,
+Detektory infračerveného paprsku ,
+Chemper, detektory oxidu uhelnatého ,
+Detektory pohybu, denní/noční ,
+Detektory kouře ,
+Detektory cigaretového kouře ,
+Detektory plynu ,
+Magnetické, jazýčkové senzory ,
+Senzory PIR ,
+Seismické detektory ,
+Teplotní čidla ,
+Detektory poškození vodou ,
+Senzory rozbití skla ,
+Vnější detektory pohybu
+Signalizační zařízení
+Kabelové systémy
+Baterie ,
+Vzduchové ústředny, digitální, klávesnice ,
+Číselníky, upozornění, GSM ,
+Moduly, expandéry ,
+Poplachové skříně ,
+Kabely ,
+Rádiové řídicí jednotky ,
+Poplachové signály ,
+Tísňová tlačítka ,
+Napájecí zdroje a transformátory
+Bezdrátové poplašné systémy
+ORNO ,
+ELMES ,
+JABLOTRON ,
+AJAX ,
+HIKVISION
+Požární poplachové systémy
+Příslušenství ,
+Detektory ,
+Zvukové signalizace, indikátory ,
+Zařízení na dálkové ovládání
+Sady
+Automatizace domácnosti Videotelefony, domovní telefony a přístupové systémy
+Sestavy videotelefonů ,
+Monitory pro videotelefony ,
+Venkovní panely pro videotelefony ,
+Příslušenství pro videotelefony ,
+Telefony ,
+Přístupové systémy ,
+Digitální a elektronická kukátka na dveře ,
+Elektromagnetické zámky, závory a příslušenství ,
+Domácí interkomové systémy ,
+Videozvonky
+Automatické brány FAV
+Garážová vrata ,
+Posuvné brány ,
+Křídlové brány ,
+Fotobuňky ,
+Výstražná světla pro pohony bran ,
+Dálkové ovladače
+Inteligentní dům
+Centrální jednotky a smart brány ,
+Inteligentní vypínače a relé ,
+Inteligentní tlačítka a dálkové ovladače ,
+Ovládací panely inteligentní domácnosti ,
+Inteligentní zásuvky a prodlužovačky ,
+Inteligentní senzory a detektory ,
+Termostaty a regulace vytápění ,
+Ovládání rolet, žaluzií a závěsů ,
+Chytré osvětlení ,
+Měření spotřeby elektřiny ,
+Inteligentní zámky a ovládání vrat ,
+Ovládání vody a zavlažování ,
+KNX a sběrnicová automatizace ,
+Soupravy inteligentní domácnosti ,
+Příslušenství k inteligentní domácnosti
+Osvětlení
+Stropní LED svítidla ,
+Bodová svítidla ,
+Nástěnná a schodišťová svítidla ,
+LED reflektory ,
+Venkovní a zahradní osvětlení ,
+Průmyslové a technické osvětlení ,
+LED trubice ,
+LED žárovky ,
+LED pásky a dekorativní osvětlení ,
+Stolní a stojící lampy ,
+Příslušenství a montážní díly
+Elektrické příslušenství
+Elektrické rozvaděče a příslušenství ,
+Jisticí a spínací přístroje ,
+Elektrické kabely, příslušenství ,
+Senzory domácího osvětlení ,
+Bezdrátové domovní zvonky ,
+Wattmetry, měřiče spotřeby energie ,
+Prodlužovací šňůry a přepěťové ochrany ,
+Časovače a spínače ,
+Elektrické zásuvky, vypínače a stmívače ,
+Nábytkové zásuvky
+Nabíječky pro elektromobily
+Klimatizace
+Vakuové vývěvy ,
+Měděné potrubí ,
+Příslušenství ,
+Nástroje ,
+Vzduchové clony
+Fotovoltaika
+Ukládání energie
+TV a multimédia LED televizory
+Interaktivní tabule
+Audio a video příslušenství
+Kabely, HDMI kabely ,
+Audio systémy ,
+Párty reproduktory ,
+Multimediální přehrávače ,
+Držáky na TV ,
+Multimediální příslušenství ,
+Převodníky a extendery HDMI ,
+Bezdrátové HDMI
+Satelitní a pozemní TV
+Satelitní antény ,
+DVB-T2 antény ,
+Satelitní přijímače ,
+DVB-T2 set-top boxy ,
+Satelitní konvertory ,
+Multiswitche ,
+TV rozbočovače a slučovače ,
+TV a anténní zesilovače ,
+Koaxiální kabely a konektory ,
+Anténní držáky a montážní příslušenství ,
+TV zásuvky a modulátory ,
+Měřiče TV a satelitního signálu
+IT vybavení Datové rozvaděče FAV
+Nastěnné datové rozvaděče ,
+Stojanové datové rozvaděče,Rack skříně ,
+Příslušenství pro datové rozvaděče, serverové skříně ,
+Připravené stojanové sady ,
+Multimediální skříně, teletechnika ,
+Technické rozvaděče a speciální racky
+UPS, nepřerušitelné zdroje napájení
+UPS 1-fázové zdroje napájení ,
+UPS 3-fázové ,
+Příslušenství, prodlužovací kabely, lišty ,
+Akumulátory, přenosné nabíječky
+Síťové prvky
+Switche ,
+PoE Switche ,
+Routery ,
+LTE a 5G routery ,
+Access pointy ,
+WiFi extendery ,
+Wifi antény a bezdrátové spoje ,
+PoE injektory a adaptéry
+Pevné disky, USB klíče, paměťové karty
+Pevné disky ,
+Paměťové karty SD a micro SD ,
+USB flash disky ,
+Disková pole ,
+Bezpečnostní tokeny ,
+Externí boxy a pouzdra ,
+Média CD, DVD...
+Síťové kabely a konektory
+Síťové kabely ,
+Propojovací síťové kabely - Patchcordy ,
+Konektory RJ45 ,
+Keystone moduly ,
+Spojovací zásuvky
+Optické sítě
+Optické kabely ,
+Optické patchcordy a pigtaily ,
+SFP moduly a DAC kabely ,
+Media konvertory pro optické sítě ,
+Svářečky vláknové optiky ,
+Optické nářadí ,
+Optické příslušenství
+Počítače, notebooky a příslušenství
+Počítače ,
+Notebooky ,
+Klávesnice, myši a podložky ,
+Podložky a stojany k notebookům ,
+Počítačové monitory ,
+Držáky na monitory ,
+Ventilátory do PC skříněk ,
+Počítačová sluchátka ,
+PC reproduktory ,
+PC skříně ,
+Tiskárny ,
+Skartovačky ,
+Čtečky karet ,
+Dokovací stanice ,
+Projektory ,
+Projekční plátna ,
+Propojovací kabely ,
+Adaptéry pro notebooky ,
+Mikrofony ,
+Webkamery ,
+USB huby ,
+Síťové karty USB a PCI ,
+Paměti RAM ,
+Tašky a batohy
+Pracovní nástroje
+Přetahovací pera na kabely
+Elektronika Akumulátory FAV
+AGM baterie ,
+Gelové baterie ,
+LiFePO4 baterie ,
+100Ah baterie ,
+Autobaterie
+Nabíječky baterií a akumulátorů
+Nabíječky na tužkové baterie ,
+Nabíječky akumulátorů
+Měniče napětí FAV
+12 V na 230 V ,
+24 V na 230 V ,
+48 V na 230 V ,
+S nabíječkou ,
+Čistý sinus ,
+Modifikovaný sinus ,
+Solární měniče ,
+Transformátory 230 V / 110 V
+Elektrocentrály
+Baterie
+AA baterie – tužkové ,
+AAA baterie – mikrotužkové ,
+Knoflíkové baterie ,
+Nabíjecí baterie ,
+Li-ion baterie 18650 a 21700 ,
+9 V, C a D ,
+Speciální a průmyslové baterie ,
+Baterie do naslouchadel
+Stabilizátory napětí
+Nabíjecí stanice
+Domácnost a volný čas Domácí spotřebiče
+Vysavače a příslušenství ,
+Kuchyňské spotřebiče a vybavení ,
+Čističky a zvlhčovače vzduchu ,
+Ventilátory ,
+Ohřívače
+Osobní péče a zdraví
+Péče o vlasy ,
+Holicí strojky ,
+Zdraví, wellness a příslušenství ,
+Kosmetická zrcadla ,
+Zubní kartáčky
+Potřeby pro domácnost
+Potřeby pro zvířata ,
+Péče o oblečení a obuv ,
+Dětské chůvičky
+Bezpečnost a ochrana
+Trezory ,
+Schránky na klíče ,
+Visací zámky ,
+GPS lokátory ,
+Špionážní příslušenství
+Mobily, tablety a příslušenství FAV
+Mobilní telefony ,
+Chytré hodinky ,
+Tablety ,
+Čtečky knih ,
+Sluchátka ,
+Powerbanky ,
+Nabíječky USB ,
+Příslušenství pro mobily a tablety
+Hry, hračky a herní konzole
+Stavebnice LEGO ,
+Hračky ,
+Herní konzole
+Volný čas a hobby
+Drony a příslušenství ,
+Elektrické koloběžky ,
+Monokulární dalekohledy ,
+Baterky a čelovky
+Auto a dílna
+Autodoplňky ,
+Alkoholtestery a náustky ,
+Měřiče tloušťky laku ,
+Nářadí do dílny ,
+Endoskopické kamery ,
+Elektrická dmychadla
+Novinky IP kamery pre uzavretý televízny okruh
+Uzavretý televízny okruh Kamery 4v1
+Automatizácia brán a parkovísk Riadiace jednotky
+Automatizácia budov Aktuátor Iné
+Automatizácia budov Príslušenstvo Ostatné
+Pre Domov Iné
+Automatizácia budov Termostaty
+Automatizácia budov Ovládacie zariadenie Ovládač roliet
+Interkomové a videointerkomové systémy Prijímače Monitory
+Uzavreté televízne okruhy IP DVR
+Automatizácia brán a parkovísk Pohony posuvných brán
+Elektrické príslušenstvo Rozvádzače
+Uzavretý televízny okruh Držiaky/adaptéry na kamery
+Elektrické príslušenstvo Nadprúdové ističe Nadprúdové ističe AC
+Automatizácia budov Ovládač SSR relé
+Elektrické príslušenstvo Zariadenia na zvyškový prúd
+Automatizácia budov Central
+Elektrické príslušenstvo Iné
+Elektrické príslušenstvo Zvodiče prepätia Zvodiče prepätia AC
+Automatizácia budov Príslušenstvo Montážny prvok
+IR osvetľovače pre uzavretý televízny okruh
+Relé pre automatizáciu budov
+Poplachové systémy Poplachové súpravy
+Audio/video Iné
+Stmievače pre automatizáciu budov
+Obchodní podmínky
+Kontakty
+Přihlášení
+Více
+Zabezpečovací systémy a chytrá domácnost Eltrox.cz
+Předchozí
+Následující
+Garance doručení nepoškozeného zboží
+Technicka podpora Neváhejte nás kontaktovat rádi Vám pomůžeme. +420 721 767 966
+Ověřený obchod Více než 2000 zákazníků nás doporučuje na základě recenzí.
+Vlastní sklady Přes 1 500 000 produktů na našich skladech
+Akční zboží
+Tip
+Grilovací podložka 5 ks
+Skladem
+(>50 ks)
+105,55 Kč bez DPH
+127,71 Kč
+Do košíku
+Kód: 38374
+Tip
+Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
+Skladem
+(14 ks)
+4 539,60 Kč bez DPH
+5 492,92 Kč
+Do košíku
+Kód: 9118
+Tip
+Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
+Skladem
+(12 ks)
+2 759,40 Kč bez DPH
+3 338,87 Kč
+Do košíku
+Kód: 7872
+Akce
+Videointerkomová sada PHILIPS WelcomeEye Touch 531101
+Vyprodáno
+6 383,70 Kč bez DPH
+7 724,28 Kč
+Do košíku
+Kód: 27271
+Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
+Skladem
+(9 ks)
+4 748,93 Kč bez DPH
+5 746,20 Kč
+Do košíku
+Kód: 8807
+Tip
+VOLT Polska SINUSPRO-1000E 12V 700/1000W
+Skladem
+(8 ks)
+2 603,34 Kč bez DPH
+3 150,04 Kč
+Do košíku
+Kód: 11885
+Tip
+Záložní zdroj Volt Polska SINUSPRO-500E 12V 350/500W
+Vyprodáno
+1 787,40 Kč bez DPH
+2 162,75 Kč
+Do košíku
+Kód: 7870
+Tip
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+Skladem
+(39 ks)
+2 187 Kč bez DPH
+2 646,27 Kč
+Do košíku
+Kód: 7871
+GETFORT 4U 600X450 19" nástěnný rozvaděč
+Skladem
+(>50 ks)
+1 566,03 Kč bez DPH
+1 894,90 Kč
+Do košíku
+Kód: 16089
+Doporučujeme
+Baterie Volt Polska GEL VPRO Solar 12V 110Ah
+Průměrné hodnocení produktu je 5,0 z 5 hvězdiček.
+Vyprodáno
+2 877,59 Kč bez DPH
+3 481,88 Kč
+Do košíku
+Kód: 29602
+Tip
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+Skladem
+(39 ks)
+2 187 Kč bez DPH
+2 646,27 Kč
+Do košíku
+Kód: 7871
+Tip
+Baterie VOLT POLSKA AGM OPTI 12V 100Ah
+Vyprodáno
+2 660,40 Kč bez DPH
+3 219,08 Kč
+Do košíku
+Kód: 20405
+Tip
+Záložní zdroj Volt Polska SINUSPRO-500E 12V 350/500W
+Vyprodáno
+1 787,40 Kč bez DPH
+2 162,75 Kč
+Do košíku
+Kód: 7870
+Tip
+Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
+Skladem
+(14 ks)
+4 539,60 Kč bez DPH
+5 492,92 Kč
+Do košíku
+Kód: 9118
+Tip
+Inspekčníkamera DUO endoskop 10M 9LED 2xFULL HD P30
+Vyprodáno
+1 751,40 Kč bez DPH
+2 119,19 Kč
+Do košíku
+Kód: 27348
+AGM ULTRACELL UL 12V 7Ah gelová baterie
+Skladem
+(>50 ks)
+331,65 Kč bez DPH
+401,30 Kč
+Do košíku
+Kód: 1460
+Měřidlo tloušťky nátěru P-11-S-AL
+Skladem
+(5 ks)
+2 089,26 Kč bez DPH
+2 528 Kč
+Do košíku
+Kód: 15421
+Tip
+Měřidlo tloušťky nátěru DX-13-S-AL
+Skladem
+(31 ks)
+1 529,75 Kč bez DPH
+1 851 Kč
+Do košíku
+Kód: 20995
+Tip
+Měřič tloušťky laku GL-2+ AL a FE
+Skladem
+(19 ks)
+644,63 Kč bez DPH
+780 Kč
+Do košíku
+Kód: 7617
+Novinky
+Tip
+Grilovací podložka 5 ks
+Skladem
+(>50 ks)
+105,55 Kč bez DPH
+127,71 Kč
+Do košíku
+Kód: 38374
+Měřidlo tloušťky nátěru P-13-S-AL
+Skladem
+(17 ks)
+1 992,56 Kč bez DPH
+2 411 Kč
+Do košíku
+Kód: 21686
+Nové články
+Jak doplnit otevírání dveří nebo branky kódem a čipem
+Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna znamenat výměnu celého...
+Číst článek
+Kam um

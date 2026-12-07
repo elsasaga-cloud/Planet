@@ -1,4 +1,4 @@
-# SB-611 avanis.de · home · https://avanis.de/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-611 avanis.de · home · https://avanis.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Avanis GmbH - Ihr zuverlässiger Partner für Netzwerktechnik
 document.getElementById(forward)?.focus());
 return;

@@ -1,7 +1,8 @@
-# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 ONSİS | Security systems supply, installation and integration
 Skip to content
 0312 435 67 53
+0532 637 86 81
 info@onsis.com.tr
 Emek Mah. Kırım Cad. No:78 B/28, Çankaya / Ankara, Türkiye
 Türkçe
@@ -21,6 +22,7 @@ Build a specification ( 0 )
 Knowledge base
 References
 Company
+B2B
 Türkçe
 English
 Deutsch
@@ -28,7 +30,12 @@ Deutsch
 العربية
 0312 435 67 53
 Security system supply, installation and integration for institutions and facilities
-Sales of camera, recording, network and fire detection products; site survey, installation and commissioning.
+ONSİS is a well-established Ankara-based company that has been providing security system solutions since 1992. For more than thirty years we have been building the security infrastructure of institutions and large facilities.
+Our work goes beyond selling products. We start with an on-site survey; we design the system to fit the requirement, supply the right products, carry out installation and system integration, and hand the system over in working order. We build new systems to work together with the systems already in place at the facility. After handover we continue to provide maintenance, fault repair and spare parts support.
+Our fields of activity are camera (CCTV) and recording systems, network and fibre optic infrastructure, fire detection, intruder alarms, access control, IP intercom, and public address and voice alarm systems. We supply products from well-known brands, led by Hikvision, Dahua and Uniview.
+To date we have completed more than 100 projects in 40 provinces. Our references include public institutions, hospitals, museums, railway lines and private-sector facilities. In the public tenders we take on as contractor, we run the whole process, from survey to handover, with our own team. The camera systems we have installed at stations along railway lines are examples of work that requires operating at many widely separated sites at the same time.
+We hold ISO 9001:2015 Quality Management System, ISO 14001:2015 Environmental Management System and TSE Service Competence certificates.
+On this site you will find our product catalogue and list prices, the technical specification builder and the knowledge base. For a site survey or a quotation, call us on 0312 435 67 53 or 0532 637 86 81.
 Browse products
 Build a specification
 Facility video
@@ -42,7 +49,7 @@ Part of the model code is enough: IPC2324LB , HFW2441 , DS-2CD2043
 Request a quote for a project
 Product categories
 All products
-Camera systems 354 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
+Camera systems 349 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
 Recorders 131 products NVR 4–256 channels, DVR and XVR, video analytics
 Network and fibre 128 products PoE switches, managed switches, wireless bridges, SFP
 Fire detection 1 products Beam detectors
@@ -73,7 +80,7 @@ Add to cart Request a quote
 Add to specification
 Hikvision
 DS-2CD2047G3-LI2UY/SL
-4 MP ColorVu Smart Hybrid Light Bullet IP Kamera
+4 MP ColorVu Smart Hybrid Light Sabit Lensli Bullet IP Kamera
 4 MP
 Bullet
 Fixed lens
@@ -138,7 +145,7 @@ The camera shall have a motorised lens with a focal length remotely adjustable b
 The built-in infrared (IR) illumination range of the camera shall be at least 50 m.
 First 5 of 11 clauses. Full clause text
 Brands we sell
-Hikvision 228 products
+Hikvision 223 products
 Dahua 175 products
 Uniview 128 products
 ONSİS 87 products
@@ -185,6 +192,7 @@ Knowledge base
 Calculation tools
 Quote list
 Dealer and institution login
+B2B site
 Company
 About us
 Solutions
@@ -194,6 +202,7 @@ Contact
 Emek Mah. Kırım Cad. No:78 B/28
 Çankaya / Ankara, Türkiye
 Phone 0312 435 67 53
+Mobile 0532 637 86 81
 Fax 0312 433 61 02
 info@onsis.com.tr
 Distance sales agreement

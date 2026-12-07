@@ -1,9 +1,10 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
-Tervetuloa uudistettuun verkkokauppaan! Voit kirjautua sisään samoilla tunnuksilla kuin ennen.
+Tilaa viimeistään 18.12. klo 12 mennessä, niin tilauksesi ehtii jouluksi perille. Koskee noutovarastossa olevia tuotteita. Pikkupaketilla viimeinen tilauspäivä on 16.12.
 Soita meille
 Lähetä viesti
 ✓ Kotimainen verkkokauppa
+✓ Laaja valikoima
 ✓ Nopea toimitus
 Finland Suosikit
 0
@@ -49,17 +50,17 @@ Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittare
 Uusimmat tuotteet
 Tee löytöjä uutuuksissa
 Katso kaikki
-Suojakansi M8-anturiliittimille (naarass) muovi musta (CAP-WBBFSMA1)
-SKU: CAP-M8S Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
-1,91 € ALV. 25.5%
+Paneelimittari 60,3x46,3mm 30uAdc
+SKU: PM2-30UADC Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
+47,50 € ALV. 25.5%
 Suositut brändit
 Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Työ-/taukorele DIN-kiskoon 24Vdc/24-240Vac
-SKU: DCB51CM24 (1-4 arkipäivässä)
-65,54 € ALV. 25.5%
+Keraaminen kondensaattori 100nF 50Vdc 1206
+SKU: K1206-100NF (1-4 arkipäivässä)
+0,11 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja
@@ -95,6 +96,7 @@ Tietosuojaseloste
 Toimitusehdot
 Palautusohjeet
 Yritys
+Kaupallinen yhteistyö
 Rekry
 Palauta tai peruuta tilauksesi
 Ostaminen Ostoskori

@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-07T11:47:34Z · HTTP 200
 2026-12-04T15:00:11+00:00	У каждого оператора своя частота - подберём усилитель правильно	https://www.youtube.com/shorts/CfrYv_l1nXg
 2026-12-02T15:00:28+00:00	Мгновенный вызов всех абонентов с SIP-сервером Novicam	https://www.youtube.com/shorts/JVVdpZIbRLA
 2026-11-30T15:00:04+00:00	Усилитель не работает? Антенны слишком близко - звоните в ДалСВЯЗЬ	https://www.youtube.com/shorts/JIKY2NZ2n78

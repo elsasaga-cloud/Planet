@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-07T11:47:34Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,13 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 80 içerik).
+Sektörden güncel haberler ve analizler ( 82 içerik).
+Marka Duyurusu Intel Diamond Rapids Xeon'da 1.6TB/s Bant Genişliği
+Intel, SC26'da yeni nesil Xeon mimarisi Diamond Rapids'i tanıttı. 256 çekirdek, 1.6TB/s bant genişliği ve 1.28GB önbellek sunuyor.
+07 Aralık 2026
+Yapay Zekâ DeepMind'dan DNA Analizinde Yeni Atılım: AlphaGenome
+DeepMind'ın AlphaGenome modeli, DNA'nın hastalıklarla bağlantısını çözerek genetik araştırmalarda çığır açıyor.
+06 Aralık 2026
 Ürün Lansmanı HPE Nonstop'a Intel Xeon 6 ile yeni nesil geldi
 HPE, Nonstop Compute X6 serisinde Intel Xeon 6 işlemcilere geçti. T40, T50 ve T90 modelleri Ethernet omurgasıyla geliyor.
 06 Aralık 2026
@@ -136,12 +142,6 @@ Dell XPS 16 Creator Edition, NVIDIA RTX Spark N1X ile geldi. İnce gövdede kara
 İnceleme Jan v0.8.6: Windows'ta Yerel LLM Deneyimi İncelendi
 Jan v0.8.6, Windows'ta yerel LLM çalıştırmayı kolaylaştırıyor. StorageReview testinde GPU hızlandırma otomatik devreye girdi.
 02 Kasım 2026
-Yapay Zekâ NVIDIA JUPITER'da 104-Qubit Kuantum Simülasyonu
-NVIDIA, JUPITER süper bilgisayarında 8.192 GH200 GPU kullanarak 104-qubit'lik hataya dayanıklı kuantum işlemci simülasyonu gerçekleştirdi.
-02 Kasım 2026
-Sektör Haberi İşlemci Üreticilerinde Zam Dalgası Kapıda
-TSMC üretim maliyetlerini artırırken Intel işlemcilerine zam geldi. Yapay zeka talebi tüm sektörü etkiliyor.
-30 Ekim 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp
 Kurumsal

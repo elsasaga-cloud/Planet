@@ -1,4 +1,4 @@
-# SB-622 market-telecom.kz · home · https://market-telecom.kz/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-622 market-telecom.kz · home · https://market-telecom.kz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Сетевое и телекоммуникационное оборудование в Казахстане
 Каталог
 +7 705 735 99 88
@@ -279,7 +279,7 @@ Grandstream GRP2601
 Grandstream GRP2601
 SHIP 5406.01.100 6U
 Арт. 01789
-42 230 ₸
+40 400 ₸
 SHIP 5406.01.100 6U
 Dahua DH-PFM920I-5EUN
 Арт. !31513
@@ -287,7 +287,7 @@ Dahua DH-PFM920I-5EUN
 Dahua DH-PFM920I-5EUN
 Grandstream UCM6300A
 Арт. 51200
-128 720 ₸
+139 380 ₸
 Grandstream UCM6300A
 Mercusys MR80X
 Арт. 43217

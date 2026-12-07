@@ -1,4 +1,4 @@
-# SC-1352 globusinfocom.com · news_2 · https://www.globusinfocom.com/projects · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1352 globusinfocom.com · news_2 · https://www.globusinfocom.com/projects · fetched 2026-12-07T11:47:34Z · HTTP 200
 Projects
 Partner with Us
 Service Support
@@ -11,6 +11,7 @@ Call to TOLL FREE Number 1800-419-4398
 (MON-SAT HRS - HRS)
 PROJECTS
 Interactive Display
+GS08-9TM
 GS18-10
 86-IFPD
 GS08-10
@@ -57,6 +58,8 @@ GIL-9U
 GIL-HDMI-SPLT
 GIL-HDMI-TxRx
 Video Conferencing Camera and Mic
+Impact WM3
+Impact VC124K
 Impact WC1
 Impact GSWP 08
 ImpactGODM-02

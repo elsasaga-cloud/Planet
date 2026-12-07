@@ -1,4 +1,4 @@
-# SB-403 surveillance-video.com · home · https://www.surveillance-video.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-403 surveillance-video.com · home · https://www.surveillance-video.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Home Security Cameras & Security Camera Systems
 *Free Shipping on Orders Over $450 FREEUPS
 800-955-5201
@@ -432,14 +432,16 @@ InVid 4 Camera 5MP Surveillance System Turret - 2TB
 NDAA
 $855.64
 Free shipping Shop Now
+12%
+OFF
 InVid PAR-P4TXIR28-LC3
 InVid 4 Megapixel Network Outdoor Dome Camera with 2.8mm Lens
 4MP
 2.8mm
 Night Vision
 Outdoor
-$100.00
-Shop Now
+was $100.00 Special Price $88.00
+Regular price $100.00 You save $12.00 Shop Now
 Aiphone GT-1A
 Aiphone Open Voice Audio Tenant Station
 Hands-Free
@@ -463,14 +465,16 @@ Touchscreen
 IP65
 $11,495.00
 Free shipping Shop Now
+27%
+OFF
 InVid PD1B-16NH2
 InVid 16 Channel + 8 Bonus IP Channel (Up to 24 Cameras Total) Universal Port Recorder, 2 HD Bays, No HDD
 16 Channels
 5MP
 H.265
 Phone App
-$399.95
-Shop Now
+was $399.95 Special Price $292.00
+Regular price $399.95 You save $107.95 Shop Now
 24%
 OFF
 Digital Watchdog DWC-MPF5Wi4TW
@@ -556,15 +560,16 @@ NDAA
 $1,798.68
 Free shipping Shop Now
 Shop all systems
-#1 Best Seller
+12%
+OFF #1 Best Seller
 InVid PAR-P4TXIR28-LC3
 InVid 4 Megapixel Network Outdoor Dome Camera with 2.8mm Lens
 4MP
 2.8mm
 Night Vision
 Outdoor
-$100.00
-Shop Now
+was $100.00 Special Price $88.00
+Regular price $100.00 You save $12.00 Shop Now
 23%
 OFF #2 Best Seller
 Hikvision ECI-T24F2
@@ -655,7 +660,7 @@ Shop Now
 Digital Watchdog DW-SPECTRUMLSC004
 Digital Watchdog 4 IP Camera DW Spectrum IPVMS License
 Powerful features and benefits · Easy to manage and super user…
-$391.00
+$305.00
 Shop Now
 #6 Best Seller
 Hikvision DS-7732NI-M4
@@ -704,13 +709,4 @@ Shop Now
 Hanwha Vision SKY-SW28g-001
 Hanwha Vision Wisenet SKY Cloud VMS 26 port PoE+ Network Switch
 Wisenet SKY Switch SW28g (26 Port POE+, Gigabit, with 2x SFP…
-$959.95
-Free shipping Shop Now
-#5 Best Seller
-Altronix NETWAY4E1B
-Altronix 4-port PoE+ Hardened Switch Board
-Voltage: 48V-56V (UL Listed ITE power supply) · Four (4)…
-$354.95
-Shop Now
-#6 Best Seller
-Hikvision DS-3E05
+$

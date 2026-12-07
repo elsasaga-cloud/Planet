@@ -1,4 +1,4 @@
-# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1039 ico.de · home · https://www.ico.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 ICO Innovative Computer GmbH- Server, Storage, Industrie-PC, Panel PCs, Embeddedsysteme, Barcodescanner, Kassensysteme, PC-Systeme
 Cookies & Datenschutz
 Um die ordnungsgemäße Funktion unserer Website sicherzustellen (z. B. Warenkorb, Merkzettel und Kundenkonto), verwenden wir Cookies (Notwendig).
@@ -256,6 +256,9 @@ Winmate
 Zebra
 News
 ★ ICO bei Google bevorzugen
+Neue Brady Xenon 1972 Serie: Präzise Barcodeerfassung direkt auf Bauteilen
+Kleine Codes, geringe Kontraste und reflektierende Oberflächen erschweren die Barcodeerfassung in der industriellen Fertigung. Die neuen kabellosen Handscanner der Brady Xenon 1972 Serie,...
+Mehr
 IP69K-geschützte Embedded PCs mit Intel Core i5 und i7 für Fahrzeuge und mobile Maschinen
 Staub, Nässe und wechselnde Temperaturen gehören bei mobilen Arbeitsmaschinen zum Alltag. Die Embedded PCs Hygrolion 45 und 47 von ICO Innovative Computer GmbH sind für diese Bedingungen...
 Mehr
@@ -264,9 +267,6 @@ Mit dem Medico 22P bietet ICO Innovative Computer GmbH einen 21,5 Zoll großen M
 Mehr
 Flacher Embedded PC mit Intel Core 5 und vier 2,5-Gigabit-LAN-Anschlüssen
 Wenig Einbauraum, mehrere Netzwerke und unterschiedliche Schnittstellen: In Maschinen und Schaltschränken muss ein Rechner häufig mehrere Anforderungen zugleich erfüllen. Der PicoSYS 2220 von...
-Mehr
-Holz, Metall und KI: Zwei Workstations zum individuellen Konfigurieren
-Eine Front mit Echtholzlamellen, ein schwarzes Metallgehäuse und dahinter Rechenleistung für KI-Anwendungen: Die TensorMaster K55W und K55T von ICO Innovative Computer GmbH verbinden eine...
 Mehr
 Verpassen Sie nichts mehr!
 Abonnieren Sie unseren Newsletter und seien Sie immer informiert über neue Produkte und tolle Angebote. Unser Newsletter ist natürlich kostenlos und jederzeit kündbar.

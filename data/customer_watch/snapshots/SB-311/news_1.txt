@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-07T11:47:34Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -73,7 +73,7 @@ Systémy GSM, LTE, 5G
 Kategorie sekce Novinky
 Antény
 Konektory a redukce
-Mierniki
+Měřáky
 Repeatery GSM, LTE
 Příslušenství
 Koaxiální kabely 50 Ohm
@@ -109,6 +109,7 @@ HIKVISION
 DAHUA
 Bezkontaktní měření tělesné teploty
 Počítání lidí
+Napájení
 Základní vlastnosti
 Jak vybrat zařízení?
 Technická podpora
@@ -285,7 +286,7 @@ Systémy GSM, LTE, 5G
 Kategorie sekce
 Antény
 Konektory a redukce
-Mierniki
+Měřáky
 Repeatery GSM, LTE
 Příslušenství
 Koaxiální kabely 50 Ohm
@@ -321,6 +322,7 @@ HIKVISION
 DAHUA
 Bezkontaktní měření tělesné teploty
 Počítání lidí
+Napájení
 Základní vlastnosti
 Jak vybrat zařízení?
 Technická podpora
@@ -506,6 +508,13 @@ Napište nám!
 Všechny
 Do košíku
 Náhled
+Dahua IPC-HDW2449TH-S-LED-0280B-PROX IP dome camera (4 Mpix, 2.8 mm, 0.00007 lx, white light 20 m, WizColorX)
+IP kamera Dahua 4 MP WizColor X s objektivem F0.8, barevným obrazem v noci, AI-ISP 2.0, SMD Plus a perimetrickou ochranou. LED osvětlovač s dosahem 20 m.
+• Rozlišení 4 Mpx (2560 × 1440) při 25 snímcích za sekundu, snímač 1/1,8" a citlivost 0,00007 lx,
+• Technologie WizColor X, clona F0,8 a osvětlovač bílého světla s dosahem až 20 m,
+• Inteligentní detekce pohybu SMD Plus s filtrováním objektů: osoba/vozidlo,
+• Perimetrická ochrana – překročení čáry a vniknutí do zóny, vestavěný duální mikrofon,
+• Kryt IP67, podpora karet microSD do 512 GB, napájení PoE nebo DC 12 V
 Kód: Q0635
 8583,07 Kč
 7093,45 Kč bez DPH
@@ -515,6 +524,8 @@ od 0,00 Kč
 Dostupný
 Do košíku
 Náhled
+Dahua IPC-HFW21249T-AS-IL-0280B-S2 IP camera (12 Mpix, 2.8 mm, 0.008 lx, IR 30 m, white light 30 m)
+IP kamera 12 Mpix, SMD Plus, perimetrická ochrana, Smart Dual Light, 1 alarmový vstup/1 alarmový výstup a 1 audio vstup/1 audio výstup.
 Kód: Q0786
 9763,22 Kč
 8068,78 Kč bez DPH
@@ -524,6 +535,19 @@ od 0,00 Kč
 Dostupný
 Do košíku
 Náhled
+Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
+6 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
+• Rozlišení 6 MPix
+• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
+• Technologie Starlight – vysoká citlivost
+• Hybridní osvětlovač s inteligentním přepínáním
+• Vestavěný mikrofon
+• Full-color – barevný obraz při slabém osvětlení
+• Inteligentní detekce pohybu SMD Plus (Smart Motion Detection Plus)
+• Inteligentní perimetrická ochrana
+• Vodotěsné pouzdro (IP67)
+• Možnost nahrávání na kartu microSD
+• Napájení DC 12 V nebo PoE (802.3af)
 Kód: Q0772
 6759,89 Kč
 5586,69 Kč bez DPH
@@ -533,6 +557,8 @@ od 0,00 Kč
 Dostupný
 Do košíku
 Náhled
+Dahua IPC-HDW2449TM-S-IL-0280B-S2 IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 30 m)
+4 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
 Kód: Q0712
 6304,11 Kč
 5210,01 Kč bez DPH
@@ -542,6 +568,19 @@ od 0,00 Kč
 Dostupný
 Do košíku
 Náhled
+Dahua IPC-HFW2449S-S-IL-0280B-S2 tube-type IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 20 m)
+4 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
+• Rozlišení 4 MPix
+• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
+• Technologie Starlight – vysoká citlivost
+• Hybridní osvětlovač s inteligentním přepínáním
+• Vestavěný mikrofon
+• Full-color – barevný obraz při slabém osvětlení
+• Inteligentní detekce pohybu SMD Plus (Smart Motion Detection Plus)
+• Inteligentní perimetrická ochrana
+• Vodotěsné pouzdro (IP67)
+• Možnost nahrávání na kartu microSD
+• Napájení DC 12 V nebo PoE (802.3af)
 Kód: Q0758
 6304,11 Kč
 5210,01 Kč bez DPH
@@ -551,6 +590,19 @@ od 0,00 Kč
 Dostupný
 Do košíku
 Náhled
+Dahua IPC-HDW2849TM-S-IL-0280B-S2 IP dome camera (8 Mpix, 2.8 mm, 0.008 lx, IR 30 m, white light 30 m)
+8 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
+• Rozlišení 8 MPix
+• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
+• Technologie Starlight – vysoká citlivost
+• Hybridní osvětlovač s inteligentním přepínáním
+• Vestavěný mikrofon
+• Full-color – barevný obraz při slabém osvětlení
+• Inteligentní detekce pohybu SMD Plus (Smart Motion Detection Plus)
+• Inteligentní perimetrická ochrana
+• Vodotěsné pouzdro (IP67)
+• Možnost nahrávání na kartu microSD
+• Napájení DC 12 V nebo PoE (802.3af)
 Kód: Q0715
 8021,67 Kč
 6629,48 Kč bez DPH
@@ -559,127 +611,4 @@ Předchozí nejnižší cena: 13150,28 Kč
 od 0,00 Kč
 Dostupný
 Do košíku
-Náhled
-Kód: Q0717
-6759,89 Kč
-5586,69 Kč bez DPH
-11081,79 Kč
-Předchozí nejnižší cena: 11081,79 Kč
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-Kód: Q1265
-11345,73 Kč
-9376,64 Kč bez DPH
-17727,71 Kč
-Předchozí nejnižší cena: 17727,71 Kč
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-Kód: Q0654
-8583,07 Kč
-7093,45 Kč bez DPH
-12261,54 Kč
-Předchozí nejnižší cena: 12261,54 Kč
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-Držák se sloupovým adaptérem pro kompaktní a stropní kamery Dahua PFA152-E-B
-PFA152-E-B je držák se sloupovým adaptérem určený k montáži kompaktních a stropních kamer Dahua na sloup o průměru 80–150 mm.
-• Typ výrobku: sloupový držák
-• Nosnost: 3 kg
-• Průměr sloupu: 80–150 mm
-• Materiál: ocel a hliník
-Kód: Q471520B
-578,08 Kč
-477,75 Kč bez DPH
-825,83 Kč
-Předchozí nejnižší cena: 825,83 Kč
-od 144,99 Kč
-Dostupný
-«
-1
-2
-»
-Všechny
-Podpora
-Máte nějaké dotazy nebo připomínky?
-Napište nám!
-OBCHOD
-Nové produkty
-Speciální Nabídky
-Ceník
-Jak koupit?
-Obchodní Podmínky
-Záruka
-a Reklamace
-Podpora
-Novinky knihovny
-Články
-Kurzy
-Newsletter
-Archiv Newsletteru
-schémata
-SatNet
-Download
-Feedback
-Společnost
-O firmě
-Kontakt
-Ochrana osobních údajů
-Týdenní přehled Dipol
-Pokud si přejete dostávat náš týdenní přehled každý týden e-mailem, uveďte prosím svou e-mailovou adresu:
-Souhlasím s tím, že obdržím e-mailem na e-mailovou adresu uvedenou mnou ve smyslu čl. 10 odst. 1 zákona ze dne 18. Července 2002 o poskytování elektronických služeb od DIPOL sp. z o. o. (dříve: DIPOL Golaszewski, Wasniowski, registrované partnerství)
-Přihlásit se k odběru
-DODÁVÁME PROFESIONÁLŮM
-Jsme evropským distributorem systémů CCTV, WLAN, TV-SAT a výrobcem antén. Nabízíme více než 2000 položek zboží s plnou technickou podporou.
-Centrála:
-ul. Skopalova 2991/22
-750 02 Přerov, Česká Republika
-Email: dipolnet@t-cz.com
-Tel.: +420 734 310 460
-Naše prodejní síť
-AKTUALITY
-15. září 2025 – Zveme vás na druhý ročník akce Open Day ve společnosti DIPOL! Již 15. října 2026 zve společnost DIPOL instalační techniky k účasti na druhém ročníku akce DIPOL Open Day, která se...
-Signal PRO – multiswitchová instalace (2x TV -SAT + 1x TV/FM) na jednom optickém kabelu! Představujeme kompletní řešení určené k distribuci signálu satelitní a pozemní televize a rozhlasu v bytových...
-Kurzy
-Školení pro montážníky
-Veletrhy
-Energetab show 2023.
-DAYS OF 3D PRINTING, KIELCE, POLAND
-Newsletter
-Aktuální vydání
-Archiv Newsletteru
-VIDEO
-Reportáže
-Návody
-CCTV
-TV-SAT
-Optika
-Kabely
-Systémy GSM, LTE, 5G
-WLAN, LAN
-MPP i GTU /
-Cookies /
-Certyfikat ID
-© Copyright by DIPOL sp. z o.o. All rights reserved.
-×
-Napište nám!
-Jméno a Příjmení *
-E-mailem *
-Název firmy
-IČO
-Adresa
-PSČ
-Město
-Země
-Telefon
-Zpráva *
-Odeslat zprávu
-×
-Předchozí nejnižší cena: 1499zł
-Informace o nejnižší maloobchodní ceně tohoto výrobku za posledních 30 dní před aktuálním snížením.
-Zavřít
+Náhl

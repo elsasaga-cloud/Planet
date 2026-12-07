@@ -1,4 +1,4 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-06T10:36:35Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-07T11:47:34Z · HTTP 200
 03.12.2026 15:46:47	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2020-05/grs2000-ethernet-switch-grs2020-b0000-m0000-000-skkz9hhe2s99
 03.12.2026 12:45:43	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-24/grs2000-ethernet-switch-grs2030-b0000-m0000-a00-skkz9hge2s99
 01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99

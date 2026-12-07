@@ -1,4 +1,4 @@
-# SB-833 comtime-com.de · sitemap · https://comtime-com.de/sitemap_index.xml · fetched 2026-12-06T10:36:35Z · HTTP 404
+# SB-833 comtime-com.de · sitemap · https://comtime-com.de/sitemap_index.xml · fetched 2026-12-07T11:47:34Z · HTTP 404
 Seite nicht gefunden | comtime Produkte Mobilfunk-Router CT-Router NG 5G
 CT-Router NG LTE Cat 6
 CT-Router LTE 450
@@ -73,7 +73,7 @@ Datenblätter, Handbücher, Firmware
 Industrierouter aus Deutschland
 Industrierouter und Modems für Mobilfunk, DSL und LAN. Entwicklung und Fertigung in Deutschland.
 Produkte
-Alle Produkte
+Alle Industrierouter
 Mobilfunk-Router
 DSL-Router
 LAN-WAN Router

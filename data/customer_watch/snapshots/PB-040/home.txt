@@ -1,4 +1,4 @@
-# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-07T11:47:34Z · HTTP 200
 Alarmsysteem kopen? 20+ Jaar expertise in Premium Beveiliging
 Enable or disable accessibility mode (a)
 Go to the homepage (h)
@@ -7,7 +7,7 @@ Go to the search function (s)
 Go to content (c)
 Go to footer (f)
 Order by p.m. , delivered tomorrow *
-Showroom in Gorinchem
+Gorinchem Showroom: By Appointment Only
 Free shipping from €99
 Excl. Incl. VAT
 Need advice? 085-016 0316
@@ -302,30 +302,14 @@ Fixed camera masts
 Wall-mounted poles
 Movable masts
 Accessories for camera booms
-BLACK FRIDAY
-All categories
-(6)
-All Black Friday Deals
-Turn submenu All Black Friday Deals on or off
-Second Chance & Demo
-Shop by Category
-Turn submenu Shop by Category on or off
-Alarm Systems
-Security Cameras
-Complete Camera Kits
-Doorbells & Intercoms
-NVR recorders
-Accessories
-Shop by Brand
-Turn submenu Shop by Brand on or off
-Ajax
-Hikvision
-Dahua
+Sale
 Show more
 Added to cart
 To shopping cart
 Shopping Cart
 We are looking for your order, but it looks like your shopping cart is empty...
+Experts in the
+field of alarm systems
 21
 Years of experience
 233.622
@@ -359,9 +343,9 @@ Add to Cart
 Ajax Systems Alarm System Kit 1 Wireless (White)
 5 reviews
 Delivery time 1 - 2 working days
-$908.71 $751.00
+$912.34 $754.00
 -40%
-$544.50 $450.00 Incl. VAT Excl. VAT
+$546.92 $452.00 Incl. VAT Excl. VAT
 Especially for you this carefully hand-chosen kit to secure your home.All these Kits are provided with our 1,2,3 & ready quality mark.That means securing your home in no time in an easy way! Do you want a SIM card in...
 Sale
 -31%
@@ -369,9 +353,9 @@ Add to Cart
 Hikvision Colorvu Set 1x Turret 4MP Recorder + Cabling
 No reviews
 Delivery time 1 - 2 working days
-$857.89 $709.00
+$861.52 $712.00
 -31%
-$592.90 $490.00 Incl. VAT Excl. VAT
+$595.32 $492.00 Incl. VAT Excl. VAT
 Note! Hard drive is not included. Hikvision:The Hikvision IP 1x Dome 4 megapixel camera surveillance set includes 1 IP camera, which is suitable for indoor or outdoor use. Capturing bright and sharp color images full of vivid detail in dark...
 Sale
 -40%
@@ -379,8 +363,8 @@ Add to Cart
 Hikvision DS-2CD2347G2H-LIU ColorVu Hybrid Turret 4MP — Color Images Day & Night
 3 reviews
 Delivery time 1-2 working days
-$231.11 $191.00 -
-$275.88 $228.00 Incl. VAT Excl. VAT
+$232.32 $192.00 -
+$277.09 $229.00 Incl. VAT Excl. VAT
 Color Even at Night ColorVu white LED motion-activated lighting Smart detection AcuSense — triggers an alarm only when a person or vehicle is detected Easy installation PoE — one cable for both power and data IP67 & IK10 Dustproof, splash-proof,...
 Lens: 2.8mm (viewing angle 110 degrees)
 Sale
@@ -390,9 +374,9 @@ Out of stock
 Hikvision DS-2CD2347G2H-LISU/SL ColorVu Hybrid 4MP Turret Black Flash Light/Siren
 No reviews
 Delivery time 1 - 2 working days
-$330.33 $273.00
+$332.75 $275.00
 -20%
-$264.99 $219.00 Incl. VAT Excl. VAT
+$266.20 $220.00 Incl. VAT Excl. VAT
 DS-2CD2347G2H-LISU/SL ColorVu Hybrid 4MP Turret Black Flash/Siren Improve your security and surveillance capabilities with the advanced Hikvision DS-2CD2347G2H-LISU/SL, a high-performance network Eyeball camera designed to give you unparalleled peace of mind and protection. Whether you are securing your home, business...
 Out of stock
 Sale
@@ -401,9 +385,9 @@ Add to Cart
 Dahua IPC-HDBW2841E-S 8MP/4K WizSense Black Starlight Micro SD slot PoE IR LEDs Microphone
 No reviews
 Delivery time 1-2 working days
-$286.77 $237.00
+$287.98 $238.00
 -23%
-$220.22 $182.00 Incl. VAT Excl. VAT
+$221.43 $183.00 Incl. VAT Excl. VAT
 The IPC-HDBW2841E-S 8MP WizSense Dome Camera (Black Series) When it comes to securing your home or business, nothing beats the remarkable IPC-HDBW2841E-S 8MP WizSense Dome Camera. This state-of-the-art dome camera is designed to deliver unmatched performance, exceptional clarity, and...
 Sale
 -12%
@@ -411,9 +395,9 @@ Add to Cart
 Dahua IPC-HDW2849T-ZS-IL Black, 8MP Smart Dual Light, Vari-focal Zoom camera, Full Color, Wizsense
 No reviews
 Delivery time 1-2 working days
-$364.21 $301.00
+$365.42 $302.00
 -12%
-$319.44 $264.00 Incl. VAT Excl. VAT
+$320.65 $265.00 Incl. VAT Excl. VAT
 Whether securing a business park, retail premises or residential property, the Dahua IPC-HDW2849T-ZS-IL is a powerful and intelligent security solution. This 8 megapixel IP camera combines crisp 4K images with smart AI technology, ensuring reliable detection and impressive image quality...
 Sale
 -35%
@@ -422,7 +406,7 @@ Out of stock
 Dahua IPC-HDW2841TM-S | 8MP/4K Turret | WizSense | SD slot | PoE | IR-Leds | Build-in Mic.
 1 review
 Delivery time 1 - 2 working days
-$286.77 $237.00
+$287.98 $238.00
 -35%
 $187.55 $155.00 Incl. VAT Excl. VAT
 Experience unparalleled surveillance capabilities with the IPC-HDW2834TM-S Starlight and WizSense security camera from Dahua. This cutting-edge device pushes the boundaries of high-quality video surveillance, offering crystal-clear images and advanced features to keep your home, office or business safe 24 hours...
@@ -430,7 +414,7 @@ Out of stock
 Blog
 04 November 2026 ,
 by Martin Vos
-Beste NVR recorder
+Best NVR Recorder
 Read more
 26 October 2026 ,
 by Alarmsysteemexpert.nl
@@ -438,14 +422,14 @@ Repeat burglary often within a year
 Read more
 09 October 2026 ,
 by Martin Vos
-Beste rookmelder 2026
+Best Smoke Detector of 2026
 Read more
 01 October 2026 ,
 by Martin Vos
-Beste slimme deurbel 2026
+Best Smart Doorbell of 2026
 Read more
 By  ordered, morning delivered*
-Showroom in Gorinchem
+Gorinchem Showroom: By Appointment Only
 Free shipping from €99
 Alarmsysteemexpert.nl
 Edisonweg 12
@@ -453,14 +437,11 @@ Edisonweg 12
 Phone: 085-0160316
 info@alarmsysteemexpert.nl
 WhatsApp: 06-83823011
-Showroom
-Mon: a.m. – p.m.
-Tue: a.m. – p.m.
-Wed:  –
-Thu:  –
-Fri:  –
-Sat: Closed
-Sun: Closed
+Gorinchem Showroom
+By appointment only
+Monday through Friday:  –
+Saturday and Sunday: closed
+Schedule your showroom appointment
 YouTube
 facebook
 WhatsApp

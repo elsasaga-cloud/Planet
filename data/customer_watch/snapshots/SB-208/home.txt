@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-07T11:47:34Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,39 +66,53 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Aten VE901 Displayport ethernet laajennin
-VE901 DisplayPort HDBaseT-Lite -laajennin pystyy laajentamaan DisplayPort-näytön jopa...
-349,00 €
-Tarvikemustekasetti Epson T2433 24XL magenta
-Laadukas yhteensopiva tarvikemustekasetti Epson T2433 24XL magenta
-Yhteensopivuus...
-12,90 €
+TV-lattiateline 60–100" teleskooppinen, VESA 1000 x 600, 100 kg:n kuorma, korkeussäädettävä
+Erittäin suuri teleskooppinen TV-kärry...
+830,00 €
+Epson 35XL T3593 magenta patruuna
+Kuvaus: Epson 35XL - 20.3 ml - XL - magenta - alkuperäinen - mustepatruuna
+Mustekapasiteetti: 20.3...
+48,00 €
+Saatavilla 0 kpl
+Cat.6A Keystone Inline -liitin STP 17mm, metallia
+RJ45-liitin kytkentäkaapeleille, suojattu
+Cat.6A-luokan EA-kanava, 10...
+4,50 €
+Saatavilla 21 kpl
+Kytkentäkaapeli USB 2.0 Type-A uros - 5 pin kamera liitin V1.9 1.5m
+Tätä Delockin liitäntäkaapelia voidaan käyttää liittämään...
+6,50 €
+Neomounts DS15-540BL1 Tablet teline, musta
+Newstar DS15-540BL1 Neomounts on universaali tablet-teline 4,7" - 12,9" tableteille, joiden...
+45,00 €
+APC RBC12 akku kitti
+APC Replacement Battery Cartridge 12 Lyihyhappo malleihin P/N: DL5000RMT5U, SU2200R3BX120, SU2200R3IBX120, SU2200R3X106,
+SU2200R3X147, SU2200R3X152, SU2200R3X167, SU2200RM3U, SU2200RMI3U,
+SU2200RMUS, SU3000R3BX120, SU3000R3BX135, SU3000R3IBX120, SU3000RM3U,
+SU3000RMI3U, SU3000RMT3U, SU3000RMTX136, SU3000RMUS, SU5000I,
+SU5000R5IBX120, SU5000R5TBX114, SU5000R5TBX120, SU5000R5TBX135,
+SU5000R5TBXFMR, SU5000R5T-TF3, SU5000R5XLT-TF3, SU5000R5XLTXFMR,
+SU5000RMXLI5U, SU5000RMXLT5U, SU5000T, SU5000TX168, SU5000TXFMR...
+624,00 €
+Delock paneelikiinnike DC 5.5 x 2.1 mm naaras - uros, musta
+Tämä Delockin DC-naarasliitin voidaan asentaa tai kaapeloida koteloon...
+8,20 €
+-20 %
+Antennikaapeli 2xkulma 70dB uros naaras 10m
+Valkoinen
+2x suojaus
+11,90 €
+norm.
+14,90 €
+alennus
+20 %
+säästö
+3,00 €
 Saatavilla 2 kpl
-Delock HD Audio litteä emolevyn jatkokaapeli 9-pin uros - naaras 20 cm, musta
-Delockin HD Audio -litteä kaapeli takaa luotettavan...
-4,00 €
-Saatavilla 1 kpl
-TARVIKELASERKASETTI CANON 045 H M (1244C002) MAGENTA
-Yhteensopivuus: Canon...
-59,90 €
-Saatavilla 1 kpl
-Delock Kaapeliteline pöydän alle kiinnitettäväksi musta 2 kpl setti
-Delockin kaapelipidikettä voidaan käyttää niputtamaan...
-39,90 €
-Saatavilla 1 kpl
-Lenovo Preferred Pro II USB näppäimistö
-Lenovo Preferred Pro II USB -näppäimistö on täydellinen valinta perinteistä kirjoitustuntumaa arvostaville. Tyylikäs muotoilu, miellyttävät...
-42,00 €
-Saatavilla 1 kpl
-Epson 202XL Multipack 5-väriä
-Kuvaus: Epson Multipack 202XL - 5 pakettia - suuri kapasiteetti - musta, keltainen, sinivihreä, magenta, valokuvamusta...
-147,00 €
-Uusiotietokone HP Elitebook 845 G8 - AMD Ryzen 3 - 5400U - Win 11 Home - Radeon Graphics - 8 Gt RAM - 256 GB SSD - 14" IPS (Full HD)
-Tyylikäs...
-360,00 €
-Uusiotietokone LENOVO ThinkPad T14S G4 I5-1335U / 14WUXGA / 16GB / 256SSD / W11P
-Upcycle laatuluokitus A: Kahden vuoden nouto-korjaus-palautustakuu...
-895,00 €
+Delock Keystone Module RJ45 jack > RJ45 jack Cat.6 UTP white
+Tätä Delockin moduulia voidaan käyttää kierrettyjen parikaapelien...
+2,90 €
+Saatavilla 10 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

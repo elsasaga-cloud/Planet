@@ -1,4 +1,4 @@
-# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Wachendorff Prozesstechnik GmbH & Co. KG : Industrie-Elektronik
 Wachendorff Unternehmen Wachendorff-Gruppe
 Unternehmenswerte: R O S E
@@ -364,8 +364,9 @@ HMI | IIoT-Edge-Gateways
 Gateways und Protokollwandler
 Industrial Ethernet und Wireless
 Einbaumessgeräte
+Wir machen eine kleine Winterpause
+Wir verabschieden uns vom 23.12.2026 bis 03.01.2027 in die Betriebsferien. Ab dem 04.01.2027 sind wir wieder für Sie da. Wir wünschen Ihnen eine schöne Winterzeit, erholsame Feiertage und einen guten Start ins neue Jahr!
 Aktuelles
-SPS - Smart Production Solutions Nürnberg 2026 24.11.2026 - 26.11.2026
 MATCH CONTROL Displays für die perfekte Visualisierung im System
 IO-Link Gateways: Direkt in Modbus und BACnet integrieren
 Neue IPC-Serie: WACHENDORFF MATCH CONTROL Industrie-PC

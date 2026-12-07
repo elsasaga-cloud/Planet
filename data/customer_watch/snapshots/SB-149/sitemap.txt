@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://klasnet.com.tr
 	https://klasnet.com.tr/en
 	https://klasnet.com.tr/hakkimizda
@@ -81,6 +81,20 @@
 2026-12-05T19:43:50+00:00	https://klasnet.com.tr/en/services/ups-yedekleme/internet-yedekleme
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik
+2026-12-06T22:22:30+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/ip-guvenlik-kamera-sistemleri
+2026-12-06T22:22:30+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/ip-guvenlik-kamera-sistemleri
+2026-12-06T22:24:14+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/plaka-tanima-sistemleri
+2026-12-06T22:24:14+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/plaka-tanima-sistemleri
+2026-12-06T22:25:42+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/cevresel-izleme-sistemleri
+2026-12-06T22:25:42+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/cevresel-izleme-sistemleri
+2026-12-06T22:27:12+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/yangin-algilama-sistemleri
+2026-12-06T22:27:12+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/yangin-algilama-sistemleri
+2026-12-06T22:28:41+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/gazli-yangin-sondurme-sistemleri
+2026-12-06T22:28:41+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/gazli-yangin-sondurme-sistemleri
+2026-12-06T22:34:46+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/kartli-gecis-kontrol-sistemleri
+2026-12-06T22:34:46+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/kartli-gecis-kontrol-sistemleri
+2026-12-06T22:31:36+00:00	https://klasnet.com.tr/hizmetler/izleme-guvenlik/hirsiz-alarm-sistemleri
+2026-12-06T22:31:36+00:00	https://klasnet.com.tr/en/services/izleme-guvenlik/hirsiz-alarm-sistemleri
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/blog/single-mode-ve-multi-mode-fiber-farki
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/en/blog/single-mode-ve-multi-mode-fiber-farki
 2026-10-30T20:22:28+00:00	https://klasnet.com.tr/blog/cat6-mi-cat6a-mi

@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · home · https://www.voip24sklep.pl · fetched 2026-12-07T11:47:34Z · HTTP 200
 Centrale telefoniczne voip, Telefony ip i Bramki - voip24sklep.pl - Sklep telekomunikacyjny
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -361,6 +361,7 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
+Mikrofony
 Systemy mikrofonowe
 Źródła dźwięku
 Akcesoria
@@ -368,7 +369,6 @@ Głośniki
 Wzmacniacze
 Miksery
 Matryce
-Mikrofony
 Kamery szerokokątne
 Wideobary
 Wideoterminale
@@ -381,10 +381,10 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
+Bezprzewodowe prezentacje
 Telewizory
 Ekrany projekcyjne
 Systemy rezerwacji sal
-Bezprzewodowe prezentacje
 Projektory
 Monitory Wielkoformatowe
 Jednostki główne
@@ -397,16 +397,16 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
+Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
 Mediakonwertery
-Grabbery
+Splittery HDMI
 Stacje dokujące
 Uchwyty do projektorów
 Kable
 Extendery
-Splittery HDMI
 Uchwyty do monitorów
 HDMI
 USB A
@@ -420,14 +420,14 @@ Na ramieniu
 Mobilne wózki
 Zestawy głośnomówiące
 Telefony konferencyjne IP
-Dla edukacji
 Dla obiektów handlowych
 Dla hoteli i gastronomii
 Dla placówek medycznych
 Dla obiektów sportowych
-Stanowiskowe
+Dla edukacji
 Powierzchniowe
 Akcesoria
+Stanowiskowe
 SŁUCHAWKI DO KOMUNIKACJI
 Wszystko z
 SŁUCHAWKI DO KOMUNIKACJI
@@ -455,11 +455,11 @@ Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
+Higiena
 Słuchawki
 Mikrofony
 Ładowarki
 Walizki/Torby Transportowe
-Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
@@ -519,13 +519,13 @@ Wielorodzinne
 Przewodowe
 Bezprzewodowe
 Interkomy
+Karty i breloki
 Elektrozaczepy
 Przyciski wyjścia
 Elementy montażowe
 Ramki
 Moduły
 Daszki
-Karty i breloki
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -581,9 +581,9 @@ Skanery kodów
 Jednostki główne
 Czujniki
 Akcesoria
-NAS Desktop
 NAS Rack
 Dyski NAS
+NAS Desktop
 Komputery MiniPC
 Zasilacze POE
 MONITORING IP

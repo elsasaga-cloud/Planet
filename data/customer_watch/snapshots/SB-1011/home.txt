@@ -1,4 +1,4 @@
-# SB-1011 binarteknik.se · home · https://binarteknik.se/sv/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1011 binarteknik.se · home · https://binarteknik.se/sv/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Industrielektronik och automation för proffs
 Välkommen till Binär Teknik
 B2B. Vi säljer endast till företag
@@ -41,22 +41,22 @@ Vi erbjuder bland annat:
 - Projektstöd och projektarbete
 - Professionellt stöd genom hela projektet
 Kontakta Oss
-Wi-Fi 7 5100MBPS Dual Band Access Point, utomhus, externa antenner, PoE
-3 680,00 SEK
-2 x 1-vägs digital I/O över single-mode eller multi-mode fiberkabel (simplex - 1 fiber) (torr kontakt)
-3 584,00 SEK
-13MP 4K Industrikamera Dual Band Wifi, PoE, Fast fokus med M12-linsfattning
-0,00 SEK
-26" ECDIS DNVGL-CG-0339, IACS-E10 Maringodkänd panelmonitor, 24VDC, PCAP Touch, -format
-45 576,00 SEK
-NVIDIA® Jetson AGX Orin™ AI inbyggd dator, 2x isolerad CAN-buss, NVIDIA Ampere™-arkitektur GPU med 56 tensorkärnor
-0,00 SEK
 IP68 antibakteriellt silikontangentbord med Track Point - USB - LED-bakgrundsbelysning, nordisk teckenuppsättning
 1 338,00 SEK
+26" ECDIS DNVGL-CG-0339, IACS-E10 Maringodkänd panelmonitor, 24VDC, PCAP Touch, -format
+45 576,00 SEK
+13MP 4K Industrikamera Dual Band Wifi, PoE, Fast fokus med M12-linsfattning
+0,00 SEK
+27" pekskärm med hög ljusstyrka, 1000 nits, IP65, HDMI/VGA/USB-C
+11 592,00 SEK
+NVIDIA® Jetson AGX Orin™ AI inbyggd dator, 2x isolerad CAN-buss, NVIDIA Ampere™-arkitektur GPU med 56 tensorkärnor
+0,00 SEK
 Förstärkt fiberkabel, multi mode, sc-sc, 50m, 50 / 125my, OM3, Aqua Sharpen, LSZH
 2 331,00 SEK
-32" IP66 TFT-skärm 6 sidor IP66-tät, optiskt bondad, PCAP-pekskärm, 1000 nits i rostfritt stål
-48 925,00 SEK
+Wi-Fi 7 5100MBPS Dual Band Access Point, utomhus, externa antenner, PoE
+3 680,00 SEK
+8-portars Managed Switch RJ45, PoE++ 2-portars 100/1000Mbit och 2-portars 10Gbit SFP-kortplats, DIN, 48–56VDC
+10 443,00 SEK
 Erfarenhet och expertis
 50+ års erfarenhet av tekniska lösningar och rådgivning.
 Kvalitetsprodukter
@@ -91,8 +91,6 @@ Binär Teknik kombinerar industriell hårdvara med ingenjörsexpertis. Vi rådge
 Från komponenter till kompletta lösningar hjälper vi er med teknisk rådgivning, systemintegration, speciallösningar och projektstöd genom hela processen.
 Skriv till oss
 Nya produkter
-Mini dome-nätverkskamera 8MP, IR 15 m, fast lins 2.8 mm, mikrofon, IP66
-2 928,00 SEK
 19 Open Frame Touch Monitor, TFT-LCD med Projected Capacitive Touch, 1x DisplayPort, 1x HDMI®, 1x VGA
 Ring 042 14 10 85 för pris
 Fanless Edge AI Box PC med NVIDIA Jetson AGX Orin 32GB, 4x PoE+, 8K-skärm (64GB-version på beställning)
@@ -110,6 +108,8 @@ Ring 042 14 10 85 för pris
 Rugged 8 Tablet IP65, Intel Celeron N5100, 4G LTE, 800x1200
 Ring 042 14 10 85 för pris
 Edge AI HPC-plattform med AMD EPYC™ Embedded 8004, stöd för 4x dual-slot GPU, DDR5 ECC
+Ring 042 14 10 85 för pris
+Fanless industri-PC med Intel Core Ultra 5 125U, 2x Intel I210AT LAN, 6x RS232/RS485, 4 bildskärmar, 9~36VDC
 Ring 042 14 10 85 för pris
 Leverans
 Försäljnings och leveransvillkor

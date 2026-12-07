@@ -1,4 +1,4 @@
-# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1091 triotronik.com · home · https://www.triotronik.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 TRIOTRONIK - der Netzwerkdistributor
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -644,6 +644,5 @@ Lightwin Optics
 LWO-AOC-SFP28-1M
 Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um die Anzahl zu erhöhen oder zu reduzieren.
 Stk
-Neu
 Hikvision
-DS-2CD2387G3P-L
+DS-2CD2387G3P-LIS2U

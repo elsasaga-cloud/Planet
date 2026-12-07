@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-06T10:36:35Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-07T11:47:34Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1214,6 +1214,8 @@ Power Supplies & Batteries
 Cable & Installation
 New
 SmartSD News
+New firmware for ANPR Lumo
+With the latest firmware for ANPR Lumo, Nedap takes another step forward in secure and reliable vehicle identification and access control.
 Following the migration to SmartSD, the SECURimport website will continue operating as an Outlet
 Some brands and product references will remain available on the SECURimport website, which will operate as an Outlet.
 AI Perimeter Video Analytics: Detection Rules and Alarm Verification at the ARC
@@ -1228,8 +1230,6 @@ Network Optix innovation in video management
 At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
-Inim Home 3.0: Faster and More User-Friendly
-Inim has launched Inim Home 3.0 for Android.
 SmartSD trainings
 Ajax EN54 Hands-On Training
 8 December
@@ -1269,6 +1269,8 @@ Dahua Basic Training & Hands-on
 @ SmartSD Saint-herblain (FR)
 5 January
 @ SmartSD Breda (NL)
+4 February
+@ SmartSD Saint-herblain (FR)
 Axis Webinars
 11 December
 @ Online
@@ -1349,10 +1351,4 @@ LinkedIn SmartSD Portugal
 Phone numbers
 Netherlands - T +31765792577
 BeLux - T +3233698080
-E info@smartsd.com
-Spain - T +34961594646
-E info@smartsd.com
-France - T +33160914249
-E info@smartsd.fr
-Contact and Our stores
-O
+E info@sma

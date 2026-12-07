@@ -1,4 +1,4 @@
-# SB-1019 connectixcablingsystems.com · home · https://www.connectixcablingsystems.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1019 connectixcablingsystems.com · home · https://www.connectixcablingsystems.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Connectix Cabling Systems
 
 Sign in
@@ -152,6 +152,7 @@ Blog
 Log In
 search
 clear
+*Next Day orders placed after  on 24th December will be processed on 4th January 2027. See delivery options for Pallet delivery restrictions. Please note – Deliveries are not guaranteed.*
 Home
 
 
@@ -186,6 +187,25 @@ Pentlandfield, The Bush,
 Midlothian, EH25 9RE
 +44 131 440 4012
 edinburgh@connectix.co.uk
+Support
+
+
+Apply For Credit
+Approved Installer Program
+Ask Us Your Questions
+Warranty Details
+Labelling Services
+Case Studies
+Brochures
+Technical Guides
+CPR
+WEEE Take Back
+Delivery
+Contact Us
+Company Documents
+Terms & Conditions
+Privacy Policy
+Blog
 Categories
 
 
@@ -211,25 +231,6 @@ Harsh Environment
 Healthcare
 Residential
 Retail
-Support
-
-
-Apply For Credit
-Approved Installer Program
-Ask Us Your Questions
-Warranty Details
-Labelling Services
-Case Studies
-Brochures
-Technical Guides
-CPR
-WEEE Take Back
-Delivery
-Contact Us
-Company Documents
-Terms & Conditions
-Privacy Policy
-Blog
 Cookies
 We use cookie to make our website work. We also use cookies to improve your experience on this website. Please let us know your preferences.
 Manage Cookies
@@ -664,12 +665,4 @@ Cable Management
 Cabinet Fans and Cooling
 
 
-Console Drawers
-Aten Console Drawers
-APC Console Drawers
-Startech Console Drawers
-Cabinet Spares and Supplies
-Universal Server Rails
-Intel Rack & Cabinet Accessories
-APC Rack & Cabinet Accessories
-Inte
+Console Drawe

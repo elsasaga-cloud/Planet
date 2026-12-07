@@ -1,5 +1,5 @@
-# SB-833 comtime-com.de · home · https://comtime-com.de/ · fetched 2026-12-06T10:36:35Z · HTTP 200
-Industrierouter für LTE 450, 5G, Glasfaser und DSL | comtime Produkte Mobilfunk-Router CT-Router NG 5G
+# SB-833 comtime-com.de · home · https://comtime-com.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+Hersteller von Industrieroutern für Versorger und Industrie | comtime Produkte Mobilfunk-Router CT-Router NG 5G
 CT-Router NG LTE Cat 6
 CT-Router LTE 450
 CT-Router LTE Cat 4
@@ -58,7 +58,7 @@ Kontakt
 Industrielle Kommunikation seit 2001
 Industrierouter und Modems für Mobilfunk, DSL und LAN
 comtime entwickelt und fertigt Industrierouter und Modems in Deutschland, für Industrie, Stadtwerke und den öffentlichen Sektor.
-Produkte entdecken
+Industrierouter entdecken
 Anwendungsfälle
 IT Security made in Germany
 TeleTrusT-ITSMIG
@@ -68,7 +68,7 @@ Norderstedt, Deutschland
 Produktportfolio
 Industrierouter für Mobilfunk, DSL, LAN und Glasfaser
 Industrierouter und Modems für unterschiedliche Anbindungstechnologien, entwickelt und gefertigt in Deutschland.
-Alle Produkte
+Alle Industrierouter
 Mobilfunk-Router
 5G, LTE und LTE-450: zuverlässige Mobilfunkanbindung für Industrie, Stadtwerke und entlegene Standorte.
 Zur Kategorie
@@ -135,7 +135,7 @@ Standort
 Norderstedt, Deutschland
 Industrierouter und Modems für Mobilfunk, DSL und LAN. Entwicklung und Fertigung in Deutschland.
 Produkte
-Alle Produkte
+Alle Industrierouter
 Mobilfunk-Router
 DSL-Router
 LAN-WAN Router

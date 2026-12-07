@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Főoldal - Biztonságtechnikai Nagykereskedelmi Áruház
 value && Livewire.dispatch('category:selected', { category_id: value }))"
 x-on:force:open.window="forceOpen = $event.detail.open"
@@ -223,6 +223,10 @@ Hogyan segítsük a megfigyelőrendszer kezelőit az SOP-val? – Techson VideoL
 Bemutkozik a Hikvision HikConnect 7
 Legfrissebb cikkek
 Összes
+Hikvision beléptetés és parkolási díjkezelés
+A parkolók hatékony üzemeltetésében egyre fontosabb szerepet kapnak az automatizált járműbeléptetési és parkoláskezelési megoldások. A Hikvision rendszámfelismerő kamerái, beléptetőeszközei és szoftveres megoldásai az automatikus járműazonosítástól a jogosultságok ellenőrzésén át a parkolási díjak kezeléséig számos üzemeltetési feladatot támogathatnak. Cikkünkben bemutatjuk, hogyan alakíthatók ki a különböző helyszínek igényeihez igazodó parkolásmenedzsment-rendszerek.
+Tovább
+2026. 12. 01.
 A Techson Analóg HD kamerák új tagjai
 A modern megfigyelőrendszerek piacán a Techson neve egyet jelent a megbízhatósággal és a kiváló ár-érték aránnyal. A márka legújabb ED0, ED1 és ED2 szériás analóg HD kamerái bebizonyítják, hogy a koaxiális kábelezésben még mindig hatalmas potenciál rejlik, ha azt intelligens funkciókkal és hibrid technológiával ötvözik.
 Tovább
@@ -239,10 +243,6 @@ GLOBAL FIRE – CHAMELOEN NETWORK – Új funkció a GF világában, Új Chamele
 A Chameleon Network egy elosztott intelligenciájú és az objektum méretéhez rugalmasan alakítható hálózat, melybe Global Fire új generációs tűzjelző központjait és bővítőit fűzhetjük össze, ezzel költséghatékony elemek bevonásával hozhatunk létre akár 128 hurokból álló rendszert is. Így a hálózat egyik legnagyobb előnye, hogy ha egy központ meghibásodik mindegyik központ jelezni fogja, de a rendszer tovább működik. Egy hálózat 32 eszközt tartalmazhat. melynek része lehet a GEKKO, OCTO+ központ, a NODE+ bővítő és a Chameleon Repeater másodkezelő is.
 Tovább
 2026. 11. 23.
-Megújult a TechSon SmartStart sorozat: EL2 kamerák immár 6 és 8 megapixeles felbontásban
-A TechSon frissítette belépő szintű EL2 termékvonalát, amely a korábbi 2 megapixeles felbontást és műanyag burkolatot hátrahagyva, jelentős technikai fejlesztéseken esett át. Az új modellek a magasabb kategóriákból ismert intelligens funkciókat teszik elérhetővé a költséghatékony projektek számára.
-Tovább
-2026. 11. 17.
 Elérhetőség
 Tájékoztatjuk Önöket, hogy a POWER Biztonságtechnikai Kft. nagykereskedés, így csak telepítőket és viszonteladókat áll módunkban kiszolgálni. Megértésüket köszönjük.
 info@powerbizt.hu

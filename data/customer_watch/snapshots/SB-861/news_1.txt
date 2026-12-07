@@ -1,4 +1,4 @@
-# SB-861 bimel.com.tr · news_1 · http://www.bimel.com.tr/tr/haberler · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-861 bimel.com.tr · news_1 · http://www.bimel.com.tr/tr/haberler · fetched 2026-12-07T11:47:34Z · HTTP 200
 bimel :: Haber
 Döviz Kurları USD -- - EUR --
 Bayi Girişi

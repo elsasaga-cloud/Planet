@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 CDR.pl - Dystrybutor dla operatorów internetowych. MikroTIK, Ubiquiti, TPLink, Anteny, Kable, Zasilanie
 Szukaj w opisach
 Kontakt
@@ -41,7 +41,7 @@ close Koszyk
 Twój koszyk jest pusty
 favorite Wishlist
 menu Kategorie
-Black Friday
+Promocje
 Nowości
 Zestawy z nagrodami (12)
 Access pointy / routery (543)
@@ -177,39 +177,39 @@ ZTE ZXHN F6705
 Terminal GPON ONT z Wi-Fi 7, 1 portem 2.5G Ethernet oraz 3 porty 1G Ethernet.
 Przejdź do produktu
 Bestsellery
-461,76 zł
-567,96 zł z VAT
-MikroTik C53UiG+5HPaxD2HPaxD hAP ax3 bezprzewodowy router Wi-Fi 6 AX1800, 1x 2.5GE, 4x GE
-624,98 zł
-768,73 zł z VAT
-MikroTik Chateau PRO ax router Wi-Fi 6 AX3600 5x GE, USB, 1x PoE OUT
-419,79 zł
-516,34 zł z VAT
-MikroTIk cAPGi-5HaxD2HaxD cAP ax dwuzakresowy punkt dostępowy Wi-Fi 6 AX1800, 2x GE
+186,58 zł
+229,49 zł z VAT
+MikroTik L41G-2axD hAP ax lite bezprzewodowy router AX574 (Wi-Fi 6), 4x GE
+256,54 zł
+315,54 zł z VAT
+MikroTik RouterBOARD D52G 5HacD2HnD TC hAP ac2 bezprzewodowy router dual band
+314,74 zł
+387,13 zł z VAT
+MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
 60,62 zł
 74,56 zł z VAT
 Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT
-Black Friday
--34%
-10 599,00 zł
-6 999,00 zł
-8 608,77 zł z VAT
-ZTE ZXA10 C320 terminal OLT z 2 płytami kontrolnymi SMXA/3 (zasilanie DC) i płytą 16 portową GPON GTGH
--44%
-13 999,00 zł
-7 777,00 zł
-9 565,71 zł z VAT
-Huawei terminal OLT z 16 portową płytą GPON H806GPFD (wkładki C+ w zestawie), 2 płyty MCUD1 (10G), zasilanie DC MPWC
+Promocje
+-65%
+20,70 zł
+7,15 zł
+8,79 zł z VAT
+OPTON patchcord FC/APC-SC/UPC SM DUPLEX 3mm 0.5m G652.D
 -31%
-203,72 zł
-141,19 zł
-173,66 zł z VAT
-MikroTik R11e-LR2 moduł miniPCI-e LoRa 2,4 GHz
--45%
-237,58 zł
-131,18 zł
-161,35 zł z VAT
-Opton 1.25G CWDM SFP TX1411 SM LC 80km
+16,23 zł
+11,24 zł
+13,83 zł z VAT
+Zaciskarka złączy RJ45 HT-210C
+-35%
+17,38 zł
+11,30 zł
+13,90 zł z VAT
+RED Power RP12V1A-WM-EU zasilacz 12 V, 1 A
+-50%
+59,85 zł
+29,64 zł
+36,46 zł z VAT
+OPTON 1.25G DUAL GBIC TX850 MM SC 500m (GBIC-SX-MM)
 Promocja!
 -3%
 19 000,00 zł netto
@@ -222,7 +222,7 @@ Otrzymane dotacje
 Znajdziesz nas:
 Najczęściej kupowane
 zł
-Aktualna data: 2026-12-06 Data Ostatniej Aktualizacji: 19.06.2023
+Aktualna data: 2026-12-07 Data Ostatniej Aktualizacji: 19.06.2023
 © www.cdr.pl.Wszelkie Prawa Zastrzeżone.
 Oprogramowanie: KQS.store
 Strona używa cookies do obsługi koszyka, statystyk i reklam

@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -159,12 +159,14 @@ Hik-Partner Pro
 Hik-Connect
 JVSG
 SERVICES
+HAPPY HOLIDAYS | BACK IN OPERATION FROM 9 DECEMBER AT 9.00 AM
 Wait for a moment!
 We are checking your email address
 WhatsApp Sales
 +3903621855440
 Call us
 +39 0362 1855440
+HAPPY HOLIDAYS – BACK IN ACTION FROM 9 DECEMBER
 Shipping from €12.00
 English
 en
@@ -357,12 +359,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-HIKVISION | SPECIAL OFFERS
-```
-LOWEST PRICE IN EUROPE
-Hikvision DS-KIS604-S | The smart video intercom for your home
-```
-See who is at your door and manage ...
+Flash Sale: 10% off hard drives
+FLASH PROMO!
+ONLY FOR A FEW DAYS!
+Buy one of the recorders on offer and get ...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -485,10 +485,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-HIKVISION | SPECIAL OFFERS
-LOWEST PRICE IN EUROPE
-Hikvision DS-KIS604-S | Full HD IP Video Intercom Kit
-Monitor touch 7"...
+DAHUA CLEARANCE SALE
+LAST FEW ITEMS - WHILE STOCKS LAST
+NEW, ORIGINAL, FULLY FUNCTIONAL Dahua products... ON A HUGE SALE!
+...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -531,8 +531,4 @@ Postepay · Bank transfer · Cash on delivery
 Some text in the modal.
 Chiudi
 Aggiunta al Carrello
-This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find out more here .
-Accept
-
-×
-
+This site uses cookies. By continuing to browse the site you are a

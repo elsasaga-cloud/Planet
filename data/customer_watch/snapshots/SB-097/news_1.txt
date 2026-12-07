@@ -1,9 +1,7 @@
-# SB-097 lansan.com.tr · news_1 · https://www.lansan.com.tr/blog/tr · fetched 2026-12-06T10:36:35Z · HTTP 404
-Sayfa bulunamadı – lansan.com.tr
+# SB-097 lansan.com.tr · news_1 · https://www.lansan.com.tr/blog/tr · fetched 2026-12-07T11:47:34Z · HTTP 404
+Sayfa bulunamadı | Lansan
 Blog
-Yeni Kayıt
-veya
-Üye Girişi
+Giriş Yap
 Sepetim
 Hesabım
 0212 955 02 30
@@ -52,6 +50,7 @@ Kabinet Aksesuarları
 El Aletleri
 Ses Sistemleri
 ANASAYFA
+Hakkımızda
 OUTLET
 Sizi Ziyaret Edelim
 For Manufacturer
@@ -71,4 +70,5 @@ TESLİMAT & İADE
 Teslimat Bilgileri İade & Değişim Mesafeli Satış Sözleşmesi
 HİZMET & DESTEK
 Gizlilik Güvenli Ödeme Müşteri Hizmetleri
-© 2026 lansan.com.tr
+© 2026 Lansan Teknoloji – Endüstride Pratik Çözümler
+Hakkımızda / About · İletişim / Contact · Mesafeli Satış Sözleşmesi / Terms · Gizlilik / Privacy · KVKK · İade & Değişim / Returns

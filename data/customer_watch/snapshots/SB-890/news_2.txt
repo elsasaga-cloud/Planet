@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-890 technopc.com.tr · news_2 · https://technopc.com.tr/blog/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Teknoloji Blogu | Bilgisayar ve Donanım Rehberleri | Technopc
 Destek
 Teknik Destek Talep Formu
@@ -145,17 +145,35 @@ Mini PC TS Serisi
 Masaüstü PC
 Pro PC Serisi
 SFF PC Serisi
+USFF PC Serisi
 Dizüstü Bilgisayar
+Technopc Notebook TH15TU7
+Technopc Notebook TI15S3
+Technopc Notebook TA15BR5
+Technopc Notebook TW15TU
+Technopc Valens 14
+Technopc Nortex 15
+Technopc Notebook T14N3 14
 Technopc Notebook Magna Air 14N550
 Technopc Notebook TB154
 Technopc Technobook TB15
 Tablet
+Technopc Ultrapad Tablet - UP07.S21GA
+Technopc Ultrapad Tablet - UP10.S43LA
+Technopc Ultrapad Tablet - UP10.SI21WA
+Technopc Ultrapad Piqsell 11LT01
+Technopc Ultrapad Tablet - UP10.SS23WA
 Technopc Signtech 12NS İmza Tableti
 Technopc Ultrapad Tablet - UP10.S36LA
 Quantum Elise T80P Tablet
 Quantum Elise T90A Tablet
 Technopc T80P Tablet
 All In One
+AIO Smart One Serisi
+AIO Pro Luna Serisi
+AIO Green Terra Serisi
+Technopc AIO Luna D100- Intel i5
+Technopc AIO Luna D100- Intel i3
 Technopc Pro Velox D300- Intel i3
 Technopc Pro Velox D300- Intel i5
 Technopc Pro Velox D300- Intel i7
@@ -168,19 +186,27 @@ Monitör TPL24V Serisi
 Monitör TPL27 Serisi
 Monitör Quantum Serisi
 İş İstasyonu
+Dizayn - Mühendislik - Üretim
+Oyun - 3D - Sanal Gerçeklik
+Mobil Workstation Notebook
+Modelleme - Animasyon - Görsel Tasarım
+Video Düzenleme
+AI Sunucular
 Quantum Workstation QW1250
 Technopc Pro Workstation WS4125
 Technopc İş İstasyonu Intel Serisi
 Technopc İş İstasyonu AMD Serisi
 Server&Storage
+TP Quantum PRO SRV 6448QS
 Technopc Server SRV.72762400F
 Technopc Server SRV.72252402F
 Technopc Server SRV.72252408F
 Technopc SRV626448
 Technopc SRV512503
-TP Quantum PRO SRV 6448QS
 Technopc Pro Server R284-S
 POS PC
+Technopc 17
+Technopc 5
 Technopc POS - El Terminali TM-T05UR
 Technopc Pro Pos - 15MT20
 Technopc Pro Pos - 15PL10
@@ -411,7 +437,7 @@ Monitör
 İş İstasyonu
 Server&Storage
 POS PC
-Thin Client&Zero Client Technopc Thin Client TP-PRO-N100
+Thin Client&Zero Client
 Endüstriyel Ürünler Endüstriyel PC
 Endüstriyel Tablet
 Endüstriyel Notebook

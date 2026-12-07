@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -74,6 +74,8 @@ Sirens & Strobe Lights
 D'Avinci Wireless Alarm
 Universal GSM Communicators
 Seismic & Shock Detectors
+Ajax CCTV - Coming to Wellington
+Ajax Services
 Alarm.com
 Ajax Baseline - In Stock, Wellington
 Hubs & Range extenders
@@ -155,6 +157,7 @@ Network Video Recorders
 Video Door Bell
 Wired IP Cameras Turrets
 Wired IP Cameras Bullets
+Ajax Services
 exacqVision
 Hard Drives & SD
 Monitors, HDMI, Video Convertors
@@ -196,16 +199,16 @@ Featured Products
 Wi-Tek Replacement Key for the WI-IOTBOX01/02/03 Range
 POA
 More Info
-07167
-Procell Intense Alkaline: AA Batteries - Box of 24
+13940
+Qolsys PowerManage Kit: 1x Hub, 1x 4 Button Remote, 1x Cam PIR, 2x Pet PIR's
 POA
 More Info
-27282
-Vanderbilt GM730 Seismic: Detector Mounting Plate
+58001
+ONETOP SH2500: Shear Lock For 90° Swing Doors, PTL, Monitored,12/ 24VDC 250Kg
 POA
 More Info
-48060
-Wi-Tek WI-PCES218GF: 16x 100Mbps PoE Ports + 2x 1000Mbps Combo, 250W, Cloud
+47970
+Wi-Tek WI-PS305GH: 4x 1000Mbps PoE Ports + 1x 1000Mbps RJ45, 40W
 POA
 More Info
 Products

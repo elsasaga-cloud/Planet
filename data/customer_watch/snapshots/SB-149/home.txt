@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
 YÜKLENİYOR…
 İçeriğe geç
@@ -15,7 +15,7 @@ Network & Altyapı
 UPS & Yedekleme
 10 hizmet
 İzleme & Güvenlik
-0 hizmet
+7 hizmet
 Veri Merkezi
 Sistem odası ve veri merkezi projelerinde tasarımdan devreye almaya kadar anahtar teslim altyapı çözümleri.
 Veri Merkezi Tasarımı Ve Projelendirme
@@ -54,6 +54,13 @@ Network Yedekleme ve Yedekli Ağ
 İnternet Yedekleme ve Failover
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
+IP Güvenlik Kamera Sistemleri
+Plaka Tanıma Sistemleri
+Sistem Odası Çevresel İzleme
+Yangın Algılama Sistemleri
+Gazlı Yangın Söndürme Sistemleri
+Kartlı Geçiş Kontrol Sistemleri
+Hırsız Alarm Sistemleri
 Keşif & teklif
 Projenizi yerinde görelim.
 Bursa ve çevresinde ücretsiz keşif; ölçüm ve raporla birlikte net teklif.
@@ -137,7 +144,7 @@ D2 OTOPARK
 D3 SİSTEM ODASI
 D4 ÇEVRE
 8 TB
-06-12-2026
+07-12-2026
 REC
 4/4
 IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.
@@ -222,6 +229,20 @@ Network yedekleme ve yedekli ağ tasarımı: çift omurga, çift uplink, farklı
 İnternet yedekleme ve failover: ikinci operatör, 4G/5G ya da radyolink yedek hat, çoklu WAN firewall ile otoma...
 İzleme & Güvenlik
 IP kamera, çevresel izleme, yangın algılama ve söndürme sistemleriyle tesisinizi koruyoruz.
+IP Güvenlik Kamera Sistemleri
+IP güvenlik kamera sistemleri: doğru kamera seçimi, PoE altyapısı, NVR kayıt ve depolama, uzaktan izleme, akıl...
+Plaka Tanıma Sistemleri
+Plaka tanıma sistemleri (PTS): fabrika, depo, site ve otopark girişlerinde plakayı okuyan kameralar, otomatik...
+Sistem Odası Çevresel İzleme
+Sistem odası çevresel izleme: sıcaklık, nem, su kaçağı, duman ve kapı sensörleriyle 7/24 takip, iki kademeli a...
+Yangın Algılama Sistemleri
+Yangın algılama sistemleri: konvansiyonel ve adresli paneller, optik duman ve ısı dedektörleri, ihbar butonlar...
+Gazlı Yangın Söndürme Sistemleri
+Gazlı yangın söndürme sistemleri: sistem odası, veri merkezi ve pano odaları için FM-200, FK-5-1-12 ve inert g...
+Kartlı Geçiş Kontrol Sistemleri
+Kartlı geçiş kontrol sistemleri: şifreli kartlar, biyometrik okuyucular, turnikeler, yangın alarmı entegrasyon...
+Hırsız Alarm Sistemleri
+Hırsız alarm sistemleri: hareket, manyetik kontak ve cam kırılma dedektörleri, IP ve GSM haberleşme, sabotaj k...
 Ekibimiz 15 + yıldır sahada görev yapmaktadır. Bugüne kadar 1.400 + proje tamamlanmış ve 700 + firmaya hizmet verilmiştir.
 Çalışma sürecimiz
 Keşiften teslimata dört adım

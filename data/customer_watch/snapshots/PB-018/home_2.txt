@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home_2 · https://techson.hu/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home_2 · https://techson.hu/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Főoldal - Techson
 0 || parent > 0"
 x-transition:enter-start="-translate-x-full xl:translate-x-0"
@@ -50,7 +50,7 @@ $refs.input.focus();
 >
 {
 if (!value) {
-window.livewire.find('u54iKvqda9Lu6zNwDF3V').call('resetSearch')
+window.livewire.find('lX7ROGG20sBQ5GOMTmVd').call('resetSearch')
 }
 $dispatch('force:toggle', { toggle });
 })"

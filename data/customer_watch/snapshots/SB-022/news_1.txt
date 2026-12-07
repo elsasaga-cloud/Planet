@@ -1,4 +1,4 @@
-# SB-022 Desk Technologies · news_1 · https://desk-sicherheit.de/news · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-022 Desk Technologies · news_1 · https://desk-sicherheit.de/news · fetched 2026-12-07T11:47:34Z · HTTP 200
 Neuigkeiten | DESK Sicherheit
 Startseite
 Leistungen Sicherheitsdienst
@@ -43,11 +43,14 @@ Weiter lesen
 HOME
 |
 NEWS
+6. Dezember 2026
+Drohnenabwehr am Umspannwerk: Warum die Zeit zwischen Erkennung und Intervention entscheidet
+Weiter lesen
 12. November 2026
 Rescue Robotics: Gepanzerte UGV mit Bispektralkamera
 Weiter lesen
 31. Oktober 2026
-Brandfrüherkennung an Ladestationen für Busse und E-Autos
+Brandfrüherkennung an Ladestationen für Elektrobusse: Thermal Runaway im Betriebshof früh erkennen
 Weiter lesen
 18. Oktober 2026
 Diebstahl auf Baustellen: Die Beute liegt hinter dem Bauzaun
@@ -57,9 +60,6 @@ Kritische Infrastruktur schützen: Wenn mit dem Strom auch die Kommunikation aus
 Weiter lesen
 2. August 2026
 Wächter über der Glut: Wie autarke Türme das Waldbrand-Inferno stoppen
-Weiter lesen
-8. Juli 2026
-KI ersetzt keine Sicherheitsmitarbeiter – sie macht sie um ein Vielfaches effektiver
 Weiter lesen
 Weitere laden
 Sie haben ein Anliegen?

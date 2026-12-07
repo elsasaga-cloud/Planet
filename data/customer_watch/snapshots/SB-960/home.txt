@@ -1,4 +1,4 @@
-# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Steren La Mejor Tienda de Electrónica en México
 La tienda no funciona correctamente con las cookies desactivadas.
 Ir al contenido Desde
@@ -125,11 +125,6 @@ Agregar al carrito Agregar
 Cámara de seguridad Wi-Fi* 6,3 Mpx fija para ventana
 SKU: CCTV-609
 $995 00 $99.50 abonado a tu SterenCard
-En stock
-Agregar al carrito Agregar
-Sensor ultrasónico Wi-Fi* para nivel de agua
-SKU: SHOME-175
-$1,290 00 $129.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Mini No Break (UPS) de 8000 mAh para módem
@@ -416,4 +411,8 @@ $1,190 00 $119.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Oferta
-Proyector multimedia Home Theater Full HD de 1100 ANSI lm con función espejo, ajuste aut
+Proyector multimedia Home Theater Full HD de 1100 ANSI lm con función espejo, ajuste automático de enfoque y trapecio
+SKU: PRO-8000
+4.8 (9)
+Precio anterior: $7,490 00 Ahorra $1,500 (20%)
+$5,990 00 $599.00 abonado a tu SterenCa

@@ -1,4 +1,4 @@
-# SB-967 ynminc.com · sitemap · https://ynminc.com/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-967 ynminc.com · sitemap · https://ynminc.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://ynminc.com/Home
 	https://ynminc.com/PTZ
 	https://ynminc.com/POV

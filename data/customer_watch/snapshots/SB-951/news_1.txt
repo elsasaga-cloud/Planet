@@ -1,4 +1,4 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-07T11:47:34Z · HTTP 200
 News
 Skip to content
 Shop Products
@@ -25,7 +25,7 @@ Help Center
 Support Page
 Nexus User Guide
 Explore Our Blogs
-2026 Catalog
+2026 Vantage Catalog
 Contact Us
 Meet the Team
 Partner Program
@@ -33,33 +33,34 @@ Navigation
 Montavue
 Newsletter
 0
-All Products
+Shop Products
+DEALS
 Complete Camera Systems
-All Systems
-8 Channel Smart Systems
-8 Channel Pro Systems
-16 Channel Pro Systems
+8 Camera Packages
+16 Camera Packages
+32 Camera Packages
 Security System by Feature
-Active Deterrence
+Active Deterrence (Mic/Siren/Strobe)
 Vandal Proof Dome
 Advanced AI
 Add-On Cameras
 Network Video Recorders
-All NVRs
-8 Channel NVR
-16 Channel NVR
-32 Channel NVR
-Accessories
-Hard Drives/Micro SD Cards
+PoE Switches & Accessories
+Hard Drives/MicroSD Cards
 Junction Boxes & Mounts
-PoE Switches/Injectors/Wireless/Bridges/Power Adapters
+PoE Switches/Injectors/Wireless Bridges/Power Adapters
 Monitors
 Server Racks and Accessories
-DEALS
-Support
+Custom Packages
+Find Installers
 Help Center
+Support Page
+Nexus User Guide
+Explore Our Blogs
+2026 Vantage Catalog
 Contact Us
-Explore Our Blog
+Meet the Team
+Partner Program
 Login
 View all results
 Cart

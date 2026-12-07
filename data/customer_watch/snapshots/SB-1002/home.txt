@@ -1,4 +1,4 @@
-# SB-1002 amplicon.com · home · https://www.amplicon.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1002 amplicon.com · home · https://www.amplicon.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Amplicon: Industrial Computers, Communications & Measurement
 Call us +44 (0)1273 570220 Email us [email protected] Support [email protected]
 Sign in
@@ -146,9 +146,10 @@ Industrial Switches
 Oscilloscopes
 Panel PCs
 Secure Routers
-UK Manufacturing
-At Amplicon, we proudly contribute to this legacy by delivering reliable, high-performance computing and automation solutions, designed and built in the UK to meet the demands of modern industry.
-Learn more
+Christmas closure & despatch
+The Amplicon offices will close for the Christmas break at  on 23rd December, reopening at  on 4th January. The last despatch dates are 22nd December for UK deliveries and 17th December for international deliveries.
+Order soon to ensure delivery before the Christmas break.
+Contact sales
 Aerospace and Defence
 Amplicon delivers rugged computing, secure neworking and mission-critical systems, backed by decades of experience.
 Built to meet military standards, our solutions ensure reliable performance in the most extreme environments.

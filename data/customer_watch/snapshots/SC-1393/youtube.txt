@@ -1,4 +1,5 @@
-# SC-1393 setko.uz · youtube · https://www.youtube.com/@SETKOUzbekistan · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1393 setko.uz · youtube · https://www.youtube.com/@SETKOUzbekistan · fetched 2026-12-07T11:47:34Z · HTTP 200
+2026-12-06T14:48:10+00:00	Как ИИ сломал клиентский сервис!	https://www.youtube.com/watch?v=9lhju-rPvnQ
 2026-11-29T02:50:36+00:00	Обзор новостей из Мира ИТ 26 Ноября 2026	https://www.youtube.com/watch?v=WGS5JE4BDHM
 2026-11-14T11:12:52+00:00	CISCO vs MAIPU. Лицензионная кабала или разумная достаточность?	https://www.youtube.com/watch?v=I-U1RELQQDw
 2026-11-13T05:06:20+00:00	Мы создаем для вас лучших ИИ-сотрудников! 🚀	https://www.youtube.com/watch?v=_NZyWfAzXk8
@@ -13,4 +14,3 @@
 2026-05-31T14:00:19+00:00	Самые важные новости из Мира ИТ с 25 - 31 Мая	https://www.youtube.com/watch?v=e9ujesFD8Gg
 2026-05-24T18:55:06+00:00	Самые важные новости из Мира ИТ с 18 - 24 Мая	https://www.youtube.com/watch?v=tHFC7W4xez0
 2026-05-17T17:39:35+00:00	Самые важные новости из Мира ИТ с 11 - 17 Мая	https://www.youtube.com/watch?v=8EJFoQvaJ28
-2026-05-10T14:00:31+00:00	Самые важные новости из Мира ИТ с 02 - 10 Мая	https://www.youtube.com/watch?v=Dr1jCyKniY8

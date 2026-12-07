@@ -1,13 +1,13 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+Mon, 07 Dec 2026 10:32:51 +0000	Cách bảo vệ cáp quang khi đi qua môi trường ẩm ướt	https://vienthonghanoi.vn/cach-bao-ve-cap-quang-khi-di-qua-moi-truong-am-uot/
+Mon, 07 Dec 2026 08:58:42 +0000	Cáp quang chôn trực tiếp có cấu tạo như thế nào? Tìm hiểu chi tiết	https://vienthonghanoi.vn/cap-quang-chon-truc-tiep-co-cau-tao-nhu-the-nao-tim-hieu-chi-tiet/
+Mon, 07 Dec 2026 07:43:47 +0000	Ý nghĩa các thông số kỹ thuật trên cáp quang? Hướng dẫn cách đọc chi tiết	https://vienthonghanoi.vn/y-nghia-cac-thong-so-ky-thuat-tren-cap-quang-huong-dan-cach-doc-chi-tiet/
+Mon, 07 Dec 2026 05:07:20 +0000	Máy đo công suất quang và bút soi quang có tác dụng gì?	https://vienthonghanoi.vn/may-do-cong-suat-quang-va-but-soi-quang-co-tac-dung-gi/
+Mon, 07 Dec 2026 03:44:58 +0000	Cáp quang 1FO, 2FO, 4FO, 8FO, 12FO là gì? Cách phân biệt chi tiết	https://vienthonghanoi.vn/cap-quang-1fo-2fo-4fo-8fo-12fo-la-gi-cach-phan-biet-chi-tiet/
+Mon, 07 Dec 2026 02:37:29 +0000	Cáp quang treo, cáp quang cống và cáp quang chôn trực tiếp khác nhau thế nào?	https://vienthonghanoi.vn/cap-quang-treo-cap-quang-cong-va-cap-quang-chon-truc-tiep-khac-nhau-the-nao/
 Sat, 05 Dec 2026 09:59:45 +0000	Cáp quang có những loại nào phổ biến hiện nay?	https://vienthonghanoi.vn/cap-quang-co-nhung-loai-nao-pho-bien-hien-nay/
 Sat, 05 Dec 2026 08:44:23 +0000	Tại sao nên sử dụng cáp quang thay cho cáp mạng đồng?	https://vienthonghanoi.vn/tai-sao-nen-su-dung-cap-quang-thay-cho-cap-mang-dong/
 Sat, 05 Dec 2026 07:24:55 +0000	Hàn cáp quang là gì? Quy trình hàn cáp quang	https://vienthonghanoi.vn/han-cap-quang-la-gi-quy-trinh-han-cap-quang/
 Fri, 04 Dec 2026 10:20:30 +0000	Phân biệt cáp quang có kim loại và không kim loại: Nên chọn loại nào?	https://vienthonghanoi.vn/phan-biet-cap-quang-co-kim-loai-va-khong-kim-loai-nen-chon-loai-nao/
 Fri, 04 Dec 2026 08:29:15 +0000	Cấu tạo lõi sợi quang G.652D là gì? Tìm hiểu chi tiết	https://vienthonghanoi.vn/cau-tao-loi-soi-quang-g-652d-la-gi-tim-hieu-chi-tiet/
 Fri, 04 Dec 2026 07:26:21 +0000	Cáp quang trong nhà và cáp quang ngoài trời khác nhau như thế nào?	https://vienthonghanoi.vn/cap-quang-trong-nha-va-cap-quang-ngoai-troi-khac-nhau-nhu-the-nao/
-Fri, 04 Dec 2026 04:09:26 +0000	Phụ kiện treo néo cáp quang gồm những loại nào? Công dụng và cách lựa chọn	https://vienthonghanoi.vn/phu-kien-treo-neo-cap-quang-gom-nhung-loai-nao-cong-dung-va-cach-lua-chon/
-Fri, 04 Dec 2026 03:01:49 +0000	Cách lựa chọn module quang SFP phù hợp với Switch	https://vienthonghanoi.vn/cach-lua-chon-module-quang-sfp-phu-hop-voi-switch/
-Fri, 04 Dec 2026 02:07:12 +0000	ODF khay trượt và ODF cố định khác nhau thế nào?	https://vienthonghanoi.vn/odf-khay-truot-va-odf-co-dinh-khac-nhau-the-nao/
-Thu, 03 Dec 2026 10:14:14 +0000	Module SFP Single Mode và Multimode khác nhau thế nào?	https://vienthonghanoi.vn/module-sfp-single-mode-va-multimode-khac-nhau-the-nao/
-Thu, 03 Dec 2026 10:02:45 +0000	Module SFP 20km, 40km, 80km khác nhau thế nào?	https://vienthonghanoi.vn/module-sfp-20km-40km-80km-khac-nhau-the-nao/
-Thu, 03 Dec 2026 07:12:14 +0000	Phân biệt tủ rack trong nhà và tủ rack ngoài trời	https://vienthonghanoi.vn/phan-biet-tu-rack-trong-nha-va-tu-rack-ngoai-troi/

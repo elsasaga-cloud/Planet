@@ -1,24 +1,28 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Fiberden
-Size Özel Fiyatlardan Yararlanmak İçin Bayimiz Olabilirsiniz!
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
+a]:flex [&_li>a]:items-center [&_li>a]:gap-1 [&_li>a:hover]:underline"> (0212) 875 1522
+info@fiberden.com
+Kategoriler GPON OLT GPON SFP Modüller Tümünü gör ›
+GPON ONT/ONU Tümünü gör ›
+PLC Splitter Tümünü gör ›
+Fiber Optik Kablolar Dış Ortam Kablolar İç Ortam (Drop) Kablolar Kablo Aksesuarları Tümünü gör ›
+Fast Konnektörler Tümünü gör ›
+Patchcord ve Pigtail Tümünü gör ›
+Dağıtım Kutuları Patch Panel ve Ek Kaseti Tümünü gör ›
+Fiber Switch ve Dönüştürücüler Fiber Switch Fiber PoE Switch Media Converter SFP Modüller Tümünü gör ›
+Ölçüm ve Test Cihazları Füzyon Ek Makineleri OTDR Power Metre (OPM) Lazer Test Cihazı (VFL) Tümünü gör ›
+Sonlandırma Ekipmanları Tümünü gör ›
+= limit" v-cloak>
+→
+Favorilerim Hesabım
+Giriş Yap
+Kayıt Ol
+Sepetim
+Kategoriler
 Bayi Başvuru
 İletişim
-ARA
-0 && data != ''" v-cloak>
-0">
-Ürünler
-0">
-Kategoriler
-0">
-Markalar
-0">
-Kombinler
-Sonuç bulunamadı.
-Giriş Yap
-Sepet
-( 0 )
 GPON OLT
 GPON SFP Modüller
 GPON ONT/ONU
@@ -44,13 +48,11 @@ Lazer Test Cihazı (VFL)
 Sonlandırma Ekipmanları
 Menü
 GPON OLT
-Geri
 GPON SFP Modüller
 Tümünü Gör
 GPON ONT/ONU
 PLC Splitter
 Fiber Optik Kablolar
-Geri
 Dış Ortam Kablolar
 İç Ortam (Drop) Kablolar
 Kablo Aksesuarları
@@ -58,526 +60,363 @@ Tümünü Gör
 Fast Konnektörler
 Patchcord, Pigtail ve Adaptör
 Dağıtım Kutuları
-Geri
 Patch Panel ve Ek Kaseti
 Tümünü Gör
 Fiber Switch ve Dönüştürücüler
-Geri
 Fiber Switch
 Fiber PoE Switch
 Media Converter
 SFP Modüller
 Tümünü Gör
 Ölçüm ve Test Cihazları
-Geri
 Füzyon Ek Makineleri
 OTDR
 Power Metre (OPM)
 Lazer Test Cihazı (VFL)
 Tümünü Gör
 Sonlandırma Ekipmanları
-Siparişlerim/Kargo Takip
-Kredi Kartı Cari Ödeme
 Bayi Başvuru
 İletişim
+Siparişlerim/Kargo Takip
+Kredi Kartı Cari Ödeme
+(0212) 875 1522 info@fiberden.com
 Giriş Yap
 Kayıt Ol
-Hesabım
-Üye Girişi
-Beni Hatırla
-Şifremi Unuttum
-Giriş Yap
-Kayıt Ol
-ÇOK SATANLAR
-Çok satan ürünleri bu alanda görebilirsiniz.
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (BEYAZ)
-400,92 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (SİYAH)
-400,92 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/8 SPLİTTER UYUMLU (SİYAH)
-364,00 TL KDV
-Tükendi
-% 0
-yeni
-fiberden
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT
-8.914,36 TL KDV
-% 0
-yeni
-fiberden
-PLC Splitter Kaset Tipi-1/4-SC/APC
-204,36 TL KDV
-% 0
-V-SOL
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL
-73.580,00 TL KDV
-YENİ GELENLER
-Yeni gelen ürünleri bu alanda görebilirsiniz.
-% 0
-yeni
-fiberden
-4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET
-452,40 TL KDV
-% 0
-yeni
-V-SOL
-SİNGLE PON MİNİ GPON OLT (V-SOL V1600GS-R)
-7.997,60 TL KDV
-% 0
-yeni
-fiberden
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ)
-34.171,28 TL KDV
-Tükendi
-% 0
-yeni
-fiberden
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT
-8.914,36 TL KDV
-% 0
-yeni
-fiberden
-PLC Splitter Kaset Tipi-1/8-SC/APC
-245,44 TL KDV
-% 0
-yeni
-fiberden
-PLC Splitter Kaset Tipi-1/4-SC/APC
-204,36 TL KDV
-İNDİRİMDEKİLER
-İndirimde olan ürünleri bu alanda görebilirsiniz.
-% 0
-V-SOL
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL
-73.580,00 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/8-SC/UPC
-237,64 TL KDV
-% 0
-V-SOL
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS)
-3.640,00 TL KDV
-% 0
-V-SOL
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG)
-3.276,00 TL KDV
-% 0
-V-SOL
-GPON SFP C++++ Çıkış Gücü 9dB
-1.768,00 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/16-SC/UPC
-445,64 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/32-SC/UPC
-1.114,36 TL KDV
-% 0
-yeni
-fiberden
-PLC Splitter Kaset Tipi-1/4-SC/APC
-204,36 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/2-SC/APC
-170,56 TL KDV
-% 0
-yeni
-fiberden
-PLC Splitter Kaset Tipi-1/8-SC/APC
-245,44 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/16-SC/APC
-419,64 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/32-SC/APC
-1.114,36 TL KDV
-% 0
-Yeni
-fiberden
-4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET
-452,40 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (BEYAZ)
-400,92 TL KDV
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/8 SPLİTTER UYUMLU (BEYAZ)
-364,00 TL KDV
-fiberden
-FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC
-401,44 TL KDV
-fiberden
-MİNİ SPLİTTER 1/2 APC (YEŞİL)
-195,00 TL KDV
-% 0
-V-SOL
-GPON ONT 1 GE V2801SG (XPON)
-780,00 TL KDV
-% 0
-V-SOL
-V-SOL AX3000 TAVANA MONTE EDİLEBİLİR Wi-Fi 6 ONT (POF)
-4.383,08 TL KDV
-% 0
-fiberden
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ
-4.085,64 TL KDV
-% 0
-Yeni
-V-SOL
-SİNGLE PON MİNİ GPON OLT (V-SOL V1600GS-R)
-7.997,60 TL KDV
-Tükendi
-% 0
-fiberden
-FİBERDEN ÇELİK CLEAVER (SİYAH) (OEM) ONE STEP
-5.893,16 TL KDV
-% 0
-METASE
-METASE MT-06 TAM OTOMATIK FİBER OPTİK KESİCİ
-11.093,16 TL KDV
-% 0
-fiberden
-K5 FÜZYON CİHAZI YEDEK ELEKTROD
-1.188,72 TL KDV
-% 0
-fiberden
-Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre
-15.228,72 TL KDV
-% 0
-fiberden
-Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre
-7.651,28 TL KDV
-% 0
-fiberden
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT
-5.645,12 TL KDV
-Tükendi
-% 0
-fiberden
-GİGABİT SFP MODUL SİNGLE MODE Bi-Di (TEK ) (SARI) SC
-356,72 TL KDV
-% 0
-fiberden
-DAĞITIM KUTUSU (1/32 APC SPLİTTER İÇİNDE ÇAKILI) SİYAH
-1.857,44 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/32 SPLİTTER UYUMLU (SİYAH)
-780,00 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (SİYAH)
-400,92 TL KDV
-% 0
-fiberden
-DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/8 SPLİTTER UYUMLU (SİYAH)
-364,00 TL KDV
-% 0
-fiberden
-MİNİ SPLİTTER 1/16 APC
-420,68 TL KDV
-Tükendi
-% 0
-fiberden
-REVERS POE 8 SC 2 RJ45 (8A)
-6.091,28 TL KDV
-Tükendi
-% 0
-fiberden
-MEDİA CONVERTER GİGABİT 1 SC 2 RJ45 (B VERSİYON)
-1.300,00 TL KDV
-Tükendi
-% 0
-GUANGYAN
-GUANGYAN Q1 METAL FİBER CLEAVER
-3.900,00 TL KDV
-% 0
-fiberden
-2 PORT DUVAR PRİZİ (BOŞ)
-41,08 TL KDV
-% 0
-fiberden
-CORE TEMİZLEME MENDİLİ (100 AD)
-296,92 TL KDV
-% 0
-fiberden
-Fiber Adaptör SC/APC (Duplex)
-17,68 TL KDV
-% 0
-fiberden
-CLOSURE 48 CORE 4 İN 4 OUT
-1.188,72 TL KDV
-% 0
-fiberden
-CLOSURE 24 CORE 4 İN 4 OUT
-1.040,00 TL KDV
-% 0
-fiberden
-FİBERDEN 6 MOTORLU FİBER KAYNAK MAKİNESİ (GUANGYAN K5 )
-68.640,00 TL KDV
-% 0
-GUANGYAN
-GUANGYAN Y9 İŞLEVLİ FİBER OPTİK GÜÇ ÖLÇER OPM + VFL +LAZER
-2.912,00 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/APC (SUPERFAST)
-18,72 TL KDV
-fiberden
-KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL)
-234,52 TL KDV
-Tükendi
-% 0
-fiberden
-MİNİ SPLİTTER 1/8 APC
-245,44 TL KDV
-% 0
-fiberden
-MİNİ SPLİTTER 1/8 UPC
-237,64 TL KDV
-% 0
-Yeni
-fiberden
-PLC Splitter Kaset Tipi-1/4-SC/APC
-204,36 TL KDV
-Tükendi
-% 0
-V-SOL
-V-SOL GPON OLT 1 PON (V1600GS)
-17.680,00 TL KDV
-Tükendi
-% 0
-V-SOL
-V-SOL 1 PON OLT 1/32 SPLİTER GÖMÜLÜ (V1600GS-O32)
-19.760,00 TL KDV
-% 0
-fiberden
-MİNİ SPLİTTER 1/4 APC (YEŞİL)
-245,44 TL KDV
-Tükendi
-% 0
-V-SOL
-V-SOL 4 PON OLT (V1600G0-B) C++++ 9dB SFPLERİ DAHİL
-57.980,00 TL KDV
-% 0
-V-SOL
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL
-73.580,00 TL KDV
-% 0
-V-SOL
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS)
-3.640,00 TL KDV
-% 0
-V-SOL
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG)
-3.276,00 TL KDV
-% 0
-V-SOL
-GPON SFP C++++ Çıkış Gücü 9dB
-1.768,00 TL KDV
-Tükendi
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/2-SC/UPC
-163,28 TL KDV
-208,00 TL KDV
-Tükendi
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/4-SC/UPC
-192,92 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/8-SC/UPC
-237,64 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/16-SC/UPC
-445,64 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/32-SC/UPC
-1.114,36 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/2-SC/APC
-170,56 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/16-SC/APC
-419,64 TL KDV
-% 0
-Yeni
-fiberden
-PLC Splitter Kaset Tipi-1/8-SC/APC
-245,44 TL KDV
-% 0
-fiberden
-PLC Splitter Kaset Tipi-1/32-SC/APC
-1.114,36 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/UPC (Çoklu Fiber Kablolar İçin)
-36,92 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/APC (BNC)
-34,84 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/UPC (BNC)
-33,28 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/APC (KEPKEP)
-31,20 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/UPC (KEPKEP)
-29,64 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/UPC (SUPERFAST)
-18,72 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/APC (TİMSAH)
-34,84 TL KDV
-% 0
-fiberden
-Fast Konnektör SC/UPC (TİMSAH)
-33,28 TL KDV
-Tükendi
-% 0
-fiberden
-Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre
-74.285,64 TL KDV
-% 0
-fiberden
-Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre
-52.000,00 TL KDV
-Tükendi
-% 0
-fiberden
-Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre
-44.569,20 TL KDV
-Tükendi
-% 0
-Yeni
-fiberden
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT
-8.914,36 TL KDV
-Tükendi
-% 0
-fiberden
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT
-4.085,64 TL KDV
-% 0
-fiberden
-Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm
-4.383,08 TL KDV
-% 0
-fiberden
-Fiber Optik Pigtail SC APC
-29,64 TL KDV
-% 0
-fiberden
-Fiber Optik Pigtail SC UPC
-28,08 TL KDV
-% 0
-fiberden
-Fiber Optik Patchcord SC UPC (Simplex)
-67,08 TL KDV
-% 0
-fiberden
-Fiber Patchcord SC APC (Simplex)
-67,08 TL KDV
-% 0
-fiberden
-Fiber Patchcord SC/APC To SC/UPC (Simplex)
-67,08 TL KDV
-Tükendi
-% 0
-fiberden
-Fiber Patch kablo SC/UPC (Duplex)
-133,64 TL KDV
-% 0
-fiberden
-Fiber Patch kablo SC To LC (Duplex)
-133,64 TL KDV
-% 0
-fiberden
-Fiber Patch kablo LC To LC (Duplex)
-133,64 TL KDV
-% 0
-fiberden
-Fiber Adaptör SC/UPC (Simplex)
-8,84 TL KDV
-% 0
-fiberden
-Fiber Adaptör SC/APC (Simplex)
-8,84 TL KDV
-% 0
-fiberden
-Fiber Adaptör SC/UPC (Duplex)
-17,68 TL KDV
-% 0
-fiberden
-Fast Konnektör Sonlandırma Seti (28mm)
-1.190,80 TL KDV
-Tükendi
-% 0
-fiberden
-Fast Konnektör Sonlandırma Seti (25mm)
-668,72 TL KDV
-Güvenli̇ Alişveri̇ş
-256Bit SSL Sertifikası ile Güvenli Alışveriş
-Orijinal Ürün
-%100 Orijinal Ürün Garantisi
-Taksitli Alışveriş
-Tüm Kartlara 9 Taksit İmkanı
-Hızlı Kargo
-Türkiyenin heryerine Hızlı Kargo
-MÜŞTERİ HİZMETLERİ
-Haftaiçi -saatleri arasında ulaşabilirsiniz.
-(0212) 875 1522
-E - BÜLTEN ABONELİĞİ
-Kampanya ve indirimlerden haberdar olmak için abone olun.
-ABONE OL
-SOSYAL MEDYA
-Kampanyalardan haberdar olmak için Takip Et!
+FTTx altyapınız için fiber optik çözümler
+OLT, ONT, PLC splitter, fiber kablo ve konnektörler stoktan, aynı gün kargoda.
+Bayimiz olun › Ürünleri incele ›
+Aynı gün kargo Saat 'e kadar verilen siparişler
+Stoktan hemen teslim İstanbul deposundan sevkiyat
+Güvenli ödeme Kredi kartı, taksit ve havale
+Teknik destek Kurulum ve ürün seçiminde yardım
 Kategoriler
-GPON (FTTX)
-Fiber Optik Dönüştürücüler
-Fiber Optik Sonlandırma
-Fiber Optik Kablo
-Test ve Ölçüm Cihazları
+FTTx projeleriniz için ihtiyacınız olan her şey
+GPON OLT GPON ONT/ONU PLC Splitter Fiber Optik Kablolar Fast Konnektörler Patchcord ve Pigtail Dağıtım Kutuları Fiber Switch Ölçüm ve Test Cihazları Sonlandırma Ekipmanları
+Kampanyalı ürünler
+OLT-0004
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 73.933,75 ₺
+KDV hariç · KDV dahil 88.720,50 ₺
+Son 7 adet
+− +
+Sepete ekle
+KTSU-0003
+PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
+KDV hariç · KDV dahil 286,54 ₺
+1000+ stokta
+− +
+Sepete ekle
+ONT-0003
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.657,50 ₺
+KDV hariç · KDV dahil 4.389,00 ₺
+Son 5 adet
+− +
+Sepete ekle
+ONT-0002
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.291,75 ₺
+KDV hariç · KDV dahil 3.950,10 ₺
+10+ stokta
+− +
+Sepete ekle
+T31
+GPON SFP C++++ Çıkış Gücü 9dB 1.776,50 ₺
+KDV hariç · KDV dahil 2.131,80 ₺
+10+ stokta
+− +
+Sepete ekle
+KTSU-0004
+PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
+KDV hariç · KDV dahil 537,34 ₺
+100+ stokta
+− +
+Sepete ekle
+KTSU-0005
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
+− +
+Sepete ekle
+KTSA-0002
+PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
+KDV hariç · KDV dahil 246,41 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0001
+PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
+KDV hariç · KDV dahil 205,66 ₺
+100+ stokta
+− +
+Sepete ekle
+KTSA-0003
+PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
+KDV hariç · KDV dahil 295,94 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0004
+PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
+KDV hariç · KDV dahil 505,99 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0005
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
+− +
+Sepete ekle
+PLC Splitter
+FBRDN 2026
+FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC 403,37 ₺
+KDV hariç · KDV dahil 484,04 ₺
+100+ stokta
+− +
+Sepete ekle
+MKSA-0002
+MİNİ SPLİTTER 1/2 APC (YEŞİL) 195,94 ₺
+KDV hariç · KDV dahil 235,13 ₺
+10+ stokta
+− +
+Sepete ekle
+MKSA-0016
+MİNİ SPLİTTER 1/16 APC 422,70 ₺
+KDV hariç · KDV dahil 507,24 ₺
+100+ stokta
+− +
+Sepete ekle
+KSTCOA-0004
+KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL) 235,65 ₺
+KDV hariç · KDV dahil 282,78 ₺
+10+ stokta
+− +
+Sepete ekle
+MKSU-0008
+MİNİ SPLİTTER 1/8 UPC 238,78 ₺
+KDV hariç · KDV dahil 286,54 ₺
+10+ stokta
+− +
+Sepete ekle
+KTSA-0002
+PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
+KDV hariç · KDV dahil 246,41 ₺
+1000+ stokta
+− +
+Sepete ekle
+MKSA-0004
+MİNİ SPLİTTER 1/4 APC (YEŞİL) 246,62 ₺
+KDV hariç · KDV dahil 295,94 ₺
+100+ stokta
+− +
+Sepete ekle
+KTSU-0003
+PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
+KDV hariç · KDV dahil 286,54 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSU-0004
+PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
+KDV hariç · KDV dahil 537,34 ₺
+100+ stokta
+− +
+Sepete ekle
+MKSA-0008
+MİNİ SPLİTTER 1/8 APC 246,62 ₺
+KDV hariç · KDV dahil 295,94 ₺
+Stokta yok
+İncele
+KTSU-0001
+PLC Splitter Kaset Tipi-1/2-SC/UPC 209,00 ₺
+KDV hariç · KDV dahil 250,80 ₺
+Stokta yok
+İncele
+KTSU-0002
+PLC Splitter Kaset Tipi-1/4-SC/UPC 193,85 ₺
+KDV hariç · KDV dahil 232,62 ₺
+Stokta yok
+İncele
+Kablo ve konnektörler
+ATK-GRİ-0003
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ 4.105,28 ₺
+KDV hariç · KDV dahil 4.926,34 ₺
+10+ stokta
+− +
+Sepete ekle
+ATK-A2-GRİ-0010
+Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre 15.301,94 ₺
+KDV hariç · KDV dahil 18.362,32 ₺
+10+ stokta
+− +
+Sepete ekle
+ATK-A2-SYH-0010
+Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre 7.688,07 ₺
+KDV hariç · KDV dahil 9.225,68 ₺
+10+ stokta
+− +
+Sepete ekle
+T141
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT 5.672,26 ₺
+KDV hariç · KDV dahil 6.806,71 ₺
+100+ stokta
+− +
+Sepete ekle
+ADSS-0004
+Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre 52.250,00 ₺
+KDV hariç · KDV dahil 62.700,00 ₺
+Son 8 adet
+− +
+Sepete ekle
+T57
+Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 4.404,15 ₺
+KDV hariç · KDV dahil 5.284,98 ₺
+Stokta
+İncele
+ATK-0006
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 34.335,57 ₺
+KDV hariç · KDV dahil 41.202,68 ₺
+Stokta
+İncele
+ADSS-0005
+Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 74.642,78 ₺
+KDV hariç · KDV dahil 89.571,34 ₺
+Stokta yok
+İncele
+ADSS-0003
+Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre 44.783,48 ₺
+KDV hariç · KDV dahil 53.740,17 ₺
+Stokta yok
+İncele
+ATK-0003
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT 8.957,22 ₺
+KDV hariç · KDV dahil 10.748,66 ₺
+Stokta yok
+İncele
+ATK-0001
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT 4.105,28 ₺
+KDV hariç · KDV dahil 4.926,34 ₺
+Stokta yok
+İncele
+ATK-0005
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 12 CORE (TÜPLÜ) 1000 MT 26.498,07 ₺
+KDV hariç · KDV dahil 31.797,68 ₺
+Stokta yok
+İncele
+Çok Satanlar
+Size Özel
+Yeni Ürünler
+OLT-0004
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 73.933,75 ₺
+KDV hariç · KDV dahil 88.720,50 ₺
+Son 7 adet
+− +
+Sepete ekle
+KTSU-0003
+PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
+KDV hariç · KDV dahil 286,54 ₺
+1000+ stokta
+− +
+Sepete ekle
+ONT-0003
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.657,50 ₺
+KDV hariç · KDV dahil 4.389,00 ₺
+Son 5 adet
+− +
+Sepete ekle
+ONT-0002
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.291,75 ₺
+KDV hariç · KDV dahil 3.950,10 ₺
+10+ stokta
+− +
+Sepete ekle
+T31
+GPON SFP C++++ Çıkış Gücü 9dB 1.776,50 ₺
+KDV hariç · KDV dahil 2.131,80 ₺
+10+ stokta
+− +
+Sepete ekle
+KTSU-0004
+PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
+KDV hariç · KDV dahil 537,34 ₺
+100+ stokta
+− +
+Sepete ekle
+KTSU-0005
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
+− +
+Sepete ekle
+KTSA-0002
+PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
+KDV hariç · KDV dahil 246,41 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0001
+PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
+KDV hariç · KDV dahil 205,66 ₺
+100+ stokta
+− +
+Sepete ekle
+KTSA-0003
+PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
+KDV hariç · KDV dahil 295,94 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0004
+PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
+KDV hariç · KDV dahil 505,99 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0005
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
+− +
+Sepete ekle
+Neden Fiberden?
+Türkiye genelindeki internet servis sağlayıcılarına FTTx pasif ve aktif ürünlerinde doğrudan üretici tedariki.
+126+ ürün çeşidi
+10 ana kategori
+TR geneline sevkiyat
+Üreticiden tedarik Yalnızca üretici firmalarla çalışıyoruz; aracı yok.
+Aynı gün kargo Stoktaki ürünler aynı gün kargoya verilir.
+Bayiye özel fiyat Bayilerimize özel fiyat ve kampanyalar.
+Teknik destek Ürün seçimi ve kurulumda uzman desteği.
+Geniş ürün yelpazesi OLT'den konnektöre tek noktadan tedarik.
+Teknik dokümanlar Ürün föyleri ve test raporları.
+Son Blog Yazılarımız
+Bayimiz olun, avantajlardan yararlanın
+Bayiye özel fiyatlar ve kampanyalar
+Aynı gün kargo, stoktan hemen teslim
+Ürün seçiminde teknik destek
+Bayi başvurusu yap
+WhatsApp'tan yazın Zaten bayi misiniz? Giriş yapın
+Proje ihtiyacınız mı var?
+Yüksek adetli siparişlerde özel fiyat
+Kredi kartı ile cari ödeme
+WhatsApp'tan yazın Kredi Kartı Cari Ödeme
+Müşteri Hizmetleri
+Hafta içi  –
+(0212) 875 1522
+E-Bülten Aboneliği
+Kampanya ve yeni ürünlerden ilk siz haberdar olun.
+Abone ol
+Sosyal Medya
+Bizi takip edin
+Kategoriler
+GPON OLT GPON ONT/ONU PLC Splitter SFP Modüller Fiber Optik Kablolar Fast Konnektörler Patchcord ve Pigtail Dağıtım Kutuları Fiber Switch Media Converter Ölçüm ve Test Cihazları Sonlandırma Ekipmanları
 Önemli Bilgiler
-Teslimat Koşulları
-Üyelik Sözleşmesi
-Mesafeli Satış Sözleşmesi
-Garanti ve İade Koşulları
-Gizlilik ve KVKK
-Kalite ve Bilgi Güvenliği Entegre Politikamız
+Teslimat Koşulları Üyelik Sözleşmesi Mesafeli Satış Sözleşmesi Garanti ve İade Koşulları Gizlilik ve KVKK Kalite ve Bilgi Güvenliği Entegre Politikamız
 İletişim
-NRL Teknoloji İletişim San.ve Tic.Ltd.Şti
-Yıldırım Mah. Havai Sokak No:4/B Bayrampaşa İstanbul
-Telefon: (0212) 875 1522
-E-Posta: info@fiberden.com
-T -Soft
-E-Ticaret Sistemleriyle Hazırlanmıştır.
-Masaüstü bildirimlerine ekleyin.
+NRL Teknoloji İletişim San. ve Tic. Ltd. Şti. YILDIRIM MAHALLESİ HAVAİ SOKAK NO:4/B BAYRAMPAŞA İSTANBUL (0212) 875 1522 info@fiberden.com WhatsApp destek hattı
+© 2026 Fiberden · NRL Teknoloji · Tüm hakları saklıdır.
+Masaüstü bildirimlerine ekleyin
 Özel fırsatlardan ve güncel kampanyalardan haberiniz olsun ister misiniz?
 Daha Sonra
 Evet
+T -SOFT
+E-Ticaret
+Sistemleriyle Hazırlanmıştır

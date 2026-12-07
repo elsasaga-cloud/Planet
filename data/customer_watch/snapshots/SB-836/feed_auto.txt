@@ -1,4 +1,10 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-07T11:47:34Z · HTTP 200
+07.12.2026 12.29.56	Modul MM 1xMPO/PC24(m)-24LC/PC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-keo4-1m2mu24lu/modul-mm-1xmpo-pc24m-24lc-pc-pol-dot--u-50-om4-bif-mpb4-modul-1x-base-24-elite
+07.12.2026 12.25.21	Modul MM 1xMPO/PC24(m)-24LC/PC Pol. A2	https://www.fiberworks.no/fiberworks-as/mpb4-keo4-1m2ma224lu/modul-mm-1xmpo-pc24m-24lc-pc-pol-dot--a2-50-om4-bif-mpb4-modul-1x-base-24-elite
+07.12.2026 11.44.37	Modul SM 1xMPO/APC24(m)-24LC/APC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2mu24la/modul-sm-1xmpo-apc24m-24lc-apc-pol-dot--u-9-os2-mpb4-1xbase-24-elite
+07.12.2026 11.38.37	Modul SM 1xMPO/APC24(m)-24LC/UPC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2mu24lu/modul-sm-1xmpo-apc24m-24lc-upc-pol-dot--u-9-os2-mpb4-modul-1x-base-24-elite
+07.12.2026 09.53.56	Modul SM 1xMPO/APC24(m)-24LC/UPC Pol. A2	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2ma224lu/modul-sm-1xmpo-apc24m-24lc-upc-pol-dot--a2-9-os2-mpb4-modul-1x-base-24-elite
+06.12.2026 14.48.28	Modul SM 1xMPO/APC24(m)-24LC/APC Pol. A2	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2ma224la/modul-sm-1xmpo-apc24m-24lc-apc-pol-dot--a2-9-os2-mpb4-modul-1x-base-24-elite
 04.12.2026 10.56.52	Strømforsyning 24-29VDC, 75W	https://www.fiberworks.no/planet/mc-planet-pwr-75-24/str%c3%b8mforsyning-24-29vdc-75w-for-din-skinne-montasje-125x116x30-mm
 04.12.2026 09.38.34	Preterm SM G2 SUPRA SC/UPC-SC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-scu-scu-270/preterm-sm-g2-supra-sc-upc-sc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 04.12.2026 09.27.30	Preterm SM G2 SUPRA LC/UPC-LC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-lcu-lcu270/preterm-sm-g2-supra-lc-upc-lc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
@@ -56,11 +62,4 @@
 17.11.2026 14.39.41	SFP28, BiDi, 25Gbps, DDM, SM, 20km	https://www.fiberworks.no/fiberworks-as/sfp28-bx20d-23-a/sfp28-bidi-25gbps-ddm-sm-20km-tx-rx1270-1330nm-12db-alcatel
 17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c57-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1571nm-13db-sm-alcatel-isam
 17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c55-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1551nm-13db-sm-alcatel-isam
-17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c53-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1531nm-13db-sm-alcatel-isam
-17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c51-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1511nm-13db-sm-alcatel-isam
-17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c49-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1491nm-13db-sm-alcatel-isam
-17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c47-ai/sfp28-25gbase-lr-ddm-10km-cwdm-1471nm-13db-sm-alcatel-isam
-17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c57-a/sfp28-25gbase-lr-ddm-10km-cwdm-1571nm-13db-sm-alcatel
-17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c55-a/sfp28-25gbase-lr-ddm-10km-cwdm-1551nm-13db-sm-alcatel
-17.11.2026 13.24.49	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c53-a/sfp28-25gbase-lr-ddm-10km-cwdm-1531nm-13db-sm-alcatel
-17.11.2026 13.24.48	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c51-a/sfp28-25gbase-lr-ddm-10km-cwdm-1511nm-13db-s
+17.11.2026 13.24.50	SFP28, 25GBASE-LR, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp28-l10d-c53-ai/sfp28-2

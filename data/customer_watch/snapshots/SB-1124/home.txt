@@ -1,4 +1,4 @@
-# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Alarmy, Monitoring i Domofony › Sklep internetowy Fonex.pl
 Szukaj
 Konto
@@ -152,8 +152,8 @@ System BE WAVE SATEL
 System EvoLiNK GENEVO
 System Power NEO DSC
 System Qolsys IQ
-System Elmes
 System BCS Alarm
+System Elmes
 System ABAX SATEL
 Zestawy alarmowe
 Czujki

@@ -1,4 +1,4 @@
-# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-07T11:47:34Z · HTTP 200
 2026-12-02T17:30:48+00:00	CISO as a Service / ISB as a Service: Informationssicherheit für den Mittelstand | insightD Webinar	https://www.youtube.com/watch?v=ScCgyhgv8SI
 2026-12-02T17:27:01+00:00	Sichere Remote-Zugänge im Vergleich, insbesondere Fortinet ZTNA | insightD Webinar	https://www.youtube.com/watch?v=bgZ9H16LWw4
 2026-10-22T07:00:30+00:00	INNO IT 2026	https://www.youtube.com/watch?v=DQclgt4LUSk

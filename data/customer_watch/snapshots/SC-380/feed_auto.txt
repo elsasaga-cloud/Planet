@@ -1,4 +1,8 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+Mon, 07 Dec 2026 04:36:53 GMT	ipTIME 통합 관리 시스템 ICC(Integrated Control Center) 1.02.6 버전 배포	https://iptime.com/notices/28048
+Mon, 07 Dec 2026 01:09:34 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.16 배포	https://iptime.com/notices/28047
+Mon, 07 Dec 2026 01:09:33 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.16	https://iptime.com/support/downloads/28046
+Mon, 07 Dec 2026 00:11:32 GMT	[공지] ipTIME CCTV 앱 이용약관 및 개인정보 처리방침 변경 안내	https://iptime.com/notices/28045
 Thu, 03 Dec 2026 07:12:18 GMT	[ipTIME 공유기] 특정 사이트만 허용하고 나머지 인터넷 차단하는 방법	https://iptime.com/support/faq/28044
 Thu, 03 Dec 2026 02:47:57 GMT	[ipTIME NAS] 통신사 공유기 사용 시 외부에서 NAS로 접속되지 않을 때	https://iptime.com/support/faq/28043
 Wed, 02 Dec 2026 05:21:20 GMT	[ipTIME Extender] ipTIME Ext 앱을 이용한 Extender 설정 방법	https://iptime.com/support/faq/28042
@@ -45,7 +49,3 @@ Fri, 20 Nov 2026 05:19:26 GMT	[ipTIME 공유기] 스마트홈·IoT 기기가 많
 Fri, 20 Nov 2026 04:04:36 GMT	[ipTIME 공유기] 연결된 기기 확인하고 모르는 기기 차단하기	https://iptime.com/support/faq/27998
 Fri, 20 Nov 2026 02:57:45 GMT	[ipTIME 공유기] 일부 PC·기기만 인터넷이 안 될 때	https://iptime.com/support/faq/27997
 Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME 스위칭 허브] 랜선(CAT.5e, CAT.6, CAT.6A) 선택 방법과 최대 거리	https://iptime.com/support/faq/27996
-Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME NAS] NAS 소음이 크거나 전기요금이 걱정될 때	https://iptime.com/support/faq/27995
-Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME 공유기] 스마트TV가 와이파이에 연결되지 않거나 끊길 때	https://iptime.com/support/faq/27994
-Fri, 20 Nov 2026 02:29:30 GMT	[ipTIME 공유기] 펌웨어 16 주요 기능 한눈에 보기	https://iptime.com/support/faq/27993
-Fri, 20 Nov 2026 02:03:43 GMT	[ipTIME NAS] 외부 접속 사용 시 보안 설정 체크리스트	https://iptime.com/support/faq/27992

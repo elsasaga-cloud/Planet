@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -10,10 +10,10 @@ Ezek a cookie-k segítenek abban, hogy a webáruház használható és működő
 Marketing cookie-k
 Ezeket a cookie-k segítenek abban, hogy az Ön érdeklődési körének megfelelő reklámokat és termékeket jelenítsük meg a webáruházban.
 ×
+LAN Kft. 35 éves - Pörgesd meg a szerencsekereket! KATT
+DECEMBERI NYITVATRATÁS!!! KATT
 2026.11.16-tól változnak kiszállítási feltételeink.
 A megjelenített árak és AKCIÓK, kizárólag webshopon keresztűl történő vásárláskor érvényesek!!!!
-Új DIGITUS ipari hálózati eszközök érkeznek a LAN.HU kínálatába
-DIGITUS ipari tápegységek már elérhetők a LAN.hu kínálatában
 CAT6A PUR patch kábelek kültéri és ipari hálózati alkalmazásokhoz
 +36 1 415 2300
 Belépés
@@ -40,17 +40,6 @@ termék
 Kosár
 Tovább a kosárhoz
 Legújabb termékek
-Vertikális villamos elosztó 3fázis , 16A 24xC13, 3xC19 DN-95452
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K50VE-95452
-Ár:
-49.300 Ft + ÁFA
-(62.611 Ft)
-Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
 Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
 ÚJDONSÁG!
 Villámnézet
@@ -80,6 +69,17 @@ Cikkszám: K50VE-95451
 Ár:
 58.100 Ft + ÁFA
 (73.787 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 3fázis , 16A 24xC13, 3xC19 DN-95452
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95452
+Ár:
+49.300 Ft + ÁFA
+(62.611 Ft)
 Megrendelésre 2hét a beérkezése
 db
 Kosárba
@@ -227,17 +227,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial Gigabit Media Converter SFP DN-652103-1
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-652103
-Ár:
-23.939 Ft + ÁFA
-(30.403 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial Gigabit Media Converter SM SC, 1310nm, up to 20 km DN-652102-1
 ÚJDONSÁG!
 Villámnézet
@@ -245,6 +234,17 @@ Cikkszám: HDIG-DN-652102
 Ár:
 29.713 Ft + ÁFA
 (37.736 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Gigabit Media Converter SFP DN-652103-1
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-652103
+Ár:
+23.939 Ft + ÁFA
+(30.403 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -348,94 +348,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651156
-Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651157
-Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651161
-Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651158
-Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit PoE DN-651159
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651159
-Ár:
-150.393 Ft + ÁFA
-(190.999 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 4+2 port Gigabit PoE switch DN-651149
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651149
-Ár:
-43.785 Ft + ÁFA
-(55.607 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651107
-Ár:
-36.839 Ft + ÁFA
-(46.786 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 4 port Gigabit PoE Switch DN-651135
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651135
-Ár:
-41.879 Ft + ÁFA
-(53.186 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial 8-port Gigabit Switch DN-651108
 ÚJDONSÁG!
 Villámnézet
@@ -480,6 +392,28 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+Industrial 4+2 port Gigabit PoE switch DN-651149
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651149
+Ár:
+43.785 Ft + ÁFA
+(55.607 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651107
+Ár:
+36.839 Ft + ÁFA
+(46.786 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 Industrial 8+2-Port Gigabit Switch DN-651150
 ÚJDONSÁG!
 Villámnézet
@@ -487,6 +421,72 @@ Cikkszám: HDIG-DN-651150
 Ár:
 59.314 Ft + ÁFA
 (75.329 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651156
+Ár:
+85.484 Ft + ÁFA
+(108.565 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651157
+Ár:
+99.034 Ft + ÁFA
+(125.773 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651161
+Ár:
+161.135 Ft + ÁFA
+(204.641 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 4 port Gigabit PoE Switch DN-651135
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651135
+Ár:
+41.879 Ft + ÁFA
+(53.186 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit switch DN-651158
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651158
+Ár:
+135.783 Ft + ÁFA
+(172.444 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit PoE DN-651159
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651159
+Ár:
+150.393 Ft + ÁFA
+(190.999 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -575,7 +575,7 @@ Cikkszám: K289543TD
 Ár:
 810 Ft + ÁFA
 (1.029 Ft)
-46 db raktáron
+38 db raktáron
 db
 Kosárba
 Részletek
@@ -592,6 +592,10 @@ Kosárba
 Részletek
 Összes újdonság
 Hírek
+LAN Kft. 35 éves - Pörgesd meg a szerencsekereket és nyerj ajándékot!
+2026. 12. 07.
+2026-ban a LAN Kft. fennállásának 35. évfordulóját ünnepli, és ezt szeretnénk megosztani vásárlóinkkal is!
+Részletek
 Decemberi nyitvatartás és rendelési információk
 2026. 12. 03.
 Tisztelt Partnerünk!
@@ -624,6 +628,4 @@ Elérhetőségeinket itt találják:
 https://lan.hu/kapcsolat-10
 Megértésüket és türelmüket köszönjük!
 Részletek
-Mondja el véleményét és ajándék ingyenes kiszállítás kupont adunk!
-2026. 10. 29.
-Az ügyfél-elégedettség kiemelten fontos számunkra, ezért folyamatosan azon dolgozunk, hogy szolgáltatásainkat az Ön igényeih
+Mondja el véleményét és ajándék ingyenes k

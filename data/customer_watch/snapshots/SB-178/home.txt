@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,43 +291,45 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Wisnetworks WIS-L520AC Sector Base Station
-479,70 zł z VAT
-805,90 zł
-390,00 zł netto
+Pigtail MMCX - N/ż [short head] (30 cm)
+12,92 zł z VAT
+23,32 zł
+10,50 zł netto
 szt
-Najniższa cena z 30 dni: 805,90 zł
-Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
-153,75 zł z VAT
-184,32 zł
-125,00 zł netto
-szt
-Najniższa cena z 30 dni: 184,32 zł
+Najniższa cena z 30 dni: 23,32 zł
 WYPRZEDAŻ
-Cudy HS105
-121,77 zł z VAT
-209,00 zł
-99,00 zł netto
+MikroTik zasilacz 24V 2.5A do CCR1009 (24V2APOW)
+60,27 zł z VAT
+68,03 zł
+49,00 zł netto
 szt
-Najniższa cena z 30 dni: 209,00 zł
-Wireless Instruments ISA5-14V
-84,87 zł z VAT
-210,71 zł
-69,00 zł netto
+Najniższa cena z 30 dni: 68,03 zł
+Sektor Tornado Pro 18 SV
+129,15 zł z VAT
+221,40 zł
+105,00 zł netto
 szt
-Najniższa cena z 30 dni: 210,71 zł
-DishEter PRO 28 HV
-613,77 zł z VAT
-1 159,89 zł
-499,00 zł netto
+Najniższa cena z 30 dni: 221,40 zł
+Tenda IT6-PCS kamera 3MP UHD PoE
+159,90 zł z VAT
+173,80 zł
+130,00 zł netto
 szt
-Najniższa cena z 30 dni: 1 159,89 zł
-Quectel EM160R-GL Modem M.2 LTE Cat.16
-736,77 zł z VAT
-1 105,77 zł
-599,00 zł netto
+Najniższa cena z 30 dni: 173,80 zł
+WYPRZEDAŻ
+Tenda B6 Stacja bazowa 5 GHz
+244,77 zł z VAT
+372,00 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 1 105,77 zł
+Najniższa cena z 30 dni: 372,00 zł
+WYPRZEDAŻ
+USR-W660
+490,77 zł z VAT
+907,51 zł
+399,00 zł netto
+szt
+Najniższa cena z 30 dni: 907,51 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -366,8 +368,8 @@ TP-Link VIGI adapter VMB-350
 szt
 NOWOŚĆ
 Ubiquiti Basic Capacity 3.5" HDD, 4 TB (UACC-HDD-S-4TB)
-1 081,54 zł z VAT
-879,30 zł netto
+1 082,12 zł z VAT
+879,77 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
@@ -390,4 +392,4 @@ DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
 Paczkomat: od 14 PLN (netto)
 Poczta: zgodnie z cennikiem
-
+Zlokalizuj p

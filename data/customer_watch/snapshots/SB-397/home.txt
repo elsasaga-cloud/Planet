@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,12 +25,12 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4003)
-Kablovi (486)
-UTP, FTP, SFTP (214)
+Svi proizvodi (3998)
+Kablovi (485)
+UTP, FTP, SFTP (213)
 Puna žica - solid (24)
 Patch - licnasti (12)
-Patch cordovi sa RJ-45 (122)
+Patch cordovi sa RJ-45 (121)
 Eksterni - industrijski (7)
 Samonoseći kablovi (2)
 Kablovi bez halogena (46)
@@ -463,14 +463,14 @@ Industrijsko kabliranje (26)
 IIndustrijska oprema
 Industrijska oprema
 Solarni paneli i vetro generatori (6)
-Pametne kuće i automatizacija zgrada (120)
+Pametne kuće i automatizacija zgrada (119)
 iNELS CIB (31)
 RF Control (7)
 BUS kablovi
-Prekidači i utičnice (72)
+Prekidači i utičnice (71)
 Konvencionalne centrale, detektori i oprema (3)
-Video nadzor (191)
-Fiksne IP kamere (71)
+Video nadzor (190)
+Fiksne IP kamere (70)
 Pokretne IP kamere (16)
 Video serveri i risiveri (7)
 NVR snimači HW (12)
@@ -501,7 +501,7 @@ WiFi CPE klijenti
 Eksterni linkovi
 Industrijski wireless
 High Power Oprema
-Prekidači i utičnice (75)
+Prekidači i utičnice (74)
 L3 svicevi - ruteri
 Radno vreme
 Ponedeljak - Petak:  -

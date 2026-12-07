@@ -1,5 +1,5 @@
-# SB-814 istream.by · sitemap · https://istream.by/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
-2026-12-06	https://istream.by
+# SB-814 istream.by · sitemap · https://istream.by/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+2026-12-07	https://istream.by
 	https://istream.by/
 	https://istream.by/price
 	https://istream.by/blog

@@ -1,4 +1,4 @@
-# SB-507 fibreoptic.com.au · sitemap · https://www.fibreoptic.com.au/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-507 fibreoptic.com.au · sitemap · https://www.fibreoptic.com.au/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 2026-05-21	https://www.fibreoptic.com.au
 2026-08-04	https://www.fibreoptic.com.au/fos-insights/5-common-fibre-optic-installation-mistakes-and-how-to-avoid-them
 2025-08-26	https://www.fibreoptic.com.au/privacy-notice

@@ -1,4 +1,4 @@
-# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Mondo Plast - Cabluri si echipamente pentru telecomunicatii
 Cariere
 Produse
@@ -44,67 +44,13 @@ Producatori
 Galerie foto
 Diplome si premii
 Curs valutar
-06-Dec-2026
+07-Dec-2026
 1 EURO = 5.3489 RON
 1 USD = 4.9545 RON
 Mondo Plast
 fibra optica switch router poe gigabit router wireless switch gigabit ap sfp stabilizator de tensiune ceiling tavan cablu utp z-wave switch cu management industrial cabinet 19" 10g statie radio cb
 ANPC
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-LED Flood Light
-Braun Group - GT-LED-FL-003-50W-WW
-143.98 LEI
-fara TVA
-70.72 LEI
-pret fara TVA
-cuTVA: 85.58 LEI
-LED Flood Light
-Braun Group - GT-LED-FL-003-30W-PW
-86.51 LEI
-fara TVA
-46.73 LEI
-pret fara TVA
-cuTVA: 56.55 LEI
-LED Flood Light
-Braun Group - GT-LED-FL-003-10W-PW
-39.15 LEI
-fara TVA
-22.73 LEI
-pret fara TVA
-cuTVA: 27.51 LEI
-LED Underground Light
-Braun Group - GT-LED-UGL-001-5W
-113.66 LEI
-fara TVA
-86.51 LEI
-pret fara TVA
-cuTVA: 104.67 LEI
-Bec led glob 5x1W- E14
-Braun Group - BZ5-QP539e14-5W
-24.67 LEI
-fara TVA
-15.23 LEI
-pret fara TVA
-cuTVA: 18.43 LEI
-Bec led glob 12W- E27
-Braun Group - BZ12-QP544-12W
-56.53 LEI
-fara TVA
-35.42 LEI
-pret fara TVA
-cuTVA: 42.85 LEI
-Spot E27 cu bec LED 5 watt
-Light Net - TD2501-lamp E27
-23.02 LEI
-pret fara TVA
-cuTVA: 27.86 LEI
-Display metalic rack cu 4 rafturi basculante, expozor prospecte show room, asamblat
-Mondo Plast - SE-MC1357
-1,497.69 LEI
-fara TVA
-1,176.76 LEI
-pret fara TVA
-cuTVA: 1,423.88 LEI
 Amplificator optic EDFA 16dB
 nextraCOM - EDFA 16DB
 3,634.58 LEI
@@ -193,8 +139,57 @@ Braun Group - MGTR-20A
 64.19 LEI
 pret fara TVA
 cuTVA: 77.67 LEI
+Mini Media Convertor SFP,5V-12V DC
+Braun Group - MGTR-SFP
+53.49 LEI
+pret fara TVA
+cuTVA: 64.72 LEI
+Gigabit Online Micro Media Convertor WDM- single fiber, 1310nm Tx/1550Rx, 12 Volt Power pass
+Braun Group - HMC611V1-A uMCA
+69.54 LEI
+pret fara TVA
+cuTVA: 84.14 LEI
+Media Convertor Gigabit WDM, 1-port 10/100/1000M + 1-port 1000FX (Tx1310nm),20km
+Braun Group - GTR20WA
+85.58 LEI
+fara TVA
+80.23 LEI
+pret fara TVA
+cuTVA: 97.08 LEI
+Patch panel optic 36*quad LC/APC , sliding mechanism, accesorii pentru 144 suduri, 19"/1.5U
+Braun Group - PPS-36LAPC-Q
+342.33 LEI
+fara TVA
+310.24 LEI
+pret fara TVA
+cuTVA: 375.39 LEI
+Patch panel optic ODF 2U
+Braun Group - GB-B-24-SC-APC
+222.56 LEI
+fara TVA
+111.28 LEI
+pret fara TVA
+cuTVA: 134.65 LEI
+Cutie jonctiune optica compacta 4 casete *24 (echipata complet max 96core-FOSC96)
+Braun Group - GPJM-24-48-96
+85.58 LEI
+pret fara TVA
+cuTVA: 103.55 LEI
+Patch panel optic ODF 2U
+Braun Group - GB-B-24 SC-PC
+200.30 LEI
+fara TVA
+100.15 LEI
+pret fara TVA
+cuTVA: 121.18 LEI
+Router AX6000 WiFi6, 2*2.5G ports & 3 *Giga, USB3.0, WPA3, TR069, Stonet App, 2025
+Stonet - NX62
+278.14 LEI
+pret per bucata
+pret fara TVA
+cuTVA: 336.55 LEI
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-Pagina generata in : 0.162 s
+Pagina generata in : 0.143 s
 ©2004 - 2026 mondo plast srl (cod fiscal RO-12755240 / Reg. Com. J 11/53/2000) . Toate drepturile rezervate. Termeni si conditii .
 Pentru orice problema referitoare la acest site contactati webmaster
 Utilizăm cookie-uri pentru a îmbunătăți experiența site-ului și pentru a analiza traficul și publicul pe site. Continuând să navigați pe site-ul nostru, sunteți de acord cu acceptarea utilizării cookie-urilor în conformitate cu Politica de utilizare a cookie-urilor, de acord cu Politica de prelucrare a datelor personale și ați notat Notă de procesare a informațiilor personale. Accept

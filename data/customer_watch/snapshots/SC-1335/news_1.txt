@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-07T11:47:34Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -130,7 +130,7 @@ shipmin:
 Not in stock
 Product description prepares.
 New product
-Teltonika RMS + WANplex Bonding Pack – 10 Years (1 Device)
+Teltonika WANplex, RMS+Bonding license for 1 device, 10 years
 RMSMPB100000
 59.63 EUR excl. VAT
 72.15 EUR incl. VAT
@@ -142,9 +142,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex RMS + Bonding license for 1 device for 10 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
 New product
-Teltonika RMS + WANplex Bonding Pack – 5 Years (1 Device)
+Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
 RMSMPB050000
 47.46 EUR excl. VAT
 57.43 EUR incl. VAT
@@ -156,9 +156,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex RMS + Bonding license for 1 device for 5 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
 New product
-Teltonika RMS + WANplex Bonding Pack – 3 Years (1 Device)
+Teltonika WANplex, RMS+Bonding license for 1 device, 3 years
 RMSMPB030000
 35.25 EUR excl. VAT
 42.65 EUR incl. VAT
@@ -170,9 +170,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex RMS + Bonding license for 1 device for 3 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
 New product
-Teltonika RMS + WANplex Bonding Pack – 12 Months (1 Device)
+Teltonika WANplex, RMS+Bonding license for 1 device, 1 year
 RMSMPB010000
 29.84 EUR excl. VAT
 36.11 EUR incl. VAT
@@ -184,9 +184,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex RMS + Bonding license for 1 device for 1 year. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
 New product
-Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
+Teltonika WANplex, Bonding-only license for 1 device, 10 years
 RMSBP1000000
 35.25 EUR excl. VAT
 42.65 EUR incl. VAT
@@ -198,9 +198,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex Bonding-only license for 1 device for 10 years. The license is intended as an add-on and requires active RMS Management.
 New product
-Teltonika WANplex Bonding Only Pack – 5 Years (1 Device)
+Teltonika WANplex, Bonding-only license for 1 device, 5 years
 RMSBP0500000
 27.13 EUR excl. VAT
 32.83 EUR incl. VAT
@@ -212,9 +212,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex Bonding-only license for 1 device for 5 years. The license is intended as an add-on and requires active RMS Management.
 New product
-Teltonika WANplex Bonding Only Pack – 3 Years (1 Device)
+Teltonika WANplex, Bonding-only license for 1 device, 3 years
 RMSBP0300000
 20.33 EUR excl. VAT
 24.60 EUR incl. VAT
@@ -226,9 +226,9 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex Bonding-only license for 1 device for 3 years. The license is intended as an add-on and requires active RMS Management.
 New product
-TeltonikaWANplex Bonding Only Pack – 12 Months (1 Device)
+Teltonika WANplex, Bonding-only license for 1 device, 1 year
 RMSBP0100000
 16.27 EUR excl. VAT
 19.69 EUR incl. VAT
@@ -240,7 +240,7 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-Product description prepares.
+Teltonika WANplex Bonding-only license for 1 device for 1 year. The license is intended as an add-on and requires active RMS Management.
 New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
@@ -482,44 +482,4 @@ The Huawei IHB3-65AC is a 65" interactive 4K display with soft-light technology 
 New product
 Huawei Aura10, Dual-Band Wi-Fi 7 router
 Aura10
-137.99 EUR excl. VAT
-167.04 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Huawei Aura10 is a dual-band Wi-Fi 7 mesh router that operates simultaneously in the 2.4GHz and 5GHz bands to deliver a maximum throughput of up to 3.6Gbps. It is equipped with (1) 2.5G port and (4) 1G ports and supports
-New product
-Huawei AR280-4T2N, 2.5G router
-AR280-4T2N
-100.57 EUR excl. VAT
-121.76 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Huawei eKitEngine AR280-4T2N is an all-in-one router equipped with (2) 2.5G ports and (4) 1G ports. It supports management via a local web interface as well as cloud management through the eKit SNC platform and th
-New product
-Huawei S530-24T8J4XE, Gigabit switch
-S530-24T8J4XE
-652.87 EUR excl. VAT
-790.05 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Huawei eKitEngine S530-24T8J4XE is an L3 stackable switch with a switching capacity of 208Gbps, equipped with (24) 1G ports, (8) 2.5G SFP slots and (4) SFP+ slots. It provides an additional (2) SFP+ slots for s
-New product
-Huawei S310-4
+

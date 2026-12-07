@@ -1,4 +1,4 @@
-# SB-103 Grundig · news_1 · https://grundig-security.com/news/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-103 Grundig · news_1 · https://grundig-security.com/news/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 News and Events | GRUNDIG SECURITY - Professional Video Surveillance and CCTV Solutions
 Company
 Products
@@ -84,6 +84,7 @@ Legal
 Imprint
 Declaration
 Privacy & Cookies
+Disclosure policy
 Links
 Grundig.com
 ©2026 Abetechs GmbH (Grundig Security). All rights reserved. This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.

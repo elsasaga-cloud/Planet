@@ -1,4 +1,4 @@
-# SB-030 Medias-Com'S · sitemap · https://medias-coms.ch/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-030 Medias-Com'S · sitemap · https://medias-coms.ch/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://medias-coms.ch/
 	https://medias-coms.ch/entreprise.html
 	https://medias-coms.ch/ecrans-digitaux.html

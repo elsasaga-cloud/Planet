@@ -1,4 +1,5 @@
-# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+Mon, 07 Dec 2026 11:36:54 +0000	CXL in Data Centres: What Compute Express Link Means for Memory and Server Design	https://comxus.com/cxl-in-data-centres/
 Fri, 04 Dec 2026 11:36:47 +0000	Green Data Centre Networking: How to Improve Energy Efficiency	https://comxus.com/green-data-centre-networking-how-to-improve-energy-efficiency/
 Wed, 02 Dec 2026 11:31:00 +0000	How AI Workloads Are Changing Data Centre Network Design	https://comxus.com/how-ai-workloads-are-changing-data-centre-network-design/
 Mon, 30 Nov 2026 11:01:53 +0000	What Happens When a Data Centre Network Switch Fails?	https://comxus.com/what-happens-when-a-data-centre-network-switch-fails/
@@ -8,4 +9,3 @@ Thu, 19 Nov 2026 12:21:55 +0000	What Is Congestion Control in High-Performance D
 Wed, 18 Nov 2026 10:17:17 +0000	How to Improve Network Performance in a Data Centre	https://comxus.com/how-to-improve-network-performance-in-a-data-centre/
 Tue, 17 Nov 2026 11:35:41 +0000	Data Centre Network Infrastructure Costs: What Affects the Budget?	https://comxus.com/data-centre-network-infrastructure-costs-what-affects-the-budget-2/
 Tue, 27 Oct 2026 12:20:17 +0000	What Causes High Latency Between Data Centre Servers?	https://comxus.com/what-causes-high-latency-between-data-centre-servers/
-Mon, 26 Oct 2026 10:30:00 +0000	What Is Fibre Polarity and Why Does It Matter?	https://comxus.com/what-is-fibre-polarity-and-why-does-it-matter/

@@ -1,4 +1,4 @@
-# SB-360 longtek · sitemap · https://longtek.co.uk/sitemap.xml · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-360 longtek · sitemap · https://longtek.co.uk/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
 	https://longtek.co.uk
 	https://longtek.co.uk/cctvs
 	https://longtek.co.uk/intruderalarms

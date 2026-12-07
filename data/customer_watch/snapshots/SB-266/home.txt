@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,46 +41,74 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-Ubiquiti UACC-Adapter-PoE-24-12W, Gigabitový PoE Injektor, 24V/0.5A (12W), 5 pack
-870 Kč bez DPH
-1 053 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
-Ubiquiti UniFi patch kabel, 2m, Cat5e, černý, 10 pack
-1 074 Kč bez DPH
-1 300 Kč s DPH
-Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
-Ubiquiti UniFi Long Range Switch 8 PoE
-6 339 Kč bez DPH
-7 670 Kč s DPH
-SanDisk Micro SDXC Ultra GO 128GB
-748 Kč bez DPH
-906 Kč s DPH
-Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 1m
-228 Kč bez DPH
-276 Kč s DPH
-Ubiquiti UniFi Premium Etherlighting patch kabel, 30cm, Cat6A, bílý, 24 pack
-2 669 Kč bez DPH
-3 230 Kč s DPH
-Dahua LM24-C201P - LED monitor, 24"
-1 652 Kč bez DPH
-1 999 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 3m, 50 pack
-2 905 Kč bez DPH
-3 515 Kč s DPH
-TP-Link Omada VIGI Cloud VMS license pro 1 kameru na 1 rok
-497 Kč bez DPH
-601 Kč s DPH
-TP-Link EAP727 Omada Wi-Fi 7 Access Point
-4 029 Kč bez DPH
-4 875 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm), 4Mpx, 2.8mm
-Ubiquiti UniFi Premium Etherlighting patch kabel, 1m, Cat6A, bílý, 10 pack
-1 463 Kč bez DPH
-1 770 Kč s DPH
-SanDisk Micro SDHC Extreme 32GB (GN6MA) + SD adaptér
-640 Kč bez DPH
-775 Kč s DPH
+Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý
+58 Kč bez DPH
+70 Kč s DPH
+Hikvision IP mini dome hybrid kamera DS-2CD2543G2-LIS2U(2.8mm), 4Mpx, 2.8mm, AcuSense
+MEAN WELL DRS-240-48, Programovatelný zálohovaný zdroj na DIN lištu, 240W, 48V
+4 830 Kč bez DPH
+5 844 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 50 pack
+4 241 Kč bez DPH
+5 132 Kč s DPH
+Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1330/Rx1270nm, 60km, 1x LC, DDM
+695 Kč bez DPH
+841 Kč s DPH
+DEYE bateriové uložiště GE-F120-2H2 včetně 50K měniče, 122.8 kWh, HV
+806 090 Kč bez DPH
+975 369 Kč s DPH
+Teltonika RUTX50 Průmyslový 5G Wi-Fi Router, GPS
+14 801 Kč bez DPH
+17 909 Kč s DPH
+SanDisk High Endurance Micro SDXC 256GB + SD adaptér
+1 805 Kč bez DPH
+2 185 Kč s DPH
+Ubiquiti UniFi patch kabel, 1m, Cat5e, bílý
+93 Kč bez DPH
+113 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2143G2-LIS2U(2.8mm), 4Mpx, 2.8mm, AcuSense
+Teltonika Security WLANP, Komunikační rozhraní s Wi-Fi4 a LAN pro P64
+1 392 Kč bez DPH
+1 684 Kč s DPH
+MikroTik HGO-LTE-W (DPD0830AL08), IoT combo anténa pro LTE a LoRa
+104 Kč bez DPH
+126 Kč s DPH
+Teltonika Telematics 1GLOBAL SIM karta, Evropa - 38 zemí, 500 MB, 5 let
+330 Kč bez DPH
+400 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T87G3-LIS2UY/SL(2.8mm)/BLACK, 8Mpx, 2.8mm, ColorVu 3.0, Černá
+Hikvision AX PRO Bezdrátový magnetický detektor
 Aktuality
+Vánoční otevírací doba
+07.12.2026
+23.12.
+Středa
+-
+24.12.
+Čtvrtek
+zavřeno
+25.12.
+Pátek
+zavřeno
+28.12.
+Pondělí
+-
+29.12.
+Úterý
+-
+30.12.
+Středa
+-
+31.12.
+Čtvrtek
+zavřeno
+1.1.
+Pátek
+zavřeno
+4.1.
+Pondělí
+zavřeno
+Od 5. 1. 2027 jsme vám opět k dispozici v běžné provozní době –. Přejeme vám krásné Vánoce a úspěšný nový rok!
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026
 Zvyšte rychlost, stabilitu a dostupnost internetového připojení s technologií Teltonika WANplex. Řešení kombinuje mobilní, optické i další WAN linky do jednoho logického spojení a využívá jejich společnou kapacitu. Okamžitý failover zajišťuje kontinuitu provozu i při výpadku některé z linek. Díky bonding serveru a centrální správě přes RMS je vhodné pro podnikové sítě, dopravu i kritické aplikace vyžadující nepřetržitou konektivitu.
@@ -105,9 +133,6 @@ MikroTik vydal mimořádné bezpečnostní aktualizace RouterOS kvůli závažn�
 DEYE hybridní měnič 125 kW je tu!
 03.09.2026
 Představujeme nejvýkonnější hybridní měnič DEYE s výkonem až 125 kW, určený pro vysokonapěťové baterie (160–1000 V). Nabízí špičkovou účinnost až 98,7 %, podporu až 20 stringů, pokročilé vzdálené řízení i možnost paralelního provozu až 10 systémů. Ideální řešení pro náročné komerční a průmyslové instalace. První kusy očekáváme skladem už za necelé 2 měsíce.
-Nový PoE převodník od MikroTiku
-21.08.2026
-MikroTik rozšiřuje své portfolio o další praktické novinky pro síťovou infrastrukturu. Jednou z nich je GPOE-CON-mini, kompaktní převodník, který umožňuje napájet zařízení s s pasivním 24V PoE přímo ze standardní 802.3af/at PoE infrastruktury. Stačí jej zapojit mezi klasický PoE switch a zařízení. Podívejte se i na další nové produkty, které MikroTik v posledním newsletteru představil.
 Další aktuality
 Zastoupené značky
 Represented brands

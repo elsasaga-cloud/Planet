@@ -1,4 +1,4 @@
-# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Toptan Harddisk - Toptan Güvenlik Kamerası - Toptan Bilgisayar
 $: 50,98 TL
 €: 55,07 TL
@@ -544,7 +544,7 @@ Dahua DHI-LM27-U200PM 27 Inc Monitör
 PC HD 4TB SEAGATE ST4000VN000 5900 rpm 64 MB Cache NAS DEPOLAMA HARDDİSK
 HILOOK IPC-B140HA-LUFC 4MP 2.8MM 30M COLORVU DUALLIGHT SESLI POE IP BULLET
 ZIMMER 20" HDMI VGA LED HD SES MONiTOR
-PC HD 1TB HARDDİSK HARDDİSK SATA
+GV HD 2TB WD 3.5 PURPLE SATA3 5400RPM 64MB 7/24 GUVENLIK WD23PURZ (3 YIL RESMI DIST GARANTILI)
 Son Gezilen Ürünler
 Yeni Gelen Ürünler
 DAHUA IPC-PTS2649C-3E3Z-4GB20 3+3MP 2.8MM 4G SOLAR POWER WIZCOLOR PT KAMERA
@@ -561,7 +561,7 @@ DAHUA 160X64 CM P2.5 DIŞ ORTAM POSTER LED
 DAHUA 192X64 CM P3 DIŞ ORTAM POSTER LED
 Popüler Kategoriler
 PC Harddiskler
-41 Ürün
+40 Ürün
 Harici Harddiskler
 4 Ürün
 IP Bullet Kamera

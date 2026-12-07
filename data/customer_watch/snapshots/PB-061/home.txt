@@ -1,18 +1,18 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5001 › Monitoring IP
-Zobacz całą kategorię (5001) →
-Kamery IP 3123 Kamery IP zewnętrzne 2655
-Kamery IP PTZ 477
+▾ Monitoring IP 4995 › Monitoring IP
+Zobacz całą kategorię (4995) →
+Kamery IP 3117 Kamery IP zewnętrzne 2655
+Kamery IP PTZ 487
 Kamery samochodowe 70
 Kamery IP fisheye 44
-Kamery IP mini/ukryte 140
-Kamery IP wewnętrzne 727
+Kamery IP mini/ukryte 65
+Kamery IP wewnętrzne 726
 Kamery IP wandaloodporne 1028
 Rejestratory NVR 1242 AI 236
 PoE: tak 271
@@ -105,8 +105,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 254
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2732 › Akcesoria
-Zobacz całą kategorię (2732) →
+Akcesoria 2734 › Akcesoria
+Zobacz całą kategorię (2734) →
 Dyski do monitoringu 208 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 117
 Dyski do NAS / archiwizacji 72
@@ -155,7 +155,7 @@ Axis 102
 Axon 78
 B
 BCS 35
-Bosch 1642
+Bosch 1655
 C
 Camsat 68
 Cisco 1
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5001 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2732 Marki
+Monitoring IP 4995 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2734 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,7 +311,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5001 produktów
+4995 produktów
 → Zestawy monitoringu
 198 produktów
 → Monitoring analogowy
@@ -321,7 +321,7 @@ Monitoring IP
 → Wideodomofony i kontrola dostępu
 971 produktów
 → Akcesoria
-2732 produktów
+2734 produktów
 → Marki
 →
 Świeżo na półkach

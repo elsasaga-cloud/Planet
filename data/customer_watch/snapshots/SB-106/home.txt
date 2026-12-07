@@ -1,4 +1,4 @@
-# SB-106 citicalls.com · home · https://citicalls.com/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-106 citicalls.com · home · https://citicalls.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 citiCalls
 – citiCALLS
 Skip to content
@@ -273,7 +273,6 @@ Notebook Carrying Case
 Office Supplies
 PBX
 POS Printer
-Pedal
 Pendant Safety Cord
 Power Cable
 Printing
@@ -347,7 +346,6 @@ Patch cable
 PBX
 PDU
 POS Printer
-Pedal
 Pendant Safety Cord
 Phone
 Phone Accessories
@@ -772,4 +770,5 @@ Our Top Quality Conference & TelePresence Systems
 Collection
 Quick Buy
 Vendor:
-Yeal
+Yealink
+Yealink 

@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2311)
-Wszystkie 2311
+Zasilanie (2313)
+Wszystkie 2313
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 571
+Zasilacze impulsowe 573
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -287,6 +287,9 @@ Do koszyka
 Półka rack Q-Fiber PRDIN4U DIN-3 4U
 172.5 zł netto
 Do koszyka
+MEAN WELL APC-8-700 zasilacz stałoprądowy LED 700 mA 7,7 W
+18.54 zł netto
+Do koszyka
 MEAN WELL APC-8-350 zasilacz stałoprądowy LED 350 mA 8,05 W
 18.54 zł netto
 Do koszyka
@@ -298,9 +301,6 @@ Zasilacz LED MEAN WELL APV-35-36 36 V 1 A 36 W
 Do koszyka
 Zasilacz LED MEAN WELL APV-35-24 24 V 1,5 A 36 W
 40.89 zł netto
-Do koszyka
-Zasilacz LED MEAN WELL APV-35-12 12 V 3 A
-42.65 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja
