@@ -2,7 +2,7 @@
  "code": "SB-090",
  "name_official": "",
  "researched_at": "2026-10-21",
- "website_status": "快照失败（adlerss.com：HTTP 错误，2026-12-07，第 38 次）",
+ "website_status": "在线（adlerss.com，快照 2026-12-08）：Adler Security Systems",
  "summary": "德国 Adler SS（adlerss.com；表内「ONV 的工业 FS / 有 ONV 的」；KP Zain Ullah（Operations Engineer）；官网 http_error，业务范围待核）；表内 3 次跟进无回复。",
  "type": "安防/网络安装商（德国，工业 FS 现 ONV）",
  "size": "",
@@ -37,10 +37,11 @@
  ],
  "grade_override": null,
  "override_reason": "",
- "notes": "LT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
+ "notes": "LT-T03 官网快照加厚（2026-12-08）：website_status/site_contacts/deep/facts。\nLT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
  "deep": {
   "done_at": "2026-10-21",
-  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先）"
+  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先） + 官网快照（LT-T03 2026-12-08）",
+  "snapshot_at": "2026-12-08"
  },
  "company_facts": {
   "hq": "Schwetzinger Str. 103, 68766 Hockenheim",
@@ -122,6 +123,14 @@
     "quote": "DNS 2026-10-29 16:2xZ：adlerss.com MX adlerss-com.mail.protection.outlook.com.；A 104.21.81.52 / 172.67.138.217；NS beth.ns.cloudflare.com. / noah.ns.cloudflare.com.",
     "why": "长期客户群复核证据（非邮件事实，不计真回）",
     "url": ""
+   },
+   {
+    "date": "2026-12-08",
+    "dir": "查",
+    "who": "Agent 官网快照 LT-T03",
+    "quote": "Adler Security Systems",
+    "why": "官网快照（Actions 抓取）：在线 / 业务线 / 在卖品牌证据（非邮件事实，不计真回）",
+    "url": "https://adlerss.com/"
    }
   ],
   "proof_gaps": [],
@@ -167,7 +176,8 @@
    "2026-12-04T03:50:12Z",
    "2026-12-05T11:24:56Z",
    "2026-12-06T11:04:27Z",
-   "2026-12-07T12:19:23Z"
+   "2026-12-07T12:19:23Z",
+   "2026-12-08T13:57:06Z"
   ],
   "fails": [
    "2026-10-21",
@@ -209,7 +219,8 @@
    "2026-12-06",
    "2026-12-07"
   ],
-  "batch": "LT-T03"
+  "batch": "LT-T03",
+  "last_ok": "2026-12-08"
  },
  "lt_review": {
   "status": "留 B",
@@ -245,5 +256,28 @@
     "added": "2026-10-30"
    }
   ]
+ },
+ "site_contacts": {
+  "emails": [],
+  "phones": [],
+  "social": [
+   "https://twitter.com/AdlerSecurity",
+   "https://www.facebook.com/profile.php?id=100063717086886",
+   "https://www.facebook.com/profile.php?id=100063797293747",
+   "https://www.instagram.com/adler_security/"
+  ],
+  "models_on_site": [
+   "AD-MVG802-G",
+   "AD-MVG402-G",
+   "AD-PIMG0844NT",
+   "AD-TSB6030IA-W2M7",
+   "AD-TSB6030IA-W2F8",
+   "AD-TKB4030C-W2F8",
+   "AD-TSB4030C-W2M8",
+   "AD-FDSG-Z32"
+  ],
+  "url": "https://adlerss.com/",
+  "date": "2026-12-08",
+  "note": "官网公开页抓取（全量见 site_digest.json）；只作证据 / 路径备选，未写入群发邮箱"
  }
 }
