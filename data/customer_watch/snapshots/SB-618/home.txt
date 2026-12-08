@@ -1,9 +1,9 @@
-# SB-618 jeatech.com.au · home · https://jeatech.com.au/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-618 jeatech.com.au · home · https://jeatech.com.au/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Home - JEA Technologies
 Home
 Products
 4G/5G Industrial Cellular Modems Routers Gateways M2M IoT
-Audio
+Industrial Audio Solution Australia
 Card Readers, Writers & Consumables
 Computers
 E-Paper Displays
@@ -43,7 +43,7 @@ Contact Us
 Home
 Products
 4G/5G Industrial Cellular Modems Routers Gateways M2M IoT
-Audio
+Industrial Audio Solution Australia
 Card Readers, Writers & Consumables
 Computers
 E-Paper Displays
@@ -86,11 +86,11 @@ Learn More
 Products
 JEA Technologies specialises in touch screens , touch monitors , touch foils, safety products , commercial and industrial LCDs , high brightness/sunlight readable displays , cash and cashless payment products , computer products and thermal printers for kiosks , ticket printers , industrial printers , industrial networking , industrial cellular routers and modems , IP65+ hardware, card readers and writers , industrial air conditioning , powered air respirators , vibration safety equipment, high voltage safety products, ear defenders , safety helmets and personal safety lights .
 4G/5G Industrial Cellular Modems Routers Gateways M2M IoT (27)
-Audio (1)
 Card Readers, Writers & Consumables (2)
 Computers (37)
 E-Paper Displays (9)
 HMI Solutions (1)
+Industrial Audio Solution Australia (1)
 Industrial Networking (20)
 LCD Screens (20)
 Medical Computers (14)

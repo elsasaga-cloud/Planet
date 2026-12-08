@@ -1,7 +1,7 @@
-# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
-2026-12-07T11:52:53.986Z	https://www.simplifinetworks.com/
-2026-12-07T11:52:53.986Z	https://www.simplifinetworks.com/products
-2026-12-07T11:52:53.986Z	https://www.simplifinetworks.com/products-catalogs
+# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08T13:06:59.610Z	https://www.simplifinetworks.com/
+2026-12-08T13:06:59.610Z	https://www.simplifinetworks.com/products
+2026-12-08T13:06:59.610Z	https://www.simplifinetworks.com/products-catalogs
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/services
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/blog
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/news-articles
@@ -23,7 +23,7 @@
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/huawei-s310-48p4x
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/huawei-s310-24pn4x
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-nbs3300-8mg2xs-p
-2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ltap
+2026-12-07T13:05:10.000Z	https://www.simplifinetworks.com/products/ltap
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/lhg-lte-kit
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/u7-pro-max-u7-pro-max
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/unifi-dream-machine

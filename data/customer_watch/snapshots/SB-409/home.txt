@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -85,6 +85,30 @@ How to Capture License Plates with Uniview’s 8MP OwlView Plus
 Uniview's latest camera is their 8MP OwlView Plus. It performs well at night, but is it able to capture license…
 August 8, 2025
 Latest Products
+IP Cameras
+IPC3634SR-ADZK-DL3
+Login for Pricing
+IP Cameras
+IPC3534SR-ADZK-DL3
+Login for Pricing
+IP Cameras
+IPC6234LR-AX5C-VG3
+Login for Pricing
+IP Cameras
+IPC314SB-ADF28KMC-DL-I1
+Login for Pricing
+PoE Switches , Switches & Routers
+NSW3000-24T1GT1GC-POE-IN
+Login for Pricing
+PoE Switches , Switches & Routers
+NSW3000-16T1GT1GC-POE-IN
+Login for Pricing
+IP Cameras
+IPC6628SR-X25E-VH2
+Login for Pricing
+IP Cameras
+IPC6622SR-X33-VD2
+Login for Pricing
 Door Operators , Swing Door Operators
 OA100-SM-LH-PULL
 Login for Pricing
@@ -96,30 +120,6 @@ OA100-SM-LH-PUSH
 Login for Pricing
 Door Operators , Swing Door Operators
 OA100-SM-RH-PUSH
-Login for Pricing
-Barrier-Free Kits , Door Controls
-SD-WL-WAVE-KIT
-Login for Pricing
-Barrier-Free Kits , Door Controls
-SD-WL-PUSH-KIT
-Login for Pricing
-Door Controls , Wireless Receivers & Transmitters
-WL-2TX1RX-KIT
-Login for Pricing
-Emergency Assistance , Barrier-Free Kits , Door Controls
-WR-WAVE-KIT-FULL
-Login for Pricing
-Emergency Assistance , Barrier-Free Kits , Door Controls
-WR-PUSH-KIT-FULL
-Login for Pricing
-Electric Strikes , Door Controls
-ES228
-Login for Pricing
-Electric Strikes , Door Controls
-ES228S
-Login for Pricing
-Door Controls , Push Buttons
-PB55SB
 Login for Pricing
 Security Cameras & Video Recorders
 IP Cameras

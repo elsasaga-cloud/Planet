@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Fiberden
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
@@ -166,34 +166,10 @@ KDV hariç · KDV dahil 1.343,66 ₺
 − +
 Sepete ekle
 PLC Splitter
-FBRDN 2026
-FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC 403,37 ₺
-KDV hariç · KDV dahil 484,04 ₺
+KTSA-0001
+PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
+KDV hariç · KDV dahil 205,66 ₺
 100+ stokta
-− +
-Sepete ekle
-MKSA-0002
-MİNİ SPLİTTER 1/2 APC (YEŞİL) 195,94 ₺
-KDV hariç · KDV dahil 235,13 ₺
-10+ stokta
-− +
-Sepete ekle
-MKSA-0016
-MİNİ SPLİTTER 1/16 APC 422,70 ₺
-KDV hariç · KDV dahil 507,24 ₺
-100+ stokta
-− +
-Sepete ekle
-KSTCOA-0004
-KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL) 235,65 ₺
-KDV hariç · KDV dahil 282,78 ₺
-10+ stokta
-− +
-Sepete ekle
-MKSU-0008
-MİNİ SPLİTTER 1/8 UPC 238,78 ₺
-KDV hariç · KDV dahil 286,54 ₺
-10+ stokta
 − +
 Sepete ekle
 KTSA-0002
@@ -202,10 +178,22 @@ KDV hariç · KDV dahil 246,41 ₺
 1000+ stokta
 − +
 Sepete ekle
-MKSA-0004
-MİNİ SPLİTTER 1/4 APC (YEŞİL) 246,62 ₺
+KTSA-0003
+PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
 KDV hariç · KDV dahil 295,94 ₺
-100+ stokta
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0004
+PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
+KDV hariç · KDV dahil 505,99 ₺
+1000+ stokta
+− +
+Sepete ekle
+KTSA-0005
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
 − +
 Sepete ekle
 KTSU-0003
@@ -220,11 +208,24 @@ KDV hariç · KDV dahil 537,34 ₺
 100+ stokta
 − +
 Sepete ekle
-MKSA-0008
-MİNİ SPLİTTER 1/8 APC 246,62 ₺
-KDV hariç · KDV dahil 295,94 ₺
-Stokta yok
-İncele
+KTSU-0005
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
+KDV hariç · KDV dahil 1.343,66 ₺
+10+ stokta
+− +
+Sepete ekle
+FBRDN 2026
+FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC 403,37 ₺
+KDV hariç · KDV dahil 484,04 ₺
+100+ stokta
+− +
+Sepete ekle
+KSTCOA-0004
+KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL) 235,65 ₺
+KDV hariç · KDV dahil 282,78 ₺
+10+ stokta
+− +
+Sepete ekle
 KTSU-0001
 PLC Splitter Kaset Tipi-1/2-SC/UPC 209,00 ₺
 KDV hariç · KDV dahil 250,80 ₺
@@ -270,12 +271,12 @@ T57
 Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 4.404,15 ₺
 KDV hariç · KDV dahil 5.284,98 ₺
 Stokta
-İncele
+Seçenek seç
 ATK-0006
 FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 34.335,57 ₺
 KDV hariç · KDV dahil 41.202,68 ₺
 Stokta
-İncele
+Seçenek seç
 ADSS-0005
 Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 74.642,78 ₺
 KDV hariç · KDV dahil 89.571,34 ₺

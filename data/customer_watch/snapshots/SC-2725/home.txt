@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · home · https://www.todotelecom.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-2725 todotelecom.com · home · https://www.todotelecom.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Material de Telecomunicaciones: CCTV, WiFi, Redes... | Todo Telecom
 965 784 463
 Envío gratuito*
@@ -526,7 +526,6 @@ IVA no incl
 Marcas
 Blog
 Descargas
-Promos
 Reacondicionados
 ⭐Oportunidades
 Oportunidades de la semana
@@ -858,4 +857,4 @@ CONECTORES
 CAT5E
 CAT6
 CAT6A
-LAT
+LATIGUILLO

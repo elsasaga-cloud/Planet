@@ -1,9 +1,9 @@
-# SB-618 jeatech.com.au · news_1 · https://jeatech.com.au/news/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-618 jeatech.com.au · news_1 · https://jeatech.com.au/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 News - JEA Technologies
 Home
 Products
 4G/5G Industrial Cellular Modems Routers Gateways M2M IoT
-Audio
+Industrial Audio Solution Australia
 Card Readers, Writers & Consumables
 Computers
 E-Paper Displays
@@ -43,7 +43,7 @@ Contact Us
 Home
 Products
 4G/5G Industrial Cellular Modems Routers Gateways M2M IoT
-Audio
+Industrial Audio Solution Australia
 Card Readers, Writers & Consumables
 Computers
 E-Paper Displays

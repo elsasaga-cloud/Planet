@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Aktualności | Info | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -419,12 +419,7 @@ Newsletter
 kanały RSS
 Komunikaty wychodzące
 Aplikacje
-07.12.2026
-Podpisano umowę na budowę 263 mieszkań komunalnych
+08.12.2026
+Mury na Wzgórzu Przemysła będą modernizowane
 - czytaj więcej
-Podpisano umowę z generalnym wykonawcą dwóch osiedli ZKZL przy ulicach Jarzębowej i Kotarbińskiego. Łącznie powstaną tam 263 mieszkania, które trafią do zasobu komunalnego.
-Czytaj artykuł
-07.12.2026
-Zespół ds. PBO - nadal można dołączyć
-- czytaj więcej
-Trwa nabór do Zespołu ds. Poznańskiego Budżetu Obywatelskiego. Jego celem jest wspóln
+Mury oporowe w rejonie Wzgórza Przemysła - ceglany i kamienny - zostaną poddane modernizacji. Spółka Poznańskie Inwestycje Miejskie ogłosiła postępowanie przetargowe, które wyłoni wykonawcę robót budowlanych. Ze względu na warunki terenowe większość prac nadzorowanych przez Miejskiego Konserwatora Zabytków będzie musiała zostać przeprowadzona

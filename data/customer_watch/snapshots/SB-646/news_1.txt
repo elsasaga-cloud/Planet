@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-08T13:27:02Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,16 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 82 içerik).
+Sektörden güncel haberler ve analizler ( 85 içerik).
+İnceleme Dell Pro Precision GB10: 64GB mi 128GB mi?
+Dell Pro Precision GB10'un 64GB ve 128GB sürümleri test edildi: fark performansta değil, kapasite sınırında.
+08 Aralık 2026
+Yapay Zekâ DeepMind'dan hava tahmininde yeni çağ: WeatherNext 3
+DeepMind'ın WeatherNext 3 modeli, yapay zeka ile hava durumu tahminini hızlandırıp doğruluğunu artırıyor.
+07 Aralık 2026
+Ürün Lansmanı AMD'den Küçük Boyutlu Versal RF VR13xx Serisi
+AMD, Versal RF ailesine VR1302, VR1352 ve VR1382 modelleriyle kompakt RF dönüştürücüler ekledi.
+07 Aralık 2026
 Marka Duyurusu Intel Diamond Rapids Xeon'da 1.6TB/s Bant Genişliği
 Intel, SC26'da yeni nesil Xeon mimarisi Diamond Rapids'i tanıttı. 256 çekirdek, 1.6TB/s bant genişliği ve 1.28GB önbellek sunuyor.
 07 Aralık 2026
@@ -133,15 +142,6 @@ DeepSeek, yeni v4.1 Flash modelini duyurdu. Hızlı ve verimli yapısıyla dikka
 İnceleme ASUS ROG Zephyrus G16 (2026) incelendi
 ASUS ROG Zephyrus G16 2026, RTX 5080 ve Panther Lake işlemciyle ince-hafif oyun segmentinde iddiasını yükseltiyor.
 03 Kasım 2026
-Marka Duyurusu Seagate HAMR/SMR Diskleri Broadcom'dan Onay Aldı
-Seagate'in Mozaic tabanlı HAMR/SMR diskleri, Azure doğrulamasının ardından Broadcom'un onaylı tedarikçi listesine girdi.
-02 Kasım 2026
-İnceleme Dell XPS 16 Creator Edition: RTX Spark N1X'le Tanıştı
-Dell XPS 16 Creator Edition, NVIDIA RTX Spark N1X ile geldi. İnce gövdede kararlı performans sunan modelin detayları.
-02 Kasım 2026
-İnceleme Jan v0.8.6: Windows'ta Yerel LLM Deneyimi İncelendi
-Jan v0.8.6, Windows'ta yerel LLM çalıştırmayı kolaylaştırıyor. StorageReview testinde GPU hızlandırma otomatik devreye girdi.
-02 Kasım 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp
 Kurumsal

@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog de Todo Telecom: novedades del sector, eventos y cursos
 965 784 463
 Envío gratuito*
@@ -526,7 +526,6 @@ IVA no incl
 Marcas
 Blog
 Descargas
-Promos
 Reacondicionados
 ⭐Oportunidades
 Oportunidades de la semana
@@ -858,4 +857,5 @@ CONECTORES
 CAT5E
 CAT6
 CAT6A
-LATIGUILLO
+LATIGUILLOS
+CAT5E

@@ -1,4 +1,4 @@
-# SB-085 DIGI Group · sitemap · https://thorbroadcast.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-085 DIGI Group · sitemap · https://thorbroadcast.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://thorbroadcast.com/
 	https://thorbroadcast.com/products
 	https://thorbroadcast.com/posts
@@ -72,6 +72,7 @@
 	https://thorbroadcast.com/products/satellite-and-catv-broadcast-equipment-for-sale
 	https://thorbroadcast.com/products/lab-used-broadcast-equipment-on-sale
 	https://thorbroadcast.com/products/past-generation-equipment
+	https://thorbroadcast.com/product/8-channel-3g-sdi-iptv-encoder-h-264-h-265-hevc-srt-udp-multicast-rtp-8230.html
 	https://thorbroadcast.com/product/4-channel-12g-sdi-4k-uhd-with-gigabit-ethernet-over-single-8230.html
 	https://thorbroadcast.com/product/8x16-hdmi-4k60-matrix-switcher-and-extender-over-cat6-rj45-8230.html
 	https://thorbroadcast.com/product/thoriumip-cmc-central-iptv-management-controller-with-automatic-device-discovery-8230.html
@@ -197,5 +198,4 @@
 	https://thorbroadcast.com/product/ptz-20x-zoom-live-streaming-hd-1080p-camera-with-sdi-hdmi-usb-8230-2.html
 	https://thorbroadcast.com/product/ptz-30-x-zoom-live-streaming-hd-1080p-60-59-94-camera-with-8230.html
 	https://thorbroadcast.com/product/4k-ptz-20x-zoom-live-streaming-camera-with-sdi-hdmi-8230.html
-	https://thorbroadcast.com/product/compact-clam-shell-outdoor-weather-proof-fiber-optic-receiver-for-8230.html
-	https://thorbroadcast.com/product/hdmi-rf-modulator-chass
+	https://thorbroadcast.com/product/compact-clam-shell-o

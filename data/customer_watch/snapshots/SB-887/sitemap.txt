@@ -1,4 +1,4 @@
-# SB-887 stasanet.rs · sitemap · https://www.stasanet.rs/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-887 stasanet.rs · sitemap · https://www.stasanet.rs/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://www.stasanet.rs/o-nama
 	https://www.stasanet.rs/test-zakazivanja
 	https://www.stasanet.rs/dobrodosli-jablotron-futura

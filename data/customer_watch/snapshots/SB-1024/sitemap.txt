@@ -1,7 +1,7 @@
-# SB-1024 dowtechnologies.com · sitemap · https://www.dowtechnologies.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
-2026-12-06	https://www.dowtechnologies.com/
-2026-12-06	https://www.dowtechnologies.com/search
-2026-12-06	https://www.dowtechnologies.com/contactus
+# SB-1024 dowtechnologies.com · sitemap · https://www.dowtechnologies.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08	https://www.dowtechnologies.com/
+2026-12-08	https://www.dowtechnologies.com/search
+2026-12-08	https://www.dowtechnologies.com/contactus
 2026-05-21	https://www.dowtechnologies.com/12volt-closeouts
 2026-08-31	https://www.dowtechnologies.com/12volt
 2026-08-31	https://www.dowtechnologies.com/custom-integration
@@ -39,7 +39,7 @@
 2026-08-13	https://www.dowtechnologies.com/home-deals
 2026-11-12	https://www.dowtechnologies.com/receivers-amplifiers
 2026-08-03	https://www.dowtechnologies.com/multi-room-av
-2026-09-02	https://www.dowtechnologies.com/home-speakers
+2026-12-07	https://www.dowtechnologies.com/home-speakers
 2026-09-02	https://www.dowtechnologies.com/speaker-stands-brackets
 2026-08-03	https://www.dowtechnologies.com/home-theater-systems
 2026-08-17	https://www.dowtechnologies.com/cd-players-turntables

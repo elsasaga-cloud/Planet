@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · news_2 · https://www.duxbury.co.za/blog/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1493 duxbury.co.za · news_2 · https://www.duxbury.co.za/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog – Duxbury Networking
 Have Any Questions?
 011 351 9800
@@ -113,6 +113,10 @@ The Duxbury Networking Blog offers fresh perspectives on the technologies we dis
 Whether you're a reseller, system integrator, or industry decision-maker, you'll find content that keeps you informed, inspired, and ready to deliver smarter solutions.
 Stay connected. Stay ahead.
 Blog
+Network access control needs to extend beyond the branch
+December 8, 2026
+Duxbury Networking
+Blog
 The next network bottleneck is hiding in the uplink
 November 2, 2026
 Duxbury Networking
@@ -156,11 +160,7 @@ Blog
 cnMaestro 6.0: What resellers need to know
 April 23, 2026
 Duxbury Networking
-Blog
-Strengths and evolution of Sophos: A practical view from the front lines
-April 21, 2026
-Duxbury Networking
-1 2 3 4
+1 2 3 ... 5
 Category
 Press Release
 +
@@ -193,6 +193,7 @@ Data Centre
 Device Management
 Duxbury
 Duxbury Cybersecurity
+Duxbury Networking
 Duxbury Services
 Duxbury Surveillance
 Duxbury Wireless

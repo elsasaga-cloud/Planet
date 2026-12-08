@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-07	https://market-telecom.kz/blog
+2026-12-08	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -8,7 +8,7 @@
 2026-11-09	https://market-telecom.kz/brands
 2026-11-09	https://market-telecom.kz/oplata
 2026-12-07	https://market-telecom.kz/contact
-2026-11-26	https://market-telecom.kz/asterisk
+2026-12-08	https://market-telecom.kz/asterisk
 2026-12-07	https://market-telecom.kz/office_ats
 2026-11-09	https://market-telecom.kz/virtual-ats
 2026-11-23	https://market-telecom.kz/ivr

@@ -1,4 +1,4 @@
-# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 Píšeme, radíme, inspirujeme a testujeme | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -14,15 +14,15 @@ Prázdný
 Doprava zdarma. Na vše!
 Vyberte si kategorii
 Žárovky
-(279)
+(278)
 Svítilny a čelovky
 (110)
 LED osvětlení
 (346)
 Reflektory
-(106)
+(105)
 Lampičky a drobné osvětlení
-(55)
+(54)
 Vánoční osvětlení
 (253)
 Meteostanice a budíky

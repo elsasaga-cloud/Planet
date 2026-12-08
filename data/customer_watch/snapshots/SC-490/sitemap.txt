@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2021-05-05	https://www.hattelandtechnology.com/blog/why-more-and-more-marine-businesses-are-opting-for-one-stop-shop-technology-suppliers
 2023-06-28	https://www.hattelandtechnology.com/news/merger-announcement-1
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
@@ -27,7 +27,6 @@
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020589_accessory_500
 2023-06-29	https://www.hattelandtechnology.com/news/organizational-change-information
 2026-11-17	https://www.hattelandtechnology.com/view_product/p006997-1_accessory_475
-2026-01-26	https://www.hattelandtechnology.com/events-blog
 2026-10-16	https://www.hattelandtechnology.com/marine-monitors/a-quick-guide-to-marine-monitors
 2023-06-28	https://www.hattelandtechnology.com/news/upgraded-erp-business-software-rambase
 2026-11-12	https://www.hattelandtechnology.com/view_product/ht-zb2x-aa_camera_275
@@ -97,6 +96,7 @@
 2020-03-09	https://www.hattelandtechnology.com/blog/paneelitietokoneista-t%C3%A4ydellisi%C3%A4-prosessien-automatisointiin
 2023-06-28	https://www.hattelandtechnology.com/news/new-main-us-office
 2026-10-21	https://www.hattelandtechnology.com/view_product/hd-12t21-mmd_monitor_202
+2026-01-26	https://www.hattelandtechnology.com/news
 2025-09-17	https://www.hattelandtechnology.com/blog/talking-moxa-with-goran-labraa
 2026-11-17	https://www.hattelandtechnology.com/view_product/ht-00264-opt_accessory_91
 2023-06-29	https://www.hattelandtechnology.com/news/website-design-datasheets-manuals-and-overall-information-revised
@@ -109,7 +109,6 @@
 2023-06-28	https://www.hattelandtechnology.com/news/hatteland-technologys-first-military-land-based-customer
 2026-11-13	https://www.hattelandtechnology.com/view_product/ht-404xe_computer_179
 2023-06-27	https://www.hattelandtechnology.com/fetch-approvals
-2026-01-26	https://www.hattelandtechnology.com/blog
 2023-06-28	https://www.hattelandtechnology.com/news/series-1-redesign-gets-type-approvals
 2026-10-20	https://www.hattelandtechnology.com/view_product/jh-21c07-mdk_crt-monitor_337
 2026-10-20	https://www.hattelandtechnology.com/view_product/jh-18t04-mmd_monitor_363
@@ -120,7 +119,6 @@
 2023-06-29	https://www.hattelandtechnology.com/news/visions-euronaval-edition-hard-copy
 2024-10-30	https://www.hattelandtechnology.com/blog/camera-as-a-sensor-for-smart-building
 2024-06-25	https://www.hattelandtechnology.com/electrical-cabinet-production
-2026-10-28	https://www.hattelandtechnology.com/markets/high-security-retail
 2026-11-12	https://www.hattelandtechnology.com/view_product/jh-20t04-mil_monitor_379
 2026-11-17	https://www.hattelandtechnology.com/view_product/ht-rmk-std_accessory_424
 2026-11-13	https://www.hattelandtechnology.com/view_product/ht-b04cm_computer_181
@@ -134,4 +132,5 @@
 2025-01-22	https://www.hattelandtechnology.com/blog/exploring-the-innovative-bridge-of-superyacht-baglietto-t52-with-furuno-italia
 2020-04-29	https://www.hattelandtechnology.com/blog/dnv-certification
 2023-06-29	https://www.hattelandtechnology.com/news/hatteland-display-as-kj%C3%B8per-guardrec-as
-2023-06-28	https://www
+2023-06-28	https://www.hattelandtechnology.com/news/hatteland-display-more-than-displays
+2021-03-22	https://www.hattelandtechnology.com/en/events/webinar-on-

@@ -1,4 +1,4 @@
-# SC-2609 partizanstore.eu · news_1 · https://www.partizanstore.eu/blog/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-2609 partizanstore.eu · news_1 · https://www.partizanstore.eu/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog - PartizanStore.eu
 Cookie consent
 Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním. Více informací zde
@@ -35,7 +35,6 @@ Přihlášení
 Hledat
 Nákupní košík
 Prázdný košík
-VÝPRODEJ
 IP kamerové systémy Cloud kamery
 Bullet ,
 Dome (Turret)

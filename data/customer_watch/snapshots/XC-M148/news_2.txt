@@ -1,4 +1,4 @@
-# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog: Lakeland Engineering Equipment Co. - Lakeland Engineering
 Skip to content
 855-544-0321
@@ -46,8 +46,8 @@ From product spotlights and application tips to updates on industry-leading bran
 How to Choose the Right Temperature Sensor
 Temperature measurement is critical in many industrial processes, but choosing the right sensor can be confusing. With options like thermocouples, RTDs, and temperature transmitters, the best choice depends on your application. Here are a few key factors to consider when selecting a temperature sensor. 1. Choose the Right Sensor Type
 Read More
-What Keeps Your Thanksgiving Dinner Running? The Electrical Equipment Behind Food Production
-Thanksgiving dinner might look simple on the table, but there is a lot happening behind the scenes before that turkey, mashed potatoes, green beans, and pumpkin pie make it to your plate. Food and beverage manufacturers rely on electrical equipment and automation to keep production moving safely, efficiently, and consistently.
+What Keeps Your Holiday Dinners Running? The Electrical Equipment Behind Food Production
+Holiday dinners might look simple on the table, but there is a lot happening behind the scenes before that turkey, mashed potatoes, green beans, and pumpkin pie make it to your plate. Food and beverage manufacturers rely on electrical equipment and automation to keep production moving safely, efficiently, and consistently.
 Read More
 Lenze Variable Frequency Drives: How to Choose the Right Model for Your Application
 A Lenze variable frequency drive controls the speed and torque of an AC motor by adjusting output frequency and voltage. Lenze builds several drive families, and each one fits a different set of jobs. The right model comes down to five factors: motor power, supply voltage, mounting location, control performance,

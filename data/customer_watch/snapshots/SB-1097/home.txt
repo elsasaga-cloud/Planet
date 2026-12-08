@@ -1,4 +1,4 @@
-# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Domů | Yatun.cz
 CZK
 EUR
@@ -63,9 +63,9 @@ Control4 recertifikační školení
 V Olšinách 2300/75, Praha, Česká republika, 10000
 26. 01.
 2027
-Automatizace budov a smart home: jak na návrh a úspešný prodej
+Projektování moderních budov ve standardu KNX
 0.5 dny
-V Olšinách 2300/75, Praha, Česká republika, 10000
+Praha, Česko
 Všechny termíny
 Aktuality
 15. Říjen 2026

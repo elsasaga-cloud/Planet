@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+Tue, 08 Dec 2026 12:22:05 +0000	Rugged Tablets for SHIPBUILDING	https://sundartechno.com/2026/12/08/rugged-tablets-for-shipbuilding/
+Tue, 08 Dec 2026 12:10:25 +0000	Rugged Tablet for Mining Fleets | STS-Q8A14T from Sundar Techno Solutions	https://sundartechno.com/2026/12/08/sts-q8a14t-rugged-tablet-for-mining-fleets/
+Tue, 08 Dec 2026 11:54:47 +0000	STS RACK MOUNT PC IN ALUMINUM EXTRUSION FACTORY	https://sundartechno.com/2026/12/08/4u-rackmount-industrial-pc-aluminum-extrusion/
+Tue, 08 Dec 2026 11:42:22 +0000	Sugar Plant Bagasse Conveyor Monitoring | Four Drives, Eight Signals, One Control-Room View	https://sundartechno.com/2026/12/08/sugar-plant-bagasse-conveyor-monitoring-usr-io808-ewr-v2/
+Tue, 08 Dec 2026 11:05:24 +0000	Juice Tank and Pump Monitoring in Sugar Mill | USR-IO424T-EWR V2	https://sundartechno.com/2026/12/08/juice-tank-pump-monitoring-sugar-mill-usr-io424t-ewr-v2/
 Mon, 07 Dec 2026 05:13:43 +0000	PPI, MPI & PROFIBUS to Ethernet| Bring Siemens PLC Data to Your SCADA Screen	https://sundartechno.com/2026/12/07/odot-s7mpi-v2-ppi-mpi-profibus-to-ethernet-converter/
 Mon, 07 Dec 2026 04:59:17 +0000	4 FANLESS PCs 1 KVM CONSOLE	https://sundartechno.com/2026/12/07/4-fanless-industrial-pcs-1-kvm-console/
 Mon, 07 Dec 2026 04:42:56 +0000	21.5″ KVM CONSOLE WITH 1U KEYBOARD AND TOUCH PAD	https://sundartechno.com/2026/12/07/21-5-inch-1u-rackmount-kvm-console/
 Thu, 26 Nov 2026 09:36:13 +0000	CONTROL YOUR SERVER FROM 60 METRES AWAY WITH AN INDUSTRIAL HDMI KVM EXTENDER OVER CAT6	https://sundartechno.com/2026/11/26/hdmi-kvm-extender-over-cat6-60m/
 Thu, 26 Nov 2026 07:38:31 +0000	SUNDAR TECHNO SOLUTIONS – INDUSTRIAL ETHERNET SWITCH MANUFACTURER IN INDIA	https://sundartechno.com/2026/11/26/industrial-ethernet-switches-poe-network-switches/
-Thu, 26 Nov 2026 07:29:55 +0000	STS-14MWS – INTEL® CORE™ ULTRA 5 PROCESSOR-BASED 14-INCH RUGGED MOBILE WORKSTATION	https://sundartechno.com/2026/11/26/sts-14mws-rugged-mobile-workstation-14/
-Thu, 26 Nov 2026 07:12:15 +0000	STS 1U RACKMOUNT FIREWALL COMPUTER – BUILT IN INDIA, BUILT FOR CUSTOMISATION	https://sundartechno.com/2026/11/26/1u-industrial-firewall-computer-6-lan-ports/
-Thu, 26 Nov 2026 07:07:30 +0000	SMARTER SHOP FLOORS START HERE—with Industrial Panel PCs from SUNDAR TECHNO SOLUTIONS!	https://sundartechno.com/2026/11/26/12-1-inch-industrial-panel-pc/
-Thu, 26 Nov 2026 06:58:29 +0000	ABB RTAC-01 Pulse Encoder Interface Module – Available from SUNDAR TECHNO SOLUTIONS	https://sundartechno.com/2026/11/26/rtac-01-pulse-encoder-interface/
-Thu, 26 Nov 2026 06:41:44 +0000	8-INCH WINDOWS RUGGED TABLET FOR TACTICAL MESH-RADIO CONTROL	https://sundartechno.com/2026/11/26/rugged-tablet-tactical-mesh-radio-control/

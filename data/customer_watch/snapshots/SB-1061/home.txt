@@ -1,4 +1,4 @@
-# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-06T10:36:35Z · HTTP 200
+# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Systemy zabezpieczeń i monitoringu CCTV - Sklep internetowy obserwuj.pl
 obserwujpl
 Zapraszamy na nasz kanał
@@ -24,7 +24,7 @@ Gotowe zestawy IP
 Rejestratory
 Kamery
 0
-Kamera tuba 6M DAHUA IPC-HFW1639TC-A-IL-0280B-S6
+Kamera kopułka 6M DAHUA IPC-HDW1639T-A-IL-0280B-S6
 Cena: 276.75 zł
 Akcesoria CCTV
 UPS-y

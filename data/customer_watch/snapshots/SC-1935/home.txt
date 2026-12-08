@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -69,7 +69,6 @@ Netzwerktechnik anzeigen
 Ethernet Extender
 Industrial Ethernet Switches
 Industrial Ethernet Switches anzeigen
-Gigabit
 Managed Switches
 PoE Switches
 SFP-Module & Switch-Module
@@ -79,8 +78,6 @@ Industrie-Router & Firewalls
 Industrie-WLAN
 Medienkonverter
 Modbus- & Protokoll-Gateways
-Network Management Software
-Network Security
 Patchkabel
 Patchkabel anzeigen
 CAT5e
@@ -356,4 +353,5 @@ Serverraum-Überwachung
 IP Thermometer, Serverraumüberwachung, Sensorik und Cloudservices von AKCP und HW group
 Unterbrechungsfreie Stromversorgung USV
 USV-Anlagen von Line-Interactive bis hin zur Doppelwandleranlage, 1- und 3-phasig, auch Großanlagen
-Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen, 
+Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen, nur gut werden kann.
+Wir versprechen, immer ein offen

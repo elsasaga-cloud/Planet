@@ -1,4 +1,4 @@
-# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Smart Systems | Online Computer Store in Amman
 Welcome visitor you can login or create an account .
 Home
@@ -361,6 +361,10 @@ Car Charger Maintenance
 Laptop maintenance
 Special Deals
 Stock Update
+Seagate ST4000VN006 - 4TB, 5400RPM, 256MB Cache 3.5" SATA 6Gb/s Hard Drive for Desktop / NAS / DVR / NVR
+JOD 209 . 00
+Earning In Reward Points:
+64
 Brother DCP-T530DW Ink Tank All-in-one Color printer (Print, Copy, Scan) with Wireless & Duplex
 JOD 149 . 00
 Earning In Reward Points:
@@ -403,10 +407,6 @@ Earning In Reward Points:
 0
 Vention Cat6 UTP Patch Cable 15M Black
 JOD 10 . 00
-Earning In Reward Points:
-0
-Vention Cat6 UTP Patch Cable 10M Black
-JOD 8 . 00
 Earning In Reward Points:
 0
 Trending

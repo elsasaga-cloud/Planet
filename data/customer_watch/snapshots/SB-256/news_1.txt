@@ -1,4 +1,4 @@
-# SB-256 tvprzemyslowa.pl · news_1 · https://uniforce.pl/news-pol.phtml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-256 tvprzemyslowa.pl · news_1 · https://uniforce.pl/news-pol.phtml · fetched 2026-12-08T13:27:02Z · HTTP 200
 Uniforce - Aktualności - Elektroniczne systemy zabezpieczeń i drony
 zł
 Język i waluta:
@@ -6,7 +6,7 @@ pl | zł
 Dostawa do:
 Polska
 Waluta zł
-EUR (1 zł = 0.2248EUR)
+EUR (1 zł = 0.2253EUR)
 Zastosuj zmiany
 Zaloguj się Listy zakupowe 0
 Dodaj do nich produkty, które lubisz i chcesz kupić później.

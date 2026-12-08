@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,6 +111,14 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+DAHUA-4669-V2
+DHI-KTP01L(F)/DHI-VTO2201F-P-S2/DHI-VTH2421FW-P-S2
+Dahua IP video intercom ki...
+View price
+DAHUA-4603-V2
+DHI-KTP01L(S)/DHI-VTO2201F-P-S2/DHI-VTH2421FW-P-S2
+Dahua IP video intercom ki...
+View price
 DAHUA-5671
 DH-IPC-HDBW5842RP-ASE-0600B-S2
 Dahua WizMind 5 8MP IP min...
@@ -134,14 +142,6 @@ View price
 DAHUA-5662
 DHI-DSSUltimate8-Video-Channel-License
 1-channel video expansion ...
-View price
-OPTEX-241
-980-43601
-OPTEX Fiber Defender 300 S...
-View price
-OPTEX-243
-BXS-AM(BK)
-OPTEX BX Shield wired curt...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

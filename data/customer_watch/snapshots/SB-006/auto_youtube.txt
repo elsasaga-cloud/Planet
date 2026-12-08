@@ -1,4 +1,5 @@
-# SB-006 United Control Engineers India Pvt. Ltd.（大诺伊达，Delta/Schneider/ABB/Phoenix 自动化分销） · auto_youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCn-YzhIGfuNFKbOqk-45gaA · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-006 United Control Engineers India Pvt. Ltd.（大诺伊达，Delta/Schneider/ABB/Phoenix 自动化分销） · auto_youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCn-YzhIGfuNFKbOqk-45gaA · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08T06:51:00+00:00	Industrial Signal Tower Lights | 4-Colour Indicator with Custom Branding | UCEIPL	https://www.youtube.com/shorts/yMoEBtoROhA
 2026-12-01T03:30:04+00:00	Delta Industrial UPS | Power Backup for Factories & Industries #Shorts	https://www.youtube.com/shorts/Kak9NH5qz8Q
 2026-11-27T05:49:47+00:00	PLC, HMI & VFD Communication Explained | Industrial Automation	https://www.youtube.com/shorts/KKLCxmp17ac
 2026-11-17T05:18:54+00:00	How PLC, HMI & VFD Communicate in Industrial Automation | Part 1	https://www.youtube.com/shorts/R0YpjzRMQkc
@@ -13,4 +14,3 @@
 2026-10-19T18:30:03+00:00	Happy Dussehra 2026 🔥 | Lord Shri Ram vs Ravana 🚩 | Victory of Good Over Evil #shorts	https://www.youtube.com/shorts/VP8JnLYd3bw
 2026-10-17T18:30:01+00:00	Maha Ashtami & Mahanavami Wishes 🙏 | Jai Mata Di | United Control Engineers	https://www.youtube.com/shorts/L1VPGQrJdqc
 2026-10-16T05:05:48+00:00	Phoenix Contact Slim Relay Explained | Uses, Benefits & PLC Signal Interfacing	https://www.youtube.com/shorts/xhwWdzJavNs
-2026-10-12T08:15:49+00:00	DBR for VFD Explained | VFD Overvoltage Fault During Deceleration | Dynamic Braking Resistor	https://www.youtube.com/shorts/A5b47ZHM-nM

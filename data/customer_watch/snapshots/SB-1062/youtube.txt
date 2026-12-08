@@ -1,4 +1,6 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08T11:19:27+00:00	Webinaire - Configurez votre restaurant rapidement et facilement avec Odoo	https://www.youtube.com/watch?v=AdqwCc51Nao
+2026-12-07T19:25:04+00:00	Odoo Market Analysis Pacific Northwest	https://www.youtube.com/watch?v=em9Q9YZaapg
 2026-12-04T14:00:29+00:00	Odoo Payroll for US Businesses: Pay Employees, Track Time, and Stay on Schedule	https://www.youtube.com/watch?v=sRxZJGmPDeU
 2026-12-04T10:03:13+00:00	Webinaire - Boostez votre site web grâce à l’automatisation marketing : e-mails et promotions	https://www.youtube.com/watch?v=-Kaz5Ua9lB4
 2026-12-03T23:03:52+00:00	Stress-Free Month-End Reconciliation in Odoo	https://www.youtube.com/watch?v=mprwHm6jSKk
@@ -12,5 +14,3 @@
 2026-12-02T15:01:53+00:00	Webinaire Industrie - Gestion immobilière & Agence immobilière	https://www.youtube.com/watch?v=KunQ37Tqm1E
 2026-12-02T12:08:37+00:00	Webinar - Set Up Your Restaurant Quickly and Easily in Odoo 🍴	https://www.youtube.com/watch?v=otANd9v3R0s
 2026-12-02T10:13:51+00:00	Industry Webinar - Community Care 🫂	https://www.youtube.com/watch?v=xXE0OQuGHiw
-2026-12-01T15:31:46+00:00	Das Ende der Insellösungen, Ep.8	https://www.youtube.com/watch?v=9GGW-FX8Ymg
-2026-12-01T07:58:08+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4

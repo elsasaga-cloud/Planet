@@ -1,4 +1,5 @@
-# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08T06:55:55+00:00	Paradox M25 Overview | Connecting Devices, Features & Systems	https://www.youtube.com/watch?v=cRKIdfsp9M8
 2026-12-02T07:21:36+00:00	Ajax intrusion detectors. Your protection in an imperfect world	https://www.youtube.com/watch?v=IItAEetJ5y0
 2026-11-24T06:26:35+00:00	How Dahua WITHS Cameras Keep You Connected to Your Loved Ones	https://www.youtube.com/watch?v=a8DkA9Z9_TY
 2026-11-16T07:15:07+00:00	Our Annual Mini Security Show at HQ in Centurion	https://www.youtube.com/watch?v=ZceTGE5-KfI
@@ -13,4 +14,3 @@
 2026-09-21T12:17:31+00:00	How a Nemtek 3-Way Gate Contact Electrifies a Sliding Gate	https://www.youtube.com/watch?v=rsmi-8E4nmw
 2026-09-14T09:52:33+00:00	How to Wire a Nemtek Security Electric Fence in Series	https://www.youtube.com/watch?v=5iL8rWXoxOs
 2026-09-09T12:48:16+00:00	Best Practice Guide for a Compliant Wall Top Electric Fence - Nemtek	https://www.youtube.com/watch?v=NZCsl75sDZM
-2026-08-31T13:22:57+00:00	MyNice Smartgo Intercom	https://www.youtube.com/watch?v=Xf3zOwZyheg

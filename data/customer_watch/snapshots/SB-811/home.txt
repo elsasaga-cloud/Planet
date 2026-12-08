@@ -1,4 +1,4 @@
-# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 eSoft – Verkkokauppa – eSoft – Verkkokauppa
 Siirry sisältöön
 eSoft - Verkkokauppa
@@ -79,11 +79,11 @@ KVM-kytkimet ja -kaapelit ( 15 )
 Minitietokoneet ( 17 )
 Modeemit ( 3 )
 NTP-kellot ja -serverit ( 31 )
-Power over Ethernet ( 217 ) Industrial PoE ( 103 )
+Power over Ethernet ( 216 ) Industrial PoE ( 103 )
 PoE over COAX/TP ( 6 )
 PoE-hubit ( 9 )
 PoE-injektorit ja splitterit ( 36 )
-PoE-kytkimet ( 63 )
+PoE-kytkimet ( 62 )
 Sarjaliikenne-tuotteet ( 47 ) Sarjaliikenne- ja rinnakkaiskortit ( 13 )
 Sarjaliikenne-tarvikkeet ( 20 )
 Sarjaporttipalvelimet ( 14 )
@@ -92,7 +92,7 @@ Seiko Precision Tulostimet ( 3 )
 Seiko SLP-tarratulostimet ( 4 )
 Tarratulostimien tarrat ( 40 )
 Tulostinpalvelimet ( 1 )
-Turvallisuus/kameravalvonta ( 357 ) Analoginen kameravalvonta ( 15 )
+Turvallisuus/kameravalvonta ( 356 ) Analoginen kameravalvonta ( 15 )
 Anturit/tarvikkeet hälyttimiin ( 102 )
 CCTV optiikat ( 7 )
 CCTV-kaapelointi ja virransyöttö ( 37 )
@@ -103,7 +103,7 @@ IP-kameratallentimet ( 4 )
 IP-sisäkamerat ( 1 )
 IP-ulkokamerat ( 17 )
 Kamerakotelot ja -tarvikkeet ( 37 )
-Lukitus ja kulunvalvonta ( 60 )
+Lukitus ja kulunvalvonta ( 59 )
 Palomuurit ja VPN ( 4 )
 SDI HD-kamerat ja -tallentimet ( 3 )
 Teollisuus-automaatio ( 20 )
@@ -112,7 +112,7 @@ USB over IP ( 5 )
 USB RS-232 / Parallel ( 10 )
 USB-laturit ja -kaapelit ( 58 )
 Vedonlyönti ( 12 ) MonivetoWeb ( 12 )
-Verkkovirta ja automaatio ( 154 ) GSM-robotit ja -ohjauslaitteet ( 8 )
+Verkkovirta ja automaatio ( 153 ) GSM-robotit ja -ohjauslaitteet ( 7 )
 Kodin automaatio ( 17 )
 Shelly ( 36 )
 Verkkovirran hallinta ( 49 )
@@ -137,81 +137,80 @@ WLAN-kaapelit ( 32 )
 WLAN-sovittimet ( 22 )
 WLAN-tukiasemat ( 3 )
 WLAN-ulkotukiasemat ( 6 )
-Näytetään tulokset 1–24 / 1974
+Näytetään tulokset 1–24 / 1969
 Lajittelu, oletustapa
 Lajittelu: ostetuin ensin
 Järjestä uusimman mukaan
 Lajittelu: halvin ensin
 Lajittelu: kallein ensin
-45,90 € veroton hinta 36,57 €
-100BaseFX multi-mode SFP
-PLANET MFB-FX on 100M multimode SFP-moduuli, jota voidaan käyttää kytkimissä ja mediamuuntimissa, jotka tukevat 100M moduuleita. Tekniset tiedot: • SFP Multi-Source Agreement compliant • 125Mbps IEEE 802.3u 100Base-FX compliant • 1 X 100Mbps LC fiber por
-30,90 € veroton hinta 24,62 €
-Tuya Langaton WiFi vesivuotoanturi 80dB Siren
-Tuya TUYA-WT-01 on langaton WiFi vesivuotoanturi, joka on varustettu hälyytyssireenillä. Edullisella vesivuotoanturilla voidaan valvoa kiinteistöjen sekä märkätilojen vesivuotoja ja näin välttyä merkittäviltä vesivuotojen aiheuttamilta kustannuksilta. Häl
-13,90 € veroton hinta 11,08 €
-Shelly Bypass for Shelly Dimmer 2
-Shelly Bypass on tarkoitettu käytettäväksi Shelly Dimmer 2 ja Shelly 1L releiden kanssa, kun ohjainreleitä käytetään ilman nollajohtoa ja kuormitustaso pienempi kuin 10W (Dimmer2) tai 20W (1L). Tekniset tiedot: • Mitat: 39 x 23 x 7mm • Väri: Harmaa tai v
-2,90 € veroton hinta 2,31 €
-ZYsecurity RG-59 BNC Connector 0.8mm kuparikeskiö
-ZEsecurity RG59A on puristettava BNC-liitin 0.8mm keskiöisille RG-59 koaksiaalikaapeleille. Uudet analogiset HD-standardit toimivat paremmin 0.8mm kuparissa. Tarkista, että kaapelissa käytetään laadukkaampaa 0.8mm paksuutta!
-2,90 € veroton hinta 2,31 €
-CAT5E U/UTP RJ45 0.25m RED Patch Cable 24AWG
-Laadukas Cat 5e Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 5e-kaapeli soveltuu nopeisiin Fast Ethernet- sekä Gigabit-verkkoihin. RoHS-sertifioitu tuote on yksittäispakattu muovipussiin tuotekoodi- ja tuotetyyppimerkinnöillä. Kaikkien Microdata
-34,90 € veroton hinta 27,81 €
-ZEBEX Z-3xxx RS-232 cable DTE (includes 5VDC PSU)
-Sarjaporttikaapeli ZEBEX Z-3000, Z-3001, Z-3100, Z-3101, Z- 3051HS ja Z-3151HS viivakoodinlukijoihin DTE-liitännällä (kytketään tietokoneeseen). Mukana 5VDC virtalähde.
-67,90 € veroton hinta 54,10 €
-VBeT AMP100 Headset Amplifier/Switch
-VBeT AMP100 on kuulokemikrofonin vahvistin. Laite toimii useimpien IP-puhelimien ja kuulokemikrofonien kanssa ja on varustettu erillisillä mikrofonin ja kuulokkeen voimakkuussäätimillä, vaimennus- sekä kuulokemikrofonin valintapainikkeilla. Vahvistimessa
-20,90 € veroton hinta 16,65 €
-FC/SC/SM 9/125 OS2 2m Duplex-kuitukaapeli LSZH UPC/UPC
-DatoLink DTL-PCFCUSCU2SM-02 on laadukas 2m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC) duplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka kuitup
-214,90 € veroton hinta 171,24 €
-PLANET 1x RS-232/422/485, RJ45 Device server IP30 Modbus Gateway
-PLANET IMG-2100T on teollisuuskäyttöön suunniteltu 1- porttinen RS-232/422/485 Modbus yhdyskäytävä kahdella ethernet-portilla. IMG-2100T mahdollistaa RTU päätelaitteiden liittämisen Ethernet-lähiverkkoon. Laite on metallikoteloitu ja suunniteltu toimimaan
-452,90 € veroton hinta 360,88 €
-12x 10G SFP+ Managed L3, 19”
-PLANET XGS-6311-12X on hallittava 12-porttinen Layer 3 – tason Ethernet-kytkin, jossa on 12x SFP+/SFP-moduulipaikkaa 10GBase-SR/LR tai 1000Base-SX/LX/BX -moduuleille Laite on suunniteltu erityisesti korkean kaistanleveyden sovelluksiin, kuten Wi-Fi 6/6E
-74,90 € veroton hinta 59,68 €
-SimPal T40-V2 GSM-pistorasia 16A @ 3500W Master, 434MHz (FSK)
-SimPal T40-V2 on uusi etäohjattava GSM-pistorasia, joka on suunniteltu sähkölaitteiden käynnistämiseen ja poiskytkemiseen. Laitteen ohjaama verkkovirta saadaan kytkettyä matkapuhelimesta SMS-tekstiviestillä, puhelinsoitolla tai mobiilisovelluksella (apps)
+107,90 € veroton hinta 85,98 €
+SFP+ 10GBase WDM/BiDi 20km, Tx1270 Rx1330 Singlemode, LC, DDM
+Datolink DTL-JL737A on 10GBase-LR SFP+ WDM / BiDi singlemode DFP+ moduuli Aruba/HPE kytkimiin, verkkokorteihinsekä reitittimiin. Moduuli on varustettu DDM- diagnosointiominaisuuksilla. Vastapariksi DTL-JL738A. Tekniset tiedot: • Complies with the IEEE 80
+6,90 € veroton hinta 5,50 €
+CAT6 U/FTP Flat RJ45 1m GREY Patch Cable Latch Protection 30AWG
+AVEC C6FLATUFTP on laadukas parisuojattu (U/FTP, STP) litteä (flat) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Parisuojatun kaapelin (U/FTP) käyttö estää ulkopuolisia häiriöitä, mutta samalla jokaisen
+24,90 € veroton hinta 19,84 €
+CASTEL USB config cable for IDD-212GL
+Tuotekoodi:CASTEL-CAB-USB-212 : Valmistajan koodi: : Tuotteen nimi:CASTEL USB config cable for IDD-212GL : Tuoteryhmä:GPS-vastaanoittimet / seuranta : Valmistaja:Castel : Takuuaika:12 kk :
+4,90 € veroton hinta 3,90 €
+CAT6 U/UTP RJ45 1m GREY Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+71,90 € veroton hinta 57,29 €
+Yeastar NeoGate TA100 2x FXS
+Yeastar NeoGate TA200 on lähiverkkoon kytkettävä VoIP- ATA-sovitin 2x FXS-portilla (liitäntätyyppi puhelinpäätelaitteille). Ominaisuudet: • 3-Way Conferece • Attack Alert • Auto Provisioning with Yeastar VoIP PBX • Blind Transfer • Call Forward (Always,
+288,90 € veroton hinta 230,20 €
+ZEBEX Handsfree 2D Image USB, White
+ZEBEX Z-8062 on 2D-viivakoodinlukija, joka on suunniteltu lukemaan viivakoodeja älypuhelinten näytöiltä myös heikolla taustavalolla. Edistyksellisen optiikan ansiosta Z-8062 tulkitsee vaivattomasti suurimman osan 1D- ja 2D-viivakoodeista. Laajat skannaus
+6,90 € veroton hinta 5,50 €
+CAT6 F/UTP RJ45 2m RED Patch Cable Bare Copper 26AWG Latch, LSZH
+AVEC S6SZ020 on laadukas foliosuojattu (F/UTP, FTP, STP) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Suojattuja kaapeleita käytetään, kun halutaan estää sähkömagneettisten häiriöiden (EMI = electromagn
+107,90 € veroton hinta 85,98 €
+IP Video Server LAN/PoE BNC RS-485 DI/DO Audio
+Brickcom VS-01AP on IP-lähiverkkoon kytkettävä videoserveri, johon voidaan kytkeä mikä hyvänsä perinteinen analoginen valvontakamera. Tämän jälkeen kameraan päästään kiinni IP-lähiverkon avulla kuten mihin tahansa IP- valvontakameraan. Tuotepakkauksen mu
+81,90 € veroton hinta 65,26 €
+Toocki USB GaN QC/PD Charger 35-port, 140W 3x USB-C + 2x USB-A, Black
+Toocki TCT-140-22 on 5-porttinen (3C+2A) QC/PD USB- teholaturi GaN-tekniikalla tarjoten 140W nopeaa virransyöttökapasiteettia lukuisilla eri latausprotokollia. Laturi lataa puhelimien ja tablettien lisäksi USB-C latausporteilla varustettuja kannettavia ti
+86,90 € veroton hinta 69,24 €
+LVSUN USB Charger 10-port, 120W/24A Desk-mount, White
+LVSUN LS-10U24F on 10-porttinen pöytämallinen USB-laturi 120W virransyöttökapasiteetilla. Laitteen USB-portit toimivat itsenäisesti ja se pystyy lataamaan 10x tablettia/matkapuhelinta (2.4A) samanaikaisesti. Tuotepakkaus sisältää keskusyksikön, verkkovirt
+68,90 € veroton hinta 54,90 €
+5G/LTE 8-18dBi Omni Outdoor antenna 600-6000M Fiberclass, 2x 5m SMA
+Arronna JX-600-6000-28 on ulkotiloihin soveltuva ympärisäteilevä 2G/3G/4G/5G antenni 8-18dBi vahvistuksella. Antenni on varustettu kahdella 5m antennikaapelilla. Tuotepakkauksessa seinäkiinnitys- sekä tolppakiitystarvikkeet. Tekniset tiedot: • Taajuusalu
 53,90 € veroton hinta 42,95 €
 Wall mounting for GTD368
 Metallinen kattokiinnitysteline GlobalTime GTD368 aikakelloille.
-8,90 € veroton hinta 7,09 €
-FTTH Face Plate 2 Cores 86x86x23mm
-DatoLink FTB-102 on markkinoiden pienikokoisin valokuitupäätekotelo valokaapeleiden päättämiseksi huoneistoon. Päätekoteloon voidaan tuoda 1-2x SC- tai LC- liittimin päätettyä kuitua. Tuotepakkkaus sisältää kotelon ja seinäkiinnitystarvikkeet (ilman adapt
-156,90 € veroton hinta 125,02 €
-Industrial PoE+ 2x IEEE802.3at Injector + Hub High Power 36W -40C…+75C
-PLANET IPOE-260-12V on teollisuuskäyttöön suunniteltu 2- porttinen 802.3at-standardin mukainen High PoE-injektori, joka syöttää virtaa kahdelle 802.3at PoE-laitteelle. DIN-kiskoon asennettava injektori on alaspäin yhteensopiva myös 802.3af PoE-laitteiden k
-53,90 € veroton hinta 42,95 €
-10/100/1000BaseT-SFP Converter LFP
-AOM-2100D-SFP-EA on metallikoteloitu LFP (Link Fall Pass) ominaisuudella varustettu gigabitin mediamuunnin 10/100/1000Base-T Ethernet-kuituverkon välille. Mediamuunnin on varustettu yhdellä SFP- moduulipaikalla, johon voidaan asentaa halutunlainen valokui
-24,90 € veroton hinta 19,84 €
-SimPal T2/T20/T4/T40/D210 Lämpötilasensori -30…+100C, 2m kaapeli, harmaa
-SimPal DTS-002 on lämpötilasensori SimPal T2/T3/D210/D310 laitteisiin sekä kaikkiin uusimpiin (2019 ->) SimPal T4/T40/T20/W230/S260 malleihin. Tekniset tiedot: Mittaus-alue: -30…+100C Pituus: 2m
-7,90 € veroton hinta 6,29 €
-CAT6A U/UTP Thin RJ45 2m GREY Patch Cable Latch Protection 30AWG, LSZH
-AVEC AVEC-6A30RUUTPZ on ohut ja notkea (U/UTP) CAT6A Ethernet-kytkentäkaapeli suojatuilla (n:o 715) RJ-45 liittimillä kaikkiin lähiverkon kytkentöihin. CAT6A-kaapeli soveltuu konesalien huippunopeisiin 10-GigabitEthernet-yhteyksiin, mutta pienemmän vaime
-288,90 € veroton hinta 230,20 €
-5G 4×4 MIMO 8dBi Outdoor antenna 700-4000M 4x 10m N-SMA
-Arronna SDP-6940V-8 on ulkotiloihin soveltuva suuntaava 4×4 MIMO 2G/3G/4G/5G täydellinen antenni asennussarja 8dBi vahvistuksella. Tuotepakkauksen sisältö: • Antenni N-liittimillä • 4x 10m antennikaapeli N-SMA • 4x SMA-TS9 pigtail kaapelia • Tolppakiinni
-117,00 € veroton hinta 93,23 €
-5x 10/100BaseT Industrial Switch, -40…+75C IP40, Compact size, extend 250m
-PLANET ISW-500T-E on teollisuuskäyttöön suunniteltu 5- porttinen hallitsematon Gigabitin Ethernet-kytkin 5x 10/100Base-TX kupariportilla ja laajennetulla käyttölämpötila-alueella (-40…+75C). ISW-500T-E tarjoaa myös Link Extension -tilan, jossa porttien
-245,90 € veroton hinta 195,94 €
-POS Kuittitulostin, musta, USB 203 dpi, 250 mm/s, 58/80mm rulla
-Seiko RP-F10-sarjan tulostimet ovat korkealaatuisia kioskikäyttöön tarkoitettuja kuitti- ja lippuprinttereitä. Tulostimien tarkkuus on 203 dpi, ja ne kykenevät tulostamaankuittien lisäksi myös lippuja ja etikettejä. RP-F10-sarjan tulostimissa on nopea tu
-283,00 € veroton hinta 225,50 €
-4x 10/100/1000 + 2xSFP -40…+75C Industrial Switch, IP30
-PLANET IGS-620TF on teollisuuskäyttöön soveltuva 6- porttinen 10/100/1000 (4x TX / 2x SFP) Ethernet- kytkin laajennetulla käyttölämpötila-alueella sekä DIN- kiskokiinnityksellä. Tekniset tiedot: • 4x 10/100/1000Base-T RJ-45 with auto MDI / MDI-X function
+19,90 € veroton hinta 15,86 €
+LC(UPC)-LC(APC) SM 9/125 OS2 5m Duplex-kuitukaapeli LSZH
+DatoLink PCLULA2SM-05 on laadukas 5m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Kaapelin toinen LC liitinpää on UPC-hiottu ja toinen LC liitinpää APC-hiottu (vihreät lii
+171,90 € veroton hinta 136,97 €
+Procet Industrial Ultra PoE++ Injector 95W 10/100/1000BaseT, -40…+75C, DIN
+Procet PT-PSE105GWH-E on 802.3at/PoE++ standardin mukainen teollisuuskäyttöön tarkoitettu Ultra PoE (95W) injektori DIN-kirkokiinnityksellä, joka syöttää virtaa yhdelle 10/100/1000Base-T PoE-laitteelle. Laajennetulla käyttölämpötila-alueella varustettu P
+9,90 € veroton hinta 7,89 €
+CAT6 U/FTP Flat RJ45 3m GREY Patch Cable Latch Protection 30AWG
+AVEC C6FLATUFTP on laadukas parisuojattu (U/FTP, STP) litteä (flat) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Parisuojatun kaapelin (U/FTP) käyttö estää ulkopuolisia häiriöitä, mutta samalla jokaisen
+3,90 € veroton hinta 3,11 €
+CAT6 U/UTP RJ45 0.5m GREY Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+52,90 € veroton hinta 42,15 €
+Laitehylly 19”/2U, syvyys 400mm korkeus 88mm Väri: RAL7035
+Edestä kiinnitettävä 19″ räkkiin asennettava polttomaalattu laitehylly, syvyys 370mm. Voidaan asentaa myös suoraan seinään ruuveilla itsenäiseksi laitehyllyksi. Max kantama 25kg.
+437,90 € veroton hinta 348,92 €
+NTP Time Server, GPS/GLONASS/Galileo/Beidou TCXO, 1PPS, TOD, 2x 10/100BaseT, 19”
+FC-NTP-GPSDO on GPS, Beidou, GLONASS, GALILEO, QZSS satelliittitekniikkaa hyödyntävä lähiverkkoon kytkettävä huipputarkka NTP-aikapavelin, joka mahdollistaa lähiverkon laitteiden aikasynkronoinnin ilman internet-yhteyttä. Ratkaisu koostuu keskusyksiköstä
 94,90 € veroton hinta 75,62 €
-SFP+ 10GBase-SR MM 300m, 850nm Multimode, 10G, LC, DDM, HP/Aruba Compatible
-DTL-J9150E on 10 Gigabitin monimuoto (multimode) SFP+ moduuli DDM-tuella, joka toimii kaikissa SFP+ standardin mukaisissa tietoliikennelaitteissa. Moduuli on varustettu duplex LC-liittimillä. Moduuli vastaa tekniseltä toiminnallisuudeltaan HP/Aruba J9150
-14,90 € veroton hinta 11,87 €
-CAT5E U/UTP RJ45 10m RED Patch Cable 24AWG
-Laadukas Cat 5e Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 5e-kaapeli soveltuu nopeisiin Fast Ethernet- sekä Gigabit-verkkoihin. RoHS-sertifioitu tuote on yksittäispakattu muovipussiin tuotekoodi- ja tuotetyyppimerkinnöillä. Kaikkien Microdata
-13,90 € veroton hinta 11,08 €
-SECTEC CS lens 6.0mm 1/3” F1.6, 51deg, Fixed iris
-SECTEC ST-SSE0612NI on 6.0mm polttovälillä varustettu CS- kiinnitteinen valvontalinssi, joka on suunniteltu 1/3″ CCTV-kam
+SC/SC/SM 9/125 OS2 15m 12x core trunk LSZH UPC/UPC
+Datolink DTL-SUSUSM12C-15 on laadukas 15m yksimuoto trunk-valokuitulaitekaapeli kytkentätiloihin kytkentätilojen välille. Testattu (QC) duplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka kuituparit on merkattu kummastakin päästä sekä varustett
+408,90 € veroton hinta 325,82 €
+NTP aikakello 4-digit, punainen LED 10cm Ethernet/PoE 802.3af, IP66
+RGB ZA10-L-POE+ on ulkotilojen 4-digitin (hh:mm) LED- näytöllä varustettu aikakello, joka aikasynkronoi itsensä automaattisesti internetin NTP-aikapalvelimilta. Aikaelloon voidaan ohjelmoida automaattiset aikavyöhykkeet sekä kesäajat. Näin kello pysyy ain
+39,90 € veroton hinta 31,79 €
+WiFi 802.11n 300M Access Point, PoE Wall Mounting. USB Charging
+Tenda W310A on pistorasiaan uppoasennettava 802.11n WLAN- tukiasema. Tyylikäs 300M nopeudella toimiva tukiasema on varustettu PoE-virransyöttötuella ja USB- sekä Ethernet- porteilla. USB-porttia voidaan käyttää matkapuhelimien sekä tablettien lataamiseen.
+119,90 € veroton hinta 95,54 €
+HRUI 8×10/100/1000(8x PoE+) + 2xSFP 90W 802.3af/at Switch
+HRUI HR-200-AFG-82NS-100 on 10-porttinen Gigabit PoE – kytkin, joka tarjoaa 8x 10/100/1000BASE-T PoE Ethernet – kupariporttia sekä 2x 1000BASE-X SFP uplink -moduulipaikkaa.RJ45-portit tukevat automaattista nopeuden- ja kaapelityypintunnistusta, ja kytkin
+143,90 € veroton hinta 114,66 €
+DTECH HDMI over COAX Extender Kit 300m Receiver + Tranceiver, 1080P
+DTECH DT-7057 on HDMI toistinkitti (lähetin + vastaanotin), jonka avulla HDMI signaali saadaan yhtä koaksiaali-kaapelia pitkin siirrettyä jopa 300m etäisyydelle. Tuotepakkauksen sisältö: Lähetin- ja vastaanottoyksiköt, 2x virtalähdettä ja asennusohje (en
+20,90 € veroton hinta 16,65 €
+SMA-RP-N(M) väli

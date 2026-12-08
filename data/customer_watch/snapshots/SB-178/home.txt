@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -231,8 +231,8 @@ Wtyk RJ45 z pozłacanymi pinami (drut) kat.5e
 0,15 zł netto
 More
 Wtyk RJ45 ekranowany z pozłacanymi pinami (drut) kat.5e
-0,41 zł z VAT
-0,33 zł netto
+0,44 zł z VAT
+0,36 zł netto
 More
 Światłowód 1J DROP microADSS G.657A2 Heavy Duty Tube, czarny
 0,82 zł z VAT
@@ -291,45 +291,44 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Pigtail MMCX - N/ż [short head] (30 cm)
-12,92 zł z VAT
-23,32 zł
-10,50 zł netto
+Uchwyt kablowy KO16, na przewód okrągły ø 16 mm
+4,80 zł z VAT
+14,76 zł
+3,90 zł netto
 szt
-Najniższa cena z 30 dni: 23,32 zł
+Najniższa cena z 30 dni: 14,76 zł
+TP-Link Deco M5, 2-pack
+576,87 zł z VAT
+612,98 zł
+469,00 zł netto
+szt
+Najniższa cena z 30 dni: 612,98 zł
 WYPRZEDAŻ
-MikroTik zasilacz 24V 2.5A do CCR1009 (24V2APOW)
-60,27 zł z VAT
-68,03 zł
-49,00 zł netto
+Huawei ONT HG8540M (GPON) 1x SC/UPC 1x GE 3x FE
+40,59 zł z VAT
+90,66 zł
+33,00 zł netto
 szt
-Najniższa cena z 30 dni: 68,03 zł
-Sektor Tornado Pro 18 SV
-129,15 zł z VAT
-221,40 zł
-105,00 zł netto
-szt
-Najniższa cena z 30 dni: 221,40 zł
-Tenda IT6-PCS kamera 3MP UHD PoE
-159,90 zł z VAT
-173,80 zł
-130,00 zł netto
-szt
-Najniższa cena z 30 dni: 173,80 zł
+Najniższa cena z 30 dni: 90,66 zł
 WYPRZEDAŻ
-Tenda B6 Stacja bazowa 5 GHz
+Mercusys MB110-4G
+158,67 zł z VAT
+170,97 zł
+129,00 zł netto
+szt
+Najniższa cena z 30 dni: 170,97 zł
+Wisnetworks WIS-ANS2417-90 MIMO Sector
 244,77 zł z VAT
-372,00 zł
+420,22 zł
 199,00 zł netto
 szt
-Najniższa cena z 30 dni: 372,00 zł
-WYPRZEDAŻ
-USR-W660
-490,77 zł z VAT
-907,51 zł
-399,00 zł netto
+Najniższa cena z 30 dni: 420,22 zł
+Daszek Orno OR-Dom-RL-901DN/G
+55,35 zł z VAT
+61,49 zł
+45,00 zł netto
 szt
-Najniższa cena z 30 dni: 907,51 zł
+Najniższa cena z 30 dni: 61,49 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -347,6 +346,11 @@ Teltonika KeepCam (KEPCAMAAAA01)
 974,06 zł netto
 szt
 NOWOŚĆ
+TP-Link Fusion 2.5G PoE
+1 733,07 zł z VAT
+1 409,00 zł netto
+szt
+NOWOŚĆ
 TP-Link SM9220-1M Omada QSFP28 100G Direct Attach Cable
 392,37 zł z VAT
 319,00 zł netto
@@ -362,14 +366,9 @@ TP-Link VIGI adapter VJB-300
 128,05 zł netto
 szt
 NOWOŚĆ
-TP-Link VIGI adapter VMB-350
-138,25 zł z VAT
-112,40 zł netto
-szt
-NOWOŚĆ
 Ubiquiti Basic Capacity 3.5" HDD, 4 TB (UACC-HDD-S-4TB)
-1 082,12 zł z VAT
-879,77 zł netto
+1 076,34 zł z VAT
+875,07 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
@@ -379,12 +378,10 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
@@ -392,4 +389,4 @@ DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
 Paczkomat: od 14 PLN (netto)
 Poczta: zgodnie z cennikiem
-Zlokalizuj p
+Zlokalizuj 

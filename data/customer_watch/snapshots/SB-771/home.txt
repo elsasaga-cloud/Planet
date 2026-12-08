@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -21,9 +21,9 @@ FIBRA OPTICA
 GABINETES Y RACKS
 HERRAMIENTAS
 OTROS ESTRUCTURADO
-Figura union para Canaleta 40x25, LANTEK LTK-40-25-SW
+Figura Angulo 90 para Canaleta 30x15, LANTEK LTK-30-15-90
 $ 1 + IVA
-Terminal RJ45 plug CAT6A Blindado, LANTEK LTK-EZU6AT
+Figura union para Canaleta 40x25, LANTEK LTK-40-25-SW
 $ 1 + IVA
 REDES
 ACCESS POINT
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Teclado inalámbrico para Alarma AX PRO, HIKVISION DS-PK1-E-WB(O-STD) (SENSOR)
-$ 53 + IVA
-Cable de alarma 22/2 Solido CM CL2 1000FT Gris UL, VERTICAL 210-222SO/GY
-$ 66 + IVA
+Soporte pared sensores inalambricos techo, esquina o cielo, LANTEK SOP.302
+$ 2 + IVA
+Control remoto 4 botones 1832 / 1737 868 mhz, LANTEK SEN.443R
+$ 8 + IVA
 OTROS
 ENERGIA
 Search
@@ -76,6 +76,7 @@ SEGURIDAD
 ENERGIA
 SWITCHES
 Ofertas
+Ver más ofertas
 0
 days
 :
@@ -204,36 +205,36 @@ Compare
 Quick view
 Add to wishlist
 CONTROL DE ACCESO
-Soporte L para chapas con cobertor h/afuera, LANTE...
-$ 12 + IVA
+Soporte ZL para chapas, LANTEK LTK-MAG600ZL
+$ 16 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 3 mts Fibra Optica nacho a ...
-$ 29 + IVA
+ESTRUCTURADO , GABINETES Y RACKS
+TORNILLO PARA MONTAJE DE GABINETE DE PARED M8*80mm...
+$ 1 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 ESTRUCTURADO , FIBRA OPTICA
-Caja modular(Roseta) para fibra optica de 1 puerto...
-$ 1 + IVA
+Patch cord fibra optica SC-SC OM3 multimodo aqua 3...
+$ 6 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , CANALIZACION
-Tapas ciegas placas pared faceplate por unidad, LA...
-$ 1 + IVA
+ESTRUCTURADO , FIBRA OPTICA
+Adaptador FO monomodo/multimodo LC dúplex Unión ...
+$ 16 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 3 mts cobre macho a macho, ...
-$ 7 + IVA
+CONTROL DE ACCESO
+Soporte L para chapas con cobertor h/afuera, LANTE...
+$ 12 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -267,36 +268,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 24 GE L2+ / 4 SFP+ uplink, Cloud, REYEE RG-...
-$ 335 + IVA
+Switch 8 GE PoE+ L2 / 2SFP uplink, 125W 6KV Cloud,...
+$ 130 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente Poder para RG-S6120-20XS4VS2QXS, RUIJIE RG-...
-$ 250 + IVA
+Switch Agregacion 8 SFP / 2GE uplink, 6KV No admin...
+$ 89 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 8 GE PoE+ / 2GE + 1 SFP(combo) uplink, 120W...
-$ 83 + IVA
+Switch industrial POE / NO ADMIN 8 GE / 2 x GE /2 ...
+$ 174 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+SWITCHES
+Inyector PoE 802.3bt de 90W POE 1/2.5/10 Gbe 55V 1...
+$ 62 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch PoE L2 16 GE (4 x 2.5GB PoE++, 12 x 2.5GB P...
-$ 636 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Inyector PoE++ 60W, 2.5 Gbps / 1000 Mbps, LANTEK L...
-$ 27 + IVA
+Switch L2 / 8 RJ45 x 1GE / Gestion en la nube / DH...
+$ 39 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos
@@ -321,6 +322,7 @@ ESTRUCTURADO , FIBRA OPTICA
 Cortador de Fibra Optica / Fiber Cleaver Alta Prec...
 $ 124 + IVA
 Añadir al carrito
+Hot
 Compare
 Quick view
 Add to wishlist
@@ -413,14 +415,14 @@ ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
 OTROS
+Ofertas
 Wishlist
 Compare
 Login / Register
 Shopping cart
 Close
 Menu
-0
-Wishlist
+Ofertas
 0 items
 Cart
 Whatsapp

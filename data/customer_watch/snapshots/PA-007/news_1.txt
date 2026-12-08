@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-12-07T11:47:34Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-12-08T13:27:02Z · HTTP 200
 Aktuality | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -29,6 +29,11 @@ Kontakty
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
 Domů Aktuality
 Aktuality
+Vánoční otevírací doba poboček ALARM ABSOLON 2026
+12/08/26
+Plánujete si před Vánoci vyzvednout objednávku nebo se u nás zastavit mezi svátky?
+Podívejte se na otevírací dobu jednotlivých poboček.
+Celá zpráva
 Hikvision TalkVu SmartTry | Akce pro instalační firmy
 11/30/26
 Vyzkoušejte nové IP videointerkomy Hikvision TalkVu v akci SmartTry od 1. do 15. prosince 2026. Prohlédněte si 17 modelů a akční ceny pro instalační firmy.
@@ -73,11 +78,6 @@ Velká letní akce na produkty Hikvision
 08/05/26
 Využijte jedinečné letní nabídky na vybrané produkty Hikvision. Od 5. 8. do 31. 8. 2026 získáte oblíbené IP kamery. Akce platí pouze do vyprodání zásob.
 ➡️ Přečtěte si více informací o akci.
-Celá zpráva
-Aktualizace software PARSOFT
-07/02/26
-Přináší nový vzhled, integraci ústředen BC08 a prodloužení licence.
-➡️ Více v článku.
 Celá zpráva
 Strana 1 2 3 ... 37
 |

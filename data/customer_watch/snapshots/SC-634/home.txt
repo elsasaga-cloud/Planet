@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,6 +283,12 @@ Fiber Optics
 Security
 Telephones
 New Products
+Belden 6339Q8 Surveillance CATV RG-6 #18 Sol BC Quad Shield Flamarrest® Jkt Plenum
+6339Q8 8771000
+$695.00
+Belden 6339Q8 Surveillance CATV RG-6 #18 Sol BC Quad Shield Flamarrest® Jkt Plenum
+Surveillance, CATV & MATV, RG-6, 18 AWG solid bare copper, foam FEP core, Duofoil® + 60% aluminum braid + Duofoil® +...
+Add to Cart
 Intellinet 760461 LC to SC UPC Duplex Single Mode Fiber Patch Cable 4m Yellow
 760461
 $10.99
@@ -330,12 +336,6 @@ Intellinet 760874 SC to SC UPC Duplex Single Mode Fiber Patch Cable 10m Yellow
 $15.99
 $19.99
 A 10 m (33 ft) duplex fiber patch cable for clean, low-loss connections between SC and SC equipment.SC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
-Add to Cart
-Intellinet 760867 SC to SC UPC Duplex Single Mode Fiber Patch Cable 7m Yellow
-760867
-$12.99
-$16.99
-Use this yellow single mode duplex jumper to patch SC to SC in racks, closets and fiber enclosures.SC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
 From our blog
 How to Install a Data Network: A Step-by-Step Guide

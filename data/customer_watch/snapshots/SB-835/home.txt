@@ -1,4 +1,4 @@
-# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-835 fiberopticsupply.com · home · https://fiberopticsupply.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 FiberOptic Supply
 Toggle menu
 800-322-4525
@@ -554,11 +554,10 @@ sku:
 JONSPCO-1
 Jonard SPARC Fusion Splicer, Core Alignment - SPCO-1 *Clearance*
 MSRP:
-$6,995.95
 Was:
 $6,995.95
 Now:
-$4,800.00
+$4,000.00
 Add to Cart
 Quick view
 Takfly
@@ -758,4 +757,4 @@ Quick view
 Takfly
 |
 sku:
-J-XXXS
+J-XXXSPC4129U001

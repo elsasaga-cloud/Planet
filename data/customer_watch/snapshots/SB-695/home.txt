@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,26 +421,10 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
-Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
-R$ 549,00
-R$
-532 , 53
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
 LRI-CON-7520A Conversor Industrial Isolado RS-232 para RS-485/RS-422
 R$ 549,00
 R$
 532 , 53
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-I-7520 - Conversor Bi-direcional RS-232 para RS-485 com Isolação 3000Vcc ICP DAS
-R$ 725,82
-R$
-704 , 05
 à vista
 com desconto Pix - Vindi
 Comprar
@@ -452,50 +436,44 @@ R$
 à vista
 com desconto Pix - Vindi
 Ver opções
+Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
+R$ 549,00
+R$
+532 , 53
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
+R$ 5.400,00
+R$
+5.238 , 00
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 Lançamentos
-Inversor CC/CA 1000W Entrada 125Vcc Saída 127Vca 60Hz | LRI125-1K-127-V3
-R$ 1.682,95
+Módulo S0 Contador de Pulsos com Interface Modbus RTU TDI340
+R$ 1.080,91
 R$
-1.632 , 46
+1.048 , 48
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-Módulo E/S Universal Remoto 4G LTE TCG140-4G-H266
-R$ 4.223,51
-R$
-4.096 , 80
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Ethernet Módulo IO Digital TCW181B-CM
-R$ 1.543,64
-R$
-1.497 , 33
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-MODBUS RTU Módulo de Saída de Relé TDO340
-R$ 985,28
-R$
-955 , 72
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
+1-Wire Sensor de Pressão Barométrica TSP200
+Sob consulta
+Saiba mais
+Pedir cotação
+1-Wire Sensor de Umidade e Temperatura TSH202
+Sob consulta
+Saiba mais
+Pedir cotação
+Transdutor de Tensão CA/CC com Interface MODBUS RTU TSV300
+Sob consulta
+Saiba mais
+Pedir cotação
 Depoimentos
-Nome: Manoel
-Avaliação: Positivo
-Depoimento: Atendimento/entrega rápida e eficiente
-Comentado em: 31/01/2024
-LRI Automação Industrial
-Atendimento/entrega rápida e eficiente
-Written by: Manoel
-LRI Automação Industrial
-1 / 1 stars
-1200
 Nome: Djalma Filho
 Avaliação: Positivo
 Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
@@ -506,6 +484,16 @@ Written by: Djalma Filho
 LRI Automação Industrial
 1 / 1 stars
 1255
+Nome: Manoel
+Avaliação: Positivo
+Depoimento: Atendimento/entrega rápida e eficiente
+Comentado em: 31/01/2024
+LRI Automação Industrial
+Atendimento/entrega rápida e eficiente
+Written by: Manoel
+LRI Automação Industrial
+1 / 1 stars
+1200
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -552,5 +540,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.111 secs - 07-12-2026  - node: commerce-web4-bot-lw - store
+Load time: 1.111 secs - 08-12-2026  - node: commerce-web5-bot-lw - store
 ×

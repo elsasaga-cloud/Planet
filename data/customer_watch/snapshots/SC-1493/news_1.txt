@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1493 duxbury.co.za · news_1 · https://www.duxbury.co.za/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 News – Duxbury Networking
 Have Any Questions?
 011 351 9800
@@ -123,6 +123,10 @@ SASE is becoming a sovereignty decision
 November 30, 2026
 Duxbury Networking
 Thought Leadership
+Indoor mobile coverage is becoming a building owner’s responsibility
+November 24, 2026
+Duxbury Networking
+Thought Leadership
 The help desk is now part of the security perimeter
 November 23, 2026
 Duxbury Networking
@@ -153,10 +157,6 @@ Duxbury Networking
 Thought Leadership
 The next surveillance upgrade may happen inside the camera
 October 5, 2026
-Duxbury Networking
-Thought Leadership
-The next constraint on MSP growth is security operations
-September 29, 2026
 Duxbury Networking
 1 2 3 ... 15
 Category
@@ -191,6 +191,7 @@ Data Centre
 Device Management
 Duxbury
 Duxbury Cybersecurity
+Duxbury Networking
 Duxbury Services
 Duxbury Surveillance
 Duxbury Wireless

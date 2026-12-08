@@ -1,4 +1,4 @@
-# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-08T13:27:02Z · HTTP 200
 News & Informations 1 페이지 | Cominet
 주메뉴
 Company
@@ -41,7 +41,7 @@ Date
 32
 New MJDS - Mobile Anti-Drone Jamming mutilayer Air Defense …
 Cominet
-140
+142
 09-02
 31
 MDDS, MADS 상표출원
@@ -86,12 +86,12 @@ Cominet
 23
 Invitation to “LEAP 2024 K.S.A"
 Cominet
-1763
+1764
 02-22
 22
 METS, Authorized Distributor in Saudi Arabia (K.S.A)
 Cominet
-2204
+2205
 01-22
 21
 Membership Certificate of KOITA (Quantum Security R&D Center…
@@ -101,7 +101,7 @@ Cominet
 20
 Quantum Security R&D Center : Cominet
 Cominet
-2175
+2176
 10-17
 19
 “이동형 무선 LTE CCTV 시스템”- 출시

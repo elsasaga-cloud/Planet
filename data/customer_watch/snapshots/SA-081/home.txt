@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-1 GB
-Planet MGB-TSX2-10PCS: Transceiver SFP Multi-Mode 1310nm, 2km – Confezione da 10 pezzi
+Ventole e Cassetti di ventilazione
+4Net Ventilazione / Ventole Rack 703501U04V RAL 7035 | VC703501U04V
 Esegui l'accesso per visualizzare i prezzi
 +
-L2/Web Smart
-4Net 4N-IMG08P2T4F: switch industriale managed PoE 8 porte + 2 RJ45 + 4 SFP
+Passacavi, Pannelli ciechi e Barra di alimentazione
+Canalina Alimentazione In Alluminio 8 Prese + Interuttore Luminoso
 Esegui l'accesso per visualizzare i prezzi
 +
-Injector
-PLANET IPOE-171-95W v5: injector PoE++ industriale 95 W Multi-Gigabit
+Patch Panel 10"
+4Net PP5EUTP12110: patch panel 12 porte UTP Cat.5e 10 pollici
 Esegui l'accesso per visualizzare i prezzi
 +
-Fire Protect OS2 G.657.A1
-4Net Cavo fibra Fire Protect OS2 G.657.A1 12 fibre armato LSZH B2ca | CF09BA12LSS2
+Loose Dielettrico LSZH OM3
+Cavo fibra ottica 6 fibre multimodale OM3 loose LSZH Eca antiroditore | 4Net CF50L06LSM3
 Esegui l'accesso per visualizzare i prezzi
 +
-Chassis Mount
-Planet XST-705A: Media Converter Smart 10G, RJ45 Multi-Gigabit + SFP+
+Armadi 800x800
+Armadio Rack a Pavimento 47U 800×800 Porte Cieche | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi Rack da palo
-Armadio rack 19″ IP66 da palo 12U 600×400 | 4Net
+Managed
+Planet IXT-900-1X1T: Media Converter industriale 10G gestito, 1 SFP+ + 1 RJ45 Multi-Gigabit
 Esegui l'accesso per visualizzare i prezzi
 +
-Loose Dielettrico LSZH OS2 G.652.D
-Cavo fibra ottica 6 fibre monomodale OS2 loose LSZH Eca antiroditore | 4Net CF09L06LSS2
+Patch Cord Cat 6
+4Net Patch Cord Cat 6 U/UTP 5 m LSZH verde | CP06UTP50V
 Esegui l'accesso per visualizzare i prezzi
 +
-25 GB
-Planet SFP28-25G-LR: Fiber Transceiver (Single mode, 1310nm, DDM, 0~70°C) – 10km
+10/100
+Transceiver Fibra Sfp (20Km) 100Mbps Wdm Tx-1310 (-40 To 75 C)
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

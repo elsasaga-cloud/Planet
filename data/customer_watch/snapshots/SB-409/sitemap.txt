@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-11-19T02:03:31+00:00	https://www.xlrsecurity.com/
 2026-08-16T20:13:21+00:00	https://www.xlrsecurity.com/blog/
 2026-12-06T18:22:22+00:00	https://www.xlrsecurity.com/sd-card-snapshots/
@@ -37,6 +37,19 @@
 2025-04-17T20:02:36+00:00	https://www.xlrsecurity.com/restaurants/
 2025-04-17T19:27:42+00:00	https://www.xlrsecurity.com/warehouses-factories/
 2023-02-01T22:26:43+00:00	https://www.xlrsecurity.com/access-control/
+2026-12-07T20:16:01+00:00	https://www.xlrsecurity.com/product/pn-s8230-24p-800/
+2026-12-07T20:15:44+00:00	https://www.xlrsecurity.com/product/pn-s8252-48p-800/
+2026-12-07T17:25:22+00:00	https://www.xlrsecurity.com/product/l7lite/
+2026-12-07T17:25:22+00:00	https://www.xlrsecurity.com/product/lcs-24gs-p/
+2026-12-07T14:56:43+00:00	https://www.xlrsecurity.com/product/ipc3634sr-adzk-dl3/
+2026-12-07T14:56:40+00:00	https://www.xlrsecurity.com/product/ipc3534sr-adzk-dl3/
+2026-12-07T14:56:37+00:00	https://www.xlrsecurity.com/product/ipc6234lr-ax5c-vg3/
+2026-12-07T14:56:34+00:00	https://www.xlrsecurity.com/product/ipc314sb-adf28kmc-dl-i1/
+2026-12-07T14:56:31+00:00	https://www.xlrsecurity.com/product/nsw3000-24t1gt1gc-poe-in/
+2026-12-07T14:56:30+00:00	https://www.xlrsecurity.com/product/nsw3000-16t1gt1gc-poe-in/
+2026-12-07T14:56:28+00:00	https://www.xlrsecurity.com/product/ipc6628sr-x25e-vh2/
+2026-12-07T14:55:39+00:00	https://www.xlrsecurity.com/product/ipc6622sr-x33-vd2/
+2026-12-07T14:10:20+00:00	https://www.xlrsecurity.com/product/ipc3k28se-adf28kmc-dl-i0/
 2026-12-05T23:25:54+00:00	https://www.xlrsecurity.com/product/mze-mrb301b/
 2026-12-05T03:25:20+00:00	https://www.xlrsecurity.com/product/ipc3638ss-adf28kmc-i1-bk/
 2026-12-04T18:25:26+00:00	https://www.xlrsecurity.com/product/ipc94144sfw-x25-f40c/
@@ -107,7 +120,6 @@
 2026-11-30T22:12:22+00:00	https://www.xlrsecurity.com/product/oei-372s-h-w/
 2026-11-30T22:12:22+00:00	https://www.xlrsecurity.com/product/ed-525b-wb-wh/
 2026-11-30T22:12:21+00:00	https://www.xlrsecurity.com/product/ipc86ceb-af18kc-i0/
-2026-11-30T22:12:21+00:00	https://www.xlrsecurity.com/product/ipc3k28se-adf28kmc-dl-i0/
 2026-11-30T22:12:21+00:00	https://www.xlrsecurity.com/product/ipc3638se-adf28k-wp-i1/
 2026-11-30T22:03:04+00:00	https://www.xlrsecurity.com/product/ipc6824er-x42-w-vh2/
 2026-11-30T22:03:04+00:00	https://www.xlrsecurity.com/product/nvr508-64e-im/
@@ -133,16 +145,4 @@
 2026-11-27T03:25:18+00:00	https://www.xlrsecurity.com/product/ed-r1/
 2026-11-26T22:09:45+00:00	https://www.xlrsecurity.com/product/ipc3638ss-adf28kmc-i1/
 2026-11-26T21:25:56+00:00	https://www.xlrsecurity.com/product/tr-jb12-in-outdoor-weatherproof-enclosure/
-2026-11-26T18:51:01+00:00	https://www.xlrsecurity.com/product/ipc3635sr3-adpz-f/
-2026-11-26T18:51:00+00:00	https://www.xlrsecurity.com/product/ipc3634sr3-adzk-g/
-2026-11-26T18:51:00+00:00	https://www.xlrsecurity.com/product/ipc3634sr4-adzk-h/
-2026-11-26T07:25:49+00:00	https://www.xlrsecurity.com/product/nvr504-32b-p16/
-2026-11-26T07:25:49+00:00	https://www.xlrsecurity.com/product/tic2a32sa-f10-4f8ac-i1/
-2026-11-25T17:10:30+00:00	https://www.xlrsecurity.com/product/ec-t4f28m-dl/
-2026-11-24T22:21:32+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p8-6t4dl-2tb/
-2026-11-24T22:21:08+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p4-4t4dl-1tb/
-2026-11-24T22:04:03+00:00	https://www.xlrsecurity.com/product/pn-fs-e7002-2p-60/
-2026-11-24T21:49:02+00:00	https://www.xlrsecurity.com/product/ipc6434lr-x16-vg1/
-2026-11-24T08:26:14+00:00	https://www.xlrsecurity.com/product/ipc3534sr4-adzk-h/
-2026-11-20T20:25:25+00:00	https://www.xlrsecurity.com/product/nvr502-08b-p8/
-2026-11-20T19:
+2026-11-26T18:51:

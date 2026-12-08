@@ -1,2 +1,242 @@
-# XC-M149 Logic, Inc. · home · https://logic-control.com/ · fetched 2026-12-07T11:47:34Z · HTTP 403
-Just a moment...
+# XC-M149 Logic, Inc. · home · https://logic-control.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+Logic, Inc. - Industrial Automation Specialists
+The store will not work correctly when cookies are disabled.
+Log in
+Quick Order
+Skip to Content
+company.current === true)[0].name"
+class="selected-company-name"
+>
+Compare Products
+Toggle Nav
+Go
+All Products
+ABB Baldor
+ABB Controls
+ABB Drives - Industrial
+ABB Drives - Water
+ABB Jokab Safety
+ABB Wireless
+Advantech
+AIS
+Apera
+Arista
+Asyril
+Attabox
+AVEVA
+Aviat - 4RF
+Caddis
+Cembre
+Citel
+Clearance Items
+Control Panel Supply
+CTI
+Cyber Insights – SCADAfence
+Emerson
+Finder Relays
+FreeWave
+Hammond Power Solutions
+HMS Industrial Networks
+Horner
+Horner Lighting
+Icotek Corporation
+Industrial Video & Control
+Kepware
+Limble CMMS
+Macron Dynamics
+Maple Systems
+Measurlogic
+Micron
+Mobile Industrial Robots (MiR)
+Moxa
+Nematron
+OnLogic
+OnRobot
+Parker
+Penguin Solutions – Stratus
+Pfannenberg
+Pilz Safety
+ProcessVue
+PULS
+Robotiq
+Robotunits
+Roxtec
+Saginaw Control & Engineering
+Schaefer's Enclosures
+SCHUNK
+Secomea
+Sensopart
+SmartSights - FKA WIN-911
+Smooth Robotics
+Software Toolbox
+SolaHD
+Swivellink
+TCI
+TE Connectivity
+ThinManager
+TopView
+TripleA Robotics
+Turck
+Universal Robots
+Versabuilt
+Werma USA
+Yaskawa
+Yaskawa Motoman Robots
+Advanced Search
+Go
+X
+Menu
+Log in
+Register
+Account
+Shop Products Shop All Products
+Featured Brands
+ABB Baldor
+ABB Controls
+ABB Drives - Industrial
+ABB Drives - Water
+ABB Wireless
+ABB Jokab Safety
+Advantech
+AIS
+Apera
+Arista
+Asyril
+Attabox
+AVEVA
+Aviat - 4RF
+Caddis
+Citel
+Control Panel Supply
+CTI
+Cyber Insights – SCADAfence
+Emerson
+Finder Relays
+FreeWave
+Hammond Power Solutions
+HMS Industrial Networks
+Horner
+Horner Lighting
+Icotek Corporation
+Industrial Video & Control
+Kepware
+Limble CMMS
+Macron Dynamics
+Maple Systems
+Measurlogic
+Micron
+Mobile Industrial Robots (MiR)
+Moxa
+Nematron
+OnLogic
+OnRobot
+Parker
+Penguin Solutions – Stratus
+Pfannenberg
+Pilz Safety
+ProcessVue
+PULS
+Robotiq
+Robotunits
+Roxtec
+Saginaw Control & Engineering
+Schaefer's Enclosures
+SCHUNK
+Secomea
+Sensopart
+SmartSights - FKA WIN-911
+Smooth Robotics
+Software Toolbox
+SolaHD
+Swivellink
+TCI
+TE Connectivity
+ThinManager
+TopView
+TripleA Robotics
+Turck
+Universal Robots
+Versabuilt
+Werma USA
+Yaskawa
+Yaskawa Motoman Robots
+Clearance Items
+Cembre
+Support Contact Support
+Tech Videos
+Software Download
+Upload Files to Us
+AVEVA Products Feedback Portal
+Documentation Search
+Motor Control Selector - 1 phase
+Motor Control Selector - 3 phase
+Product Portfolios Full Product Portfolio
+Water And Waste Water Portfolio
+Robotics Portfolio
+Robot Accessories Portfolio
+OEM & Panel Builder Portfolio
+Events and Training
+Upgrade AVEVA
+Contact Us Contact Us
+About Us
+Locations
+Employment
+Account
+Log in
+Register
+Account
+Settings
+Log in
+Register
+Account
+company.current === true)[0].name"
+class="selected-company-name"
+>
+My Cart
+0
+Log in
+Register
+Quote
+We have ongoing maintenance. We apologize for any issues.
+Optimize any industrial or manufacturing process with AVEVA™ InTouch HMI Unlimited.
+Transform your operations with innovation powered by world-class HMI.
+Explore InTouch Unlimited Now
+We are a trusted distributor of advanced industrial hardware and software, offering 40+ years of expertise, competitive pricing, and excellent support.
+Explore our products
+Upcoming Events and Trainings
+Contact us for more details
+Loading events...
+Upcoming Events and Trainings
+Contact us for more details
+Loading events...
+About Logic
+Building a Smarter
+Industrial Future. Together.
+Follow us
+Subscribe
+For training and events, new products, industry news, and technical tips.
+Sign Up for Our Newsletter:
+Subscribe
+My Account
+Sign In
+View Cart
+Register
+Quick Order
+Upgrade your AVEVA
+Website Tour
+Information
+About Us
+Software
+Browse Documentation
+Employment
+PDF Linecard
+Contact Us
+800.676.8805
+[email protected]
+Contact Us
+About Us
+Locations
+Follow us
+© 2025 Logic. All right reserved
+Terms & Conditions
+Privacy Policy

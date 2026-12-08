@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -60,11 +60,11 @@ Stokta
 Yeni Geldi Hikvision Hikvision DS-2DE2A204IW-DE3(S6) 2MP 2.8-12MM Motorize Lens 20 Metre IR Darkfighter Dahili Mikrofon IP66 PTZ Kamera
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Seagate
-660 ürün
-Seagate Ürünleri
-Son Haber Intel Diamond Rapids Xeon'da 1.6TB/s Bant Genişliği
-7 Aralık 2026
+Öne Çıkan Marka Dell
+2.283 ürün
+Dell Ürünleri
+Son Haber Dell Pro Precision GB10: 64GB mi 128GB mi?
+8 Aralık 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
@@ -85,9 +85,9 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-880 ürün
+879 ürün
 Güvenlik Ürünleri
-914 ürün
+915 ürün
 Ağ Ürünleri
 770 ürün
 Baskı Çözümleri
@@ -105,20 +105,25 @@ Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
 Leaderhub
 Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Leaderhub
-Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Seagate
 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Leaderhub
-Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
-Leaderhub
-Leaderhub S20F 10.95 Inc 4GB RAM 64GB Hafiza 800*1280 Ekran Android 15 Tablet
+Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Lenovo
 Lenovo NB V15 83GW008BTX I5-13420H 16GB 512SSD O/B 15.6 DOS
+Leaderhub
+Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
+Seagate
+4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.
 Tüm Ödüllerimiz
+2025 Sonuçları 4 Kategoride Türkiye'nin İlk Üç Dağıtıcısı Arasındayız İlk 500 Bilişim Şirketi Arasında 47 . · Dağıtıcılar Arasında 13 .
+2 . Veri Yedekleme ve Depolama Donanımı
+3 . Masaüstü Bilgisayar ve OEM Ürünleri
+3 . Güvenlik Kamerası Donanımı
+3 . Veri Güvenliği Yazılımı
 2025
 En Yüksek Ciro ve Katkı Sağlayan Platinum DPP İş Ortağı
 2025
@@ -200,18 +205,18 @@ Güncel
 Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
-Marka Duyurusu
-7 Aralık 2026
-Intel Diamond Rapids Xeon'da 1.6TB/s Bant Genişliği
-Intel, SC26'da yeni nesil Xeon mimarisi Diamond Rapids'i tanıttı. 256 çekirdek, 1.6TB/s bant genişliği ve 1.28GB önbellek sunuyor.
+İnceleme
+8 Aralık 2026
+Dell Pro Precision GB10: 64GB mi 128GB mi?
+Dell Pro Precision GB10'un 64GB ve 128GB sürümleri test edildi: fark performansta değil, kapasite sınırında.
 Yapay Zekâ
-6 Aralık 2026
-DeepMind'dan DNA Analizinde Yeni Atılım: AlphaGenome
-DeepMind'ın AlphaGenome modeli, DNA'nın hastalıklarla bağlantısını çözerek genetik araştırmalarda çığır açıyor.
+7 Aralık 2026
+DeepMind'dan hava tahmininde yeni çağ: WeatherNext 3
+DeepMind'ın WeatherNext 3 modeli, yapay zeka ile hava durumu tahminini hızlandırıp doğruluğunu artırıyor.
 Ürün Lansmanı
-6 Aralık 2026
-HPE Nonstop'a Intel Xeon 6 ile yeni nesil geldi
-HPE, Nonstop Compute X6 serisinde Intel Xeon 6 işlemcilere geçti. T40, T50 ve T90 modelleri Ethernet omurgasıyla geliyor.
+7 Aralık 2026
+AMD'den Küçük Boyutlu Versal RF VR13xx Serisi
+AMD, Versal RF ailesine VR1302, VR1352 ve VR1382 modelleriyle kompakt RF dönüştürücüler ekledi.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları

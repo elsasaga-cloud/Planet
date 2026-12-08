@@ -1,11 +1,11 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Wired Routers
 Alarms & Security
+Wired Routers
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
@@ -31,8 +31,8 @@ Login/Register
 Product category All categories
 Dash Cameras & Displays
 WiFi Routers
-Wired Routers
 Alarms & Security
+Wired Routers
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
@@ -293,7 +293,7 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
-Ubiquiti UniFi Protect 3 products
+Ubiquiti UniFi Protect 5 products
 Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products

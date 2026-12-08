@@ -1,4 +1,7 @@
-# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-08T13:27:02Z · HTTP 200
+2026-12-08T06:03:08+00:00	Bi-weekly Media Briefing by the Official Spokesperson (December 08, 2026)	https://www.youtube.com/watch?v=HEloixiw7Zc
+2026-12-08T12:08:23+00:00	Special Briefing by MEA on the Visit of PM to Czech Republic, Canada, United States and Belgium	https://www.youtube.com/watch?v=sD7Cn0cHXno
+2026-12-08T09:33:39+00:00	Opening remarks : EAM’s meeting with FM Kenya	https://www.youtube.com/watch?v=ILW_qwCoI_E
 2026-12-05T14:21:42+00:00	Official Spokesperson on Myanmar (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/R3L6bcCvOuk
 2026-12-04T22:04:51+00:00	Bi-weekly Media Briefing by the Official Spokesperson (December 04, 2026)	https://www.youtube.com/watch?v=lNPfwCj7K4I
 2026-12-04T19:08:05+00:00	Official Spokesperson on Global Technology Summit (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/nB6sWHPBebk
@@ -11,6 +14,3 @@
 2026-12-01T17:30:17+00:00	पाकिस्तान में हो रहे अत्याचारों पर आधिकारिक प्रवक्ता	https://www.youtube.com/shorts/3xEJr4FC7OE
 2026-12-01T17:30:09+00:00	Official Spokesperson on India - US bilateral trade agreement	https://www.youtube.com/shorts/LpcKVrKeUqs
 2026-12-01T09:21:35+00:00	Bi-weekly Media Briefing by the Official Spokesperson (December 01, 2026)	https://www.youtube.com/watch?v=2Zo_5irweQs
-2026-11-28T06:18:13+00:00	Opening remarks : EAM’s meeting with FM Denmark	https://www.youtube.com/watch?v=gDHnKhe3pbk
-2026-11-27T06:55:04+00:00	Opening remarks : IORA COM Meeting 2026	https://www.youtube.com/watch?v=usXlbJJLXxI
-2026-11-25T19:42:12+00:00	8th National Security Advisors Meeting, Colombo Security Conclave	https://www.youtube.com/watch?v=lz7blkxm9L8

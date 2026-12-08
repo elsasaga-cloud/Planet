@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -40,14 +40,14 @@ termék
 Kosár
 Tovább a kosárhoz
 Legújabb termékek
-Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
+Prémium Keystone modul FTP Cat6a toolless DN-93625
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: K50VE-95453
+Cikkszám: TA-180FTPC6ATDP
 Ár:
-49.900 Ft + ÁFA
-(63.373 Ft)
-Megrendelésre 2hét a beérkezése
+1.680 Ft + ÁFA
+(2.134 Ft)
+Megrendelésre 1 héten belül
 db
 Kosárba
 Részletek
@@ -84,13 +84,13 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
-IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
+Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: TOD-DN-304020
+Cikkszám: K50VE-95453
 Ár:
-23.709 Ft + ÁFA
-(30.110 Ft)
+49.900 Ft + ÁFA
+(63.373 Ft)
 Megrendelésre 2hét a beérkezése
 db
 Kosárba
@@ -128,6 +128,17 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
+IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TOD-DN-304020
+Ár:
+23.709 Ft + ÁFA
+(30.110 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
 8P8C Cat8.1 toolless mod. dugó DN-93838
 ÚJDONSÁG!
 Villámnézet
@@ -135,28 +146,6 @@ Cikkszám: K2993838TD
 Ár:
 0 Ft + ÁFA
 (0 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP050C6APU
-Ár:
-4.265 Ft + ÁFA
-(5.417 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP030C6APU
-Ár:
-2.710 Ft + ÁFA
-(3.442 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -179,6 +168,28 @@ Cikkszám: TA-PFTP020C6APU
 Ár:
 1.920 Ft + ÁFA
 (2.438 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP050C6APU
+Ár:
+4.265 Ft + ÁFA
+(5.417 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP030C6APU
+Ár:
+2.710 Ft + ÁFA
+(3.442 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -249,6 +260,50 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSST2412
+Ár:
+4.922 Ft + ÁFA
+(6.251 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSST3624
+Ár:
+4.597 Ft + ÁFA
+(5.838 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSTD12024
+Ár:
+14.178 Ft + ÁFA
+(18.006 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSTD24048
+Ár:
+24.746 Ft + ÁFA
+(31.427 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 Industrial Power Supply 48V DC DN-PWR12048
 ÚJDONSÁG!
 Villámnézet
@@ -304,46 +359,68 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSST2412
+Cikkszám: HDIG-DN-651156
 Ár:
-4.922 Ft + ÁFA
-(6.251 Ft)
+85.484 Ft + ÁFA
+(108.565 Ft)
 Előrendelhető h
 db
 Kosárba
 Részletek
-Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSST3624
+Cikkszám: HDIG-DN-651157
 Ár:
-4.597 Ft + ÁFA
-(5.838 Ft)
+99.034 Ft + ÁFA
+(125.773 Ft)
 Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSTD12024
+Cikkszám: HDIG-DN-651161
 Ár:
-14.178 Ft + ÁFA
-(18.006 Ft)
+161.135 Ft + ÁFA
+(204.641 Ft)
 Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
+Industrial 4 port Gigabit PoE Switch DN-651135
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSTD24048
+Cikkszám: HDIG-DN-651135
 Ár:
-24.746 Ft + ÁFA
-(31.427 Ft)
+41.879 Ft + ÁFA
+(53.186 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit switch DN-651158
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651158
+Ár:
+135.783 Ft + ÁFA
+(172.444 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit PoE DN-651159
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651159
+Ár:
+150.393 Ft + ÁFA
+(190.999 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -421,72 +498,6 @@ Cikkszám: HDIG-DN-651150
 Ár:
 59.314 Ft + ÁFA
 (75.329 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651156
-Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651157
-Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651161
-Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 4 port Gigabit PoE Switch DN-651135
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651135
-Ár:
-41.879 Ft + ÁFA
-(53.186 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651158
-Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit PoE DN-651159
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651159
-Ár:
-150.393 Ft + ÁFA
-(190.999 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -579,17 +590,6 @@ Cikkszám: K289543TD
 db
 Kosárba
 Részletek
-8P8C mod.dugasz,árnyékolt Cat.6 átmenő P88R5Z50V2ST
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K288542-EASY
-Ár:
-110 Ft + ÁFA
-(140 Ft)
-390 db raktáron
-db
-Kosárba
-Részletek
 Összes újdonság
 Hírek
 LAN Kft. 35 éves - Pörgesd meg a szerencsekereket és nyerj ajándékot!
@@ -628,4 +628,4 @@ Elérhetőségeinket itt találják:
 https://lan.hu/kapcsolat-10
 Megértésüket és türelmüket köszönjük!
 Részletek
-Mondja el véleményét és ajándék ingyenes k
+Mondja el véleményét és 

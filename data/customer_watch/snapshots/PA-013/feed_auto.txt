@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-07T11:47:34Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-08T13:27:02Z · HTTP 200
 07.12.2026 11:00:12	Lindy HUB 2-port DisplayPort HUB	https://www.leteng.no/lindy/38430/lindy-hub-2-port-displayport-hub-displayport-1-dot-2-mst-hub-4k30hz
 30.11.2026 10:39:57	Kramer MTX3-44-HSA	https://www.leteng.no/kramer/mtx3-44-hsa/kramer-mtx3-44-hsa-4x4-hdmi-2-dot-0-matrise-analog-lyd-4k60
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk

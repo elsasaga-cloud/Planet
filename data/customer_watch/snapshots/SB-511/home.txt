@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -100,15 +100,15 @@ USB
 베스트 상품 이달의 인기상품을 확인해보세요!
 넥시 5포트 기가비트 IGMP 스위칭 허브 NX1133
 판매가 : 12,700원
+넥시 SATA1 -자 락형 사타케이블
+상품요약정보 : 0.3M 0.5M 1M
+판매가 : 270원
 넥시 USB 3.1 C타입 to HDMI MHL 케이블
 상품요약정보 : 1.8M, 3M
 판매가 : 10,700원
 USB 2.0 AM-BM 고급형 프린터 케이블 프린트 연장 선
 상품요약정보 : 1M, 1.8M, 3M, 4.5M
 판매가 : 2,700원
-넥시 하이브리드 광 HDMI 케이블 V2.0 HD20AOC
-상품요약정보 : 10M, 15M, 20M, 30M, 50M, 70M, 100M
-판매가 : 23,000원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

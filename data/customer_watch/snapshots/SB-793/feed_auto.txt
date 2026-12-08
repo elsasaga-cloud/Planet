@@ -1,4 +1,5 @@
-# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+Tue, 08 Dec 2026 02:13:24 +0000	How Many Cameras Per Switch? Size It Right	https://worldstarsecuritycameras.com/how-many-cameras-per-switch/
 Sun, 06 Dec 2026 02:20:41 +0000	Camera Installation Permits: What to Check	https://worldstarsecuritycameras.com/camera-installation-permits/
 Fri, 04 Dec 2026 02:22:08 +0000	How to Install Door Strikes for Access Control	https://worldstarsecuritycameras.com/how-to-install-door-strikes/
 Thu, 03 Dec 2026 18:46:11 +0000	Hikvision US Exit 2026: FCC Ban, NDAA, and Dealer Options	https://worldstarsecuritycameras.com/hikvision-us-exit-2026/
@@ -8,4 +9,3 @@ Sat, 28 Nov 2026 02:21:50 +0000	Are Facial Recognition Cameras Accurate in 2026?
 Thu, 26 Nov 2026 02:13:44 +0000	How to Migrate Analog CCTV Systems Without Rewiring	https://worldstarsecuritycameras.com/migrate-analog-cctv-systems-without-rewiring/
 Tue, 24 Nov 2026 02:24:05 +0000	PTZ Cameras: When Moving Coverage Pays Off	https://worldstarsecuritycameras.com/ptz-cameras-moving-coverage/
 Sun, 22 Nov 2026 02:14:46 +0000	The Access Control Future Is Built for Scale	https://worldstarsecuritycameras.com/access-control-future-built-for-scale/
-Fri, 20 Nov 2026 02:23:53 +0000	NVR Setup Checklist for Reliable IP Video	https://worldstarsecuritycameras.com/nvr-setup-checklist-reliable-ip-video/

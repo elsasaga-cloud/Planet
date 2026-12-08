@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -56,7 +56,6 @@ Kabelové lišty a kanály ,
 Stahovací pásky ,
 Ostatní příslušenství ,
 Instalační krabice ,
-Kryty ,
 Držáky, konzole a montážní patice pro kamery ,
 Konektory, zástrčky, zásuvky ,
 Příslušenství pro montáž ,
@@ -200,10 +199,12 @@ Měřiče TV a satelitního signálu
 IT vybavení Datové rozvaděče FAV
 Nastěnné datové rozvaděče ,
 Stojanové datové rozvaděče,Rack skříně ,
-Příslušenství pro datové rozvaděče, serverové skříně ,
-Připravené stojanové sady ,
+Venkovní a hermetické rozvaděče ,
+Skříňky na rekordéry a CCTV ,
 Multimediální skříně, teletechnika ,
-Technické rozvaděče a speciální racky
+Napájecí lišty do racku (PDU) ,
+Patch panely ,
+Příslušenství pro datové rozvaděče, serverové skříně
 UPS, nepřerušitelné zdroje napájení
 UPS 1-fázové zdroje napájení ,
 UPS 3-fázové ,
@@ -369,6 +370,8 @@ Relé pre automatizáciu budov
 Poplachové systémy Poplachové súpravy
 Audio/video Iné
 Stmievače pre automatizáciu budov
+Napájacie meniče UPS
+Audio/video zosilňovače
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -393,36 +396,36 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 539,60 Kč bez DPH
-5 492,92 Kč
+4 568,40 Kč bez DPH
+5 527,76 Kč
 Do košíku
 Kód: 9118
 Tip
 Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
 Skladem
 (12 ks)
-2 759,40 Kč bez DPH
-3 338,87 Kč
+2 773,80 Kč bez DPH
+3 356,30 Kč
 Do košíku
 Kód: 7872
 Akce
 Videointerkomová sada PHILIPS WelcomeEye Touch 531101
 Vyprodáno
-6 383,70 Kč bez DPH
-7 724,28 Kč
+6 418,80 Kč bez DPH
+7 766,75 Kč
 Do košíku
 Kód: 27271
 Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
 Skladem
 (9 ks)
-4 748,93 Kč bez DPH
-5 746,20 Kč
+4 774,13 Kč bez DPH
+5 776,70 Kč
 Do košíku
 Kód: 8807
 Tip
 VOLT Polska SINUSPRO-1000E 12V 700/1000W
 Skladem
-(8 ks)
+(6 ks)
 2 603,34 Kč bez DPH
 3 150,04 Kč
 Do košíku
@@ -437,7 +440,7 @@ Kód: 7870
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(39 ks)
+(33 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
@@ -445,31 +448,32 @@ Kód: 7871
 GETFORT 4U 600X450 19" nástěnný rozvaděč
 Skladem
 (>50 ks)
-1 566,03 Kč bez DPH
-1 894,90 Kč
+1 574,21 Kč bez DPH
+1 904,80 Kč
 Do košíku
 Kód: 16089
 Doporučujeme
 Baterie Volt Polska GEL VPRO Solar 12V 110Ah
 Průměrné hodnocení produktu je 5,0 z 5 hvězdiček.
 Vyprodáno
-2 877,59 Kč bez DPH
-3 481,88 Kč
+2 893,72 Kč bez DPH
+3 501,40 Kč
 Do košíku
 Kód: 29602
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(39 ks)
+(33 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
 Kód: 7871
 Tip
 Baterie VOLT POLSKA AGM OPTI 12V 100Ah
-Vyprodáno
-2 660,40 Kč bez DPH
-3 219,08 Kč
+Skladem
+(1 ks)
+2 674,80 Kč bez DPH
+3 236,51 Kč
 Do košíku
 Kód: 20405
 Tip
@@ -483,22 +487,22 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 539,60 Kč bez DPH
-5 492,92 Kč
+4 568,40 Kč bez DPH
+5 527,76 Kč
 Do košíku
 Kód: 9118
 Tip
 Inspekčníkamera DUO endoskop 10M 9LED 2xFULL HD P30
 Vyprodáno
-1 751,40 Kč bez DPH
-2 119,19 Kč
+1 761,30 Kč bez DPH
+2 131,17 Kč
 Do košíku
 Kód: 27348
 AGM ULTRACELL UL 12V 7Ah gelová baterie
 Skladem
 (>50 ks)
-331,65 Kč bez DPH
-401,30 Kč
+333,39 Kč bez DPH
+403,40 Kč
 Do košíku
 Kód: 1460
 Měřidlo tloušťky nátěru P-11-S-AL
@@ -511,9 +515,9 @@ Kód: 15421
 Tip
 Měřidlo tloušťky nátěru DX-13-S-AL
 Skladem
-(31 ks)
-1 529,75 Kč bez DPH
-1 851 Kč
+(30 ks)
+1 533,88 Kč bez DPH
+1 856 Kč
 Do košíku
 Kód: 20995
 Tip
@@ -535,13 +539,11 @@ Do košíku
 Kód: 38374
 Měřidlo tloušťky nátěru P-13-S-AL
 Skladem
-(17 ks)
+(15 ks)
 1 992,56 Kč bez DPH
 2 411 Kč
 Do košíku
 Kód: 21686
 Nové články
 Jak doplnit otevírání dveří nebo branky kódem a čipem
-Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna znamenat výměnu celého...
-Číst článek
-Kam um
+Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky

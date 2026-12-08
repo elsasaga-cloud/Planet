@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,9 +40,9 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2755)
-Wszystkie 2755
-Switche 1022
+Urządzenia (2756)
+Wszystkie 2756
+Switche 1023
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
@@ -61,13 +61,13 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5129)
-Wszystkie 5129
+Światłowody (5131)
+Wszystkie 5131
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1029
-Patchcordy światłowodowe 1342
+Patchcordy światłowodowe 1343
 Pigtaile światłowodowe 118
-Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 384
+Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 385
 Adaptery światłowodowe 128
 Budowa sieci optotelekomunikacyjnej 369
 Spawarki światłowodowe i akcesoria 50
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2313)
-Wszystkie 2313
+Zasilanie (2324)
+Wszystkie 2324
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 573
+Zasilacze impulsowe 584
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,29 +278,29 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
-MEAN WELL APC-12-700 zasilacz stałoprądowy LED 700 mA
-22.86 zł netto
+MEAN WELL ELG-75-48DA-3Y zasilacz LED 48 V 76,8 W DALI
+160.48 zł netto
 Do koszyka
-MEAN WELL APC-12-350 zasilacz LED stałoprądowy 350 mA
-22.86 zł netto
+MEAN WELL ELG-75-24DA-3Y zasilacz LED 24 V 75,6 W DALI
+160.48 zł netto
 Do koszyka
-Półka rack Q-Fiber PRDIN4U DIN-3 4U
-172.5 zł netto
+MEAN WELL APC-35-350 zasilacz LED stałoprądowy 35 W 350 mA
+48.54 zł netto
 Do koszyka
-MEAN WELL APC-8-700 zasilacz stałoprądowy LED 700 mA 7,7 W
-18.54 zł netto
+MEAN WELL APC-25-500 zasilacz prądowy LED 500 mA 25,2 W
+45.57 zł netto
 Do koszyka
-MEAN WELL APC-8-350 zasilacz stałoprądowy LED 350 mA 8,05 W
-18.54 zł netto
-Do koszyka
-Przełącznik HPE Networking CX6200F 48G PoE 4SFP+ 740W JL728B
-20364.6 zł netto
-Do koszyka
-Zasilacz LED MEAN WELL APV-35-36 36 V 1 A 36 W
+MEAN WELL APC-25-350 zasilacz LED stałoprądowy 350 mA 24,5 W
 40.96 zł netto
 Do koszyka
-Zasilacz LED MEAN WELL APV-35-24 24 V 1,5 A 36 W
-40.89 zł netto
+MEAN WELL APC-16-700 zasilacz stałoprądowy LED 700 mA 16,8 W
+25.76 zł netto
+Do koszyka
+Ubiquiti Enterprise Campus 24S ECS-24S przełącznik sieciowy Layer 3
+9391.48 zł netto
+Do koszyka
+FS SFP-GE-T moduł SFP RJ-45 1000BASE-T zgodny z Juniper QFX-SFP-1GE-T
+194.77 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

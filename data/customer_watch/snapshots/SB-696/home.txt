@@ -1,9 +1,8 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-07T11:47:34Z · HTTP 200
-Home - Aironix Systems Skip to main content Aironix Systems
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+Home - Aironix Systems Skip to content
 Home
 News
-Products
-Embedded systems
+Products Embedded systems
 Medical Products
 Military Products & Solutions
 Dynamic RAM
@@ -20,48 +19,8 @@ Partners
 Blog
 About Us
 Contact Us
-Menu
-Home
-News
-Products
-Embedded systems
-Medical Products
-Military Products & Solutions
-Dynamic RAM
-Embedded Storage
-Server Boards
-Servers
-Servers And Boards
-SSD’s And Memory Modules
-SST MIL-STD
-Water proof
-Rugged Tablet PCs
-Water Proof monitors
-Partners
-Blog
-About Us
-Contact Us
-Menu
-Home
-News
-Products
-Embedded systems
-Medical Products
-Military Products & Solutions
-Dynamic RAM
-Embedded Storage
-Server Boards
-Servers
-Servers And Boards
-SSD’s And Memory Modules
-SST MIL-STD
-Water proof
-Rugged Tablet PCs
-Water Proof monitors
-Partners
-Blog
-About Us
-Contact Us
+Search
+Search products Search Close search
 Technology that works where you do.
 The Best & Widest Range
 of Embedded Systems
@@ -75,33 +34,30 @@ Our commitment to quality and reliability is reflected in our fully qualified la
 Contact Us
 So why AIRONIX?
 We are certified!
-The company lab is fully qualified and audited by SII for ISO 9001-2015 and
-MOD Certify No. 11005959
+The company lab is fully qualified and audited by SII for ISO 9001-2015 and MOD Certify No. 11005959
 Proven Expertise
 Our team members are the heart and soul of our company. With over 30 years of combined high-tech experience, Aironix brings the knowledge and expertise to deliver reliable technology solutions.
 Innovation Driven
 At Aironix, innovation drives everything we do. We continuously pursue ambitious goals through forward-thinking, engineering excellence, creative problem-solving, and advanced technology solutions.
 Customer Service
-Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer's unique needs.
-our latest products
-PCA-6106P4-0A2E
-The Advantech PCE-5B10-04A1E i a 10- lot ingle- egment PICMG 13 pa ive backplane de igned for
-Read more
-PCE-5B10-04A1E
-The Advantech PCE-5B10-04A1E i a 10- lot ingle- egment PICMG 13 pa ive backplane de igned for
-Read more
-L156MT
-The Winmate L156MT i a 156-inch ultra-rugged laptop built on Intel Arrow Lake proce or for
-Read more
-L140AD-4K
-The Winmate L140AD-4K i a 14-inch ultra-rugged laptop built for field operation , indu trial
-Read more
+Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer’s unique needs.
+Our Latest Products
+MIO-2375
+The Advantech MIO-2375 is a compact Pico-ITX single-board computer (SBC) powered by 11th Gen Intel
+Read more : MIO-2375
+MIO-2364
+The Advantech MIO-2364 is a compact 2.5" Pico-ITX (100 x 72 mm) single board computer powered by
+Read more : MIO-2364
+MIO-2361
+The Advantech MIO-2361 is a compact Pico-ITX (100 mm × 72 mm) single board computer (SBC) powered
+Read more : MIO-2361
+MIO-2360
+The Advantech MIO-2360 is a compact 2.5" Pico-ITX single-board computer (SBC) designed for
+Read more : MIO-2360
 All Products
 Partners
 We provide system solutions for ground, airborne, naval, medical, test, telecom and industrial requirements.
 Diagnostic testing is performed on integrated products and test reports issued.
-Previous
-Next
 Our Blog
 Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation
 High-Performance Connectivity Solutions Available Through Aironix, Official Vecow Distributor in Israel As Edge AI continues to transform industrial automation, smart transportation, and autonomous technologies, the demands placed on industrial computing platforms are increasing. Modern AI applications require more than processing
@@ -109,33 +65,19 @@ Read More »
 Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems
 Physical AI & Robotics: Powering the Next Industrial Revolution The evolution of intelligent machines, the rise of Edge AI, and the critical role of industrial computing infrastructure. An outlook toward 2031. Artificial Intelligence is entering a new phase of technological
 Read More »
-More Acticles
+More Articles
 About
 AIRONIX SYSTEMS was founded in 2016 by prominent Israeli hi-tech leaders. With deep knowledge of the industrial computer market, technical expertise and contracts with top manufacturers worldwide, AIRONIX strongly is committed to providing solutions with state-of-the-art equipment and engineering know-how. Our lab is fully qualified and audited by SII for ISO 9001-2015 and MOD Certify No. 11015959
 Menu
 Home
 News
 Products
-Embedded systems
-Medical Products
-Military Products & Solutions
-Dynamic RAM
-Embedded Storage
-Server Boards
-Servers
-Servers And Boards
-SSD’s And Memory Modules
-SST MIL-STD
-Water proof
-Rugged Tablet PCs
-Water Proof monitors
 Partners
 Blog
 About Us
 Contact Us
-Ha'Ofe Street 2, Kadima, Israel
+Ha’Ofe Street 2, Kadima, Israel
 +972-72-222-1565
 info@aironix.co.il
-Copyright © 2026 Aironix Systems
-✕
-WhatsApp
+Copyright © 2026 Aironix Systems · Privacy Policy · Accessibility Statement · Website by DreamFast Studio
+(opens in a new tab) WhatsApp

@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -35,9 +35,9 @@ Otevřeno do
 Brno - Řečkovice
 Otevřeno do
 Blansko
-Otevřeno do
+Zavíráme za 30 minut
 Bystřice nad Pernštejnem
-Otevřeno do
+Zavíráme za 45 minut
 Čáslav
 Otevřeno do
 Česká Třebová
@@ -49,13 +49,13 @@ Hustopeče
 Otevřeno do
 18. 12. od 11.00 hod INVENTURA
 Chotěboř
-Otevřeno do
+Zavíráme za 30 minut
 Jevíčko
 Otevřeno do
 Kladno
 Otevřeno do
 Kroměříž
-Otevřeno do
+Zavíráme za 45 minut
 Liberec
 Otevřeno do
 Pardubice
@@ -69,17 +69,17 @@ Otevřeno do
 Prostějov
 Otevřeno do
 Rychnov nad Kněžnou
-Otevřeno do
+Zavíráme za 15 minut
 Sokolov
-Otevřeno do
+Zavíráme za 45 minut
 Svitavy
-Otevřeno do
+Zavíráme za 45 minut
 Šenov u Nového Jičína
-Otevřeno do
+Zavíráme za 45 minut
 Tišnov
-Otevřeno do
+Zavíráme za 45 minut
 Trutnov
-Otevřeno do
+Zavíráme za 45 minut
 Třebíč
 Otevřeno do
 Uherské Hradiště
@@ -87,14 +87,14 @@ Otevřeno do
 Uherské Hradiště - Jaktáře
 Otevřeno do
 Velké Meziříčí
-Otevřeno do
+Zavíráme za 45 minut
 Vysoké Mýto
-Otevřeno do
+Zavíráme za 15 minut
 11. 12. 6.30-11.30, 12.30-14.30
 Zábřeh
 Otevřeno do
 Zastávka u Brna
-Otevřeno do
+Zavíráme za 45 minut
 Zlín
 Otevřeno do
 Žďár nad Sázavou
@@ -580,10 +580,4 @@ Kabely a redukce HDMI
 Vybraní výrobci
 Pečlivě vybíráme výrobce, kteří splňují naše nároky na kvalitu, spolehlivost a inovace.
 O partnerství
-Měření a regulace
-Regulace
-Řídící systémy MaR
-Ekvitermní regulace
-Regulace tlaku - manostaty
-Regulace teploty - termostaty
-Regu
+Měření a r

@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -56,7 +56,6 @@ Kabelové lišty a kanály ,
 Stahovací pásky ,
 Ostatní příslušenství ,
 Instalační krabice ,
-Kryty ,
 Držáky, konzole a montážní patice pro kamery ,
 Konektory, zástrčky, zásuvky ,
 Příslušenství pro montáž ,
@@ -200,10 +199,12 @@ Měřiče TV a satelitního signálu
 IT vybavení Datové rozvaděče FAV
 Nastěnné datové rozvaděče ,
 Stojanové datové rozvaděče,Rack skříně ,
-Příslušenství pro datové rozvaděče, serverové skříně ,
-Připravené stojanové sady ,
+Venkovní a hermetické rozvaděče ,
+Skříňky na rekordéry a CCTV ,
 Multimediální skříně, teletechnika ,
-Technické rozvaděče a speciální racky
+Napájecí lišty do racku (PDU) ,
+Patch panely ,
+Příslušenství pro datové rozvaděče, serverové skříně
 UPS, nepřerušitelné zdroje napájení
 UPS 1-fázové zdroje napájení ,
 UPS 3-fázové ,
@@ -369,6 +370,8 @@ Relé pre automatizáciu budov
 Poplachové systémy Poplachové súpravy
 Audio/video Iné
 Stmievače pre automatizáciu budov
+Napájacie meniče UPS
+Audio/video zosilňovače
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -455,24 +458,24 @@ Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
 274,50 Kč
-OPTICKÝ KABEL DAC 12J
-14,19 Kč
 Dvoukanálové dálkové ovládání NICE ERA INTI2
 328,88 Kč
-Adata Flash disk UR340 32GB USB3.2 Gen1 Black
-188,60 Kč
-Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-309 Kč
+OPTICKÝ KABEL DAC 12J
+14,19 Kč
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 2 646,27 Kč
+Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
+310 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
-249,38 Kč
+250,47 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 59,89 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
 67,10 Kč
 Výstupní tlačítko VIDOS OP04
 441,05 Kč
+Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
+287,50 Kč
 Blog
 Výpis článků
 Jak doplnit otevírání dveří nebo branky kódem a čipem
@@ -487,6 +490,4 @@ Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou de
 Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
 15.9.2026
 Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřebič a můžete jeho provoz ...
-Domovní telefon, interkom nebo videotelefon: co zvolit pro dům, byt či firmu
-10.9.2026
-Zazvoní návštěva u branky. Chcete ji jen slyšet, vidět na displeji, otevřít jí dveře,
+Domovní telefon, interkom nebo videotelefon: co zvolit pro d

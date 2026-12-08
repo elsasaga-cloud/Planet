@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -90,8 +90,8 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-kit-white-v-4221
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-white-v-4776
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/mask-fhd-black-v-4484
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mc11-4037
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mt10-4038
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/identificators/novicam-mc11-4037
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/identificators/novicam-mt10-4038
 	https://www.novicam.ru/camcorder/ip-old/basic-52-v-4247
 	https://www.novicam.ru/camcorder/ip-old/pro-22-v-4248
 	https://www.novicam.ru/nd11w-v-4506
@@ -151,6 +151,6 @@
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-48lpr-v-1014v
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1002v
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1006v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1001v
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1007v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-54m-v-1005v
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1001v
+	https://www.novicam.ru/sistemy-videonab

@@ -1,4 +1,4 @@
-# XC-M090 Primation Systemtechnik GmbH & Co. KG · news_1 · https://www.primation.de/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# XC-M090 Primation Systemtechnik GmbH & Co. KG · news_1 · https://www.primation.de/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog | PRIMATION
 top of page
 Anmelden
@@ -30,6 +30,9 @@ AV-Ethernet
 Clocking
 Fernwartung
 All Posts
+Explosionen im Bergbau – warum passiert das auch heute noch?
+Genau hier kommen speziell für den Bergbau zugelassene mobile Endgeräte ins Spiel. Der deutsche Hersteller i.safe MOBILE bietet dafür ein breites Portfolio an Geräten der Kategorie M1. Alle sind nach ATEX und IECEx für den Bergbau zugelassen und tragen die Kennzeichnung I M1 Ex ia I Ma.
+Matthias Henning vor 15 Stunden 5 Min. Lesezeit
 Cyber Resilience Act (CRA): Was die neue EU-Sicherheitsanforderung für die AV-Medientechnik bedeutet
 Im Gegensatz zu früher, als AV-Setups isoliert betrieben wurden, werden heutige AV-Infrastrukturen oft direkt ins Unternehmensnetzwerk eingebunden und haben nicht selten dauerhafte Cloudverbindungen diverser Dienste. AV-Geräte, die mit dem Firmennetzwerk verbunden sind, stellen potenzielle Einstiegspunkte für Cyberkriminelle dar. Das kann zu Datenverlust oder Betriebsausfällen führen.
 Angelika Moser 13. Okt. 5 Min. Lesezeit
@@ -41,10 +44,6 @@ Singlemode oder Multimode? Die richtige Faser für moderne Netzwerke
 Glasfaser ist längst nicht mehr nur das Medium für Carrier und WAN-Strecken. Sie gehört heute zur Standardverkabelung von Gebäuden, Campusnetzen, Rechenzentren und zunehmend auch zu AV-over-IP-Infrastrukturen. Wer Links plant, erweitert oder Fehler analysiert, muss jedoch eine zentrale Frage sicher beantworten können:
 Ist Singlemode- oder Multimode-Faser die richtige Wahl?
 Marco Pfiffer 5. Aug. 6 Min. Lesezeit
-Die Security Guideline - Von der Systemanforderung zur Gerätekonfiguration mit nachvollziehbarem Sicherheitsniveau
-Gegen die zunehmende Bedrohung durch Cyberangriffe bietet die Norm IEC 62443 einen strukturierten Ansatz zur Bekämpfung und Minderung von Sicherheitslücken in industriellen Netzwerken.
-Um mit den eingesetzten Fernwartungsroutern konform zu sein hat die Firma MB connect line für Ihre Geräte die Security Guidelines herausgebracht.
-Angelika Moser 1. Juli 4 Min. Lesezeit
 Kontaktanfrage
 Namen eingeben
 E-Mail-Adresse eingeben

@@ -1,4 +1,4 @@
-# SC-1450 nodexon.com · home · https://nodexon.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1450 nodexon.com · home · https://nodexon.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Nodexon - IOT Intergration, Cloud, Data Center Solution
 US & Canada Toll Free: +1 877 677 4040 | Contact Us | Login
 Solutions
@@ -18,8 +18,9 @@ Manufacturing
 Products
 Switches
 Data Center Switches Next generation high density 25/100G switches
-Core / Aggregation Switches 10G SFP + Full layer 3 manage core switches
-Access Switches Layer 2 + managed POE++ with SFP+ uplink switches
+Enterprise Switches 10G SFP + Full layer 3 manage core switches
+SMB Switches Layer 2 + managed POE++ with SFP+ uplink switches
+Web Managed Switches 10G SFP+ Web Smart PoE Switches
 Industrial Switches 10/100/1000 Base-T 4GE SFP switches
 Wireless Devices
 Indoor Wireless Access Points WIFI-6 Dual-Band indoor multistream AP
@@ -86,8 +87,9 @@ Manufacturing
 Products
 Switches
 Data Center Switches Next generation high density 25/100G switches
-Core / Aggregation Switches 10G SFP + Full layer 3 manage core switches
-Access Switches Layer 2 + managed POE++ with SFP+ uplink switches
+Enterprise Switches 10G SFP + Full layer 3 manage core switches
+SMB Switches Layer 2 + managed POE++ with SFP+ uplink switches
+Web Managed Switches 10G SFP+ Web Smart PoE Switches
 Industrial Switches 10/100/1000 Base-T 4GE SFP switches
 Wireless Devices
 Indoor Wireless Access Points WIFI-6 Dual-Band indoor multistream AP

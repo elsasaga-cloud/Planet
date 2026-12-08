@@ -1,4 +1,5 @@
-# SB-674 noxel.pl · feed_auto · https://noxel.pl/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-674 noxel.pl · feed_auto · https://noxel.pl/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+Tue, 08 Dec 2026 07:34:54 +0000	Zestawy do monitoringu Dahua – kamery i monitoring Dahua	https://noxel.pl/zestawy-do-monitoringu-dahua-kamery-i-monitoring-dahua/
 Mon, 30 Nov 2026 14:22:15 +0000	Zestaw monitoringu IP – kamera, rejestrator i zestaw kamer	https://noxel.pl/zestaw-monitoringu-ip-kamera-rejestrator-i-zestaw-kamer/
 Fri, 24 Apr 2026 09:26:40 +0000	Jaka kamera na działkę? Ranking kamer do monitoringu zewnętrznego – jak wybrać kamerę na działkę bez prądu i internetu?	https://noxel.pl/jaka-kamera-na-dzialke-ranking-kamer/
 Mon, 21 Jul 2025 12:42:48 +0000	Kamera nie nagrywa na kartę SD – rozwiązanie problemu	https://noxel.pl/kamera-nie-nagrywa-na-karte-sd-rozwiazanie-problemu/
@@ -8,4 +9,3 @@ Fri, 30 May 2025 09:13:30 +0000	Wideodomofon IP – nowoczesna kontrola dostępu
 Mon, 26 May 2025 11:51:40 +0000	Jaki router Wi-Fi do domu? Wybierz sprzęt idealny do swojego mieszkania!	https://noxel.pl/jaki-router-wi-fi-do-domu-wybierz-sprzet-idealny-do-swojego-mieszkania/
 Sat, 08 Apr 2023 09:44:40 +0000	Szafa rack 19″ i 10″. Praktyczny przewodnik dla początkujących i profesjonalistów	https://noxel.pl/dlaczego-szafa-rack-19-to-must-have-w-kazdej-serwerowni/
 Tue, 14 Mar 2023 09:44:06 +0000	Kamera do obserwacji zwierząt. Zobacz, co robi Twój pupil, gdy Cię nie ma!	https://noxel.pl/kamera-do-obserwacji-zwierzat/
-Tue, 14 Feb 2023 09:42:41 +0000	Niania elektroniczna Wi-Fi – na co zwrócić uwagę przy zakupie?	https://noxel.pl/niania-elektroniczna-wi-fi-na-co-zwrocic-uwage-przy-zakupie/

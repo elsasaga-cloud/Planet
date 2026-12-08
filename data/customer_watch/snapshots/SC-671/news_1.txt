@@ -1,4 +1,4 @@
-# SC-671 Leader Optec · news_1 · https://leaderoptec.com/news · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-671 Leader Optec · news_1 · https://leaderoptec.com/news · fetched 2026-12-08T13:27:02Z · HTTP 200
 News | Leader Optec
 Skip navigation and jump to content
 Leader Optec
@@ -50,10 +50,6 @@ New from Sumitomo: FC-7LS Optical Fibre Cleaver
 As an official distributor of Sumitomo products, we are excited to add the new FC-7LS Fibre Cleaver to our range. Engineered for precision and convenience, this Cleaver is an essential addition to any technician's toolkit.
 Read the story
 about New from Sumitomo: FC-7LS Optical Fibre Cleaver
-Leader Optec Achieves ISO:9001 Recertification
-We are proud to announce that Leader Optec has successfully achieved ISO:9001 recertification. This significant accomplishment underscores our unwavering commitment to quality and excellence in all aspects of our operations.
-Read the story
-about Leader Optec Achieves ISO:9001 Recertification
 Mental Health First Aider Certification
 Leader Optec is delighted to announce that Laurie Summers, our HR Director, has recently completed Mental Health First Aider (MHFA) training with MHFA England.
 Read the story
@@ -77,6 +73,10 @@ Supporting Biodiversity In The Local Area
 Our local tree nursery documents impressive results in 2023 following volunteer contribution.
 Read the story
 about Supporting Biodiversity In The Local Area
+New Product Line
+Introducing Active Optical Cables (AOCs), a high-performance, cost-effective interconnect solution for fibre cable installations.
+Read the story
+about New Product Line
 Pagination
 Back
 Page 1 of 2

@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -120,7 +120,7 @@ Nonprofit Organization
 Environmental Agency
 Billboard Rental
 Photography
-Bike Leasing
+Bike Shop
 Software Reseller
 Browse all Industries ⟶
 Community
@@ -176,9 +176,12 @@ Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1822 result(s)
+1823 result(s)
 Loading...
-1822 result(s)
+1823 result(s)
+Business Hacks
+Smarter Year-End Workflows for Wholesale & Manufacturing
+December 7, 2026
 Customer Reviews
 Paket24 GmbH in Germany: Once a jumble of data, now a reliable data structure thanks to Odoo
 December 4, 2026
@@ -211,9 +214,6 @@ Odoo ERP for Polish businesses: take back control of sales, inventory, and produ
 December 1, 2026
 Customer Reviews
 Built for Flight, Backed by Clarity: Orbital UAV and Odoo
-November 30, 2026
-Customer Reviews
-Pesados Maipú Drives Its Digital Transformation and Connects Its E-commerce with Odoo
 November 30, 2026
 1
 2

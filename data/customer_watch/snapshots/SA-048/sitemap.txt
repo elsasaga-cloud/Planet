@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · sitemap · https://www.ekhalas.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SA-048 ekhalas.com · sitemap · https://www.ekhalas.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://www.ekhalas.com/
 	https://www.ekhalas.com/about-us/
 	https://www.ekhalas.com/shop/

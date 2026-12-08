@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-12-06T14:00:03+00:00	Acil Stop PLC İle Yapılır mı? Neden Standart PLC'ye Bırakılmaz?	https://www.youtube.com/shorts/VWWlF6NyJGw
 2026-12-04T14:00:30+00:00	PLC Mühürleme Nedir? Start Bırakılınca Motor Neden Durmaz?	https://www.youtube.com/shorts/HKm9Em7fy8k
 2026-12-02T14:00:33+00:00	PLC Bellek Adresleme Nedir? PLC Bilgiyi Nerede Tutar?	https://www.youtube.com/shorts/EI9Gd3eJwg4

@@ -1,4 +1,4 @@
-# SB-370 wildix.com · feed_auto · https://www.wildix.com/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-370 wildix.com · feed_auto · https://www.wildix.com/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Tue, 01 Dec 2026 12:29:15 +0000	Wildix Holds Its First Global Partner Advisory Board in London	https://www.wildix.com/global-partner-advisory-board-london/
 Thu, 05 Nov 2026 18:54:18 +0000	Beyond Telephony: How Challenger Business Communications Turns AI‑Driven Communications into Business Advantage	https://www.wildix.com/challenger-business-communications-partner-story/
 Tue, 06 Oct 2026 10:55:56 +0000	Wildix Certified to ISO/IEC 27001, 27017 and 27018 Across Information Security, Cloud Security and Privacy	https://www.wildix.com/wildix-iso-27001-27017-27018-certification/

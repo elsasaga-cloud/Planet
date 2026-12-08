@@ -1,4 +1,4 @@
-# SC-700 amc-systeme.de · home · https://www.amc-systeme.de/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-700 amc-systeme.de · home · https://www.amc-systeme.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 AMC - Analytik & Messtechnik GmbH Chemnitz - AMC
 Navigation überspringen
 Startseite
@@ -211,12 +211,12 @@ tionstechnik
 Zurück
 Vorwärts
 AMC News
+Wir machen Maschinenzustände und Energieverbrauch via Funkübertragung sichtbar
+Noise, Vibration & Harshness (NVH)
+Neue Multifunktions-DAQ-Karten für präzise Niederspannungsmessungen und hohe Kanalanzahl
+Industrie Monitore der FPM-300S-Serie mit USB-C für Visualisierung an lichtstarken Standorten und im Außenbereich
 Kompakte 10G L3-Switches der EKI-8700-Serie für industrielle Netzwerke
 19 Zoll Messsysteme für die Mess- und Prüftechnik
-Wichtige Produktabkündigungen und Sicherheitsmeldungen – mit AMC bleiben Sie auf dem Laufenden
-LoRaWAN-Netzverknüpfung für flächendeckende Anlagenüberwachung (LNS) mit Chirpstack/The Things Network
-Neuer dydaqlog-E IIoT-Datenlogger: flexibel messen, intelligent vernetzen
-GPU-gestützte Computing Box für modulare Touch-Panel-IPCs und industrielle Edge-KI-Anwendungen
 AMC - Ihr Partner seit 1990!
 AMC - Analytik & Messtechnik GmbH Chemnitz ist Ihr Systemhaus für Mess-, Steuerungs- und Automatisierungstechnik aus Chemnitz in Sachsen. Wir stehen Ihnen seit 1990 als leistungsstarker, kompetenter und erfahrener Partner mit bewährten und innovativen Produkten und Systemlösungen zur Seite.
 Zum umfangreichen Lieferprogramm von AMC gehören Produkte für die Messtechnik und Prüftechnik sowie für die Steuerungstechnik und Automation mit folgenden Schwerpunkten:

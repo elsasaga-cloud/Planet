@@ -1,121 +1,102 @@
-# SB-427 longlinenetwork.com · home · https://www.longlinenetwork.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
-Anasayfa | Longline Network
-Sfp Transceiver 100G QSFP28
-100G CFP/CFP2/CFP4
-40G QSFP+
-25G SFP28
-10G SFP+/XFP
-Nic Solutions Introduction Industrial Automation PoE Ethernet Solutions
-Non-PoE Ethernet Solutions
-Server Ethernet Server Fiber Ethernet Solutions
-Server Copper Ethernet Solutions
-FTTD Ethernet 1 Gigabit FTTD Ethernet Solutions
-10 Gigabit FTTD Ethernet Solutions
-100M FTTD Ethernet Solutions
-Media Converter 10/100M Media Converter
-10/100/1000M Gigabit
-10G Media Converter
-Cable Solutions Fiber Optic Cable
-Fiber Optic Patchcord
-PLC/FBT Splitter
-Switch L2 Managed Switch
-L3 Managed Switch
-POE Switch
-Aggregation Switch
-Industrial Switch Managed Industrial Switch
-Unmanaged Industrial Switch
-Şirket Hakkımızda
-Arıza Takip
-Kurumsal Doküman
+# SB-427 longlinenetwork.com · home · https://www.longlinenetwork.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+SFP Modül, Network Switch ve Fiber Optik Çözümler | Longline Network
+Tüm Ürünler
 Blog
-İletişim
-Store
-YÜKSEK KALİTE
-YÜKSEK HIZ
-Longline, kaliteli ve yüksek performanslı
-Network çözümleriyle, kolaylaştırıcı ve yüksek hızlı
-teknolojisiyle projelerinizde katma değer oluşturmaya
-devam ediyor.
-NETWORK CARD
-SFP TRANSCEIVER
-YÜKSEK KALİTE YÜKSEK HIZ
-Longline, kaliteli ve yüksek performanslı Network çözümleriyle, kolaylaştırıcı ve
-yüksek hızlı teknolojisiyle projelerinizde katma değer oluşturmaya devam ediyor.
-SFP TRANSCEIVER
-Longline SFP, 10G, 25G, 40G, 100G, 200G ve 400G
-yüksek hızlı optik alıcı-verici üretimi
-Ürünleri İncele
-NIC SOLUTIONS
-INTRODUCTION
-Profesyonel ethernet çözümleri,
-arayüz ethernet adaptörleri üretimi
-Ürünleri İncele
-MEDIA CONVERTER
-10/100M Media, 10/100/1000M Gigabit, 10G
-Media Converter üretimi
-Ürünleri İncele
-CABLE SOLUTIONS
-Fiber Patch Cord, Fiber Cable, PLC Splitter
-fiber optik kablo üretimi
-Ürünleri İncele
-Sfp Transceiver
-10G, 25G, 40G, 100G, 200G ve 400G yüksek hızlı optik alıcı-verici üretimi
-Detaylı Bilgi İçin Tıklayınız
-Nic Solutions Introduction
-Profesyonel ethernet çözümleri, arayüz ethernet adaptörleri üretimi
-Detaylı Bilgi İçin Tıklayınız
-Media Converter
-10/100M Media, 10/100/1000M Gigabit, 10G Media Converter üretimi
-Detaylı Bilgi İçin Tıklayınız
-Cable Solutions
-Fiber Patch Cord, Fiber Cable, PLC Splitter fiber optik kablo üretimi
-Detaylı Bilgi İçin Tıklayınız
-Bazı Ürünlerimiz
-FC/UPC-FC/UPC SM SX 2.0mm LSZH 5M
-LC PC SM SX Optical Patchcord
-1000M Media Converter
-12 Core Pigtal With SC/UPC MM 5m Long LSZH Fan Out 50cm
-SFP28 SR LL
-FC/UPC-FC/UPC MM DX 2.0mm LSZH 15M
-1X4 Fiber Optic PLC Splitter With LC/UPC 2.0mm
-12 Core Pigtal With LC/UPC MM 5m Long LSZH Fan Out 100cm
-SFP+ LL-2
-SFP Modül Hangi Parçalardan Oluşur?
-Blog
-Unmanaged Industrial Switch
-Managed Industrial Switch
-Industrial Switch
-SFP 1.6T Optik Modüllerle Geleceğin Yüksek Hızlı Ağ Altyapısı
-100G QSFP28 Optik Modüller Hakkında Sıkça Sorulan Sorular
-40G SFP’nin Özellikleri ve Avantajları
-İşletmeniz İçin En İyi 1G Çözüm GLC-LH-SMD Modülleri
-SFP Modüllerinin Bakımı ve Sorun Giderme
-XFP ve SFP+ arasındaki fark nedir?
-SFP Transceiver Modüller Hakkında Merak Edilenler
-Şirket
+Teknik Destek
 Hakkımızda
-Kurumsal Doküman
-Arıza Takip
-Blog
 İletişim
-Download
-Longline Network
-Sfp Transceiver
-Nic Solutions Introduction
+EN
+LONGLINE NETWORK
+Geleceğin Bağlantı Teknolojileri
+Profesyonel network altyapıları için yüksek performanslı switch ve optik modül çözümleri.
+Tüm Ürünleri Keşfet →
+Teknik Destek
+Ürün ve proje desteği
+Geniş Ürün Portföyü
+Network ve optik çözümler
+Teknik Dokümantasyon
+Datasheet ve ürün bilgileri
+Kurumsal Satış
+Proje bazlı teklif sistemi
+Ürün Kategorileri
+Network Switchleri Optik Modüller Media Converter Fiber Optik Kablolar
+Network Switchleri
+Masaüstü Switchler
+Tüm ürünleri görüntüle →
+Yönetilemeyen Switchler
+Tüm ürünleri görüntüle →
+Yönetilebilir Switchler
+Tüm ürünleri görüntüle →
+PoE Switchler
+Tüm ürünleri görüntüle →
+Endüstriyel Switchler
+Tüm ürünleri görüntüle →
+Optik Modüller
+100M – 10G Optik Modüller
+100M SFP Modüller
+1G SFP Modüller
+10G SFP+ Modüller
+Tüm ürünleri görüntüle →
+25G – 50G Optik Modüller
+25G Optik Modüller
+40G Optik Modüller
+50G Optik Modüller
+Tüm ürünleri görüntüle →
+100G – 800G Optik Modüller
+100G Optik Modüller
+200G Optik Modüller
+400G Optik Modüller
+800G Optik Modüller
+Tüm ürünleri görüntüle →
 Media Converter
-Cable Solutions
-İletişim
-info@longlinenetwork.com
-0 (212) 321 75 15
-0 (212) 321 75 14
-Kartaltepe Mah. Hakan Sok. Longline Plaza No:18, 34040 Bayrampaşa/İstanbul
-Facebook
-Twitter
-LinkedIn
-Instagram
-YouTube
-Longlinenetwork.com Dijital Çözüm Ortağı by Timsah Ajans
-Menü
-☎
-Hemen Ara
-WhatsApp'tan Fiyat Al
+10/100M Media Converter
+Tüm ürünleri görüntüle →
+Gigabit Media Converter
+Tüm ürünleri görüntüle →
+10G Media Converter
+Tüm ürünleri görüntüle →
+Fiber Optik Kablolar
+Fiber Optik Patch Cord
+Tüm ürünleri görüntüle →
+Öne Çıkan Ürünler
+Tüm Ürünler →
+Longline Switch
+LNG30424GE-MANAGED
+24 Port Gigabit PoE Switch, 4 Gigabit Uplink + 4 SFP, Yönetilebilir
+Ürünü Görüntüle →
+Longline SFP
+QSFP-100G-LR4-LL
+100G QSFP28 LR4, 1310 nm, 10 km, LC Duplex
+Ürünü Görüntüle →
+Longline Media Converter
+LNG-10GBMCSFP
+10G RJ45 - SFP+ Media Converter
+Ürünü Görüntüle →
+Longline Fiber Cable
+HD-SMFULCDX-LL
+1 m LC UPC - LC UPC Flat Clip Uniboot Duplex OS2 Fiber Optik Patch Kablo
+Ürünü Görüntüle →
+Markalarımız
+Longline Switch
+Ürünleri Keşfet → Longline SFP
+Ürünleri Keşfet → Longlife SFP
+Ürünleri Keşfet → Longline Media Converter
+Ürünleri Keşfet → Longline Fiber Cable
+Ürünleri Keşfet →
+Bilgi Merkezi
+Ağ teknolojileri, ürün rehberleri ve teknik makaleler.
+Tüm Makaleler →
+Optik Modüller
+SFP, SFP+ ve QSFP Arasındaki Farklar
+SFP, SFP+, SFP28, QSFP+ ve QSFP28 modül ailelerini hız, port uyumu ve fiber bağlantı açısından karşılaştırın.
+Devamını Oku →
+Fiber Optik
+Single Mode ve Multi Mode Fiber Optik Kablo Farkları
+OS2, OM3 ve OM4 fiber türlerini, optik modül uyumunu ve bağlantı kayıp bütçesini karşılaştırın.
+Devamını Oku →
+Media Converter
+Media Converter Nedir? Fiber ve Bakır Ağlar Nasıl Bağlanır?
+Ethernet media converter kullanımını, fiber bağlantı tiplerini, hız uyumunu ve doğru cihaz seçimini inceleyin.
+Devamını Oku →
+Longline Network · İletişim · Gizlilik Politikası
+×

@@ -1,4 +1,4 @@
-# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Bulk Fiber Internet, TV and Phone for Florida Communities | Broadstar
 Skip to content
 Menu
@@ -178,6 +178,7 @@ Board Member
 Property Manager
 Owner or Developer
 Other
+Units Email known)
 Number of Units *
 Property Location * --- Select Choice ---
 West Palm Beach area
@@ -188,7 +189,6 @@ Punta Gorda area
 Panama City / Panhandle
 Other Florida
 Outside Florida
-Name Name Community
 Services of Interest Internet
 BroadStreamTV
 Phone

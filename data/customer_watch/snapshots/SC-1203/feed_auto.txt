@@ -1,2 +1,2 @@
-# SC-1203 lapistechnologies.in · feed_auto · https://lapistechnologies.in/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-1203 lapistechnologies.in · feed_auto · https://lapistechnologies.in/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Wed, 09 Apr 2025 09:40:55 +0000	Lapis Technologies unveils LG Business Innovation Centre in Hyderabad	https://lapistechnologies.in/lg-experience-cente/

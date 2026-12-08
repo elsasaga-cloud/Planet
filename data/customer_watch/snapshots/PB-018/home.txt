@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · home · https://powerbizt.hu/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Főoldal - Biztonságtechnikai Nagykereskedelmi Áruház
 value && Livewire.dispatch('category:selected', { category_id: value }))"
 x-on:force:open.window="forceOpen = $event.detail.open"
@@ -216,13 +216,21 @@ BELÉPTETŐRENDSZERT KERES?
 MECHANIKUS BELÉPTETŐRENDSZERT KERES?
 Új videók
 Összes
+Látványos dashboard a SmartCenterben – Techson VideoLatte Extra
 E-térkép műholdas térképpel és tervrajzokkal – Techson VideoLatte Extra
 Porta és recepció video-kaputelefonokkal – Techson VideoLatte Extra
 Rendszámok és parkolókezelés tíz percben – Techson VideoLatte Extra
 Hogyan segítsük a megfigyelőrendszer kezelőit az SOP-val? – Techson VideoLatte Extra
-Bemutkozik a Hikvision HikConnect 7
 Legfrissebb cikkek
 Összes
+Direkt rögzítés fúrás és dübelezés nélkül – Hogyan csökkenthető a szerelési idő?
+A kábel- és védőcsőnyomvonalak kialakításánál már rögzítési pontonként néhány másodperc megtakarítása is jelentősen csökkentheti a szerelési időt. Cikkünkben bemutatjuk, hogyan egyszerűsíthetők a rögzítési munkafolyamatok a CELO FORCE ONE+ gázos szegbelövővel, milyen szempontokat érdemes figyelembe venni a rögzítőelemek kiválasztásakor, és mikor jelenthet a direkt rögzítés idő- és költségmegtakarítást a kivitelezők számára.
+Tovább
+2026. 12. 08.
+GLOBAL FIRE – OWL felügyeleti szoftver a Chamelon Network hálózatban
+Global Fire Equipment (GFE) OWL felügyeleti szoftver használata a CHAMELEON Network hálózatban. Az OWL könnyen kezelhető, magas minőségű grafikus szoftver, a felülete teljes áttekintést nyújt a teljes Chameleon Network tűzjelző hálózatról, így a felhasználók valós időben követhetik nyomon a tűzjelző központok állapotát.
+Tovább
+2026. 12. 07.
 Hikvision beléptetés és parkolási díjkezelés
 A parkolók hatékony üzemeltetésében egyre fontosabb szerepet kapnak az automatizált járműbeléptetési és parkoláskezelési megoldások. A Hikvision rendszámfelismerő kamerái, beléptetőeszközei és szoftveres megoldásai az automatikus járműazonosítástól a jogosultságok ellenőrzésén át a parkolási díjak kezeléséig számos üzemeltetési feladatot támogathatnak. Cikkünkben bemutatjuk, hogyan alakíthatók ki a különböző helyszínek igényeihez igazodó parkolásmenedzsment-rendszerek.
 Tovább
@@ -235,14 +243,6 @@ Paradox M széria – Legújabb fejlesztések
 A Paradox M széria hamarosan újabb eszközökkel bővül. Az X45 és X46 hibrid központok nagyobb rendszerkapacitást és fejlett bővítési lehetőségeket kínálnak, akár ipari környezetben is. Az újdonságok között a HD10 PoE kamera és az SR40M szirénacsalád is bemutatkozik, tovább bővítve az M rendszer alkalmazási lehetőségeit.
 Tovább
 2026. 11. 26.
-Optikai hálózatok – Mikor nem elegendő a hagyományos rézkábelezés?
-A hagyományos rézkábelezés nem minden esetben elegendő a nagyobb biztonságtechnikai rendszerek hálózati igényeinek kiszolgálására. Az optikai hálózatok nagy távolságokon is gyors és stabil adatátvitelt biztosítanak, de mikor érdemes ezt a megoldást választani? Cikkünkben bemutatjuk az optikai kábelezés előnyeit, korlátait és a tervezés legfontosabb szempontjait.
-Tovább
-2026. 11. 24.
-GLOBAL FIRE – CHAMELOEN NETWORK – Új funkció a GF világában, Új Chameleon Connector és FW!
-A Chameleon Network egy elosztott intelligenciájú és az objektum méretéhez rugalmasan alakítható hálózat, melybe Global Fire új generációs tűzjelző központjait és bővítőit fűzhetjük össze, ezzel költséghatékony elemek bevonásával hozhatunk létre akár 128 hurokból álló rendszert is. Így a hálózat egyik legnagyobb előnye, hogy ha egy központ meghibásodik mindegyik központ jelezni fogja, de a rendszer tovább működik. Egy hálózat 32 eszközt tartalmazhat. melynek része lehet a GEKKO, OCTO+ központ, a NODE+ bővítő és a Chameleon Repeater másodkezelő is.
-Tovább
-2026. 11. 23.
 Elérhetőség
 Tájékoztatjuk Önöket, hogy a POWER Biztonságtechnikai Kft. nagykereskedés, így csak telepítőket és viszonteladókat áll módunkban kiszolgálni. Megértésüket köszönjük.
 info@powerbizt.hu

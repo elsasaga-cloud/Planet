@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Blog da Trama | Um canal cheio de Comunicação e Conteúdo Blog da Trama | Um canal cheio de Comunicação e Conteúdo
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -74,18 +74,6 @@ Blog
 Últimas da Trama
 Pesquise no blog
 Todas as categorias
-Eventos
-Consumo
-Inbound Marketing
-Infográfico
-Assessoria de Imprensa
-Revistas e Jornais Corporativos
-marketing de conteúdo
-Inteligência Artificial
-Publicações Dirigidas
-Endomarketing
-Voluntariado
-Diversidade
 Educação
 Criação e Design
 Vídeos
@@ -131,7 +119,23 @@ Mídias Sociais
 Produção de Conteúdo
 Opinião Pública
 Videocast Diálogos
-Criação e Design Tendências de design 2027: 7 estilos para inspirar sua marca
+Eventos
+Consumo
+Inbound Marketing
+Infográfico
+Assessoria de Imprensa
+Revistas e Jornais Corporativos
+marketing de conteúdo
+Inteligência Artificial
+Publicações Dirigidas
+Endomarketing
+Voluntariado
+Diversidade
+Prêmios Grupo Trama Reputale vence Brasil Digital Awards 2026
+Agência conquista prêmio na categoria Gestão de Mídias Sociais com case desenvolvido para a Fundação Grupo Volkswagen, que colocou histórias reais no centro da comunicação sobre mobilidade social.
+8 dezembro 2026 | Grupo Trama Reputale
+Criação e Design
+Tendências de design 2027: 7 estilos para inspirar sua marca
 Conheça oito tendências de design gráfico para 2027, da cor do ano Pantone às colagens digitais. Veja como usar essas ideias na comunicação da sua marca.
 4 dezembro 2026 | Grupo Trama Reputale
 Prêmios
@@ -142,11 +146,11 @@ Marketing Digital
 Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
 A busca com IA está mudando como as pessoas encontram informações sobre marcas. Entenda como SEO, AEO e GEO se complementam e o que sua empresa pode fazer para melhorar sua visibilidade e garantir informações claras e confiáveis nas respostas das IAs.
 30 novembro 2026 | Isadora Toledo
-Prêmios
-Grupo Trama Reputale é finalista do Brasil Digital Awards 2026
+Prêmios Grupo Trama Reputale é finalista do Brasil Digital Awards 2026
 Case desenvolvido com a Fundação Grupo Volkswagen concorre na categoria Gestão de Mídias Sociais, com uma estratégia que ampliou a visibilidade da mobilidade social e o acesso a oportunidades.
 23 novembro 2026 | Grupo Trama Reputale
-Comunicação Interna Diversidade nas empresas: o papel da Comunicação Interna
+Comunicação Interna
+Diversidade nas empresas: o papel da Comunicação Interna
 Grandes empresas estão revendo suas políticas de diversidade e inclusão. Como a Comunicação Interna pode ajudar a proteger esses compromissos e fortalecer a cultura organizacional?
 16 novembro 2026 | Michel Baptista
 Inteligência Artificial
@@ -157,18 +161,14 @@ Digital
 Foi feito por IA? O que o AI slop revela sobre a comunicação da sua empresa
 O excesso de conteúdo gerado por inteligência artificial já afeta a confiança nas marcas. Entenda os limites da detecção e por que a criatividade humana ganha importância nesse cenário.
 12 novembro 2026 | Veridiana Augusto dos Santos
-Eventos
-Grupo Trama Reputale participa do CONEXION 2026 sobre Marketing para Máquinas
+Eventos Grupo Trama Reputale participa do CONEXION 2026 sobre Marketing para Máquinas
 Sandra Bonani, diretora de Comunicação Integrada da agência, participa de painel sobre reputação das marcas na era dos agentes de inteligência artificial.
 11 novembro 2026 | Grupo Trama Reputale
-Prêmios Grupo Trama Reputale é finalista do Prêmio Agência de Relações Públicas do Ano 2026
-Case desenvolvido com o UNICEF destaca o papel da assessoria de imprensa na ampliação do debate sobre os direitos de crianças e adolescentes.
-10 novembro 2026 | Grupo Trama Reputale
 Anteriores
 Próximos
 Receba o boletim diálogos
 Newsletter semanal com curadoria de conteúdo desenvolvida por nós. Uma visão integrada e de futuro da comunicação. Assine.
-Comments
+LinkedIn
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *
@@ -178,7 +178,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-Company
+Name
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

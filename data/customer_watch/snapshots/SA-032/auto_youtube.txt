@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-12-03T13:32:14+00:00	4 Fanless Core i5 Industrial PCs on One 21.5″ KVM | 4-Port VGA Switching Test at STS_SUNDAR TECHNO	https://www.youtube.com/watch?v=ID3l88QFv1g
 2026-12-03T12:55:03+00:00	Siemens S7-300 to SCADA via Ethernet | ODOT-S7MPI V2 Gateway & STS RPC-680H_SUNDAR TECHNO SOLUTIONS	https://www.youtube.com/shorts/4o-54d0v6hg
 2026-12-03T08:09:32+00:00	Sugar Mill Juice Tank & Pump Monitoring, Wi-Fi Remote I/O with Pt100 | USR-IO424T-EWR _SUNDAR TECHNO	https://www.youtube.com/shorts/ykBaVwVk76E

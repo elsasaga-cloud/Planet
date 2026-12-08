@@ -1,4 +1,4 @@
-# SB-015 suministros-industriales.es · feed_auto · https://suministros-industriales.es/feed/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-015 suministros-industriales.es · feed_auto · https://suministros-industriales.es/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Wed, 02 Dec 2026 09:47:00 +0000	Automatización industrial en 2027: cómo mejorar una línea de producción sin sustituir toda la maquinaria	https://suministros-industriales.es/automatizacion-industrial-en-2027/
 Mon, 30 Nov 2026 09:44:58 +0000	Mantenimiento industrial de fin de año: qué revisar para empezar 2027 sin paradas inesperadas	https://suministros-industriales.es/mantenimiento-industrial-de-fin-de-ano/
 Mon, 02 Nov 2026 09:44:51 +0000	Actuadores eléctricos: 5 errores habituales al elegirlos para una instalación industrial	https://suministros-industriales.es/actuadores-electricos-5-errores-habituales-al-elegirlos/

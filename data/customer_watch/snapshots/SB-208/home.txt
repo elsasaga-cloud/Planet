@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-08T13:27:02Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,53 +66,41 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-TV-lattiateline 60–100" teleskooppinen, VESA 1000 x 600, 100 kg:n kuorma, korkeussäädettävä
-Erittäin suuri teleskooppinen TV-kärry...
-830,00 €
-Epson 35XL T3593 magenta patruuna
-Kuvaus: Epson 35XL - 20.3 ml - XL - magenta - alkuperäinen - mustepatruuna
-Mustekapasiteetti: 20.3...
-48,00 €
-Saatavilla 0 kpl
-Cat.6A Keystone Inline -liitin STP 17mm, metallia
-RJ45-liitin kytkentäkaapeleille, suojattu
-Cat.6A-luokan EA-kanava, 10...
-4,50 €
-Saatavilla 21 kpl
-Kytkentäkaapeli USB 2.0 Type-A uros - 5 pin kamera liitin V1.9 1.5m
-Tätä Delockin liitäntäkaapelia voidaan käyttää liittämään...
-6,50 €
-Neomounts DS15-540BL1 Tablet teline, musta
-Newstar DS15-540BL1 Neomounts on universaali tablet-teline 4,7" - 12,9" tableteille, joiden...
-45,00 €
-APC RBC12 akku kitti
-APC Replacement Battery Cartridge 12 Lyihyhappo malleihin P/N: DL5000RMT5U, SU2200R3BX120, SU2200R3IBX120, SU2200R3X106,
-SU2200R3X147, SU2200R3X152, SU2200R3X167, SU2200RM3U, SU2200RMI3U,
-SU2200RMUS, SU3000R3BX120, SU3000R3BX135, SU3000R3IBX120, SU3000RM3U,
-SU3000RMI3U, SU3000RMT3U, SU3000RMTX136, SU3000RMUS, SU5000I,
-SU5000R5IBX120, SU5000R5TBX114, SU5000R5TBX120, SU5000R5TBX135,
-SU5000R5TBXFMR, SU5000R5T-TF3, SU5000R5XLT-TF3, SU5000R5XLTXFMR,
-SU5000RMXLI5U, SU5000RMXLT5U, SU5000T, SU5000TX168, SU5000TXFMR...
-624,00 €
-Delock paneelikiinnike DC 5.5 x 2.1 mm naaras - uros, musta
-Tämä Delockin DC-naarasliitin voidaan asentaa tai kaapeloida koteloon...
-8,20 €
--20 %
-Antennikaapeli 2xkulma 70dB uros naaras 10m
-Valkoinen
-2x suojaus
-11,90 €
-norm.
+Delock kuminen kaapeliholkki pyöreä Ø 25 mm musta 2 kpl
+Nämä Delockin pyöreät kaapeliläpiviennit varmistavat siistin ja...
+1,30 €
+Saatavilla 6 kpl
+CoreParts Dell 54.72Wh Li-Polymer 15.2V 3600mAh akku
+Dell yhteensopiva tarvikeakku. Takuu 1v. OEM osanumero: 1PP63, 4M1JN, 7FMXV, 9JM71, DEL532NB, HDGJ8, DELL Latitude 5320, Latitude...
+77,00 €
+CoreParts 48Wh Asus 6 Cell Li-ion 10.8V 4.4Ah akku
+HP yhteensopiva tarvikeakku. Takuu 1v. Yhteensopiva mm. Asus X Notebook Series X55,
+Asus R...
+59,00 €
+Riser Card Mini PCI Express > 1 x PCI
+Riser Card Mini PCI Express > 1 x PCI with flexible cable 13 cm left insertion his riser card by Delock enables the connection of...
+82,00 €
+Displayport - HDMI kaapeli 4K 60Hz 2m
+Liitetään tietokoneen Displayporttiin, toimii ainoastaan yhteen suuntaan.
+Resoluutio tuki...
 14,90 €
-alennus
-20 %
-säästö
-3,00 €
+Saatavilla 3 kpl
+Ethernetkaapeli Cat.6A U/UTP Fast Tracing 3,0 m
+Tällä verkkokaapelilla voidaan liittää erilaisia verkkolaitteita, esim. NIC...
+14,30 €
+Motorola TurboPower 68W USB-C seinälaturi
+TurboPower™-laturisarja tarjoaa tunteja virtaa muutamassa minuutissa. Valitse 125 W3, 68 W4...
+29,00 €
 Saatavilla 2 kpl
-Delock Keystone Module RJ45 jack > RJ45 jack Cat.6 UTP white
-Tätä Delockin moduulia voidaan käyttää kierrettyjen parikaapelien...
-2,90 €
-Saatavilla 10 kpl
+Delock LTE antenni SMA plug 2 dBi ympärisäteilevä liitäntäkaapelilla (RG-316U, 3 m) ulkokäyttöön musta
+Tämä Delockin...
+28,00 €
+BNC puristettava liitin
+BNC puristusliitin
+BNC-liitin analogisten signaalien, kuten videosignaalien, lähettämiseen
+75...
+2,60 €
+Saatavilla 20 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

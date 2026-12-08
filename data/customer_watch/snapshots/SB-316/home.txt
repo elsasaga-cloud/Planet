@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -195,20 +195,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-47891
-Wi-Tek Replacement Key for the WI-IOTBOX01/02/03 Range
+33667
+Provision-ISR Z8-37IPEN-4(LS): 4MP 37x PTZ DDA WDR Laser IR 800m IP67 6-222mm
 POA
 More Info
-13940
-Qolsys PowerManage Kit: 1x Hub, 1x 4 Button Remote, 1x Cam PIR, 2x Pet PIR's
+48460
+Wi-Tek WI-LTE113-O V2: 4G CAT6 Router, 1x 1000Mbps, RJ45, 24V PoE
 POA
 More Info
-58001
-ONETOP SH2500: Shear Lock For 90° Swing Doors, PTL, Monitored,12/ 24VDC 250Kg
+47873
+Wi-Tek WI-IOTBOX01 V3: O/D Cabinet 300x 400x 206.5mm, Fan, Tamper, IP65, IK10
 POA
 More Info
-47970
-Wi-Tek WI-PS305GH: 4x 1000Mbps PoE Ports + 1x 1000Mbps RJ45, 40W
+27200
+Nemesis Miniature 360° Flush Mount PIR:12-24VDC, Max 4m Mount Height, 7m Range
 POA
 More Info
 Products

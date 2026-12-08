@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-08T13:27:02Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -120,7 +120,7 @@ Cikkszám: PW-VI500 R1U
 Ár:
 54.600 Ft + ÁFA
 (69.342 Ft)
-2 db raktáron
+Előrendelhető
 db
 Kosárba
 Részletek

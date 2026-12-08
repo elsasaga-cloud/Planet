@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Grupo Trama Reputale | Agência de Comunicação Corporativa em SP Grupo Trama Reputale | Agência de Comunicação Corporativa em SP
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -103,6 +103,10 @@ Cada Passo Conta
 E Alguns de nossos clientes
 Veja todos os trabalhos
 ' Blog da Trama
+Prêmios
+Grupo Trama Reputale vence Brasil Digital Awards 2026
+Agência conquista prêmio na categoria Gestão de Mídias Sociais com case desenvolvido para a Fundação Grupo Volkswagen, que colocou histórias reais no centro da comunicação sobre mobilidade social.
+8 dezembro 2026
 Criação e Design
 Tendências de design 2027: 7 estilos para inspirar sua marca
 Conheça oito tendências de design gráfico para 2027, da cor do ano Pantone às colagens digitais. Veja como usar essas ideias na comunicação da sua marca.
@@ -111,10 +115,6 @@ Prêmios
 Grupo Trama Reputale é Agência de Relações Públicas do Ano 2026
 Agência conquista o Prêmio Conrerp 2026 com case desenvolvido em parceria com o UNICEF para ampliar a cobertura jornalística sobre os direitos de crianças e adolescentes.
 3 dezembro 2026
-Marketing Digital
-Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
-A busca com IA está mudando como as pessoas encontram informações sobre marcas. Entenda como SEO, AEO e GEO se complementam e o que sua empresa pode fazer para melhorar sua visibilidade e garantir informações claras e confiáveis nas respostas das IAs.
-30 novembro 2026
 Veja o blog completo
 Treinamentos em Comunicação Corporativa
 A competência comunicativa é cada vez mais exigida de todos os empregados e, principalmente, das lideranças. Oferecemos um amplo portfólio de treinamentos para melhorar o desempenho comunicacional do seu time. Atuamos com um casting de profissionais (mestres e doutores da USP, Top Voices do LinkedIn) altamente especializado em diversos temas.
@@ -124,7 +124,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-Comments
+Company
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

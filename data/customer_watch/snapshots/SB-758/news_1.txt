@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-08T13:27:02Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -119,6 +119,9 @@ Sale and delivery conditions
 Data protection policy
 For Slovakia and Czech Republic
 NEWS AND ARTICLES
+D38999 Connectors for Defence and Industry
+MIL-DTL-38999 connectors with M29504 optical termini provide rugged fiber optic connectivity for demanding applications in defence, aerospace and industrial environments.
+Read more
 Expanded Beam Connectivity for Data Centres
 Discover how 3M™ EBO ferrules and SENKO XBO EZ-Way™ connectors reduce sensitivity to contamination and mechanical wear, supporting reliable connectivity in high-density optical networks.
 Read more
@@ -207,7 +210,4 @@ Foss Fiber Optics Participates in India–Slovakia Defence Industry Hybrid Semin
 Foss Fibre Optics took part in the India–Slovakia Defence Industry Hybrid Seminar held on March 11, 2026. The event brought together companies from both countries to present their technologies and explore opportunities for cooperation in the defence sector.
 Read more
 Training at 3M: Expanded Beam Optical 3M™ EBO Connector
-Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The training gives Foss the competence to assemble and deliver these advanced connectors directly from our own production.
-Read more
-Foss Fibre Optics Presented at Enforce Tac 2026
-Foss
+Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 

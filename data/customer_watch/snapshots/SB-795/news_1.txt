@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-08T13:27:02Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -1544,7 +1544,6 @@ Catalog
 Contact Us
 News
 VesselOS
-Your privacy choices
 Country/region
 United States |
 USD
@@ -1593,3 +1592,9 @@ Ascension Island
 SHP
 £
 Australia
+AUD
+$
+Austria
+EUR
+€
+

@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -424,52 +424,45 @@ Zapytaj o cenę
 ›
 Nowości w ofercie
 Nowy
-Dostępne
-Organizacja kabli i akcesoria
-Pionowy organizer kabli 19" ROLINE 42U, zestaw lewy i prawy (para), czarny
-ROLINE
-26.21.0332
-763,19 zł
+Ostatnie sztuki w magazynie
+Kamery IP
+KAMERA WANDALOODPORNA IP DS-2CD2687G3-LIZS2UY/SL(2.8-12MM) Smart Hybrid Light ColorVu...
+Hikvision
+DS-2CD2687G3-LIZS2UY/SL(2.8-12MM)
+3 398,21 zł
 Dostawa:
-do piątku, 11.12
-3 szt.
-Maksymalna dostępna ilość: 3 szt. Większą ilość możemy sprowadzić na zapytanie.
-Zestaw pionowych organizerów kabli do szafy 19", wysokość 42UPara: element lewy i prawyUporządkowane prowadzenie kabli wzdłuż boków szafyŁatwiejszy dostęp do urządzeń, instalacja i serwisKolor czarny, w zestawie materiał montażowy
+do poniedziałku, 14.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rozdzielczość: max. 3840 × 2160 ; Przetwornik: 1/1.8 " ; Kąt widzenia: 112.3 ° ... 41.2 ° ; Zasięg oświetlacza światła białego (LED): 60 m ; Zasięg oświetlacza IR: 60 m ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ; Audio: Wbudowany mikrofon, Zgodność ze standardem AAC ; Zasilanie: PoE (802.3at), 12 V DC ;
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Kamery IP
+KAMERA WANDALOODPORNA IP DS-2CD2747G3-LIPTRZS2UY/SL(2.8-12) Smart Hybrid Light ColorVu...
+Hikvision
+DS-2CD2747G3-LIPTRZS2UY/SL(2.8-12)
+2 431,80 zł
+Dostawa:
+do poniedziałku, 14.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rozdzielczość: max. 2688 x 1520 ; Przetwornik: 1/1.8 " ; Obiektyw: - Motozoom ; Kąt widzenia: 112 ° ... 41 ° ; Zasięg oświetlacza IR: 40 m ; Zasięg oświetlacza światła białego (LED): 40 m ; Metoda kompresji obrazu: H.265+ ; Wejścia / wyjścia alarmowe: 1 / 1 ; Audio: Wejście na mikrofon zewnętrzny ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ;...
+Dodaj do koszyka
+Nowy
+Dostępne
+Klawiatury (manipulatory)
+KLAWIATURA DO CENTRALI ALARMOWEJ KM24G0500001 TELTONIKA
+SECOLink
+KM24G0500001
+408,45 zł
+Dostawa:
+do poniedziałku, 14.12
+9 szt.
+Maksymalna dostępna ilość: 9 szt. Większą ilość możemy sprowadzić na zapytanie.
+Wybrane funkcje: Niebieskie podświetlenie przycisków ;
 Dodaj do koszyka
 Nowy
 Dostępne
 Rejestratory i dyski
-DYSK DO REJESTRATORA HDD-ST2000VM003 2TB 24/7 PIPELINE SEAGATE
-Delta-Opti
-HDD-ST2000VM003
-952,48 zł
-Dostawa:
-do czwartku, 10.12
-20 szt.
-Maksymalna dostępna ilość: 20 szt. Większą ilość możemy sprowadzić na zapytanie.
-Pojemność: 2 TB ; Prędkość obrotowa: 5900 obr./min ; Format szerokości: 3.5 " ; Pamięć cache: 64 MB ; Średni czas dostępu: 9 ms ; Dedykowany do pracy ciągłej 24/7; Producent / Marka: Seagate ;
-Dodaj do koszyka
-Nowy
-Ostatnie sztuki w magazynie
-Piloty i sterowniki bezprzewodowe
-CZTEROKANAŁOWY PILOT REPLICATOR/PROXIMA PROXIMA
-Proxima
-REPLICATOR/PROXIMA
-335,77 zł
-Dostawa:
-do czwartku, 10.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-REPLICATOR/PROXIMA to zasilany bateryjnie nadajnik, który może radiowo zarejestrować parametry (numer seryjny, licznik emisji i kod przycisku) pilota bramowego jednej z popularnych dróg radiowych napędów bramowych.; Zakres częstotliwości: 433.92 MHz ; Własności pilota: 4 niezależne kanały ;
-Dodaj do koszyka
-Nowy
-Ostatnie sztuki w magazynie
-Narzędzia instalacyjne
-NITOWNICA Z OBROTOWĄ GŁOWICĄ SL-6-MR77 MR77 STANLEY
-STANLEY
-SL-6-MR77
-215,87 zł
-Dostawa:
-do czwartku, 10.12
-1 szt.
-Ma
+REJESTRATOR IP NVR4108HS-4KS3-L 8 KAN

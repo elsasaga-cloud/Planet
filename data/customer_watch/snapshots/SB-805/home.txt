@@ -1,4 +1,4 @@
-# SB-805 cctvspot.co.uk · home · https://cctvspot.co.uk/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-805 cctvspot.co.uk · home · https://cctvspot.co.uk/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 CCTV cameras, systems and dvr kits from Hikvision & Dahua - cctvspot.co.uk
 Menu
 Your Cart
@@ -51,6 +51,18 @@ Login
 Register
 Menu
 New from Turbo HD Hikvision
+Turbo HD cameras');""> Quickview
+Turbo HD cameras');" class="product-img ">
+New
+Brand: Hikvision
+Model: DS-2AE5225ITG
+Turbo HD cameras');">Hikvision DS-2AE5225ITG 2MP Turbo HD PTZ Camera, 25x Zoom, IR 150m
+The Hikvision DS-2AE5225ITG is a 2MP Turbo HD PTZ camera designed for outdoor surveillance applications that require flexible camera positioning, long..
+492.00€
+VAT excl:492.00€
+Add to Cart "> Add to Cart
+Ask Question ">
+Ask Question
 Turbo HD cameras');""> Quickview
 Turbo HD cameras');" class="product-img ">
 New
@@ -152,17 +164,6 @@ VAT excl:161.00€
 Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
-Turbo HD DVRs');""> Quickview
-Turbo HD DVRs');" class="product-img ">
-Brand: HiWatch by Hikvision
-Model: HWD-5108MH/T
-Turbo HD DVRs');">8CH Turbo HD DVR HiWatch HWD-5108MH/T by Hikvision
-8CH Turbo HD DVR HiWatch HWD-5108MH/T by Hikvision8-channel pentabrid HD-TVI/AHD/CVI/IP digital video recorderSupports 8 HD-TVI/AHD/CVI, analog or CVB..
-95.00€
-VAT excl:95.00€
-Add to Cart "> Add to Cart
-Ask Question ">
-Ask Question
 New from Dahua HD-CVI
 HD-CVI DVRs');""> Quickview
 HD-CVI DVRs');" class="product-img ">
@@ -180,7 +181,6 @@ Ask Question ">
 Ask Question
 HD-CVI DVRs');""> Quickview
 HD-CVI DVRs');" class="product-img ">
-New
 Brand: Dahua
 Model: XVR5116H-4KL-I3/T
 HD-CVI DVRs');">16ch 4K HD DVR Dahua XVR5116H-4KL-I3/T
@@ -192,7 +192,6 @@ Ask Question ">
 Ask Question
 HD-CVI DVRs');""> Quickview
 HD-CVI DVRs');" class="product-img ">
-New
 Brand: Dahua
 Model: XVR1B16-I/T
 HD-CVI DVRs');">16ch DVR Dahua XVR1B16-I/T
@@ -203,7 +202,6 @@ Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
 Quickview
-New
 Brand: Dahua
 Model: HAC-HFW1500TLM-IL-A-0360B
 Dahua HAC-HFW1500TLM-IL-A-0360B, 5MP, 3.6mm lens, IR 40m
@@ -214,7 +212,6 @@ Add to Cart "> Add to Cart
 Ask Question ">
 Ask Question
 Quickview
-New
 Brand: Dahua
 Model: HAC-HFW1801TLM-IL-A-0280B
 Dahua HAC-HFW1801TLM-IL-A-0280B, 8MP, 3.6mm lens, IR 40m
@@ -377,4 +374,4 @@ IP cameras');" class="product-img ">
 New
 Brand: Hikvision
 Model: DS-2CD2T47G3-LIY
-IP cameras');">Hikvision DS-2CD2T47G3-LIY 4MP ColorVu 3.0 IP Bullet Camer
+IP cameras');">Hikvision DS-2CD2T47G3-LIY 4MP ColorVu 3.0 IP Bullet 

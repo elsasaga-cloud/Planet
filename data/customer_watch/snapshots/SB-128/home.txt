@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -544,6 +544,16 @@ New products
 See all
 
 
+New
+FRITZ!Box 5630 Edition International 1x2.5G 3xG
+€431.23
+Routers
+
+
+
+
+
+Add to cart
 -35%
 New
 Implaser EX213N-20M Audible warning sign 42x42cm. 20m
@@ -627,22 +637,44 @@ Milesight MS-UC511-DI-868M - Remote control for 2 solenoides latch 12 V,…
 €361.79
 IoT LoRaWan
 More information
--35%
-New
-Milesight MS-UC502-868M - Acquisition of 2 analog 4-20 mA/0-10 V, 2 GPIO as DI,…
-€244.21
-€375.71
-IoT LoRaWan
-More information
 Featured products
 See all
 
 
 -35%
-Network Optix NX-PROFESSIONAL - Network Optix, NX-Professional, License to record 1 IP…
-€116.13
-€178.67
-IP solutions
+Hikvision Value DS-2CE72UF3T-E(2.8MM) - Hikvision Turret HDTVI camera Turret HDTVI PRO Range,…
+€79.23
+€121.90
+Dome
+
+
+
+
+
+Add to cart
+Comelit CR7721 HANDS-FREE CHRONOS MONITOR 4.3. 2 WIRE
+€148.50
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+Fujikura One Click Cleaner SC/SC2, FC, STfor 2.5mm connectors (APC & UPC)
+€52.27
+Tools
+
+
+
+
+
+Add to cart
+-35%
+Alcad MVC-141 Hands-free 4.3'' enara monitor captur
+€144.36
+€222.10
+Video intercoms/intercoms
 
 
 
@@ -660,37 +692,20 @@ Detectors
 
 
 Add to cart
--35%
-Paradox DCTXP2 Magnetic contact via 2 zone radio. EN50131 Grade 2
-€36.64
-€56.37
-Magellan
+Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
+€179.95
+Satellite
 
 
 
 
 
 Add to cart
--45%
-Bticino 346870. Video amplifier, for video installations with non-twisted cable and small section, where the…
-€67.92
-€123.49
+-40%
+Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
+€80.59
+€134.31
 Accessories
-More information
--35%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€144.36
-€222.10
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
-Comelit 4680C SIMPLEBUS AUDIO/VIDEO GROUP 1
-€215.99
-Video intercoms/intercoms
 
 
 
@@ -698,9 +713,9 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Risco KTRW132SPS000B Power supply for Agility.
-€69.21
-€106.48
+Risco RWX73M86800D Magnetic contact and transmitter via…
+€43.68
+€67.20
 Risco
 
 
@@ -708,9 +723,11 @@ Risco
 
 
 Add to cart
-Formuler Z11 Pro BT1 Receiver Media Streamer 4K Android OTT with Bluetooth Voice Remote Control
-€141.99
-Android TV / IPTV
+-35%
+Hikvision DS-PDSMK-S-WE Photoelectric smoke detector via radio…
+€65.23
+€100.36
+Detectors
 
 
 
@@ -718,19 +735,10 @@ Android TV / IPTV
 
 Add to cart
 -35%
-Anker - Eufy EUFY-ALARM-SMOKE-E10 - Eufy Smoke Detector E10, Wireless 868 MHz, Compatible…
-€46.13
-€70.97
-SmartHome / home automation
-
-
-
-
-
-Add to cart
-Comelit 6701W MINI MONITOR WITH SIMPLEBUS2 HEADPHONE
-€90.99
-Video intercoms/intercoms
+Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
+€78.38
+€120.59
+Detectors
 
 
 
@@ -864,4 +872,5 @@ PrestaShop
 Personalize the content of the website based on your browsing.
 30 days
 Allow
-Preference
+Preferences
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region 

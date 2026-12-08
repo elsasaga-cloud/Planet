@@ -1,4 +1,4 @@
-# SC-2513 microtech.net.pk · home · https://microtech.net.pk/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-2513 microtech.net.pk · home · https://microtech.net.pk/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Tech Solutions & Networking in Pakistan | Microtech - 1997
 +923399906003
 Support
@@ -247,7 +247,7 @@ Read more
 GigaBeam Plus
 Rated 0 out of 5
 Read more
-airMAX Sector
+airMAX ac
 Rated 0 out of 5
 Ubiquiti UniFi
 Rated 0 out of 5
@@ -383,4 +383,4 @@ Trusted by ISPs & Enterprises : Decades of experience in ICT.
 Complete Solutions : Pre-sales consultancy, aggressive pricing, and after-sales support.
 📞 Call to Action
 Looking for ICT solutions, networking devices, fiber optic systems, or security solutions in Pakistan ?
-👉 Contact Microtech Inc. today and explore products from 13+ global brands —all backed by local warranty, technical sup
+👉 Contact Microtech Inc. today and explore products from 13+ global brands —all backed by local warranty, technical support

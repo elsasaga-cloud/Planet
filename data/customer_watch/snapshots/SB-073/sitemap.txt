@@ -1,4 +1,4 @@
-# SB-073 ANB rimex · sitemap · https://anb-rimex.be/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-073 ANB rimex · sitemap · https://anb-rimex.be/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-08-25	https://anb-rimex.be/fr/
 2022-11-20	https://anb-rimex.be/fr/nouvelles/
 2023-09-21	https://anb-rimex.be/fr/nouvelles/anb-rimex-dahua/
@@ -66,12 +66,13 @@
 2026-06-15	https://anb-rimex.be/fr/produits/controle-dacces/
 2026-06-15	https://anb-rimex.be/fr/produits/videophonie-vdp/
 2026-06-15	https://anb-rimex.be/fr/produits/applications-logiciels/
-2026-06-15	https://anb-rimex.be/nl/
+2026-12-07	https://anb-rimex.be/nl/
 2023-12-01	https://anb-rimex.be/nl/nieuws/
 2023-12-01	https://anb-rimex.be/nl/nieuws/anb-rimex-dahua/
 2023-12-01	https://anb-rimex.be/nl/nieuws/integratie-cameras-ai/
 2024-10-21	https://anb-rimex.be/nl/nieuws/une-nouvelle-image-qui-refletent-mieux-nos-engagements-envers-nos-clients/
 2026-08-25	https://anb-rimex.be/nl/nieuws/world-cup-event-%C3%A0-louvain/
+2026-12-08	https://anb-rimex.be/nl/nieuws/keywop/
 2026-06-15	https://anb-rimex.be/nl/oplossingen/
 2024-10-21	https://anb-rimex.be/nl/oplossingen/alarmsystemen/
 2024-10-21	https://anb-rimex.be/nl/oplossingen/toegangscontrole-videofonie/
@@ -180,4 +181,4 @@
 2023-12-06	https://anb-rimex.be/en/news/anb-rimex-dahua/
 2023-12-06	https://anb-rimex.be/en/news/integration-de-lintelligence-artificielle-des-cameras-dans-le-tricom/
 2024-10-21	https://anb-rimex.be/en/news/une-nouvelle-image-qui-refletent-mieux-nos-engagements-envers-nos-clients/
-2026-08-25	https://anb-rimex.be/en/news/world-cup-event-%C3
+2026-08-2

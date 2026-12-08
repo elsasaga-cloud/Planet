@@ -1,4 +1,4 @@
-# SB-686 teknoktadestek.com · sitemap · https://teknoktadestek.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-686 teknoktadestek.com · sitemap · https://teknoktadestek.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-06-15	https://teknoktadestek.com/
 2026-06-15	https://teknoktadestek.com/delivery
 2026-06-15	https://teknoktadestek.com/privacy

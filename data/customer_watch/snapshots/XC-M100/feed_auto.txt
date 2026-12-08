@@ -1,4 +1,7 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-07T11:47:34Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-08T13:27:02Z · HTTP 200
+08.12.2026 10:22:27	Bobcat Rail Switch 8xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs40-0012ooooc-05/bobcat-rail-switch-8xtx-4xsfp-brs40-0012oooo-ctcvu9hhsesxx-dot-x-dot-xx
+08.12.2026 09:55:26	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-26/grs2000-ethernet-switch-grs2030-a0000-00000-a00-skkv9hge2a99
+08.12.2026 09:51:57	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-25/grs2000-ethernet-switch-grs2030-m0000-m0000-a00-skkv9hge2s99
 03.12.2026 15:46:47	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2020-05/grs2000-ethernet-switch-grs2020-b0000-m0000-000-skkz9hhe2s99
 03.12.2026 12:45:43	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-24/grs2000-ethernet-switch-grs2030-b0000-m0000-a00-skkz9hge2s99
 01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99
@@ -85,7 +88,4 @@
 18.09.2026 14:48:26	Hirschmann BOBCAT 10xFE, 8xTX,2xST	https://www.adeptor.no/hirschmann/brs20-1000m4m4-02/hirschmann-bobcat-10xfe-8xtx-2xst-brs20-1000m4m4-stcu99hhsesxx-dot-x-dot-xx
 18.09.2026 09:40:51	FibreEx BR1 PR 8way Bulkh. 2m M32 Socket	https://www.adeptor.no/hawke-international/pr8n-br1-ms-2m12-aa/fibreex-br1-pr-8way-bulkh-dot--2m-m32-socket-mm-62-5-125-sc-nick-dot-pl-dot-
 17.09.2026 12:04:23	Hawke Reducer (M) 3" NPT -(FM) M63 SS	https://www.adeptor.no/hawke-international/476-r-3n-63ss/hawke-reducer-m-3-npt-fm-m63-ss-exde-hawke-reducer-476
-17.09.2026 08:09:39	Orga Obstr. Light - L550-63B-IR-G-15	https://www.adeptor.no/orga-offshore/200100-orga/orga-obstr-dot--light-l550-63b-ir-g-15-eu-medium-intensity-red
-16.09.2026 15:55:35	Installed Option; 25 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-25000/installed-option-25-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 20 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo718ax-7-bw-20000/installed-option-20-ghz-bandwidth-8-channels
-16.09.2026 15:55:35	Installed Option; 16 GHz Bandwidth	https://www.adeptor.no/tektronix/dpo7
+17.09.2026 08:09:39	Orga Obstr. Light - L550-63B-IR-G-15	https://www.adeptor.no/orga-offsho

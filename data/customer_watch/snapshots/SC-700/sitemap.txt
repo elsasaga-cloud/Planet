@@ -1,4 +1,4 @@
-# SC-700 amc-systeme.de · sitemap · https://www.amc-systeme.de/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-700 amc-systeme.de · sitemap · https://www.amc-systeme.de/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 	https://www.amc-systeme.de/
 	https://www.amc-systeme.de/merkzettel.html
 	https://www.amc-systeme.de/newsletteranmeldung.html
@@ -192,4 +192,4 @@
 	https://www.amc-systeme.de/amc-all-about-automation-friedrichshafen-2026-stand-b2-311.html
 	https://www.amc-systeme.de/amc-advantech-30-jahre-partnerschaft.html
 	https://www.amc-systeme.de/technologien-ipc.html
-	https://www.amc-systeme.de/industrie-monitore-der-fpm-300s-serie-mit
+	https://www.amc-systeme.de/industrie-monitore-der-fpm-300s-serie.htm

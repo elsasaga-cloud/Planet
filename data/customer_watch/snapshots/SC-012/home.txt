@@ -1,4 +1,4 @@
-# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-012 LDZ Apsardze · home · https://ldz.lv/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Latvijas dzelzceļš
 Pārlekt uz galveno saturu
 LDz
@@ -14,7 +14,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 11
+Vakances 9
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi
@@ -34,7 +34,7 @@ Koku un krūmāju izciršana
 Kustamās mantas atsavināšana
 Metāllūžņu izsole
 Noma
-Vakances 11
+Vakances 9
 Medijiem Informācija presei
 Video
 Dzelzceļa termini un saīsinājumi
@@ -322,4 +322,4 @@ LDz saņem starptautisku atzinību “Transparency Award ESG Reporting 2026” i
 Ar ES fondu atbalstu attīstīs dzelzceļa savienojumu starp Rīgas lidostu un pilsētas centru
 1.oktobris 2026,
 VAS “Latvijas dzelzceļš” noslēdzis divus būvniecības līgumus par pasažieru infrastruktūras modernizāciju sešās stacijās
-Seko mums
+Seko mums s

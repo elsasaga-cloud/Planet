@@ -1,4 +1,4 @@
-# SB-1000 alphaelettronica.com · sitemap · https://www.alphaelettronica.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1000 alphaelettronica.com · sitemap · https://www.alphaelettronica.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-12-07	https://www.alphaelettronica.com/elettrico.html
 2026-12-07	https://www.alphaelettronica.com/illuminazione.html
 2026-12-07	https://www.alphaelettronica.com/cavo-in-matassa.html

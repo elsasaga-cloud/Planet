@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-07T11:47:34Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-08T13:27:02Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1231,11 +1231,6 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Ajax EN54 Hands-On Training
-8 December
-@ SmartSD Merchtem (BE)
-10 December
-@ SmartSD Breda (NL)
 Acre SPCevo
 8 December
 @ SmartSD Breda (NL)
@@ -1256,6 +1251,11 @@ Acre ACTpro Access Control
 @ SmartSD Merchtem (BE)
 14 December
 @ SmartSD Merchtem (BE)
+Ajax EN54 Hands-On Training
+8 December
+@ SmartSD Merchtem (BE)
+10 December
+@ SmartSD Breda (NL)
 acre Access Control Basics
 10 December
 @ SmartSD Breda (NL)

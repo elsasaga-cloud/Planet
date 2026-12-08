@@ -1,8 +1,11 @@
-# SA-083 kyma.it · home · https://kyma.it/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SA-083 kyma.it · home · https://kyma.it/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Kyma - Soluzioni di Networking civili e industriali
 +39 0522 232208
 info@kyma.it
-Search Cerca tra i prodotti ×
+Search
+Cerca tra i prodotti ×
+Search
+Cerca tra i prodotti ×
 CHI SIAMO
 ASSISTENZA
 RICHIEDI ASSISTENZA TECNICA
@@ -238,51 +241,71 @@ Dichiarazione di accessibilità
 Made with /> by Web scriptum
 HOME
 CHI SIAMO
-Prodotti PLANET ▼ LAN SWITCH ▼ NON PoE ▼ Managed L3
+Prodotti PLANET ▼
+LAN SWITCH ▼
+NON PoE ▼
+Managed L3
 Managed L2+
 Managed L2
 Metro
 Unmanaged
-PoE ▼ Switch Managed ▼ L2
+PoE ▼
+Switch Managed ▼
+L2
 L3 & L2+
 Switch Unmanaged
-INDUSTRIAL SWITCH ▼ NON PoE ▼ Flat
+INDUSTRIAL SWITCH ▼
+NON PoE ▼
+Flat
 Managed L2+
 Managed L3
 Unmanaged
-PoE ▼ Managed
+PoE ▼
+Managed
 Unmanaged
-MEDIA CONVERTER ▼ INDUSTRIALI
+MEDIA CONVERTER ▼
+INDUSTRIALI
 STANDARD
 MODBUS GATEWAY
-DISPOSITIVI POE ▼ LONG REACH POE
+DISPOSITIVI POE ▼
+LONG REACH POE
 POE EXTENDER
 POE INJECTOR
 POE SPLITTER
 LoRaWAN AIoT
-NETWORK COMPONENTS ▼ ALIMENTATORI
+NETWORK COMPONENTS ▼
+ALIMENTATORI
 SPF TRANSCEIVERS
 ALTRO
-Prodotti 3ONEDATA ▼ INDUSTRIAL ETHERNET SOLUTIONS ▼ ETHERNET SWITCH ▼ L3 Managed
+Prodotti 3ONEDATA ▼
+INDUSTRIAL ETHERNET SOLUTIONS ▼
+ETHERNET SWITCH ▼
+L3 Managed
 L2 Managed
 Unmanaged
 Entry Level
-POE SWITCH ▼ Managed
+POE SWITCH ▼
+Managed
 Unmanaged
 Entry level
 MEDIA CONVERTER
-DEVICE NETWORK SOLUTIONS ▼ SERIAL CONNECTIVITY ▼ Serial device server
+DEVICE NETWORK SOLUTIONS ▼
+SERIAL CONNECTIVITY ▼
+Serial device server
 Serial to fiber converter
 RS 232/485/422 converters
 USB to RS 232/485/422
 MODBUS TCP GATEWAYS
-CAN-BUS CONNECTIVITY ▼ Can to ethernet
+CAN-BUS CONNECTIVITY ▼
+Can to ethernet
 Can to serial
 PROTOCOL CONVERTERS
-SPECIALIZED BY MARKET ▼ PROFINET
+SPECIALIZED BY MARKET ▼
+PROFINET
 EN50155
 IEC61850-3
-ALTRO ▼ INDUSTRIAL WIRELESS SOLUTIONS
+ALTRO ▼
+INDUSTRIAL WIRELESS SOLUTIONS
 EMBEDDED MODULES
 SFP TRANSCEIVERS
 SPF TRANSCEIVERS

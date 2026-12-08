@@ -1,4 +1,4 @@
-# SB-1002 amplicon.com · sitemap · https://www.amplicon.com/sitemap.xml · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-1002 amplicon.com · sitemap · https://www.amplicon.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
 2026-11-18	https://www.amplicon.com/form/2027-planning/
 2026-10-22	https://www.amplicon.com/offers/keysight-hd304mso-3-upgrades/
 2026-10-15	https://www.amplicon.com/brands/keysight/waveform-function-generators/
@@ -7,7 +7,7 @@
 2026-10-16	https://www.amplicon.com/engineering-services/sub-assembly-build-integration/
 2026-10-15	https://www.amplicon.com/test/waveform-generators/
 2026-10-16	https://www.amplicon.com/engineering-services/custom-enclosure-manufacture-assembly/
-2026-11-24	https://www.amplicon.com/brands/keysight/digital-oscilloscopes/
+2026-12-07	https://www.amplicon.com/brands/keysight/digital-oscilloscopes/
 2026-10-19	https://www.amplicon.com/industries/manufacturing/
 2026-07-02	https://www.amplicon.com/projects/process-control-system-improves-production-line-visibility-reduces-product-waste/
 2026-06-04	https://www.amplicon.com/brands/cisco/ots-program/

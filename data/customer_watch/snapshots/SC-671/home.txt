@@ -1,4 +1,4 @@
-# SC-671 Leader Optec · home · https://leaderoptec.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SC-671 Leader Optec · home · https://leaderoptec.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 UK Fibre Optic Cable Assembly Manufacturer | Leader Optec
 Skip navigation and jump to content
 Leader Optec
@@ -53,7 +53,7 @@ HARSH ENVIRONMENT
 Expanded Beam Connectors
 Harsh Environment Components.
 MIL-DTL-83526/20 & /21 Amphenol Eurolens Connectors.
-Fitted with military-tactical cable.
+Fitted with mil-tac cable.
 Find out more
 Featured Products
 View all products
@@ -100,7 +100,7 @@ Data Centre
 Utilities & Renewables
 Broadcast
 Education
-Military
+Defence and Aerospace
 FTTx
 Photonics
 Public/Private Sector

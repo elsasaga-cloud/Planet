@@ -1,22 +1,22 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 4995 › Monitoring IP
-Zobacz całą kategorię (4995) →
-Kamery IP 3117 Kamery IP zewnętrzne 2655
+▾ Monitoring IP 4991 › Monitoring IP
+Zobacz całą kategorię (4991) →
+Kamery IP 3116 Kamery IP zewnętrzne 2652
 Kamery IP PTZ 487
 Kamery samochodowe 70
 Kamery IP fisheye 44
 Kamery IP mini/ukryte 65
 Kamery IP wewnętrzne 726
 Kamery IP wandaloodporne 1028
-Rejestratory NVR 1242 AI 236
+Rejestratory NVR 1239 AI 236
 PoE: tak 271
-PoE: Bez PoE 936
+PoE: Bez PoE 933
 Kanały: 4 109
 Kanały: 8 157
 Kanały: 16 202
@@ -26,8 +26,8 @@ Typ: przemysłowe 77
 Prędkość: Fast Ethernet 96
 Prędkość: Gigabit 219
 Porty: 4 44
-Oprogramowanie IP 751 Dahua software 30
-BOSCH software 579
+Oprogramowanie IP 748 Dahua software 30
+BOSCH software 576
 Hanwha Vision software 17
 Mirasys software 37
 Polecane Kamery IP Zestawy gotowe
@@ -55,8 +55,8 @@ Ilość kanałów: 32-kanałowy 32
 Ilość kanałów: 4-kanałowy 89
 Ilość kanałów: 8-kanałowy 79
 Polecane Kamery IP Zestawy gotowe
-Alarmy 625 › Alarmy
-Zobacz całą kategorię (625) →
+Alarmy 623 › Alarmy
+Zobacz całą kategorię (623) →
 Alarmy bezprzewodowe 103 Zestawy alarmowe bezprzewodowe 6
 Centrale bezprzewodowe 13
 Czujki bezprzewodowe 56
@@ -79,16 +79,16 @@ Sygnalizatory zewnętrzne 57
 Sygnalizatory optyczno-akustyczne 61
 Sygnalizatory optyczne 2
 Sygnalizatory akustyczne 6
-Moduły komunikacyjne 165 Moduły GSM/LTE 37
+Moduły komunikacyjne 164 Moduły GSM/LTE 37
 Moduły Ethernet 34
-Moduły Wi-Fi 35
+Moduły Wi-Fi 34
 Powiadamianie / monitoring alarmów 77
-Manipulatory / klawiatury 98 Manipulatory LCD 63
-Manipulatory LED 35
-Manipulatory dotykowe 34
+Manipulatory / klawiatury 97 Manipulatory LCD 62
+Manipulatory LED 34
+Manipulatory dotykowe 33
 Polecane Kamery IP Zestawy gotowe
-Wideodomofony i kontrola dostępu 971 › Wideodomofony i kontrola dostępu
-Zobacz całą kategorię (971) →
+Wideodomofony i kontrola dostępu 970 › Wideodomofony i kontrola dostępu
+Zobacz całą kategorię (970) →
 Wideodomofony IP/Wi-Fi 161 Stacje bramowe 92
 Monitory wewnętrzne 56
 Zestawy wideodomofonowe IP 25
@@ -98,15 +98,15 @@ Stacje bramowe 2-żyłowe 17
 Elektrozaczepy / zwory 96 Zwory elektromagnetyczne 32
 Zamki elektryczne 22
 Akcesoria montażowe do zamków 37
-Kontrola dostępu 733 Kontrolery dostępu 331
+Kontrola dostępu 732 Kontrolery dostępu 331
 Czytniki kart / breloków 240
 Karty / breloki / identyfikatory 101
 Przyciski wyjścia 21
 Zamki i zwory 51
-Akcesoria SKD 254
+Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2734 › Akcesoria
-Zobacz całą kategorię (2734) →
+Akcesoria 2731 › Akcesoria
+Zobacz całą kategorię (2731) →
 Dyski do monitoringu 208 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 117
 Dyski do NAS / archiwizacji 72
@@ -125,9 +125,9 @@ Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 1014 Uchwyty montażowe 692
-Puszki montażowe 217
-Adaptery montażowe 385
+Montaż (uchwyty / puszki / obudowy) 1011 Uchwyty montażowe 691
+Puszki montażowe 214
+Adaptery montażowe 382
 Obudowy kamer 174
 Maszty / wysięgniki 42
 Szafy RACK 292 Szafy RACK wiszące 104
@@ -155,7 +155,7 @@ Axis 102
 Axon 78
 B
 BCS 35
-Bosch 1655
+Bosch 1650
 C
 Camsat 68
 Cisco 1
@@ -171,7 +171,7 @@ G
 Genway 33
 GeoVision 563
 H
-Hanwha Techwin 1109
+Hanwha Techwin 1104
 Hikvision 1890
 L
 LC Security 1565
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 4995 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 625 Wideodomofony i kontrola dostępu 971 Akcesoria 2734 Marki
+Monitoring IP 4991 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2731 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,17 +311,17 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-4995 produktów
+4991 produktów
 → Zestawy monitoringu
 198 produktów
 → Monitoring analogowy
 965 produktów
 → Alarmy
-625 produktów
+623 produktów
 → Wideodomofony i kontrola dostępu
-971 produktów
+970 produktów
 → Akcesoria
-2734 produktów
+2731 produktów
 → Marki
 →
 Świeżo na półkach

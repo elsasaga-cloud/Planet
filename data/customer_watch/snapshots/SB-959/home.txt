@@ -1,4 +1,4 @@
-# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-07T11:47:34Z · HTTP 200
+# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
 Security Cameras, Surveillance, IT and Access Control Superstore – Silarius
 Skip to content
 Cart
@@ -377,4 +377,4 @@ New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mo
 From the Silarius blog
 Guides and news on security cameras, Silarius Cloud and smart surveillance.
 All articles →
-Dec 3, 2026 Wired PoE vs. Wi-Fi Security Cameras: Which Is Right for Your Property? Wired PoE or professional Wi-Fi cameras? Here's how to decide position by position, and how the Silarius Site Planner and Silarius Cloud... Read more → Dec 2, 2026 Fleet Dash Cam or Mobile DVR? How to Pick the Right Camera Setup for Tr
+Dec 7, 2026 Return Fraud at the Register: Where Cameras Actually Catch It Return and receipt fraud at the counter rarely looks like a crime — here's where cameras need to be aimed to actually... Read more → Dec 3, 2026 Wired PoE vs. Wi-Fi Security Cameras: Which Is Right for Your Property? Wired PoE or professional Wi
