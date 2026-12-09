@@ -1,4 +1,4 @@
-# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Express Alarm
 Oblíbené
 0 Kč
@@ -101,9 +101,9 @@ Turret kamery
 Řada SPECIAL
 Do výbušného prostředí
 Speed Dome (PT/PTZ)
-8MP
-4MP
 2MP(FullHD)
+4MP
+8MP
 Termokamery
 Příslušenství
 Termokamery

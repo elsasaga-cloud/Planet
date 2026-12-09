@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -176,9 +176,12 @@ Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1823 result(s)
+1824 result(s)
 Loading...
-1823 result(s)
+1824 result(s)
+Odoo News
+Odoo becomes the first Belgian decacorn
+December 9, 2026
 Business Hacks
 Smarter Year-End Workflows for Wholesale & Manufacturing
 December 7, 2026
@@ -212,9 +215,6 @@ December 1, 2026
 Business Hacks
 Odoo ERP for Polish businesses: take back control of sales, inventory, and production
 December 1, 2026
-Customer Reviews
-Built for Flight, Backed by Clarity: Orbital UAV and Odoo
-November 30, 2026
 1
 2
 3
@@ -319,6 +319,7 @@ jewelry
 Malaysia
 Marketplace
 medical devices
+mid-sized businesses
 Odoo 19.4
 Odoo POS
 OdooBusinessChallenge2026

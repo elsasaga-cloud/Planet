@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -460,17 +460,16 @@ Kurzy
 O firmě
 AKTUALITY
 Data firmy
-Kurzy
 Přihlaste se
 Zaregistrujte se
 Pomoc
-Signal Pro
-Multiswitche Signal Pro
-nová řada multiswitchů
-Dozvědět se více
 Signal Fire Welding Machines
 Signal Fire Welding Machines – which model is right for you?
 Which model is right for you?
+Dozvědět se více
+Signal Pro
+Multiswitche Signal Pro
+nová řada multiswitchů
 Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
@@ -492,7 +491,6 @@ Předchozí nejnižší cena: 16005,28 Kč
 9763,22 Kč
 8068,78 Kč bez DPH
 Kód: Q0772
-Do košíku
 Náhled
 Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
 11081,79 Kč
@@ -524,7 +522,6 @@ Předchozí nejnižší cena: 13150,28 Kč
 8021,67 Kč
 6629,48 Kč bez DPH
 Kód: Q0717
-Do košíku
 Náhled
 Dahua IPC-HDW2649TM-S-IL-0280B-S2 IP dome camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 30 m)
 11081,79 Kč
@@ -556,73 +553,74 @@ Předchozí nejnižší cena: 825,83 Kč
 578,08 Kč
 477,75 Kč bez DPH
 Zobrazit všechny
-Kód: A741026
+Kód: E1015_500
 Do košíku
 Náhled
-Anténa TRANS-DATA 5G KPZ 8/9/8
-2988,70 Kč
-Předchozí nejnižší cena: 2988,70 Kč
-2839,27 Kč
-2346,50 Kč bez DPH
-Kód: A741027_10
+Coaxial Cable (75 ohm): TRISET-113 1.13/4.8/6.8 [500m]
+9634,63 Kč
+Předchozí nejnižší cena: 8189,44 Kč
+7900,39 Kč
+6529,25 Kč bez DPH
+Kód: E1016_500
 Do košíku
 Náhled
-TRANS-DATA 5G KYZ 10/10 anténa + 10 m kabel + SMA [698-960, 1710-2700, 3300-3800 MHz].
-3067,35 Kč
-Předchozí nejnižší cena: 3067,35 Kč
-2913,98 Kč
-2408,25 Kč bez DPH
-Kód: A741027_5
+Koaxiální kabel 75 Ohm TRISET PLUS Dca LSZH
+třída A+ 1,13/4,8/6,8 110 dB [500m]
+10696,40 Kč
+Předchozí nejnižší cena: 9091,94 Kč
+8771,05 Kč
+7248,80 Kč bez DPH
+Kód: E1017_500
 Do košíku
 Náhled
-TRANS-DATA 5G KYZ 10/10 anténa + 5 m kabel + SMA [698-960, 1710-2700, 3300-3800 MHz].
-2933,65 Kč
-Předchozí nejnižší cena: 2933,65 Kč
-2786,97 Kč
-2303,28 Kč bez DPH
-Kód: E1005_100
+Koaxiální kabel 75ohm: TRISET-113 PE (gelem plněný) Fca 1,13/4,8/6,8 100 dB [500 m]
+10381,80 Kč
+Předchozí nejnižší cena: 8824,53 Kč
+8513,08 Kč
+7035,60 Kč bez DPH
+Kód: E1020_500
 Do košíku
 Náhled
-Koaxiální kabel 75 ohm TRISET 302 Eca třída A+ 1,02/4,6/7,0 110 dB [100 m].
-1282,00 Kč
-Předchozí nejnižší cena: 1211,21 Kč
-1243,54 Kč
-1027,72 Kč bez DPH
-Kód: E1005_250
+Koaxiální kabel 75 Om TRISET B2CA LSZH klasa A++ 1,05/4,6/6,9 120 dB [500m]
+17735,58 Kč
+Předchozí nejnižší cena: 15075,24 Kč
+14543,17 Kč
+12019,15 Kč bez DPH
+Kód: E1910
 Do košíku
 Náhled
-Koaxiální kabel 75 ohm TRISET 302 Eca třída A+ 1,02/4,6/7,0 110 dB [250 m].
-3067,35 Kč
-Předchozí nejnižší cena: 3067,35 Kč
-2975,33 Kč
-2458,95 Kč bez DPH
-Kód: E1005_500
+Skládací stojan pro odvíjení kabelu na cívkách
+1061,78 Kč
+Předchozí nejnižší cena: 1061,78 Kč
+1008,69 Kč
+833,63 Kč bez DPH
+Kód: E80070
 Do košíku
 Náhled
-Koaxiální kabel 75 ohm TRISET 302 Eca třída A+ 1,02/4,6/7,0 110 dB [500 m].
-6056,05 Kč
-Předchozí nejnižší cena: 6056,05 Kč
-5874,37 Kč
-4854,85 Kč bez DPH
-Kód: N7048
+Univerzální kleště ZZ-070 MASTER
+1061,78 Kč
+Předchozí nejnižší cena: 1061,78 Kč
+1019,30 Kč
+842,40 Kč bez DPH
+Kód: E80078
 Do košíku
 Náhled
-Tester Signal NT-48 pro síťové kabely
-2140,85 Kč
-Předchozí nejnižší cena: 1605,65 Kč
-1498,60 Kč
-1238,51 Kč bez DPH
-Kód: R68508
+Univerzální kompresní kleště MASTER pro přímé a úhlové konektory BNC, F, IEC, RCA
+668,53 Kč
+Předchozí nejnižší cena: 668,53 Kč
+635,10 Kč
+524,88 Kč bez DPH
+Kód: E8050
 Do košíku
 Náhled
-Signal Multiswitch MRP-508 (5/8, pasivní TV)
-1085,37 Kč
-Předchozí nejnižší cena: 1085,37 Kč
-1031,10 Kč
-852,15 Kč bez DPH
+Odizolovací nástroj MM-412 MASTER pro kabely: RG-59, RG-6, RG-11, TRISET a telefonní kabely
+196,63 Kč
+Předchozí nejnižší cena: 196,63 Kč
+188,76 Kč
+156,00 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
 Nová metoda může zvýšit životnost perovskitových článků bez ztráty účinnosti.
 Vědci z Hongkongské univerzity vědy a technologie (HKUST) vyvinuli technologii spojování vrstev v perovskitových solárních článcích, která může vyřešit jeden z hlavních problémů této technologie, a to omezenou životnost. Toto řešení využívá speciální nanospojky, které posilují spojení mezi jednotlivými vrstvami článku. Díky tomu je konstrukce odolnější vůči mechanickému poškození, které je jednou z hlavních příčin degradace tohoto typu zařízení. Výsledky výzkumu byly publikovány v časopise Natu...
 Pokračovat ve čtení
-Integrace venkovní kamer
+Integrace venkovní kamery

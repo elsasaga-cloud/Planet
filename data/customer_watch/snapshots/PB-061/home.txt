@@ -1,4 +1,4 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
@@ -105,8 +105,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2731 › Akcesoria
-Zobacz całą kategorię (2731) →
+Akcesoria 2732 › Akcesoria
+Zobacz całą kategorię (2732) →
 Dyski do monitoringu 208 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 117
 Dyski do NAS / archiwizacji 72
@@ -118,7 +118,7 @@ Kable koncentryczne 27
 Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
-Akcesoria pozostałe 327 Zobacz wszystkie →
+Akcesoria pozostałe 328 Zobacz wszystkie →
 Zasilanie CCTV 386 Akumulatory 89
 Zasilacze impulsowe 113
 Zasilacze buforowe 92
@@ -171,7 +171,7 @@ G
 Genway 33
 GeoVision 563
 H
-Hanwha Techwin 1104
+Hanwha Techwin 1105
 Hikvision 1890
 L
 LC Security 1565
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 4991 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2731 Marki
+Monitoring IP 4991 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2732 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -321,7 +321,7 @@ Monitoring IP
 → Wideodomofony i kontrola dostępu
 970 produktów
 → Akcesoria
-2731 produktów
+2732 produktów
 → Marki
 →
 Świeżo na półkach

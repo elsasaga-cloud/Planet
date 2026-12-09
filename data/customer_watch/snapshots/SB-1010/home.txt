@@ -1,4 +1,4 @@
-# SB-1010 bayiden.com.tr · home · https://www.bayiden.com.tr/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1010 bayiden.com.tr · home · https://www.bayiden.com.tr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Bayiden - Teknolojinin Bayisi
 Yapay Zeka ile Ara
 Sohbet ederek hızlı ve kolay ürün ara
@@ -78,7 +78,7 @@ Elektronik Malzemeler CdDvd Gözleri Transformatör Trafo Forklift Amfi Sigorta 
 Havya Lehim Lehim Alma Teli Kalem Havya Lehimleme Ekipmanları Havya Standı Lehim Pastası Havya Uçları Lehim Sökme İstasyonu Isı Ayarlı Havya Lehim Teli Havya Sapı Lehim Pompası Tabanca Havya
 Fiş - Jack - Şase Fiş - Jack - Şase - Buton Notebook Power Jacklar Daralan Makaronlar
 El Aletleri Kargaburun Sıcak Silikon Anahtar Çeşitleri Tornavidalar Büyüteç Cımbız Çeşitleri Tornavida Tamir Setleri Maket Bıçağı Silikon Tabancaları Kablo Soyucular Pense Matkap ve Matkap Uçları Kargaburun Yankeski Bant Çeşitleri
-Muhtelif Elektronik Malzeme Tristör Diyak Triyak Termistör Tristör - Diyak - Triyak - Termistör Muhtelif Ürünler Kristal
+Muhtelif Elektronik Malzeme Oto Ampul Tristör Diyak Triyak Termistör Tristör - Diyak - Triyak - Termistör Muhtelif Ürünler Kristal
 Kontrol ve Ölçü Aletleri Wattmetre Pensampermetre Mesafe Ölçer Ölçü Aletleri Kablo Bulucu Kablo Test Cihazı Termometreler Wattmetre Problar Kontrol Üniteleri Kontrol Kalemi Led Bar Test Cihazları
 Sprey
 Dijital Mikroskop
@@ -212,5 +212,4 @@ Jacklı Kablo Çeşitleri
 Android Box
 4K & HD & UHD
 Lisanslı Ürünler
-Hemen İncele
-
+Hem

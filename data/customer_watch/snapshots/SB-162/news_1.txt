@@ -1,4 +1,4 @@
-# SB-162 optigo.net · news_1 · https://www.optigo.net/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-162 optigo.net · news_1 · https://www.optigo.net/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog Archive | Optigo Networks
 Skip to content
 Products
@@ -76,7 +76,7 @@ If you can paste a BACnet error into Claude or ChatGPT for free, why would you p
 Read More >
 OptigoVN
 Semantic Tagging in 2026: Project Haystack 5, and What’s Next
-A BACnet point reporting 72.4 could be a zone temperature, a supply air setpoint, or a fan speed. Unless the...
+UPDATE DEC 8, 2026 – Update, December 2026: ASHRAE has now published the standard. ANSI/ASHRAE Standard 223-2026, Semantic Data Model...
 Read More >
 BACnet Terminology , Network Management
 How to Turn Diagnostics into Action Lists

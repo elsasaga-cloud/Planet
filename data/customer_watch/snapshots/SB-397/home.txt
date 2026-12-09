@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,7 +25,7 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (3998)
+Svi proizvodi (4013)
 Kablovi (485)
 UTP, FTP, SFTP (213)
 Puna žica - solid (24)
@@ -321,13 +321,13 @@ Failover kutije (2)
 PoE svičevi
 PoE komponente
 USB telefoni i gejtveji (4)
-Ethernet svičevi (619)
+Ethernet svičevi (621)
 Neupravljivi svičevi (68)
 24 porta (1)
 8 portova (4)
 16 portova (1)
 6-8 portova (7)
-Upravljivi svičevi (153)
+Upravljivi svičevi (155)
 8 portova
 16 portova (1)
 24 porta
@@ -350,12 +350,12 @@ Fiber šasije
 Fiber-coax konverteri
 Industrijska oprema (5)
 GPON / EPON Fiber (2)
-Kartice - PC adapteri (139)
+Kartice - PC adapteri (142)
 10/100Mb/s kartice (4)
 PCI (3)
 USB (1)
 PCMCIA
-10/100/1000 Gigabit (14)
+10/100/1000 Gigabit (15)
 PCI
 PCI Express (8)
 PCI-X / PCI
@@ -367,8 +367,8 @@ Fiber optičke kartice
 Fibre Channel kartice
 E1, V.35, HPNA i dr (3)
 Serijske multiport (6)
-Wireless - bežične (37)
-Wireless PCI Express (1)
+Wireless - bežične (38)
+Wireless PCI Express (2)
 Wireless PCI
 Wireless USB kartice (17)
 Wireless minPCI (3)
@@ -379,7 +379,7 @@ Wireless 108Mb/s
 Wireless 150Mb/s (1)
 Wireless 300Mb/s (8)
 Wireless 802.11a 5GHz (2)
-PCI Express (1)
+PCI Express (2)
 PCI-X / PCI (10)
 USB adapteri (37)
 Ostali adapteri (5)
@@ -430,12 +430,12 @@ Antenski spliteri (2)
 Prenaponske zaštite (4)
 Antenski kablovi (32)
 Konektori i adapateri (33)
-Wireless WiFi 2.4 - 5GHz (338)
+Wireless WiFi 2.4 - 5GHz (339)
 WiFi ruteri indoor (87)
 Access pointi indoor (82)
 High Power oprema (25)
 Ekstenderi dometa (9)
-WiFi adapteri (23)
+WiFi adapteri (24)
 Eksterni HotSpot-ovi (32)
 WiFi CPE klijenti (24)
 Industrijski wireless (30)
@@ -453,7 +453,7 @@ Softver (8)
 SuSE i RedHat Linux
 Mikrotik RouterOS
 Microsoft i dr. softver
-Ruteri, VPN, Firewall (36)
+Ruteri, VPN, Firewall (37)
 Industrijska i serijska oprema (230)
 Industrijski Ethernet - svičevi, ruteri, konverteri (50)
 Serijska oprema RS232/ 422/ 485/ Modbus/ CAN bus/ USB (15)
@@ -469,8 +469,8 @@ RF Control (7)
 BUS kablovi
 Prekidači i utičnice (71)
 Konvencionalne centrale, detektori i oprema (3)
-Video nadzor (190)
-Fiksne IP kamere (70)
+Video nadzor (191)
+Fiksne IP kamere (71)
 Pokretne IP kamere (16)
 Video serveri i risiveri (7)
 NVR snimači HW (12)

@@ -1,4 +1,4 @@
-# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Batna24.com | Network equipment store
 Menu
 Search
@@ -359,8 +359,8 @@ Manufacturers
 Outhlet
 Previous
 Next
-Dedicated support for installers and service providers
-UniFi Enterprise Partner Program
+See MikroTik in action.
+400 Gb/s at your fingertips!
 The latest networking solutions from MikroTik
 Ubiquiti UVC-G6-Turret-W
 Full area monitoring with no blind spots
@@ -383,8 +383,26 @@ Next
 New
 favorite
 favorite_border
+Fiber optic splice closures Ubiquiti UACC-Junction-Utility | Obudowa instalacyjna | wewnętrzna/zewnętrzna, dla systemów kontroli dostępu UniFi Access
+550.49 zł gross
+Add to basket
+New
+favorite
+favorite_border
 File servers Ubiquiti UNAS-Pro NAS Server, 2U, 7x HDD, 1x SFP+, 1x GbE RJ45
-2,613.18 zł gross
+2,751.57 zł gross
+Add to basket
+New
+favorite
+favorite_border
+Sensors and detectors
+220.21 zł gross
+Add to basket
+New
+favorite
+favorite_border
+CCTV accessories
+179.68 zł gross
 Add to basket
 New
 favorite
@@ -409,24 +427,6 @@ favorite
 favorite_border
 Locks and security AQARA RIM LOCK U500
 1,249.99 zł gross
-Add to basket
-New
-favorite
-favorite_border
-Locks and security Aqara Smart Lock U600, Smart door lock, Zigbee, Bluetooth
-1,199.99 zł gross
-Add to basket
-New
-favorite
-favorite_border
-Bulbs and fluorescent tubes AQARA LED DOWNLIGHT T2 6 CCT
-209.99 zł gross
-Add to basket
-New
-favorite
-favorite_border
-Bulbs and fluorescent tubes AQARA LED DOWNLIGHT T2 4 CCT
-199.99 zł gross
 Add to basket
 On sale
 Previous

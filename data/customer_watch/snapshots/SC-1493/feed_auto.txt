@@ -1,4 +1,4 @@
-# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1493 duxbury.co.za · feed_auto · https://www.duxbury.co.za/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Tue, 08 Dec 2026 06:43:13 +0000	Network access control needs to extend beyond the branch	https://www.duxbury.co.za/network-access-control-needs-to-extend-beyond-the-branch/
 Fri, 04 Dec 2026 07:02:14 +0000	Why proven wireless technology matters in Africa	https://www.duxbury.co.za/why-proven-wireless-technology-matters-in-africa/
 Wed, 02 Dec 2026 06:02:16 +0000	Duxbury expands WatchGuard firewall range for growing South African businesses	https://www.duxbury.co.za/duxbury-expands-watchguard-firewall-range-for-growing-south-african-businesses/

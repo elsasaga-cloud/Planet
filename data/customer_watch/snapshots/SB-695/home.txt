@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,6 +421,32 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
+Conversor de Mídia 1 Porta Gigabit RJ45 para 1 Porta Fibra Dupla Multimodo SC 2km - LRI-MC-1G1MM2
+R$ 375,00
+R$
+363 , 75
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+LRS-350 - Fonte CA/CC até 350,4W, 8 saídas de 3,3 a 48Vcc Mean Well
+A partir de
+R$ 348,13
+R$
+337 , 69
+à vista
+com desconto Pix - Vindi
+Ver opções
+-50%
+Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 24V - LRI-PS6524
+R$ 255,00
+R$ 127,50
+R$
+123 , 68
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 LRI-CON-7520A Conversor Industrial Isolado RS-232 para RS-485/RS-422
 R$ 549,00
 R$
@@ -429,61 +455,40 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-MDR-100 Fonte CA/CC 100W PFC com Montagem em Trilho DIN MeanWell
-R$ 344,43
+Lançamentos
+LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
+R$ 499,00
 R$
-334 , 10
+484 , 03
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Inversor Industrial CC/CA 600W 48Vcc Saída 127 Vca LRI48-600-127T2-V3
+R$ 990,00
+R$
+960 , 30
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+LRS-450 Fonte CA/CC 450 Watts Alta Eficiência MeanWell
+A partir de
+R$ 520,82
+R$
+505 , 20
 à vista
 com desconto Pix - Vindi
 Ver opções
-Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
-R$ 549,00
+Sensor de Umidade e Temperatura TSH300v3 Modbus RTU RS-485
+R$ 875,73
 R$
-532 , 53
+849 , 46
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
-R$ 5.400,00
-R$
-5.238 , 00
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Lançamentos
-Módulo S0 Contador de Pulsos com Interface Modbus RTU TDI340
-R$ 1.080,91
-R$
-1.048 , 48
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-1-Wire Sensor de Pressão Barométrica TSP200
-Sob consulta
-Saiba mais
-Pedir cotação
-1-Wire Sensor de Umidade e Temperatura TSH202
-Sob consulta
-Saiba mais
-Pedir cotação
-Transdutor de Tensão CA/CC com Interface MODBUS RTU TSV300
-Sob consulta
-Saiba mais
-Pedir cotação
 Depoimentos
-Nome: Djalma Filho
-Avaliação: Positivo
-Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Comentado em: 09/01/2024
-LRI Automação Industrial
-Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Written by: Djalma Filho
-LRI Automação Industrial
-1 / 1 stars
-1255
 Nome: Manoel
 Avaliação: Positivo
 Depoimento: Atendimento/entrega rápida e eficiente
@@ -494,6 +499,16 @@ Written by: Manoel
 LRI Automação Industrial
 1 / 1 stars
 1200
+Nome: Djalma Filho
+Avaliação: Positivo
+Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Comentado em: 09/01/2024
+LRI Automação Industrial
+Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Written by: Djalma Filho
+LRI Automação Industrial
+1 / 1 stars
+1255
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -540,5 +555,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.111 secs - 08-12-2026  - node: commerce-web5-bot-lw - store
+Load time: 1.451 secs - 09-12-2026  - node: commerce-web2-tiny-lw - store
 ×

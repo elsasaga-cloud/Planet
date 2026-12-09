@@ -1,4 +1,4 @@
-# SB-077 Liveye · news_1 · https://www.liveye.com/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-077 Liveye · news_1 · https://www.liveye.com/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 LivEye Blog: Sicherheitsexperten teilen ihr Wissen
 Zum Inhalt springen
 Persönliche Beratung Deutschland: +49 6502 4034722
@@ -23,6 +23,18 @@ Angebot anfordern
 LivEye – Blog
 Blog
 Alle Baustelle Benefits Carsten Simons Datenschutz Einsatzgebiete ESG Europa Hinter den Kulissen Historie HR KI KRITIS Leitstelle Messen mobile Videoüberwachung Nachhaltigkeit news öffentliche Auftraggeber Perimeterschutz Podcast Produkte Produktion PV Referenz Sabotage Schweiz Sicherheit Smart by Day soziales Engagement Standorte Team Orange Technologie Veranstaltungen Verbände Vertrauen Wasser Whitepaper Windparks Zertifizierung
+sicherheitskonzept-baustelle
+4. Dezember 2026
+Sicherheitskonzept für Baustellen: Pflichten, Risikoanalyse, Videoüberwachung und Umsetzung in acht Schritten
+Baustellen müssen Arbeits- und Gesundheitsschutz organisieren und sind zugleich ein beliebtes Ziel für Diebstahl, Vandalismus und unbefugten Zutritt. Besonders nachts und am Wochenende, wenn niemand vor Ort ist, verschwinden Kabel, Werkzeug, Kraftstoff oder ganze Maschinen. Wie groß der Schaden werden kann, zeigte ein Fall im Oktober 2026: Eine Bande hatte über Jahre Kupferkabel und Kabeltrommeln…
+Weiterlesen
+#Baustelle #Sicherheit
+teaser-kritis-schwellenwerte
+1. Oktober 2026
+KRITIS-Schwellenwerte: Ab wann gilt ein Unternehmen als kritische Infrastruktur?
+Die Schwellenwerte der BSI-KritisV legen fest, ab welcher Versorgungsgröße eine Anlage als kritische Infrastruktur (KRITIS) gilt. Wer sie erreicht oder überschreitet, unterliegt besonderen Melde-, Nachweis- und Schutzpflichten, und zwar nicht nur für die IT, sondern zunehmend auch für den physischen Schutz der Anlage. Der Rechtsrahmen hat sich Ende 2025 und 2026 mehrfach verschoben: Das NIS-2-Umsetzungsgesetz…
+Weiterlesen
+#KRITIS
 WINDENERGY_500x500px
 23. Juni 2026
 Gemeinsam für eine sichere Energiewende: LivEye wird Mitglied im Bundesverband WindEnergie
@@ -58,18 +70,6 @@ Hinter den Kulissen bei LivEye: Vom Bürojob in Bayern zum Außendienst
 Interview mit Nicolas Traut Wer sind eigentlich die Menschen hinter den Lösungen von LivEye? In unserer Reihe „Blick hinter die Kulissen“ stellen wir Kolleginnen und Kollegen vor, die mit ihrem Engagement jeden Tag dazu beitragen, Baustellen und Industrieflächen sicherer zu machen. Dieses Mal sprechen wir mit Nicolas Traut, Techniker im Außendienst. Er betreut die Region…
 Weiterlesen
 #Hinter den Kulissen #HR #Team Orange
-Neues Projekt (13)
-13. Mai 2026
-Kupferdiebstahl im Solarpark
-Warum der eigentliche Schaden erst nach dem Diebstahl entsteht Wenn über Diebstahl in Solarparks gesprochen wird, denken viele zuerst an den Wert des gestohlenen Materials. Doch in der Praxis liegt das eigentliche Problem oft woanders. Besonders bei Kupferdiebstahl in PV-Anlagen entstehen die größten Schäden nicht durch den Materialverlust selbst, sondern durch die Folgen: Neuinstallation, Verzögerungen,…
-Weiterlesen
-#Einsatzgebiete #KRITIS #mobile Videoüberwachung #PV
-260302 TECH_partner_1200x1200
-5. Mai 2026
-TECH 2026 in Heilbronn: Warum Sicherheit jetzt zur Frage technologischer Souveränität wird
-LivEye und NSTR.security im House of Defense der TECH 2026 Vom 31. Mai bis 2. Juni 2026 wird Heilbronn erneut zum Treffpunkt für Europas Technologie- und Innovationsszene. Die TECH 2026 findet im Herzen des aufstrebenden KI-Ökosystems Heilbronn statt und versteht sich nicht als klassische Messe, sondern als strategische Plattform für Europas digitale und technologische Zukunft. Ihr Ziel:…
-Weiterlesen
-#Messen #mobile Videoüberwachung #news
 1
 …
 17
@@ -131,8 +131,8 @@ Einstellungen ansehen
 {title}
 Zustimmung verwalten
 +
-Sie haben eine Projektanfrage? Wir melden uns umgehend bei Ihnen! (Mo – Fr)
-Rückruf innerhalb von 60 Minuten
+Für eine persönliche Beratung melden wir uns am nächsten Werktag bei Ihnen!
+Wir rufen Sie zurück!
 Ich habe die Datenschutzerklärung gelesen und stimme zu.
 Bitte lasse dieses Feld leer.
 Blog

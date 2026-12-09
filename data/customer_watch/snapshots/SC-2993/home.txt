@@ -1,4 +1,4 @@
-# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-2993 cablesnmore.com · home · https://cablesnmore.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Cables N More
 Create Account
 Log in
@@ -350,12 +350,12 @@ $3.21
 Gigabit Fiber Media Converter - UTP to 1000Base-LX - ST Singlemode, 20km, 1310nm
 This Fiber Transceiver / Media Converter is designed to convert data signal between 10/100/1000Base-T and 1000Base-LX Gigabit Ethernet. Maximum transmission distance 20 kilometers over duplex singlemode fiber (9/125 micron) @ 1310nm. Duplex ST Connector.
 $73.18
+8 Inch Blue Cable Tie - 100 Pack
+Secure™ standard nylon cable ties are a natural choice for many applications due to their versatility and ease of installation in addition to their low price point.
+$4.44
 Blank Plug for Networx Wall Plate - 10 Pack - Black
 Networx® Blank Plugs are great for covering up any unused ports in a keystone wall plate.
 $1.89
-Fiber Optic Attenuator, Fixed - LC/UPC 20dB
-This Fiber Optic Attenuator, Fixed - LC/UPC 20dB is necessary to prevent over saturating an optical receiver when the optical power is too high. Using attenuators will ensure low bit error rates and prevent damage to receiving components. LC male-female, 20db
-$7.63
 Information
 Sitemap
 Conditions of use

@@ -1,4 +1,4 @@
-# SC-2262 1st-embedded.com · news_1 · https://1st-embedded.com/en_US/blog/1 · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-2262 1st-embedded.com · news_1 · https://1st-embedded.com/en_US/blog/1 · fetched 2026-12-09T15:06:35Z · HTTP 200
 Embedded PCs/Boards,5G Router,IIoT Gateway | 1ST-embedded-Blog
 Skip to Content
 Products
@@ -27,84 +27,84 @@ Industrial High-Speed Smart LTE Router with 4x PoE
 by 1ST-embedded GmbH, Sven Trommer
 Dec 5, 2026
 0
-223
+238
 Rugged Industrial PoE Router What features does the Robustel Industrial PoE Router R2120 have? 5x GB-LAN with 4x PoE-PSE, Dual-SIM, 2x DI/DO, RS485 Reliable, robust and smart Contact 1ST embedded expe...
 Read more
 NVIDIA Makes It Possible: Edge AI Computer with 2.070 TFLOPS and Agent
 by 1ST-embedded GmbH, Jelena Dronowa
 Nov 20, 2026
 0
-178
+186
 AI performanceup to 2070 TFLOPS Compact, energy-efficient, reliable in harsh environments Contact 1ST-embedded experts Last updated: 11/20/2026 The robust industrial PC from JHC Technology Development...
 Read more
 Edge AI Computers: Energy-Efficient, Fast, Secure
 by 1ST-embedded GmbH, Jelena Dronowa
 Nov 18, 2026
 0
-171
+180
 4x Edge AI Computers with NVIDIA® Modules and ARM® Cortex®-A78AE CPUs AI performance up to 275 TOPS Real-time data processing on-site reduces dependencies on the cloud even in harsh environments. Cont...
 Read more
 Network security by monitoring of production networks
 by 1ST-embedded GmbH, Jelena Dronowa
 Nov 17, 2026
 0
-149
+157
 Monitoring in Industry 4.0 Network security through monitoring of production networks Contact 1ST-embedded experts Last updated: 11/17/2026 Are you interested in ensuring that your operational data or...
 Read more
 Are you looking for a fanless miniPC for 24/7?
 by 1ST-embedded GmbH, Jelena Dronowa
 Nov 16, 2026
 0
-163
+177
 4 Fanless mini PCs with Intel® Celeron® J6412 CPU The powerful compact box PCs. Flexible installation: VESA, wall, DIN rail, desktopmounting. Contact the 1ST-embedded experts Last updated: 11/16/2026 ...
 Read more
 A Cost-Effective Way to Get More Mobile Bandwidth
 by 1ST-embedded GmbH, Jelena Dronowa
 Nov 9, 2026
 0
-142
+148
 Rugged 5G Router for Secure IoT Applications Global 5G/4G, 2x LAN, Dual-SIM, 6x antennas, IP30 5G and Wi-Fi with auto-failover Contact 1ST-embedded experts The R5020 Lite router is the perf...
 Read more
 Success and failure of fanless PCs in industrial applications.
 by 1ST-embedded GmbH, Jelena Dronowa
 Oct 12, 2026
 0
-153
+166
 The operation of fanless PCs in industrial applications The success of their use depends heavily on the requirements of the application and environment. SShock and vibration resistance, protection cla...
 Read more
 Mini-ITX Boards: Advantages and Disadvantages of Industrial Use
 by 1ST-embedded GmbH, Jelena Dronowa
 Oct 12, 2026
 0
-164
+173
 Industry Requirements for Mini-ITX Boards Industrial Features of Mini-ITX Boards The following requirements are essential: Power supply, energy efficiency, robustness, interfaces, memory, lifecycle, m...
 Read more
 Important Aspects for the Trouble-Free Use of Fanless PCs
 by 1ST-embedded GmbH, Sven Trommer
 Oct 9, 2026
 0
-144
+154
 Mindmap of the Key Aspects in the Use of Fanless PCs Sufficient heat dissipation, good air circulation, the right selection of temperature-resistant components Contact 1ST-embedded...
 Read more
 Are your production networks adequately protected?
 by 1ST-embedded GmbH, Sven Trommer
 Oct 8, 2026
 0
-133
+146
 2U Network Security Appliance Industrial Network Security 2U Rackmount Network Appliance with modular hardware concept for up to 32 LAN ports, redundant power supply, extended temperature range Contac...
 Read more
 Important technical characteristics of 5G routers for industrial use
 by 1ST-embedded GmbH, Jelena Dronowa
 Sep 7, 2026
 0
-148
+155
 What technical featuresof 5G routers are important for use in industry? Robustness, 5G mobile characteristics, 3GPP standards, network slicing, connectivity and interfaces, network security, high avai...
 Read more
 Fanless embedded box PC with 6x Gb Ethernet as a NSA
 by 1ST-embedded GmbH, Sven Trommer
 Sep 2, 2026
 0
-132
+141
 6x GbENetwork Security Appliance Fanless Industrial Network Security Appliance Contact 1ST-embedded Thefanless industrial PC 1ST-FFW-BT6LV with Intel ® Celeron® J1900 Quadcore processor and 6x Intel ®...
 Read more
 1

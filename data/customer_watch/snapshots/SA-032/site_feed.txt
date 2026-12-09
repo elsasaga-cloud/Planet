@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+Wed, 09 Dec 2026 07:27:00 +0000	4U INDUSTRIAL PC FOR LEGACY PCI DAQ CARDS Powered By 12th Gen Intel Core	https://sundartechno.com/2026/12/09/sts-680h-4u-industrial-pc-legacy-pci-daq-cards/
+Wed, 09 Dec 2026 07:10:43 +0000	ISA BASED PICMG 1.0 SBC FOR CNC WIRE CUT EDM CONTROLLER ON DOS	https://sundartechno.com/2026/12/09/isa-picmg-1-0-sbc-cnc-wire-cut-edm-controller/
+Wed, 09 Dec 2026 06:54:11 +0000	STS 14-Inch Rugged Laptop For Field Service	https://sundartechno.com/2026/12/09/sts-14-inch-rugged-laptop/
+Wed, 09 Dec 2026 06:36:00 +0000	IBASE IB838F-N305 Embedded Board | 9–36 V DC Input | 8 GB DDR5 + 256 GB NVMe SSD	https://sundartechno.com/2026/12/09/ibase-ib838f-n305-embedded-board/
+Wed, 09 Dec 2026 06:22:53 +0000	PLC to SCADA over optical fibre | From the pump panel to the control room	https://sundartechno.com/2026/12/09/plc-to-scada-over-optical-fibre/
 Tue, 08 Dec 2026 12:22:05 +0000	Rugged Tablets for SHIPBUILDING	https://sundartechno.com/2026/12/08/rugged-tablets-for-shipbuilding/
 Tue, 08 Dec 2026 12:10:25 +0000	Rugged Tablet for Mining Fleets | STS-Q8A14T from Sundar Techno Solutions	https://sundartechno.com/2026/12/08/sts-q8a14t-rugged-tablet-for-mining-fleets/
 Tue, 08 Dec 2026 11:54:47 +0000	STS RACK MOUNT PC IN ALUMINUM EXTRUSION FACTORY	https://sundartechno.com/2026/12/08/4u-rackmount-industrial-pc-aluminum-extrusion/
 Tue, 08 Dec 2026 11:42:22 +0000	Sugar Plant Bagasse Conveyor Monitoring | Four Drives, Eight Signals, One Control-Room View	https://sundartechno.com/2026/12/08/sugar-plant-bagasse-conveyor-monitoring-usr-io808-ewr-v2/
 Tue, 08 Dec 2026 11:05:24 +0000	Juice Tank and Pump Monitoring in Sugar Mill | USR-IO424T-EWR V2	https://sundartechno.com/2026/12/08/juice-tank-pump-monitoring-sugar-mill-usr-io424t-ewr-v2/
-Mon, 07 Dec 2026 05:13:43 +0000	PPI, MPI & PROFIBUS to Ethernet| Bring Siemens PLC Data to Your SCADA Screen	https://sundartechno.com/2026/12/07/odot-s7mpi-v2-ppi-mpi-profibus-to-ethernet-converter/
-Mon, 07 Dec 2026 04:59:17 +0000	4 FANLESS PCs 1 KVM CONSOLE	https://sundartechno.com/2026/12/07/4-fanless-industrial-pcs-1-kvm-console/
-Mon, 07 Dec 2026 04:42:56 +0000	21.5″ KVM CONSOLE WITH 1U KEYBOARD AND TOUCH PAD	https://sundartechno.com/2026/12/07/21-5-inch-1u-rackmount-kvm-console/
-Thu, 26 Nov 2026 09:36:13 +0000	CONTROL YOUR SERVER FROM 60 METRES AWAY WITH AN INDUSTRIAL HDMI KVM EXTENDER OVER CAT6	https://sundartechno.com/2026/11/26/hdmi-kvm-extender-over-cat6-60m/
-Thu, 26 Nov 2026 07:38:31 +0000	SUNDAR TECHNO SOLUTIONS – INDUSTRIAL ETHERNET SWITCH MANUFACTURER IN INDIA	https://sundartechno.com/2026/11/26/industrial-ethernet-switches-poe-network-switches/

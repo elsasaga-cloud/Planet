@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog da Trama | Um canal cheio de Comunicação e Conteúdo Blog da Trama | Um canal cheio de Comunicação e Conteúdo
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -74,6 +74,26 @@ Blog
 Últimas da Trama
 Pesquise no blog
 Todas as categorias
+Marketing de Busca
+Transporte
+Relações Públicas
+Podcast Diálogos
+Mídias Sociais
+Produção de Conteúdo
+Opinião Pública
+Videocast Diálogos
+Eventos
+Consumo
+Inbound Marketing
+Infográfico
+Assessoria de Imprensa
+Revistas e Jornais Corporativos
+marketing de conteúdo
+Inteligência Artificial
+Publicações Dirigidas
+Endomarketing
+Voluntariado
+Diversidade
 Educação
 Criação e Design
 Vídeos
@@ -111,27 +131,11 @@ Bastidores da Trama
 Logística
 Marketing
 Employer Branding
-Marketing de Busca
-Transporte
-Relações Públicas
-Podcast Diálogos
-Mídias Sociais
-Produção de Conteúdo
-Opinião Pública
-Videocast Diálogos
-Eventos
-Consumo
-Inbound Marketing
-Infográfico
-Assessoria de Imprensa
-Revistas e Jornais Corporativos
-marketing de conteúdo
-Inteligência Artificial
-Publicações Dirigidas
-Endomarketing
-Voluntariado
-Diversidade
-Prêmios Grupo Trama Reputale vence Brasil Digital Awards 2026
+Comunicação Interna Comunicação na mesa de decisão: o que muda e quais competências serão decisivas
+O futuro da comunicação corporativa exige mais participação nas decisões das empresas. A partir dos debates dos Comitês da Aberje 2026, conheça as tendências e competências que vão transformar a atuação dos comunicadores, da gestão de crises ao uso da inteligência artificial.
+9 dezembro 2026 | Leila Gasparindo
+Prêmios
+Grupo Trama Reputale vence Brasil Digital Awards 2026
 Agência conquista prêmio na categoria Gestão de Mídias Sociais com case desenvolvido para a Fundação Grupo Volkswagen, que colocou histórias reais no centro da comunicação sobre mobilidade social.
 8 dezembro 2026 | Grupo Trama Reputale
 Criação e Design
@@ -142,11 +146,11 @@ Prêmios
 Grupo Trama Reputale é Agência de Relações Públicas do Ano 2026
 Agência conquista o Prêmio Conrerp 2026 com case desenvolvido em parceria com o UNICEF para ampliar a cobertura jornalística sobre os direitos de crianças e adolescentes.
 3 dezembro 2026 | Grupo Trama Reputale
-Marketing Digital
-Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
+Marketing Digital Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
 A busca com IA está mudando como as pessoas encontram informações sobre marcas. Entenda como SEO, AEO e GEO se complementam e o que sua empresa pode fazer para melhorar sua visibilidade e garantir informações claras e confiáveis nas respostas das IAs.
 30 novembro 2026 | Isadora Toledo
-Prêmios Grupo Trama Reputale é finalista do Brasil Digital Awards 2026
+Prêmios
+Grupo Trama Reputale é finalista do Brasil Digital Awards 2026
 Case desenvolvido com a Fundação Grupo Volkswagen concorre na categoria Gestão de Mídias Sociais, com uma estratégia que ampliou a visibilidade da mobilidade social e o acesso a oportunidades.
 23 novembro 2026 | Grupo Trama Reputale
 Comunicação Interna
@@ -157,18 +161,14 @@ Inteligência Artificial
 Business Hub: ChatGPT agora permite que empresas gerenciem um perfil de marca
 OpenAI lança o Business Hub, ferramenta que permite atualizar informações corporativas e acompanhar como empresas aparecem na plataforma. Entenda o impacto para a reputação digital.
 13 novembro 2026 | Grupo Trama Reputale
-Digital
-Foi feito por IA? O que o AI slop revela sobre a comunicação da sua empresa
+Digital Foi feito por IA? O que o AI slop revela sobre a comunicação da sua empresa
 O excesso de conteúdo gerado por inteligência artificial já afeta a confiança nas marcas. Entenda os limites da detecção e por que a criatividade humana ganha importância nesse cenário.
 12 novembro 2026 | Veridiana Augusto dos Santos
-Eventos Grupo Trama Reputale participa do CONEXION 2026 sobre Marketing para Máquinas
-Sandra Bonani, diretora de Comunicação Integrada da agência, participa de painel sobre reputação das marcas na era dos agentes de inteligência artificial.
-11 novembro 2026 | Grupo Trama Reputale
 Anteriores
 Próximos
 Receba o boletim diálogos
 Newsletter semanal com curadoria de conteúdo desenvolvida por nós. Uma visão integrada e de futuro da comunicação. Assine.
-LinkedIn
+URL
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *
@@ -178,7 +178,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-Name
+X/Twitter
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

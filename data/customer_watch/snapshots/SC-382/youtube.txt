@@ -1,4 +1,4 @@
-# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-09T15:06:35Z · HTTP 200
 2026-12-08T06:55:55+00:00	Paradox M25 Overview | Connecting Devices, Features & Systems	https://www.youtube.com/watch?v=cRKIdfsp9M8
 2026-12-02T07:21:36+00:00	Ajax intrusion detectors. Your protection in an imperfect world	https://www.youtube.com/watch?v=IItAEetJ5y0
 2026-11-24T06:26:35+00:00	How Dahua WITHS Cameras Keep You Connected to Your Loved Ones	https://www.youtube.com/watch?v=a8DkA9Z9_TY

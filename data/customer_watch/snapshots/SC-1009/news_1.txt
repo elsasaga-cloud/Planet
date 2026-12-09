@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -184,6 +184,10 @@ Devamını Oku arrow_forward
 News
 Kurulu sisteminiz yeni döneme hazır mı? Bakım, test ve aşamalı modernizasyon
 Yeni Bina Yangın Yönetmeliği, yangın algılama sistemini kurulduğu günle sınırlı görmüyor. Kurulu sistemi olan tesisler için durum tespiti, periyodik bakım ve aşamalı modernizasyon üzerine notlar.
+Devamını Oku arrow_forward
+News
+Teklif karşılaştırmadan önce: şartname ve kapsam eşitliği
+Zayıf akım tekliflerinde fiyat farkı çoğu zaman kapsam farkından doğar. İki teklif ancak aynı şartname ve aynı kapsam üzerinden karşılaştırılabilir.
 Devamını Oku arrow_forward
 A member of
 VAG Group

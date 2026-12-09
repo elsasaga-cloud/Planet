@@ -1,4 +1,4 @@
-# SB-1032 foppex.com · home · https://foppex.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1032 foppex.com · home · https://foppex.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Leading Communications & Network Solutions Provider - Foppex
 Skip to content
 ☎ +357 22 030250
@@ -134,6 +134,9 @@ By partnering with leading PBX vendors like Xorcom, VitalPBX, Wildix and 3CX, Fo
 Overall, Foppex Technologies provide businesses with the tools they need to enhance communication, improve customer service, and streamline operations for maximum efficiency.
 Buy PBX License
 Latest Blog Posts
+December 8, 2026
+Unofficial guide. Written by the foppex team. This is not...
+How to Install VitalPBX 4 on a Raspberry Pi 4 / 400 (64-bit Debian 11)
 November 26, 2026
 Introduction Following the VitalPBX 4.5.5-1 update, we encountered an issue...
 VitalPBX 4.5.5-1 Update – How to Fix the ionCube Loader Error
@@ -143,9 +146,6 @@ How to Connect ChatGPT or Claude to Your 3CX Phone System (Update 10 Guide)
 May 5, 2026
 Wildix has introduced Revenue Intelligence, a new AI-powered platform designed...
 Wildix Launches AI-Powered Revenue Intelligence Platform with Full Sales Visibility
-May 5, 2026
-QNAP Systems Inc. has introduced HDP Recovery Media Creator, a...
-QNAP Releases HDP Recovery Media Creator for Windows Disaster Recovery (USB & ISO Support)
 GET IN TOUCH
 Contact us for additional details on the products and services we provide. To learn more, chat with us right now.
 Chat with us

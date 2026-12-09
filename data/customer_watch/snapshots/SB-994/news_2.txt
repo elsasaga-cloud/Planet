@@ -1,4 +1,4 @@
-# SB-994 accuratetechnologies.com · news_2 · https://www.accuratetechnologies.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-994 accuratetechnologies.com · news_2 · https://www.accuratetechnologies.com/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog Skip to search Skip to main content
 Electric Vehicle Development
 Our Products ECU Calibration
@@ -61,6 +61,11 @@ System Integration
 Test Cell Instruments
 Cables & Accessories
 Blog
+MDF4 Beyond Signals: CAN, LIN, and Other Vehicle Data
+December 08, 2026  - By Rachael - Comment(s)
+In Part 5 we look at how MDF4 can preserve vehicle network communication and other measurement information alongside conventional signals, creating a more complete picture of vehicle behavior. Read more
+Tags : Data Acquisition, ASAM, CAN, CAN FD, LIN, MDF4, MDF4 Data Analysis, CAN Signal Decoding
+Categories : Application Knowledge Base
 Why MDF4 Works for Large and Complex Measurement Data
 November 18, 2026  - By Rachael - Comment(s)
 Now, we'll look at how MDF4 handles the growing volume and complexity of measurement data, including its storage structure, compression capabilities, and the considerations involved in working with large recordings. Read more
@@ -156,17 +161,12 @@ August 25, 2025  - By Rachael - Comment(s)
 Accurate Technologies Inc. (ATI) announces the End-of-Life (EOL) of several legacy products. These products will be available for purchase until the end date or until current stock is depleted. Read more
 Tags :
 Categories : Company News
-Part 4: Physical Layer
-August 13, 2025  - By Rachael - Comment(s)
-In this post, we take a closer look at the physical layer of a CAN network, which plays a vital role in ensuring reliable communication. Read more
-Tags : CAN, CANbus
-Categories : Application Knowledge Base
 Next
 Subscribe to RSS Feed
 Categories
 Uncategorized (5)
 Company News (11)
-Application Knowledge Base (53)
+Application Knowledge Base (54)
 Case Studies (0)
 ATI Events (1)
 Product Updates (1)
@@ -251,6 +251,8 @@ Large Measurement Datasets
 MDF4 Compression
 MDF4 Data Analysis
 Measurement Data Format
+CAN Signal Decoding
+data
 Subscribe to ATI's Newsletter
 Stay informed about our latest updates through email.
 Subscribe Here

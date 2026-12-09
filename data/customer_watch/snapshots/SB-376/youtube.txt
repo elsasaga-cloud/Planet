@@ -1,4 +1,6 @@
-# SB-376 Leamratech · youtube · https://www.youtube.com/@leamratechleamratech3196 · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-376 Leamratech · youtube · https://www.youtube.com/@leamratechleamratech3196 · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T10:40:52+00:00	تطبيق مساري - العرض المرئي MASARIE App	https://www.youtube.com/watch?v=psvOLPTceYA
+2026-12-09T10:37:54+00:00	شرح إستخدام تطبيق مساري	https://www.youtube.com/watch?v=QYq23F8S61U
 2025-09-22T07:50:57+00:00	Wajadtuha Smart ERP solution	https://www.youtube.com/watch?v=dPgO24s5S4E
 2025-09-22T07:23:53+00:00	WAJADTUHA IVMS For Public and companies tracking IVMS Apps solution	https://www.youtube.com/watch?v=qPPVVoCDUkQ
 2025-09-22T07:20:45+00:00	نظام وجدتها لتتبع المركبات الشخصيّة والعامّة	https://www.youtube.com/watch?v=o-QFDAuX3UU
@@ -12,5 +14,3 @@
 2023-08-25T09:17:07+00:00	Darbak salama Arabic School Bus smart System دربك سلامة , درب السلامة للحافلات والباصات المدرسية	https://www.youtube.com/watch?v=gg8VeFq1oso
 2023-02-27T06:11:33+00:00	GST, LEAMRATECH , Global Security Technology OMAN Video	https://www.youtube.com/watch?v=Q-_pgOz4_Js
 2023-02-27T06:08:52+00:00	GST Products , Global Security Technology Oman , LEAMRATECH	https://www.youtube.com/watch?v=wwTugI97YM4
-2023-02-26T12:21:53+00:00	WAJ Cashless AR	https://www.youtube.com/watch?v=jqzMqch80MU
-2023-02-26T12:05:51+00:00	WAJ Cashless eng	https://www.youtube.com/watch?v=8TUtSxc5sVc

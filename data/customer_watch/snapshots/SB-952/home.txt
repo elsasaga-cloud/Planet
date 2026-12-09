@@ -1,4 +1,4 @@
-# SB-952 mse.com.tw · home · https://www.mse.com.tw/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-952 mse.com.tw · home · https://www.mse.com.tw/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 PoE manufacturer, Power over Ethernet - MSTronic Co. Ltd.
 Note about cookies
 This site uses cookies to provide you with a better user experience. Our website uses cookies, which could include also third party cookies. For more information please visit our Privacy and Cookie Policy page. By continuing to use the site or closing this banner, you are agreeing to our terms of use.
@@ -62,6 +62,12 @@ we'll create a new model to meet your creative idea.
 WHAT IS POE?
 Please watch below 2 minutes short video, it will quickly guide you what is PoE and what can PoE do.
 WHERE's THE PRODUCTS
+Select Merchandise
+MS-T410T
+4 ports 10Gigabit LAN/PoE Surge Protector with 10KA Discharge Current, 802.3af/at/bt compliant
+Brand Name:
+MSE ...
+Inquire Now
 Select Merchandise
 MS-T410G
 4 ports 5Gigabit LAN/PoE Surge Protector with 10KA Discharge Current, 802.3af/at/bt compliant
@@ -371,9 +377,4 @@ PSE-SW5G15B4HM
 5-port Gigabit PoE Switch/Extender, 11-60VDC input, 4x 802.3at PoE Output, operation temperature -40C~+70C, fanless
 Inquire Now
 PSE-SW8G44D0++
-8-port Gigabit PoE Switch, 48VDC input, 7x LTPoE++ PoE output, 70W/Port, backward compliant 802.3af/at
-Brand Name:
-MSE ...
-Inquire Now
-PSE-SW8G44B4
-8-port Gigabit PoE Switch/Ex
+8-port Gigabit PoE Sw

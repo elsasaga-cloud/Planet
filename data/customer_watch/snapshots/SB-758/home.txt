@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · home · https://www.fossfibreoptics.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-758 fossfibreoptics.com · home · https://www.fossfibreoptics.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Foss Fiber Optics
 Skip to main content
 To top
@@ -112,79 +112,62 @@ German
 Toggle navigation
 Connectivity. Engineered.
 Fiber Optic Systems
-High-quality fiber cables, connectors, and assemblies for enterprise and infrastructure networks.
-View the selection
-Data center
-Pre-terminated, high-density fiber systems for fast deployment and scalable data center networks.
-View the selection
-Rugged Fiber
-Fiber connectivity engineered for shock, vibration, temperature extremes, and demanding field conditions.
-View the selection
-Data center
-View the selection
-Connectivity. Engineered.
-Fiber optics
-View the selection
-Rugged Fiber
-View the selection
-Connectivity. Engineered.
-Fiber optics
-Rugged Fiber
-Data center
-Since 1984, Foss has been a market leader in fiber optic infrastructure, with systems that cover everything from transport networks and residential buildings to data centers, industrial buildings, defense, and offshore.
-From autumn 2024, we will also offer a complete range of products for structured cabling in industrial and office buildings, specially tailored to the Norwegian market.
-Since 1984, Foss has been a market leader in fiber optic infrastructure, with systems that cover everything from transport networks and residential buildings to data centers, industrial buildings, defense, and offshore. From autumn 2024, we will also offer a complete range of products for structured cabling in industrial and office buildings, specially tailored to the Norwegian market.
-Foss's philosophy has always focused on in-house manufactured products. In addition, we represent world-leading players, which enables us to offer quality systems to our customers.
-Since 1984, Foss has been a market leader in fiber optic and cabling infrastructure, with systems that cover everything from transport networks and residential buildings to data centers, industrial buildings, defense and offshore.
-Foss's philosophy has always focused on in-house manufactured products. In addition, we represent world-leading brands and suppliers, which enables us to offer quality systems to our customers.
-Norwegian and Slovak production
-In our factories in Norway and Slovakia, we produce systems based on high-quality optical connectors and cables. We manufacture data racks in aluminum and have a production line for CAT cables.
-Our factories in Norway and Slovakia are built on the principles of efficiency and quality. Local production allows us to maintain strict quality control while offering flexibility in product customization and delivery capacity — an advantage that sets us apart from the competition.
-We develop customized systems for demanding environments in the defense and industrial sectors, using robust optical connectors and field cables.
-Norwegian and Slovak production
-In our factories in Norway and Slovakia, we produce systems based on high-quality optical connectors and cables. We manufacture data racks in aluminum and have a production line for CAT cables.
-Our factories in Norway and Slovakia are built on the principles of efficiency and quality. Local production allows us to maintain strict quality control while offering flexibility in product customization and delivery capacity — an advantage that sets us apart from the competition.
-We develop customized systems for demanding environments in the defense and industrial sectors, using robust optical connectors and field cables.
-Companies
-Some of our clients
-Sustainable Production
-We are committed to sustainability and environmentally friendly practices, as confirmed by our ISO 14001 certification.
-Fast Delivery
-We are dedicated to providing flexible delivery options and quick response times, ensuring you get what you need when you need it.
-Expertise and Support
-Our experienced team is ready to provide you with technical support and advice, enabling you to make informed decisions.
-News
-Training at 3M: Expanded Beam Optical 3M™ EBO Connector
-Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The training gives Foss the competence to assemble and deliver these advanced connectors directly from our own production.
+Cables, connectors and components for professional fiber optic networks.
+View products →
+Data Center Solutions
+Complete fiber and copper cabling solutions for modern data centers.
+View products →
+Rugged Fiber Solutions
+Fiber optic cables and connectors for industrial, defence and other demanding environments.
+View products →
+Fiber Optic Systems
+View products →
+Data Center Solutions
+View products →
+Rugged Fiber Solutions
+View products →
+FIBER OPTIC PRODUCTS
+DATA CENTER SOLUTIONS
+RUGGED FIBER SOLUTIONS
+Insights & updates
+Explore technical insights, industry developments and the latest news from Foss.
+View all articles →
+Expanded Beam Connectivity for Data Centres
 Read more
-Flawless tunnel upgrade with ProBeam
-Since the beginning of 2017, Mesta, Norway's largest contractor in the field of maintenance and road engineering, have worked on a major upgrade with the security system in a tunnel in Bergen, Norway. To avoid closing the tunnel during the day, all work has been done by night. Because of this, it has been important to have a robust and flexible temporary safety system inside the tunnel.
+Production at Foss – From Concept to Fully Tested Product
 Read more
-Foss hosts delegation from the Slovak Ministry of Defence
-Foss Fibre Optics recently welcomed representatives from the Slovak Ministry of Defence and the Association of Critical Infrastructure of the Slovak Republic (AKI) to discuss advanced fiber optic technologies for critical infrastructure protection, including the growing potential of Distributed Acoustic Sensing (DAS).
+Wall box DIN Mini (FPD66)
 Read more
-Hawke - fiber Ex connectors
-Digitalization is relevant in industrial environments. Equipment and processes can be remotely controlled and monitored. This places great demands on the communication equipment. Fiber optic cables are immune to electromagnetic noise and have high transmission capacity. This makes fiber optics the natural solution for modern and robust communication.
+Fiber-Optic Spools for Drones and UGVs
 Read more
-Foss a member of ZBOP in Slovak Republic
-In 2019, company Foss became an active member of the „The Security and Defense Industry Association of the Slovak Republic
+VIAVI DAS Fiber optic sensing – Intelligent border protection
 Read more
-Rugged fiber optic solutions for defense and harsh environments
-Reliable communication is critical in defense, offshore, industrial and field applications. In these environments, fiber optic systems must withstand repeated handling, moisture, dust, temperature variations and mechanical stress.
+Physical security for fiber optic networks
 Read more
-Robust fiber optics solutions for industrial use
-Industrial environments place great demands on equipment. Both mechanical stress and large temperature variations can make standard materials unsuitable.
+Solutions for demanding environments
+Fiber optics for defence
 Read more
-High quality products designed for extreme environments
-Rough maritime environments require products with uncompromising quality. Wet and salty environments with mechanical stress and large temperature variations can make standard materials unsuitable. The products must also be easy to install and maintain.
+Fiber optics for offshore
 Read more
-Training at TE Connectivity
-Part of the production in Norway includes the opportunity to visit TE Connectivity in Swindon for training in COP and product awareness.
-Read the full story
-It Always Works!
-When TV 2 needed special connectors in a hurry, Foss immediately started production. Five days later, the problem was solved.
-Read the full story
-More articles from Foss
+Fiber optics for transport
+Read more
+Fiber optics for industry
+Read more
+More than products. Solutions tailored to your needs.
+We manufacture and customise fiber optic and copper cabling solutions to meet your specific requirements. With our own production facilities in Norway and Slovakia, we offer the flexibility to deliver the right solution, with consistent quality and short lead times.
+Learn more about our production →
+◆ In-house production in Norway and Slovakia
+⚙ Flexible, customised solutions
+✓ Documented quality
+◷ Short lead times
+In-house Production
+In Norway and Slovakiaflag
+Custom Engineered
+Tailored solutions
+Sustainability in Practice
+ISO 9001 & ISO 14001
+Expertise & Support
+Technical advice when you need it
 24 fiber MPO to LC Breakout, Fiber optic Distribution box, OM3, A2
 A compact distribution box for fiber optics with pre-installed multimode MPO to LC fan-out for DIN-rail mount or directly on wall. Both the lid and the adapter plate may be removed, making simple access for working in the box. High density fiber optic management system reduces needed space, deployment time and is easy to use.
 FPD66-24LCOM3-MPO-A2T
@@ -192,13 +175,12 @@ FPD66-24LCOM3-MPO-A2T
 +
 Add to basket
 Add to favourites
-2-fibre Tactical cable, 50/125, LC-LC
-Pre-terminated tactical fiber optic cable 2 fiber with LC-LC connectors. Military tactical cable for extreme use, establishing temporary facilities in the field, can be delivered in customer specified lengths.
+4-fibre PBJR plug-PBJR plug, 50/OM2
+ProBeam ruggedized connectors for optical communication in rough environments within defense and industry. Multimode OM2 tactical cable with 4 channel ProBeam Jr. plugs in each end. Probeam connectors are hermaphroditic so cables can be daisy chained.
 See variants
 Add to favourites
-Modul FPM76 black, 24 LC/APC, 9/125, AXAI
-Fiber optic Module panel with factory-installed pre-terminated cable. The series includes pluggable modules mounted in a 1U or 3U frame. This gives a flexible solution that easily may be expanded as needed.
-From:
+2-fibre Tactical cable, 50/125, LC-LC
+Pre-terminated tactical fiber optic cable 2 fiber with LC-LC connectors. Military tactical cable for extreme use, establishing temporary facilities in the field, can be delivered in customer specified lengths.
 See variants
 Add to favourites
 Duplex patch cord, Break-out, FC-FC, 9/OS2/3x5, yellow
@@ -206,16 +188,22 @@ Single mode fiber optic duplex patch cord with integrated rip-cord in outer coat
 From:
 See variants
 Add to favourites
+Panel FP75 PRO, SC/PC, pigtails, 9/OS2
+Fiber optic patch panel 1.5U with pre-assembled single mode SC/PC adapters and pigtails. The panel has a drawer that ensures simple assembly and later maintenance of cables and connectors. The panel may be delivered for most optical interfaces and have a capacity of up to 96 LC connectors.
+From:
+See variants
+Add to favourites
+MPO Fan-out fiber optic cables, 24 x OS2/900 MPOAM - LC/PC, 1.0 m
+Fan-out fiber optic cables for indoor use are delivered with 12 or 24 optical fibres. They are used as converters between MPO and LC/PC.
+8-BLSL-010
+-
++
+Add to basket
+Add to favourites
 Loading products
-Norwegian
-quality products
-Foss Fiber is a Norwegian manufacturer of fiber optic solutions. The company specializes in delivering bespoke fiber optic solutions to customers in a range of industries, including telecommunications, oil and gas, and the public sector. Foss Fiber was established in 1987 and since then has become one of the largest manufacturers of fiber optic solutions in Norway. The company has a wide range of products, including standard cables, tailor-made solutions and special cables designed to withstand harsh environments. Foss Fiber has also specialized in developing advanced fiber optic solutions to meet specific customer needs.
-Read more
 Products
-We build Plug & Play solutions for demanding conditions in telecom, defense, offshore and industrial environments, based on high-quality fiber-optic cables and connectors.
-We build Plug & Play solutions for demanding conditions in telecom, defense, offshore and industrial environments, based on high-quality fiber-optic cables and connectors. The advantages of such factory-configured solutions are that the work is carried out in a controlled environment by trained technicians, and that the products are carefully tested before they are delivered to our customers.
-Norwegian quality
-fiber optic solutions
+View All Products →
+Some of our clients
 Foss Fiber Optics
 About Us
 Company

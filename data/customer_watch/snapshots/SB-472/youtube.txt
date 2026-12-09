@@ -1,4 +1,5 @@
-# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-472 bma-networks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCc_yz3BULtJI3xSqLknGGUw · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T13:30:11+00:00	FortiSASE und FortiRecon - moderne Cybersicherheit für hybride IT-Umgebungen | InsightD Webinar	https://www.youtube.com/watch?v=56chrWzw3IA
 2026-12-02T17:30:48+00:00	CISO as a Service / ISB as a Service: Informationssicherheit für den Mittelstand | insightD Webinar	https://www.youtube.com/watch?v=ScCgyhgv8SI
 2026-12-02T17:27:01+00:00	Sichere Remote-Zugänge im Vergleich, insbesondere Fortinet ZTNA | insightD Webinar	https://www.youtube.com/watch?v=bgZ9H16LWw4
 2026-10-22T07:00:30+00:00	INNO IT 2026	https://www.youtube.com/watch?v=DQclgt4LUSk
@@ -13,4 +14,3 @@
 2025-09-23T14:28:40+00:00	DDoS-Angriffe, aktuelle Bedrohungslage und Schutzmaßnahmen | InsightD Webinar	https://www.youtube.com/watch?v=SQoqhTP4q68
 2025-05-15T06:25:15+00:00	INNO IT 2025 - 360° IT Live vor Ort	https://www.youtube.com/watch?v=2ant5dXD1W0
 2025-03-27T11:02:56+00:00	Fortinet Firewalls - Sicherheit auf höchstem Niveau | InsightD Webinar	https://www.youtube.com/watch?v=j0G0oSdtjFE
-2025-03-27T11:01:55+00:00	Cloud Printing, IT-Security und digitale Dokumentenprozesse im Fokus | InsightD Webinar	https://www.youtube.com/watch?v=CUtHC__Ckr8

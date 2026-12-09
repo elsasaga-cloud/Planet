@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
 2026-09-23	https://www.ecin.ca/about-us
 2026-09-23	https://www.ecin.ca/ai-datacenter
 2026-11-03	https://www.ecin.ca/blog-400g-qsfpdd-to-100g-breakout-all-practical-options-explained
@@ -45,7 +45,7 @@
 2026-07-30	https://www.ecin.ca/celestica
 2026-06-23	https://www.ecin.ca/contact-us
 2026-09-15	https://www.ecin.ca/contactus
-2026-07-31	https://www.ecin.ca/cookie-policy
+2026-12-08	https://www.ecin.ca/cookie-policy
 2026-09-08	https://www.ecin.ca/demo
 2026-09-09	https://www.ecin.ca/faq
 2026-11-17	https://www.ecin.ca/fusion

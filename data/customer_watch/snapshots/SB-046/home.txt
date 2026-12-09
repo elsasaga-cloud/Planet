@@ -1,4 +1,4 @@
-# SB-046 domoticalia.es · home · https://www.domoticalia.es/en/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-046 domoticalia.es · home · https://www.domoticalia.es/en/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Domoticalia: Home Automation Lighting, Heating, & Smart Home- Z-Wave, Zigbee, y SmartThings ...
 Call us: (+34) 91 005 26 51
 Language:
@@ -442,14 +442,6 @@ FEATURED
 BEST SELLERS
 Quick view
 New
-Controladores Zigbee
-SMLIGHT SLZB-MR3 - USB Ethernet POE Zigbee and Thread CC2674P10 + EFR32MG24 Adapter
-€48.40
-−
-+
-Add
-Quick view
-New
 Categorias
 AJAX MotionCam HDR - Motion detector with camera for verifying alarms
 €207.35
@@ -501,6 +493,14 @@ New
 Detectores AJAX
 AJAX Superior DoorProtect G3 Jeweller - Detector de impacto e inclinación con contacto magnético, certificado NFA2P y grado 3.
 €104.41
+−
++
+Add
+Quick view
+New
+Sensores ZigBee
+Heiman Smart Soil Moisture Sensor
+€29.90
 −
 +
 Add

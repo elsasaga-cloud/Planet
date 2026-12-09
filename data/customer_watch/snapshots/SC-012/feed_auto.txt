@@ -1,4 +1,5 @@
-# SC-012 LDZ Apsardze · feed_auto · https://ldz.lv/lv/rss.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-012 LDZ Apsardze · feed_auto · https://ldz.lv/lv/rss.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+Wed, 09 Dec 2026 13:24:54 +0000	LDz turpina dzelzceļa infrastruktūras attīstību – papildu finansējums Rīgas dzelzceļa mezgla modernizācijai	https://ldz.lv/lv/ldz-turpina-dzelzcela-infrastrukturas-attistibu-papildu-finansejums-rigas-dzelzcela-mezgla
 Wed, 02 Dec 2026 09:39:37 +0000	LDz saņem starptautisku atzinību “Transparency Award ESG Reporting 2026” ilgtspējas ziņošanas jomā	https://ldz.lv/lv/LDz-sanem-starptautisku-atzinibu-Transparency-Award-ESG-Reporting
 Mon, 19 Oct 2026 08:06:33 +0000	21. oktobrī Rēzeknes dzelzceļa stacijā norisināsies LDz civilās aizsardzības un katastrofu pārvaldīšanas mācības	https://ldz.lv/lv/21-oktobri-rezekne-norisinasies-ldz-civilas-aizsardzibas-macibas
 Fri, 16 Oct 2026 09:44:12 +0000	Ar ES fondu atbalstu attīstīs dzelzceļa savienojumu starp Rīgas lidostu un pilsētas centru	https://ldz.lv/lv/ar-es-fondu-atbalstu-attistis-dzelzcela-savienojumu-starp-lidostu-un-pilsetas-centru
@@ -8,4 +9,3 @@ Fri, 18 Sep 2026 12:33:12 +0000	Projekta “Dzelzceļa elektrificētā tīkla mo
 Mon, 14 Sep 2026 05:40:50 +0000	Mācību kurss “Bīstamo kravu konsultantu sagatavošana“	https://ldz.lv/lv/macibu-kurss-bistamo-kravu-konsultantu-sagatavosana
 Wed, 26 Aug 2026 11:52:36 +0000	Vētras postījumu novēršanā iesaistījās vairāk nekā 470 LDz darbinieki visā Latvijā	https://ldz.lv/lv/vetras-postijumu-noversana-iesaistijas-vairak-neka-470-ldz-darbinieki-visa-latvija
 Sun, 23 Aug 2026 13:32:32 +0000	LDz visā Latvijā turpina novērst vētras postījumus - lielākā daļa kustības ierobežojumu ir atcelti!	https://ldz.lv/lv/LDz-visa-latvija-turpina-noverst-vetras-postijumus-un-pakapeniski-atjauno-vilcienu-kustibu-0
-Thu, 16 Jul 2026 11:05:24 +0000	LDz CARGO attīsta reģionālos kravu pārvadājumus – īstenots apaļkoku pārvadājums no Latvijas uz Lietuvu	https://ldz.lv/lv/LDz_CARGO_attista_regionalos_kravu_parvadajumus-apalkoki

@@ -1,4 +1,4 @@
-# SB-275 gelecekbt.com · home · https://gelecekbt.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-275 gelecekbt.com · home · https://gelecekbt.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 GelecekBT – Ağ, Fiber, Endüstriyel Haberleşme, CCTV ve Datacenter
 E-Posta
 İletişim
@@ -433,83 +433,78 @@ Ağ Güvenliği
 Fieldbus
 Son Eklenenler
 İletişime Geçiniz
-PoE Splitter Micro USB Dönüştürücü 5V 2.4A @ SPOE-MicroUSB-5V
-PoE Splitter Micro USB Dönüştürücü 5V 2.4A, 12W Bu, ..
+R2010 @ Robustel R2010 Serisi 2 Port 4G Router
+Robustel R2010 Serisi 2 Port'lu 4G Cellular WiFi Router 2 Eth..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-40G Switch 16 SFP/SFP+ + 2 QSFP+ Managed @ CLR-SWC-7518F
-CLR-SWC-7518F 16-Port 1G/10G SFP+ ve 2-Port 40G QSFP Yönetilebilir Merkez Omurga..
+LTE3301-PLUS @ 4 PORT 2G/3G/4G 300Mbps CAT6 SIM Kart Takılabilen Router
+LTE3301-PLUS @ 4 PORT 2G/3G/4G 300Mbps CAT6 SIM Kart Takılabilen Router Temel..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-CLR-DCF-C02 @ 2 Port Kuru Kontak Fiber Optik Çevirici Set
-CLR-DCF-C02 2 Port Kuru Kontak Singlemode Fiber Optik Çevirici Set - Kontak Ka..
-Sepete Ekle
-Favorilere Ekle
-Karşılaştırma listesine ekle
-Endüstriyel Switch 4 Port RJ45 + 2 Port SFP Yönetilemez @ CLR-IES-G42S
-CLR-IES-G42S 4-Port Port 10/100/1000Base-TX RJ45 ve 1-Port 1000Base-FX SFP Slot..
-Sepete Ekle
-Favorilere Ekle
-Karşılaştırma listesine ekle
-PoE Switch 4 Port RJ45 PoE + 1 Port SC SM Duplex @ CLR-SWF-401P
-CLR-SWF-401P 4 Port PoE 10/100Base-T RJ45 + 1 Port 100Base-FX POE Switch / Conv..
-Sepete Ekle
-Favorilere Ekle
-Karşılaştırma listesine ekle
-CLR-SWG-1510C 8 port gigabit RJ45 + 2 SFP yönetilemez fiber switch
-CLR-SWG-1510C 8-Port 10/100/1000Base-T RJ45 ve 2-Port 1000Base-FX SFP Yönetilem..
-Sepete Ekle
-Favorilere Ekle
-Karşılaştırma listesine ekle
-407-10933 @ Gigabit SFP Modül 1000Base-SX LC Duplex MM 850nm 550m
-Dell 407-10933 Gigabit SFP transceiver modül 1000Base-SX Multimode Duplex ..
+24 Port Gigabit Ethernet Switch Rack Tipi Yönetilemez CLR-SWG-1724
+CLR-SWG-1724 24-Port Gigabit Ethernet Unmanaged Switch Rack-Mount 1U Metal Kasa ..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-AJ718A @ HP 8G Fiber Kanal SFP+ Modül
-HP AJ718A 8G Fiber Kanal SFP+ Modül MultimodeP/N : AJ718A
+GL-DYG835-10 9dBi Kazançlı 10Metre RG58 SMA Kablolu 4G Magnetic Anten
+GL-DYG835-10 4G Magnetic Anten 9dBi Kazançlı 10Metre SMA Konnektörlü RG58..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+Endüstriyel Omurga Switch 12 RJ45 (8 POE) + 8 SFP + 4 SFP+ CLR-IES-T884P
+CLR Networks CLR-IES-T884P 12 Port Gigabit RJ45 [8 Port POE] + 8 Port 100M/1G SFP + 4..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+CLR-IES-2512N @ 8*Gigabit RJ45 + 4*SFP Endüstriyel Switch L2+ Ring, Akıllı Cloud Switch
+CLR-IES-2512N # AI Akıllı Anahtar L2+ Yönetilebilir, 8 port 10/100/1000Base-TX RJ45 v..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+57-1000117-01 @ Brocade 8G Fiber Kanal SFP+ Modül
+Brocade 8G Fiber Kanal SFP+ Modül MultimodeP/N : 57-1000117-01
 Form SFP+
-Fiber Kanal FC ..
+Fiber..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-Extreme Networks 10G SFP+ Transceiver Modülleri
-Extreme Networks 10G SFP+ Transceiver ModülleriExtreme Networks 10G SFP+ transceiver mod&..
+AXIS T8611 SFP Module LC LX
+Gigabit SFP Modül 1000Base-LX LC Duplex SMF Singlemode 10km T8611 AXIS T861..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-GES-EX40H @ Gigabit SFP Modül 1000Base-EX LC Duplex SM 1310nm 40km HP
+CLR-GES-EX40H Gigabit SFP Transceiver Fiber Optik Modül 1000Base-EX HP/Aruba Uyu..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-ON-MPO-F425C @ 40/100Gbps Multimode OM4 8-Core MPO PB Kablo 25m
-ON-MPO-F425C # 40/100Gbps Multimode OM4 8-Core MPO Polarite B Kablo 25m..
+400G MPO16 UPC F/F MM OM4 16-Fiber PB Unpinned Fiber Kablo
+ON-MPO16-F4XXU Serisi 400Gbps Multimode OM4 APC 16-Core MPO Polarite B Kabl..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-R9D19A @ Aruba Instant On 10G SFP+ Dac Kablo 1m
-R9D19A Aruba Instant On 10G SFP+ to SFP+ Direct Attached Copper Cable 1m
-..
-Sepete Ekle
-Favorilere Ekle
-Karşılaştırma listesine ekle
-CLR-TGS-B80B @ Tek Core BiDi SFP+ Modül 10GBase-BX LC Simplex SM 80km
-CLR-TGS-B80B # 10 Gigabit SFP+ transceiver modül 10GBase-ZR, tek kıl BiDi SFP TX..
+CLR Networks 400G QSFP112 DR4 / DR4+ / DR4++ Optik Transceiver Serisi
+CLR Networks 400G QSFP112 DR4 / DR4+ / DR4++ Optik Transceiver SerisiCLR Networks 400G QSFP112..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-CLR-WHD-S1050 @ Wireless HDMI Extender 50Metre
-CLR-WHD-S1050 Full HD 1080P HDMI Kablosuz Mesafe Uzatıcı Extender Seti 50Metre [Hdmi Uzatı..
+CLR-FES-100SX 100M SFP Modül 100Base-SX LC Duplex MM 1310nm 2km
+CLR-FES-100SX Fast Ethernet SFP Transceiver modül 100Base-SX Multimode LC D..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-İletişime Geçiniz
-HDMI Cat6 Mesafe Uzatıcı 50Metre CM196
-CM196 Ugreen HDMI Cat6 Extender 50metre 1080P Cat5 ve cat6 bakır ..
+CLR-HDMI-L10T @ 4K*2K 30Hz HDMI Ethernet Extender HDbitT 120m Transmitter
+CLR-HDMI-L10T # 4K*2K 30Hz HDMI TCP/IP Cat6 Ethernet Mesafe Uzatıcı HDbitT 120m ..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
@@ -518,32 +513,32 @@ CLR-HDMI-E60 # HDMI Cat6 Extender 60m, IR uzaktan kumanda, SETCLR-HDMI-E60, set 
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-CLR-HDMI-L11 @ HDMI 4K*2K 30Hz Cat6 Mesafe Uzatma Seti 70m
-CLR-HDMI-L11 # 4Kx2K@30Hz HDMI Cat6 Extender 70m, IR uzaktan kumanda, SET&..
+İletişime Geçiniz
+Wireless HDMI Extender 200m CLR-WHD-K1200
+CLR-WHD-K1200 Wireless HDMI Extender 1920x1080p/60Hz 200 Metre Kablosuz HDM..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-4Kx2K HDMI 1.4 Extender 60 Metre # CLR-HDMI-E603
-CLR-HDMI-E603 4K*2K@30Hz HDMI 1.4 Cat6 Extender Seti 60Metre CLR-HDMI-E603,..
+Kablosuz Hdmi Görüntü Aktarıcı 200Metre CLR-WHD-K1201
+CLR-WHD-K1201 Kablosuz HDMI Görüntü Aktarıcı [Wireless HDMI KVM Extender] 1..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-CLR-HDMI-L12 @ HDMI 4K*2K 60Hz Cat6 Mesafe Uzatma Seti 100m
-CLR-HDMI-L12 # 4Kx2K@60Hz HDMI Cat6 Extender 100m, IR uzaktan kumanda, SET&n..
+CLR-HDMI-L20R @ HDMI TCPIP Extender 200m Receiver
+CLR-HDMI-L20R # HDMI TCP/IP Cat6 Ethernet Mesafe Uzatıcı 200m Receiver (RX) C..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
 İletişime Geçiniz
-CLR-MCR-1403 @ Media Converter Rack 19" 2U 14-Slot Dual AC+DC Power
-CLR-MCR-1403 # Media Converter Rack 19" 2U 14-Slot Dual AC+DC Power 14..
+CLR-AVS-8250 HDMI KVM Extender | 8K@60Hz 50 Metre Cat6 Uzatma Cihazı
+CLR-AVS-8250 HDMI KVM Extender | 8K@60Hz 50 Metre Cat6 Uzatma Cihazı PtPCLR-AVS-8250 HDMI KVM ..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-CLR-DCF-C04 @ 4 Port Kuru Kontak Fiber Optik Çevirici Set
-CLR-DCF-C04 4 Port Kuru Kontak Singlemode Fiber Optik Çevirici Set- Kontak Kap..
+CLR-FXS/FXO-321SF @ 32 Hat Analog Telefon 1 Port 10/100M Ethernet Fiber Optik Çevirici
+CLR-FXS/FXO-321SF 32-Hat Analog Telefon 1-Port Fast Ethernet Fiber Optik Çevir..
 Sepete Ekle
 Favorilere Ekle
 Karşılaştırma listesine ekle
-İletişime Geçiniz
-CLR-FXS/FXO-020SF @ 2 Hat Analog Telefon Fiber Optik Çevirici
-CLR-FXS/FXO-020SF # 2 Hat Analog Telefon Fiber O
+Canbus Fiber Optik Çevirici Singlemode SC Simplex 1550nm @ CLR-CAN-F11B
+CLR-CAN-F11B # Canbus Fiber Optik Çevirici, Singlemode, SC Simp

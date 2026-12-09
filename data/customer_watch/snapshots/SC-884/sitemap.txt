@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -90,8 +90,8 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-kit-white-v-4221
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/magic-7c-white-v-4776
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/mask-fhd-black-v-4484
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/identificators/novicam-mc11-4037
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/identificators/novicam-mt10-4038
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mc11-4037
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/novicam-mt10-4038
 	https://www.novicam.ru/camcorder/ip-old/basic-52-v-4247
 	https://www.novicam.ru/camcorder/ip-old/pro-22-v-4248
 	https://www.novicam.ru/nd11w-v-4506
@@ -123,17 +123,23 @@
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01gb-pv-link-poe-inzhektor-v-2141-52sht-v-2141
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01ms-pv-link-splitter-v-2140-250sht-v-2140
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe02fe-pv-link-udlinitel-v-2071-200-sht-v-2071
+	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2234
 	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2056
+	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-v-2235
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-pv-link-konnektor-bnc-v-2112-xx-sht-v-2112
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2bnc-ver-k92
+	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-t2bnc-v-2239
+	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-t2f-v-2237
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-link-pv-t2f-ver-k90
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-link-pv-t2m-ver-k91
+	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-t2m-v-2238
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2rca-ver-2006
+	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-t2rca-v-2236
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mesh-sistemy/pv-wf25mesh2a1-v-2114
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf2bcl-v-2136
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf5bcl-v-2139
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4620
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4621
+	https://www.novicam.ru/sistemy-kontrolya-dostupa/aksessuary-dlya-skud/2-pin-wire-v-4620
 	https://www.novicam.ru/doorphones/doorphones_accessories/ip-box-v-4421
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/controllers/sb210-v-4020
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/complect-skud/sb210-v-4058
@@ -147,10 +153,4 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/strict-mr-ip-black-v-4052
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/controllers/se120w-v-4025
 	https://www.novicam.ru/tmp4114
-	https://www.novicam.ru/sistemy-kontrolya-dostupa/locks/novicam-uh280-ver-4164
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-48lpr-v-1014v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1002v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1006v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1007v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1001v
-	https://www.novicam.ru/sistemy-videonab
+	ht

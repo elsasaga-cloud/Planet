@@ -1,4 +1,4 @@
-# SC-1230 wantec.com · home · http://www.wantec.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1230 wantec.com · home · http://www.wantec.de/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 wantec.de
 Home
 Türsprechen MONOLITH B IP/VoIP

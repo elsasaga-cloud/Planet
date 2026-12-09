@@ -1,11 +1,11 @@
-# SA-007 GoGreenIT（英国 Derby，Chris Clemson；自托管 Mastodon/PeerTube/XMPP） · mastodon_instance · https://mammut.gogreenit.net/api/v1/instance · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SA-007 GoGreenIT（英国 Derby，Chris Clemson；自托管 Mastodon/PeerTube/XMPP） · mastodon_instance · https://mammut.gogreenit.net/api/v1/instance · fetched 2026-12-09T15:06:35Z · HTTP 200
 {
- "contact_account.last_status_at": "2026-12-08",
- "contact_account.statuses_count": 16014,
+ "contact_account.last_status_at": "2026-12-09",
+ "contact_account.statuses_count": 16019,
  "contact_account.username": "chewie",
  "stats": {
-  "domain_count": 28857,
-  "status_count": 16993,
+  "domain_count": 28863,
+  "status_count": 16998,
   "user_count": 9
  },
  "version": "4.7.7"

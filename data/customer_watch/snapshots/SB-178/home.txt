@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -23,11 +23,11 @@ Dojazd
 Serwis
 Kontakt
 Kategorie
-Access Pointy (659)
-Akcesoria (440)
+Access Pointy (660)
+Akcesoria (441)
 Akcesoria GSM/LTE (378)
-Anteny (376)
-Automatyka i Przemysł (451)
+Anteny (377)
+Automatyka i Przemysł (453)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
@@ -42,19 +42,19 @@ Radiolinie (85)
 Routery (185)
 Routery ADSL (5)
 Światłowody (1709)
-Switche (684)
-Szafy rack 10/19 cali (504)
+Switche (687)
+Szafy rack 10/19 cali (505)
 Telewizja cyfrowa DVB-T (69)
 VoIP (78)
-Zasilanie (832)
+Zasilanie (835)
 Zdrowie (10)
 Złącza (248)
-MikroTik (405)
+MikroTik (406)
 Solarix (140)
-Teltonika (401)
+Teltonika (402)
 Tenda (175)
-TP-Link (488)
-Ubiquiti (805)
+TP-Link (489)
+Ubiquiti (807)
 ♻️ Towary refurbished (2)
 Wybierz producenta
 Wybierz
@@ -89,7 +89,7 @@ Compex (3)
 Cudy (77)
 Cyberbajt (92)
 D-Link (117)
-Dahua (9)
+Dahua (10)
 Dell (3)
 Delock (3)
 Delta Electronics (7)
@@ -167,7 +167,7 @@ Planet (15)
 PowerWalker (63)
 Pulsar (28)
 Quectel (6)
-QuWireless (131)
+QuWireless (132)
 Racom (5)
 Raspberry (6)
 Reisecom (1)
@@ -187,24 +187,24 @@ Signamax (1)
 Simet (1)
 Solarix (150)
 SparkLAN (3)
-StalFlex (278)
+StalFlex (279)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
-Teltonika (315)
+Teltonika (316)
 Tenda (222)
 Tinycontrol (71)
 Tonze (1)
 TotoLink (23)
-TP-Link (590)
-Tracer (11)
+TP-Link (591)
+Tracer (14)
 Tracom (45)
 Trans-Data (16)
 TrendNet (3)
 TriBrer (6)
 Triset (4)
 TVIP (1)
-Ubiquiti (865)
+Ubiquiti (867)
 UltiPulse (4)
 UNI-T (4)
 UPLink (27)
@@ -291,44 +291,42 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Uchwyt kablowy KO16, na przewód okrągły ø 16 mm
-4,80 zł z VAT
-14,76 zł
-3,90 zł netto
+IP-COM Pro-S24-410W
+1 291,50 zł z VAT
+1 620,53 zł
+1 050,00 zł netto
 szt
-Najniższa cena z 30 dni: 14,76 zł
-TP-Link Deco M5, 2-pack
-576,87 zł z VAT
-612,98 zł
-469,00 zł netto
+Najniższa cena z 30 dni: 1 620,53 zł
+Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
+2,34 zł z VAT
+6,77 zł
+1,90 zł netto
 szt
-Najniższa cena z 30 dni: 612,98 zł
-WYPRZEDAŻ
-Huawei ONT HG8540M (GPON) 1x SC/UPC 1x GE 3x FE
-40,59 zł z VAT
-90,66 zł
-33,00 zł netto
+Najniższa cena z 30 dni: 6,77 zł
+Sektor Tornado Pro 18 SV
+129,15 zł z VAT
+221,40 zł
+105,00 zł netto
 szt
-Najniższa cena z 30 dni: 90,66 zł
-WYPRZEDAŻ
-Mercusys MB110-4G
-158,67 zł z VAT
-170,97 zł
-129,00 zł netto
+Najniższa cena z 30 dni: 221,40 zł
+Szafkowy zasilacz buforowy ZBF-R35D
+170,97 zł z VAT
+212,79 zł
+139,00 zł netto
 szt
-Najniższa cena z 30 dni: 170,97 zł
+Najniższa cena z 30 dni: 212,79 zł
 Wisnetworks WIS-ANS2417-90 MIMO Sector
 244,77 zł z VAT
 420,22 zł
 199,00 zł netto
 szt
 Najniższa cena z 30 dni: 420,22 zł
-Daszek Orno OR-Dom-RL-901DN/G
-55,35 zł z VAT
-61,49 zł
-45,00 zł netto
+PowerWalker VI 1000 ERT HID, LCD Rack 19" (powystawowy)
+1 094,70 zł z VAT
+1 094,70 zł
+890,00 zł netto
 szt
-Najniższa cena z 30 dni: 61,49 zł
+Najniższa cena z 30 dni: 1 094,70 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -336,9 +334,14 @@ MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
 1 058,54 zł netto
 szt
 NOWOŚĆ
-Teltonika ATC774 (ATC774-QMA50)
-470,68 zł z VAT
-382,67 zł netto
+Przedłużacz bębnowy Tracer ED15, 4 gniazda, IP44, 15m
+150,00 zł z VAT
+121,95 zł netto
+szt
+NOWOŚĆ
+QuickFlex Cage Installer do szybkiego montażu koszyczków w szafach Rack (QFCI-1)
+16,90 zł z VAT
+13,74 zł netto
 szt
 NOWOŚĆ
 Teltonika KeepCam (KEPCAMAAAA01)
@@ -346,14 +349,14 @@ Teltonika KeepCam (KEPCAMAAAA01)
 974,06 zł netto
 szt
 NOWOŚĆ
+TP-Link EAP775-Wall
+1 154,85 zł z VAT
+938,90 zł netto
+szt
+NOWOŚĆ
 TP-Link Fusion 2.5G PoE
 1 733,07 zł z VAT
 1 409,00 zł netto
-szt
-NOWOŚĆ
-TP-Link SM9220-1M Omada QSFP28 100G Direct Attach Cable
-392,37 zł z VAT
-319,00 zł netto
 szt
 NOWOŚĆ
 TP-Link SX3832
@@ -361,19 +364,14 @@ TP-Link SX3832
 5 780,00 zł netto
 szt
 NOWOŚĆ
-TP-Link VIGI adapter VJB-300
-157,50 zł z VAT
-128,05 zł netto
-szt
-NOWOŚĆ
-Ubiquiti Basic Capacity 3.5" HDD, 4 TB (UACC-HDD-S-4TB)
-1 076,34 zł z VAT
-875,07 zł netto
-szt
-NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
 7 978,59 zł z VAT
 6 486,66 zł netto
+szt
+NOWOŚĆ
+Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
+16 485,11 zł z VAT
+13 402,53 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania
@@ -387,6 +385,4 @@ Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (netto)
-Poczta: zgodnie z cennikiem
-Zlokalizuj 
+P

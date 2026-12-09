@@ -1,4 +1,4 @@
-# SB-085 DIGI Group · news_2 · https://thorbroadcast.com/articles · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-085 DIGI Group · news_2 · https://thorbroadcast.com/articles · fetched 2026-12-09T15:06:35Z · HTTP 200
 Broadcast Engineering Guides & Articles - Thor Broadcast
 Search Type
 By Name
@@ -157,6 +157,9 @@ Always verify the applicable spectrum regulations and legal requirements before 
 FCC Licensing
 and
 FCC Equipment Authorization – RF Device .
+GPS Re-Radiation Over Fiber: Distributing GPS L1, L2 and L5 Signals to 14 Remote Locations
+Learn how Thor Fiber designed a GPS-over-fiber solution to distribute L1, L2 and L5 signals to 14 remote locations using a 4-channel transmitter and optical splitters.
+Read Full Article
 How to Convert 100 Satellite TV Channels to IPTV and Distribute Them over Fiber
 Learn how to convert 100 DVB-S2 satellite TV channels to IPTV multicast and distribute them over fiber using Thor Broadcast gateways, converters and STBs.
 Read Full Article
@@ -207,9 +210,6 @@ Build a reliable health club TV distribution system with HDMI to QAM/ATSC modula
 Read Full Article
 Prison and Correctional Facility RF TV Distribution Over Fiber
 Thor Broadcast RF over Fiber systems help prisons and correctional facilities distribute CATV, MATV, analog, or QAM TV channels to multiple buildings using fiber while keeping existing coax wiring.
-Read Full Article
-How to Deliver a MasterPlay RTMP Stream to a Charter Headend Using a Thor Broadcast IP Decoder and HDMI to ASI Workflow
-A practical guide to converting a MasterPlay RTMP stream into ASI for Charter headend ingest using Thor Broadcast workflow.
 Read Full Article
 1
 2

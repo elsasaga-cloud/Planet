@@ -1,4 +1,4 @@
-# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Alarmy, Monitoring i Domofony › Sklep internetowy Fonex.pl
 Szukaj
 Konto
@@ -429,14 +429,14 @@ Nowości
 Zobacz wszystkie nowości
 Co nowego
 Zobacz wszystkie artykuły
+Zabezpiecz lokale swoich klientów na Święta i przez cały rok!
+Porady
+Czytaj dalej >
 Nowości SATEL w systemach sygnalizacji pożarowej - listopad 2026
 Ogólne
 Czytaj dalej >
 Sterowniki radiowe SATEL RX2 – większy zasięg i nowe możliwości sterowania bezprzewodowego
 Ogólne
-Czytaj dalej >
-Jak zabezpieczyć dom przed włamaniem?
-Porady
 Czytaj dalej >
 Dlaczego Fonex?
 Od blisko 30 lat nasza firma działa na rynku technologii związanych z elektronicznymi systemami bezpieczeństwa. Doświadczenie i nowe technologie to motto, zgodnie z którym staramy się podchodzić do realizacji każdego projektu powiązanego z bezpieczeństwem naszych Klientów. Działamy skutecznie na wielu polach, realizując zamówienia w praktycznie każdej dziedzinie powiązanej z szeroko rozumianymi systemami zabezpieczeń. Jesteśmy autoryzowanym dystrybutorem wielu uznanych w branży producentów oraz importerem własnych rozwiązań. Od samego początku istnienia, aż do dziś pozostajemy firmą rodzinną. Nie jest przypadkiem, że w podobny i osobisty sposób podchodzimy do relacji zarówno z naszymi partnerami biznesowymi, kontrahentami, jak i wszystkimi Klientami — bez względu na wielkość, zróżnicowanie potrzeb czy stopień komplikacji powierzonego nam zadania.
@@ -469,5 +469,4 @@ Istotną część naszego asortymentu stanowią również systemy przeciwpożaro
 Są one niezbędne w wielu budynkach komercyjnych, ale także prywatnych. Produkty takie,
 jak czujniki dymu i ciepła, centrale oddymiania albo centrale przeciwpożarowe pozwalają
 szybciej wykryć zagrożenie, poinformować o nim konkretne służby, a co za tym idzie —
-skuteczniej radzić sobie z żywiołem. Kompleksowe rozwiązania przygotowane zostały z
-
+skuteczniej radzić sobie z żywiołem. Kompleksowe rozwiązania

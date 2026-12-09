@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tilaa viimeistään 18.12. klo 12 mennessä, niin tilauksesi ehtii jouluksi perille. Koskee noutovarastossa olevia tuotteita. Pikkupaketilla viimeinen tilauspäivä on 16.12.
 Soita meille
@@ -50,17 +50,17 @@ Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittare
 Uusimmat tuotteet
 Tee löytöjä uutuuksissa
 Katso kaikki
-Paneelimittari 60,3x46,3mm 30uAdc
-SKU: PM2-30UADC Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
-47,50 € ALV. 25.5%
+Sulakehaaroitin MICRO2/LASMC -laattasulakkeille 20A 32Vdc
+SKU: HM2400 Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
+4,61 € ALV. 25.5%
 Suositut brändit
 Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Keraaminen kondensaattori 100nF 50Vdc 1206
-SKU: K1206-100NF (1-4 arkipäivässä)
-0,11 € ALV. 25.5%
+Fluksikynä X32-10i No clean 10ml
+SKU: MINI-FLUXER-X32 (1-4 arkipäivässä)
+21,96 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

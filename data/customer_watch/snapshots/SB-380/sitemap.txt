@@ -1,4 +1,4 @@
-# SB-380 Yellowbox Co Pty Ltd · sitemap · https://yellowboxglobal.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-380 Yellowbox Co Pty Ltd · sitemap · https://yellowboxglobal.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
 	https://yellowboxglobal.com
 	https://yellowboxglobal.com/about
 	https://yellowboxglobal.com/articles/a-beginners-guide-to-locker-locks-what-you-need-to-know
@@ -159,6 +159,7 @@
 	https://yellowboxglobal.com/specifiers
 	https://yellowboxglobal.com/support
 	https://yellowboxglobal.com/terms
+	https://yellowboxglobal.com/tz-locker-compatibility
 	https://yellowboxglobal.com/uk/smart-lockers-birmingham
 	https://yellowboxglobal.com/uk/smart-lockers-london
 	https://yellowboxglobal.com/uk/smart-lockers-manchester

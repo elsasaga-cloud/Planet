@@ -1,4 +1,5 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-09T15:06:35Z · HTTP 200
+Wed, 09 Dec 2026 10:35:36 +0000	RutOS 7.26: AWS IoT Greengrass V2 y novedades del último firmware de Teltonika	https://www.davantel.com/rutos-7-26-aws-iot-greengrass-v2-y-novedades-del-ultimo-firmware-de-teltonika
 Tue, 08 Dec 2026 09:00:00 +0000	Protocolos TSN: Cuatro Categorías Fundamentales	https://www.davantel.com/protocolos-tsn-cuatro-categorias-fundamentales
 Mon, 07 Dec 2026 09:00:00 +0000	¿Qué es un Router 5G? La Guía Definitiva sobre Routers 5G	https://www.davantel.com/que-es-un-router-5g-la-guia-definitiva-sobre-routers-5g
 Fri, 04 Dec 2026 09:00:00 +0000	Seguridad en Edge Computing para IoT Industrial: Consideraciones de Gateway para Equipos de Proyecto	https://www.davantel.com/seguridad-en-edge-computing-para-iot-industrial-consideraciones-de-gateway-para-equipos-de-proyecto
@@ -55,5 +56,4 @@ Wed, 16 Sep 2026 08:00:00 +0000	¿El kernel de tu equipo constituye un riesgo de
 Mon, 14 Sep 2026 08:00:00 +0000	Robustel E2C Trinity: la plataforma edge que unifica fábrica, campo e instalaciones	https://www.davantel.com/robustel-e2c-trinity-la-plataforma-edge-que-unifica-fabrica-campo-e-instalaciones
 Fri, 11 Sep 2026 08:00:00 +0000	Edge Computing IoT en Entornos Industriales: El Papel de los Gateways Edge	https://www.davantel.com/edge-computing-iot-entornos-industriales-gateways-edge
 Wed, 09 Sep 2026 08:00:00 +0000	Tarjetas SIM IoT Prepago: Todo lo que necesitas saber antes de usarlas	https://www.davantel.com/tarjetas-sim-iot-prepago-todo-lo-que-necesitas-saber-antes-de-usarlas
-Mon, 07 Sep 2026 08:00:00 +0000	Kyland presenta la nueva generación de su switch modular para 19» SICOM3028GPT	https://www.davantel.com/kyland-presenta-la-nueva-generacion-de-su-switch-modular-para-19-sicom3028gpt
-Fri, 04 Sep 2026 08:00:00 +0000	WAN Bonding: La Guía Definitiva para una Internet Más Rápida y Segura	https://www.davant
+Mon, 07 Sep 2026 08:00:00 +0000	Kyland presenta la nueva generación de su switch modular para 19» SICOM3028GPT	https://w

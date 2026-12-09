@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-08T13:27:02Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-09T15:06:35Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1231,29 +1231,7 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Acre SPCevo
-8 December
-@ SmartSD Breda (NL)
-14 December
-@ SmartSD Merchtem (BE)
-14 December
-@ SmartSD Saint-herblain (FR)
-20 January
-@ SmartSD Breda (NL)
-2 February
-@ SmartSD Lisses (FR)
-3 February
-@ SmartSD Merchtem (BE)
-9 March
-@ SmartSD Merchtem (BE)
-Acre ACTpro Access Control
-9 December
-@ SmartSD Merchtem (BE)
-14 December
-@ SmartSD Merchtem (BE)
 Ajax EN54 Hands-On Training
-8 December
-@ SmartSD Merchtem (BE)
 10 December
 @ SmartSD Breda (NL)
 acre Access Control Basics
@@ -1276,6 +1254,26 @@ Axis Webinars
 @ Online
 15 December
 @ Online
+Acre ACTpro Access Control
+9 December
+@ SmartSD Merchtem (BE)
+14 December
+@ SmartSD Merchtem (BE)
+Acre SPCevo
+8 December
+@ SmartSD Breda (NL)
+14 December
+@ SmartSD Merchtem (BE)
+14 December
+@ SmartSD Saint-herblain (FR)
+20 January
+@ SmartSD Breda (NL)
+2 February
+@ SmartSD Lisses (FR)
+3 February
+@ SmartSD Merchtem (BE)
+9 March
+@ SmartSD Merchtem (BE)
 Hikvision HCSA-CCTV Certification Training
 15 December
 @ SmartSD Breda (NL)
@@ -1294,6 +1292,8 @@ Ajax Hands-On Training
 @ SmartSD Portet-sur-garonne (FR)
 Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 16 December
+@ SmartSD Breda (NL)
+6 January
 @ SmartSD Breda (NL)
 Basic Networking Knowledge
 16 December
@@ -1351,4 +1351,4 @@ LinkedIn SmartSD Portugal
 Phone numbers
 Netherlands - T +31765792577
 BeLux - T +3233698080
-E info@sma
+E info@smartsd

@@ -1,7 +1,8 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
 2021-05-05	https://www.hattelandtechnology.com/blog/why-more-and-more-marine-businesses-are-opting-for-one-stop-shop-technology-suppliers
 2023-06-28	https://www.hattelandtechnology.com/news/merger-announcement-1
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
+2026-12-09	https://www.hattelandtechnology.com/contact
 2023-06-29	https://www.hattelandtechnology.com/news/versatile-throughout-the-ht-c01-maritime-computer-and-rack
 2023-06-28	https://www.hattelandtechnology.com/news/modules-for-more-functionality
 2026-11-17	https://www.hattelandtechnology.com/view_product/hd-cmb-sx2_accessory_38
@@ -34,7 +35,6 @@
 2026-11-17	https://www.hattelandtechnology.com/view_product/tp52-tc01-1.8m_accessory_400
 2023-06-28	https://www.hattelandtechnology.com/news/21-inch-industrial-crt-monitor-obsolete
 2024-06-25	https://www.hattelandtechnology.com/product_request_drawing
-2026-11-13	https://www.hattelandtechnology.com/contact
 2020-06-25	https://www.hattelandtechnology.com/en/events/webinar-on-demand/mileston_exprotect_add_ons
 2026-11-13	https://www.hattelandtechnology.com/view_product/ht-b06cm_computer_184
 2023-06-29	https://www.hattelandtechnology.com/news/welcome-to-the-june-edition-of-visions
@@ -93,6 +93,7 @@
 2024-11-28	https://www.hattelandtechnology.com/blog/what-is-a-smart-ship
 2026-11-12	https://www.hattelandtechnology.com/products/mil-qualified-accessories
 2021-09-08	https://www.hattelandtechnology.com/blog/4g-lte-network-expansion
+2026-01-26	https://www.hattelandtechnology.com/blog
 2020-03-09	https://www.hattelandtechnology.com/blog/paneelitietokoneista-t%C3%A4ydellisi%C3%A4-prosessien-automatisointiin
 2023-06-28	https://www.hattelandtechnology.com/news/new-main-us-office
 2026-10-21	https://www.hattelandtechnology.com/view_product/hd-12t21-mmd_monitor_202
@@ -127,10 +128,9 @@
 2026-10-12	https://www.hattelandtechnology.com/view_product/jh-21t27-mmd_monitor_560
 2026-11-17	https://www.hattelandtechnology.com/view_product/hd-cmb-sx2_accessory_41
 2023-06-29	https://www.hattelandtechnology.com/news/change-of-address-for-our-headquarters-in-norway
-2026-12-07	https://www.hattelandtechnology.com/events
 2026-11-16	https://www.hattelandtechnology.com/view_product/jh-27twc-std_accessory_152
 2025-01-22	https://www.hattelandtechnology.com/blog/exploring-the-innovative-bridge-of-superyacht-baglietto-t52-with-furuno-italia
 2020-04-29	https://www.hattelandtechnology.com/blog/dnv-certification
 2023-06-29	https://www.hattelandtechnology.com/news/hatteland-display-as-kj%C3%B8per-guardrec-as
 2023-06-28	https://www.hattelandtechnology.com/news/hatteland-display-more-than-displays
-2021-03-22	https://www.hattelandtechnology.com/en/events/webinar-on-
+2021-03-22	https://www.hattelandtechnology.com/en/events/webinar-on-de

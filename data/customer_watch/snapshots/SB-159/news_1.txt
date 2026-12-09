@@ -1,4 +1,4 @@
-# SB-159 elmospa.com · news_1 · https://www.elmospa.com/en/company/news · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-159 elmospa.com · news_1 · https://www.elmospa.com/en/company/news · fetched 2026-12-09T15:06:35Z · HTTP 200
 EL.MO. S.p.A - News
 Skip to main content
 Target audience
@@ -118,6 +118,27 @@ NxWitness
 VMS Platform for the e-Vision Video Surveillance System
 Passmanager
 Access control software
+Genetec
+Monitoring of EL.MO. control panels in Genetec Security Center: statuses, events and commands within a single operator interface.
+VMS / PSIM | CEI - ABI
+Ilevia
+EL.MO. intrusion and fire alarm control panels integrate with Ilevia X1 Plus Server.
+Domotica / BMS | Protocollo EL.MO.
+Ekinex
+EL.MO. intrusion and fire alarm control panels integrate with the Ekinex Delègo supervision server.
+Domotica / BMS | Protocollo EL.MO.
+Passmanager
+EL.MO. intrusion and fire alarm control panels integrate with Domotica Labs IKON Server.
+Domotica / BMS , Protocollo EL.MO.
+Dea Security
+EL.MO. SUPERIA control panels integrate DEA Security FUSION P2P, SISMA and XENSITY perimeter controllers via DOP – DEA Open Protocol over LAN.
+DOP - DEA Open protocol
+Modbus
+With the ELMOGWAY3 gateway, EL.MO. intrusion and fire alarm control panels communicate with BMS, PLC, SCADA and industrial automation systems via Modbus TCP and RTU.
+Modbus TCP / RTU , Protocollo aperto
+KNX
+With the ELMOGWAY3 gateway, EL.MO. intrusion and fire alarm control panels can be integrated into any KNX home and building automation system.
+KNX
 Environments
 Residential
 Industries

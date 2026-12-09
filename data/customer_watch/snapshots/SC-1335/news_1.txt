@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-09T15:06:35Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -115,25 +115,109 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-132 items
-Teltonika TEG100, LTE Voice Gateway
-TEG1000AAC00
-238.21 EUR excl. VAT
-288.31 EUR incl. VAT
+138 items
+Teltonika TSW223, Gigabit PoE DIN switch
+TSW223AAAAA0
+335.43 EUR excl. VAT
+405.94 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
 avail:0
 infocode: avail
 queu:
-shipmin:
-Not in stock
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW223 is an industrial L2+ switch with a switching capacity of 20Gbps, (2) SFP slots and (8) 1Gbps PoE ports (2x PoE++, 6x PoE+) delivering up to 90W/port (PoE++) and a total budget of
+New product
+Teltonika TSW213, Gigabit AC/DC DIN switch
+TSW213AAAAA0
+184.81 EUR excl. VAT
+223.69 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW213 is an industrial L2+ switch with a switching capacity of 20Gbps, (8) 1Gbps ports and (2) SFP slots, designed for DIN rail mounting. It supports redundant power via (2) 9-57VDC / 16-48VAC
+New product
+Teltonika TSW430, 2.5G AC/DC DIN switch, 10G uplink
+TSW430AAAAA0
+210.82 EUR excl. VAT
+255.16 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW430 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) 10Gbps RJ45 uplink and (8) 2.5Gbps ports, designed for DIN rail mounting. It supports redundant power via (2) 9
+New product
+Teltonika TSW400, 2.5G PoE DIN switch, SFP+ uplink
+TSW400AAAAA0
+225.89 EUR excl. VAT
+273.40 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW400 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) SFP+ uplink, (8) 2.5Gbps PoE+ ports delivering up to 30W/port and a total budget of up to 240W, designed for DI
+New product
+Teltonika TSW410, 2.5G AC/DC DIN switch, SFP+ uplink
+TSW410AAAAA0
+187.54 EUR excl. VAT
+227.00 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW410 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) SFP+ uplink and (8) 2.5Gbps ports, designed for DIN rail mounting. It supports redundant power via (2) 9-57VDC
+New product
+Teltonika TSW420, 2.5G PoE DIN switch, 10G uplink
+TSW420AAAAA0
+250.52 EUR excl. VAT
+303.20 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
+The Teltonika TSW420 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) 10Gbps RJ45 uplink, (8) 2.5Gbps PoE+ ports delivering up to 30W/port and a total budget of up to 240W, designed fo
+New product
+Teltonika TEG100, LTE Voice Gateway
+TEG1000AAA00
+238.23 EUR excl. VAT
+288.33 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 30.12.2077
+Ordered, unknown date
 Product description prepares.
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 10 years
 RMSMPB100000
-59.66 EUR excl. VAT
-72.19 EUR incl. VAT
+59.63 EUR excl. VAT
+72.15 EUR incl. VAT
 Add to cart
 stiqtyfree:9
 _17:
@@ -146,8 +230,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 10 years. The license i
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
 RMSMPB050000
-47.44 EUR excl. VAT
-57.40 EUR incl. VAT
+47.46 EUR excl. VAT
+57.43 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -160,8 +244,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 5 years. The license in
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 3 years
 RMSMPB030000
-35.26 EUR excl. VAT
-42.66 EUR incl. VAT
+35.25 EUR excl. VAT
+42.65 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -188,8 +272,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 1 year. The license inc
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 10 years
 RMSBP1000000
-35.26 EUR excl. VAT
-42.66 EUR incl. VAT
+35.25 EUR excl. VAT
+42.65 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -202,8 +286,8 @@ Teltonika WANplex Bonding-only license for 1 device for 10 years. The license is
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 5 years
 RMSBP0500000
-27.10 EUR excl. VAT
-32.79 EUR incl. VAT
+27.12 EUR excl. VAT
+32.82 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -230,8 +314,8 @@ Teltonika WANplex Bonding-only license for 1 device for 3 years. The license is 
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 1 year
 RMSBP0100000
-16.28 EUR excl. VAT
-19.70 EUR incl. VAT
+16.25 EUR excl. VAT
+19.66 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -244,8 +328,8 @@ Teltonika WANplex Bonding-only license for 1 device for 1 year. The license is i
 New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
-193.64 EUR excl. VAT
-234.38 EUR incl. VAT
+194.04 EUR excl. VAT
+234.86 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -258,8 +342,8 @@ Product description prepares.
 New product
 Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
 USW-Industrial-DIN-8
-269.74 EUR excl. VAT
-326.46 EUR incl. VAT
+268.70 EUR excl. VAT
+325.20 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -272,8 +356,8 @@ The Ubiquiti Industrial DIN 8 is an industrial UniFi switch with a switching cap
 New product
 Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
 USW-Industrial-DIN-8-PoE
-318.04 EUR excl. VAT
-384.90 EUR incl. VAT
+316.81 EUR excl. VAT
+383.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -286,8 +370,8 @@ The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switc
 New product
 Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
 UACC-OM-SM-1G-S-I-2
-29.73 EUR excl. VAT
-36.12 EUR incl. VAT
+29.77 EUR excl. VAT
+36.17 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -300,8 +384,8 @@ The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a
 New product
 Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
 UACC-OM-MM-1G-D-I
-12.75 EUR excl. VAT
-15.50 EUR incl. VAT
+12.78 EUR excl. VAT
+15.54 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -314,8 +398,8 @@ The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1G
 New product
 Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
 UACC-OM-SM-1G-D-I
-12.75 EUR excl. VAT
-15.50 EUR incl. VAT
+12.78 EUR excl. VAT
+15.54 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -328,8 +412,8 @@ The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1
 New product
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
 XS+31LC40D
-153.34 EUR excl. VAT
-185.61 EUR incl. VAT
+153.65 EUR excl. VAT
+185.99 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -342,8 +426,8 @@ The MikroTik XS+31LC40D is a single-mode SFP/SFP+/SFP28 module supporting data r
 New product
 MikroTik G1317-0600W, DC power supply for CRS320
 G1317-0600W
-163.55 EUR excl. VAT
-197.94 EUR incl. VAT
+163.90 EUR excl. VAT
+198.37 EUR incl. VAT
 Add to cart
 stiqtyfree:3
 _17:
@@ -356,10 +440,10 @@ The MikroTik G1317-0600W is a power supply/module with an input voltage of 36-72
 New product
 MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
 LtAP-5HaxT2HaxD&EG120K-EA
-241.25 EUR excl. VAT
-291.99 EUR incl. VAT
+241.74 EUR excl. VAT
+292.58 EUR incl. VAT
 Add to cart
-stiqtyfree:17
+stiqtyfree:13
 _17:
 avail:2
 infocode: stock
@@ -370,8 +454,8 @@ The MikroTik LtAP LTE12 ax is a 4G router with (3) 1Gbps ports (1x PoE-In), dual
 New product
 Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
 06190081
-2 272.65 EUR excl. VAT
-2 749.91 EUR incl. VAT
+2 272.82 EUR excl. VAT
+2 750.11 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -384,8 +468,8 @@ The Huawei OPS W022 D is a compact OPS-C standard computer module designed for i
 New product
 Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
 06190082
-1 391.55 EUR excl. VAT
-1 683.78 EUR incl. VAT
+1 391.87 EUR excl. VAT
+1 684.16 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -396,89 +480,4 @@ shipmin:
 Not in stock
 The Huawei OPS W021 D is a compact OPS-C standard computer module designed for integration into Huawei IdeaHub interactive displays. It features a 12th Gen Intel Core i5 processor, 8GB RAM, a 256GB SSD and Wi-Fi 6
 New product
-Huawei OPS A01 D, Android module for IdeaHub, 4GB RAM
-06190079
-630.59 EUR excl. VAT
-763.01 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei OPS A01 D is a compact OPS-C standard computer module designed for integration into Huawei IdeaHub interactive displays. It features a Rockchip RK3588 SoC, 4GB RAM, 64GB eMMC storage and Wi-Fi 6. Ins
-New product
-Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
-06190047-001
-924.97 EUR excl. VAT
-1 119.21 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei OPS A01 D is a compact OPS-C standard computer module designed for integration into Huawei IdeaHub interactive displays. It features a Rockchip RK3588 SoC, 8GB RAM, 128GB eMMC storage and Wi-Fi 6. In
-New product
-Huawei IdeaHub B3 Base, Interactive display, 98"
-55151688
-5 366.54 EUR excl. VAT
-6 493.51 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei IHB3-98AC is a 98" interactive 4K display with soft-light technology that helps reduce eye strain, designed for meetings, training and education. Low latency ensures smooth writing with a stylus. The device features a Full H
-New product
-Huawei IdeaHub B3 Base, Interactive display, 86"
-55151687
-3 364.08 EUR excl. VAT
-4 070.54 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei IHB3-86AC is a 86" interactive 4K display with soft-light technology that helps reduce eye strain, designed for meetings, training and education. Low latency ensures smooth writing with a stylus. The device features a Full H
-New product
-Huawei IdeaHub B3 Base, Interactive display, 75"
-55151686
-2 563.35 EUR excl. VAT
-3 101.65 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei IHB3-75AC is a 75" interactive 4K display with soft-light technology that helps reduce eye strain, designed for meetings, training and education. Low latency ensures smooth writing with a stylus. The device features a Full H
-New product
-Huawei IdeaHub B3 Base, Interactive display, 65"
-55151685
-1 762.20 EUR excl. VAT
-2 132.26 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Huawei IHB3-65AC is a 65" interactive 4K display with soft-light technology that helps reduce eye strain, designed for meetings, training and education. Low latency ensures smooth writing with a stylus. The device features a Full H
-New product
-Huawei Aura10, Dual-Band Wi-Fi 7 router
-Aur
+Huawei OPS A01 D, Android module for Id

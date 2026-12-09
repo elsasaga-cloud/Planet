@@ -1,4 +1,5 @@
-# SC-1379 parks.com.br · youtube · https://www.youtube.com/@parksbrasil · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1379 parks.com.br · youtube · https://www.youtube.com/@parksbrasil · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T14:33:39+00:00	Wi-Fi 6 com 30% mais cobertura: conheça a Fiberlink 612 #shorts	https://www.youtube.com/shorts/IGyWPiV4hvI
 2026-12-03T14:27:28+00:00	Implantação sem custo: cálculo gratuito e treinamento sob medida #shorts	https://www.youtube.com/shorts/MDFbUaybMYs
 2026-12-02T10:04:19+00:00	Como um Grande Banco Usa Fiber Channel com DWDM #shorts	https://www.youtube.com/shorts/kJHMMoi_GQc
 2026-12-01T14:32:26+00:00	OADM: Como adicionar canais sem interromper sua rede de fibra #shorts	https://www.youtube.com/shorts/25zJjsKqmkk
@@ -13,4 +14,3 @@
 2026-11-18T11:09:21+00:00	TR-369 conecta sensores com privacidade #shorts	https://www.youtube.com/shorts/2qLkUhQsb_I
 2026-11-06T14:46:23+00:00	Postes Lotados Estão Travando o Crescimento dos Provedores #shorts	https://www.youtube.com/shorts/2nQGEe1pQeM
 2026-11-05T20:28:31+00:00	Uma Única Fibra Pode Transmitir 800 Gigabits? #shorts	https://www.youtube.com/shorts/Ld5vrQ-fzbY
-2026-11-05T20:11:37+00:00	40 Canais de 400G em Uma Só Fibra?! #shorts	https://www.youtube.com/shorts/S6gKdBtdhbg

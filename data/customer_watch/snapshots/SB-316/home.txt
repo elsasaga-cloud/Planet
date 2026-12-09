@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -199,16 +199,16 @@ Featured Products
 Provision-ISR Z8-37IPEN-4(LS): 4MP 37x PTZ DDA WDR Laser IR 800m IP67 6-222mm
 POA
 More Info
-48460
-Wi-Tek WI-LTE113-O V2: 4G CAT6 Router, 1x 1000Mbps, RJ45, 24V PoE
+47890
+Wi-Tek Replacement Key for the WI-IOTBOXMINI
 POA
 More Info
-47873
-Wi-Tek WI-IOTBOX01 V3: O/D Cabinet 300x 400x 206.5mm, Fan, Tamper, IP65, IK10
+48448
+Wi-Tek WI-LTE300 V2: 4G Router + 2.4G WiFi, 3x 100Mbps RJ45 2 x LAN + 1 x WAN
 POA
 More Info
-27200
-Nemesis Miniature 360° Flush Mount PIR:12-24VDC, Max 4m Mount Height, 7m Range
+11171
+Kit: Powerbox PB256-1210CML:13.8VDC 8A+2A Charging + Cabinet + CAM Lock + Tamper
 POA
 More Info
 Products

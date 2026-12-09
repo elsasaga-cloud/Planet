@@ -1,4 +1,11 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-10-30T10:47:04+00:00	Webinar - Best practices voor een succesvolle Odoo-implementatie met een partner	https://www.youtube.com/watch?v=k-Xmhgl52B0
+2026-12-09T14:00:07+00:00	How VanAir Used Odoo to Connect Their Operations and Scale Manufacturing	https://www.youtube.com/watch?v=cMvQVKqIC-0
+2026-12-09T12:58:19+00:00	Odoo Insider Tech Live Q&A : What's Slowing Down Your Odoo Code?	https://www.youtube.com/watch?v=CSqYfojjLHk
+2026-12-09T12:50:11+00:00	Odoo Insider - Live Q&A - First 2027 session with Antoine 🥳	https://www.youtube.com/watch?v=7z0mDEJSdpM
+2026-12-09T11:15:14+00:00	Webinar - Odoo 20 - Was ist neu in den Dienstleistungsapps?	https://www.youtube.com/watch?v=lydR7q-n-wE
+2026-12-09T07:02:20+00:00	Webinaire - Explorez Odoo Événements et Rendez-vous	https://www.youtube.com/watch?v=y1c0d-DUajM
+2026-12-08T19:52:34+00:00	Marktanalyse van Odoo voor het Nederlands Caribisch gebied	https://www.youtube.com/watch?v=OmYyYBiUsJY
 2026-12-08T11:19:27+00:00	Webinaire - Configurez votre restaurant rapidement et facilement avec Odoo	https://www.youtube.com/watch?v=AdqwCc51Nao
 2026-12-07T19:25:04+00:00	Odoo Market Analysis Pacific Northwest	https://www.youtube.com/watch?v=em9Q9YZaapg
 2026-12-04T14:00:29+00:00	Odoo Payroll for US Businesses: Pay Employees, Track Time, and Stay on Schedule	https://www.youtube.com/watch?v=sRxZJGmPDeU
@@ -7,10 +14,3 @@
 2026-12-03T17:52:53+00:00	Odoo Market Analysis for Florida	https://www.youtube.com/watch?v=596Osk4T0jA
 2026-12-03T17:44:29+00:00	Odoo Market Analysis for the Southwest	https://www.youtube.com/watch?v=ELu6VWfDcso
 2026-12-03T17:35:45+00:00	Odoo Market Analysis for Ontario	https://www.youtube.com/watch?v=YP2SQmakxXQ
-2026-12-03T16:32:35+00:00	Odoo Market Analysis for the Mid-South	https://www.youtube.com/watch?v=hUIRa5EYmno
-2026-12-03T14:52:58+00:00	Génération de leads B2B : combiner le chat en direct, le CRM et les automatisations d’Odoo avec l’IA	https://www.youtube.com/watch?v=H9qJy68lLDk
-2026-12-03T11:27:28+00:00	Le novità di Odoo 20: Progetti e Pianificazione	https://www.youtube.com/watch?v=cnN0t1UAzRw
-2026-12-03T11:05:39+00:00	Odoo Insider - Questions-Réponses en français avec Louis	https://www.youtube.com/watch?v=LQwEoDraRZI
-2026-12-02T15:01:53+00:00	Webinaire Industrie - Gestion immobilière & Agence immobilière	https://www.youtube.com/watch?v=KunQ37Tqm1E
-2026-12-02T12:08:37+00:00	Webinar - Set Up Your Restaurant Quickly and Easily in Odoo 🍴	https://www.youtube.com/watch?v=otANd9v3R0s
-2026-12-02T10:13:51+00:00	Industry Webinar - Community Care 🫂	https://www.youtube.com/watch?v=xXE0OQuGHiw

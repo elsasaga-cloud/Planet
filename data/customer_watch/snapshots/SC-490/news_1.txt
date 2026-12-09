@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · news_1 · https://www.hattelandtechnology.com/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-490 hattelandtechnology.com · news_1 · https://www.hattelandtechnology.com/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Insights | Hatteland Technology
 Skip to content
 Close
@@ -173,6 +173,10 @@ Security
 Smart ship
 Software
 Transportation
+Dec 9, 2026 @ 4 min read
+Aboard "Rogne" – fishing vessel with 65" monitors – with Furuno Norge
+[June 2026]
+Start Reading
 Jul 9, 2026 @ 1 min read
 A successful first year in our new production facility
 [July 2026]
@@ -204,10 +208,6 @@ Start Reading
 Feb 21, 2024 @ 7 min read
 What ‘type approved’ means for maritime electronics
 At first glance, IT hardware on board ships looks more or less the same as conventional ...
-Start Reading
-Jan 12, 2024 @ 5 min read
-A heart for organization
-If you look under the hood of Hatteland Technology, you’ll soon recognize Anna Aulie as a ...
 Start Reading
 Load more posts
 Get in touch with us today

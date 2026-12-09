@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-646 artsistem.com · news_1 · https://www.artsistem.com/haberler · fetched 2026-12-09T15:06:35Z · HTTP 200
 Haberler · Art Sistem
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -51,7 +51,10 @@ Sensei
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Ana Sayfa / Haberler Haberler
-Sektörden güncel haberler ve analizler ( 85 içerik).
+Sektörden güncel haberler ve analizler ( 86 içerik).
+İnceleme NVIDIA RTX Spark çipi mini PC'de laptop'u geçti
+ASUS ProArt GR1X ve MSI EdgeMesa N AI+, aynı RTX Spark N1X çipiyle laptoplardan daha serin ve hızlı çalışıyor.
+09 Aralık 2026
 İnceleme Dell Pro Precision GB10: 64GB mi 128GB mi?
 Dell Pro Precision GB10'un 64GB ve 128GB sürümleri test edildi: fark performansta değil, kapasite sınırında.
 08 Aralık 2026
@@ -138,9 +141,6 @@ Intel, kuantum yazılım firması Classiq'i satın alarak silikon spin-kübit do
 03 Kasım 2026
 Yapay Zekâ DeepSeek v4.1 Flash Tanıtıldı: Hız ve Yetenek
 DeepSeek, yeni v4.1 Flash modelini duyurdu. Hızlı ve verimli yapısıyla dikkat çeken model, geliştirici topluluğunda ses getirdi.
-03 Kasım 2026
-İnceleme ASUS ROG Zephyrus G16 (2026) incelendi
-ASUS ROG Zephyrus G16 2026, RTX 5080 ve Panther Lake işlemciyle ince-hafif oyun segmentinde iddiasını yükseltiyor.
 03 Kasım 2026
 22 yıldır Türkiye'nin lider teknoloji dağıtıcısı. 5.000+ bayi, 3 şube.
 Facebook Instagram LinkedIn YouTube WhatsApp

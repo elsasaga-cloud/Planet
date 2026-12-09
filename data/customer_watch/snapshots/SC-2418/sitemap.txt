@@ -1,6 +1,6 @@
-# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
-2026-12-08	https://www.streakwave.com/
-2026-12-08	https://www.streakwave.com/contact
+# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09	https://www.streakwave.com/
+2026-12-09	https://www.streakwave.com/contact
 2026-08-06	https://www.streakwave.com/promotions
 2026-11-19	https://www.streakwave.com/all-products
 2026-07-28	https://www.streakwave.com/ubiquiti-enterprise
@@ -135,6 +135,7 @@
 2026-09-02	https://www.streakwave.com/yealink
 2026-01-20	https://www.streakwave.com/yeastar
 2026-09-23	https://www.streakwave.com/zyxel
+2026-12-08	https://www.streakwave.com/grandstream-gra-gwn7674lite
 2026-12-08	https://www.streakwave.com/altoplex-l170-2
 2026-12-04	https://www.streakwave.com/airspan-w-e4pm45ap-ww-pmp450450i-ap-ext-warranty-4-years
 2026-12-04	https://www.streakwave.com/airspan-nb-n550940b-us-900mhz-n550-1ser1eth-ism-only
@@ -187,4 +188,3 @@
 2026-12-04	https://www.streakwave.com/airspan-c054045b003a-ptp-450-5ghz-end-integrated-row-des
 2026-12-04	https://www.streakwave.com/airspan-n000000l054b-power-supply-for-3ghz-450mcmm4-54v
 2026-12-04	https://www.streakwave.com/airspan-c030045c001a-3ghz-pmp-450i-connectorized-sm
-2026-12-04	https://www.streakwave.com/airspan-c600500d002a-60ghz-

@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -337,8 +337,6 @@ YouTube
 Tik Tok
 Instagram
 RSS
-Trwa Sesja Rady Miasta Poznania!
-Zobacz transmisję online z Sali Sesyjnej Urzędu Miasta
 Informacja o przetwarzaniu danych
 Nasz serwis używa plików cookies. Wykorzystujemy je w celu świadczenia usług na najwyższym poziomie, w sposób dopasowany
 do indywidualnych potrzeb Użytkowników. Dzięki temu możliwe jest także korzystanie z narzędzi analitycznych oraz
@@ -395,22 +393,24 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-wtorek, 8 grudnia 2026
-6 o C
-POCHMURNIE
+środa, 9 grudnia 2026
+0 o C
+OPADY ŚNIEGU
 jakość powietrza:
-BARDZO DOBRA
+DOBRA
 Pogoda
 Facebook
 Instagram
 Tiktok
 RSS
 VP
-Plan dla rejonu ul. Karwieńskiej umożliwi budowę ośrodka terapeutycznego
-Uchwalono miejscowy plan zagospodarowania przestrzennego dla rejonu ul. Karwieńskiej na Podolanach. Dzięki temu będzie mógł tam powstać...
-08.12.2026
-Świąteczne prezenty z poznańskich pracowni
-Naczynia toczone na kole garncarskim, autorska biżuteria, ręcznie haftowane tekstylia i unikatowe przedmioty użytkowe to tylko niektóre z pomysłów na...
-08.12.2026
-Mury na Wzgórzu Przemysła będą modernizowane
-Mury oporowe w rejonie Wzgórza Przemysła 
+Księżniczka uwieczniona na muralu
+W Brnie pojawił się mural przedstawiający Ryksę, córkę króla Przemysła II i szwedzkiej królewny, która zapisała się w historii Polski i Czech. Dzieło...
+09.12.2026
+Naramowice - rusza budowa przy przystanku kolejowym
+Rozpoczynają się prace związane z budową chodnika i drogi rowerowej, które poprowadzą do peronu przystanku kolejowego Poznań Naramowice. To efekt...
+09.12.2026
+Wolontariusze spotkali się w urzędzie
+Laureaci konkursu "Poznański Wolontariusz Roku" spotkali się w urzędzie miasta. Przy świątecznym poczęstunku mieli okazję, by porozmawiać i...
+09.12.2026
+Pierwsze

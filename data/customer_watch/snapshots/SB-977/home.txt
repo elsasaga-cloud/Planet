@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -206,10 +206,13 @@ Napájecí lišty do racku (PDU) ,
 Patch panely ,
 Příslušenství pro datové rozvaděče, serverové skříně
 UPS, nepřerušitelné zdroje napájení
-UPS 1-fázové zdroje napájení ,
-UPS 3-fázové ,
-Příslušenství, prodlužovací kabely, lišty ,
-Akumulátory, přenosné nabíječky
+Záložní zdroje UPS pro počítač ,
+Online UPS ,
+UPS do racku 19" ,
+UPS třífázové ,
+Bateriové moduly pro UPS ,
+Mini UPS pro routery a kamery ,
+Příslušenství pro UPS
 Síťové prvky
 Switche ,
 PoE Switche ,
@@ -372,6 +375,11 @@ Audio/video Iné
 Stmievače pre automatizáciu budov
 Napájacie meniče UPS
 Audio/video zosilňovače
+Uzavretý televízny okruh Iné
+Rackové skrine a skrinky
+Regálové skrine a skrinky Nástenné skrine
+Audio/video Priemyselné monitory
+Napájanie UPS
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -396,36 +404,35 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 568,40 Kč bez DPH
-5 527,76 Kč
+4 564,80 Kč bez DPH
+5 523,41 Kč
 Do košíku
 Kód: 9118
 Tip
 Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
 Skladem
-(12 ks)
-2 773,80 Kč bez DPH
-3 356,30 Kč
+(10 ks)
+2 688,30 Kč bez DPH
+3 252,84 Kč
 Do košíku
 Kód: 7872
 Akce
 Videointerkomová sada PHILIPS WelcomeEye Touch 531101
 Vyprodáno
-6 418,80 Kč bez DPH
-7 766,75 Kč
+6 412,50 Kč bez DPH
+7 759,13 Kč
 Do košíku
 Kód: 27271
 Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
 Skladem
 (9 ks)
-4 774,13 Kč bez DPH
-5 776,70 Kč
+4 770,10 Kč bez DPH
+5 771,82 Kč
 Do košíku
 Kód: 8807
 Tip
 VOLT Polska SINUSPRO-1000E 12V 700/1000W
-Skladem
-(6 ks)
+Vyprodáno
 2 603,34 Kč bez DPH
 3 150,04 Kč
 Do košíku
@@ -440,7 +447,7 @@ Kód: 7870
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(33 ks)
+(27 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
@@ -448,32 +455,31 @@ Kód: 7871
 GETFORT 4U 600X450 19" nástěnný rozvaděč
 Skladem
 (>50 ks)
-1 574,21 Kč bez DPH
-1 904,80 Kč
+1 573,39 Kč bez DPH
+1 903,80 Kč
 Do košíku
 Kód: 16089
 Doporučujeme
 Baterie Volt Polska GEL VPRO Solar 12V 110Ah
 Průměrné hodnocení produktu je 5,0 z 5 hvězdiček.
 Vyprodáno
-2 893,72 Kč bez DPH
-3 501,40 Kč
+2 890,69 Kč bez DPH
+3 497,74 Kč
 Do košíku
 Kód: 29602
 Tip
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 Skladem
-(33 ks)
+(27 ks)
 2 187 Kč bez DPH
 2 646,27 Kč
 Do košíku
 Kód: 7871
 Tip
 Baterie VOLT POLSKA AGM OPTI 12V 100Ah
-Skladem
-(1 ks)
-2 674,80 Kč bez DPH
-3 236,51 Kč
+Vyprodáno
+2 673 Kč bez DPH
+3 234,33 Kč
 Do košíku
 Kód: 20405
 Tip
@@ -487,15 +493,15 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (14 ks)
-4 568,40 Kč bez DPH
-5 527,76 Kč
+4 564,80 Kč bez DPH
+5 523,41 Kč
 Do košíku
 Kód: 9118
 Tip
 Inspekčníkamera DUO endoskop 10M 9LED 2xFULL HD P30
 Vyprodáno
-1 761,30 Kč bez DPH
-2 131,17 Kč
+1 759,50 Kč bez DPH
+2 129 Kč
 Do košíku
 Kód: 27348
 AGM ULTRACELL UL 12V 7Ah gelová baterie
@@ -516,14 +522,14 @@ Tip
 Měřidlo tloušťky nátěru DX-13-S-AL
 Skladem
 (30 ks)
-1 533,88 Kč bez DPH
-1 856 Kč
+1 533,06 Kč bez DPH
+1 855 Kč
 Do košíku
 Kód: 20995
 Tip
 Měřič tloušťky laku GL-2+ AL a FE
 Skladem
-(19 ks)
+(17 ks)
 644,63 Kč bez DPH
 780 Kč
 Do košíku
@@ -539,11 +545,9 @@ Do košíku
 Kód: 38374
 Měřidlo tloušťky nátěru P-13-S-AL
 Skladem
-(15 ks)
+(11 ks)
 1 992,56 Kč bez DPH
 2 411 Kč
 Do košíku
 Kód: 21686
-Nové články
-Jak doplnit otevírání dveří nebo branky kódem a čipem
-Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky
+Nové člán

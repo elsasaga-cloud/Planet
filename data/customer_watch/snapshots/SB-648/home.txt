@@ -1,4 +1,4 @@
-# SB-648 atelekom.com.tr · home · https://atelekom.com.tr/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-648 atelekom.com.tr · home · https://atelekom.com.tr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 A Telekomünikasyon | Zayıf Akımda En İyi Çözüm
 İçeriğe atla
 Anasayfa
@@ -74,26 +74,26 @@ Hırsız Alarm Sistemleri
 Ürün Çeşitlerimiz
 Stoklarımızda bulunan ürünler
 Tüm Ürünler
-Hikvision DS-KV6124-WBE1 IP Villa Tipi Görüntülü Diafon Dış Ünitesi
-Hikvision DS-UPS2000
-Hikvision DS-2CD2686G2-IZSU/SL 8 MP AcuSense Kamera
-Hikvision DS-2CD2T83G2-4I 8 MP 4 mm AcuSense IP Kamera
-Hikvision DS-2CD1643G2-LIZSU 4 MP 2.8-12 mm Motorize Varifokal Smart Hybrid Light Bullet IP Kamera
-Hikvision DS-2CD2126G2-ISU 2 MP 2.8 mm AcuSense Sabit Dome IP Kamera
-Gigaset PURE 200 – Kablosuz DECT Telefon
-Gigaset PURE 300 – Kablosuz DECT Telefon
-Hikvision DS-3E0326P-E/M 24 Port 10/100 Mbps PoE+ Switch
-Hikvision DS-3E1318P-EI | 16 Port 230W Smart PoE Gigabit Switch
-Hikvision iDS-7208HUHI-M1/S
-Gigaset N510 IP PRO – Profesyonel DECT IP Baz İstasyonu
-HIKVISION DS-UPS1000
-HIKVISION DS-3WF0BC-2NT(B) 2.4GHz 300 Mbps 200 m Asansör Tipi Wireless Bridge (İkili Paket)
+Hikvision DS-UPS3000
+Hikvision DS-2CD1067G2H-LIUF 6 MP 2.8 mm ColorVu Smart Hybrid Light Bullet IP Kamera
 Hikvision DS-2CD1T23G2-LIUF/SL 2 MP 4 mm Smart Hybrid Light Sabit Bullet IP Kamera
-Hikvision DS-2CD3786G2T-IZS 8 MP 2.7-13.5 mm Motorize IR Dome IP Kamera
-Hikvision DS-2CD2167G2H-LISU
-Hikvision DS-2CD2646G2HT-IZS 4 MP IP Kamera
-Hikvision DS-2CD2423G2-IW 2 MP 2.8 mm Wi-Fi Cube IP Kamera
-Gigaset N670 IP PRO – Ölçeklenebilir DECT IP Baz İstasyonu
+HIKVISION DS-3WF0BC-2NT(B) 2.4GHz 300 Mbps 200 m Asansör Tipi Wireless Bridge (İkili Paket)
+Hikvision AE-DC8312-C6S Araç Kamerası
+Hikvision DS-2CD2083G2-LI2U/SL 8 MP 2.8 mm AcuSense Smart Hybrid Light Bullet IP Kamera
+HIKVISION DS-2CD1043G2-LIUF 4MP 2.8mm Smart Hybrid Light Ip Bullet Kamera
+Hikvision DS-2CDT4741G2-LIZSU
+Hikvision DS-2CD1723G2-LIZSU 2 MP 2.8-12 mm Motorize Varifokal Smart Hybrid Light Dome IP Kamera
+Hikvision DS-3E1326P-EI | 24 Port Smart PoE Switch
+Hikvision DS-2CD3043G2-IU 4 MP IP Bullet Kamera
+Hikvision DS-2CD2686G2HT-IZS 8 MP AcuSense IP Kamera
+Hikvision DS-2CD3T63G2-2IS/4IS 6 MP AcuSense IR Bullet IP Kamera
+Hikvision DS-2CD1343G2-LIUF 4 MP 2.8 mm IP Turret Kamera Smart Hybrid Light
+Hikvision DS-2CD2687G3-LIZSY
+Hikvision DS-3E0310P-E/M | 8 Port 10/100 60W
+Hikvision DS-2CD2683G2-IZS 8 MP AcuSense Bullet IP Kamera
+Hikvision DS-2CD3083G2-IU 8 MP 2.8 mm IP Kamera
+HIKVISION DS-7808NI-Q2/8P 8 Kanal 4K PoE NVR Kayıt Cihazı
+Hikvision DS-2CD2686G2-IZSU/SL 8 MP AcuSense Kamera
 DS-KIS313-P
 Görüntülü Hibrit İnterkom Kiti
 Videoyu İzle

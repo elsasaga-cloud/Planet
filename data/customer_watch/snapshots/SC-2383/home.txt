@@ -1,4 +1,4 @@
-# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 4G & 5G Routers, IoT Gateways, Antennas & SIM Cards | The Router Store
 Skip to content Christmas opening: last orders for dispatch before Christmas are 2pm on Wednesday 23 December. We reopen at 9am on Monday 4 January.
 Authorised Teltonika reseller
@@ -184,7 +184,7 @@ Serial, Modbus and I/O · 14 products
 4G antennas
 Omni, directional, vehicle · 57 products
 Networking
-Switches and Wi-Fi · 16 products
+Switches and Wi-Fi · 22 products
 Accessories
 Power, mounting, cables · 39 products
 Popular routers

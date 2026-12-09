@@ -1,14 +1,14 @@
-# SB-945 grep.sg · home · https://www.grep.sg/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-945 grep.sg · home · https://www.grep.sg/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Grep Tech | AI Vision, Industrial IoT & Business Solutions Singapore-developed technology for practical operations +65 6340 1030 · [email protected]
 AI Vision ⌄ AI monitoring platform Platform overview Live Monitoring Virtual Patrol Behavior Analysis Face Detection
 Deploy and partner Incident Management Deployment Architecture Partner Program FAQ
 SMS & WhatsApp ⌄ Messaging platforms SMS Gateway WhatsApp Gateway SMS Docs & Support
-Industrial IoT ⌄ Connectivity Cellular Routers Industrial Modems Cellular RTU IoT Gateways
-Edge and field 4G GPS Trackers Remote I/O Modules NVIDIA Edge PCs All products
+Industrial IoT ⌄ Connectivity Cellular Routers Industrial Modems Industrial Ethernet Switches Cellular RTU Special Cellular RTU
+Edge and field 4G GPS Trackers ARMxy Industrial Computers NVIDIA Edge PCs All products
 Custom Software ⌄ Custom development Custom Software Overview
 Case studies Equipment Leasing Operations Multi-company HR System Service Operations ERP
 About & Resources ⌄ Company Profile Articles Downloads Contact
-Talk to us Menu ☰ AI Vision Live Monitoring Virtual Patrol Behavior Analysis Face Detection Incident Management Deployment Architecture Partner Program AI Vision FAQ SMS & WhatsApp SMS Gateway WhatsApp Gateway SMS Docs & Support Industrial IoT 4G GPS Trackers Custom Software Equipment Leasing Case Study Multi-company HR Case Study Service Operations Case Study About & Resources Articles Downloads Contact Talk to us
+Talk to us Menu ☰ AI Vision Live Monitoring Virtual Patrol Behavior Analysis Face Detection Incident Management Deployment Architecture Partner Program AI Vision FAQ SMS & WhatsApp SMS Gateway WhatsApp Gateway SMS Docs & Support Industrial IoT Industrial Ethernet Switches Special Cellular RTU 4G GPS Trackers ARMxy Industrial Computers Custom Software Equipment Leasing Case Study Multi-company HR Case Study Service Operations Case Study About & Resources Articles Downloads Contact Talk to us
 GT-AiVision · AI-assisted security operations
 Let AI do the watching, so you can focus on responding.
 Turn compatible CCTV into AI-assisted live monitoring, virtual patrol and incident management. Spend less time watching screens and more time reviewing and responding.
@@ -46,13 +46,13 @@ Industrial technology
 Hardware for connected field operations
 View all products →
 Industrial Cellular Router R230 M2M Cellular Router
-The WLINK R230 is a professional 4G LTE router equipped with a high-quality module and a state-of-the-art CPU processor. Its versatile interfaces, including dual SIM slots, 100Mbps Ethernet, RS232/485 serial ports, and I/O ports, enable users to connect
+The WLINK R230 is an industrial cellular router with dual physical SIM slots, three 10/100 Ethernet ports, RS-232 and RS-485 serial interfaces, and digital I/O.
 Industrial Cellular Router R200 Industrial-Grade 4G/3G VPN Router
-Designed for mission-critical applications in harsh environments, the WLink R200 4G LTE router delivers rugged reliability, secure cellular connectivity, and centralized management with dual LAN ports.
+The WLINK R200 is an industrial 4G LTE VPN router with two 10/100 Ethernet ports. On supported configurations, one port can be assigned to wired WAN for backup between wired and cellular connections.
 Industrial Cellular Router R100 Industrial 4G Router
-R100 is a mobile broadband LTE router featuring a compact, robust, and space-efficient mechanical design. It is ideally suited for applications where space is a critical factor, such as in retail environments, kiosks, and telemetry systems.
+The WLINK R100 is a compact industrial 4G LTE router with one 10/100 Ethernet LAN port, one SIM slot and a standard RS-232 serial interface.
 Nvidia Industry PC Nvidia-Jetson-Orin-AGX-EAC-70N
-NVIDIA® Jetson AGX Orin™ AI Box • Powered by NVIDIA® Jetson AGX Orin™ Module • Multiple I/O interface connections for data collection • Gigabit LAN, USB 3.2, Series Ports, CAN-FD, HDMI • Wide range power input 9~36VDC
+EverFocus EAC-70N is an NVIDIA Jetson AGX Orin edge computer with two Gigabit Ethernet ports, one 10 Gigabit Ethernet port and industrial serial interfaces.
 Why Grep Tech
 Practical engineering, one accountable team.
 We stay close to deployment realities—camera compatibility, network conditions, field hardware and the workflows people use every day.

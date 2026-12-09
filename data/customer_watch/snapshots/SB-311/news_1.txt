@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-09T15:06:35Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -460,7 +460,6 @@ Kurzy
 O firmě
 AKTUALITY
 Data firmy
-Kurzy
 Přihlaste se
 Zaregistrujte se
 Pomoc
@@ -533,7 +532,6 @@ Kód: Q0786
 Předchozí nejnižší cena: 16005,28 Kč
 od 0,00 Kč
 Dostupný
-Do košíku
 Náhled
 Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
 6 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
@@ -554,7 +552,7 @@ Kód: Q0772
 11081,79 Kč
 Předchozí nejnižší cena: 11081,79 Kč
 od 0,00 Kč
-Dostupný
+Dočasně nedostupné
 Do košíku
 Náhled
 Dahua IPC-HDW2449TM-S-IL-0280B-S2 IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 30 m)
@@ -610,5 +608,5 @@ Kód: Q0715
 Předchozí nejnižší cena: 13150,28 Kč
 od 0,00 Kč
 Dostupný
-Do košíku
-Náhl
+Náhled
+Dahua IPC-HDW

@@ -1,4 +1,4 @@
-# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-985 qnv.com · home · https://qnv.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Informática industrial, IA y automatización | QNV
 Saltar al contenido
 Buscar por:
@@ -128,12 +128,12 @@ ROS 2
 Robots Autónomos
 PRODUCTOS DESTACADOS
 Vista Rápida
-Visión artificial
-NEON-1040
-SmartCam basada en procesador Intel Atom Quad-Core E3845 a1.9GHz, con 4MP, 60fps y sensor con obturador global
+Comunicaciones Industriales
+EPS-9905 + EPS-6000
+Chasis EtherCAT con acoplador de bus Ethercat EPS-6000
 ×
 Solicitar oferta para
-NEON-1040
+EPS-9905 + EPS-6000
 Nombre y apellidos
 Empresa
 Correo electrónico
@@ -188,12 +188,12 @@ Enviar
 ¡Gracias!
 Solicitar oferta
 Vista Rápida
-Comunicaciones Industriales
-EPS-9905 + EPS-6000
-Chasis EtherCAT con acoplador de bus Ethercat EPS-6000
+Visión artificial
+NEON-1040
+SmartCam basada en procesador Intel Atom Quad-Core E3845 a1.9GHz, con 4MP, 60fps y sensor con obturador global
 ×
 Solicitar oferta para
-EPS-9905 + EPS-6000
+NEON-1040
 Nombre y apellidos
 Empresa
 Correo electrónico

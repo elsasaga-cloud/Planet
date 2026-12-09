@@ -1,4 +1,4 @@
-# SC-708 armosystems.ru · news_2 · https://armosystems.ru/partner_news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-708 armosystems.ru · news_2 · https://armosystems.ru/partner_news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 #LikeNews
 Дистрибьюция оборудования
 для систем безопасности

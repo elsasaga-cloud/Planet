@@ -1,8 +1,8 @@
-# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
-2026-12-07	https://ness.com.au/
-2026-12-07	https://ness.com.au/search
-2026-12-07	https://ness.com.au/contactus
-2026-12-07	https://ness.com.au/blog
+# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09	https://ness.com.au/
+2026-12-09	https://ness.com.au/search
+2026-12-09	https://ness.com.au/contactus
+2026-12-09	https://ness.com.au/blog
 2026-10-06	https://ness.com.au/security-alarms
 2026-10-06	https://ness.com.au/alarm-control-panels
 2024-11-07	https://ness.com.au/home-security
@@ -192,9 +192,11 @@
 2020-04-23	https://ness.com.au/hikvision-2
 2020-04-23	https://ness.com.au/ubiquiti
 2020-04-23	https://ness.com.au/nx
+2026-12-08	https://ness.com.au/101-209-m1-installation-kit-24vdc
 2026-12-03	https://ness.com.au/114-561-kit-hikvision-ds-kis612-p-talkvu-intercom-kit
 2026-11-30	https://ness.com.au/k-126-570-tp-link-kit-8ch-6camera-kit
 2026-11-30	https://ness.com.au/k-126-560-tp-link-4ch-4camera-kit
+2026-12-09	https://ness.com.au/114-706-2-hikvision-ds-2cd2087g3-li2uysl-8mp-cvu3-mini-bullet-28mm
 2026-11-09	https://ness.com.au/k-110-980
 2026-11-21	https://ness.com.au/114-253b-hikvision-ds-pkf1-wb-ax-pro-wireless-keyfob-copy
 2026-11-06	https://ness.com.au/114-629-m2-hikvision-ds-2cd3h86g2h-lizsuysl-8mp-turret-varifocal-27-135mm
@@ -242,7 +244,4 @@
 2026-08-17	https://ness.com.au/114-565
 2026-11-02	https://ness.com.au/114-564-hikvision-ds-kv7413ey-ime2-2-wire-door-station-stainless-steel
 2026-08-17	https://ness.com.au/114-563-hikvision-ds-kis708ey-2-wire-hd-interom-kit-with-keypad
-2026-08-17	https://ness.com.au/114-562-hikvision-ds-kis707ey-2-wire-hd-kit
-2026-08-16	https://ness.com.au/114-424-180-hikvision-ds-2cd2t87g3p-lis2uysl-8mp-bullet-pano-180
-2026-11-16	https://ness.com.au/104-202e-nview-ip6-kit
-2026-
+2026-08-17	https://ness.com.au/114-562-hikvision-ds-kis707ey-2-wire

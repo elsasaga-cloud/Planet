@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -544,10 +544,19 @@ New products
 See all
 
 
+-35%
 New
-FRITZ!Box 5630 Edition International 1x2.5G 3xG
-€431.23
-Routers
+Streamax ST-DS100 - ADAS y DSC integrados: 4 avisos ADAS y 7 DSC, Doble…
+€309.33
+€475.89
+Access Controls
+More information
+-35%
+New
+Imou IPC-S2EP-5R0T-EU-IMOU - Cámara motorizada Ranger 2 Pro 5 MP, Conectividad…
+€63.31
+€97.41
+CCTV IP
 
 
 
@@ -556,17 +565,10 @@ Routers
 Add to cart
 -35%
 New
-Implaser EX213N-20M Audible warning sign 42x42cm. 20m
-€8.72
-€13.42
-Signaling
-More information
--35%
-New
-Global POWER-CORD-C7-B Type C (CEE7/16) to C7 power cable. Black color.
-€2.04
-€3.15
-Electricity
+Imou IPC-K2CP-5R1S-IMOU - Cámara motorizada Ranger RC 5MP-R1, WiFi 6 Dual /…
+€52.46
+€80.71
+Consumer IP Cameras
 
 
 
@@ -575,24 +577,10 @@ Electricity
 Add to cart
 -35%
 New
-Cdvi KCZ3000 Surface Mount Housing Kit for Shearlock CZ3000 Lock
-€201.88
-€310.58
-Magnetic locks
-More information
--35%
-New
-Cdvi CZ3000 Shearlock Recessed Electromagnetic Shear Suction Cup 30mm. 1500 kg
-€327.77
-€504.27
-Magnetic locks
-More information
--35%
-New
-Optex VXS BACK BOX ASSY VXS Replacement back box (black color) Subgrupo Detección Tipo Accesorios de montaje Color…
-€15.21
-€23.40
-Accessories
+Imou IPC-K2CP-3R1S-IMOU - Cámara motorizada Ranger RC 3MP-R1, WiFi 6 Dual /…
+€37.08
+€57.05
+Consumer IP Cameras
 
 
 
@@ -601,10 +589,10 @@ Accessories
 Add to cart
 -35%
 New
-Hanwha XNV-A8084R Hanwha, 5MP AI IR Outdoor Vandal Dome Serie Serie X de Wisenet Tecnología Wisenet 9 Tipo de…
-€1,311.49
-€2,017.68
-Domo
+Hikvision Solutions IDS-7716NXI-I4/16P/16S(B)(2HDMI) - Grabador NVR 16 CH IP Gama PRO, 16 CH PoE |…
+€1,103.84
+€1,698.21
+IP NVR recorders
 
 
 
@@ -613,10 +601,10 @@ Domo
 Add to cart
 -35%
 New
-Hanwha QNV-C6083R Hanwha, 'Q Core' 2 MP IP fixed dome camera with AI object classification, 3.2 - 10.2 mm motorized…
-€642.18
-€987.97
-Domo
+Hikvision Solutions IDS-2CD7526G0-IZHS(8-32MM) - Cámara Domo IP gama SOLUTIONS, Resolución 2 Mpx…
+€1,079.13
+€1,660.19
+Domes PTZ/Motorized
 
 
 
@@ -625,27 +613,72 @@ Domo
 Add to cart
 -35%
 New
-Milesight MS-WT401 - LoRaWAN Thermostat with E-Ink Display 2,7\',…
-€180.90
-€278.30
-IoT LoRaWan
-More information
+Hikvision Solutions IDS-2CD7086G0/E-IHSY(3.8-16MM) - Hikvision Cámara Box IP con carcasa 8Mpx gama…
+€1,221.36
+€1,879.02
+Bullet
+
+
+
+
+
+Add to cart
 -35%
 New
-Milesight MS-UC511-DI-868M - Remote control for 2 solenoides latch 12 V,…
-€235.16
-€361.79
-IoT LoRaWan
-More information
+Hikvision Solutions IDS-2CD7026G0/E-IHSY(3.8-16MM) - Hikvision Cámara Box IP con carcasa 2Mpx gama…
+€996.30
+€1,532.77
+Bullet
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision DS-UPS10K-R/TJL/IEC(2YUPS)-B09240A-R/TJ - SAI Online Modular Rack/Tower, Power 10000VA/10000W,…
+€2,279.28
+€3,506.58
+UPS
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision DS-UPS10K-R/TJL/IEC(2YUPS)-B09192A-R/TJ - SAI Online Modular Rack/Tower, Power 10000VA/10000W,…
+€2,116.47
+€3,256.11
+UPS
+
+
+
+
+
+Add to cart
 Featured products
 See all
 
 
 -35%
-Hikvision Value DS-2CE72UF3T-E(2.8MM) - Hikvision Turret HDTVI camera Turret HDTVI PRO Range,…
-€79.23
-€121.90
-Dome
+Risco RK515DTBGL0A Detector DT BWARE. Risco Bus.
+€44.86
+€69.02
+Risco
+
+
+
+
+
+Add to cart
+-35%
+Risco KTRW132SPS000B Power supply for Agility.
+€69.21
+€106.48
+Risco
 
 
 
@@ -655,6 +688,59 @@ Add to cart
 Comelit CR7721 HANDS-FREE CHRONOS MONITOR 4.3. 2 WIRE
 €148.50
 Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+Auta 749701 KIT KF-1 portero electronico compact08 S/AP
+€64.53
+Intercom kits
+
+
+
+
+
+Add to cart
+-35%
+Hikvision Value Limited DS-2CD1341G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
+€72.36
+€111.32
+Domo
+
+
+
+
+
+Add to cart
+-35%
+Hikvision DS-K1T342MFWX-E1 - PoE access and presence control IP65, Facial,…
+€296.67
+€456.41
+Autonomous terminals
+
+
+
+
+
+Add to cart
+-35%
+Paradox SD360 Smoke detector via radio 868MHz for ceiling mount
+€112.57
+€173.19
+Detectors
+
+
+
+
+
+Add to cart
+-35%
+Paradox IP150+MQ-MQT IP module for remote communication and…
+€61.69
+€94.91
+IP / GPRS
 
 
 
@@ -671,74 +757,10 @@ Tools
 
 Add to cart
 -35%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€144.36
-€222.10
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
--35%
-Notifier SD-851EA SD-851E A Detector óptico de humo
-€45.15
-€69.47
-Detectors
-
-
-
-
-
-Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
-Satellite
-
-
-
-
-
-Add to cart
--40%
-Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
-€80.59
-€134.31
+Paradox ZX82 Expansion module of 8 zones
+€69.70
+€107.23
 Accessories
-
-
-
-
-
-Add to cart
--35%
-Risco RWX73M86800D Magnetic contact and transmitter via…
-€43.68
-€67.20
-Risco
-
-
-
-
-
-Add to cart
--35%
-Hikvision DS-PDSMK-S-WE Photoelectric smoke detector via radio…
-€65.23
-€100.36
-Detectors
-
-
-
-
-
-Add to cart
--35%
-Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
-€78.38
-€120.59
-Detectors
 
 
 
@@ -871,6 +893,4 @@ Personalization
 PrestaShop
 Personalize the content of the website based on your browsing.
 30 days
-Allow
-Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region 
+Al

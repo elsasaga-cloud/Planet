@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
@@ -23,44 +23,42 @@ Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog SYSCOM
-Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
-El cable SafeCable de Safe Fire Detection detecta calor a lo largo de toda su ruta, no solo en un punto. Cobertura de hasta 4,572 m por zona, alarma fija desde 68 °C y compatibilidad con cualquier panel de incendio.
-ZR
+NAS con IA embebida de UGREEN: el almacenamiento que procesa en tu propia red
+UGREEN trae a SYSCOM dos NAS de 6 bahías con IA local de fábrica: el iDX6011 y el iDX6011 Pro. Hasta 208 TB, doble 10GbE, doble Thunderbolt 4 y un modelo de lenguaje corriendo dentro del equipo, sin nube y sin suscripciones.
+CM
+Cecilia Martinez · Hoy
+Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
 Zaira Romero · Hoy
+Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
+Zaira Romero · Ayer
 Almacenamiento Redes e IT
 Serie iDX de UGREEN: dos NAS con IA local, seis bahías y doble 10GbE
-ALBAMARIA MARQUEZ MARQUEZ · hace 3 días
+ALBAMARIA MARQUEZ MARQUEZ · hace 4 días
 Jabra PanaCast U30: la sala pequeña, por fin bien equipada
-Zaira Romero · hace 3 días
+Zaira Romero · hace 4 días
 Iluminación Material Eléctrico
 Iluminación LED en SYSCOM: Lithonia Lighting, Tecnolite, JWJ y EPCOM Industrial
-Jorge Saad · hace 3 días
+Jorge Saad · hace 4 días
 Control de acceso Automatización
 Akubela y Shelly ya son compatibles: domótica y automatización en una sola pantalla
-Jorge Saad · hace 3 días
+Jorge Saad · hace 4 días
 Networking Wireless
 LINKPlanner 6.5.0 de Cambium Networks: qué cambia y cómo migrar tus proyectos de Airspan
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 3 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 4 días
 hikvision Audio e Intercom
 DS-QAPPU1212-N de Hikvision: el DSP que ordena el audio de la sala de juntas
-YOHANA LISSET VALENZUELA BARRIO · hace 4 días
+YOHANA LISSET VALENZUELA BARRIO · hace 5 días
 Almacenamiento Redes e IT
 Serie DXP de UGREEN: la familia NASync que escala desde tu primera nube privada hasta el almacenamiento empresarial
-ALBAMARIA MARQUEZ MARQUEZ · hace 4 días
+ALBAMARIA MARQUEZ MARQUEZ · hace 5 días
 Fanvil CA200: compartir pantalla en 4K sin cables, sin software y sin fricción en la sala de juntas
-Adan Corona · hace 4 días
+Adan Corona · hace 5 días
 Control de acceso M2M Services
 M2MAXS: control de acceso con 4G incluido, sin red, sin software y sin obra
-VICTOR MANUEL VEGA GONZALEZ · hace 5 días
+VICTOR MANUEL VEGA GONZALEZ · hace 6 días
 Sistemas de Seguridad Automatización e Intrusión
 Ecosistema ALULA: panel, videoportero y automatización en una sola app
-VICTOR MANUEL VEGA GONZALEZ · hace 5 días
-Sistemas de Seguridad Automatización e Intrusión
-Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
-JOSE ERNESTO ARMENDARIZ GONZALEZ · hace 6 días
-Sistemas de Seguridad Wireless
-Caséta Wireless de Lutron: control de iluminación profesional sin obra
-MARVIN IRAM BARRIO GARCIA · hace 1 semana
+VICTOR MANUEL VEGA GONZALEZ · hace 6 días
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM

@@ -1,5 +1,5 @@
-# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
-Everfocus
+# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+Everfocus | Edge AI Computers, Industrial PCs & AI Cameras
 PRODUCTS
 Products
 Feature Solutions
@@ -41,6 +41,8 @@ Capture Cards
 4K HDMI M.2 Capture Cards
 12G SDI M.2 Capture Cards
 GMSL Camera
+GMSL1 Camera
+GMSL2 Camera
 PHX-N1000 Edge AI Camera
 Edge AI Camera with Exclusive LENSCORE Technology, NVIDIA Jetson Orin Nano™ / Orin™ NX, and Rich I/O Connectivity
 MDVR Solutions

@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -75,9 +75,9 @@ Sensors
 Lite Managed Switch
 Toughpad Panasonic
 Human Machine Interface
-PLC System
 Fiber Optic Converter
 Gps Antenna
+PLC System
 Intelligent Transportation Processor
 SENSOR
 Lcd Monitor

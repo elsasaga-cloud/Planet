@@ -1,4 +1,4 @@
-# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 News - Dodic Group
 0775 840029
 marketing@dodic.it
@@ -192,7 +192,7 @@ Comunicazioni (9)
 Corsi di formazione (56)
 Editoriali (6)
 Eventi (33)
-Non Pubblicati (4)
+Non Pubblicati (5)
 Novità (5)
 Sede di Casoria (7)
 Sede di Fiumicino (12)

@@ -1,4 +1,4 @@
-# SB-775 patton.com · news_2 · https://www.patton.com/press/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-775 patton.com · news_2 · https://www.patton.com/press/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Patton - Press Room
 Toggle navigation
 COMPANY
@@ -123,6 +123,9 @@ Home
 >
 News Room
 Latest News
+New STM-1 Module Expands Patton's Portfolio of TDM-over-IP SFP Solutions
+New ForeFront FF-STM1-SFP from PATTON delivers carrier-grade STM-1/OC-3 migration to packet networks in a module th. . .
+12.9.2026
 Patton Delivers TDM-over-IP Technology in an SFP Module, Preserving Mission-Critical T1/E1 Services
 Announcing Pattons new ForeFront FF-T1E1-SFP module that empowers carriers, mobile operators, utilities, and missi. . .
 10.28.2026
@@ -138,10 +141,9 @@ The new Artel Quarra PTP-10GSE12SFP 10 Gbps PTP Ethernet Switch Delivers Nanosec
 Patton and XOP Networks Partner to Deliver Secure IP/SIP Emergency Communications
 New joint solution combines XOP platforms with Patton's Tone Commander secure SIP endpoint platform for mission-cri. . .
 6.29.2026
-Patton Awarded Subcontract to Develop Source-Secure Fiber Optic Modules for U.S. Defense Applications
-Penn State Applied Research Laboratory has awarded Patton a subcontract to develop specialized, source-secure fiber. . .
-6.10.2026
 Recent Press Releases
+Patton Awarded Subcontract to Develop Source-Secure Fiber Optic Modules for U.S. Defense Applications
+6.10.2026
 Artel Ignites Precision Networking with New Quarra PTP-10G4POE Switch
 6.4.2026
 Patton and Probity Partner to Protect Critical Infrastructure with Revolutionary New Data Diode Kit that Delivers NSA-Listed Security
@@ -180,8 +182,6 @@ Patton Releases new Data Diode Software to Control Data Transport over Secure On
 11.11.2024
 Patton Announces World's Smallest Ethernet Extender: New SFP Module Extends Ethernet Up to 3.5 Miles Over Copper and Achieves Speeds up to 18 MBPS
 9.9.2024
-Patton Acquires Raymar Information Technologies - Delivering Lifelines to Legacy Industrial Networks
-8.26.2024
 View Archive
 Subscribe!
 Patton NewsWire Service
@@ -288,4 +288,4 @@ SmartLink M-ATA • 319-kbyte • JPEG • RGB
 SmartLink M-ATA • Top • 1340-kbyte • JPEG • RGB
 SmartLink M-ATA • 479-kbyte • JPEG • RGB
 SmartNode 4524 • Front/Rear • 1050-kbyte • JPEG • RGB
-Smart
+SmartNode 4960 • Front/Rear • 671

@@ -1,4 +1,4 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik WiFi 7 Giveawy by Baltic Networks
@@ -361,6 +361,21 @@ $999.00
 | /
 The Ubiquiti UISP airFiber 60 XG [AF60-XG-US] is a 4+ km, multi-gigabit, 60 GHz bridge with SFP+ support.The airFiber 60 XG (AF60 XG) is a 60 GHz p...
 View full details
+Ubiquiti UniFi AI Key [AI-Key]
+Original price
+$799.00
+-
+Original price
+$799.00
+Original price
+$799.00
+-
+$799.00
+Current price
+$799.00
+| /
+The Ubiquiti UniFi AI Key [AI-Key] is an edge AI appliance that can analyze up to 1,000 smart detection events per hour, enhancing events with deta...
+View full details
 Ubiquiti UniFi Switch Enterprise 24 PoE [USW-Enterprise-24-PoE]
 Original price
 $799.00
@@ -481,23 +496,6 @@ $109.00
 | /
 Ubiquiti Networks launches the latest generation of airMAX CPE (Customer Premises Equipment) with dedicated Wi-Fi management, the IsoStation™ M5.Th...
 View full details
-Ubiquiti UniFi U7 Lite Access Point US [U7-Lite-US]
-Original price
-$99.00
--
-Original price
-$99.00
-Original price
-$99.00
--
-$99.00
-Current price
-$99.00
-| /
-The Ubiquiti UniFi U7 Lite Access Point US [U7-Lite-US] is a compact, ceiling-mounted WiFi 7 AP with 4 spatial streams and 2.5 GbE uplink.
-WiFi 7
-4...
-View full details
 New Products
 Sold out
 Ubiquiti UniFi Glass Break Sensor [USL-GlassBreak]
@@ -617,4 +615,6 @@ Home
 Our Products
 Our Brands
 Promotions
-Traini
+Training
+Contact Us
+Le

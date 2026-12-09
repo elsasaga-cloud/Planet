@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Your local boat and yacht supplier.
 – Yacht Gurus, inc
 Skip to content
@@ -29,6 +29,7 @@ Decor
 Table Settings
 Uniforms
 Provisioning
+Yacht Logistics
 VesselOS
 News
 Contact Us
@@ -779,6 +780,7 @@ Decor
 Table Settings
 Uniforms
 Provisioning
+Yacht Logistics
 VesselOS
 News
 Contact Us
@@ -1656,5 +1658,4 @@ Unit price
 /
 per
 Choose options
-View full details
-Custom Branded Towels (B
+View full 

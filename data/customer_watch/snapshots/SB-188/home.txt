@@ -1,4 +1,4 @@
-# SB-188 saf-slk.de · home · https://saf-slk.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-188 saf-slk.de · home · https://saf-slk.de/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Startseite - Schaltanlagenbau Förderstedt GmbH
 Zum Inhalt springen
 Start
@@ -86,7 +86,7 @@ Details
 Gesamtsumme
 − +
 Spare
-Zwischensumme 0,00 € Wird aktualisiert Versand, Steuern und Rabatte werden an der Kasse berechnet.
+Zwischensumme 0,00 € Wird aktualisiert Versandkosten, Steuern und Rabatte werden an der Kasse berechnet.
 exkl. MwSt.
 Warenkorb
 Kasse

@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-149 klasnet.com.tr · home · https://klasnet.com.tr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Klasnet | Yapısal Kablolama ve Fiber Optik Çözümleri – Bursa
 YÜKLENİYOR…
 İçeriğe geç
@@ -144,7 +144,7 @@ D2 OTOPARK
 D3 SİSTEM ODASI
 D4 ÇEVRE
 8 TB
-08-12-2026
+09-12-2026
 REC
 4/4
 IP kameralar PoE switch üzerinden hem enerji hem veri alır; NVR tüm kanalları kesintisiz kaydeder. Akıllı analiz, tanımlı bölgeye giren ya da çevre çizgisini geçen kişiyi ve girişteki aracın plakasını tanır, sistem odasına girenin yüzünü yakalar; alarmlar kayıtla birlikte saklanır ve mobil uygulamaya bildirim olarak gönderilir.

@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,9 +40,9 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2756)
-Wszystkie 2756
-Switche 1023
+Urządzenia (2757)
+Wszystkie 2757
+Switche 1024
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
@@ -61,19 +61,19 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5131)
-Wszystkie 5131
+Światłowody (5133)
+Wszystkie 5133
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1029
 Patchcordy światłowodowe 1343
 Pigtaile światłowodowe 118
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 385
-Adaptery światłowodowe 128
+Adaptery światłowodowe 129
 Budowa sieci optotelekomunikacyjnej 369
 Spawarki światłowodowe i akcesoria 50
 Urządzenia diagnostyczne 161
 Mediakonwertery 91
-Mufy światłowodowe 216
+Mufy światłowodowe 217
 Multipatchcordy 50
 Narzędzia światłowodowe 128
 Osłonki spawów 19
@@ -106,14 +106,14 @@ Kable i wtyki CCTV 32
 Akcesoria instalacyjne CCTV 51
 Testery wideo z monitorem LCD 1
 Inne akcesoria CCTV 111
-LAN (4979)
-Wszystkie 4979
+LAN (4980)
+Wszystkie 4980
 Kable LAN 404
 Patchcordy RJ45 1874
 Szafy RACK 892
 Akcesoria do szaf RACK 902
 Moduły keystone 236
-Gniazda, wtyki, łączniki LAN 295
+Gniazda, wtyki, łączniki LAN 296
 Organizacja kabli 97
 Testery LAN 95
 Zaciskarki RJ, narzędzia, strippery 91
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2324)
-Wszystkie 2324
+Zasilanie (2326)
+Wszystkie 2326
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 584
+Zasilacze impulsowe 586
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,6 +278,9 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
+Mufa światłowodowa Tracom FTTX MDU G24-24S v3 2×PG 48J BLACK
+119.48 zł netto
+Do koszyka
 MEAN WELL ELG-75-48DA-3Y zasilacz LED 48 V 76,8 W DALI
 160.48 zł netto
 Do koszyka
@@ -298,9 +301,6 @@ MEAN WELL APC-16-700 zasilacz stałoprądowy LED 700 mA 16,8 W
 Do koszyka
 Ubiquiti Enterprise Campus 24S ECS-24S przełącznik sieciowy Layer 3
 9391.48 zł netto
-Do koszyka
-FS SFP-GE-T moduł SFP RJ-45 1000BASE-T zgodny z Juniper QFX-SFP-1GE-T
-194.77 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

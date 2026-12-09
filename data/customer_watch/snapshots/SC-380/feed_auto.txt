@@ -1,4 +1,6 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20 배포	https://iptime.com/notices/28052
+Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20	https://iptime.com/support/downloads/28051
 Tue, 08 Dec 2026 02:00:50 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.18 배포	https://iptime.com/notices/28050
 Tue, 08 Dec 2026 02:00:50 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.18	https://iptime.com/support/downloads/28049
 Mon, 07 Dec 2026 04:36:53 GMT	ipTIME 통합 관리 시스템 ICC(Integrated Control Center) 1.02.6 버전 배포	https://iptime.com/notices/28048
@@ -47,5 +49,3 @@ Mon, 23 Nov 2026 23:52:20 GMT	와이파이7과 멀티기가비트 유선의 결�
 Mon, 23 Nov 2026 07:45:00 GMT	[ipTIME 카메라] 홈캠 "SD 카드에 이상이 있습니다" 오류와 용량 위조 microSD 카드 확인 방법 (H2testw)	https://iptime.com/support/faq/28002
 Fri, 20 Nov 2026 07:54:39 GMT	[ipTIME 컨트롤러] USB 허브 충전 포트에서 고속충전이 되지 않거나 끊길 때	https://iptime.com/support/faq/28001
 Fri, 20 Nov 2026 07:15:02 GMT	[ipTIME 카메라] 홈캠 유료 클라우드 구독 변경·해지 방법	https://iptime.com/support/faq/28000
-Fri, 20 Nov 2026 05:19:26 GMT	[ipTIME 공유기] 스마트홈·IoT 기기가 많은 집의 공유기 설정	https://iptime.com/support/faq/27999
-Fri, 20 Nov 2026 04:04:36 GMT	[ipTIME 공유기] 연결된 기기 확인하고 모르는 기기 차단하기	https://iptime.com/support/faq/27998

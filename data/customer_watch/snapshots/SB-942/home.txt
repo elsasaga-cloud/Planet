@@ -1,4 +1,4 @@
-# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 DMTrade.pl - Your Center for Electronics, Smart Home, and Ergonomics
 Select delivery country and language
 Apply changes
@@ -86,67 +86,6 @@ Batteries
 Rechargeable Batteries
 UPS Backup Power Supplies
 Voltage Stabilizers
-Cables - Wires Cables - Wires
-HDMI / DVI / DP Cables HDMI / DVI / DP Cables
-HDMI - HDMI Cables
-DisplayPort - HDMI Cables
-DisplayPort - DisplayPort Cables
-USB-C to HDMI Cables
-DVI, DP, HDMI Adapter Cables
-HDMI - micro HDMI Cables
-DisplayPort - DVI Cables
-DVI - DVI Cables
-DVI - HDMI Cables
-AV Analog Cables
-LAN Cables LAN Cables
-Adapters, Covers, Plugs
-LAN Patch Cords
-Twisted Pair Network Cables
-Cable Markers
-Fiber Optic Cables
-Console Cable
-Keystone Keystone
-Keystone RJ45
-Keystone TV / F / IEC
-Keystone RCA / Cinch
-HDMI Keystone
-Keystone Panels
-Keystone Audio
-Keystone Frames
-Keystone USB
-USB Cables USB Cables
-USB4
-USB 3.2 Gen 2x2
-USB 3.2 Gen 2
-USB 3.2 Gen 1
-USB 2.0
-Apple Lightning
-Active USB Extension Cables
-Printer Cables
-Audio cables Audio cables
-Jack, RCA Cables
-Audio Adapters
-Toslink Optical Cables
-XLR Cables
-Speaker Cables
-Audio-Video Cables
-Coaxial cables Coaxial cables
-RG6 Coaxial Cables
-2/4/5/9-core coaxial cables
-TV IEC Connection Cables
-SAT FF Connections
-SAT-TV FF/IEC Connection Cables
-GSM Cables GSM Cables
-GSM Connections
-Konektory
-GSM Connectors
-GSM Splitters
-Power cables Power cables
-IEC Computer Cables
-USB - DC Power Cables
-DC Extension Cables
-Super Flat Power Cables
-Fire-resistant cables
 LAN - GSM LAN - GSM
 LTE, 5G, WiFi Antennas LTE, 5G, WiFi Antennas
 Transport and mobile antennas
@@ -208,6 +147,75 @@ CCTV Enclosures CCTV Enclosures
 Inspection doors
 Flush-Mounted Enclosures
 Surface-Mounted Enclosures
+RTV and AV Equipment RTV and AV Equipment
+Projectors - Presentation Equipment Projectors - Presentation Equipment
+Projectors
+Projection screens
+Projection Sets
+Magnetic boards
+Presentation accessories
+TVs TVs
+Mobile TVs
+Camping - Truck TVs
+Outdoor TVs
+Bathroom TVs
+Kitchen Televisions
+Home TVs
+Digital Signage Monitors
+TV Lighting
+Outdoor TV enclosures
+Remote Controls Remote Controls
+Digital tuner remote controls
+Canal+ / Polsat Remotes
+TV remote controls
+Smart TV Remotes
+Controllers - Gamepads
+IR Remote Extenders
+TV Mounts TV Mounts
+Flat TV Mounts
+Tilting TV Mounts
+Adjustable TV Mounts
+Ceiling TV Mounts
+Outdoor TV Mounts
+Freestanding Stands
+RTV Shelves, Tables, Stands
+Projector mounts
+Electric built-in mounts
+Speaker mounts
+VESA Adapters
++ Show all
+Audio Devices Audio Devices
+Headphones
+Desktop Microphones
+Floorstanding Speakers
+Soundbars
+Mobile Speakers
+Voice amplifiers, megaphones
+Radios
+Cassette Tape Players
+Audio Transmitters and Converters Audio Transmitters and Converters
+Audio transmission systems
+Audio Converters
+Sound cards
+Headphone amplifiers
+Audio Switches and Splitters
+HDMI Network Management HDMI Network Management
+HDMI - Matrix Switches
+HDMI - Amplifiers
+HDMI - Splitters
+HDMI - Multiviewers
+HDMI - Wall controllers
+HDMI - Multi-view
+HDMI Signal Transmission HDMI Signal Transmission
+Wired HDMI Signal Transmission
+Wireless HDMI Signal Transmission
+HDMI Signal Converters HDMI Signal Converters
+HDMI SCART / RCA
+HDMI Audio Extractors
+HDCP Converters
+HDMI VGA
+HDMI Grabbers and Recorders
+DP Splitters
 Lighting Lighting
 Indoor Lighting Indoor Lighting
 Pendant Lights
@@ -280,56 +288,67 @@ Cable ties
 Lamp Holders
 Adhesive Tapes
 Connectors
-Smart HOME Smart HOME
-Monitoring and security Monitoring and security
-Cameras
-Camera accessories
-Monitoring sets
-Baby Monitors
-Pet monitoring cameras
-Doorbells with cameras
-Kinetic doorbells
-Alarm Systems
-Home safes
-Installation materials
-Sensors and detectors Sensors and detectors
-Smoke detectors
-Gas sensors
-Carbon monoxide detectors
-Temperature and humidity sensor
-Air Quality Sensor
-Flood sensor
-Motion sensor
-Door and window opening sensor
-Infrared barriers
-Sensor kits
-Entry Systems Entry Systems
-Alcad 2-Wire System
-Other systems
-Analog Video Intercoms
-Electric Strikes
-Smart Locks
-Spacetronik DiO System
-Control Center Control Center
-Homey Zone
-Light Switches
-Heads and Thermostats
-Controllers and Dimmers
-Control Panels
-Gateways
-DIN Fuses
-Gate and Garage Door Controllers
-Curtain and Roller Blind Controllers
-Energy Meters
-Smart sockets
-Transmitters and Remotes
-+ Show all
-Home and Garden Home and Garden
-Irrigation System
-Nest Boxes and Feeders
-Smart Planters
-Self-Cleaning Litter Boxes
-Food Dispensers
+Cables - Wires Cables - Wires
+HDMI / DVI / DP Cables HDMI / DVI / DP Cables
+HDMI - HDMI Cables
+DisplayPort - HDMI Cables
+DisplayPort - DisplayPort Cables
+USB-C to HDMI Cables
+DVI, DP, HDMI Adapter Cables
+HDMI - micro HDMI Cables
+DisplayPort - DVI Cables
+DVI - DVI Cables
+DVI - HDMI Cables
+AV Analog Cables
+LAN Cables LAN Cables
+Adapters, Covers, Plugs
+LAN Patch Cords
+Twisted Pair Network Cables
+Cable Markers
+Fiber Optic Cables
+Console Cable
+Keystone Keystone
+Keystone RJ45
+Keystone TV / F / IEC
+Keystone RCA / Cinch
+HDMI Keystone
+Keystone Panels
+Keystone Audio
+Keystone Frames
+Keystone USB
+USB Cables USB Cables
+USB4
+USB 3.2 Gen 2x2
+USB 3.2 Gen 2
+USB 3.2 Gen 1
+USB 2.0
+Apple Lightning
+Active USB Extension Cables
+Printer Cables
+Audio cables Audio cables
+Jack, RCA Cables
+Audio Adapters
+Toslink Optical Cables
+XLR Cables
+Speaker Cables
+Audio-Video Cables
+Coaxial cables Coaxial cables
+RG6 Coaxial Cables
+2/4/5/9-core coaxial cables
+TV IEC Connection Cables
+SAT FF Connections
+SAT-TV FF/IEC Connection Cables
+GSM Cables GSM Cables
+GSM Connections
+Konektory
+GSM Connectors
+GSM Splitters
+Power cables Power cables
+IEC Computer Cables
+USB - DC Power Cables
+DC Extension Cables
+Super Flat Power Cables
+Fire-resistant cables
 Workshop and measurements Workshop and measurements
 Environmental meters Environmental meters
 Liquid Meters
@@ -420,6 +439,57 @@ Heat resistant
 Cold-resistant
 Cut-Resistant
 Tool cases and backpacks
+Smart HOME Smart HOME
+Monitoring and security Monitoring and security
+Cameras
+Camera accessories
+Monitoring sets
+Baby Monitors
+Pet monitoring cameras
+Doorbells with cameras
+Kinetic doorbells
+Alarm Systems
+Home safes
+Installation materials
+Sensors and detectors Sensors and detectors
+Smoke detectors
+Gas sensors
+Carbon monoxide detectors
+Temperature and humidity sensor
+Air Quality Sensor
+Flood sensor
+Motion sensor
+Door and window opening sensor
+Infrared barriers
+Sensor kits
+Entry Systems Entry Systems
+Alcad 2-Wire System
+Other systems
+Analog Video Intercoms
+Electric Strikes
+Smart Locks
+Spacetronik DiO System
+Control Center Control Center
+Homey Zone
+Light Switches
+Heads and Thermostats
+Controllers and Dimmers
+Control Panels
+Gateways
+DIN Fuses
+Gate and Garage Door Controllers
+Curtain and Roller Blind Controllers
+Energy Meters
+Smart sockets
+Transmitters and Remotes
++ Show all
+Home and Garden Home and Garden
+Irrigation System
+Nest Boxes and Feeders
+Smart Planters
+Self-Cleaning Litter Boxes
+Food Dispensers
+OUTLET
 Packaging Zone Packaging Zone
 Packaging Machines Packaging Machines
 Carton Sealing Machines
@@ -456,113 +526,38 @@ Slit Paper
 Kraft Paper
 Smooth Tissue Paper
 Paper Machines
-RTV and AV Equipment RTV and AV Equipment
-Projectors - Presentation Equipment Projectors - Presentation Equipment
-Projectors
-Projection screens
-Projection Sets
-Magnetic boards
-Presentation accessories
-TVs TVs
-Mobile TVs
-Camping - Truck TVs
-Outdoor TVs
-Bathroom TVs
-Kitchen Televisions
-Home TVs
-Digital Signage Monitors
-TV Lighting
-Outdoor TV enclosures
-Remote Controls Remote Controls
-Digital tuner remote controls
-Canal+ / Polsat Remotes
-TV remote controls
-Smart TV Remotes
-Controllers - Gamepads
-IR Remote Extenders
-TV Mounts TV Mounts
-Flat TV Mounts
-Tilting TV Mounts
-Adjustable TV Mounts
-Ceiling TV Mounts
-Outdoor TV Mounts
-Freestanding Stands
-RTV Shelves, Tables, Stands
-Projector mounts
-Electric built-in mounts
-Speaker mounts
-VESA Adapters
-+ Show all
-Audio Devices Audio Devices
-Headphones
-Desktop Microphones
-Floorstanding Speakers
-Soundbars
-Mobile Speakers
-Voice amplifiers, megaphones
-Radios
-Cassette Tape Players
-Audio Transmitters and Converters Audio Transmitters and Converters
-Audio transmission systems
-Audio Converters
-Sound cards
-Headphone amplifiers
-Audio Switches and Splitters
-HDMI Network Management HDMI Network Management
-HDMI - Matrix Switches
-HDMI - Amplifiers
-HDMI - Splitters
-HDMI - Multiviewers
-HDMI - Wall controllers
-HDMI - Multi-view
-HDMI Signal Transmission HDMI Signal Transmission
-Wired HDMI Signal Transmission
-Wireless HDMI Signal Transmission
-HDMI Signal Converters HDMI Signal Converters
-HDMI SCART / RCA
-HDMI Audio Extractors
-HDCP Converters
-HDMI VGA
-HDMI Grabbers and Recorders
-DP Splitters
-Home and Lifestyle Home and Lifestyle
-Car & Garage Car & Garage
-Household Ladders
-Bicycle mounts
-Wall Organizers
-Portable power stations
-Portable Coolers
-Tire pressure sensors and gauges
-Car Pumps and Compressors
-CB Radios and Accessories
-Gate remotes
-Home Appliances and Household Devices Home Appliances and Household Devices
-Hobs
-Meat Thermometers
-Fans
-Ventilation and Accessories
-Ozonators
-Vacuuming and Washing
-Vacuum Packaging
-Hair dryers
-Bathroom scales
-Household Household
-Storage and Organization
-Threshold Ramps
-Cleaning and Sorting
-Parcel Boxes
-Infusion Stands
-Smart Garden
-Pet accessories
-Insect killer lamps
-Sports & fitness Sports & fitness
-Office treadmills
-Bike bags
-Electrostimulators
-Office bikes
-Bicycle Lighting
-Bicycle bells
-Health and Beauty Health and Beauty
-Massagers
-Care
-Ergonomic leg and bac
+TV-SAT TV-SAT
+TV and Radio Antennas TV and Radio Antennas
+Terrestrial Antennas
+Satellite Antennas
+Radio Antennas
+Antenna Mounts
+SAT LNB converters SAT LNB converters
+LNB (1) Single
+LNB (2) Twin
+LNB (4) Quad
+LNB (8) Octo
+LNB Monoblock
+Quattro LNB (Multiswitch)
+Unicable LNB
+LNB WideBand
+Amplifiers, power supplies Amplifiers, power supplies
+Amplifiers, antenna diplexers
+Antenna power
+LTE 4G / 5G filters
+Multi-band amplifiers
+Broadband amplifiers
+Distribution amplifiers
+Optical TV installations Optical TV installations
+Invacom FibreIRS System
+Johansson Optical System
+FibreIRS optical receivers
+Optical splitters
+Optical patch cords, attenuators
+Multiswitches Multiswitches
+4x Multiswitches (1xSAT)
+Multiswitches 5x (1xSAT+DVBT)
+9x Multiswitches (2xSAT+DVBT)
+Unicable Multiswitches
+NET Class Multiswitches
+Mul

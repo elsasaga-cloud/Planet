@@ -1,9 +1,10 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-09T15:06:35Z · HTTP 200
 News
 Skip to content
 Shop Products
 DEALS
-Complete Camera Systems
+Montavue Vantage Series Full Collection
+8, 16, & 32 Camera Packages
 8 Camera Packages
 16 Camera Packages
 32 Camera Packages
@@ -13,9 +14,9 @@ Vandal Proof Dome
 Advanced AI
 Add-On Cameras
 Network Video Recorders
+Junction Boxes & Mounts
 PoE Switches & Accessories
 Hard Drives/MicroSD Cards
-Junction Boxes & Mounts
 PoE Switches/Injectors/Wireless Bridges/Power Adapters
 Monitors
 Server Racks and Accessories
@@ -35,7 +36,8 @@ Newsletter
 0
 Shop Products
 DEALS
-Complete Camera Systems
+Montavue Vantage Series Full Collection
+8, 16, & 32 Camera Packages
 8 Camera Packages
 16 Camera Packages
 32 Camera Packages
@@ -45,9 +47,9 @@ Vandal Proof Dome
 Advanced AI
 Add-On Cameras
 Network Video Recorders
+Junction Boxes & Mounts
 PoE Switches & Accessories
 Hard Drives/MicroSD Cards
-Junction Boxes & Mounts
 PoE Switches/Injectors/Wireless Bridges/Power Adapters
 Monitors
 Server Racks and Accessories

@@ -1,4 +1,9 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-08T13:27:02Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-09T15:06:35Z · HTTP 200
+09.12.2026 14:49:09	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2020-06/grs2000-ethernet-switch-grs2020-f0000-00000-000-sk9v9hhe2s99
+08.12.2026 15:12:58	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3399fbr-38-10/tvbtech-video-pipe-inspection-camera-3399fbr-rainresistent-38mm-10-monitor
+08.12.2026 15:08:35	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3399fbr-38mm-60m/tvbtech-video-pipe-inspection-camera-38mm-60m-cable-10-monitor-w-dvr-feature
+08.12.2026 15:06:28	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3399fbr-38mm-50m/tvbtech-video-pipe-inspection-camera-38mm-50m-cable-10-monitor-w-dvr-feature
+08.12.2026 15:02:18	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3399fbr-38mm-40m/tvbtech-video-pipe-inspection-camera-38mm-40m-cable-7-monitor-w-dvr-feature
 08.12.2026 10:22:27	Bobcat Rail Switch 8xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs40-0012ooooc-05/bobcat-rail-switch-8xtx-4xsfp-brs40-0012oooo-ctcvu9hhsesxx-dot-x-dot-xx
 08.12.2026 09:55:26	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-26/grs2000-ethernet-switch-grs2030-a0000-00000-a00-skkv9hge2a99
 08.12.2026 09:51:57	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-25/grs2000-ethernet-switch-grs2030-m0000-m0000-a00-skkv9hge2s99
@@ -83,9 +88,4 @@
 21.09.2026 13:50:37	ELR 21000 Dynamic Test System 120kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-04/elr-21000-dynamic-test-system-120kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:37	ELR 21000 Dynamic Test System 90kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-03/elr-21000-dynamic-test-system-90kw-high-speed-regenerative-load-solution
 21.09.2026 13:38:15	ELR 21000 Dynamic Test System 60kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-02/elr-21000-dynamic-test-system-60kw-high-speed-regenerative-load-solution
-21.09.2026 13:38:15	ELR 21000 Dynamic Test System 30kW	https://www.adeptor.no/regenerative-ac-laster/ea-elr-21000-dts-01/elr-21000-dynamic-test-system-30kw-high-speed-regenerative-load-solution
-21.09.2026 12:14:24	Power and Frequency Analyzer	https://www.adeptor.no/pendulum-instruments/pfa-127/power-and-frequency-analyzer-15-ghz-14ps-resolution-tcxo
-18.09.2026 14:48:26	Hirschmann BOBCAT 10xFE, 8xTX,2xST	https://www.adeptor.no/hirschmann/brs20-1000m4m4-02/hirschmann-bobcat-10xfe-8xtx-2xst-brs20-1000m4m4-stcu99hhsesxx-dot-x-dot-xx
-18.09.2026 09:40:51	FibreEx BR1 PR 8way Bulkh. 2m M32 Socket	https://www.adeptor.no/hawke-international/pr8n-br1-ms-2m12-aa/fibreex-br1-pr-8way-bulkh-dot--2m-m32-socket-mm-62-5-125-sc-nick-dot-pl-dot-
-17.09.2026 12:04:23	Hawke Reducer (M) 3" NPT -(FM) M63 SS	https://www.adeptor.no/hawke-international/476-r-3n-63ss/hawke-reducer-m-3-npt-fm-m63-ss-exde-hawke-reducer-476
-17.09.2026 08:09:39	Orga Obstr. Light - L550-63B-IR-G-15	https://www.adeptor.no/orga-offsho
+21.09.2026 13:38:15	ELR 21000 Dynamic Test System 30kW	https://www.adeptor.no/regenerative-ac-laster/ea-elr-21000-dts-01/

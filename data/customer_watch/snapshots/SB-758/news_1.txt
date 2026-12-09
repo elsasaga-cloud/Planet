@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-09T15:06:35Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -146,7 +146,7 @@ Read more
 On-Board Optics
 With the advent of artificial intelligence (AI), machine learning, and hyperscale data centres, traditional printed circuit board (PCB) interconnects are hitting their physical limits.
 Read more
-Physical cybersecurity under control: Three levels of hardware security for optical ports
+Physical security for fiber optic networks
 Cybersecurity does not start at the firewall. It also starts at the physical layer of the network. Even advanced software-based security measures cannot prevent disruption if an unauthorized person gains physical access to optical ports and disconnects a critical link, interferes with network connections or connects an unauthorized device.
 Read more
 Securing Critical Infrastructure: The Role of Optical Systems in Protecting State and Industrial Facilities
@@ -210,4 +210,4 @@ Foss Fiber Optics Participates in India–Slovakia Defence Industry Hybrid Semin
 Foss Fibre Optics took part in the India–Slovakia Defence Industry Hybrid Seminar held on March 11, 2026. The event brought together companies from both countries to present their technologies and explore opportunities for cooperation in the defence sector.
 Read more
 Training at 3M: Expanded Beam Optical 3M™ EBO Connector
-Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 
+Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The trai

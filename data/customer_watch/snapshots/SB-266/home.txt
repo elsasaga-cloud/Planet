@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,41 +41,38 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-Hikvision IP bullet hybrid kamera DS-2CD2083G2-LI2U(2.8mm)(BLACK), 8Mpx, 2.8mm, AcuSense, Černá
-Hikvision IP turret hybrid kamera DS-2CD1343G3-LIU(2.8mm), 4Mpx, 2.8mm
-Hikvision DS-KAB86, Instalační zápustná krabice pro IP videotelefony
-Anténní držák na zeď k oknu "L" - pravý, délka 25cm, výška 12cm, průměr 32mm
-140 Kč bez DPH
-169 Kč s DPH
-SanDisk Micro SDXC Ultra GO 1.5TB
-9 349 Kč bez DPH
-11 313 Kč s DPH
-MERCUSYS MB521-5G Bezdrátový 5G Router
-4 543 Kč bez DPH
-5 497 Kč s DPH
-Seagate HDD Exos 7E10, 3.5", 8TB, 512e/4KN, SATA
-8 251 Kč bez DPH
-9 984 Kč s DPH
-Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1330/Rx1270nm, 40km, 1x LC, DDM
-464 Kč bez DPH
-561 Kč s DPH
-Triton ventilační sada do rozvaděče RUA, RFA a RBA typ A6, 230V/23W
-1 036 Kč bez DPH
-1 254 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1T27G3-LIU(2.8mm), 2Mpx, 2.8mm, ColorVu 3.0
-Ubiquiti UX7, UniFi Express 7, 2 pack
-9 989 Kč bez DPH
-12 086 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, černý
-57 Kč bez DPH
-69 Kč s DPH
-Hikvision AX PRO Bezdrátová dálkově ovládané vysokonapěťové relé
-Samsung 9100 PRO NVMe SSD, M.2, 2TB
-11 271 Kč bez DPH
-13 638 Kč s DPH
-Teltonika TSW223 Průmyslový PoE switch s managementem, 8x GLAN, 2x SFP
-8 409 Kč bez DPH
-10 175 Kč s DPH
+DEYE Solární hybridní bazénové čerpadlo
+17 585 Kč bez DPH
+21 278 Kč s DPH
+Seagate HDD Barracuda, 3.5", 24TB, 512e, SATA
+22 391 Kč bez DPH
+27 093 Kč s DPH
+Cudy M1300S Wi-Fi Mesh System, AC1200, 3 pack
+2 939 Kč bez DPH
+3 556 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
+Ubiquiti UniFi patch kabel, 1m, Cat5e, černý, 24 pack
+1 980 Kč bez DPH
+2 396 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2083G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
+Hikvision DS-K7M106-D0E, Bezkontaktní identifikační Desfire EV2 karta, 13.56 MHz
+Hikvision IP bullet kamera DS-2CD2T43G2-2LI(2.8mm), 4Mpx, 2.8mm, 60m LED/IR, AcuSense
+SanDisk High Endurance Micro SDXC 64GB + SD adaptér
+713 Kč bez DPH
+863 Kč s DPH
+TP-Link Tapo HB112, Sada 2 solárních kamer C600 + hub H500, 3Mpx
+7 851 Kč bez DPH
+9 499 Kč s DPH
+Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1550/Rx1490nm, 80km, 1x LC, DDM
+4 124 Kč bez DPH
+4 990 Kč s DPH
+Cudy M1300S Wi-Fi Mesh System, AC1200, 2 pack
+1 926 Kč bez DPH
+2 330 Kč s DPH
+Luxmetr měřič intenzity světla Peakmeter PM6612/MS6612/R212A
+700 Kč bez DPH
+847 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2743G2-LIZS2U(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, AcuSense, Černá
 Aktuality
 Vánoční otevírací doba
 07.12.2026

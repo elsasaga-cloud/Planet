@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -31,74 +31,74 @@ Kontakty
 Přihlásit se
 Vyberte si pobočku
 Brno - Kšírova (centrála)
-Otevřeno do
+Zavíráme za 5 minut
 Brno - Řečkovice
-Otevřeno do
+Zavíráme za 35 minut
 Blansko
-Zavíráme za 30 minut
+Zavíráme za 5 minut
 Bystřice nad Pernštejnem
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Čáslav
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Česká Třebová
-Otevřeno do
+Zavřeno · otevíráme zítra od
 11. 12. 7.00-15.00
 Hradec Králové
-Otevřeno do
+Zavíráme za 5 minut
 Hustopeče
-Otevřeno do
+Zavíráme za 5 minut
 18. 12. od 11.00 hod INVENTURA
 Chotěboř
-Zavíráme za 30 minut
+Zavřeno · otevíráme zítra od
 Jevíčko
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Kladno
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Kroměříž
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Liberec
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Pardubice
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 13 - Stodůlky
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 4 - Spořilov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Praha 9 - Horní Počernice
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Prostějov
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Rychnov nad Kněžnou
-Zavíráme za 15 minut
+Zavřeno · otevíráme zítra od
 Sokolov
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Svitavy
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Šenov u Nového Jičína
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Tišnov
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Trutnov
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Třebíč
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Uherské Hradiště
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Uherské Hradiště - Jaktáře
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Velké Meziříčí
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Vysoké Mýto
-Zavíráme za 15 minut
+Zavřeno · otevíráme zítra od
 11. 12. 6.30-11.30, 12.30-14.30
 Zábřeh
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Zastávka u Brna
-Zavíráme za 45 minut
+Zavřeno · otevíráme zítra od
 Zlín
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Žďár nad Sázavou
-Otevřeno do
+Zavřeno · otevíráme zítra od
 Mapa poboček
 Hledat
 Zapnout/vypnout vyhledávací panel
@@ -563,21 +563,4 @@ Kabelové spojky
 Izolační pásky
 Další kategorie
 Kabelové vidlice
-Ochranné oplety
-Sady koncovek a konektorů
-Cupalové podložky a plechy
-Teplem smrštitelné trubice
-Izolační trubičky
-Kabelové dutinky
-Kabelové kolíky
-Kabelové konektory a fastony
-Kabely USB, audio a video
-Kabely CINCH
-Kabely JACK
-Kabely SCART
-Kabely USB
-Kabely a redukce HDMI
-Vybraní výrobci
-Pečlivě vybíráme výrobce, kteří splňují naše nároky na kvalitu, spolehlivost a inovace.
-O partnerství
-Měření a r
+O

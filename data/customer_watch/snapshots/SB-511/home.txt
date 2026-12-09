@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -98,17 +98,18 @@ USB
 {#item} {#html}
 {#item_lazy} {#html}
 베스트 상품 이달의 인기상품을 확인해보세요!
-넥시 5포트 기가비트 IGMP 스위칭 허브 NX1133
-판매가 : 12,700원
 넥시 SATA1 -자 락형 사타케이블
 상품요약정보 : 0.3M 0.5M 1M
 판매가 : 270원
-넥시 USB 3.1 C타입 to HDMI MHL 케이블
-상품요약정보 : 1.8M, 3M
-판매가 : 10,700원
-USB 2.0 AM-BM 고급형 프린터 케이블 프린트 연장 선
-상품요약정보 : 1M, 1.8M, 3M, 4.5M
-판매가 : 2,700원
+넥시 HDMI 케이블 V2.1
+상품요약정보 : 0.5M, 1M, 1.5M, 2M, 3M, 5M
+판매가 : 2,350원
+프린터 케이블 USB 2.0 프린트 연결선 B타입 연장
+상품요약정보 : 0.3M, 0.6M, 1.2M, 1.8M, 3M, 5M
+판매가 : 560원
+CAT6 UTP 1G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
+상품요약정보 : 1M, 2M, 3M, 5M, 10M, 15M, 20M, 30M
+판매가 : 680원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.
@@ -418,6 +419,7 @@ SHIPPING TO : 카자흐스탄(KAZAKHSTAN)
 SHIPPING TO : 코스타리카(COSTA RICA)
 SHIPPING TO : 크로아티아(CROATIA)
 SHIPPING TO : 타지키스탄(TAJIKISTAN)
+SHIPPING TO : 팔레스타인(PALESTINE)
 SHIPPING TO : 북마리아나 제도(NORTHERN MARIANA ISLANDS)
 SHIPPING TO : 남아프리카 공화국(SOUTH AFRICA)
 SHIPPING TO : 세인트키츠 네비스(SAINT KITTS AND NEVIS)

@@ -1,4 +1,5 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T12:10:26+00:00	Lokalne AI w przemyśle: relacja z Local AI Day 2026 w Elmark	https://www.youtube.com/watch?v=cgN7t-Eqcmc
 2026-12-08T11:43:40+00:00	Lokalne AI: wyciągasz kabel i pracujesz dalej	https://www.youtube.com/shorts/BLqaNbMYecs
 2026-12-04T10:50:30+00:00	Zasilacze SPWM w KNX. Konfiguracja, ukryte funkcje i pokaz DEMO	https://www.youtube.com/shorts/6_nlVg-7T4w
 2026-12-04T10:24:10+00:00	Bezpieczna sieć OT bez przestojów. Jak chronić komunikację i zachować ciągłość działania?	https://www.youtube.com/watch?v=SCHEJdPtFbQ
@@ -13,4 +14,3 @@
 2026-11-25T11:06:15+00:00	Tryb RealCOM w NPort 6000 G2: wirtualny port COM krok po kroku	https://www.youtube.com/watch?v=Vsq79BtyxtI
 2026-11-25T10:46:15+00:00	Serwery portów szeregowych: 3 luki bezpieczeństwa	https://www.youtube.com/shorts/ab1J0PxKcbg
 2026-11-25T09:18:02+00:00	Tryb momentowy serwonapędu: kiedy liczy się siła	https://www.youtube.com/shorts/ITyzuGTXGcA
-2026-11-24T10:15:24+00:00	Jak zabezpieczyć sieć OT krok po kroku bez przestojów produkcji?	https://www.youtube.com/watch?v=_hJjpfNR3TU

@@ -1,5 +1,5 @@
-# SB-555 tacel.ca · news_1 · https://www.tacel.ca/en/news · fetched 2026-12-08T13:27:02Z · HTTP 200
-News & Announcements | Tacel
+# SB-555 tacel.ca · news_1 · https://www.tacel.ca/en/news · fetched 2026-12-09T15:06:35Z · HTTP 200
+News & Announcements: Products and Projects | Tacel
 Skip to content
 Reduce motion · Off
 Search
@@ -41,7 +41,7 @@ Signal Control ITS
 Jun 16, 2026
 3 min read
 Dynamic Signals by Q-Free — Signal Control Built for Today's Networks
-This month, Tacel is featuring Dynamic Signals by Q-Free — the first traffic signal controller software built with cybersecurity at its core, designed for agencies managing signalized intersections on modern connected networks.
+This month, Tacel is featuring Dynamic Signals by Q-Free, which Q-Free describes as the first traffic signal controller software built with cybersecurity at its core, designed for agencies managing signalized intersections on modern connected networks.
 Read article
 ITS Smart Cities
 Jun 1, 2026
@@ -64,8 +64,8 @@ Read article
 Pedestrian Safety Partnership
 Feb 25, 2026
 3 min read
-Introducing the TraffiCalm RRFB M75 SA328
-High-visibility pedestrian safety with industry-leading brightness, rugged construction, and compliance-ready performance for modern crossings.
+Introducing the TraffiCalm RRFB M75-SA328
+The TraffiCalm M75-SA328 RRFB light bar: 80 amber LEDs per bar, sealed epoxy-potted electronics and push-button activation to warn drivers at pedestrian crossings.
 Read article
 Partnership Traffic Calming
 Feb 18, 2026
@@ -101,7 +101,7 @@ APS & Pedestrian Safety
 Communications
 Solutions & services
 Controller Database Programming
-Signal Performance & Engineering
+Signal Diagnostics & Performance
 Advanced Signal Timing
 Custom Traffic Cabinets
 Training Requests

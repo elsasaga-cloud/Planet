@@ -1,4 +1,4 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-08T13:27:02Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-09T15:06:35Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
@@ -65,54 +65,54 @@ Vedi la scheda
 Nuovi prodotti
 Gli ultimi prodotti presentati dai nostri partners, pronti da configurare e quotare.
 Vedi tutte le novità
+Durabook
+Tablet rugged da 12,2" con processore Intel Core Ultra Series 3 e protezione IP66
+Tablet PC Rugged
+R12 →
 GOMA RUGGED SOLUTIONS
-Server extreme rugged 3U da rack 19″, socket singolo
-Serie XRS-IP
-XRS-3U-IP-S8-SOLO →
+Server rugged 2U da rack 19″, doppio socket
+Serie GAP S9
+GAP-245P-S9 →
+Sintrones
+Edge AI computer IP66 certificato EN 50155, EN 45545, E-Mark, CE, FCC e UKCA
+Computer Embedded
+ABOX-5221-PG-IP66 →
+ORing Industrial Networking
+Switch Ethernet industriale unmanaged, 6 porte RJ45 e 2 SFP, DIN rail, IP40
+Switch Ethernet Industriali
+IES-C1062P-L →
+Abaco Systems
+Scheda FPGA 3U VPX allineata SOSA, AMD Xilinx Versal Prime e sito FMC+
+OpenVPX e SOSA
+VP241 →
 ORing Industrial Networking
 Switch managed Gigabit 8 RJ45 + 4 SFP 100/1000Base-X, DIN rail IP30
 Switch Ethernet Industriali
 IGS-3084GP-LA →
-Premio
-Panel PC industriale 15.6" Full HD con touch PCAP, Intel N97 e frontale IP65
-Panel PC Industriali
-AIO-W215-ASL-2L →
-ADLINK
-Controller ROS 2 con NVIDIA Jetson Orin NX o Orin Nano, per camere GMSL2
-Piattaforme Edge AI
-RQX-31G →
+GOMA RUGGED SOLUTIONS
+Server extreme rugged 3U da rack 19″, socket singolo
+Serie XRS-IP
+XRS-3U-IP-S8-SOLO →
 Abaco Systems
 Scheda FPGA 3U VPX allineata SOSA, Virtex UltraScale+ VU13P con sito FMC+
 OpenVPX e SOSA
 VP892 →
-ORing Industrial Networking
-Switch Ethernet unmanaged 10 porte, certificato IP30
-Switch Ethernet Industriali
-IGPS-1082GP-BT →
 ADLINK
-Scheda CompactPCI Serial 3U con processori Intel Xeon / Core i7
-CompactPCI Serial
-cPCI-A3535 →
-Durabook
-Workstation mobile rugged con GPU NVIDIA RTX 3500 Ada, certificata IP66
-Notebook Rugged
-Z14I-HG →
-GOMA RUGGED SOLUTIONS
-Edge AI Mission Computer basato su Jetson Orin NX
-Serie AIX
-AIX-NX →
+Controller ROS 2 con NVIDIA Jetson Orin NX o Orin Nano, per camere GMSL2
+Piattaforme Edge AI
+RQX-31G →
+Premio
+Panel PC industriale 15.6" Full HD con touch PCAP, Intel N97 e frontale IP65
+Panel PC Industriali
+AIO-W215-ASL-2L →
 Premio
 Computer Edge AI fanless con Jetson AGX Orin
 Piattaforme Edge AI
 JCO-6000-ORN-A_2EBIO →
 ORing Industrial Networking
-Switch Ethernet PoE certificato EN 50155 con connettori M12
+Switch Ethernet unmanaged 10 porte, certificato IP30
 Switch Ethernet Industriali
-TXPS-141XT-M12-MV →
-IEI
-Monitor industriale 10.1" touch capacitivo con frontale IP65
-Pannello / VESA
-DM2-W101G-R10 →
+IGPS-1082GP-BT →
 Ogni mese nuove referenze selezionate a catalogo.
 Vedi tutte le novità →
 Un catalogo, cinque domini
@@ -211,18 +211,18 @@ Parliamo del tuo progetto
 Novità su prodotti e tecnologie
 Le ultime dai laboratori dei nostri partners.
 Tutte le novità
-Novità | 17 novembre 2026 | 2 min di lettura
-RQX-31G: Controller ROS 2 con NVIDIA Jetson Orin NX o Orin Nano
-Controller ROS 2 da 148 × 107 × 60,2 mm con modulo NVIDIA Jetson Orin NX o Orin Nano, fino a 16 GB di RAM LPDDR5, 4 DI/4 DO isolati, CAN bus e alimentazione 9–36 V.
-RQX-31G · ADLINK Leggi la novità →
-Novità | 17 novembre 2026
-AIO-W215-ASL-2L: Panel PC industriale 15.6" con touch PCAP, Intel N97 e frontale IP65
-Un panel PC da 15,6" con display 1920×1080, touch PCAP a 10 punti e frontale IP65. Intel N97 di serie, due LAN 2.5GbE, uscite DP 1.4 e HDMI 2.1 a 4K60, alimentazione 9–36 V DC.
-AIO-W215-ASL-2L · Premio
-Novità | 17 novembre 2026
-VP892: Scheda FPGA 3U VPX SOSA con Virtex UltraScale+ XCVU13P e 100G Ethernet
-Scheda 3U VPX allineata a SOSA con AMD Virtex UltraScale+ XCVU13P e Zynq UltraScale+ XCZU5EG, 14 GB DDR4, 40/100G Ethernet, PCIe Gen3 x4 e un sito di espansione FMC+ HSPC.
-VP892 · Abaco Systems
+Novità | 9 dicembre 2026 | 2 min di lettura
+ABOX-5221-PG-IP66: Edge AI computer IP66 certificato EN 50155
+Computer Edge AI in lega di alluminio, IP66, da -40 a 70 °C. Intel Core opzionali, DDR5 fino a 96 GB, 2× 10GbE e 4× 2.5GbE su M12 X-code, 8 DI e 8 DO, Wi-Fi, Bluetooth, 5G e GNSS. Certificato EN 50155 ed EN 45545.
+ABOX-5221-PG-IP66 · Sintrones Leggi la novità →
+Novità | 9 dicembre 2026
+R12: Tablet rugged da 12,2" con processore Intel Core Ultra Series 3 e protezione IP66
+Tablet rugged con Intel Core Ultra Series 3, 16 GB fino a 64 GB LPDDR5x, touchscreen PCAP leggibile al sole, telaio in lega di magnesio, Full IP66, MIL-STD-810 e MIL-STD-461. Doppia Thunderbolt 4, batteria hot-swappable opzionale.
+R12 · Durabook
+Novità | 9 dicembre 2026
+VP241: Scheda FPGA 3U VPX allineata SOSA, AMD Xilinx Versal Prime e sito FMC+
+Scheda FPGA 3U VPX allineata SOSA con AMD Xilinx Versal Prime/Core/Edge, dual-core Arm Cortex, fino a 32 GB LPDDR4 ECC opzionali, 8 coppie LVDS, un sito FMC+ HSPC e PCIe Gen4 x4 sul piano di espansione. Raffreddamento a conduzione.
+VP241 · Abaco Systems
 Parliamo del tuo progetto
 Telefono ed email arrivano direttamente all'ufficio tecnico-commerciale di Torino: la prima risposta è già una risposta tecnica.
 +39 011 7725024 info@goma.it

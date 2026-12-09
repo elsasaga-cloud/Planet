@@ -1,4 +1,4 @@
-# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-12-09T15:06:35Z · HTTP 200
 Targoncavilla - Targonca alkatrész
 Viszonteladói árakért keresse munkatársunkat!
 Érdekel
@@ -156,7 +156,7 @@ Teherbírás (500 mm) <p>Az emelővillák teherbírása mindig egy teher-tömegk
 1 250 kg/db
 53 742 Ft + áfa
 Raktáron
-(68 db)
+(66 db)
 1.200 mm hosszú emelővilla (1250 kg/db teherbírás) - ISO/FEM2B
 Alkatrészcsoport:
 Targoncavilla

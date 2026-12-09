@@ -1,4 +1,6 @@
-# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T14:00:36+00:00	What Is a Qubit and How Does It Work? | Intel	https://www.youtube.com/watch?v=-zpF7JfSb1s
+2026-12-09T14:00:13+00:00	What Is a Qubit and How Does It Work? | Intel	https://www.youtube.com/shorts/FAJcz4HGTSg
 2026-12-01T17:54:34+00:00	Intel® Core™ Ultra Series 4 arriving soon	https://www.youtube.com/shorts/LlyMuNrA5Qc
 2026-11-19T11:00:16+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/watch?v=BJg4H7LLBZE
 2026-11-19T11:00:12+00:00	What Is Quantum Computing and How Does It Work? | Intel	https://www.youtube.com/shorts/qiDI2MpbAKA
@@ -12,5 +14,3 @@
 2026-11-04T15:00:36+00:00	How to make original art and designs fast | Intel	https://www.youtube.com/shorts/I_eZjxqDlBE
 2026-10-27T16:27:34+00:00	Make Every Token Count. The New Economics of AI. | Intel	https://www.youtube.com/watch?v=O5al_yf28Bc
 2026-10-26T14:52:57+00:00	Ireland: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=uyAWCK9-2yw
-2026-10-26T14:42:39+00:00	Arizona: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=HT-eFYNxTio
-2026-10-26T14:39:11+00:00	New Mexico: Build the future of technology with Intel Foundry | Intel	https://www.youtube.com/watch?v=dds9h6jVzfw

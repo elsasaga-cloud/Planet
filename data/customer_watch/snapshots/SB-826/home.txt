@@ -1,4 +1,4 @@
-# SB-826 versitron.com · home · https://www.versitron.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-826 versitron.com · home · https://www.versitron.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Secure & Reliable Fiber Optic Connectivity Solutions
 Skip to content
 Safeguarding Communications Since 1958
@@ -256,6 +256,10 @@ Our Recent Products
 We provide secure, high-performance connectivity solutions designed to meet the unique demands of government, defense, and system integration projects.
 View More
 →
+28-Port Managed Switch | 8-RJ45 Ethernet Ports, 20-SFP Fiber Ports
+VERSITRON’s SGX288164M 28-Port Managed Switch combines high-density copper and fiber connectivity with 1G and 10G upl...
+Read more >
+Request a Quote
 28-Port Managed PoE+ Switch | 24-RJ45 Ethernet Ports, 4-SFP Fiber Ports
 The VERSITRON SGX72870MPA is a 28-port 10/100/1G/10G Layer 2+ managed PoE+ switch designed for high-density network e...
 Read more >
@@ -278,10 +282,6 @@ Read more >
 Request a Quote
 52-Port Managed Switch | 48-RJ45 Ethernet Ports, 4-SFP Fiber Ports
 VERSITRON’s SGX75270MA 52-Port Managed Switch is a high-density 10/100/1000Mbps Gigabit Ethernet switch designed for ...
-Read more >
-Request a Quote
-28-Port Managed Switch | 8-RJ45 Ethernet Ports, 20-SFP Fiber Ports
-VERSITRON’s SGX288164M 28-Port Managed Switch combines high-density copper and fiber connectivity with 1G and 10G upl...
 Read more >
 Request a Quote
 OUR CUSTOMER

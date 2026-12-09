@@ -1,4 +1,4 @@
-# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Fiber Optic Networking Products, Fiberdyne Labs, Inc.
 Search
 Home
@@ -51,9 +51,9 @@ FIBERDYNE LABS, INC Is Hiring!
 Click here to apply!
 Fiberdyne Labs, Inc. is a privately held, 100% U.S. owned, corporation located in Frankfort, New York.
 The company was established in 1992 with a focus on Fiber Optic Cable Assemblies . Within a few years we started making Fiber Termination Boxes, Ethernet Media Converters, Attenuators, Fiber Splitters & Filters ( DWDM’s, CWDM’s, WDM’s ).
-We continue to offer all of these products and more including: Cabling Installation Services , Fiber Characterization (FC) Services and Digital Signage.
+We continue to offer all of these products and more including: Cabling Installation Services , and Fiber Characterization (FC) Services.
 Fiberdyne Labs, Inc offers all kinds of stock and custom-made BABA Compliant Fiber Optic Products. Ask your Sales Representative for more information.
-Visit our products page. Keep in mind that most are customizable. If you don't see what you need please give us a call Toll Free: 800-894-9694 | Phone: 315-895-8470 or email us at sales@fiberdyne.com for more information. New York
+Visit our products page. Keep in mind that most are customizable. If you don't see what you need please give us a call Toll Free: 800-894-9694 | Phone: 315-895-8470 or email us at sales@fiberdyne.com for more information.
 Passive Optical Devices
 FiberPassHD
 Fiber Assemblies
@@ -66,14 +66,13 @@ Tools & Test Equipment
 Cleaners, Consumables/Components
 Distributed Products
 Installation Services
-Digital Signage
 Fiber Optic
 Networking Products
 Since 1992 Fiberdyne Labs, Inc. has served the Data Communications and Telecommunications Industries.
 Installation Services
 Our Installation Services consists of experienced field technicians and project managers who pride themselves on keeping up with the latest standards and installation techniques.
 Digital Signage
-Whether it's outdoor or indoor, Edison Displays' Digital Signage has a turn-key solution for your needs.
+See our U-Stop Signs & Times Square American Flag.
 Fiberdyne Labs, Inc. New Products
 OTDR WDM Reflector
 Passive Optical Patchcords Cable Assemblies

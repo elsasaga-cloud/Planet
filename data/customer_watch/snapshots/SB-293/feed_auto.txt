@@ -1,4 +1,4 @@
-# SB-293 virtualprotective.com · feed_auto · https://www.virtualprotective.com/blog-feed.xml · fetched 2026-12-08T13:27:02Z · HTTP 404
+# SB-293 virtualprotective.com · feed_auto · https://www.virtualprotective.com/blog-feed.xml · fetched 2026-12-09T15:06:35Z · HTTP 404
 Page Not Found | Virtual Protective
 Serving San Antonio, Austin, Houston & DFW · Same/next-day delivery available*
 Sales 830-542-2241
@@ -44,7 +44,7 @@ Home
 Our systems
 Free quote
 Live View app help
-Mobile security camera units with 24/7 AI threat detection for Texas jobsites.
+Mobile surveillance and security camera units with 24/7 AI threat detection for Texas jobsites.
 244 FM 306, Ste. 120-604
 New Braunfels, TX 78130
 Sales 830-542-2241
@@ -56,6 +56,7 @@ Solar tower (SPP-2ST)
 Solar unit (SPP-2S)
 Pole mount (SPP-2SP)
 120V rooftop & cart
+Mobile surveillance in Texas
 Compare all systems
 Industries
 Construction sites

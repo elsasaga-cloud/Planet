@@ -1,4 +1,4 @@
-# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Security Cameras, Surveillance, IT and Access Control Superstore – Silarius
 Skip to content
 Cart
@@ -18,7 +18,7 @@ Cloud
 Silarius Cloud records any IP camera to the cloud, from $6.99/camera/mo
 →
 Live
-Live Monitoring real operators watch your cameras, from $69.99/camera/mo
+Live Monitoring real operators watch your cameras, from $89.99/camera/mo
 →
 New
 Silarius X cameras go straight to the cloud, no NVR needed
@@ -101,7 +101,7 @@ Record any IP camera to the cloud. Watch live from the app.
 From $6.99/camera/mo
 Live Monitoring
 Real operators watch your cameras, any brand. Talk-down and police call.
-From $69.99/camera/mo
+From $89.99/camera/mo
 Silarius X cameras
 Straight to the cloud. No NVR, no gateway, no port forwarding.
 NDAA · 3-year warranty
@@ -377,4 +377,4 @@ New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mo
 From the Silarius blog
 Guides and news on security cameras, Silarius Cloud and smart surveillance.
 All articles →
-Dec 7, 2026 Return Fraud at the Register: Where Cameras Actually Catch It Return and receipt fraud at the counter rarely looks like a crime — here's where cameras need to be aimed to actually... Read more → Dec 3, 2026 Wired PoE vs. Wi-Fi Security Cameras: Which Is Right for Your Property? Wired PoE or professional Wi
+Dec 8, 2026 What Fleet Cameras Really Cost: Buying the Hardware vs Paying per Truck Every Month Subscription video telematics usually runs $25 to $100 per vehicle per month. Buying the hardware is a one-time cost. Here is what... Read more → Dec 7, 2026 Return Fraud at the Register: Where Cameras Actually Catch It Ret

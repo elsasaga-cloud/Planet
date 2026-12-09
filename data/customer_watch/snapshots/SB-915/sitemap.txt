@@ -1,4 +1,4 @@
-# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
 2026-12-06	https://www.radwin.com/about
 2026-11-12	https://www.radwin.com/app/suint
 2026-12-06	https://www.radwin.com/become-a-partner
@@ -129,6 +129,7 @@
 	https://www.radwin.com/blog/pr-archive-6/feed
 	https://www.radwin.com/blog/videos-10/feed
 	https://www.radwin.com/blog/what-s-new-2/feed
+	https://www.radwin.com/blog/articles-3/one-network-many-services-guaranteed-performance-over-wireless-126
 	https://www.radwin.com/blog/articles-3/more-capacity-from-the-spectrum-you-already-have-125
 	https://www.radwin.com/blog/articles-3/why-wi-fi-7-alone-isn-t-enough-outdoors-123
 	https://www.radwin.com/blog/articles-3/wi-fi-7-fixed-wireless-access-122
@@ -172,5 +173,4 @@
 	https://www.radwin.com/blog/pr-archive-6/radwin-professional-services-provides-network-optimization-assistance-worldwide-during-covid-19-55
 	https://www.radwin.com/blog/pr-archive-6/introducing-radwin-s-new-and-innovative-multisectortm-ptmp-dual-carrier-base-station-series-54
 	https://www.radwin.com/blog/pr-archive-6/radwin-introduces-terrabridge-a-cutting-edge-mmwave-solution-for-the-transportation-market-53
-	https://www.radwin.com/blog/pr-archive-6/virgin-hyperloop-joins-forces-with-radwin-to-implement-a-cutting-edge-communications-system-for-its-ultra-high-speed-transportation-pods-52
-	https://www.radwin.com/blog/pr-archive-6/big-wave-wireless-deploys-jet-duo-to-deliver-100mbps-servic
+	https://www.radwin.com/blog/pr-archive-6/virgin-hyperloop-joins-forces-with-radwin-to-implement-a-cutting-edge-communications-system-for-its-ultra-high-speed-transportation-po

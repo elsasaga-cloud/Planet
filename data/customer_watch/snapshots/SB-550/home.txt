@@ -1,4 +1,4 @@
-# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 notebooks, PC components, harddrives and electronic at reichelt
 Please choose your location:
 Austria
@@ -385,7 +385,6 @@ Return of old equipment
 Browse and find more
 Current advertisement
 Subscribe to our newsletter
-Request catalog
 Articel Information
 Request: large quantities
 Request: New Article

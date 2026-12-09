@@ -1,4 +1,4 @@
-# SB-1126 klinger.fi · home · https://klinger.fi/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1126 klinger.fi · home · https://klinger.fi/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Etusivu - KLINGER Finland
 Skip to content
 Lataukset
@@ -75,7 +75,7 @@ Konepaja
 Laippaliitoskoulutus
 KLINGER Materiaalianalyysi
 Merkintälaitehuolto
-Merkintäpalvelusopimus
+MPS – Merkintäpalvelut
 Räätälöidyt anturit
 Tiivistepalvelut
 Asennusvalvonta- ja palvelu
@@ -177,7 +177,7 @@ Konepaja
 Laippaliitoskoulutus
 KLINGER Materiaalianalyysi
 Merkintälaitehuolto
-Merkintäpalvelusopimus
+MPS – Merkintäpalvelut
 Räätälöidyt anturit
 Tiivistepalvelut
 Asennusvalvonta- ja palvelu
@@ -253,15 +253,15 @@ Tarjoamme kaikille toimittamillemme merkintälaitteille koko maan kattavan huolt
 Lue lisää
 Katso kaikki palvelut
 SISÄLLÖT JA UUTISET
+09.12.2026
+Kokonaisvaltaiset tuotemerkintäratkaisut tuovat huolettomuutta Delipapin tuotantoon
+Kotimainen perheyritys Delipap valmistaa hygieniatuotteita niin kotimaan markkinoille kuin vientiin. Nopeat tuotantolinjat, monipuoliset merkintätarpeet ja eri markkina-alueiden vaatimukset edellyttävät toimintavarmuutta ja joustavuutta. KLINGER Finlandin kokonaisvaltaiset…
 23.11.2026
 KLINGER Finlandin ja SUL yhteistyö lasten ja nuorten liikunnan hyväksi tuottaa tuloksia
 KLINGER Finlandin tukema Suomen Urheiluliiton (SUL) ja Yleisurheilurahaston hanke lasten ja nuorten liikunnan hyväksi on edennyt ensimmäisiin konkreettisiin tuloksiin. SUL on myöntänyt hankkeen ensimmäiset avustukset…
 16.11.2026
 Arctic Lion 2026 – KLINGER Finland esittelee koneautomaation ja kamerateknologian ratkaisuja
 Arctic Lion 2026 järjestetään 2.–3.12.2026 Tampereen Messu- ja Urheilukeskuksessa. KLINGER Finland on mukana tapahtumassa esittelemässä koneautomaation sekä laitevalmistajille suunnattujen kamerakomponenttien ja kamerajärjestelmien ratkaisuja. Ratkaisumme tukevat…
-02.11.2026
-Ventus X-series laajenee – uudet X9, X9+ ja X10 täydentävät Print & Apply -etiketöintilaitteiden valikoimaa
-KLINGER Finlandin uuden sukupolven Ventus X-series -tuotesarja laajenee kolmella uudella Print & Apply -etiketöintilaitteella. Ventus X9, X9+ ja X10 täydentävät alkuvuodesta julkaistua Ventus X6 -mallia…
 Katso kaikki artikkelit
 Tutustu KLINGER Finlandin toimintaan yritysvideon avulla
 KLINGER Finland Oy on monipuolinen teknisen kaupan alan maahantuoja ja ratkaisutoimittaja. Yli 80 vuoden kokemuksella tarjoamme asiakkaillemme korkealaatuisia tuotteita, johtavaa asiantuntemusta ja joustavaa palvelua. Kuulumme kansainväliseen KLINGER-konserniin, mikä takaa laajan tuotevalikoiman ja globaalin tuen.

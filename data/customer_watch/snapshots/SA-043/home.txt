@@ -1,4 +1,4 @@
-# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Direktronik - dataprodukter utöver det vanliga
 Varukorg
 Summa produkter:
@@ -591,12 +591,14 @@ Varukorg
 Mina sidor
 Logga ut
 Sök
-God jul och gott slut på 2026!
-Tack för att ni väljer Direktronik.
-Läs mer om oss här!
-God jul och gott slut på 2026!
-Tack för att ni väljer Direktronik.
-Läs mer om oss här!
+Julkalender 2026
+Var med och tävla i vår populära julkalender.
+Fina priser varje dag!
+Läs mer!
+Julkalender 2026
+Var med och tävla i vår populära julkalender.
+Fina priser varje dag!
+Läs mer!
 Produktkatalogen
 Hitta dina produktfavoriter
 Kunskapsbanken
@@ -618,7 +620,7 @@ För 10G-förbindelser mellan byggnader, noder och teknikutrymmen ger SFP+ LR en
 exkl. moms
 Ange konfiguration
 Nyheter
-Vi introducerar mer än 600 nya produkter varje år. Här hittar du ett urval av de senaste »
+Vi introducerar mer än 1000 nya produkter varje år. Här hittar du ett spännande urval av de senaste nyheterna »
 Best.nr 20127266
 Fibertrunk prefab inomhus, LC-LC OM4 Yd 4,5mm
 Maximera kapaciteten i minimala utrymmen. Vår specialdesignade prefab fibertrunk för trånga kanaler är den perfekta lösningen för installationer där utrymmet är begränsat men kraven på prestanda är höga. Breakoutdelen (fanout/piska) kan fås i standardfiber, alternativt med en armering runt fibern för extra tålighet vid installation.
@@ -651,4 +653,4 @@ exkl. moms
 Ange konfiguration
 Best.nr 133-0770
 Omanagerad switch för DIN-skena, 5× 1 GbE Rj45
-EX42000 serien från Etherwan är ett ekonomiskt och utrymmesbesparande alternativ för industriell Ethernet, nä
+EX42000 serien från Etherwan är ett ekonomiskt och utrymmesbesparande al

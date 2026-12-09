@@ -1,4 +1,4 @@
-# SB-077 Liveye · home · https://www.liveye.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-077 Liveye · home · https://www.liveye.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Mobile Videoüberwachung | 24/7 Leitstelle | LivEye Schutz
 Zum Inhalt springen
 Persönliche Beratung Deutschland: +49 6502 4034722
@@ -91,17 +91,17 @@ Heise-Online, 04.03.2026 : LivEye-Chef: Falsch betriebene Überwachungskameras s
 Zum Heise-online Artikel
 Pressespiegel
 Aktuellste Blogbeiträge
+Sicherheitskonzept für Baustellen: Pflichten, Risikoanalyse, Videoüberwachung und Umsetzung in acht Schritten
+Baustellen müssen Arbeits- und Gesundheitsschutz organisieren und sind zugleich ein beliebtes Ziel für Diebstahl, Vandalismus und unbefugten Zutritt. Besonders nachts und am Wochenende, wenn niemand vor Ort ist, verschwinden Kabel, Werkzeug, Kraftstoff oder ganze Maschinen. Wie groß der Schaden werden kann, zeigte ein Fall im Oktober 2026: Eine Bande hatte über Jahre Kupferkabel und Kabeltrommeln…
+[Weiterlesen]
+#Baustelle #Sicherheit
+KRITIS-Schwellenwerte: Ab wann gilt ein Unternehmen als kritische Infrastruktur?
+Die Schwellenwerte der BSI-KritisV legen fest, ab welcher Versorgungsgröße eine Anlage als kritische Infrastruktur (KRITIS) gilt. Wer sie erreicht oder überschreitet, unterliegt besonderen Melde-, Nachweis- und Schutzpflichten, und zwar nicht nur für die IT, sondern zunehmend auch für den physischen Schutz der Anlage. Der Rechtsrahmen hat sich Ende 2025 und 2026 mehrfach verschoben: Das NIS-2-Umsetzungsgesetz…
+[Weiterlesen]
+#KRITIS
 Gemeinsam für eine sichere Energiewende: LivEye wird Mitglied im Bundesverband WindEnergie
 Die Energiewende schreitet voran und mit ihr wächst die Bedeutung einer zuverlässigen und sicheren Energieinfrastruktur. Als Anbieter mobiler Videoüberwachungs- und Sicherheitslösungen für kritische Infrastrukturen engagiert sich LivEye deshalb ab sofort als Mitglied im Bundesverband WindEnergie e.V. (BWE). Mit dem Beitritt zu einem der weltweit größten Netzwerke der Erneuerbaren-Energien-Branche stärkt LivEye seine Präsenz in einem Markt,…
 [Weiterlesen]
-Hinter den Kulissen bei LivEye: Andreas Koster über Software, Skalierbarkeit und Wachstum
-Wer bei LivEye an innovative Sicherheitslösungen denkt, hat meist unsere Kameratürme, KI-gestützte Videoanalyse oder unsere Kunden-App vor Augen. Doch hinter all diesen Technologien steckt eine Softwarelandschaft, die dafür sorgt, dass alles reibungslos zusammenarbeitet. Verantwortlich dafür ist unter anderem Andreas Koster, Team Lead Software Development Core. Im Interview gibt Andreas spannende Einblicke in seinen Arbeitsalltag, die…
-[Weiterlesen]
-#Hinter den Kulissen #KI #Team Orange
-Die neue LivEye App: Sicherheit, die mitdenkt
-Sicherheitssteuerung einfach, transparent und jederzeit verfügbar Von Lynn Zürbig, UX/UI Designerin bei LivEye Sicherheit muss heute vor allem eines sein: übersichtlich und jederzeit erreichbar. Genau aus diesem Gedanken heraus ist die neue LivEye App entstanden. Sie bündelt alle wichtigen Informationen rund um die LivEye Sicherheitslösung an einem zentralen Ort und macht die Steuerung einfacher als…
-[Weiterlesen]
-#mobile Videoüberwachung #news #Team Orange
 Informationsbroschüre
 Jedes Gelände stellt unterschiedliche Anforderungen an die Überwachung und erfordert die Berücksichtigung verschiedener Sicherheitsaspekte. Wir bieten europaweit mobile Sicherheitslösungen, abgestimmt auf individuelle Bedürfnisse und Ansprüche. Mit unseren mobilen Überwachungssystemen und unserer eigenen Leitstelle bieten wir Videoüberwachung auf höchstem Niveau und entwickeln einzigartige LivEye Sicherheitskonzepte. Unsere Überwachungstechnik ermöglicht dabei sowohl die Kontrolle von großen Außenflächen, wie Baustellen , Gewerbeflächen oder Veranstaltungsgeländen, als auch verwinkelten Innenbereichen – schwer zugängliche Gebiete sowie mögliche Standortwechsel sind für uns Tagesgeschäft.
 Broschüre zum Download
@@ -262,4 +262,5 @@ Mobile Systeme sind flexibel und schnell einsatzbereit. Sie brauchen keine feste
 Welche Vorteile bietet mobile Videoüberwachung?
 Mobile Videoüberwachung bietet zahlreiche Vorteile, darunter:
 Sicherheit rund um die Uhr: Mobile Videoüberwachung ermöglicht eine kontinuierliche Überwachung Ihres Geländes, Unternehmens oder anderer sensibler Bereiche – 24 Stunden am Tag, 7 Tage die Woche.
-Diebstahlschutz: Schützen Sie wertvolle Ausrüstung, Waren und Materialien vor unbefugtem Zugriff und minimieren Sie das Risiko von Diebstähl
+Diebstahlschutz: Schützen Sie wertvolle Ausrüstung, Waren und Materialien vor unbefugtem Zugriff und minimieren Sie das Risiko von Diebstählen.
+Kostenersparnis: Durc

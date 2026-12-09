@@ -1,4 +1,4 @@
-# SB-555 tacel.ca · home · https://www.tacel.ca/en · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-555 tacel.ca · home · https://www.tacel.ca/en · fetched 2026-12-09T15:06:35Z · HTTP 200
 Tacel - Traffic Management & Road Safety Solutions
 Skip to content
 Reduce motion · Off
@@ -146,11 +146,11 @@ View lineup
 More to come
 Backed by the industry's best
 Built by people who show up
-Products keep an intersection running. People keep a city moving. Behind every Tacel deployment is a team of traffic engineers and field technicians.
-That team has been on Canadian roads since 1979, working out of four offices and standing behind every cabinet we build. It is why the work below stays ours end to end.
+Products keep an intersection running. People keep a city moving. Behind Tacel's deployments is a team of technical specialists and field technicians.
+Our technical team supports the equipment throughout its lifecycle, working with manufacturers, contractors and transportation agencies where the project requires it.
 Solutions
 0 1 Controller Database Programming
-0 2 Signal Performance & Engineering
+0 2 Signal Diagnostics & Performance
 0 3 Advanced Signal Timing
 0 4 Custom Traffic Cabinets
 Services
@@ -161,45 +161,55 @@ Services
 Solutions
 Controller Database Programming
 phasing · detectors · overlaps
-We build and load the controller database for each intersection: phasing, detector assignments, overlaps, pedestrian intervals and every local convention your agency runs by. You get a configuration that matches the drawings, is checked before it leaves us, and is documented well enough that the next person can pick it up years from now.
+We develop and configure the controller database for each intersection from approved timing plans and drawings: phasing, detection, overlaps, coordination and preemption. Each database is checked against the project documentation and kept in our library, subject to the applicable retention arrangements.
 Learn more — Controller Database Programming Talk to a specialist — Controller Database Programming
 Solutions
-Signal Performance & Engineering
-detector health · split failures · queueing
-Our traffic engineers audit how an intersection is actually behaving rather than how it was meant to: detector health, phase utilisation, split failures, queueing and pedestrian service. You get findings tied to measurements, so the changes that follow are ones you can defend to a council or to a resident who called in.
-Learn more — Signal Performance & Engineering Talk to a specialist — Signal Performance & Engineering
+Signal Diagnostics & Performance
+controllers · detection · monitors
+Our technical specialists investigate controller operation, detection faults, cabinet monitor events, communications issues and priority-system behaviour, remotely, on site or with the equipment manufacturer, to help identify equipment and configuration problems.
+Learn more — Signal Diagnostics & Performance Talk to a specialist — Signal Diagnostics & Performance
 Solutions
 Advanced Signal Timing
 corridors · EVP · TSP
-Timing plans built for the corridor rather than the single intersection: coordination and offsets across a route, time-of-day plans, emergency vehicle preemption and transit signal priority. We build them, load them, and stay reachable through the first days while you watch how they actually run.
+We implement approved timing plans, corridor coordination and time-of-day schedules in compatible controllers, and support transit signal priority and emergency vehicle preemption deployments. Timing objectives and approvals remain with the agency or its engineer.
 Learn more — Advanced Signal Timing Talk to a specialist — Advanced Signal Timing
 Solutions
 Custom Traffic Cabinets
 layout · terminals · labelling
-Cabinets wired and assembled to your standard, not ours: your layout, your terminal conventions, your labelling. Every one is tested before it ships and arrives with the drawings that match it, so a crew opening the twentieth cabinet of a program finds what they found in the first.
+Project-specific traffic cabinet configurations based on applicable agency specifications, equipment requirements and installation considerations. Contact our team to discuss the cabinet configuration required for your project.
 Learn more — Custom Traffic Cabinets Talk to a specialist — Custom Traffic Cabinets
 Services
 Training Requests
-controllers · monitors · detection
-Hands-on sessions on the equipment you actually run, at your yard or ours, for the people who will be standing at the cabinet at two in the morning. Controllers, conflict monitors, detection and accessible pedestrian signals, taught by the same technicians who configure and support them.
+controllers · cabinets · monitors
+Equipment-specific technical training on the controllers, cabinets, monitors, detection and pedestrian equipment your team operates. Sessions are led by Tacel technical personnel or delivered with the manufacturer where appropriate, and format and language are confirmed with each request.
 Learn more — Training Requests Talk to a specialist — Training Requests
 Services
 Documentation Requests
 manuals · cut sheets · wiring diagrams
-Manuals, cut sheets, wiring diagrams, configuration guides and the certificates a submittal package needs. Ask for what you are missing and we send the version that matches the equipment you actually have, rather than the newest one on a manufacturer's website.
+Datasheets, manuals, configuration documents, Tacel cabinet drawings and wiring information. Tell us the model, version and configuration, and we help identify the document that applies and supply it where available and authorized.
 Learn more — Documentation Requests Talk to a specialist — Documentation Requests
 Services
 Installation & Maintenance
-commissioning · activation · callouts
-Field crews out of all four offices for commissioning, cabinet activation, detection setup and the callout when an intersection starts behaving strangely. We are on site for the switch-on, which is the moment problems surface, and the same people answer when you ring about it later.
+commissioning · testing · field support
+Technical field support for traffic signal equipment, including cabinet commissioning, equipment configuration, detection setup, applicable testing and maintenance assistance. Site visits are arranged according to equipment and project requirements.
 Learn more — Installation & Maintenance Talk to a specialist — Installation & Maintenance
 Services
 Repairs & Returns
-logged · quoted · repaired
-Send a unit in and it is logged, evaluated and quoted before any work starts, then repaired on our bench or with the manufacturer under warranty.
+authorization · evaluation · resolution
+One Canadian point of contact for equipment returns: RMA authorization, fault evaluation, warranty coordination and quotations approved before chargeable repairs.
 Learn more — Repairs & Returns Talk to a specialist — Repairs & Returns
 The numbers on the board
-More than four decades of Canadian traffic engineering, condensed into the numbers that matter.
+More than four decades of Canadian traffic technology and field service, condensed into the numbers that matter.
 Founded
 1979
-100% Canadian-owne
+100% Canadian-owned since day one
+ITS expertise
+45 +
+Years of intelligent transportation systems expertise
+Offices
+4
+Offices across Canada, coast to coast
+Product models
+250 +
+Product models across the full Tacel lineup
+Part

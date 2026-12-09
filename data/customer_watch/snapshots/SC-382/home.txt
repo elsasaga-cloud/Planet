@@ -1,4 +1,4 @@
-# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Security Equipment Suppliers South Africa | CCTV, Access Control & Alarms
 Skip to content
 DECEMBER SHUTDOWN: Kindly note that Security Warehouse will be closed from 23rd December to 4 January 2027.
@@ -322,10 +322,10 @@ Security Warehouse
 Search for:
 Search
 Featured Solutions
-AJAX- MOTIONPROTECT OUTDOOR HIGH MOUNT – WHITE
-AJAX KEYPAD TOUCHSCREEN LCD – WHITE
-AJAX SPACE CONTROL
-AJAX HUB 2 PLUS (4G) – WHITE
+PARADOX MG5050 JDN WIRELESS PANEL 433MHZ
+PARADOX SP65 LED KEYPAD, NO REM, 10 ZONE, NV5 W/BOX KIT
+PARADOX MG5050 K32 LED K/PAD, REM2, UPGRADE KIT 433MHZ
+PARADOX M25 LTE 2XPIR 2XCONTACTS W/REMOTE KIT
 Trade
 Over the past years, Security Warehouse has grown into one of South Africa’s leading imports and distributors of electronic security equipment. We are committed to delivering exceptional customer service by providing personalised, high-quality, and cost-efficient solutions to meet our client’s needs.
 Our continuous research and development ensure that our customers receive proven solutions and products that meet our stringent application and operational standards.
@@ -353,6 +353,10 @@ LEARN MORE
 Our Brands
 News and Events
 Archive
+December 9, 2026
+Important Notice about Repairs
+⚠️ IMPORTANT NOTICE: Repairs Due to our suppliers’ festive season closures, all external repairs will close at the end of this week, with new repair jobs only being actioned in
+Read more
 December 2, 2026
 Our December Trading Hours
 🎄 Festive Season Trading Hours! 🔴 Closing: 24 December 2026 at 🟢 Reopening: 4 January 2027 Get your orders and enquiries in before we close! Wishing all our valued clients
@@ -361,12 +365,8 @@ November 25, 2026
 We’ve Got You Covered! Complete Solution Design, Setup & Training!
 🔐 Comprehensive Security Solutions, Tailored for You! 🔐 At Security Warehouse, we don’t just sell products – we design complete solutions! From on-site security assessments to technical consulting, site drawings,
 Read more
-November 25, 2026
-Please Note our STOCK TAKE Trading Hours THIS SATURDAY
-Dear Valued Customer, We would like to inform you that the Centurion SCW branch will have a STOCK TAKE on Saturday, the 28th of November. Kindly note that reception and
-Read more
 Weekly Mailer / WhatsApp
-Instagram
+Phone
 This field is for validation purposes and should be left unchanged.
 Name & Surname (Required)
 Company (Required)

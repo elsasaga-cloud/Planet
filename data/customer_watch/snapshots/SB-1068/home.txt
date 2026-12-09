@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -424,45 +424,53 @@ Zapytaj o cenę
 ›
 Nowości w ofercie
 Nowy
-Ostatnie sztuki w magazynie
-Kamery IP
-KAMERA WANDALOODPORNA IP DS-2CD2687G3-LIZS2UY/SL(2.8-12MM) Smart Hybrid Light ColorVu...
-Hikvision
-DS-2CD2687G3-LIZS2UY/SL(2.8-12MM)
-3 398,21 zł
+Dostępne
+Kable zasilające
+PRZEWÓD SIECIOWY WJ-34/3X2.5/3M 3 m JONEX
+Delta-Opti
+WJ-34/3X2.5/3M
+58,34 zł
 Dostawa:
-do poniedziałku, 14.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Rozdzielczość: max. 3840 × 2160 ; Przetwornik: 1/1.8 " ; Kąt widzenia: 112.3 ° ... 41.2 ° ; Zasięg oświetlacza światła białego (LED): 60 m ; Zasięg oświetlacza IR: 60 m ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ; Audio: Wbudowany mikrofon, Zgodność ze standardem AAC ; Zasilanie: PoE (802.3at), 12 V DC ;
-Dodaj do koszyka
-Nowy
-Ostatnie sztuki w magazynie
-Kamery IP
-KAMERA WANDALOODPORNA IP DS-2CD2747G3-LIPTRZS2UY/SL(2.8-12) Smart Hybrid Light ColorVu...
-Hikvision
-DS-2CD2747G3-LIPTRZS2UY/SL(2.8-12)
-2 431,80 zł
-Dostawa:
-do poniedziałku, 14.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Rozdzielczość: max. 2688 x 1520 ; Przetwornik: 1/1.8 " ; Obiektyw: - Motozoom ; Kąt widzenia: 112 ° ... 41 ° ; Zasięg oświetlacza IR: 40 m ; Zasięg oświetlacza światła białego (LED): 40 m ; Metoda kompresji obrazu: H.265+ ; Wejścia / wyjścia alarmowe: 1 / 1 ; Audio: Wejście na mikrofon zewnętrzny ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ;...
+do wtorku, 15.12
+10 szt.
+Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 3 m ; Kolor: Czarny ;
 Dodaj do koszyka
 Nowy
 Dostępne
-Klawiatury (manipulatory)
-KLAWIATURA DO CENTRALI ALARMOWEJ KM24G0500001 TELTONIKA
-SECOLink
-KM24G0500001
-408,45 zł
+Kable zasilające
+PRZEWÓD SIECIOWY WJ-34/3X2.5/5M 5 m JONEX
+Delta-Opti
+WJ-34/3X2.5/5M
+90,17 zł
 Dostawa:
-do poniedziałku, 14.12
-9 szt.
-Maksymalna dostępna ilość: 9 szt. Większą ilość możemy sprowadzić na zapytanie.
-Wybrane funkcje: Niebieskie podświetlenie przycisków ;
+do wtorku, 15.12
+10 szt.
+Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 5 m ; Kolor: Czarny ;
 Dodaj do koszyka
 Nowy
-Dostępne
-Rejestratory i dyski
-REJESTRATOR IP NVR4108HS-4KS3-L 8 KAN
+Ostatnie sztuki w magazynie
+Osprzęt monitoringu
+MONITOR PRZEMYSŁOWY Z DEKODEREM WIDEO HDMI, RJ45, USB, AUDIO DS-D5227F3-1P0SV/D 27 "...
+Hikvision
+DS-D5227F3-1P0SV/D
+3 608,27 zł
+Dostawa:
+do wtorku, 15.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Przekątna matrycy: 27 " ; Rozdzielczość nominalna: 1920 x 1080 px ; Proporcje ekranu: 16 : 9 ; Gniazda podłączeniowe: 1 x HDMI, 1 x RJ45 - Ethernet, 2 x USB 2.0, 1 x Audio, 1 x Zasilanie ; Standard mocowania monitora: VESA 75 ; Wybrane funkcje: Możliwość dekodowania obrazu do 32 Mpx (łącznie), Obsługiwane kodeki : Smart H.265, Smart H.264, H.265, H.264,...
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Kamery IP
+HYBRYDOWA KAMERA TERMOWIZYJNA IP HM-TD1228-2/G1/T3A 2.1 mm - 720p 2.2 mm - 5 Mpx Hikvision
+Hikvision
+HM-TD1228-2/G1/T3A
+2 728,20 zł
+Dostawa:
+do wtorku, 15.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Przetwornik: Niechłodzony mikrobolometr VOx ; Wielkość matrycy: 256 

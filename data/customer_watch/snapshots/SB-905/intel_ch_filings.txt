@@ -1,4 +1,4 @@
-# SB-905 TELTRONIX | BRITICOM · intel_ch_filings · https://find-and-update.company-information.service.gov.uk/company/12455268/filing-history · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-905 TELTRONIX | BRITICOM · intel_ch_filings · https://find-and-update.company-information.service.gov.uk/company/12455268/filing-history · fetched 2026-12-09T15:06:35Z · HTTP 200
 TELTRONIX HOLDINGS LTD filing history - Find and update company information - GOV.UK
 Cookies on Companies House services
 We use some essential cookies to make our services work.
@@ -43,6 +43,14 @@ Date (document was filed at Companies House)
 Type
 Description (of the document filed at Companies House)
 View / Download (PDF file, link opens in new window)
+09 Dec 2026
+AA
+Micro company accounts made up to 31 March 2026
+View PDF
+Micro company accounts made up to 31 March 2026
+- link opens in a new window - 3 pages
+(3 pages)
+Download iXBRL
 06 Nov 2026
 CS01
 Confirmation statement made on 4 November 2026 with no updates
@@ -216,13 +224,6 @@ View PDF
 Confirmation statement made on 10 February 2021 with no updates
 - link opens in a new window - 3 pages
 (3 pages)
-11 Feb 2020
-AA01
-Current accounting period extended from 28 February 2021 to 31 March 2021
-View PDF
-Current accounting period extended from 28 February 2021 to 31 March 2021
-- link opens in a new window - 1 page
-(1 page)
 1
 2
 Next page

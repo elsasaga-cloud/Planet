@@ -1,4 +1,4 @@
-# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Wachendorff Prozesstechnik GmbH & Co. KG : Industrie-Elektronik
 Wachendorff Unternehmen Wachendorff-Gruppe
 Unternehmenswerte: R O S E
@@ -356,6 +356,8 @@ Für jede Anwendung und jeden Einsatzbereich.
 Auf Maschinen/Anlagen aus der Ferne zugreifen -
 weltweit, zu jeder Zeit, einfach, sicher, kostengünstig!
 Previous Next
+Wir machen eine kleine Winterpause
+Wir verabschieden uns vom 23.12.2026 bis 03.01.2027 in die Betriebsferien. Ab dem 04.01.2027 sind wir wieder für Sie da. Wir wünschen Ihnen eine schöne Winterzeit, erholsame Feiertage und einen guten Start ins neue Jahr!
 Fernwartung und Fernwirken
 Datenkonnektivität und IIoT
 Industrie-PC und Displays
@@ -364,8 +366,6 @@ HMI | IIoT-Edge-Gateways
 Gateways und Protokollwandler
 Industrial Ethernet und Wireless
 Einbaumessgeräte
-Wir machen eine kleine Winterpause
-Wir verabschieden uns vom 23.12.2026 bis 03.01.2027 in die Betriebsferien. Ab dem 04.01.2027 sind wir wieder für Sie da. Wir wünschen Ihnen eine schöne Winterzeit, erholsame Feiertage und einen guten Start ins neue Jahr!
 Aktuelles
 MATCH CONTROL Displays für die perfekte Visualisierung im System
 IO-Link Gateways: Direkt in Modbus und BACnet integrieren

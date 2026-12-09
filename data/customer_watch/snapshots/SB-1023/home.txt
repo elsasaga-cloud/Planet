@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -73,7 +73,7 @@ Sistemas Celulares
 Secção de Categorias Novos itens
 Antenas
 Conectores e transições
-Mierniki
+Medidores
 Repetidores GSM, LTE
 Acessórios
 GSM cabos coaxiais
@@ -109,6 +109,7 @@ HIKVISION
 DAHUA
 Medição da temperatura corporal sem contato
 Contagem pessoas
+Fonte de alimentação
 Básicos
 Selecção Equipamento CCTV
 Suporte Técnico
@@ -285,7 +286,7 @@ Sistemas Celulares
 Secção de Categorias
 Antenas
 Conectores e transições
-Mierniki
+Medidores
 Repetidores GSM, LTE
 Acessórios
 GSM cabos coaxiais
@@ -321,6 +322,7 @@ HIKVISION
 DAHUA
 Medição da temperatura corporal sem contato
 Contagem pessoas
+Fonte de alimentação
 Básicos
 Selecção Equipamento CCTV
 Suporte Técnico
@@ -458,16 +460,15 @@ Cursos
 Info da Empresa
 ÚLTIMAS
 Informação Empresa
-Cursos
 Log in
 Inscrever-se | Sou Empresa Profissional
 Ajuda
+Máquinas de Soldar Signal Fire
+Qual o modelo ideal para si?
+Descobrir mais
 Sinal Pro
 Multiswitches Signal Pro
 nova linha de multiswitches
-Descobrir mais
-Máquinas de Soldar Signal Fire
-Qual o modelo ideal para si?
 Descobrir mais
 Produtos recomendados
 Novos Produtos Novos itens
@@ -489,7 +490,6 @@ Preço mais baixo anterior: €738.70
 €450.61
 €366.35 s/IVA
 Código: Q0772
-Ao carrinho
 Visualização
 Câmara IP Dahua IPC-HFW2649S-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 20 m)
 €511.47
@@ -521,7 +521,6 @@ Preço mais baixo anterior: €606.93
 €370.23
 €301.00 s/IVA
 Código: Q0717
-Ao carrinho
 Visualização
 Câmara IP dome Dahua IPC-HDW2649TM-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 30 m)
 €511.47
@@ -553,63 +552,64 @@ Preço mais baixo anterior: €38.12
 €26.68
 €21.69 s/IVA
 Ver todos
-Código: A741026
+Código: E1015_500
 Ao carrinho
 Visualização
-Antena TRANS-DATA 5G KPZ 8/9/8
-€137.94
-Preço mais baixo anterior: €137.94
-€131.04
-€106.54 s/IVA
-Código: A741027_10
+Cabo Coaxial (75 ohm, Classe A): TRISET-113 1.13/4.8/6.8 100 dB [500m]
+€444.67
+Preço mais baixo anterior: €377.98
+€364.63
+€296.45 s/IVA
+Código: E1016_500
 Ao carrinho
 Visualização
-Antena TRANS-DATA 5G KYZ 10/10 + cabo SMA de 10 m [698-960, 1710-2700, 3300-3800 MHz]
-€141.57
-Preço mais baixo anterior: €141.57
-€134.50
-€109.35 s/IVA
-Código: A741027_5
+Cabo Coaxial (75 ohm, classe A+): TRISET PLUS Dca LSZH
+1.13/4.8/6.8, 110 dB [500m]
+€493.69
+Preço mais baixo anterior: €419.63
+€404.82
+€329.12 s/IVA
+Código: E1017_500
 Ao carrinho
 Visualização
-Antena TRANS-DATA 5G KYZ 10/10 + cabo de 5 m + SMA [698-960, 1710-2700, 3300-3800 MHz]
-€135.40
-Preço mais baixo anterior: €135.40
-€128.63
-€104.58 s/IVA
-Código: E1005_100
+Cabo Coaxial (75 ohm, Classe A): TRISET-113 PE (com gel) Fca 1,13/4,8/6,8 100 dB [500m]
+€479.16
+Preço mais baixo anterior: €407.29
+€392.91
+€319.44 s/IVA
+Código: E1020_500
 Ao carrinho
 Visualização
-Cabo Coaxial 75 Ohm TRISET 302 Eca classe A+ 1.02/4.6/7.0 110 dB [100 m]
-€59.16
-Preço mais baixo anterior: €55.90
-€57.39
-€46.66 s/IVA
-Código: E1005_250
+Cabo Coaxial (75 ohm, Classe A++): TRISET B2CA 1.05/4.6/6.9 120dB [500m]
+€818.57
+Preço mais baixo anterior: €695.79
+€671.22
+€545.71 s/IVA
+Código: E1910
 Ao carrinho
 Visualização
-Cabo Coaxial 75 Ohm TRISET 302 Eca classe A+ 1.02/4.6/7.0 110 dB [250 m]
-€141.57
-Preço mais baixo anterior: €141.57
-€137.33
-€111.65 s/IVA
-Código: E1005_500
+Suporte Dobrável (para desenrolar cabos de bobinas)
+€49.00
+Preço mais baixo anterior: €49.00
+€46.56
+€37.85 s/IVA
+Código: E80070
 Ao carrinho
 Visualização
-Cabo Coaxial 75 Ohm TRISET 302 Eca classe A+ 1.02/4.6/7.0 110 dB [500 m]
-€279.51
-Preço mais baixo anterior: €279.51
-€271.12
-€220.42 s/IVA
-Código: N7048
+Alicate de cravação universal ZZ-070 MASTER
+€49.00
+Preço mais baixo anterior: €49.00
+€47.05
+€38.25 s/IVA
+Código: E80078
 Ao carrinho
 Visualização
-Testador de cablagem de rede Signal NT-48
-€98.81
-Preço mais baixo anterior: €74.11
-€69.16
-€56.23 s/IVA
-Código: R68508
+Ferramenta de Compressão Universal MASTER (para conectores normais e angulares BNC, F, IEC, RCA)
+€30.86
+Preço mais baixo anterior: €30.86
+€29.32
+€23.84 s/IVA
+Código: E8050
 Ao carrinho
 Visualização
-Multiswitch Signal MRP-508 (5-in/8-out, caminho de 
+Decap

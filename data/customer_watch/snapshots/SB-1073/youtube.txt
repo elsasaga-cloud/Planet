@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCQEnbPoXQxNF-agnbc6dHsQ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1073 sensoguard.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCQEnbPoXQxNF-agnbc6dHsQ · fetched 2026-12-09T15:06:35Z · HTTP 200
 2026-12-06T10:14:50+00:00	CovertEye 4G Demo	https://www.youtube.com/watch?v=9ucu9w7cptM
 2026-12-06T10:14:41+00:00	Seismic Shield Pro Demo	https://www.youtube.com/watch?v=b8Jwrn-EdC4
 2026-12-06T10:13:39+00:00	Seismic Shield Demo	https://www.youtube.com/watch?v=mZT8Nh71KYg

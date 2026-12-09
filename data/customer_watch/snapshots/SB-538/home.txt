@@ -1,4 +1,4 @@
-# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Infinite Cables | Your Online Source for Connectivity Solutions
 Skip to content
 Home
@@ -101,15 +101,15 @@ Special prices on selected items. Limited quantity
 CLICK HERE
 New Products
 View all
-Cable Hangers Ceiling Mount J-Hook 25 Pack
-JH-CM075-25
-Sale price From $37.15 CAD
+Cable Hangers Wall Mount J-Hook 25 Pack
+JH-WM075-25
+Sale price From $18.30 CAD
 USB Cables USB 3.2 AOC Type-C Male to Type-A Female Cable 10G 900mA - CMP Plenum Rated - Black
 USB-326AOC-3M
 Sale price From $88.00 CAD
-Crimp Tools Replacement Blade for TLH-125 - Set of 3
-TLH-125-BLADES
-Sale price $3.50 CAD
+Cable Hangers Ceiling Mount J-Hook 25 Pack
+JH-CM075-25
+Sale price From $37.15 CAD
 J-Pipes & Tripod Mounting Brackets 36 inch Heavy Duty Non-Penetrating Roof Mount Mast - Powder Coated- Grey
 SD-301-36
 Sale price $69.40 CAD
@@ -119,12 +119,12 @@ Sale price $32.80 CAD
 QSFP+ Cables 100G QSFP28 Direct Attach (DAC) Cisco Compatible Cable - Passive
 MS-511-0.5M
 Sale price From $44.25 CAD
-Alkaline Batteries Ultra Alkaline D LR20 1.5V Batteries (2 Pack)
-BT-LR20-2B
-Sale price $4.00 CAD
 Power Strips & Surge Protectors 6 Outlet Power Tap (15A 125V) - White
 PBS-001-WH
 Sale price $4.90 CAD
+Alkaline Batteries Ultra Alkaline D LR20 1.5V Batteries (2 Pack)
+BT-LR20-2B
+Sale price $4.00 CAD
 Hook-and-Loop Wraps & Fasteners 150ft Tightly Woven Nylon with Hook & Loop - Black
 BS-DWN100-150BK
 Sale price From $787.50 CAD
@@ -146,9 +146,9 @@ White
 Yellow
 +1
 Sale price From $12.40 CAD
-Unloaded Patch Panels 1U 24-port Keystone Patch Panel - 19 inch Rack Mount - Cable Manager - Shielded - Unloaded
-PP-24KSSM-1U
-Sale price $43.05 CAD
+CAT6A Patch Panels 0.5U 24-Port CAT6A Patch Panel, 19" Rackmount, 110 Punch-Down, With Cable Management
+PP-24C6A0U
+Sale price $75.20 CAD
 Distributors
 Resellers
 Installers

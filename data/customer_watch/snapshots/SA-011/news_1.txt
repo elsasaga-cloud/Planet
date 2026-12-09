@@ -1,4 +1,4 @@
-# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 News - CXR
 Smart Solutions for Smart Networks
 Toggle navigation
@@ -79,11 +79,29 @@ New password (x2)
 Change my password
 Home
 News
+Should we deploy fiber optics everywhere, or make the most of the networks already in place?
+08/12/2026
+“Should fiber optics be deployed everywhere, or should we make the most of existing networks? How can infrastructure be modernized while keeping costs under control?”
+At the 54th edition of the @Mobil'in Pulse Congress, the organizers invited @Delphine Fleury to present CXR’s expertise in the field of urban mobility.
+For over 50 years, our French SME, based in the Eure-et-Loir department,...
+Read More
+CXR is opening a new chapter in its history
+01/12/2026
+By joining the SLAT group, CXR becomes part of an ambitious French industrial project, built on complementary expertise and a long-term vision.
+This new phase strengthens the long-term viability of our business and is accompanied by three clear priorities:
+• Preserve and develop the areas of expertise that constitute CXR’s strengths, as well as our close relationships with our clients.•...
+Read More
 CXR will be present at the 54th @Mobil'in Pulse Congress on January 19 and 20, 2027!
 26/11/2026
 A must-attend event for stakeholders in the smart mobility sector, this gathering will bring together local authorities, integrators, and industry players, all centered around a key, unifying theme:
 the resilience, sobriety, and sustainability of mobility systems.
 As a French designer and manufacturer of transmission and communication equipment for mission-critical networks, @CXR Networks...
+Read More
+Video surveillance (CCTV): the camera captures the image, but it is the network that ensures security
+17/11/2026
+Video surveillance (CCTV): the camera captures the image, but it is the network that ensures security.
+Significant investments are often made in high-definition cameras and intelligent video analytics, while the most critical link—the network infrastructure that carries the images—is overlooked.
+In demanding environments (industrial sites, transport, energy infrastructure, public facilities),...
 Read More
 Does your critical network operate with precise time synchronization?
 03/11/2026
@@ -126,24 +144,6 @@ Hardware savings: Integrated voltage booster (12/24V to PoE+). No need to purcha
 Simplified installation: Compact DIN-rail form factor. Reduces cabinet size and labor time.
 Maximum reliability:...
 Read More
-INDUSTRY & INFRASTRUCTURE - How can you ensure network continuity in the most extreme environments?
-20/07/2026
-Deploying fiber optics in industrial or critical environments is not something that can be improvised.
-Between temperature fluctuations, physical shocks, and electromagnetic interference, standard network equipment quickly reaches its limits.
-It is precisely to address these technological challenges that CXR Networks designed the FOCD-H range, a series of industrial-grade, "hardened" Ethernet...
-Read More
-Boost your fiber network's power
-13/07/2026
-With the CXR GP-2508—the compact GPON OLT that makes no compromises on performance.
-Why choose it? Because deploying a reliable, scalable FTTH network has never been simpler, faster, or more cost-effective. It is the perfect solution for operators and private networks alike.
-- Ultra-Compact & High-Density: A space-saving 1U form factor—ideal for optimizing rack space—featuring 8 or 16...
-Read More
-Eurosatory 2026 & CXR – Paris Nord Villepinte
-16/06/2026
-CXR at the heart of innovation at Eurosatory 2026, the global land and air-land defense and security exhibition.
-This trade show was an exceptional opportunity for CXR to immerse itself in cutting-edge technologies and decipher the major trends of tomorrow. In a rapidly evolving sector, staying at the forefront of communication and security solutions is our priority.
-What we take away from...
-Read More
 1
 2
 3
@@ -153,6 +153,7 @@ Read More
 7
 8
 9
+10
 Products
 Cybersecurity
 Ethernet Switch

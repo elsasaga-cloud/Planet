@@ -1,4 +1,4 @@
-# SB-999 algosolutions.com · news_1 · https://www.algosolutions.com/resources/news/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-999 algosolutions.com · news_1 · https://www.algosolutions.com/resources/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 News - Algo Communication Products Ltd.
 Products
 Categories
@@ -177,6 +177,9 @@ English
 Home > Resources > News
 News to keep you informed.
 Latest News
+Celebrating Algo Partner Awards 2026
+View
+Algo Partner Awards recognizes Authorized Partners who embodied the spirit of Learn, Win, and Grow in 2026.
 Algo Wins Best Microsoft Teams Solution at UC Awards 2026
 View
 Algo Communication Products has been named the winner of Best Microsoft Teams Solution at the UC Awards 2026, building on its recognition as a finalist in 2025.
@@ -228,9 +231,6 @@ Algo joins the “I Love U Guys” Foundation as a Mission Partner to strengthen
 New ADMP Features (Q1 2025)
 View
 Discover 6 new updates to the Algo Device Management Platform.
-Firmware Release: Version 5.5
-View
-February 2025 – Download Algo firmware v5.5 packed with updates to improve your device management and communication experience.
 Next Page »
 Back to Resources
 Get in touch

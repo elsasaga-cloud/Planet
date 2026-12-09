@@ -1,4 +1,4 @@
-# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
 Security guides for fire and CCTV | Telcam
 0208 840 2111 Open 24 hours, 365 days a year
 Home
@@ -160,6 +160,10 @@ Sort by Newest first Newest first
 Oldest first
 Newest first
 Oldest first
+Commercial Electrics
+Why Commercial Electrical Installation Matters
+A well-designed and installed commercial electrical system is crucial for the safe and efficient operation of your business. It can help prevent electrical accidents, reduce energy costs, and ensure compliance with relevant regulations.
+Read More →
 Security Bollards
 What are Security Bollards and How Do They Work
 Security bollards are physical barriers that control vehicle access and protect driveways, premises and pedestrians. They are a simple yet effective way to manage traffic flow and prevent unauthorised access.

@@ -1,4 +1,4 @@
-# SB-1067 raytelsecurity.com · news_1 · https://www.raytelsecurity.com/latest-news.html · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-1067 raytelsecurity.com · news_1 · https://www.raytelsecurity.com/latest-news.html · fetched 2026-12-09T15:06:35Z · HTTP 200
 News | Raytel Security Systems
 This website uses cookies to provide you with a full set of features. For more information on our cookie usage see our Privacy Policy page. You consent to our cookies by continuing to use this site.
 OK
@@ -104,7 +104,7 @@ Please enter 16 or less characters!
 Passwords are not same!
 Terms and Conditions are required!
 Email or Password is wrong!
-Items 1 to 10 of 17 total
+Items 1 to 10 of 18 total
 Show
 10
 Page:
@@ -113,10 +113,18 @@ Page:
 Sort By
 Created At
 Added By
+Holiday Opening Times
+Tuesday, 8 December 2026 Europe/London
+Tags:
+Opening Times
+Christmas
+Posted By Darren Fessey
+Please take a note of our office opening times over the festive period.
+Read More
 Keep it Lite with IP-Lite our scalable door entry system
 Tuesday, 6 January 2026 Europe/London
 Tags:
-poor entry
+Door Entry
 IP-Lite
 IP-Door Entry
 WiFi Call Forwarding
@@ -212,14 +220,7 @@ IP
 IP Door Entry
 Posted By Darren Fessey
 Check out our new IP Door Entry Sytem and accessories. Read More
-COVID-19 Business Status
-Tuesday, 31 March 2020 Europe/London
-Tags:
-COVID-19
-Posted By Darren Fessey
-Helping to support our customers
-Read More
-Items 1 to 10 of 17 total
+Items 1 to 10 of 18 total
 Show
 10
 Page:
@@ -230,6 +231,7 @@ Created At
 Added By
 News
 Recent Posts
+Holiday Opening Times
 Keep it Lite with IP-Lite our scalable door entry system
 Check out the New Design AR-888 Series Readers and Controllers!
 New Vimar WiFi Monitors and Call forwarding App
@@ -239,7 +241,6 @@ Contactless solutions to help combat the spread of COVID-19
 NEW TAB 5S UP - Wi-Fi 5’’ Hands-Free Video Door Entry Monitor
 Together Everyone Achieves More
 Introducing the IP-Light IP Door Entry System
-COVID-19 Business Status
 Categories
 News
 Tags
@@ -247,12 +248,12 @@ vimar
 elvox
 Access Control Products
 WiFi
+Opening Times
 access control
+Christmas
 Door Entry Products
 innovation
 product
-2 Wire
-IP
 Compare Products
 You have no items to compare.
 Sign Up for News

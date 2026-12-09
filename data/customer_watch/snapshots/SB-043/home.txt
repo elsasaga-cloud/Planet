@@ -1,4 +1,4 @@
-# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 IT Solutions & Business Phone Systems Dubai | NETON
 Home
 About Us
@@ -73,6 +73,11 @@ We Work on Products
 Latest Articles
 Practical guides on business phone systems, Teams and IT in the UAE
 Telephony
+What Is CPaaS? CPaaS vs UCaaS vs CCaaS for UAE Businesses
+What is CPaaS, and how is it different from UCaaS and CCaaS? Who buys each, how each is billed, and what UAE rules change for…
+9 Dec 2026 · 8 min read
+Read more →
+Telephony
 What Is an IVR (Auto Attendant)? Setting One Up in the UAE
 What is an IVR or auto attendant, and how do you set one up in the UAE? Menu design, bilingual prompts, hours routing, Wildix and…
 1 Dec 2026 · 9 min read
@@ -95,11 +100,6 @@ Read more →
 IT Support
 The IT AMC Contract Checklist: What to Check Before You Sign
 An IT AMC contract checklist for UAE businesses: scope, response times, on-site rules, backups, patching, Microsoft 365, phones…
-17 Nov 2026 · 10 min read
-Read more →
-Security
-How to Plan a CCTV System for a Small Business in Dubai
-Plan CCTV for a small business in Dubai: what each camera must show, cabling, NVR retention, secure remote viewing and PDPL…
 17 Nov 2026 · 10 min read
 Read more →
 View all articles → View Our Case Studies →

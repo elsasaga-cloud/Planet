@@ -1,4 +1,4 @@
-# SB-243 hfcl.com · home · https://www.hfcl.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-243 hfcl.com · home · https://www.hfcl.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 HFCL - Leading Provider of Telecom and Networking Solutions
 Check out our latest webinar on AI-Network Ops!
 Products
@@ -164,9 +164,9 @@ Whitepaper
 Next-Gen Microcables Driving 2X Denser and Faster Fiber Deployment Through Increased Jetting Speed
 See whitepaper
 Blog
-India’s 6 GHz Reform Will Be Judged on Productivity, Not Speed Tests
+Space Division Multiplexing (SDM): How Parallel Light Paths Multiply Fiber Capacity
 Blog
-L2VPN vs L3VPN: Same MPLS Core, Two Different VPN Architectures
+High Density Fiber Cable for AI Data Centres and 6G Networks
 Trusted by global partners
 We partner with global technology innovators to transform networks for consumers everywhere
 Learn about our partnerships

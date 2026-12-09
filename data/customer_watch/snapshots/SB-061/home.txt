@@ -1,4 +1,4 @@
-# SB-061 megatelindustries.com · home · https://www.megatelindustries.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-061 megatelindustries.com · home · https://www.megatelindustries.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Megatel - Worldwide distributor, exporter and wholesaler of network, data communication and fiber optic products
 Questions? Call
 1-610-239-8812 M-F, 9-5, Eastern Time
@@ -168,10 +168,10 @@ Price: $450.00
 Sale Price: $200.00
 SFP+10G-SR-LC300M, SFP+ 10G, MM 850nm, 300M
 Price: $50.00
-Sale Price: $25.00
+Sale Price: $20.00
 SFP+10G-LX-LC20, SFP+, 10G, SM 1310nm, 20Km
 Price: $70.00
-Sale Price: $33.00
+Sale Price: $28.00
 SFP-155M-MM, 155M, MM 850nm, LC, 550M
 Price: $38.00
 Sale Price: $15.00

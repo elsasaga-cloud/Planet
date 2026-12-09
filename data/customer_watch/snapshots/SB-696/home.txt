@@ -1,13 +1,15 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Home - Aironix Systems Skip to content
 Home
 News
 Products Embedded systems
+Industrial Motherboards
+Industrial Panel PCs & Rugged Displays
+Rugged Systems
 Medical Products
 Military Products & Solutions
 Dynamic RAM
 Embedded Storage
-Server Boards
 Servers
 Servers And Boards
 SSD’s And Memory Modules
@@ -42,18 +44,18 @@ At Aironix, innovation drives everything we do. We continuously pursue ambitious
 Customer Service
 Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer’s unique needs.
 Our Latest Products
-MIO-2375
-The Advantech MIO-2375 is a compact Pico-ITX single-board computer (SBC) powered by 11th Gen Intel
-Read more : MIO-2375
-MIO-2364
-The Advantech MIO-2364 is a compact 2.5" Pico-ITX (100 x 72 mm) single board computer powered by
-Read more : MIO-2364
-MIO-2361
-The Advantech MIO-2361 is a compact Pico-ITX (100 mm × 72 mm) single board computer (SBC) powered
-Read more : MIO-2361
-MIO-2360
-The Advantech MIO-2360 is a compact 2.5" Pico-ITX single-board computer (SBC) designed for
-Read more : MIO-2360
+R15IT3S-GCC3(HB)
+The Winmate R15IT3S-GCC3(HB) is a 15-inch standalone industrial HMI panel PC designed for machine
+Read more : R15IT3S-GCC3(HB)
+R19IT7T-GCM1
+The Winmate R19IT7T-GCM1 is a 19-inch industrial standalone HMI panel PC powered by an Intel Core
+Read more : R19IT7T-GCM1
+W22IT7T-GCA3
+The Winmate W22IT7T-GCA3 is a 21.5-inch industrial standalone HMI panel PC built for factory
+Read more : W22IT7T-GCA3
+W24IT7T-GCA2
+The Winmate W24IT7T-GCA2 is a 24-inch (23.8") industrial HMI panel PC designed for factory
+Read more : W24IT7T-GCA2
 All Products
 Partners
 We provide system solutions for ground, airborne, naval, medical, test, telecom and industrial requirements.

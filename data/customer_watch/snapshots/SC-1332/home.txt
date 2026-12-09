@@ -1,23 +1,26 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Dash Cameras & Displays
+Wired Routers & Gateways
 WiFi Routers
+Core Routers
 Alarms & Security
-Wired Routers
+Firewalls
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
+Routers & Firewalls
 WiFi & Home Networking
-Indoor Access Points
-Outdoor Access Points
+Ceiling Access Points
 Fibre Networking
+Wall & In-Wall Access Points
 Audio Visual
+Outdoor Access Points
 Switching
 Power & UPS
 Wireless Networking (ISP)
-Tools
 Installation Essentials
 IP Surveillance
 VoIP
@@ -30,21 +33,24 @@ Search Login/Register
 Login/Register
 Product category All categories
 Dash Cameras & Displays
+Wired Routers & Gateways
 WiFi Routers
+Core Routers
 Alarms & Security
-Wired Routers
+Firewalls
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
+Routers & Firewalls
 WiFi & Home Networking
-Indoor Access Points
-Outdoor Access Points
+Ceiling Access Points
 Fibre Networking
+Wall & In-Wall Access Points
 Audio Visual
+Outdoor Access Points
 Switching
 Power & UPS
 Wireless Networking (ISP)
-Tools
 Installation Essentials
 IP Surveillance
 VoIP
@@ -68,66 +74,46 @@ Audio Visual
 Installation Essentials
 Deals and more
 WiFi Routers Show All
-WiFi 4 (802.11n)
-WiFi 5 (802.11ac)
-WiFi 6 (802.11ax)
-WiFi 7 (802.11be)
-Indoor Access Points Show All
-Indoor Access Points WiFi 4 (802.11n)
-Indoor Access Points WiFi 5 (802.11ac)
-Indoor Access Points WiFi 6 (802.11ax)
-Indoor Access Points WiFi 7 (802.11be)
+Ceiling Access Points Show All
+Wall & In-Wall Access Points Show All
 Outdoor Access Points Show All
-Outdoor Access Points WiFi 5 (802.11ac)
-Outdoor Access Points WiFi 6 (802.11ax)
-Outdoor Access Points WiFi 7 (802.11be)
-Wired Routers Show All
+Wired Routers & Gateways Show All
+Core Routers Show All
+Firewalls Show All
 LTE Routers Show All
 WiFi Mesh Systems Show All
 WiFi Range Extenders Show All
 USB WiFi Adapters Show All
 Shop All Wifi & Home Networking
 Products
+Sector APs & Base Stations Show All
+CPE & Client Radios Show All
+Point-to-Point Links Show All
 Antennas Show All
-Connectorized Radios Show All
-Integrated Radios Show All
-Wireless Bridge Kits Show All
-60GHz Products Show All
-LTE Products Show All
+Antenna Accessories Show All
+LTE & 5G Show All
 Shop All Wireless Networking (ISP)
 Products
-Network Cabinets Show All
-Fixed Frame Cabinets
-Swing Frame Cabinets
-Freestanding Cabinets
-Open Racks
-Outdoor Cabinets
-Cabinet Accessories
-PATCHBOX Rack Mounting & Cable Management Show All
 Network Cable Show All
-Indoor UTP Cable
-Outdoor FTP Cable
-Coaxial Cable (RG59)
-UltraLAN Ethernet Patch Cords Show All
-Termination Hardware Show All
-RJ45 Connectors
-RJ45 Boots
-Crimping Tools
-Wall Plates / Keystones / Surface Boxes Show All
-Trunking Show All
-Network Tools & Testers Show All
+Network Cabinets & Racks Show All
+Cabinet Accessories Show All
+Patch Panels Show All
+Patch Cords & Flyleads Show All
+Connectors & Boots Show All
+Keystones, Faceplates & Surface Boxes Show All
+Trunking & Cable Management Show All
 Shop All Structured Cabling
 Products
+Unmanaged Switches Show All
+Managed Switches Show All
 PoE Switches Show All
-10/100Mbps PoE Switches
-Gigabit PoE Switches
-Solar PoE Switches
-Unmanaged Show All
-PoE Extender Switches Show All
+Aggregation & Fibre Switches Show All
+PoE Extenders Show All
 Shop All Switching
 Products
 WiFi Cameras Show All
 PoE Cameras Show All
+Doorbells Show All
 NVR & Home Hubs Show All
 Camera Accessories Show All
 Camera Brackets & Enclosures Show All
@@ -182,12 +168,12 @@ HDMI Convertors Show All
 HDMI Switches Show All
 Dash Cameras & Displays Show All
 Shop All Audio Visual Products
-Crimping & Termination Show All
-Cable Testers Show All
+Crimping & Termination Tools Show All
+Testers & Meters Show All
+Tool Kits & Hand Tools Show All
 Brackets Show All
 Masts & Poles Show All
-Tools Show All
-Consumables Show All
+Fixings & Consumables Show All
 Shop All Installation Essentials Products
 Software Show All
 Deals and Clearance Items Show All
@@ -221,7 +207,7 @@ Axxe Dash Cameras 3 products
 Axxe Cables 4 products
 Shop All Axxe Products
 Cudy Access Points 2 products
-Cudy WiFi Routers 8 products
+Cudy WiFi Routers 6 products
 Cudy LTE Routers 3 products
 Cudy Wired Routers 1 products
 Cudy WiFi Mesh Systems 12 products
@@ -269,7 +255,7 @@ Fiber Flyleads 7 products
 DACs 5 products
 SFP Modules 11 products
 Shop All Optcore Products
-Reolink WiFi Cameras 17 products
+Reolink WiFi Cameras 18 products
 Reolink PoE Cameras 20 products
 Reolink Home Hub 1 products
 Reolink NVR 7 products
@@ -279,7 +265,7 @@ Ruijie Reyee Home Routers (EW Series) 7 products
 Ruijie Reyee Gateway Routers (EG Series) 10 products
 Ruijie Reyee Access Points (RAP Series) 18 products
 Ruijie Reyee Range Extenders & Mesh Units 1 products
-Ruijie Reyee Switches 33 products
+Ruijie Reyee Switches 35 products
 Ruijie Reyee Firewalls 7 products
 Ruijie Reyee Wireless Bridges (EST Series) 5 products
 Ruijie Reyee Wireless Bridges (AirMetro) 6 products
@@ -293,7 +279,7 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
-Ubiquiti UniFi Protect 5 products
+Ubiquiti UniFi Protect 6 products
 Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products
@@ -360,66 +346,46 @@ Audio Visual
 Installation Essentials
 Deals and more
 WiFi Routers Show All
-WiFi 4 (802.11n)
-WiFi 5 (802.11ac)
-WiFi 6 (802.11ax)
-WiFi 7 (802.11be)
-Indoor Access Points Show All
-Indoor Access Points WiFi 4 (802.11n)
-Indoor Access Points WiFi 5 (802.11ac)
-Indoor Access Points WiFi 6 (802.11ax)
-Indoor Access Points WiFi 7 (802.11be)
+Ceiling Access Points Show All
+Wall & In-Wall Access Points Show All
 Outdoor Access Points Show All
-Outdoor Access Points WiFi 5 (802.11ac)
-Outdoor Access Points WiFi 6 (802.11ax)
-Outdoor Access Points WiFi 7 (802.11be)
-Wired Routers Show All
+Wired Routers & Gateways Show All
+Core Routers Show All
+Firewalls Show All
 LTE Routers Show All
 WiFi Mesh Systems Show All
 WiFi Range Extenders Show All
 USB WiFi Adapters Show All
 Shop All Wifi & Home Networking
 Products
+Sector APs & Base Stations Show All
+CPE & Client Radios Show All
+Point-to-Point Links Show All
 Antennas Show All
-Connectorized Radios Show All
-Integrated Radios Show All
-Wireless Bridge Kits Show All
-60GHz Products Show All
-LTE Products Show All
+Antenna Accessories Show All
+LTE & 5G Show All
 Shop All Wireless Networking (ISP)
 Products
-Network Cabinets Show All
-Fixed Frame Cabinets
-Swing Frame Cabinets
-Freestanding Cabinets
-Open Racks
-Outdoor Cabinets
-Cabinet Accessories
-PATCHBOX Rack Mounting & Cable Management Show All
 Network Cable Show All
-Indoor UTP Cable
-Outdoor FTP Cable
-Coaxial Cable (RG59)
-UltraLAN Ethernet Patch Cords Show All
-Termination Hardware Show All
-RJ45 Connectors
-RJ45 Boots
-Crimping Tools
-Wall Plates / Keystones / Surface Boxes Show All
-Trunking Show All
-Network Tools & Testers Show All
+Network Cabinets & Racks Show All
+Cabinet Accessories Show All
+Patch Panels Show All
+Patch Cords & Flyleads Show All
+Connectors & Boots Show All
+Keystones, Faceplates & Surface Boxes Show All
+Trunking & Cable Management Show All
 Shop All Structured Cabling
 Products
+Unmanaged Switches Show All
+Managed Switches Show All
 PoE Switches Show All
-10/100Mbps PoE Switches
-Gigabit PoE Switches
-Solar PoE Switches
-Unmanaged Show All
-PoE Extender Switches Show All
+Aggregation & Fibre Switches Show All
+PoE Extenders Show All
 Shop All Switching
 Products
 WiFi Cameras Show All
 PoE Cameras Show All
+Doorbells Show All
 NVR & Home Hubs Show All
 Camera Accessories Show All
 Camera Brackets & Enclosures Show All
@@ -474,12 +440,49 @@ HDMI Convertors Show All
 HDMI Switches Show All
 Dash Cameras & Displays Show All
 Shop All Audio Visual Products
-Crimping & Termination Show All
-Cable Testers Show All
+Crimping & Termination Tools Show All
+Testers & Meters Show All
+Tool Kits & Hand Tools Show All
 Brackets Show All
 Masts & Poles Show All
-Tools Show All
-Consumables Show All
+Fixings & Consumables Show All
 Shop All Installation Essentials Products
 Software Show All
-D
+Deals and Clearance Items Show All
+New Arrivals Show All
+Shop All Products
+Brands
+AJAX
+Axxe
+Cudy
+DTECH
+Fanvil
+GOLF
+MikroTik
+Mimosa
+Optcore
+Reolink
+Reyee / Ruijie
+Tenda
+Ubiquiti
+UF-Tools
+UltraLAN
+Yeelight
+Keypads & Buttons 7 products
+Sensors 18 products
+Hubs 5 products
+Range Extenders 3 products
+Sirens 3 products
+Relays & Accessories 3 products
+Shop All AJAX Products
+Axxe Dash Cameras 3 products
+Axxe Cables 4 products
+Shop All Axxe Products
+Cudy Access Points 2 products
+Cudy WiFi Routers 6 products
+Cudy LTE Routers 3 products
+Cudy Wired Routers 1 products
+Cudy WiFi Mesh Systems 12 products
+Cudy WiFi Range Extenders 3 products
+Cudy USB Adapters 2 products
+Cudy Switches 14 

@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -230,24 +230,42 @@ return;
 }
 window.addEventListener('JSENGINE_INIT_FINISHED', initialize);" />
 Angebote
--3%
+-10%
 AdderLink Infinity Single TRANSMITTER
 Sender der ADDERLink-INFINITY-1002-Serie: ein DVI-Monitor, USB 2.0, Audio und RS232, lüfterlos, über Standard-Gigabit-Ethernet, matrixfähig mit AIM.
 Lieferzeit:
 1-3 Tage
-Nur 1.225,97 EUR
+Nur 1.131,85 EUR
 Lieferzeit:
 1-3 Tage
 Sender der ADDERLink-INFINITY-1002-Serie: ein DVI-Monitor, USB 2.0, Audio und RS232, lüfterlos, über Standard-Gigabit-Ethernet, matrixfähig mit AIM.
--3%
+-10%
+AdderLink Infinity Single RECEIVER
+Empfänger der ADDERLink-INFINITY-1002-Serie: ein DVI-Monitor, USB 2.0, Audio und RS232 über Gigabit-Ethernet, matrixfähig mit AIM.
+Lieferzeit:
+1-3 Tage
+Nur 1.131,85 EUR
+Lieferzeit:
+1-3 Tage
+Empfänger der ADDERLink-INFINITY-1002-Serie: ein DVI-Monitor, USB 2.0, Audio und RS232 über Gigabit-Ethernet, matrixfähig mit AIM.
+-2%
 Adderlink Infinity Dual, Dual Head Single...
 Sender der INFINITY-Dual-2020-Serie: Dual-Head Single-Link, USB, Audio und RS232 über Gigabit-Ethernet, matrixfähig.
 Lieferzeit:
 1-3 Tage
-Nur 1.299,92 EUR
+Nur 1.325,13 EUR
 Lieferzeit:
 1-3 Tage
 Sender der INFINITY-Dual-2020-Serie: Dual-Head Single-Link, USB, Audio und RS232 über Gigabit-Ethernet, matrixfähig.
+-2%
+AdderLink Infinity Dual, Dual Head Single...
+Empfänger der INFINITY-Dual-2020-Serie: Dual-Head Single-Link am Arbeitsplatz, USB, Audio und RS232 über Gigabit-Ethernet.
+Lieferzeit:
+1-3 Tage
+Nur 1.325,13 EUR
+Lieferzeit:
+1-3 Tage
+Empfänger der INFINITY-Dual-2020-Serie: Dual-Head Single-Link am Arbeitsplatz, USB, Audio und RS232 über Gigabit-Ethernet.
 TOP
 -6%
 AdderLink XD641P-DP, DisplayPort-KVM-Extender,...
@@ -258,12 +276,12 @@ Nur 1.815,04 EUR
 Lieferzeit:
 1-3 Tage
 4K-KVM-Extender-Set für einen DisplayPort-Monitor: 4096x2160 bei 60 Hz, 24 Bit, 4:4:4, USB-HID, Audio, RS232. CAT6 bis 100 m, Glasfaser bis 4 km, Punkt-zu-Punkt ohne Netzwerkeinrichtung.
--7%
+-6%
 AdderLink XD612P-DP, DisplayPort-KVM-Extender,...
 DisplayPort-KVM-Extender-Set für ein oder zwei Full-HD-Monitore (1920x1200 bei 60 Hz, DP 1.2 MST), USB-HID, Audio, RS232. CAT6 bis 100 m, Glasfaser bis 4 km.
 Lieferzeit:
 1-3 Tage
-Nur 1.612,52 EUR
+Nur 1.613,36 EUR
 Lieferzeit:
 1-3 Tage
 DisplayPort-KVM-Extender-Set für ein oder zwei Full-HD-Monitore (1920x1200 bei 60 Hz, DP 1.2 MST), USB-HID, Audio, RS232. CAT6 bis 100 m, Glasfaser bis 4 km.
@@ -277,12 +295,12 @@ Nur 199,50 EUR
 Lieferzeit:
 1-3 Tage
 Remote Ethernet I/O mit 6 digitalen Eingängen und 6 Relaisausgängen. 2-Port Ethernet Switch für Daisy-Chain. Modbus TCP, EtherNet/IP, SNMP, RESTful API. Lagernd, Versand 1–3 Tage.
--7%
+-8%
 AdderView PRO 4 Port DisplayPort KVM Switch,...
 4-Port-KVM-Switch für einen DisplayPort-Monitor: bis 2560x1600 bei 60 Hz (10 Bit), 1920x1200 bei 120 Hz, USB True Emulation, zwei transparente USB-2.0-Ports, Audio, 1 HE.
 Lieferzeit:
 1-3 Tage
-Nur 633,53 EUR
+Nur 620,08 EUR
 Lieferzeit:
 1-3 Tage
 4-Port-KVM-Switch für einen DisplayPort-Monitor: bis 2560x1600 bei 60 Hz (10 Bit), 1920x1200 bei 120 Hz, USB True Emulation, zwei transparente USB-2.0-Ports, Audio, 1 HE.
@@ -306,24 +324,6 @@ Nur 502,00 EUR
 Lieferzeit:
 1-3 Tage
 MOXA NPort 5410, 4Port Geräte Server, RS-232, DB9 Stecker, LCD Anzeige für IP Konfig
--16%
-Moxa NPort 5110A, 1 Port RS-232 auf Ethernet,...
-1-Port Device Server, RS-232 auf Ethernet, DB9 male, mit verschraubbarem Netzteil. Bis 921,6 kbps. Lagernd, Versand 1–3 Tage.
-Lieferzeit:
-1-3 Tage
-Nur 135,00 EUR
-Lieferzeit:
-1-3 Tage
-1-Port Device Server, RS-232 auf Ethernet, DB9 male, mit verschraubbarem Netzteil. Bis 921,6 kbps. Lagernd, Versand 1–3 Tage.
--11%
-1 Port Device Server, 10/100M Ethernet, RS-232,...
-Moxa NPort 5110 device Server, 1 Port RS-232 auf Ethernet
-Lieferzeit:
-1-3 Tage
-Nur 141,00 EUR
-Lieferzeit:
-1-3 Tage
-Moxa NPort 5110 device Server, 1 Port RS-232 auf Ethernet
 {
 window.gambio.widgets.init($(swiperElement));
 window.gambio.widgets.init($(hoverElement));
@@ -334,24 +334,33 @@ initialize();
 return;
 }
 window.addEventListener('JSENGINE_INIT_FINISHED', initialize);" />
-Herzlich Willkommen im B2B Shop der LEUNIG GmbH, Ihrem Distributions-Partner für Gewerbe, Industrie, öffentliche Auftraggeber (ö.A.) und Wiederverkäufer.
-Seit 1980 ist LEUNIG Ihr kompetenter und freundlicher Ansprechpartner. Dafür sagen wir ein herzliches „Dankeschön“!
-Wir waren der erste ADDER-Partner in Deutschland und sind der älteste AKCP-Partner in Deutschland. Gängige Modelle haben wir in der Regel ab Lager.
-Wir versuchen in diesem Shop verwandte Produkte, das passende Zubehör usw. so vernünftig wie möglich zu listen und darzustellen. Trotzdem freuen wir uns auf jeden Anruf, um persönlich alle offen gebliebenen Fragen zu klären und natürlich, um uns kennenzulernen. Rufen Sie an – wir kennen die Stolperfallen.
-Unser Portfolio in aller Kürze:
-Serial Connectivity
-Device Server, seriell auf Ethernet, Consoleserver, Terminalserver, USB auf Ethernet
-I/O
-I/O Controller, I/O für SCADA, HMI, wireless I/O, Modbus, Fieldbus, Profibus, etc.
-Industrial Ethernet
-Industrie Netzwerk Switches, Hutschiene, erweiterte Temperaturbereiche, LwL Mediakonverter, Management Gateways MGate, etc.
-KVM und Pro AV
-KVM Switches und KVM Extender von ADDER, KVM over IP und Matrix, Video- und USB Extender
-Power Management
-Intelligente PDUs und Stromverteilsysteme mit Auswertefunktion für DCIM
-Serverraum-Überwachung
-IP Thermometer, Serverraumüberwachung, Sensorik und Cloudservices von AKCP und HW group
-Unterbrechungsfreie Stromversorgung USV
-USV-Anlagen von Line-Interactive bis hin zur Doppelwandleranlage, 1- und 3-phasig, auch Großanlagen
-Hier bei LEUNIG suchen wir langfristige Geschäftsbeziehungen – denn wir sind der Überzeugung, dass gegenseitiger Respekt, vielleicht Freundschaft, auf jeden Fall aber tiefe Dankbarkeit für das, was wir gemeinsam erleben und füreinander tun dürfen, nur gut werden kann.
-Wir versprechen, immer ein offen
+LEUNIG GmbH – B2B-Fachhändler für KVM, Moxa, Serverraum-Überwachung und USV
+Die LEUNIG GmbH aus Mühldorf am Inn in Oberbayern gibt es seit 1980. Wir beliefern Unternehmen, Industrie, Behörden und Wiederverkäufer mit KVM-Technik, Moxa-Netzwerkkomponenten, Serverraum-Überwachung, USV-Anlagen und Serverliften. Gängige Modelle haben wir in der Regel ab Lager, und Sie sprechen bei uns mit Menschen, die die Produkte kennen.
+Angebot anfragen
+Anrufen: 0800 4077881 (kostenlos aus DE)
+Seit 1980 Fachhandel für Rechenzentrums- und Industrie-IT
+Erster ADDER-Partner in Deutschland dazu Moxa-Expertise seit rund 20 Jahren und Serverraum-Überwachung von AKCP und HW group
+Lagerware, schnell versendet Bestellung bis Uhr: in der Regel Versand am selben Tag
+Frei Haus ab 299 € innerhalb Deutschlands, Preise netto, nur für Unternehmen und Behörden
+Unsere Produktbereiche
+Alles in einem Shop, mit Zubehör und Beratung dazu. Klicken Sie sich durch oder rufen Sie uns an.
+KVM Switch
+Lokale KVM Switches, KVM over IP, Matrix und Secure KVM für Rack, Leitwarte und Büro.
+ADDER und weitere Profi-Marken
+KVM Extender & Video
+KVM-, Video- und USB-Extender über CAT-Kabel, Glasfaser oder IP, bis 4K.
+ADDER
+Moxa Industrial Networking
+Industrial Ethernet Switches, NPort Device Server, MGate Gateways, ioLogik I/O und Router.
+Moxa
+Netzwerktechnik
+Managed und unmanaged Industrie-Switches, PoE, Router, Industrie-WLAN, Medienkonverter, Patchkabel.
+Moxa und mehr
+Serielle Kommunikation
+Serial Device Server, Terminal Server, Schnittstellenwandler, USB-Seriell-Adapter.
+Moxa und mehr
+Remote I/O & Controller
+I/O-Controller für SCADA und HMI, Modbus, wireless I/O, Fieldbus.
+Moxa und mehr
+Industrie-Komponenten
+Embedded Computer, Industrial

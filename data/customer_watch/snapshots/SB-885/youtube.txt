@@ -1,4 +1,6 @@
-# SB-885 riverplus.com · youtube · https://www.youtube.com/c/RiverplusChannelTH · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-885 riverplus.com · youtube · https://www.youtube.com/c/RiverplusChannelTH · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T02:39:52+00:00	Application : Counting & Sorting เพิ่มประสิทธิภาพการตรวจนับและคัดแยกสินค้า	https://www.youtube.com/shorts/HO2wMv-wzjg
+2026-12-09T02:31:14+00:00	Application : Counting & Sorting เพิ่มประสิทธิภาพการตรวจนับและคัดแยกสินค้า	https://www.youtube.com/watch?v=FPXm_86J7-Y
 2026-11-20T07:01:03+00:00	Milesight 4G Router เลือกรุ่นไหนดี? เปรียบเทียบ 3 รุ่น UR32S, UR32 และ UR35	https://www.youtube.com/watch?v=Zv2o2C58h0M
 2026-11-20T06:48:20+00:00	Milesight 4G Router เลือกรุ่นไหนดี? เปรียบเทียบ 3 รุ่น UR32S, UR32 และ UR35	https://www.youtube.com/shorts/9mQC1rmW3JA
 2026-11-05T04:41:45+00:00	Milesight UR32S | เชื่อมต่ออินเทอร์เน็ตผ่าน 4G โดยไม่ต้องเดินสายอินเทอร์เน็ต	https://www.youtube.com/watch?v=KiMA_Moz2L0
@@ -12,5 +14,3 @@
 2026-08-27T02:59:24+00:00	ตรวจสอบการติดฉลากบนผลิตภัณฑ์ | Machine Vision Solution	https://www.youtube.com/watch?v=IYWbiq9uXao
 2026-08-27T02:20:31+00:00	วิธีส่งข้อมูล Sensors จาก Gateway ไปยัง Server ผ่าน MQTT Protocol | Milesight LoRaWAN	https://www.youtube.com/watch?v=vA4Il0ETFVA
 2026-08-13T04:07:11+00:00	Date Code Inspection Machine | ตรวจสอบ Date Code วันที่ผลิต–วันหมดอายุ ของผลิตภัณฑ์	https://www.youtube.com/shorts/fnNx-8OVqec
-2026-08-13T04:03:47+00:00	Date Code Inspection Machine | ตรวจสอบ Date Code วันที่ผลิต–วันหมดอายุ ของผลิตภัณฑ์	https://www.youtube.com/watch?v=VI95GZU3Iok
-2026-08-10T02:14:41+00:00	วิธีการส่งค่า Sensors ผ่าน MQTT PROTOCOL | Teltonika	https://www.youtube.com/watch?v=3DzBKQ1J75g

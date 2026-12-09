@@ -1,2 +1,18 @@
-# SB-1133 netram.de · sitemap · https://www.netram.de/sitemap_index.xml · fetched 2026-12-08T13:27:02Z · HTTP 200
-
+# SB-1133 netram.de · sitemap · https://www.netram.de/sitemap_index.xml · fetched 2026-12-09T15:06:35Z · HTTP 404
+Sucuri WebSite Firewall - Not Configured
+Sucuri Website Firewall Back to sucuri.net
+Sucuri Website Firewall - Not Configured
+The site you are visiting is using Sucuri Website Firewall . And for some reason it is not configured properly.
+If you are the site owner, please open a ticket here asap for us to look at it for you: https://support.sucuri.net .
+If you are visiting the site please try again in a few minutes.
+Error Details:
+20.169.98.222
+URL:
+www.netram.de/sitemap_index.xml
+Your Browser:
+Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36 SagaWatch/1.0
+Time:
+2026-12-09
+Server ID:
+11022
+© Sucuri Inc. All rights reserved. · Privacy Policy

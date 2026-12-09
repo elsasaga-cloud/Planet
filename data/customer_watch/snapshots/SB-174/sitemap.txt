@@ -1,4 +1,4 @@
-# SB-174 karerguvenlik.com · sitemap · https://karerguvenlik.com/sitemap.ashx · fetched 2026-12-08T13:27:02Z · HTTP 404
+# SB-174 karerguvenlik.com · sitemap · https://karerguvenlik.com/sitemap.ashx · fetched 2026-12-09T15:06:35Z · HTTP 404
 Sayfa bulunamadı | Karer Güvenlik Sistemleri
 Giriş Yap
 Üye Ol
@@ -144,7 +144,7 @@ Garanti şartları
 Yayalar Mahallesi Atasever Caddesi No 44 Pendik İstanbul
 0216 397 33 88 0552 294 72 40
 info@karerguvenlik.com
-$ Alış 51,1900 · Satış 51,1900
+$ Alış 51,2600 · Satış 51,2600
 € Alış 53,0000 · Satış 53,0000
 © 2026 Karer Güvenlik Sistemleri · Tüm hakları saklıdır.
 Tasarım & Yazılım:

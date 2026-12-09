@@ -1,4 +1,5 @@
-# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-09T15:06:35Z · HTTP 200
+2026-12-09T12:29:33+00:00	GDS Manager 2 | Gestión centralizada de videoporteros IP Grandstream	https://www.youtube.com/watch?v=8lN6cpRd_Ww
 2026-12-04T07:45:22+00:00	UniFi Network 11.1 en español | Supernets, Blueprints y Wi-Fi Hotspot	https://www.youtube.com/watch?v=2MIXqsYgK6I
 2026-12-01T16:40:22+00:00	Webinar Grandstream | Megafonía IP con UCM y altavoces GSC35XX (grabación)	https://www.youtube.com/watch?v=-3jvlDuCXKM
 2026-11-25T17:00:22+00:00	Conecta edificios sin fibra | Webinar Grandstream GWN7302 · 4/12 #Shorts	https://www.youtube.com/shorts/O2ng60ga6cM
@@ -13,4 +14,3 @@
 2026-10-28T17:00:18+00:00	Videoporteros IP Grandstream | Control de accesos profesional #Shorts	https://www.youtube.com/shorts/hydlxkMN6Iw
 2026-10-27T22:02:02+00:00	Certificación oficial MikroTik MTCRE en Madrid | 28 y 29 de octubre	https://www.youtube.com/shorts/67Y3LDqSkrM
 2026-10-22T16:00:40+00:00	Webinar Grandstream: videoporteros IP y control de accesos | 6 de noviembre	https://www.youtube.com/shorts/qW58jZvEOtU
-2026-10-13T16:00:09+00:00	Certifícate con Grandstream en Madrid | GCPNS 25-27 noviembre | Instant Byte	https://www.youtube.com/shorts/auS6Kl9e7fk

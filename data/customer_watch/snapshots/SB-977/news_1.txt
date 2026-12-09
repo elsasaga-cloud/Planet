@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -206,10 +206,13 @@ Napájecí lišty do racku (PDU) ,
 Patch panely ,
 Příslušenství pro datové rozvaděče, serverové skříně
 UPS, nepřerušitelné zdroje napájení
-UPS 1-fázové zdroje napájení ,
-UPS 3-fázové ,
-Příslušenství, prodlužovací kabely, lišty ,
-Akumulátory, přenosné nabíječky
+Záložní zdroje UPS pro počítač ,
+Online UPS ,
+UPS do racku 19" ,
+UPS třífázové ,
+Bateriové moduly pro UPS ,
+Mini UPS pro routery a kamery ,
+Příslušenství pro UPS
 Síťové prvky
 Switche ,
 PoE Switche ,
@@ -372,6 +375,11 @@ Audio/video Iné
 Stmievače pre automatizáciu budov
 Napájacie meniče UPS
 Audio/video zosilňovače
+Uzavretý televízny okruh Iné
+Rackové skrine a skrinky
+Regálové skrine a skrinky Nástenné skrine
+Audio/video Priemyselné monitory
+Napájanie UPS
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -457,27 +465,30 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-274,50 Kč
-Dvoukanálové dálkové ovládání NICE ERA INTI2
-328,88 Kč
-OPTICKÝ KABEL DAC 12J
-14,19 Kč
-Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
-2 646,27 Kč
-Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-310 Kč
+275,72 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 250,47 Kč
+Dvoukanálové dálkové ovládání NICE ERA INTI2
+329,97 Kč
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+2 646,27 Kč
+OPTICKÝ KABEL DAC 12J
+14,19 Kč
+Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
+310 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 59,89 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
 67,10 Kč
 Výstupní tlačítko VIDOS OP04
-441,05 Kč
+443,22 Kč
 Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
-287,50 Kč
+288,59 Kč
 Blog
 Výpis článků
+Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
+9.12.2026
+Prasklá hadice pračky, netěsnící spoj pod kuchyňským dřezem nebo porucha bojleru mohou způsobit rozsáhlé škody, zvlášť pokud k úniku vody dojde během ...
 Jak doplnit otevírání dveří nebo branky kódem a čipem
 13.11.2026
 Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna...
@@ -486,8 +497,4 @@ Kam umístit PIR čidlo a jak předejít falešným poplachům?
 Pohybové čidlo může být správně zapojené, a přesto nezachytit člověka procházejícího místností nebo naopak spouštět alarm bez zjevné příčiny. Problém ...
 Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
 9.10.2026
-Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadk...
-Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
-15.9.2026
-Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřebič a můžete jeho provoz ...
-Domovní telefon, interkom nebo videotelefon: co zvolit pro d
+Bezpečnostní kamera může mít kvalit

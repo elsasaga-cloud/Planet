@@ -1,4 +1,4 @@
-# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-08T13:27:02Z · HTTP 200
+# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
 Sphinx France, solutions M2M et IIoT
 Connexion
 ou
@@ -276,32 +276,34 @@ Moxa MGate MB3170 Passerelle Modbus Série vers Ethernet 1 port
 ADDERLink XDIP-POE - Extender KVM sur IP
 Semtech AirLink® XR60 - Routeur 5G industriel
 Je découvre
-Icron Ranger 2304PoE - Extendeur USB 2.0 4 ports
-445,00 €*
-Icron Raven 3301 - Extendeur USB à 1 Port
-Icron Arbutus 63301 - Extender USB 1 port
-ADDER C-USB-LAN-R - Récepteur USB 2.0 sur LAN GbE
-ADDERLink X-USB PRO - Extender KVM USB
-Extension pour 4 ports USB2.0 jusqu'à 10 km via la fibre - Icron Ranger 2344
-1 054,00 €*
-Extension Icron pour un port USB 2.0 jusqu'à 100 m via câble CAT 5e/6/7- icron Ranger 2311
-286,00 €*
-Icron EL5363 - Extendeur USB 2.0 + HDMI
-659,00 €*
-Icron Ranger 2324 - Extendeur USB 2.0 4 ports
-948,00 €*
-Extension pour 4 ports USB 3. 1 jusqu'à 200 mètres via une fibre optique - Icron Raven 3124
-1 398,00 €*
-Premio SIO-W221R-J1900 21,5" 16:9 FHD Resistive Touch Panel PC en acier inoxydable avec processeur Intel® Celeron® J1900
-Advantech PPC-6191C 19" Configurable Intel®6th/7th Gen. Core™ - i Panel PC Châssis pour carte mère Mini-ITX sélectionnable
-Premio VIO-212C 12,1" XGA tactile capacitif Thin Frame Panel PC avec processeur Intel® Core™ i5/i3 ou Celeron®
-Advantech TPC-1771H 17" SXGA TFT LED Ordinateur à écran tactile Intel® Atom™ Dual-Core D525
-Premio VIO-110C-11 PC à écran tactile capacitif SVGA 10,4" avec processeur Intel® Core™ i5/i3 ou Celeron®, haut-parleurs 2 W
-Panel PC Advantech PPC-3150 15" sans ventilateur avec processeur Intel Atom Quad-Core
-Moxa EXPC-F2120W - Panel PC 12.1"
-Advantech PPC-4151W Panel PC à écran large sans ventilateur de 15,6" avec processeur Intel Core i5/i3 de 4e génération
-Advantech WebOP-3100T 10.1" WSVGA Cortex™ - Panneau de commande A8 avec large plage de températures de fonctionnement
-Moxa MPC-2120 Series Ordinateurs industriels sans ventilateur 12 pouces
+Icron Starling 3251C - Extendeur USB 3.2 Type-C
+774,00 €*
+Icron Raven 3104 Pro - Extendeur USB 3.2 4 ports
+1 802,00 €*
+Icron Ranger 2301 - Extendeur USB 2.0
+370,00 €*
+Extension pour 2 ports USB 2.0 jusqu'à 100 m via CAT 5e/6/7- Icron Ranger 2312
+335,00 €*
+Icron Raven 3104 - Extendeur USB 3.1 4 ports
+1 165,00 €*
+Extension pour un port USB 2.0 jusqu'à 100m via CAT 5e/6/7 ou LAN- Icron Ranger 2301GE
+412,00 €*
+ADDERLINK X-USB PRO MS - Extender KVM à double écran
+Extension pour un port USB 3.0 jusqu'à 15 m - Icron Spectra 3001-15
+317,00 €*
+Extension pour 4 ports USB 2.0 jusqu'à 100 m CAT 5e/6/7 ou LAN - Icron Ranger 2304
+403,00 €*
+ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
+Premio SIO-W221-8365UE - Panel PC
+Moxa MPC-2190 Series 19 pouces ECDIS couleur calibré et ordinateurs de panneau sans ventilateur
+Moxa MPC-2240 Marine Panel Computers avec processeur Intel® Ivy Bridge Celeron® CPU 1,40 GHz, VGA, DVI, audio, LAN Gigabit, ports série, ports USB 2.0
+Moxa MPC-2070 – Panel PC fanless
+Moxa MPC-3070W - Panel PC fanless 7"
+Moxa MPC-3100 - Panel PC fanless 10”
+Moxa MPC-3120 - Panel PC fanless 12"
+Moxa MPC-3120W - Panel PC fanless 12"
+Moxa MPC-3150 - Panel PC fanless 15"
+Moxa MPC-3150W - Panel PC fanless 15"
 Je découvre
 Colonne 1
 Pionnier depuis plus de 25 ans , SPHINX France offre des solutions innovantes en cybersécurité OT , IA et IoT pour connecter et optimiser les ressources industrielles dans des secteurs clés comme l’énergie, le transport et l’industrie 4.0 .
