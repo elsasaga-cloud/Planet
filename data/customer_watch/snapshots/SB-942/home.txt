@@ -1,4 +1,4 @@
-# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 DMTrade.pl - Your Center for Electronics, Smart Home, and Ergonomics
 Select delivery country and language
 Apply changes
@@ -20,133 +20,6 @@ Delivery cost from
 See also
 Close
 Categories
-Consumer electronics Consumer electronics
-Computers Computers
-Monitors
-Mobile monitors
-Mini computers
-Workstations
-NAS Servers
-eGPU graphics docking stations
-Docking stations
-Memory and Drives Memory and Drives
-SSD and NVMe Drives
-RAM Memory
-Memory cards and readers
-Drive Accessories and Adapters
-SATA Cables
-PC accessories PC accessories
-Keyboards and mice
-USB multiports and hubs
-Adapters
-KVM Switches
-Laptop Gadgets
-Multiport stands
-Webcams
-Electronics cleaning
-Laptop accessories Laptop accessories
-Laptop bags
-Laptop backpacks
-Hybrid backpacks
-Travel organizers and cases
-Mobile Devices Mobile Devices
-Electronic Translators
-Smartwatches
-Automotive Automotive
-Smart Car & Multimedia
-Car diagnostics
-EV and PHEV Electric Car Charging
-Booster jump starter power banks
-Car chargers
-Car Mounts
-Mobile Accessories Mobile Accessories
-Smartphone Holders
-Anti-theft Holders
-Phone Lenses
-Lavalier microphones
-Hands-free kits
-Power Banks
-Cases and covers
-Trackers
-Solar Chargers
-Chargers and power supplies Chargers and power supplies
-Wall Chargers
-Wireless Chargers
-Battery chargers
-Switching power supplies
-Modular power supplies
-DIN Rail Power Supplies
-Power Supply Power Supply
-Power strips
-Electrical travel adapters
-Plugs and Sockets
-Energy consumption meters
-Electrical extension cords
-Batteries
-Rechargeable Batteries
-UPS Backup Power Supplies
-Voltage Stabilizers
-LAN - GSM LAN - GSM
-LTE, 5G, WiFi Antennas LTE, 5G, WiFi Antennas
-Transport and mobile antennas
-Marine and coastal antennas
-Agricultural antennas
-Mining and tunnel antennas
-Industrial and IoT/M2M Antennas
-Fixed LTE/5G WiFi Antennas
-Omnidirectional antennas
-Directional Antennas
-Connectivity support systems
-Antenna Mounts
-Switches Switches
-PoE Extenders
-PoE Switches
-Switches without PoE
-Industrial PoE Switches
-Industrial switches without PoE
-Switches with SFP
-SFP Modules
-Media converters
-Ethernet Splitters
-PoE Power Supply
-Routers Routers
-Home Wi-Fi Routers
-SIM Card Routers
-Travel and Mobile Routers
-Industrial routers
-MESH Routers
-IoT Security Gateways
-Remote Access Gateways
-Network Cards Network Cards
-External Network Cards
-Internal Network Cards
-Starlink Starlink
-Uchwyty
-Kable
-Zasilanie i adaptery LAN
-Dodatki
-LAN, Wi-Fi Network Extensions LAN, Wi-Fi Network Extensions
-Wi-Fi Access Points
-Wi-Fi Extenders
-Wi-Fi Print Servers
-GSM, EGSM, 3G, 4G Signal Boosters GSM, EGSM, 3G, 4G Signal Boosters
-GSM Signal Boosters
-4G LTE Amplifiers
-Multi-Band GSM 4G 5G Signal Boosters
-Rack Cabinets - 19″ System Rack Cabinets - 19″ System
-Rack Cabinets
-Stands and Frames
-Wall brackets
-Patch Panels
-Rack Shelves and Drawers
-Fiber Optic Patch Panels
-Cable Organizers
-Blanking Panels and Panels
-Cooling and Accessories
-CCTV Enclosures CCTV Enclosures
-Inspection doors
-Flush-Mounted Enclosures
-Surface-Mounted Enclosures
 RTV and AV Equipment RTV and AV Equipment
 Projectors - Presentation Equipment Projectors - Presentation Equipment
 Projectors
@@ -216,6 +89,194 @@ HDCP Converters
 HDMI VGA
 HDMI Grabbers and Recorders
 DP Splitters
+Consumer electronics Consumer electronics
+Computers Computers
+Monitors
+Mobile monitors
+Mini computers
+Workstations
+NAS Servers
+eGPU graphics docking stations
+Docking stations
+Memory and Drives Memory and Drives
+SSD and NVMe Drives
+RAM Memory
+Memory cards and readers
+Drive Accessories and Adapters
+SATA Cables
+PC accessories PC accessories
+Keyboards and mice
+USB multiports and hubs
+Adapters
+KVM Switches
+Laptop Gadgets
+Multiport stands
+Webcams
+Electronics cleaning
+Laptop accessories Laptop accessories
+Laptop bags
+Laptop backpacks
+Hybrid backpacks
+Travel organizers and cases
+Mobile Devices Mobile Devices
+Electronic Translators
+Smartwatches
+Automotive Automotive
+Smart Car & Multimedia
+Car diagnostics
+EV and PHEV Electric Car Charging
+Booster jump starter power banks
+Car chargers
+Car Mounts
+Mobile Accessories Mobile Accessories
+Smartphone Holders
+Anti-theft Holders
+Phone Lenses
+Lavalier microphones
+Hands-free kits
+Power Banks
+Cases and covers
+Trackers
+Solar Chargers
+Chargers and power supplies Chargers and power supplies
+Wall Chargers
+Wireless Chargers
+Battery chargers
+Switching power supplies
+Modular power supplies
+DIN Rail Power Supplies
+Power Supply Power Supply
+Power strips
+Electrical travel adapters
+Plugs and Sockets
+Energy consumption meters
+Electrical extension cords
+Batteries
+Rechargeable Batteries
+UPS Backup Power Supplies
+Voltage Stabilizers
+Cables - Wires Cables - Wires
+HDMI / DVI / DP Cables HDMI / DVI / DP Cables
+HDMI - HDMI Cables
+DisplayPort - HDMI Cables
+DisplayPort - DisplayPort Cables
+USB-C to HDMI Cables
+DVI, DP, HDMI Adapter Cables
+HDMI - micro HDMI Cables
+DisplayPort - DVI Cables
+DVI - DVI Cables
+DVI - HDMI Cables
+AV Analog Cables
+LAN Cables LAN Cables
+Adapters, Covers, Plugs
+LAN Patch Cords
+Twisted Pair Network Cables
+Cable Markers
+Fiber Optic Cables
+Console Cable
+Keystone Keystone
+Keystone RJ45
+Keystone TV / F / IEC
+Keystone RCA / Cinch
+HDMI Keystone
+Keystone Panels
+Keystone Audio
+Keystone Frames
+Keystone USB
+USB Cables USB Cables
+USB4
+USB 3.2 Gen 2x2
+USB 3.2 Gen 2
+USB 3.2 Gen 1
+USB 2.0
+Apple Lightning
+Active USB Extension Cables
+Printer Cables
+Audio cables Audio cables
+Jack, RCA Cables
+Audio Adapters
+Toslink Optical Cables
+XLR Cables
+Speaker Cables
+Audio-Video Cables
+Coaxial cables Coaxial cables
+RG6 Coaxial Cables
+2/4/5/9-core coaxial cables
+TV IEC Connection Cables
+SAT FF Connections
+SAT-TV FF/IEC Connection Cables
+GSM Cables GSM Cables
+GSM Connections
+Konektory
+GSM Connectors
+GSM Splitters
+Power cables Power cables
+IEC Computer Cables
+USB - DC Power Cables
+DC Extension Cables
+Super Flat Power Cables
+Fire-resistant cables
+LAN - GSM LAN - GSM
+LTE, 5G, WiFi Antennas LTE, 5G, WiFi Antennas
+Transport and mobile antennas
+Marine and coastal antennas
+Agricultural antennas
+Mining and tunnel antennas
+Industrial and IoT/M2M Antennas
+Fixed LTE/5G WiFi Antennas
+Omnidirectional antennas
+Directional Antennas
+Connectivity support systems
+Antenna Mounts
+Switches Switches
+PoE Extenders
+PoE Switches
+Switches without PoE
+Industrial PoE Switches
+Industrial switches without PoE
+Switches with SFP
+SFP Modules
+Media converters
+Ethernet Splitters
+PoE Power Supply
+Routers Routers
+Home Wi-Fi Routers
+SIM Card Routers
+Travel and Mobile Routers
+Industrial routers
+MESH Routers
+IoT Security Gateways
+Remote Access Gateways
+Network Cards Network Cards
+External Network Cards
+Internal Network Cards
+Starlink Starlink
+Uchwyty
+Kable
+Zasilanie i adaptery LAN
+Dodatki
+LAN, Wi-Fi Network Extensions LAN, Wi-Fi Network Extensions
+Wi-Fi Access Points
+Wi-Fi Extenders
+Wi-Fi Print Servers
+GSM, EGSM, 3G, 4G Signal Boosters GSM, EGSM, 3G, 4G Signal Boosters
+GSM Signal Boosters
+4G LTE Amplifiers
+Multi-Band GSM 4G 5G Signal Boosters
+Rack Cabinets - 19″ System Rack Cabinets - 19″ System
+Rack Cabinets
+Stands and Frames
+Wall brackets
+Patch Panels
+Rack Shelves and Drawers
+Fiber Optic Patch Panels
+Cable Organizers
+Blanking Panels and Panels
+Cooling and Accessories
+CCTV Enclosures CCTV Enclosures
+Inspection doors
+Flush-Mounted Enclosures
+Surface-Mounted Enclosures
 Lighting Lighting
 Indoor Lighting Indoor Lighting
 Pendant Lights
@@ -288,67 +349,56 @@ Cable ties
 Lamp Holders
 Adhesive Tapes
 Connectors
-Cables - Wires Cables - Wires
-HDMI / DVI / DP Cables HDMI / DVI / DP Cables
-HDMI - HDMI Cables
-DisplayPort - HDMI Cables
-DisplayPort - DisplayPort Cables
-USB-C to HDMI Cables
-DVI, DP, HDMI Adapter Cables
-HDMI - micro HDMI Cables
-DisplayPort - DVI Cables
-DVI - DVI Cables
-DVI - HDMI Cables
-AV Analog Cables
-LAN Cables LAN Cables
-Adapters, Covers, Plugs
-LAN Patch Cords
-Twisted Pair Network Cables
-Cable Markers
-Fiber Optic Cables
-Console Cable
-Keystone Keystone
-Keystone RJ45
-Keystone TV / F / IEC
-Keystone RCA / Cinch
-HDMI Keystone
-Keystone Panels
-Keystone Audio
-Keystone Frames
-Keystone USB
-USB Cables USB Cables
-USB4
-USB 3.2 Gen 2x2
-USB 3.2 Gen 2
-USB 3.2 Gen 1
-USB 2.0
-Apple Lightning
-Active USB Extension Cables
-Printer Cables
-Audio cables Audio cables
-Jack, RCA Cables
-Audio Adapters
-Toslink Optical Cables
-XLR Cables
-Speaker Cables
-Audio-Video Cables
-Coaxial cables Coaxial cables
-RG6 Coaxial Cables
-2/4/5/9-core coaxial cables
-TV IEC Connection Cables
-SAT FF Connections
-SAT-TV FF/IEC Connection Cables
-GSM Cables GSM Cables
-GSM Connections
-Konektory
-GSM Connectors
-GSM Splitters
-Power cables Power cables
-IEC Computer Cables
-USB - DC Power Cables
-DC Extension Cables
-Super Flat Power Cables
-Fire-resistant cables
+Smart HOME Smart HOME
+Monitoring and security Monitoring and security
+Cameras
+Camera accessories
+Monitoring sets
+Baby Monitors
+Pet monitoring cameras
+Doorbells with cameras
+Kinetic doorbells
+Alarm Systems
+Home safes
+Installation materials
+Sensors and detectors Sensors and detectors
+Smoke detectors
+Gas sensors
+Carbon monoxide detectors
+Temperature and humidity sensor
+Air Quality Sensor
+Flood sensor
+Motion sensor
+Door and window opening sensor
+Infrared barriers
+Sensor kits
+Entry Systems Entry Systems
+Alcad 2-Wire System
+Other systems
+Analog Video Intercoms
+Electric Strikes
+Smart Locks
+Spacetronik DiO System
+Control Center Control Center
+Homey Zone
+Light Switches
+Heads and Thermostats
+Controllers and Dimmers
+Control Panels
+Gateways
+DIN Fuses
+Gate and Garage Door Controllers
+Curtain and Roller Blind Controllers
+Energy Meters
+Smart sockets
+Transmitters and Remotes
++ Show all
+Home and Garden Home and Garden
+Irrigation System
+Nest Boxes and Feeders
+Smart Planters
+Self-Cleaning Litter Boxes
+Food Dispensers
 Workshop and measurements Workshop and measurements
 Environmental meters Environmental meters
 Liquid Meters
@@ -439,57 +489,6 @@ Heat resistant
 Cold-resistant
 Cut-Resistant
 Tool cases and backpacks
-Smart HOME Smart HOME
-Monitoring and security Monitoring and security
-Cameras
-Camera accessories
-Monitoring sets
-Baby Monitors
-Pet monitoring cameras
-Doorbells with cameras
-Kinetic doorbells
-Alarm Systems
-Home safes
-Installation materials
-Sensors and detectors Sensors and detectors
-Smoke detectors
-Gas sensors
-Carbon monoxide detectors
-Temperature and humidity sensor
-Air Quality Sensor
-Flood sensor
-Motion sensor
-Door and window opening sensor
-Infrared barriers
-Sensor kits
-Entry Systems Entry Systems
-Alcad 2-Wire System
-Other systems
-Analog Video Intercoms
-Electric Strikes
-Smart Locks
-Spacetronik DiO System
-Control Center Control Center
-Homey Zone
-Light Switches
-Heads and Thermostats
-Controllers and Dimmers
-Control Panels
-Gateways
-DIN Fuses
-Gate and Garage Door Controllers
-Curtain and Roller Blind Controllers
-Energy Meters
-Smart sockets
-Transmitters and Remotes
-+ Show all
-Home and Garden Home and Garden
-Irrigation System
-Nest Boxes and Feeders
-Smart Planters
-Self-Cleaning Litter Boxes
-Food Dispensers
-OUTLET
 Packaging Zone Packaging Zone
 Packaging Machines Packaging Machines
 Carton Sealing Machines
@@ -560,4 +559,4 @@ Multiswitches 5x (1xSAT+DVBT)
 9x Multiswitches (2xSAT+DVBT)
 Unicable Multiswitches
 NET Class Multiswitches
-Mul
+Multiswitc

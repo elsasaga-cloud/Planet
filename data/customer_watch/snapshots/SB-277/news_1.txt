@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,16 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Grandstream GWN7674 Lite y GWN7674LR Lite: Wi-Fi 7 para interior y exterior
+10 de diciembre de 2026
+Conoce
+Comparamos los dos puntos de acceso Wi-Fi 7 BE7200 de Grandstream: GWN7674 Lite para interior y GWN7674LR Lite para exterior con IP68.
+Read More
+UniFi Drive 4.6: permisos por archivo y copia local de Microsoft 365 en tu NAS
+10 de diciembre de 2026
+Conoce
+UniFi Drive 4.6 incorpora permisos por archivo, auditoría SMB, copia local de Exchange Online y OneDrive y compatibilidad con NFSv4. Enterprise NAS añade retención inmutable WORM.
+Read More
 Aviso de seguridad crítico en las centralitas Yeastar Serie P: actualiza el firmware ya
 4 de diciembre de 2026
 Producto
@@ -62,16 +72,6 @@ RouterOS 7.25: más control en bridge, VTI para IPsec y cliente SSH reforzado
 23 de noviembre de 2026
 Conoce
 MikroTik RouterOS 7.25 incorpora controles de seguridad en bridge, VTI para IPsec y verificación de huella en SSH. Repasamos las novedades en español y las precauciones antes de actualizar.
-Read More
-UniFi Access: Ubiquiti corrige siete vulnerabilidades, cinco críticas, en la versión 4.3.24
-19 de noviembre de 2026
-Conoce
-Ubiquiti publica el boletín 073 con siete CVE en UniFi Access Application, la más grave de CVSS 9.9 con ejecución de código como root. Afecta a la 4.3.22 y anteriores; se corrige en la 4.3.24 o posterior.
-Read More
-Certificación oficial Grandstream GCPNS en Madrid: 25, 26 y 27 de noviembre
-18 de noviembre de 2026
-Formación
-Cuatro certificaciones oficiales Grandstream en un único curso presencial en Leganés (Madrid): GCPS, Routing & Switching, Wireless y Security.
 Read More
 Paginación de entradas
 1
@@ -632,4 +632,7 @@ comunicacion unificada
 comunicacion unificada grandstream
 comunicaciones
 comunicaciones unificadas
-co
+comunicado
+conectar gds con gswave
+conectividad
+con

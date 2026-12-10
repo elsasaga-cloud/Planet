@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-10T17:00:03Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -118,8 +118,8 @@ Latest
 138 items
 Teltonika TSW223, Gigabit PoE DIN switch
 TSW223AAAAA0
-335.43 EUR excl. VAT
-405.94 EUR incl. VAT
+335.42 EUR excl. VAT
+405.93 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -132,8 +132,8 @@ The Teltonika TSW223 is an industrial L2+ switch with a switching capacity of 20
 New product
 Teltonika TSW213, Gigabit AC/DC DIN switch
 TSW213AAAAA0
-184.81 EUR excl. VAT
-223.69 EUR incl. VAT
+184.83 EUR excl. VAT
+223.72 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -146,8 +146,8 @@ The Teltonika TSW213 is an industrial L2+ switch with a switching capacity of 20
 New product
 Teltonika TSW430, 2.5G AC/DC DIN switch, 10G uplink
 TSW430AAAAA0
-210.82 EUR excl. VAT
-255.16 EUR incl. VAT
+210.84 EUR excl. VAT
+255.19 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -174,8 +174,8 @@ The Teltonika TSW400 is an industrial unmanaged switch with a switching capacity
 New product
 Teltonika TSW410, 2.5G AC/DC DIN switch, SFP+ uplink
 TSW410AAAAA0
-187.54 EUR excl. VAT
-227.00 EUR incl. VAT
+187.57 EUR excl. VAT
+227.03 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -188,8 +188,8 @@ The Teltonika TSW410 is an industrial unmanaged switch with a switching capacity
 New product
 Teltonika TSW420, 2.5G PoE DIN switch, 10G uplink
 TSW420AAAAA0
-250.52 EUR excl. VAT
-303.20 EUR incl. VAT
+250.55 EUR excl. VAT
+303.24 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -202,8 +202,8 @@ The Teltonika TSW420 is an industrial unmanaged switch with a switching capacity
 New product
 Teltonika TEG100, LTE Voice Gateway
 TEG1000AAA00
-238.23 EUR excl. VAT
-288.33 EUR incl. VAT
+238.20 EUR excl. VAT
+288.29 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -230,8 +230,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 10 years. The license i
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
 RMSMPB050000
-47.46 EUR excl. VAT
-57.43 EUR incl. VAT
+47.44 EUR excl. VAT
+57.40 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -244,8 +244,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 5 years. The license in
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 3 years
 RMSMPB030000
-35.25 EUR excl. VAT
-42.65 EUR incl. VAT
+35.26 EUR excl. VAT
+42.66 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -258,8 +258,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 3 years. The license in
 New product
 Teltonika WANplex, RMS+Bonding license for 1 device, 1 year
 RMSMPB010000
-29.81 EUR excl. VAT
-36.07 EUR incl. VAT
+29.82 EUR excl. VAT
+36.08 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -272,8 +272,8 @@ Teltonika WANplex RMS + Bonding license for 1 device for 1 year. The license inc
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 10 years
 RMSBP1000000
-35.25 EUR excl. VAT
-42.65 EUR incl. VAT
+35.26 EUR excl. VAT
+42.66 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -300,8 +300,8 @@ Teltonika WANplex Bonding-only license for 1 device for 5 years. The license is 
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 3 years
 RMSBP0300000
-20.34 EUR excl. VAT
-24.61 EUR incl. VAT
+20.33 EUR excl. VAT
+24.60 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -314,8 +314,8 @@ Teltonika WANplex Bonding-only license for 1 device for 3 years. The license is 
 New product
 Teltonika WANplex, Bonding-only license for 1 device, 1 year
 RMSBP0100000
-16.25 EUR excl. VAT
-19.66 EUR incl. VAT
+16.28 EUR excl. VAT
+19.70 EUR incl. VAT
 Add to cart
 stiqtyfree:10
 _17:
@@ -328,8 +328,8 @@ Teltonika WANplex Bonding-only license for 1 device for 1 year. The license is i
 New product
 Ubiquiti U7 Mesh Wall
 U7-Mesh-Wall
-194.04 EUR excl. VAT
-234.86 EUR incl. VAT
+193.29 EUR excl. VAT
+233.95 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -342,8 +342,8 @@ Product description prepares.
 New product
 Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
 USW-Industrial-DIN-8
-268.70 EUR excl. VAT
-325.20 EUR incl. VAT
+269.08 EUR excl. VAT
+325.66 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -356,8 +356,8 @@ The Ubiquiti Industrial DIN 8 is an industrial UniFi switch with a switching cap
 New product
 Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
 USW-Industrial-DIN-8-PoE
-316.81 EUR excl. VAT
-383.41 EUR incl. VAT
+317.26 EUR excl. VAT
+383.96 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -370,8 +370,8 @@ The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switc
 New product
 Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
 UACC-OM-SM-1G-S-I-2
-29.77 EUR excl. VAT
-36.17 EUR incl. VAT
+29.65 EUR excl. VAT
+36.02 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -384,8 +384,8 @@ The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a
 New product
 Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
 UACC-OM-MM-1G-D-I
-12.78 EUR excl. VAT
-15.54 EUR incl. VAT
+12.72 EUR excl. VAT
+15.46 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -398,8 +398,8 @@ The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1G
 New product
 Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
 UACC-OM-SM-1G-D-I
-12.78 EUR excl. VAT
-15.54 EUR incl. VAT
+12.72 EUR excl. VAT
+15.46 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -412,8 +412,8 @@ The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1
 New product
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
 XS+31LC40D
-153.65 EUR excl. VAT
-185.99 EUR incl. VAT
+153.09 EUR excl. VAT
+185.31 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -426,8 +426,8 @@ The MikroTik XS+31LC40D is a single-mode SFP/SFP+/SFP28 module supporting data r
 New product
 MikroTik G1317-0600W, DC power supply for CRS320
 G1317-0600W
-163.90 EUR excl. VAT
-198.37 EUR incl. VAT
+163.27 EUR excl. VAT
+197.61 EUR incl. VAT
 Add to cart
 stiqtyfree:3
 _17:
@@ -440,8 +440,8 @@ The MikroTik G1317-0600W is a power supply/module with an input voltage of 36-72
 New product
 MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
 LtAP-5HaxT2HaxD&EG120K-EA
-241.74 EUR excl. VAT
-292.58 EUR incl. VAT
+240.82 EUR excl. VAT
+291.46 EUR incl. VAT
 Add to cart
 stiqtyfree:13
 _17:
@@ -454,8 +454,8 @@ The MikroTik LtAP LTE12 ax is a 4G router with (3) 1Gbps ports (1x PoE-In), dual
 New product
 Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
 06190081
-2 272.82 EUR excl. VAT
-2 750.11 EUR incl. VAT
+2 272.80 EUR excl. VAT
+2 750.09 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -468,8 +468,8 @@ The Huawei OPS W022 D is a compact OPS-C standard computer module designed for i
 New product
 Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
 06190082
-1 391.87 EUR excl. VAT
-1 684.16 EUR incl. VAT
+1 391.82 EUR excl. VAT
+1 684.10 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:

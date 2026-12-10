@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-07T15:00:02+00:00	Секретная функция домофонов Novicam: групповые звонки	https://www.youtube.com/shorts/8GdBU3BKC8E
 2026-12-04T15:00:11+00:00	У каждого оператора своя частота - подберём усилитель правильно	https://www.youtube.com/shorts/CfrYv_l1nXg
 2026-12-02T15:00:28+00:00	Мгновенный вызов всех абонентов с SIP-сервером Novicam	https://www.youtube.com/shorts/JVVdpZIbRLA

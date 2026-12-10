@@ -1,4 +1,4 @@
-# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Wachendorff Prozesstechnik GmbH & Co. KG : Industrie-Elektronik
 Wachendorff Unternehmen Wachendorff-Gruppe
 Unternehmenswerte: R O S E
@@ -159,7 +159,7 @@ cMT - Gateways
 cMT X - Basic
 cMT X - Standard
 cMT X - Advanced
-cMTX- Webpanel
+cMTX - Webpanel
 cMT X - Headless HMI
 cMT X - Handheld HMI
 iP - Serie

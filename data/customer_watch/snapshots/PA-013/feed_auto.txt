@@ -1,4 +1,7 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-09T15:06:35Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-10T17:00:03Z · HTTP 200
+10.12.2026 14:31:27	HSL Secure Audio Isolator	https://www.leteng.no/highseclabs/fa10am-4/hsl-secure-audio-isolator-audio-diode-analog-til-analog
+10.12.2026 12:50:20	BETTEAR B-Caster-XD Auracast™ transmitte	https://www.leteng.no/bettear/btr-caster-x-dnt-wh/bettear-b-caster-xd-auracast-transmitte-2-x-ethernet-1-x-stereo-in-dante
+10.12.2026 12:36:27	EFB Rack Skap X Vegg 19" 15U	https://www.leteng.no/efb-elektronik/wgx-1506gr-dot-g1/efb-rack-skap-x-vegg-19-15u-rack-15u-gr%c3%a5-maks-60kg
 07.12.2026 11:00:12	Lindy HUB 2-port DisplayPort HUB	https://www.leteng.no/lindy/38430/lindy-hub-2-port-displayport-hub-displayport-1-dot-2-mst-hub-4k30hz
 30.11.2026 10:39:57	Kramer MTX3-44-HSA	https://www.leteng.no/kramer/mtx3-44-hsa/kramer-mtx3-44-hsa-4x4-hdmi-2-dot-0-matrise-analog-lyd-4k60
 27.11.2026 14:46:29	HSL Videobar Diode	https://www.leteng.no/highseclabs/fs11usb2-mc/hsl-videobar-diode-usb-2-dot-0-type-c-bulk
@@ -96,6 +99,3 @@
 16.09.2026 13:52:58	Dante AVIO Install Output Adapter 2x2 Ch	https://www.leteng.no/audienate/avio-a-2in2out-eb/dante-avio-install-output-adapter-2x2-ch
 16.09.2026 12:16:28	SFTP Patch Cat.7- Rull 100m Gul LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100y/sftp-patch-cat-dot-7-rull-100m-gul-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
 15.09.2026 14:33:36	SFTP Patch Cat.7- Rull 100m Oransje LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100o/sftp-patch-cat-dot-7-rull-100m-oransje-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
-15.09.2026 14:31:18	SFTP Patch Cat.7 - Rull 100 m Grå LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100g/sftp-patch-cat-dot-7-rull-100-m-gr%c3%a5-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
-15.09.2026 14:29:46	SFTP Patch Cat.7 - Rull 100 m Blå LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100bl/sftp-patch-cat-dot-7-rull-100-m-bl%c3%a5-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
-14.09.2026 10:58:34	DFY Bordgjennomføring, Hvit	https://www.leteng.no/leteng-as/kde-wht-cf22/dfy-bordgjennomf%c3%b8ring-hvit-%c3%b822mm

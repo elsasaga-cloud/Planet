@@ -1,7 +1,2 @@
-# SB-307 Saxco Marketing Sdn Bhd · intel_news_en · https://news.google.com/rss/search?q=%22Saxco%20Marketing%20Sdn%20Bhd%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-09T15:06:35Z · HTTP 429
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-307 Saxco Marketing Sdn Bhd · intel_news_en · https://news.google.com/rss/search?q=%22Saxco%20Marketing%20Sdn%20Bhd%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-10T17:00:03Z · HTTP 200
+Fri, 28 Jun 2019 07:00:00 GMT	MCMC: Three company directors charged, fined for selling unapproved RFID scanners - Malay Mail	https://news.google.com/rss/articles/CBMizwFBVV95cUxQLUxVOWJKTF9lbFVQRzRueTR6QmxTSGhub1hTODhDbjl3NUxWTFR1VjVHT21yR2RwS1FTOTY0bDl0eGlwOHdWY0tuREt5Zk9pdU9SQ0xzMTRDb1ItM01wbGtheGIxTHVBTFc3S2FwV1dMMmdoWFdSemQxZlh4SDdIbnpWZzdUbFNDckxZNE9aallhYlhEUUFydWg5ZlVvdDUycUlzQm9IcjdDMWNIMnVDMjZUYmdtb21wRHpsakVoSkpDOTlZNVMyb2VEaE5HOVXSAdQBQVVfeXFMT2dnT3ZESzRtdG1NWjgtUTAwVU9lU25JVWJUd1Q1QkROeEpUbFYwUGxyTGVIOTZqQ0dqcG5RejNCMllmSWJHcEo2RERyRmdvM3FkWE5yb2tRcW45ejVWblMwYTFRNzBXR21kRVkxMHY5T2wwbWZvU3VBUmUxLVJJNFphdHdsU3E4SFlUc2RtSXNJaEQyRHBzYmdaLV9sLTdka3JZVUZELTE2Z2czZ2hueW9aRHE5NnhKWkU4V2lHLURzTS10Zm1iajdpN2QyY2ZMWi1TY18?oc=5

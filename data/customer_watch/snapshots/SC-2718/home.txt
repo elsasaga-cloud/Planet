@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -373,6 +373,34 @@ Anterior
 Siguiente
 Mercasat distribuidor de productos de seguridad y telecomunicaciones
 Novedades
+DS-2CD2T43G2-2LI2U(2.8mm)
+Cámara IP Bullet 4Mpx Gama PRO AcuSense PoE Hikvision
+Cámara Bullet IP Gama PRO Hikvision
+Resolución 4 Megapíxel (2688x1520)
+Lente 2.8mm | Luz híbrida alcance 60m
+Micrófono dual en array
+MicroSD | PoE | IP67
+Detección de movi. 2.0 | AcuSense
+Precio
+218,04 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CS62-24GT4XS
+Switch gestionable L3 24 puertos Gigabit y 4 SFP+ 10G Ruijie Cybrey
+Ruijie Cybrey
+24 puertos Gb y 4 uplinks 10G SFP+
+Conmutación 128Gbps y 95,23Mpps
+Apilamiento virtual VSU (8 equipos)
+Enrutamiento capa 3 OSPF, RIP y VRRP
+Diseño silencioso sin ventilador 50 °C
+Precio
+1.194,85 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CS62-24GT4XS-P
 Switch gestionable PoE+ 24 puertos Gigabit y 4 SFP+ 10G Ruijie Cybrey
 Ruijie Cybrey
@@ -453,34 +481,6 @@ Apilamiento VSU de hasta 8 equipos
 Cybrey Cloud, eWeb y CLI
 Precio
 864,97 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CR5016XS
-Router empresarial Ruijie Cybrey gestión Cloud y puertos 10G SFP+
-Gateway multiservicio cloud
-8xGE, 4x2.5GE y 4xSFP+ 10G 1U
-15 Gbps y hasta 7000 clientes concu.
-SD-WAN y VPN IPsec, SSL y WireGuard
-Fuente modular redun. y bahía SATA
-DPI L7: filtrado de URL y aplicaciones
-Precio
-7.990,60 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CR2010XS
-Router de seguridad 2.5G con SFP+ 10G y gestión cloud Ruijie Cybrey
-Gateway multiservicio cloud para PYME
-4 x GE, 4 x 2.5GE y 2 x SFP+ 10G 1U
-8Gbps y hasta 3000 clientes concurren.
-SD-WAN y VPN IPsec, SSL y WireGuard
-DPI L7: filtrado de URL y aplicaciones
-Bahía SATA para logs e informes
-Precio
-2.317,27 €
 
 Añadir al carrito
 Nuevo

@@ -1,4 +1,4 @@
-# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-1867 vienthonghanoi.vn · feed_auto · https://vienthonghanoi.vn/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Tue, 08 Dec 2026 05:00:47 +0000	Cáp quang Single Mode 4FO có những ứng dụng nào?	https://vienthonghanoi.vn/cap-quang-single-mode-4fo-co-nhung-ung-dung-nao/
 Tue, 08 Dec 2026 03:25:14 +0000	Cáp quang 12FO được sử dụng trong những công trình nào?	https://vienthonghanoi.vn/cap-quang-12fo-duoc-su-dung-trong-nhung-cong-trinh-nao/
 Tue, 08 Dec 2026 02:16:09 +0000	Cáp quang 8FO phù hợp với hệ thống mạng nào?	https://vienthonghanoi.vn/cap-quang-8fo-phu-hop-voi-he-thong-mang-nao/

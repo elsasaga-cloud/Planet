@@ -1,4 +1,4 @@
-# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 eSoft – Verkkokauppa – eSoft – Verkkokauppa
 Siirry sisältöön
 eSoft - Verkkokauppa
@@ -112,9 +112,9 @@ USB over IP ( 5 )
 USB RS-232 / Parallel ( 10 )
 USB-laturit ja -kaapelit ( 58 )
 Vedonlyönti ( 12 ) MonivetoWeb ( 12 )
-Verkkovirta ja automaatio ( 153 ) GSM-robotit ja -ohjauslaitteet ( 7 )
+Verkkovirta ja automaatio ( 152 ) GSM-robotit ja -ohjauslaitteet ( 7 )
 Kodin automaatio ( 17 )
-Shelly ( 36 )
+Shelly ( 35 )
 Verkkovirran hallinta ( 49 )
 Verkkovirtatarvikkeet ( 44 )
 Viivakoodi/RFID/Tiedonkeruu ( 66 ) Tiedonkeruupäätteet/laitteet ( 5 )
@@ -137,81 +137,102 @@ WLAN-kaapelit ( 32 )
 WLAN-sovittimet ( 22 )
 WLAN-tukiasemat ( 3 )
 WLAN-ulkotukiasemat ( 6 )
-Näytetään tulokset 1–24 / 1961
+Näytetään tulokset 1–24 / 1956
 Lajittelu, oletustapa
 Lajittelu: ostetuin ensin
 Järjestä uusimman mukaan
 Lajittelu: halvin ensin
 Lajittelu: kallein ensin
-24,90 € veroton hinta 19,84 €
-SMA-RP(M)-SMA-RP(F) välikaapeli 1m LMR200
-Arronna SMARP-MF-1M on ulkokäyttöön soveltuva 1m WLAN- antennikaapeli SMA-RP(M) ja SMA-RP(F)-liittimillä. Kaapelin valmistuksessa on käytetty laadukkaita liittimiä sekä matalahävikkistä LMR200 kaapelia. Kaapeli soveltuu esim. jatkokaapeliksi WLAN-tukiasem
-437,90 € veroton hinta 348,92 €
-WiFi Temperature Logger 1x Temp +1x Hum Max 8x Temp + 1x Hum
-Ominaisuudet: • Data & Alarm via GPRS, SMS & Ethernet • Programmable Server IP for Wi-Fi network data • Programmable Data Logging Interval • Programmable Data Upload Interval • Power Loss/Resume Alarm • Each channel is programmable with two alerts high/lo
-8,90 € veroton hinta 7,09 €
-CAT6 U/FTP Flat RJ45 2m GREY Patch Cable Latch Protection 30AWG
-AVEC C6FLATUFTP on laadukas parisuojattu (U/FTP, STP) litteä (flat) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Parisuojatun kaapelin (U/FTP) käyttö estää ulkopuolisia häiriöitä, mutta samalla jokaisen
+214,90 € veroton hinta 171,24 €
+WAVLINK Halo Pulse AX3000 MESH 3-pack LAN: 3x 10/100/1000Base-T 450m2
+WAVLINK Halo Pulse WL-551X3 on WiFi 6 -teknologiaan (AX3000)perustuva huippunopea langaton Mesh-tukiasemajärjestelmä kolmella tukiasemalla. MESH-kitin avulla saadaan helposti luotua kattava WiFi-verkko koti- ja yrityskäyttöön. Gigabitin Ethernet-porteill
+75,90 € veroton hinta 60,48 €
+Shelly PRO 1 WiFi/LAN rele 1x 230VAC @ 16A Max load 16A
+Shelly Pro 1 on 1-vaiheinen WiFi-älyrele, joka tukee maksimissaan 16A kuormitusta. Rele asennetaan suoraan DIN- kiskoon ja voit käyttää sitä ohjaamaan esim. valoja, kodin sähkölaitteita, lämmittimystä sekä muita sähkölaitteita. Shelly Pro 1 toimii joko pa
+94,90 € veroton hinta 75,62 €
+SimPal TY150 WiFi vesiventtiili, Tuya, DN15 vesivuotoanturi 2m kaapeli, IP44
+SimPal TY150 (DN15) on älykäs WiFi-yhteydellä toimiva vesivuotoventtiili, joka tarjoaa tehokkaan ratkaisun vesivuotojen ehkäisyyn ja vedenhallintaan kotitalouksissa sekä teknisissä tiloissa. Laite soveltuu esimerkiksi tiskikoneiden, pyykinpesukoneiden ja
+43,90 € veroton hinta 34,98 €
+RJ45 8P8C Plastic connector 100pcs
+AVEC RJ45-100 on sadan kappaleen pussi muovisia RJ45- puristusliittimiä. Tekniset tiedot: • Materiaali: Muovirunko, kullatut liittimet (8C8P) • Liitäntä RJ45 Uros • Väri: Läpinäkyvä • Asennus: Puristettava
+18,90 € veroton hinta 15,06 €
+Mairdi Training Y-cable QD
+• Y Training Cord/ Y Cable • Allows two headsets to operate with one talking • For training or monitoring purpose • Cord Length: 20cm+100cm+100cm.
 80,90 € veroton hinta 64,46 €
-VoIP SIP PBX + 4xISDN 30 registration/10 calls
-PLANET IPX-1800N on monipuolinen IP-pohjainen puhelinvaihde (SIP PBX), jossa on sisäänrakennettuna 4x ISDN-linjaa (BRI).IPX-1800N tukee 30 alaliittymää ja 10 yhtäaikaista puhelua. Laite mahdollistaa vanhan ISDN-puhelinvaihteen liittämisen VoIP-tekniikkaan
-108,90 € veroton hinta 86,77 €
-Shelly Pro-EM-50 1-vaihe + 2x energiamittari 50A, LAN/ WiFi, DIN
-Shelly Pro EM-50 on DIN-kiskoon asennettava kaksikanavainen yksivaiheinen energiamittari. Laite voi toimia itsenäisesti paikallisessa LAN- ja/tai WiFi-verkossa, tai sitä voidaan käyttää myös pilvipohjaisten kodin automaatiopalveluiden kautta MQTT:n, HTTP:
-288,90 € veroton hinta 230,20 €
-VoIP SIP Boardcast IP Phone
-ESCENE PS-760-P on SIP-tekniikalla toteutettu kaiutinpuhelin PoE-virransyöttöominaisuuksilla. Soveltuu kuulutusjärjestelmien rakentamiseen SIP-tekniikalla. Ominaisuudet: • 3x VoIP (SIP) accounts. • Support up to 20 groups multicast functions. • LEDs and
-171,90 € veroton hinta 136,97 €
-DTECH KVM UTP Extender kit 100m 1920×1080, HDMI/USB, CAT5e/6, IR
-DTECH DT-7054A HDMI USB KVM Extender 100m with IR KVM extender is widely used in CCTV system, teaching system, high quality multimedia display, video conference, digital home theater, exhibition, education, finance, scientific research, meteorology and ot
+IQSocket Ethernet IP-sensor PCB Temperature / Humidity / Datalogger
+Smart power controlling board IQboard LAN is smart home power controller for DYI users andservice providers. Suitable for sites which require remote control power of electrical equipments with temperature or humidity log. Equipment’s power can be controll
+107,90 € veroton hinta 85,98 €
+LoRa 868M External High Gain antenna 5dBi
+Milesight MS-ANT-868M-5DBI on 868 MHz:n taajuusalueelle (863-870MHz) suunniteltu suuntaamaton ulkoantenni (omni- antenna) LoRaWAN-yhdyskäytäville ja -laitteille. Antennin 5 dBi:n vahvistus parantaa signaalin kantamaa ja luotettavuutta, ja sen kestävä las
+225,90 € veroton hinta 180,00 €
+16×10/100/1000 + 2xSFP Managed Switch 19”
+PLANET GS-4210-16T2S on hallittava 18-porttinen 19″-räkkiasennettava Gigabit kytkin 16x 10/100/1000Base-T Ethernet kupariportilla ja 2x 100/1000Base-X SFP- moduulipaikalla. Tuotepakkauksen mukana kytkimen lisäksi virtajohto, asennusohje, RS-232 konsolika
+11,90 € veroton hinta 9,48 €
+CAT6 U/UTP RJ45 5m YELLOW Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+94,90 € veroton hinta 75,62 €
+WiFi/LAN Outdoor PTZ Mini Dome 5M, Tuya 3.6mm, IP66, IR
+SECTEC ST-425-5M-TY on säänkestävä PTZ WiFi Mini Dome valvontakamera 5M pikselitarkkuudella. IP66 sääsuojattu pienikokoinen dome-kamera on varustettu IR- yövaloilla, 3.6mm kiinteällä optiikalla, Pan-Tilt kameran käännösohjaustekniikalla sekä Micro SD muis
+107,90 € veroton hinta 85,98 €
+HRUI 24×10/100/1000 Switch 19”
+HRUI HR-SWG10240D on 24-porttinen Gigabit Ethernet -kytkin, joka tarjoaa 24x 10/100/1000BASE-T Ethernet -kupariporttia. Portit tukevat automaattista nopeuden- ja kaapelityypin tunnistusta, ja kytkin noudattaa IEEE 802.3-, 802.3u- ja 802.3x -standardeja.
 30,90 € veroton hinta 24,62 €
-Heiman palovaroitin, 4-wired Relay NC/NO
-Heiman HM-613PC-4 on palovaroitin, joka voidaan kytkeä langallisesti (relelähtö NO/NC) kaikkiin hälytinlaitteisiin, kuten Securiton, HEYI, KingPigeon, Zadako, LEGATO ja IQSocket. CE-hyväksytyn (EN 54) palovaroittimen toiminta perustuu valosähköiseen tunn
-80,90 € veroton hinta 64,46 €
-King Pigeon K1 SOS Call, GSM
-King Pigeon K1 on GSM-tekniikalla toimiva hätäpainike. Se soveltuu senioreiden, palvelutalojen tai julkisten tilojen hätäkutsulaitteeksi. Laitteessa on sisäänrakennettu kaiutin sekä mikrofoni, joka mahdollistaa kaksituuntaisen puheyhteyden hätäkutsun yht
-4,90 € veroton hinta 3,90 €
-Häntäkuitu SM OS2 1.5m, SC (UPC) 9/125 Simplex LSOH 0.9mm
-Häntäkuitu on 1.5m pituinen kuitu, jonka toisessa päässä on optinen liitin. Häntäkuituja käytetään optisen kaapelin kuitujen päättämiseen. Häntäkuidun toinen pää jatketaan hitsaamalla päätettävän kaapelin kuituun ja toisessa päässä oleva liitin kytketään
-143,90 € veroton hinta 114,66 €
-Yeastar MyPBX 2G/3G-module
-Yeastar 2G/3G-moduuli S-sarjan IP-puhelinvaihteisiin.
-20,90 € veroton hinta 16,65 €
-Yealink Wall mount bracket for T40/T41/T42
-YEALINK-WMB-T41-42 on alkuperäinen seinäkiinniketeline yhteensopiville T41/T42 -sarjan IP-puhelimille. Kiinnikkeen avulla puhelin voidaan asentaa tukevasti seinälle esimerkiksi toimistoihin, varastoihin, vastaanottotiloihin ja muihin kohteisiin, joissa pö
-14,90 € veroton hinta 11,87 €
-SC/LC/MM 50/125 OM3 0.5m Duplex-kuitukaapeli LSZH UPC/UPC
-DatoLink PCSULU2MMOM3-0.5 on laadukas 50cm OM3 monimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC) duplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka ku
-35,90 € veroton hinta 28,61 €
-Shelly Plus Add-nn 1x Digital 1x Analog
-Shelly Plus Add-on on anturiliitäntä Shelly Plus -releille, johon voidaan liittää max 5x digitaalista DS18B20 lämpötilasensoria sekä 1x analoginen anturi. Shelly Plus Add-on lisäosa soveltuu käytettäväksi Shelly Plus 1/1PM, Shelly Plus 2PM ja Shelly Plus
-282,90 € veroton hinta 225,42 €
-Industrial UltraPoE IEEE802.3at/bt Injector 95W, -40C…+75C
-PLANET IPOE-171-95W on teollisuuskäyttöön suunniteltu 1- porttinen 802.3bt-standardin mukainen 95W Ultra PoE- injektori, joka syöttää virtaa yhdelle 802.3bt PoE- laitteelle. DIN-kiskoon asennettava injektori on alaspäin yhteensopiva myös 802.3at/af PoE-lai
-6,90 € veroton hinta 5,50 €
-BIAODA virtakaapeli CEE 7/7-C5 1m Musta 16A/250V
-BIAODA D03-C5-1M on maadoitettu laitekaapeli kulmashuko-pistokkeella kannettavien tietokoneiden virtalähteisiin. Tuote on merkattu ja yksittäispakattu muovipussiin. Tekniset tiedot: • Liittimet: CEE 7/7 (kulma), IEC 60320 C5 (suora) • Pituus: 1m • Väri:
-22,90 € veroton hinta 18,25 €
-OTI CCTV Camera Lens 12mm CS-kierteet
-OTI-1220 on 4mm polttovälin linssi CS-kierteillä analogisiin valvontakameroihin kuten PLANET-CAM-BX -runkokameramallit.
-17,90 € veroton hinta 14,26 €
-SC/SC/MM 62.5/125 OM1 3m Duplex-kuitukaapeli LSZH UPC/UPC
-DatoLink PCSUSU2MMOM1-03 on laadukas 3m monimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC) duplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka kuitupari
-80,90 € veroton hinta 64,46 €
-HEYI WiFi IP Camera for W20 Indoor 720P
-HEYI HY-K2 on langaton WIFI IP-valvontakamera sisätiloihin, joka on suunniteltu toimimaan HEYI W20 varashälyttimen kanssa. Käänneltävää IR-yövaloilla varustettua kameraa voidaan käyttää myös itsenäisenä valvontakamerana. 720P megapikseli tarkkuuksisessa k
-4,90 € veroton hinta 3,90 €
-CAT5E U/UTP RJ45 1m BLACK Patch Cable 24AWG
-Laadukas Cat 5e Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 5e-kaapeli soveltuu nopeisiin Fast Ethernet- sekä Gigabit-verkkoihin. RoHS-sertifioitu tuote on yksittäispakattu muovipussiin tuotekoodi- ja tuotetyyppimerkinnöillä. Kaikkien Microdata
-171,90 € veroton hinta 136,97 €
-ZYsecurity 8-ch H.265 NVR 1x SATA, PoE 8x4k, Audio, 2x USB, xMeye, ONVIF, HDMI/VGA
-ZYsecurity N1008KN on kehittynyt SATA- kiintolevypaikalla varustettu 8-kanavainen IP-kameratallennin (NVR) PoE-virransyöttötuella, joka tukee jopa 4k kameratarkkuutta. ZY-N1008NK käyttää uutta entistä tehokkaampaa H.265+ videopakkausta, joka kuluttaa vähem
-179,90 € veroton hinta 143,35 €
-PLANET 1x RS-232/422/485 RJ45 IP30 Industrial Device Server -40…+75C
-PLANET ICS-2100T on teollisuusympäristöihin suunniteltu Ethernet-lähiverkkoon kytkettävä sarjaporttipalvelin (Serial-over-IP) yhdellä RS-232/422/485-portilla. Laajalämpötilalaitteen sarjaportti voidaan kytkeä minkä hyvänsä sarjaliikennelaitteeseen tai – p
-143,90 € veroton hinta 114,66 €
-WAVLINK Halo Pulse AX3000 MESH 2-pack LAN: 3x 10/100/1000Base-T 300m2
-WAVLINK Halo Pulse WL-551X2 on WiFi 6-teknologiaan (AX3000) perustuva huippunopea langaton Mesh-tukiasemajärjestelmä kahdella tukiasemalla. MESH-kitin avulla saadaan helposti luotua kattava WiFi-verkko koti- ja yrityskäyttöön. Gigabitin Ethernet-porteill
+Tuya Langaton WiFi vesivuotoanturi 80dB Siren
+Tuya TUYA-WT-01 on langaton WiFi vesivuotoanturi, joka on varustettu hälyytyssireenillä. Edullisella vesivuotoanturilla voidaan valvoa kiinteistöjen sekä märkätilojen vesivuotoja ja näin välttyä merkittäviltä vesivuotojen aiheuttamilta kustannuksilta. Häl
+54,90 € veroton hinta 43,75 €
+TOMZN Smart WiFi Switch 230VAC/63A eWeLink Energy Meter, Timer, Circuit Breaker, DIN
+TOMZN TO-B8-63WIFI on sähkökeskukseen asennettava monitoiminen WiFi-ohjattava älyrele. TO-B8-63WIFI mahdollistaa vaiheen (max. 63A) etäohjauksen, ajastukset, mittaukset sekä suojaustoiminnot. Laite on varustettu verkkovaloilla sekä manuaalisella virtakyt
+72,90 € veroton hinta 58,09 €
+IOCREST 4x RS-232 PCI Express LowProfile 16C550, WCH384
+IOCREST IO-PCE384-4S on sarjaliikenneporttikortti 4x RS-232 portilla PCI Express tai Low Profile PCI väylään. Tuotepakkauksen mukana peitelevyt kummallakin korkeudelle. Tekniset tiedot: • Compliant with PCI Express Base Specification 1.1 • Supports x1, x
+13,90 € veroton hinta 11,08 €
+Indoor 3dBi MIMO-antenna 2.4GHz Omni-directional
+TPLINK TL-ANT2403N on 3dBi ympärisäteilevä pöydälle asennettava WLAN-sisäantenni N-tekniikkaa (3T3R) tukiasemille ja sovittimille 1m välikaapelilla. Tekniset tiedot: • 3dBi Omni-directional gain boosts your wireless signal • RP-SMA connector works with n
+34,90 € veroton hinta 27,81 €
+SECTEC Wall Mounting Dome 2.5” Metal
+SECTEC ST-5051 on metallirunkoinen seinäkiinnitystelinen 2.5″ kupukameroille. – Väri: Hopea – Paino: 250g
 8,90 € veroton hinta 7,09 €
-CAT6 U/UTP RJ45 3m GREY Patch Cable, 24AWG LSZH
-Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli sovel
+SMA RP Male – SMA RP Male adapteri
+Arronna ADA-SMAMRPM-SMARPM on sovitinkappale SMA-RP Male ja SMA-RP Male liittimillä. Liittimet: • SMA-RP Male (Female pin) • SMA-RP Male (Female pin)
+22,90 € veroton hinta 18,25 €
+Camera Stand Aluminum/Metal
+Brickcom CI-803A on metallirunkoinen säädettävä kamerajalusta. Tekniset tiedot: • Maksimikuorma: 3kg • Väri: Vaalea • Paino: 70g
+4,90 € veroton hinta 3,90 €
+USB Cable USB-A to USB Micro-B 1.0m Black
+LVSUN LS-USB-A-MICRO on laadukas USB-välikaapeli USB A – Micro-B liittimillä. Kaapelin avulla matkapuhelimet ja tabletit saadaan tietoliikenneyhdistettyä tietokoneisiin tailatauslaitteisiin. Kaapelia voidaan käyttää myös matkapuhelimen sekä tablet-laittei
+12,90 € veroton hinta 10,28 €
+Jatkojohto maad. 6-osainen 3m Lapsisuojattu 16A/250V/3500W
+TDZ-6D-3M on suojamaadoitettu 3m jatkojohto kuudella lapsisuojatulla pistorasialla. Tuotepakkaus varustettu EAN- viivakoodilla. Tekniset tiedot: • Liitännät: 6x SCHUKO (CEE 7/4) • Kaapelin pituus: 3m • Kaapelityyppi: 3G1.5mm2 H05VV-F 4-75 • Kaapelin liit
+214,90 € veroton hinta 171,24 €
+10G/5G/2.5G/1G/100M to 10GBase-X SFP+ Mediaconverter
+PLANET XT-705A on 10 Gigabitin mediamuunnin, jossa on RJ-45-kupariportin lisäksi yksi SFP+ moduulipaikka. Moduulipaikkaan voidaan asentaa halutun tyyppinen SFP+ moduuli, jolloin laitteesta saadaan 10G kuitumuunnin halutuntyyppiselle kuidulle. Muunnin voi
+13,90 € veroton hinta 11,08 €
+Modeemikaapeli 1.8m DB25M-DB25F, suora
+Tuotekoodi:CABLE-MODEM-DB25 : Valmistajan koodi: : Tuotteen nimi:Modeemikaapeli 1.8m DB25M-DB25F, suora : Tuoteryhmä:Sarjaliikenne-tarvikkeet : Valmistaja:Muut valmistajat : Takuuaika:24 kk :
+185,90 € veroton hinta 148,13 €
+1000TX-SX MM Converter PoE+ Industrial -40…+75C, 802.3at
+PLANET IGTP-802T on teollisuuskäyttöön suunniteltu multimode mediamuunnin PoE-virransyöttötuella. Laitteessa on yksi 10/100/1000Base-T kupariportti sekä yksi 1000Base-SX valokuituportti SC-liittimellä. Tekniset tiedot: • 1x 10/100/1000Mbps RJ-45 interfac
+18,90 € veroton hinta 15,06 €
+SUNLUX Stand for XL-6500/9309B
+Pöytäteline taivutettavalla varrella SUNLUX XL-6500 ja XL- 9309B viivakoodinlukijoille. Koostuu jalustasta, varresta sekä lukijan kiinnitysosasta.
+1
+2
+3
+4
+…
+80
+81
+82
+→
+Ostoskori
+pointy
+Copyright © 2026 eSoft - Verkkokauppa
+Maksu- ja toimitusehdot
+Asiakaspalvelu
+MonivetoWeb
+FAQ – Usein kysytyt kysymykset
+Yritystiedot ja tietosuojaseloste
+Tietoa evästeistä
+Evästekäytäntö (EU)
+Evästeiden käyttö
+Parhaan kokemuksen 

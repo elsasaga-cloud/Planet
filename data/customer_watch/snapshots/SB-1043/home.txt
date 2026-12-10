@@ -1,4 +1,4 @@
-# SB-1043 ipcamerawebwinkel.nl · home · https://www.zeevalk.nl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1043 ipcamerawebwinkel.nl · home · https://www.zeevalk.nl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Website laten maken & IT-diensten regio Rotterdam | Zeevalk
 Ga naar de inhoud
 Home
@@ -22,8 +22,11 @@ Camera bewaking
 WiFi installeren
 Internet installeren
 Computerhulp aan Huis
+Virus verwijderen
+Laptop traag
 PC installeren
 E-mail oplossingen
+Microsoft 365
 Zakelijke IT diensten
 Portfolio
 Websites en webshops
@@ -50,8 +53,11 @@ Camera bewaking
 WiFi installeren
 Internet installeren
 Computerhulp aan Huis
+Virus verwijderen
+Laptop traag
 PC installeren
 E-mail oplossingen
+Microsoft 365
 Zakelijke IT diensten
 Portfolio
 Websites en webshops
@@ -136,7 +142,7 @@ IP Camera Webwinkel
 Webshop WooCommerce
 En op locatie: IT-installaties
 Camera’s, intercoms, alarmsystemen, NAS en netjes weggewerkte netwerken bij bedrijven en particulieren in de regio.
-Camerabewaking Video-intercom Netwerk & bekabeling Alarmsysteem Synology NAS WiFi
+Camerabewaking Video-intercom Alarmsysteem Synology NAS WiFi
 Bekijk websites en webshops → Bekijk IT projecten →
 Webdesign en IT in de regio Rotterdam
 Website laten maken in de regio Rotterdam
@@ -257,7 +263,10 @@ Camerabewaking
 Internet installeren
 Computerhulp aan Huis
 PC installeren
+Virus verwijderen
+Laptop traag
 Zakelijke IT diensten
+Microsoft 365
 E-mail oplossingen
 Portfolio ▼ Websites en webshops
 IT projecten

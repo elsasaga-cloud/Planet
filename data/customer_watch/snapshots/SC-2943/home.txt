@@ -1,4 +1,4 @@
-# SC-2943 extralink24.com · home · https://extralink24.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2943 extralink24.com · home · https://extralink24.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Extralink – Sklep ze sprzętem sieciowym i elektroniką konsumencką Extralink
 O nas
 Blog
@@ -44,7 +44,7 @@ Mufy światłowodowe
 Narzędzia światłowodowe
 Mierniki i testery
 Narzędzia i czyszczenie
-Patchordy światłowodowe
+Patchcordy światłowodowe
 Patchpanele światłowodowe
 Pigtaile światłowodowe
 Puszki i szafy światłowodowe
@@ -527,7 +527,7 @@ Mufy światłowodowe
 Narzędzia światłowodowe
 Mierniki i testery
 Narzędzia i czyszczenie
-Patchordy światłowodowe
+Patchcordy światłowodowe
 Patchpanele światłowodowe
 Pigtaile światłowodowe
 Puszki i szafy światłowodowe
@@ -584,4 +584,4 @@ Fotele gamingowe
 Meble ogrodowe
 Odnawialne źródła energii
 Pielęgnacja ogrodu
-Ośw
+O

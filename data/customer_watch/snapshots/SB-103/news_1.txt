@@ -1,4 +1,4 @@
-# SB-103 Grundig · news_1 · https://grundig-security.com/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-103 Grundig · news_1 · https://grundig-security.com/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 News and Events | GRUNDIG SECURITY - Professional Video Surveillance and CCTV Solutions
 Company
 Products
@@ -50,6 +50,8 @@ System Keyboard
 Transmission
 Home
 News
+SMART LINE PRODUCTS IN FOCUS & LET'S MEET AT INTERSEC GLOBAL 2027
+More
 SMART PRO NOW IN A DOME HOUSING: GU-CI-AT4634V AND GU-CI-AT8634V
 More
 SMART LINE 2026: TWO NEW CAMERAS FOR VERY DIFFERENT JOBS
@@ -59,8 +61,6 @@ More
 FROM CHALLENGE TO DEPLOYMENT: SAFE CITY SURVEILLANCE ON PONZA
 More
 5G TECHNOLOGY FOR VIDEO SECURITY SOLUTIONS BY GRUNDIG SECURITY
-More
-PRODUCT GUIDE "SMART LINE 2026" FROM GRUNDIG SECURITY
 More
 Show more
 Company

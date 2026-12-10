@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-09T15:06:35Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-10T17:00:03Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -286,6 +286,7 @@ Venitem
 Video
 Brands
 Ajax
+Akuvox
 Axis Communications
 Bysecur
 Cellhire IoT
@@ -1231,37 +1232,15 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Ajax EN54 Hands-On Training
-10 December
-@ SmartSD Breda (NL)
-acre Access Control Basics
-10 December
-@ SmartSD Breda (NL)
-2N CIP Certified Training
-10 December
-@ SmartSD Merchtem (BE)
-12 January
-@ SmartSD Breda (NL)
-Dahua Basic Training & Hands-on
-10 December
-@ SmartSD Saint-herblain (FR)
-5 January
-@ SmartSD Breda (NL)
-4 February
-@ SmartSD Saint-herblain (FR)
 Axis Webinars
 11 December
 @ Online
 15 December
 @ Online
 Acre ACTpro Access Control
-9 December
-@ SmartSD Merchtem (BE)
 14 December
 @ SmartSD Merchtem (BE)
 Acre SPCevo
-8 December
-@ SmartSD Breda (NL)
 14 December
 @ SmartSD Merchtem (BE)
 14 December
@@ -1305,6 +1284,18 @@ Inim SmartLine
 @ SmartSD Merchtem (BE)
 Bandit Fog Generators
 18 December
+@ SmartSD Breda (NL)
+Dahua Basic Training & Hands-on
+10 December
+@ SmartSD Saint-herblain (FR)
+5 January
+@ SmartSD Breda (NL)
+4 February
+@ SmartSD Saint-herblain (FR)
+2N CIP Certified Training
+10 December
+@ SmartSD Merchtem (BE)
+12 January
 @ SmartSD Breda (NL)
 Akuvox Intercom Basics
 13 January
@@ -1351,4 +1342,13 @@ LinkedIn SmartSD Portugal
 Phone numbers
 Netherlands - T +31765792577
 BeLux - T +3233698080
-E info@smartsd
+E info@smartsd.com
+Spain - T +34961594646
+E info@smartsd.com
+France - T +33160914249
+E info@smartsd.fr
+Contact and Our stores
+Overview of our branches and contact form
+About SmartSD
+Management
+Jo

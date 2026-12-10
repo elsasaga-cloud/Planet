@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Detector de humo inalambrico AX PRO, HIKVISION DS-PDSMK-E-WB
+Sirena para exteriores inal?mbrica, HIKVISION DS-PSG-WO-433
 $ 53 + IVA
-Conector de Cables UY para Cable Calibre 24, CROW LTK-UY2
-$ 1 + IVA
+Repetidor de sensores inhalambricos 833mhz, LANTEK RS-204
+$ 35 + IVA
 OTROS
 ENERGIA
 Search
@@ -204,37 +204,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-CONTROL DE ACCESO
-Soporte LC para chapas doble h/dentro p/angosta, L...
-$ 24 + IVA
+ESTRUCTURADO , FIBRA OPTICA
+Caja modular(Roseta) para fibra optica de 1 puerto...
+$ 1 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 3 mts Fibra Optica nacho a ...
-$ 29 + IVA
+Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
+$ 51 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+SEGURIDAD , ALARMAS
+Expansor de señal inalámbrico AX PRO, HIKVISION ...
+$ 76 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 ESTRUCTURADO , FIBRA OPTICA
-Medidor de potencia óptica y VFL Localizador visu...
-$ 85 + IVA
+Patch cord fibra optica SC/LC Multimodo OM4 3 metr...
+$ 7 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 CONTROL DE ACCESO
-Cobertor superior para puertas de vidrio 1 metro, ...
-$ 62 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ESTRUCTURADO , CANALIZACION
-Tapas ciegas placas pared faceplate por unidad, LA...
-$ 1 + IVA
+Soporte LC para chapas doble h/dentro p/angosta, L...
+$ 24 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -268,36 +268,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 NeverDie / 24 GE / 4 x SFP+ VSU RIP, OSP...
-$ 707 + IVA
+Switch Acceso L2 / 48 GE / 4 x SFP+ / PoE 370w, RE...
+$ 806 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 Lite Core / 24 GE / 4-port SFP / OSPFvs/...
-$ 265 + IVA
+Switch PoE 8FE + 2GE, 1 y 2 60W, 3-8 30W(802.3at) ...
+$ 49 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 4 GE PoE+ / 1GE + 1SFP uplink, AF/AT/BT 60W...
-$ 39 + IVA
+Inyector POE 30W 802.3at, LANTEK LTK-4805G-AT
+$ 13 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch Distribucion L2+ / 24 SFP en COMBO 8GE/ 4 x...
-$ 705 + IVA
+Switch L3 NeverDie / 48 GE PoE / 4 x SFP+ / NO inc...
+$ 1,415 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 Lite NeverDie / 48 GE PoE 1700W / 4 x SF...
-$ 1,288 + IVA
+Inyector PoE pasivo, 24V, 12W, 0.5A, LANTEK RP023-...
+$ 10 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

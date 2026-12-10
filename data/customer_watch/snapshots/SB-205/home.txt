@@ -1,4 +1,4 @@
-# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Switches for Video | barox.ch
 Support
 Contact
@@ -27,6 +27,7 @@ Careers
 Team
 History
 Company
+Distribution & Sales Partners
 Sustainability
 Downloads
 Software

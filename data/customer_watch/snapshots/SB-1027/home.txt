@@ -1,4 +1,4 @@
-# SB-1027 everbesthk.com · home · https://www.everbesthk.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1027 everbesthk.com · home · https://www.everbesthk.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Everbest Home Page - Everbest Technologies Ltd.
 Bringing Innovative Products into HK & Macau since 1991
 About Us
@@ -12,7 +12,7 @@ Advertisement
 Warranty Warranty Terms
 Contact Us
 Everbest Home Page
-2026-11-13T16:+
+2026-12-10T17:+
 Highlight
 VR440
 ●10.1”觸控面板 直觀式預約管理
@@ -42,19 +42,32 @@ TR615
 ●HDMI/12G-SDI*2/IP/USB 3.1/NDI HX3
 ●H.265●POE++供電
 Read More
-GVM-2000/1/2
-GVM-2000 ●10/100/1000 Base-T UTP to 100/1000 Mbps SFP Managed Converter
-GVM-2001 ●10/100/1000 Base-T UTP to 1000SX Fiber SC Managed Converter
-GVM-2002 ●10/100/1000 Base-T UTP to 1000LX Fiber SC Managed Converter
+CL02
+●PTZ攝影機控制器
+●PoE+網絡連接供電
+●多鏡頭切換
+●多介面支援新舊制相容
+●具備網頁介面
 Read More
-PR ERT2UC Series
-●節能技術●純正弦波輸出
-●自動電壓調節（AVR）
-●多功能液晶顯示器
-●可旋轉/傾斜液晶面板
-●防湧插座●夜間模式設計
+AD202E
+●將2-ch輸入訊號轉換成Dante封包
+●將2-ch Dante音訊轉換成Line輸出訊號
+●支援AEC及FBS功能
+●支援24-bit, 44.1/48/88.2/96kHz
+●內置DSP 透過ATEN Audio Wizard設定
 Read More
 Feature Products
+7 Dec 2026
+AVer CL02 PTZ Camera Controller
+Justine
+2026-12-08T11:+
+AVer CL02 PTZ Camera Controller
+7 Dec 2026 , AVER , Pro AV
+ATEN AD202E
+Klaire
+2026-12-04T14:+
+ATEN AD202E
+7 Dec 2026 , Aten , Dante Audio
 9 Nov 2026
 ATEN VR440
 Klaire
@@ -77,17 +90,6 @@ Ariel
 2026-10-23T11:+
 ATEN KE6948AR/KE6948AT
 19 Oct 2026 , Aten , IP KVM
-7 Sep 2026
-LevelOne GVM-2000/2001/2002
-Ariel
-2026-09-11T09:+
-LevelOne GVM-2000/2001/2002
-7 Sep 2026 , LevelOne
-CyberPower Professional Rackmount系列UPS★PR1000ERT2UC / PR2000ERT2UC / PR3000ERTXL2UC
-Justine
-2026-09-10T16:+
-CyberPower Professional Rackmount系列UPS★PR1000ERT2UC / PR2000ERT2UC / PR3000ERTXL2UC
-7 Sep 2026 , CyberPower , UPS
 Reolink 維修事項特別通告
 Axis - O ne network solution for stronger campuses.
 ★Zoom Rooms Certified Hardware★

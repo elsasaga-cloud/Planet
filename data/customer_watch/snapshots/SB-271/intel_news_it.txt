@@ -1,7 +1,2 @@
-# SB-271 dodicelettronica.it · intel_news_it · https://news.google.com/rss/search?q=%22DODIC%20ELETTRONICA%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-271 dodicelettronica.it · intel_news_it · https://news.google.com/rss/search?q=%22DODIC%20ELETTRONICA%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-10T17:00:03Z · HTTP 200
+

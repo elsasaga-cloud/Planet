@@ -1,4 +1,4 @@
-# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 News & Blog | Niveo Professional
 Skip to content
 Menu
@@ -14,6 +14,9 @@ Home / News & Blog FIELD NOTES News & Blog
 Niveo news, technical articles, and design evidence for AV and broadcast projects.
 All Field Notes News News archive Design Guide Troubleshooting Design Evidence Historical article
 Subscribe via RSS
+December 10, 2026 · Field Notes · Issue 02 Quote a small AV room with NRS
+Check your ports, PoE load and uplink before you quote. Bring your room plan to ISE.
+Read this issue
 December 3, 2026 · Field Notes · Issue 01 The easy way to set up your AV switch
 See NAS profiles, plan an ISE project review and keep three checks for your next install.
 Read this issue

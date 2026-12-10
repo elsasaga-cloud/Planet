@@ -1,4 +1,4 @@
-# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 CCD Networking - Computer Networking Products Australia
 Skip to content
 Home
@@ -82,6 +82,8 @@ Converters
 SFP Modules
 Network Cards
 .card" tabindex="0">
+CCD POE Fibre Optic Media Converter
+From $314.50 AUD
 CCD-9100 Fibre Optic 10G Media Converter
 From $410.00 AUD
 CCD-POE-4100 Fibre Optic Gigabit Media Converter
@@ -96,8 +98,6 @@ CCD-Serial RS-232/485/422 Terminal Block (Phoenix) Fibre Optic Media Converter
 From $320.00 AUD
 CCD-5100 10/100Mbps Fibre Optic Media Converter
 From $70.00 AUD
-CCD POE Fibre Optic Media Converter
-From $314.50 AUD
 About us
 Established in the capital of Australia over a decade ago, our dedication to quality service remains unwavering.
 Contact Us

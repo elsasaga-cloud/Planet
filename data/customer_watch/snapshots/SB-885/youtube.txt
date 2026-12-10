@@ -1,4 +1,4 @@
-# SB-885 riverplus.com · youtube · https://www.youtube.com/c/RiverplusChannelTH · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-885 riverplus.com · youtube · https://www.youtube.com/c/RiverplusChannelTH · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-09T02:39:52+00:00	Application : Counting & Sorting เพิ่มประสิทธิภาพการตรวจนับและคัดแยกสินค้า	https://www.youtube.com/shorts/HO2wMv-wzjg
 2026-12-09T02:31:14+00:00	Application : Counting & Sorting เพิ่มประสิทธิภาพการตรวจนับและคัดแยกสินค้า	https://www.youtube.com/watch?v=FPXm_86J7-Y
 2026-11-20T07:01:03+00:00	Milesight 4G Router เลือกรุ่นไหนดี? เปรียบเทียบ 3 รุ่น UR32S, UR32 และ UR35	https://www.youtube.com/watch?v=Zv2o2C58h0M

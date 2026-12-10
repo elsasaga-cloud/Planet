@@ -1,4 +1,4 @@
-# SB-479 ezy.hr · home · https://ezy.hr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-479 ezy.hr · home · https://ezy.hr/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 EZY Infotech d.o.o.
 PRIJAVA
 *
@@ -47,7 +47,6 @@ DDRAM-DDR5 6000
 DDRAM-DDR5 6400
 DDRECC-DDR5
 Matične Ploče
-Intel CPU onboard
 Socket AM4
 Socket LGA2066
 Socket LGA1700

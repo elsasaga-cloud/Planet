@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blogs
 Products
 DW Ai
@@ -359,6 +359,10 @@ Blogs
 2025
 2024
 2023
+12/09/2026
+Would You Know If a Dock Camera Stopped Recording?
+The dock camera shows a clear live picture at the start of the shift. Later, when a supervisor checks an incident, the recording stops an hour before it happened. Both observations can be true: a live view tells you what the camera sees now, not what the system saved earlier.Start with a dock [...]
+Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Markets
 12/07/2026
 Can the Receiving Team Open the Video You Sent?
 div.mt-20:has(> img.bg[src$="/20261207085024dp747425088.png"]) { display:none; } A pallet leaves the shipping dock upright. It arrives with a crushed corner. The receiving team asks for video. Your warehouse has two camera views, but the file you send needs software they don’t have. Now every [...]
@@ -390,7 +394,4 @@ The doors are locked, the lights are on a timer and most employees are away. If 
 Posted by: Mark Espenschied in Educational, Technology, Thought Leadership
 11/16/2026
 Can Your Warehouse Video Follow a Shipment from Dock to Door?
-Connected views of receiving, staging and loading help teams trace a shipment through the warehouse.A shipment is short. The paperwork says the cartons left the building, but the customer reports something different. Can your team follow those cartons through picking, staging and loading—or [...]
-Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Markets
-11/11/2026
-Could Your Facility's Video Follow an Incident from Start to Fini
+Connected vi

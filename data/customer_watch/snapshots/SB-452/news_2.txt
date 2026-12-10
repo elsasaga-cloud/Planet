@@ -1,4 +1,4 @@
-# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-10T17:00:03Z · HTTP 200
 ESP | Latest News
 Scolmore Group Sites
 Click
@@ -131,15 +131,14 @@ of
 232
 results
 No events found.
-Scolmore Group
 Ovia
 Elucian
+Scolmore Group
 ESP
 External Sales
 Technical/Quality
 Operations Warehouse - Scolmore
 IT
-Operations - Warehouse
 View vacancy's with other Scolmore Group companies or departments
 Prev
 Next
@@ -150,8 +149,12 @@ Showing -
 to
 12
 of
-14
+16
 results
+Area Sales Manager - Essex & East Anglia
+Find out more
+Area Sales Manager - South Central
+Find out more
 Group Key Account & Specification Manager - Northern Ireland
 Find out more
 Product Design Engineer
@@ -172,10 +175,6 @@ Area Sales Manager - East Midlands
 Find out more
 Group Key Accounts & Specification Manager - South West & South Wales
 Find out more
-Operations Manager
-Find out more
-Group Specification Manager - London
-Find out more
 Prev
 Next
 1
@@ -185,7 +184,7 @@ Showing -
 to
 12
 of
-14
+16
 results
 Your trusted partner for innovative and advanced fire &
 security solutions, ensuring protection, peace of mind,

@@ -1,4 +1,4 @@
-# SB-1046 ivolta.pl · home · https://ivolta.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1046 ivolta.pl · home · https://ivolta.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Systemy alarmowe i monitoringu CCTV | iVolta.pl Logowanie
 ×
 22 295 06 06
@@ -58,24 +58,24 @@ Centrala pożarowa EN54 Fire Hub (8EU) PL BLACK AJAX
 3 665,40 zł brutto
 Dostępność: Na zamówienie
 Dodaj do koszyka
-CZUJKA POGODOWA DESZCZ-WIATR CDW-04 AFG
-1 168,50 zł brutto
+Autonomiczna czujka dymu, bateria 9V SHS-05 SAFEMI
+39,36 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Moduł interfejsu IO - 2 wejścia 1 wyjście FLM-430-I2M1 BOSCH
-1 316,10 zł brutto
+Bezprzewodowa dualna czujka ruchu z kamerą AOCAM-210 SET (Outdoor Motion Detector Cam SET) SATEL
+1 014,75 zł brutto
+Dostępność: Na zamówienie
+Dodaj do koszyka
+Zestaw sys. alarm.: PRF16LTE, ANT-LTE-I, OPU-4 P PERFECTA 16 LTE SET-A SATEL
+662,97 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Moduł interfejsu IO - 4 wejścia 2 wyjścia FLM-430-I4R2 BOSCH
 1 585,47 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Zestaw sys. alarm.: PRF16LTE, ANT-LTE-I, OPU-4 P PERFECTA 16 LTE SET-A SATEL
-662,97 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
-H01Z1Z1-U B2ca LSZH, SA-YTDY 8x0.5, 100m YTDY 8x05 B2ca (100m) SATEC
-418,20 zł brutto
+Moduł interfejsu IO - 2 wejścia 1 wyjście FLM-430-I2M1 BOSCH
+1 316,10 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Akademia zabezpieczeń – szkolenia
@@ -92,6 +92,10 @@ Dzień Otwarty Hikvision - Poznań
 Sprawdź
 Promocje
 zobacz wszystkie
+Przycisk wyjścia podtynkowy YPW6DPL YOTOGI
+141,45 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
 Stacja wewnętrzna 2-Wire, ekran 7 ", biała DS-KH6320-WTE2-W HIKVISION
 613,77 zł brutto
 Dostępność: Dostępny
@@ -100,18 +104,14 @@ Konwerter wyjściowy AVIO analog/Dante (1-kanałowy) ADP-DAO-0X1 MONACOR
 1 665,42 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Przycisk wyjścia podtynkowy YPW6DPL YOTOGI
-141,45 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
 Wyprzedaże
 zobacz wszystkie
-Programator do programu300,PCRS-232+USBsieć RS-485 IPC/301LR-PC CAME
-1 843,77 zł brutto
-Dostępność: Dostępny
-Dodaj do koszyka
 Wzmacniacz DSP PLENA MATRIX 220W, 4 kanały, OUTLET PLM-4P220 BOSCH
 4 797,00 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Programator do programu300,PCRS-232+USBsieć RS-485 IPC/301LR-PC CAME
+1 843,77 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
 Terminal rozpoznawania twarzy, pomiar temperatury YTT-301 YOTOGI
@@ -120,29 +120,29 @@ Dostępność: Dostępny
 Dodaj do koszyka
 W zestawie taniej
 zobacz wszystkie
-Zestaw wideodomofonowy Genway ZZF-S7V11-2W GENWAY
-1 999,00 zł brutto
-Dostępność: Na zamówienie
-Dodaj do koszyka
-Zestaw 10 x MC 470 ZZ_10x_MC 470 ALARMTECH
-821,64 zł brutto
-Dostępność: Na zamówienie
-Dodaj do koszyka
-Zestaw do monitoringu ZZUNV_4 UNIVIEW
-769,99 zł brutto
-Dostępność: Na zamówienie
-Dodaj do koszyka
-Gotowy zestaw do monitoringu Tavio ZZTAVIO_39 TAVIO
-509,00 zł brutto
+Radiolinia dwukanałowa TI-982 YOTOGI
+159,90 zł brutto
 Dostępność: Dostępny
 Dodaj do koszyka
-Zestaw do monitoringu ZZUNV_6 UNIVIEW
-769,99 zł brutto
-Dostępność: Na zamówienie
+Gotowy zestaw do monitoringu Tavio ZZTAVIO_44 TAVIO
+309,00 zł brutto
+Dostępność: Dostępny
 Dodaj do koszyka
 Gotowy zestaw do monitoringu Tavio ZZTAVIO_43 TAVIO
 1 279,00 zł brutto
 Dostępność: Na zamówienie
+Dodaj do koszyka
+Zestaw wideodomofonowy jednorodzinny+ latarka ZZ_GUARDO_LT9 ORNO
+1 843,77 zł brutto
+Dostępność: Dostępny
+Dodaj do koszyka
+Zestaw wideodomofonowy Genway ZZF-S7V11-2W/B GENWAY
+1 999,00 zł brutto
+Dostępność: Na zamówienie
+Dodaj do koszyka
+Zestaw 2xZW600 i 2xAPWK-LED ZZ_2xZW600_2xAPWK-LED YOTOGI
+847,47 zł brutto
+Dostępność: Dostępny
 Dodaj do koszyka
 Zostań naszym
 partnerem handlowym!
@@ -150,6 +150,9 @@ Odkrywaj z nami systemy zabezpieczeń i zamawiaj produkty w cenach hurtowych! Je
 Dowiedz się więcej
 Producenci
 Aktualności produktowe
+Jeszcze lepsza dostępność produktów TP-Link – sprawdzaj stany w magazynach zewnętrznych!
+Od dziś przy produktach TP-Link znajdziesz informację nie tylko o naszym bieżącym stanie, ale również o dostępności towaru w magazynie zewnętrznym.
+Czytaj więcej
 Nowa seria sterowników radiowych SATEL RX2 już w iVolta.pl
 Oferta iVolta.pl została rozszerzona o nową serię sterowników radiowych SATEL RX2. Seria RX2 została przygotowana z myślą o instalacjach wymagających wygodnego i niezawodnego sterowania radiowego
 Czytaj więcej
@@ -158,9 +161,6 @@ Jeszcze więcej rozwiązań do budowy profesjonalnych sieci strukturalnych! Rozw
 Czytaj więcej
 Elektroniczne depozytory kluczy ROGER
 Oferta została rozszerzona o elektroniczne depozytory kluczy ROGER z rodziny RKD32-SE. To rozwiązania przeznaczone do bezpiecznego przechowywania, wydawania oraz monitorowania obiegu kluczy w obiekcie.
-Czytaj więcej
-Rozpoczynamy współpracę z Cobi Cabling
-Poszerzamy ofertę iVolta.pl o kolejną markę. Rozpoczynamy współpracę z Cobi Cabling , producentem rozwiązań przeznaczonych do budowy infrastruktury sieciowej i teleinformatycznej.
 Czytaj więcej
 Zobacz wszystkie
 Dlaczego zakupy na ivolta.pl
@@ -249,7 +249,4 @@ Więcej informacji uzyskasz tutaj .
 Informacja systemowa
 Niniejszym informujemy, iż pobranie faktury korygującej w formie elektronicznej przez Klienta poprzez kliknięcie w link "Tak potwierdzam", jest równoznaczne z potwierdzeniem przez Klienta otrzymania przedmiotowej faktury. Dziękujemy i zapraszamy do ewentualnego kontaktu pod numerem 22 295 06 06.
 Nie zgadzam się Tak potwierdzam
-Drogi Użytkowniku!
-×
-Dziękujemy za udział w promocji. Twój kod zostanie aktywowany w koszyku.
-Zgad
+Drogi Uż

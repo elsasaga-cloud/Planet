@@ -1,4 +1,4 @@
-# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 News - CXR
 Smart Solutions for Smart Networks
 Toggle navigation
@@ -70,65 +70,57 @@ Application notes
 Drivers and software
 User manuals
 ×
-Login
-Password
-Login Forgot your password Register
-Login
-New password
-New password (x2)
-Change my password
 Home
 News
 Should we deploy fiber optics everywhere, or make the most of the networks already in place?
 08/12/2026
 “Should fiber optics be deployed everywhere, or should we make the most of existing networks? How can infrastructure be modernized while keeping costs under control?”
 At the 54th edition of the @Mobil'in Pulse Congress, the organizers invited @Delphine Fleury to present CXR’s expertise in the field of urban mobility.
-For over 50 years, our French SME, based in the Eure-et-Loir department,...
+For over 50 years, our French SME, based in the Eure-et-Loir...
 Read More
 CXR is opening a new chapter in its history
 01/12/2026
 By joining the SLAT group, CXR becomes part of an ambitious French industrial project, built on complementary expertise and a long-term vision.
 This new phase strengthens the long-term viability of our business and is accompanied by three clear priorities:
-• Preserve and develop the areas of expertise that constitute CXR’s strengths, as well as our close relationships with our clients.•...
+• Preserve and develop the areas of expertise that constitute CXR’s strengths, as well as our close relationships with our clients. •...
 Read More
 CXR will be present at the 54th @Mobil'in Pulse Congress on January 19 and 20, 2027!
 26/11/2026
 A must-attend event for stakeholders in the smart mobility sector, this gathering will bring together local authorities, integrators, and industry players, all centered around a key, unifying theme:
 the resilience, sobriety, and sustainability of mobility systems.
-As a French designer and manufacturer of transmission and communication equipment for mission-critical networks, @CXR Networks...
+As a French designer and manufacturer of transmission and communication equipment for mission-critical networks, @CXR...
 Read More
 Video surveillance (CCTV): the camera captures the image, but it is the network that ensures security
 17/11/2026
 Video surveillance (CCTV): the camera captures the image, but it is the network that ensures security.
 Significant investments are often made in high-definition cameras and intelligent video analytics, while the most critical link—the network infrastructure that carries the images—is overlooked.
-In demanding environments (industrial sites, transport, energy infrastructure, public facilities),...
+In demanding environments (industrial sites, transport, energy infrastructure, public...
 Read More
 Does your critical network operate with precise time synchronization?
 03/11/2026
 VCL-2156
 In mission-critical environments—from 5G telecommunications and IEC 61850 Smart Grids to intelligent transport systems and financial trading—precise time synchronization isn't optional. It’s vital.
 Introducing the CXR VCL-2156
-The next-generation Primary Reference Clock (PRC G.811), IEEE 1588v2 PTP Grandmaster, and high-capacity NTP Server engineered for uncompromised network...
+The next-generation Primary Reference Clock (PRC G.811), IEEE 1588v2 PTP Grandmaster, and high-capacity NTP Server engineered for uncompromised...
 Read More
 Connecting your industrial equipment has never been easier!
 20/10/2026
 Whether your installations are stationary or mobile, ensuring continuity of service and protecting your workflows remain absolute priorities in the field.
 Discover the RTDI-402 from CXR Networks, an industrial 4G router built for demanding environments:
-Universal connectivity: provides a link between your serial (RS232/RS485), Ethernet, and Wi-Fi equipment, with 4G/LTE connectivity.
-Data...
+Universal connectivity : provides a link between your serial (RS232/RS485), Ethernet, and Wi-Fi equipment, with 4G/LTE connectivity....
 Read More
 SWMD-H-16TG-4GSF-4SFP+ Managed Switch
 06/10/2026
 10G power at the heart of your networks.
 Discover the CXR SWMD-H-16TG-4GSF-4SFP+ industrial switch—a high-performance interconnect solution designed for critical infrastructure and extreme environments!
-Whether for the energy sector (smart grids, substations), transportation, urban video surveillance, or general industry, this ultra-rugged switch ensures massive throughput and absolute...
+Whether for the energy sector (smart grids, substations), transportation, urban video surveillance, or general industry, this ultra-rugged switch ensures massive throughput and...
 Read More
 A double success for CXR!
 25/09/2026
 We are proud to announce the renewal of our ISO 9001 and ISO 14001 certifications.
 Beyond mere auditing, these renewals demonstrate our commitment to high standards in our day-to-day operations:
-ISO 9001 (Quality Management): ensuring customer satisfaction, the continuous improvement of our processes, and service excellence.
-ISO 14001 (Environmental Management): managing our environmental...
+ISO 9001 (Quality Management) : ensuring customer satisfaction, the continuous improvement of our processes, and service excellence.
+ISO 14001 (Environmental Management):...
 Read More
 CXR joins LA FRENCH FAB
 08/09/2026
@@ -142,7 +134,7 @@ Optimize your industrial deployments (video surveillance, IoT, Smart City) with 
 Key benefits for your budgets:
 Hardware savings: Integrated voltage booster (12/24V to PoE+). No need to purchase expensive 48V power supplies.
 Simplified installation: Compact DIN-rail form factor. Reduces cabinet size and labor time.
-Maximum reliability:...
+Maximum...
 Read More
 1
 2

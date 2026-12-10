@@ -1,7 +1,7 @@
-# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Security Equipment Suppliers South Africa | CCTV, Access Control & Alarms
 Skip to content
-DECEMBER SHUTDOWN: Kindly note that Security Warehouse will be closed from 23rd December to 4 January 2027.
+Kindly note that Security Warehouse will be closed from 24 December and reopen on the 4th of January 2027.
 Facebook-f
 Linkedin-in
 Youtube
@@ -366,7 +366,7 @@ We’ve Got You Covered! Complete Solution Design, Setup & Training!
 🔐 Comprehensive Security Solutions, Tailored for You! 🔐 At Security Warehouse, we don’t just sell products – we design complete solutions! From on-site security assessments to technical consulting, site drawings,
 Read more
 Weekly Mailer / WhatsApp
-Phone
+URL
 This field is for validation purposes and should be left unchanged.
 Name & Surname (Required)
 Company (Required)
@@ -438,7 +438,7 @@ Copyright © 2021 Security & Communication Warehouse, All Rights Reserved | Priv
 Powered by
 Request the Security Warehouse Retail Price List
 Complete the form below and one of our representatives will email you the latest retail price list.
-LinkedIn
+Phone
 This field is for validation purposes and should be left unchanged.
 Full Name
 Company

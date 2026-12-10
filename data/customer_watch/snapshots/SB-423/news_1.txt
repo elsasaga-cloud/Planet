@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-10T17:00:03Z · HTTP 200
 Toutes les actualités d'ES France : Nouveaux et focus produits
 Close
 Menu
@@ -321,14 +321,21 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+Edge AI industriel : embarquez l’intelligence artificielle au cœur de vos équipements
+Associez intelligence artificielle embarquée, vision multicaméra et connectivité industrielle avec l’AIBOX-9075 de...
 Eaux souterraines : mesure, surveillance et inspection des forages
 Surveillez les nappes phréatiques, mesurez les lixiviats, détectez les hydrocarbures et inspectez vos forages avec...
 Comment choisir un générateur de signaux RF ?
 Comprenez l’influence de la modulation IQ, du bruit de phase et de la distorsion sur vos mesures RF grâce au guide...
-Commutateurs RF Qorvo : haute linéarité jusqu'à 10 GHz
-Les commutateurs RF absorptifs SPDT et SP4T de Qorvo pour les systèmes de radiocommunication, les drones et les...
 Actualités
-Il y a 1454 Actualités.
+Il y a 1455 Actualités.
+Edge AI industriel : embarquez l’intelligence artificielle au cœur de vos équipements
+Posté le: 09/12/26
+|
+Catégories:
+Actualités , MOBILITÉ & SYSTÈMES EMBARQUÉS
+Associez intelligence artificielle embarquée, vision multicaméra et connectivité industrielle avec l’AIBOX-9075 de Firefly, équipé du Qualcomm Dragonwing IQ-9075.
+Lire plus
 Eaux souterraines : mesure, surveillance et inspection des forages
 Posté le: 09/12/26
 |
@@ -391,13 +398,6 @@ Posté le: 30/11/26
 Catégories:
 Actualités , BIO-TESTS & INDUSTRIES
 Nettoyeurs plasma Harrick Plasma jusqu'à 45 W, les systèmes de contrôle des gaz, les pompes à vide et les chambres de traitement Pyrex.
-Lire plus
-Câbles coaxiaux et rayonnants SPINNER : optimisez vos infrastructures RF et communications critiques
-Posté le: 27/11/26
-|
-Catégories:
-Actualités , RF & HYPERFREQUENCES
-Optimisez la transmission RF et la couverture radio de vos tunnels, bâtiments et infrastructures avec les câbles coaxiaux et rayonnants SPINNER.
 Lire plus
 1
 2

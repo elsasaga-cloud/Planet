@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,41 +41,42 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-DEYE Solární hybridní bazénové čerpadlo
-17 585 Kč bez DPH
-21 278 Kč s DPH
-Seagate HDD Barracuda, 3.5", 24TB, 512e, SATA
-22 391 Kč bez DPH
-27 093 Kč s DPH
-Cudy M1300S Wi-Fi Mesh System, AC1200, 3 pack
-2 939 Kč bez DPH
-3 556 Kč s DPH
-Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
-Ubiquiti UniFi patch kabel, 1m, Cat5e, černý, 24 pack
-1 980 Kč bez DPH
-2 396 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2083G2-LI2U(4mm), 8Mpx, 4mm, AcuSense
-Hikvision DS-K7M106-D0E, Bezkontaktní identifikační Desfire EV2 karta, 13.56 MHz
-Hikvision IP bullet kamera DS-2CD2T43G2-2LI(2.8mm), 4Mpx, 2.8mm, 60m LED/IR, AcuSense
-SanDisk High Endurance Micro SDXC 64GB + SD adaptér
-713 Kč bez DPH
-863 Kč s DPH
-TP-Link Tapo HB112, Sada 2 solárních kamer C600 + hub H500, 3Mpx
-7 851 Kč bez DPH
-9 499 Kč s DPH
-Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1550/Rx1490nm, 80km, 1x LC, DDM
-4 124 Kč bez DPH
-4 990 Kč s DPH
-Cudy M1300S Wi-Fi Mesh System, AC1200, 2 pack
-1 926 Kč bez DPH
-2 330 Kč s DPH
-Luxmetr měřič intenzity světla Peakmeter PM6612/MS6612/R212A
-700 Kč bez DPH
-847 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2743G2-LIZS2U(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, AcuSense, Černá
+Hikvision IP bullet kamera DS-2CD1T47G3-LIU(2.8mm), 4Mpx, 2.8mm, ColorVu 3.0
+Hikvision IP turret hybrid kamera DS-2CD1323G3-LIU(2.8mm), 2Mpx, 2.8mm
+Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 30m
+680 Kč bez DPH
+823 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2123G2-LIS2U(2.8mm)(BLACK), 2Mpx, 2.8mm, AcuSense, Černá
+Hikvision IP bullet kamera DS-2CD2T83G2-2LI(2.8mm), 8Mpx, 2.8mm, 60m LED/IR, AcuSense
+TP-Link UH5010C Dokovací stanice 5v1, USB-C, 4K, 140W
+610 Kč bez DPH
+738 Kč s DPH
+TP-Link Tapo RVA110, Náhradní sada pro Tapo robotické vysavače Tapo
+1 464 Kč bez DPH
+1 771 Kč s DPH
+SanDisk Extreme PRO Micro SDXC 512GB + SD adaptér
+3 964 Kč bez DPH
+4 797 Kč s DPH
+Teltonika TeltoCharge Držák kabelu na zeď pro elektronabíječku EVC2
+428 Kč bez DPH
+518 Kč s DPH
+WD RED Pro NAS (6FFBX), 3.5", 4TB
+5 822 Kč bez DPH
+7 045 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 3m, 50 pack
+2 889 Kč bez DPH
+3 496 Kč s DPH
+Hikvision IP mini dome hybrid kamera DS-2CD2583G2-LIS2U(2.8mm), 8Mpx, 2.8mm, AcuSense
+Hikvision IP bullet kamera DS-2CD1047G3-LIU(2.8mm), 4Mpx, 2.8mm, ColorVu 3.0
+Ubiquiti UniFi patch kabel, 3m, Cat5e, bílý
+143 Kč bez DPH
+173 Kč s DPH
+Lexar Micro SDXC 256GB BLUE PLUS
+1 562 Kč bez DPH
+1 890 Kč s DPH
 Aktuality
 Vánoční otevírací doba
-07.12.2026
+Top novinka
 23.12.
 Středa
 -
@@ -104,6 +105,9 @@ zavřeno
 Pondělí
 zavřeno
 Od 5. 1. 2027 jsme vám opět k dispozici v běžné provozní době –. Přejeme vám krásné Vánoce a úspěšný nový rok!
+Online školení Omada akademie 17.12.2026
+10.12.2026
+Ve čtvrtek 17. prosince 2026 proběhne poslední letošní online školení Omada akademie Lite. Od do se na Zoomu seznámíte s partnerským programem TP-Link, základy Wi-Fi a řešením Omada. Čeká vás také praktická ukázka konfigurace sítě v Omada kontroleru. Od do můžete v tréninkovém portálu absolvovat zkoušku OCNA Wireless. Na školení a zkoušku se přihlaste samostatně .
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026
 Zvyšte rychlost, stabilitu a dostupnost internetového připojení s technologií Teltonika WANplex. Řešení kombinuje mobilní, optické i další WAN linky do jednoho logického spojení a využívá jejich společnou kapacitu. Okamžitý failover zajišťuje kontinuitu provozu i při výpadku některé z linek. Díky bonding serveru a centrální správě přes RMS je vhodné pro podnikové sítě, dopravu i kritické aplikace vyžadující nepřetržitou konektivitu.
@@ -125,9 +129,6 @@ CLAIRÉ vidí to, co vaše smysly neodhalí. Sleduje CO2, prachové částice (P
 Kritická bezpečnostní aktualizace pro MikroTik RouterOS
 09.09.2026
 MikroTik vydal mimořádné bezpečnostní aktualizace RouterOS kvůli závažné zranitelnosti, která může ohrozit zařízení s management službami dostupnými z internetu, zejména SSH. Oprava je součástí verzí 7.24.2, 7.23.4, 6.49.21 a novějších. Správcům doporučujeme aktualizaci neodkládat a současně omezit přístup k administraci pouze z důvěryhodných sítí.
-DEYE hybridní měnič 125 kW je tu!
-03.09.2026
-Představujeme nejvýkonnější hybridní měnič DEYE s výkonem až 125 kW, určený pro vysokonapěťové baterie (160–1000 V). Nabízí špičkovou účinnost až 98,7 %, podporu až 20 stringů, pokročilé vzdálené řízení i možnost paralelního provozu až 10 systémů. Ideální řešení pro náročné komerční a průmyslové instalace. První kusy očekáváme skladem už za necelé 2 měsíce.
 Další aktuality
 Zastoupené značky
 Represented brands

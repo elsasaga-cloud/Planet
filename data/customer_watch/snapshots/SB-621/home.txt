@@ -1,4 +1,4 @@
-# SB-621 lanshack.com · home · https://www.lanshack.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-621 lanshack.com · home · https://www.lanshack.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Fiber Optic Cable & Copper Wire Assemblies | ISO 9001 Certified
 Custom Cable Manufacturing in the USA Since 1997
 Home of
@@ -368,7 +368,6 @@ back
 12 Strand
 18 Strand
 24 Strand
-36 Strand
 48 Strand
 Multimode OM3 50/125
 back
@@ -808,4 +807,5 @@ back
 2 Fiber Outdoor Armored
 4 Fiber Outdoor Armored
 6 Fiber Outdoor Armored
-8 Fiber Outdoor Arm
+8 Fiber Outdoor Armored
+10 Fi

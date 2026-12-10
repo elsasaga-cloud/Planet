@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-08T14:00:17+00:00	Modbus Nedir? İki PLC Birbiriyle Nasıl Haberleşir?	https://www.youtube.com/shorts/6HFF3sbbmIo
 2026-12-06T14:00:03+00:00	Acil Stop PLC İle Yapılır mı? Neden Standart PLC'ye Bırakılmaz?	https://www.youtube.com/shorts/VWWlF6NyJGw
 2026-12-04T14:00:30+00:00	PLC Mühürleme Nedir? Start Bırakılınca Motor Neden Durmaz?	https://www.youtube.com/shorts/HKm9Em7fy8k

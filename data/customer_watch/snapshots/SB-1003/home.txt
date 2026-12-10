@@ -1,4 +1,4 @@
-# SB-1003 aplusnet.de · home · https://aplusnet.de/ · fetched 2026-12-09T15:06:35Z · HTTP 403
+# SB-1003 aplusnet.de · home · https://aplusnet.de/ · fetched 2026-12-10T17:00:03Z · HTTP 403
 Attention Required! | Cloudflare
 Please enable cookies.
 Sorry, you have been blocked
@@ -10,6 +10,6 @@ You can email the site owner to let them know you were blocked. Please include w
 Cloudflare
 •
 Click to reveal
-20.169.98.222
+3.42.157.136
 •
 Performance & security by Cloudflare

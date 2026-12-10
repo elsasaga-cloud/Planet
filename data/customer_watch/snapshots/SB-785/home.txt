@@ -1,4 +1,4 @@
-# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Smart Systems | Online Computer Store in Amman
 Welcome visitor you can login or create an account .
 Home
@@ -366,13 +366,9 @@ JOD 209 . 00
 Earning In Reward Points:
 64
 Brother DCP-T530DW Ink Tank All-in-one Color printer (Print, Copy, Scan) with Wireless & Duplex
-JOD 149 . 00
+JOD 159 . 00
 Earning In Reward Points:
-38
-Bosto T640K Graphics Pen Tablet with 16K Pressure Battery-Free Stylus – 6 x 4 inch / USB-C
-JOD 43 . 00
-Earning In Reward Points:
-0
+58
 APC BVX1600LI Back UPS 1600VA 900W UPS Battery Backup & Surge Protector
 JOD 135 . 00
 Earning In Reward Points:
@@ -407,6 +403,10 @@ Earning In Reward Points:
 0
 Vention Cat6 UTP Patch Cable 15M Black
 JOD 10 . 00
+Earning In Reward Points:
+0
+Vention Cat6 UTP Patch Cable 10M Black
+JOD 8 . 00
 Earning In Reward Points:
 0
 Trending

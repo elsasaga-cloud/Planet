@@ -1,4 +1,4 @@
-# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Shop4Power - Power Supply, Switches & Planet Ethernet Specialist
 Ga naar inhoud
 Morgen verzonden
@@ -211,9 +211,9 @@ UPS-batterij
 72V 1
 12V 15
 6V 1
-12V 15
-24V 2
 12V 20
+24V 2
+12V 25
 24V 11
 36V 1
 48V 4

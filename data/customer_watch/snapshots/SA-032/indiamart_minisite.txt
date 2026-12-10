@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,22 +8,21 @@ Payment Protected
 Call 08047641506 89% Response Rate
 SEND EMAIL
 X
-STS 27 INCH INDUSTRIAL TOUCH MINITOR Price: ₹ 35,000 / Piece
+INDUSTRIAL EMBEDDED BOX PC FWA 5104 Price: ₹ 24,000 / Piece
 Get Best Quote
-STS HDMI INPUT + HDMI OUTPUT 32 INCH ANDROID ALL IN ONE Price: ₹ 48,500 / Piece
+EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
 Get Best Quote
-15 Inch VGA Input LCD Monitor Industrial Use Monitor Price: ₹ 45,000 / Piece
+GPIO Industrial PC Price: ₹ 50,000 / Piece
 Get Best Quote
-STAINLESS STEEL IP65 KEYBOARD WITH TRACK BALL Price: ₹ 12,500 / Piece
+C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER Price: ₹ 1.50 Lakh / Piece
 Get Best Quote
-Brand name: STS MODEL NO: STS-IMTKB-65 USAGE: INDUSTRIAL/MEDICAL ...
-STS 21.5 INCH FULLY WATERPROOF MONITOR Price: ₹ 69,000 / Piece
+STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX PC Price: ₹ 90,000 / Piece
 Get Best Quote
-STS 15 Inch DVI-D Interface Industrial Display Price: ₹ 32,000 / Piece
+STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch Price: ₹ 32,750 / Piece
 Get Best Quote
-Waterproof Full-Size Industrial Metal Keyboard with Trackball Wired Keypad Price: ₹ 22,000 / Piece
+FZ55 Panasonic Toughbook Rugged Laptop 13th Generation Price: ₹ 1.90 Lakh / Piece
 Get Best Quote
-1 5 .1 INCH XGA Capacitive Touch Screen Monitor Price: ₹ 25,000 / Piece
+STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP Price: ₹ 5.95 Lakh / Piece
 Get Best Quote
 About Us »
 Corporate Video
@@ -44,22 +43,22 @@ Rugged Computer
 Industrial Grade Mother Board
 Single Board Computer
 MEDIA CONVERTER
+ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 Rugged Tablet
 Protocol Converter
-ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 Tough Book Panasonic
-INDUSTRIAL MONITOR
 Industrial Grade Ethernet Switch
 RACK MOUNT CHASSIS
+INDUSTRIAL MONITOR
 Network Switch
+Embedded Industrial BOX PC
 KVM Console
 Industrial POE Switch
-Embedded Industrial BOX PC
 Unmanaged Industrial Grade Ethernet Switch
 INDUSTRIAL EMBEDDED BOX PC
-Industrial Keyboard
 Industrial Ethernet Switches
 mini-ITX Industrial Grade Mother Board
+Industrial Keyboard
 INDUSTRIAL Embedded Computer
 Network Appliance Processor
 IOT GATEWAY
@@ -68,65 +67,64 @@ Modules
 INDUSTRIAL MOTHER BOARD
 ABB PRODUCTS
 HMI
-Computer Mouse
 COM Express Carrier Board
 Profinet Switch
-Sensors
-Lite Managed Switch
-Toughpad Panasonic
 Human Machine Interface
-Fiber Optic Converter
-Gps Antenna
+Lite Managed Switch
+Computer Mouse
+Toughpad Panasonic
 PLC System
+Fiber Optic Converter
 Intelligent Transportation Processor
-SENSOR
+Gps Antenna
 Lcd Monitor
 Fiber Media Converter
 Poe Switch
 MODULAR EMBEDDED IPC
 INDUSTRIAL TOUCH PANEL PC
-Mobile Terminal
 KIOSK
 Industrial Android Poe Tablet
 Networking Motherboard
-Touch Screen Monitor
 Vga Extender
+Mobile Terminal
 HART Gateway
+Touch Screen Monitor
 COM express Module
 Wifi Router
+Sensors
 Switch Mode Power Supply
-Poe Injector
-RUGGED MILITARY DISPLAY
+SENSOR
 Touch Screen Panel
-Keyboard
-Flat Panel Display
 embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
+Poe Injector
+Home Appliances
+RUGGED MILITARY DISPLAY
+Keyboard
+Flat Panel Display
 INDUSTRIAL SWITCH
-Computer Servers
 ATM KEYPAD
 KVM EXTENDER
-Mobile Computer
 Control Card
 5G SIM DONGLE WITH DUAL SIM
 Ethernet Adapter
-Home Appliances
+Computer Servers
 PCI
 Profibus Connectors
 Computer Power Supply
 Control Panel
 New Items
 Contact Us
-STS 27 INCH INDUSTRIAL TOUCH MINITOR
-STS HDMI INPUT + HDMI OUTPUT 32 INCH ANDROID ALL IN ONE
-15 Inch VGA Input LCD Monitor Industrial Use Monitor
-STAINLESS STEEL IP65 KEYBOARD WITH TRACK BALL
-STS 21.5 INCH FULLY WATERPROOF MONITOR
-STS 15 Inch DVI-D Interface Industrial Display
-Waterproof Full-Size Industrial Metal Keyboard with Trackball Wired...
-1 5 .1 INCH XGA Capacitive Touch Screen Monitor
+INDUSTRIAL EMBEDDED BOX PC FWA 5104
+EMBEDDED COMPUTING PRODUCTS PORTWELL
+GPIO Industrial PC
+C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER
+STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX...
+STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch
+FZ55 Panasonic Toughbook Rugged Laptop 13th Generation
+STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP
 About Company
 Nature of Business Manufacturer
 GST Registration Date 20-01-2019
@@ -146,7 +144,7 @@ STS-SBC-12GNSS Industrial Single Board Computer Nano-ITX
 Get Best Quote
 FUDA2 Series - Multi-Touch Panel PC
 Get Best Quote
-Industrial Box PC , Compact Embedded IPC
+STS 23.6 INCH INDUSTRIAL TOUCH PANEL PC
 Get Best Quote
 Watch More Videos
 Tell Us What Are You Looking For ?

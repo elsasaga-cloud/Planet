@@ -1,4 +1,6 @@
-# SB-1090 tramaweb.com.br · youtube · https://www.youtube.com/user/tramacomunicacao · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1090 tramaweb.com.br · youtube · https://www.youtube.com/user/tramacomunicacao · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T12:00:29+00:00	O que é AI slop e como afeta a reputação das marca?	https://www.youtube.com/shorts/FtZ-EUpC5aA
+2026-12-09T17:06:33+00:00	Como os algoritmos influenciam a opinião sobre sua marca?	https://www.youtube.com/shorts/llRpWqG0haE
 2026-12-08T12:00:37+00:00	Sua marca precisa participar de todas as trends das redes sociais?	https://www.youtube.com/shorts/pz7YIJVeO20
 2026-12-07T12:00:08+00:00	O que esperar de uma boa agência de comunicação?	https://www.youtube.com/shorts/1mf_DwovtEU
 2026-12-04T12:00:32+00:00	Como melhorar a Comunicação Interna na prática?	https://www.youtube.com/shorts/O57__eneAkA
@@ -12,5 +14,3 @@
 2026-10-02T18:09:00+00:00	SENAC no SBT Brasil | Assessoria de imprensa	https://www.youtube.com/watch?v=QlZRI8n4PoI
 2026-10-02T18:08:45+00:00	#VotePelaEducação: como levar educação para o centro da eleição | UNICEF	https://www.youtube.com/watch?v=8ICf7drXKsc
 2026-10-02T18:08:41+00:00	Inclusão da diversidade na prática | Danone	https://www.youtube.com/watch?v=3e9tk-BnYdw
-2026-10-02T18:08:39+00:00	Quem conta a história são os próprios alunos | Case Specialisterne	https://www.youtube.com/watch?v=_esrctFL-Ys
-2026-10-02T18:08:37+00:00	A campanha interna que comunicou um novo propósito global | Boehringer Ingelheim	https://www.youtube.com/watch?v=oYAL-4Y2pNU

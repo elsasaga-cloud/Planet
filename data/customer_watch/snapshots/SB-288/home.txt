@@ -1,4 +1,4 @@
-# SB-288 secomp-international.com · home · https://www.secomp-international.com/en/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-288 secomp-international.com · home · https://www.secomp-international.com/en/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 SECOMP - Your specialist for Network Components, Audio/Video, UPS / Power Supply and IT Accessories - SECOMP International AG
 {
 document.getElementById('cmsmodal').checked = true;

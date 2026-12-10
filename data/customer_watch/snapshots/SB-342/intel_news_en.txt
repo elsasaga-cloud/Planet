@@ -1,7 +1,2 @@
-# SB-342 Sure Transport · intel_news_en · https://news.google.com/rss/search?q=%22SURE24%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-342 Sure Transport · intel_news_en · https://news.google.com/rss/search?q=%22SURE24%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-10T17:00:03Z · HTTP 200
+Thu, 20 Mar 2025 07:00:00 GMT	Bedfordshire fire service enhances safety and operational efficiency with fleet CCTV upgrades - Emergency Services Times	https://news.google.com/rss/articles/CBMi1wFBVV95cUxORnd2ZEs1NHJ4V0RaeHJPWndhckJBZTMybUJ5ZGE4X21nYktocTlHc25veE01UTlXa010MFlVUkljNmJ5ckhRVjBmWENXa3lMa2lEMHVaZ01vbmQyRjhTZTh6bUNDRmJTdkxGX0Jjd3Rqc2cwcVhJc24yNzJveU9USDVWcU02NTNxcW1EcDdnTDJCTjFsOEd3UndteGhEbS1jYjduZE5ERk5tWjVkX3RYcUJ1eVhBWkZwbEpsQzFDRVZWWUZETmdiWHBFWE5FUnpaSFNFd1JuWQ?oc=5

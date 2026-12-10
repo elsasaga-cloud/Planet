@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-10T17:00:03Z · HTTP 200
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 10 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-10/fout-mm-mpo-apc16f-16xlc-pc-b-10-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 7 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-07/fout-mm-mpo-apc16f-16xlc-pc-b-7-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 5 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-05/fout-mm-mpo-apc16f-16xlc-pc-b-5-m-50-om4-bif-base-12-erika-fiolett-elite
@@ -15,7 +15,7 @@
 09.12.2026 13.32.32	Fout SM MPO/APC16(f)-16xLC/UPC B 2 m	https://www.fiberworks.no/fiberworks-as/p-7a1-m3y-mfb16lu-02/fout-sm-mpo-apc16f-16xlc-upc-b-2-m-9-os2-g-dot-657-dot-a1-base-16-gul-elite
 09.12.2026 13.32.31	Fout SM MPO/APC16(f)-16xLC/UPC B 1,5 m	https://www.fiberworks.no/fiberworks-as/p-7a1-m3y-mfb16lu1-dot-5/fout-sm-mpo-apc16f-16xlc-upc-b-1-5-m-9-os2-g-dot-657-dot-a1-base-16-gul-elite
 09.12.2026 13.07.42	Fout SM MPO/APC16(f)-16xLC/UPC Pol B x m	https://www.fiberworks.no/fiberworks-as/p-7a1-m3y-mfb16lu-xx/fout-sm-mpo-apc16f-16xlc-upc-pol-b-x-m-9-os2-g-dot-657-dot-a1-base-16-gul-elite
-07.12.2026 12.29.56	Modul MM 1xMPO/PC24(m)-24LC/PC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-keo4-1m2mu24lu/modul-mm-1xmpo-pc24m-24lc-pc-pol-dot--u-50-om4-bif-mpb4-modul-1x-base-24-elite
+07.12.2026 12.29.56	Module MM 1xMPO/PC24(m)-24LC/PC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-keo4-1m2mu24lu/modul-mm-1xmpo-pc24m-24lc-pc-pol-dot--u-50-om4-bif-mpb4-modul-1x-base-24-elite
 07.12.2026 12.25.21	Modul MM 1xMPO/PC24(m)-24LC/PC Pol. A2	https://www.fiberworks.no/fiberworks-as/mpb4-keo4-1m2ma224lu/modul-mm-1xmpo-pc24m-24lc-pc-pol-dot--a2-50-om4-bif-mpb4-modul-1x-base-24-elite
 07.12.2026 11.44.37	Modul SM 1xMPO/APC24(m)-24LC/APC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2mu24la/modul-sm-1xmpo-apc24m-24lc-apc-pol-dot--u-9-os2-mpb4-modul-1x-base-24-elite
 07.12.2026 11.38.37	Modul SM 1xMPO/APC24(m)-24LC/UPC Pol. U	https://www.fiberworks.no/fiberworks-as/mpb4-kea1-1m2mu24lu/modul-sm-1xmpo-apc24m-24lc-upc-pol-dot--u-9-os2-mpb4-modul-1x-base-24-elite
@@ -61,4 +61,4 @@
 19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-3336/fiberworks-4-ch-dot--compact-dwdm-oadm-c33-c36-drop-and-continue-900-um
 19.11.2026 16.40.33	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-2932/fiberworks-4-ch-dot--compact-dwdm-oadm-c29-c32-drop-and-continue-900-um
 19.11.2026 16.40.33	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-2528/fiberworks-4-ch-dot--compact-dwdm-oadm-c25-c28-drop-and-continue-900-um
-19.11.2026 16.40.33	Fiberwork
+19.11.2026 16.40.33	Fiberwor

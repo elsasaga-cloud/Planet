@@ -1,4 +1,4 @@
-# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-10T17:00:03Z · HTTP 200
 Fri, 04 Dec 2026 19:41:19 +0000	Bulk Ethernet Cable Buyer’s Guide: A 10-Point Checklist to Avoid Fake, CCA and Non-Listed Cable	https://52networks.com/bulk-ethernet-cable-buyers-guide/
 Thu, 03 Dec 2026 15:19:49 +0000	Cat5e vs Cat6 vs Cat6A: Which Ethernet Cable Should You Buy in 2026?	https://52networks.com/cat5e-vs-cat6-vs-cat6a-ethernet-cable/
 Wed, 02 Dec 2026 17:54:20 +0000	Cat6 Plenum Cable 1000ft Cost: 2026 Price Guide	https://52networks.com/cat6-plenum-cable-1000ft-cost/

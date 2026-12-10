@@ -1,4 +1,4 @@
-# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-06	https://www.radwin.com/about
 2026-11-12	https://www.radwin.com/app/suint
 2026-12-06	https://www.radwin.com/become-a-partner
@@ -13,7 +13,7 @@
 2026-03-12	https://www.radwin.com/contact-radwin-certification
 2026-03-12	https://www.radwin.com/contact-request-a-quote
 2026-04-13	https://www.radwin.com/contact-support-request
-2026-12-08	https://www.radwin.com/contactus
+2026-12-10	https://www.radwin.com/contactus
 2026-08-16	https://www.radwin.com/cookie-policy
 2026-10-29	https://www.radwin.com/descubre-qora
 2026-10-25	https://www.radwin.com/employee/form
@@ -56,8 +56,8 @@
 2026-12-06	https://www.radwin.com/seaports-port-automation
 2026-12-06	https://www.radwin.com/seaports-ship-to-shore
 2026-12-06	https://www.radwin.com/smart-cities
-2026-12-06	https://www.radwin.com/smart-cities-public-safety
-2026-12-06	https://www.radwin.com/smart-city-services
+2026-12-09	https://www.radwin.com/smart-cities-public-safety
+2026-12-09	https://www.radwin.com/smart-city-services
 2026-12-06	https://www.radwin.com/solution-template
 2026-12-06	https://www.radwin.com/subscriber-unit-series
 2025-11-02	https://www.radwin.com/terms-of-use
@@ -65,12 +65,12 @@
 2025-11-02	https://www.radwin.com/thank-you
 2025-11-02	https://www.radwin.com/thank-you-form-whitepaper-download
 2026-12-06	https://www.radwin.com/transportation
-2026-12-06	https://www.radwin.com/transportation-connected-rail
-2026-12-06	https://www.radwin.com/transportation-data-offload
-2026-12-06	https://www.radwin.com/transportation-onboard-networks
+2026-12-09	https://www.radwin.com/transportation-connected-rail
+2026-12-09	https://www.radwin.com/transportation-data-offload
+2026-12-09	https://www.radwin.com/transportation-onboard-networks
 2026-12-06	https://www.radwin.com/wincare-academy
-2026-12-06	https://www.radwin.com/wincare-annual-maintenance
-2026-12-06	https://www.radwin.com/wincare-managed-services
+2026-12-09	https://www.radwin.com/wincare-annual-maintenance
+2026-12-09	https://www.radwin.com/wincare-managed-services
 2026-12-06	https://www.radwin.com/wincare-professional-services
 2026-12-06	https://www.radwin.com/wireless-migration
 2026-10-26	https://www.radwin.com/wireless-migration-assessment-form

@@ -1,4 +1,4 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-09T11:22:34+00:00	เบื้องหลังทดสอบ FAT ตู้ควบคุม HMI PLC WECON LX6V | ESO TECH x WAN TECH	https://www.youtube.com/watch?v=ndhuwT5ro2Q
 2026-12-06T06:20:01+00:00	HMI WECON Tutorial EP30 | สร้าง Gauge Meter สำหรับแสดงข้อมูลเพื่อตรวจสอบในรูปแบบเข็มอนาล็อก	https://www.youtube.com/watch?v=zDOueANj7FQ
 2026-12-06T05:52:58+00:00	HMI WECON Tutorial EP29 | สร้าง Bar Chart แสดงผลข้อมูลหลายข้อมูลในรูปแบบกราฟแท่ง	https://www.youtube.com/watch?v=30Y_Me6t_NA

@@ -1,4 +1,4 @@
-# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 4G & 5G Routers, IoT Gateways, Antennas & SIM Cards | The Router Store
 Skip to content Christmas opening: last orders for dispatch before Christmas are 2pm on Wednesday 23 December. We reopen at 9am on Monday 4 January.
 Authorised Teltonika reseller
@@ -195,7 +195,7 @@ Teltonika RUT200 4G LTE Industrial Cellular Router
 Add to basket
 Teltonika RUTX50 eSIM 5G Router
 2 versions available The Teltonika RUTX50 is an industrial 5G router with 5G (up to 3.3Gbps download, 4G fallback), two SIM slots plus eSIM, Wi-Fi 5, five gigabit Ethernet ports, GNSS positioning and digital I/O.
-£ 405.00 ex VAT £ 486.00 inc VAT
+£ 440.00 ex VAT £ 528.00 inc VAT
 Add to basket
 Teltonika RUT901 Industrial 4G LTE Dual SIM Router
 2 versions available The Teltonika RUT901 is an industrial 4G router with 4G LTE Cat 4, two SIM slots, Wi-Fi 4, four Ethernet ports and digital I/O.
@@ -234,7 +234,7 @@ The Teltonika RUTM30 is an industrial 5G router with 5G (up to 3.4Gbps download,
 Add to basket
 Teltonika RUTX50 eSIM 5G Router
 2 versions available The Teltonika RUTX50 is an industrial 5G router with 5G (up to 3.3Gbps download, 4G fallback), two SIM slots plus eSIM, Wi-Fi 5, five gigabit Ethernet ports, GNSS positioning and digital I/O.
-£ 405.00 ex VAT £ 486.00 inc VAT
+£ 440.00 ex VAT £ 528.00 inc VAT
 Add to basket
 Proroute® H685® WRT 5G Router - Compact Industrial IOT M2M 5G Router with Gigabit LAN and WAN Ethernet and Wi-Fi
 The Proroute H685 5G is a compact industrial 5G router with 5G sub-6 GHz, 2 x 10/100/1000 Mbps Ethernet and Wi-Fi.
@@ -289,7 +289,7 @@ Select options
 This product has multiple variants. The options may be chosen on the product page
 Panorama BSM-6-60-5SP 2x2 MIMO 5G/4G LTE Base Station Antenna 5dBi Peak Gain 2 x 5m cables
 The Panorama BSM-6-60-5SP is a 2x2 MIMO omni-directional 4G/5G base station antenna with 5 dBi peak gain, 2 x SMA male connectors and 2 x 5 m low-loss cables.
-£ 119.00 ex VAT £ 142.80 inc VAT
+£ 95.25 ex VAT £ 114.30 inc VAT
 Add to basket
 LMO6138 Outdoor MiMo 4G/5G Antenna with 2 x 10cm (LMO6138-WB-SMSM)
 The LMO6138 antenna is a compact 5G/4G/LTE MIMO omni-directional antenna designed for outdoor deployments.
@@ -300,4 +300,4 @@ The Fullband FBXPMIMO is an outdoor cross-polarised 2x2 MIMO 4G/5G antenna with 
 £ 84.00 ex VAT £ 100.80 inc VAT
 Add to basket
 Fullband FB4GPUCK-2 4G 2x2 MIMO Screw / Panel Mount Puck Antenna 4dBi Peak Gain 2.5m cable SMA Male
-The Fullband FB4GPUCK-2 is a compact 2x2 MIMO 4G puck 
+The Fullband FB4GPUCK-2 is a compact 2x2 MIMO 4G puck a

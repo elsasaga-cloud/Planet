@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,13 +40,13 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2757)
-Wszystkie 2757
+Urządzenia (2759)
+Wszystkie 2759
 Switche 1024
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
-Routery LTE/5G 221
+Routery LTE/5G 222
 Adaptery PowerLine 21
 Urządzenia klienckie CPE 78
 Radiolinie 80
@@ -59,12 +59,12 @@ Telefony i bramki VoIP 22
 Akcesoria dedykowane 25
 Modemy LTE/5G 8
 Lokalizatory GPS 9
-Teltonika 119
+Teltonika 120
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5133)
-Wszystkie 5133
+Światłowody (5134)
+Wszystkie 5134
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
-Kable światłowodowe 1029
+Kable światłowodowe 1030
 Patchcordy światłowodowe 1343
 Pigtaile światłowodowe 118
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 385
@@ -106,9 +106,9 @@ Kable i wtyki CCTV 32
 Akcesoria instalacyjne CCTV 51
 Testery wideo z monitorem LCD 1
 Inne akcesoria CCTV 111
-LAN (4980)
-Wszystkie 4980
-Kable LAN 404
+LAN (4985)
+Wszystkie 4985
+Kable LAN 409
 Patchcordy RJ45 1874
 Szafy RACK 892
 Akcesoria do szaf RACK 902
@@ -278,29 +278,29 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
-Mufa światłowodowa Tracom FTTX MDU G24-24S v3 2×PG 48J BLACK
-119.48 zł netto
+Lanberg LCU5-15CC-0305-BK kabel sieciowy U/UTP kat. 5e CCA 305 m czarny
+140.63 zł netto
 Do koszyka
-MEAN WELL ELG-75-48DA-3Y zasilacz LED 48 V 76,8 W DALI
-160.48 zł netto
+Lanberg LCU6-15CC-0305-BK kabel sieciowy U/UTP kat. 6 CCA 305 m czarny
+190.13 zł netto
 Do koszyka
-MEAN WELL ELG-75-24DA-3Y zasilacz LED 24 V 75,6 W DALI
-160.48 zł netto
+Lanberg LCU6-15CC-0305-R kabel sieciowy U/UTP kat. 6 CCA 305 m czerwony
+190.13 zł netto
 Do koszyka
-MEAN WELL APC-35-350 zasilacz LED stałoprądowy 35 W 350 mA
-48.54 zł netto
+Lanberg LCU6-15CC-0305-B kabel sieciowy U/UTP kat. 6 CCA 305 m niebieski
+190.13 zł netto
 Do koszyka
-MEAN WELL APC-25-500 zasilacz prądowy LED 500 mA 25,2 W
-45.57 zł netto
+Lanberg LCU6-15CC-0305-G kabel sieciowy U/UTP kat. 6 CCA 305 m zielony
+190.13 zł netto
 Do koszyka
-MEAN WELL APC-25-350 zasilacz LED stałoprądowy 350 mA 24,5 W
-40.96 zł netto
+Hikvision DS-2CD1041G2-LIU 2.8mm PL kamera IP tubowa 4 MP
+270.72 zł netto
 Do koszyka
-MEAN WELL APC-16-700 zasilacz stałoprądowy LED 700 mA 16,8 W
-25.76 zł netto
+Kamera IP Hikvision DS-2CD1023G2-LIU 2.8mm PL#PL 2 MP
+391.22 zł netto
 Do koszyka
-Ubiquiti Enterprise Campus 24S ECS-24S przełącznik sieciowy Layer 3
-9391.48 zł netto
+ZTE U50 router mobilny 5G Wi-Fi 6
+618.46 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

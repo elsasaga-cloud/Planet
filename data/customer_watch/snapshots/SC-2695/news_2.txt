@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · news_2 · https://www.everfocus.com/news-detail/everfocus-ivs-50P0-intel-edge-ai-catalog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2695 everfocus.com · news_2 · https://www.everfocus.com/news-detail/everfocus-ivs-50P0-intel-edge-ai-catalog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 EverFocus IVS-50P0 Featured in Intel® Edge AI Catalog, Advancing Intelligent Transportation and Edge AI Computing-Everfocus
 PRODUCTS
 Products
@@ -55,6 +55,7 @@ Analog Camera
 Software
 Management Viewer
 Accessories
+Specialty Camera
 EMV1600 FHD-AI Hybrid Ｍobile DVR
 Hybrid Mobile DVR incorporates advanced AI Smart Driving Assistance features.
 Video Recorder
@@ -215,6 +216,7 @@ AI Mirror / Camera Monitor System
 Mobile Camera
 Software
 Accessories
+Specialty Camera
 CCTV Surveillance
 Video Recorder
 Cameras

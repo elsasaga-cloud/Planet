@@ -1,4 +1,4 @@
-# SB-206 brainboxes.com · feed_auto · https://www.brainboxes.com/feed · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-206 brainboxes.com · feed_auto · https://www.brainboxes.com/feed · fetched 2026-12-10T17:00:03Z · HTTP 200
 Mon, 07 Dec 2026 11:21:06 +0000	Holiday Closure Notice	https://www.brainboxes.com/news/happy-holidays-2026
 Tue, 03 Nov 2026 16:35:00 +0000	Visit Brainboxes at AEMS!	https://www.brainboxes.com/events/brainboxes-at-aems
 Mon, 28 Sep 2026 12:56:49 +0000	Brainboxes are Exhibiting at Machine Building Live!	https://www.brainboxes.com/events/machine-building-live-2026

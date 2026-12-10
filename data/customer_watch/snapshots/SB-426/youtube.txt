@@ -1,4 +1,6 @@
-# SB-426 helmholz.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCD13AjgtNmJdLSQaD19qYjg · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-426 helmholz.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCD13AjgtNmJdLSQaD19qYjg · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T12:34:21+00:00	Helmholz at SPS 2026 – Event Highlights | Industrial Automation	https://www.youtube.com/watch?v=Z5-jn47iY2g
+2026-12-10T12:29:46+00:00	Helmholz auf der SPS 2026 – Messehighlights | Industrielle Automatisierung	https://www.youtube.com/watch?v=wawRqoQ64-o
 2026-09-28T08:50:28+00:00	Cabinet Guard: Condition Monitoring einfach gemacht | aaa Chemnitz 2026	https://www.youtube.com/watch?v=8FMKeeR0-ms
 2026-05-13T12:13:18+00:00	Webinar: Cabinet Guard – Condition Monitoring im Handtaschenformat	https://www.youtube.com/watch?v=MDWhGLOemJg
 2026-05-13T11:31:56+00:00	Webinar: Cabinet Guard - Pocket-sized condition monitoring	https://www.youtube.com/watch?v=V-BLA-GZgwI
@@ -12,5 +14,3 @@
 2023-10-05T22:00:09+00:00	Webinar: Hybride Feldbus-Switche für hochverfügbare PROFINET-Netzwerke. Was sind die Vorteile?	https://www.youtube.com/watch?v=Ezcy233n7SU
 2023-06-23T08:50:40+00:00	IP67 Switches from Helmholz – highly reliable in the roughest industrial environments	https://www.youtube.com/watch?v=dLCYZcTDous
 2023-06-23T06:23:20+00:00	IP67 Switches von Helmholz – hohe Stabilität und Zuverlässigkeit in rauen Industrieumgebungen	https://www.youtube.com/watch?v=R2LS6ujnm8k
-2021-04-12T08:59:00+00:00	PROFINET Coupler – the clever network translators. I This is how seamless data flow works!	https://www.youtube.com/watch?v=x0GKNgYfDtQ
-2021-04-12T08:58:24+00:00	PROFINET Koppler – die cleveren Netzwerk-Übersetzer I So geht nahtloser Datenfluss!	https://www.youtube.com/watch?v=L-Kmg_yapaE

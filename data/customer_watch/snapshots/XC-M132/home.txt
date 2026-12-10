@@ -1,4 +1,4 @@
-# XC-M132 ABP Technology（ABP TECH） · home · https://www.abptech.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# XC-M132 ABP Technology（ABP TECH） · home · https://www.abptech.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 ABP Technology | Preconfigured IP Cameras, IP Phones & AI Systems
 Skip to content
 Home
@@ -52,9 +52,6 @@ AI Voice and AI Video turn the systems you already sell into higher-value, recur
 Explore the AI Integrator path →
 Recent Activity
 Event
-How to Sell Yeastar
-October 15, 2026
-Event
 The AI Advantage: What’s Possible with Yeastar
 October 15, 2026
 Event
@@ -66,6 +63,9 @@ October 16, 2026
 Newsletter
 When Precision Matters: A Closer Look at our Advanced UNIVERSAL Cameras
 September 17, 2026
+Blog
+Creating Value with AI Video: What AI Video Surveillance & Supervision Means for ABP Partners
+September 16, 2026
 ▶ A camera caught a pizza going out wrong… an example what is being solved with AI.
 The 90-second film further down “Solutions for customers you already have.”
 Since 2001

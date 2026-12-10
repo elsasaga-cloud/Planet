@@ -1,4 +1,5 @@
-# SB-483 melbyefiber.com · youtube · https://www.youtube.com/user/MelbyeSkandinavia · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-483 melbyefiber.com · youtube · https://www.youtube.com/user/MelbyeSkandinavia · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T13:24:27+00:00	VConnect - Mekaniske skruskjøtehylser og skrukabelsko | Melbye	https://www.youtube.com/watch?v=LM5wo_KH3s4
 2026-11-09T10:11:37+00:00	FF-kummen - fleksibel kabelkum med enkel montering | Melbye	https://www.youtube.com/watch?v=mQr8xDbiSHU
 2026-11-09T09:57:46+00:00	FF-brunnen - flexibel kabelbrunn med enkel montering | Melbye	https://www.youtube.com/watch?v=N6QD-neXN6M
 2026-11-09T09:56:01+00:00	Multikanalen - enklere kabelforlegging med klikksystem | Melbye	https://www.youtube.com/watch?v=QiHPjEj4CAQ
@@ -13,4 +14,3 @@
 2026-02-27T08:04:27+00:00	Ring of fire	https://www.youtube.com/watch?v=HaAPdyxKAHk
 2026-02-25T10:15:34+00:00	Montasje av kaldkrymp endeavslutning	https://www.youtube.com/watch?v=SElbeW8YxdY
 2026-02-25T09:52:38+00:00	Montering av T-kontakt	https://www.youtube.com/watch?v=ylQuuMVUZ44
-2026-02-10T09:54:25+00:00	Ring of Fire Gasbrännarhuvud	https://www.youtube.com/shorts/3Rkpi-HlfXw

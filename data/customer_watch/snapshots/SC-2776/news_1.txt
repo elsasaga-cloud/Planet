@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · news_1 · https://www.karel.com.tr/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2776 karel.com.tr · news_1 · https://www.karel.com.tr/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blog | Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -84,18 +84,6 @@ Araç İçi Sürücü ve Yolcu İzleme Kameraları
 Dijital Ayna Kamera Sistemi
 Dış Hareket Algılama ve 360 Derece Görüş Sistemleri
 Sürücü Destek Sistemleri Merkezi Kontrol Birimi
-Sektörler
-Hizmetler
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Anasayfa
 Faaliyetler
 Geri
@@ -199,21 +187,6 @@ Elektronik Modüller
 Güç ve Aktarma Organları Elektroniği
 Otomotiv EMS
 Elektronik Üretim
-Geri
-Sektörler
-Geri
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Hizmetler
-Geri
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Yatırımcı İlişkileri
 Kurumsal
 Geri

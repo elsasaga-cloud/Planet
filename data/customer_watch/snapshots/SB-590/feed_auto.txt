@@ -1,4 +1,4 @@
-# SB-590 carritech.com · feed_auto · https://carritech.com/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-590 carritech.com · feed_auto · https://carritech.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Tue, 17 Nov 2026 10:01:37 +0000	Asset Register Reconciliation: Making Records Match the Racks	https://carritech.com/telecom-asset-register-reconciliation/
 Tue, 17 Nov 2026 10:01:35 +0000	No Fault Found: Why Units Come Back Working, and What to Do	https://carritech.com/no-fault-found-telecom-repairs/
 Tue, 17 Nov 2026 10:01:33 +0000	Writing a Legacy Network Runbook That Outlasts the Engineer	https://carritech.com/legacy-network-runbook/
@@ -7,5 +7,5 @@ Wed, 11 Nov 2026 14:01:04 +0000	Surveying a Site Before Deinstallation: What to 
 Wed, 11 Nov 2026 14:01:02 +0000	Chain of Custody: Proving Where Your Old Telecom Equipment Went	https://carritech.com/telecom-recycling-chain-of-custody/
 Mon, 02 Nov 2026 13:13:32 +0000	Alarm Hygiene: Why Nobody Trusts the Alarm List and How to Fix It	https://carritech.com/telecom-alarm-management/
 Mon, 02 Nov 2026 13:13:31 +0000	Who Owns the Spare? Consignment, Bonded and Customer-Owned Stock	https://carritech.com/telecom-consignment-stock/
-Mon, 02 Nov 2026 13:13:30 +0000	What a Legacy Network Inventory Should Actually Contain	https://carritech.com/legacy-network-inventory/
 Mon, 02 Nov 2026 13:13:30 +0000	Stripping a Decommissioned Site: What to Keep, Sell, Repair or Scrap	https://carritech.com/decommissioned-equipment-recovery/
+Mon, 02 Nov 2026 13:13:30 +0000	What a Legacy Network Inventory Should Actually Contain	https://carritech.com/legacy-network-inventory/

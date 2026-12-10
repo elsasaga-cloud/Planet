@@ -1,7 +1,5 @@
-# SB-205 barox.de · intel_news_en · https://news.google.com/rss/search?q=%22Barox%20Kommunikation%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-205 barox.de · intel_news_en · https://news.google.com/rss/search?q=%22Barox%20Kommunikation%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-10T17:00:03Z · HTTP 200
+Thu, 26 Mar 2026 07:00:00 GMT	barox enhances Gallagher command centre integration - SourceSecurity.com	https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0JxTE1QQ2JOcTNsampzME90R004TTUxQ2c2VmVPRDZoWXBvb1B4Yk5wZ0duZ0d1WHBnczFXYWlHdVJsbWI2bkFGSEl2WWg3RVZCZnREbmxCLS1wSEFvUm5VQ1ZDamEyR2dJalRNRzA1SVltXzRNNnJPeUJyOWpJWGgyUEhhYUpzd2ZyWkUzcTNhN1JWVVhiQ1RLb3gtRkJYbExUdTBtZndDakRHYjByYW9lQ3ZWQkpERmJtV0tZbzJCdmNmeWc?oc=5
+Wed, 16 Aug 2023 07:00:00 GMT	IDENTIV Velocity Vision VMS plug-in new from barox - Security Journal UK	https://news.google.com/rss/articles/CBMiekFVX3lxTE5wV2laNHRucGp5UkN6NHN1N0piYWFSbTBraTlobDBpaVFmNV9MbUhtejZZeS10Yk5lTjUyR1RrSUZxYUx4aHJjLXRINlJNaVR0Q05BOWN3aTNsX0t5UlRhc3RRend2VmxTWUVzNW5UaHM3d1dVcmhzVXh3?oc=5
+Mon, 22 Jan 2024 08:00:00 GMT	barox high performance ‘switches made for video’ now available through Amstergi - SourceSecurity.com	https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYW84ZkZxVHhQOVdnTkZGelZQODFUM1U0Sm5sOTluNWM1cDk2TGtVdUNvRmZENWJFdFByZVRXMWJqOGdUajRkRkJfNzhoby1GcWk2dlJBZGRwZFNQNzVvM3NhX1UtRDdxZVNfYkV6c0twSVhZT2dGdi14RmpDc01jR0I4UkFkY2Q0b3RxZXRBZ19EYlFiMHJWSHh2TlAzaWFGRGI0dW1vTXE5dlR2Y04yM0tiS2FxN1lpM3c0bDBJZ3lHbFFoUFhJV21MMWVzX2VfYkJnaU1PV3lLNUZRa1hjSU1taVR2Zks3QnNPaTYxcXA?oc=5
+Thu, 29 Sep 2022 07:00:00 GMT	barox promote cyber-secure, PoE Ethernet ‘Switches made for Video’ at CONSEC 2022 - Security Journal UK	https://news.google.com/rss/articles/CBMic0FVX3lxTE9XcTlCTUd1eDFKSUhnY0M4ZE5FTEowZ2VTX0M2Y3M0bW9mbGlyUHJPQ3NVUVZheG1FQlVSTUJBUHgxTkNMZmpSbXcwN1p1aTdWaURVUHFOVEgwcXY1Mk8zY1FTb3BXSU54RmNIdUY5cUZ5RjQ?oc=5

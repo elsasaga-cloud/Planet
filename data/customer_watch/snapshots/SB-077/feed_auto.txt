@@ -1,4 +1,4 @@
-# SB-077 Liveye · feed_auto · https://www.liveye.com/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-077 Liveye · feed_auto · https://www.liveye.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Fri, 04 Dec 2026 08:23:00 +0000	Sicherheitskonzept für Baustellen: Pflichten, Risikoanalyse, Videoüberwachung und Umsetzung in acht Schritten	https://www.liveye.com/blog/sicherheitskonzept-baustelle-videoueberwachung/
 Thu, 01 Oct 2026 10:13:00 +0000	KRITIS-Schwellenwerte: Ab wann gilt ein Unternehmen als kritische Infrastruktur?	https://www.liveye.com/blog/kritis-schwellenwerte/
 Tue, 23 Jun 2026 06:37:09 +0000	Gemeinsam für eine sichere Energiewende: LivEye wird Mitglied im Bundesverband WindEnergie	https://www.liveye.com/blog/liveye-mitglied-bundesverband-windenergie/

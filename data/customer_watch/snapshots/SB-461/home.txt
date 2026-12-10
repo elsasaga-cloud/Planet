@@ -1,4 +1,4 @@
-# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 EMOS - drobné elektro pro vás | Nakupujte výhodně | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -18,13 +18,13 @@ Vyberte si kategorii
 Svítilny a čelovky
 (110)
 LED osvětlení
-(346)
+(345)
 Reflektory
 (105)
 Lampičky a drobné osvětlení
-(54)
+(55)
 Vánoční osvětlení
-(253)
+(252)
 Meteostanice a budíky
 (37)
 Váhy
@@ -54,13 +54,13 @@ Instalační materiál
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
-(162)
+(163)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(127)
+(126)
 Jaro / léto
-(176)
+(175)
 Hledat
 Sleva 100 Kč
 na první nákup
@@ -75,13 +75,13 @@ Naše nabídka
 Svítilny a čelovky
 (110)
 LED osvětlení
-(346)
+(345)
 Reflektory
 (105)
 Lampičky a drobné osvětlení
-(54)
+(55)
 Vánoční osvětlení
-(253)
+(252)
 Meteostanice a budíky
 (37)
 Váhy
@@ -113,25 +113,25 @@ Elektronika pro domácí mazlíčky
 Osvětlení na pěstování rostlin
 (5)
 Novinky
-(162)
+(163)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(127)
+(126)
 Jaro / léto
-(176)
+(175)
 Žárovky
 (278)
 Svítilny a čelovky
 (110)
 LED osvětlení
-(346)
+(345)
 Reflektory
 (105)
 Lampičky a drobné osvětlení
-(54)
+(55)
 Vánoční osvětlení
-(253)
+(252)
 Meteostanice a budíky
 (37)
 Váhy
@@ -161,24 +161,24 @@ Instalační materiál
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
-(162)
+(163)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(127)
+(126)
 Jaro / léto
-(176)
+(175)
 Zobrazit další kategorie
 Píšeme, radíme, inspirujeme a testujeme
+Recenze
+Meteostanice, která vyměnila displej za mobil a automatizace
+Klasickou meteostanici postavíte na poličku v obýváku a ráno u snídaně zkontrolujete teplotu venku. EMOS GoSmart E6000 tenhle rituál ruší. V obýváku po ní zůstane jen šest centimetrů velká krabička v zásuvce a veškerá data míří rovnou do vašeho telefonu. Oproti běžným domácím modelům měří rychlost i směr větru, srážky a intenzitu UV záření.
+Inspirace
+Chytré detektory GoSmart – s čím vám pomůžou?
+Kouř v domácnosti, oxid uhelnatý u kamen nebo voda unikající z pračky. Detektory GoSmart vás dokážou na problém upozornit. Zimní období, kdy trávíme víc času doma a pouštíme se do drobných vylepšení svého bydlení, může být příležitostí podívat se také na zabezpečení domácnosti. A detektory jsou základ.
 Inspirace
 Noční světlo je praktický pomocník za pár korun. Jak si vybrat to správné?
 Známe to všichni. Noční cesta pro sklenici vody, kontrola dětí v pokojíčku nebo brzké zimní vstávání. Všude tma a vy nechcete rozsvítit velký lustr, abyste neprobudili zbytek rodiny. Přesně proto se hodí mít doma noční světlo.
-Inspirace
-Ventilátory pod radiátor: jak fungují a jak vám sníží náklady za energie
-V zimních měsících se doma snažíme mít příjemné teplo a zároveň neplatit za topení více, než je nutné. Klasické radiátory ale často nedokáží teplo rozvést do celé místnosti rovnoměrně. Teplý vzduch stoupá vzhůru a u podlahy zůstává chladněji. Vyřeší to ventilátor pod radiátor.
-Inspirace
-Jak si doma vytvořit krásnou vánoční atmosféru
-Vánoční osvětlení dokáže proměnit celý interiér, ale snadno sklouzne ke kýči nebo světelnému chaosu. Ukážeme vám, jak propojit světelné řetězy s rodinnými ozdobami tak, aby výsledek působil přirozeně, čistě a vkusně
 Pokračovat na náš blog
 Aktuality
 EMOS byl oceněn

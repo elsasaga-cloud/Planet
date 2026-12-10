@@ -1,4 +1,4 @@
-# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
 Píšeme, radíme, inspirujeme a testujeme | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -18,13 +18,13 @@ Vyberte si kategorii
 Svítilny a čelovky
 (110)
 LED osvětlení
-(346)
+(345)
 Reflektory
 (105)
 Lampičky a drobné osvětlení
-(54)
+(55)
 Vánoční osvětlení
-(253)
+(252)
 Meteostanice a budíky
 (37)
 Váhy
@@ -54,13 +54,13 @@ Instalační materiál
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
-(162)
+(163)
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(127)
+(126)
 Jaro / léto
-(176)
+(175)
 Hledat
 Sleva 100 Kč
 na první nákup
@@ -72,6 +72,14 @@ Aplikace
 Rady & návody
 Recenze
 Píšeme, radíme, inspirujeme a testujeme
+Recenze
+Meteostanice, která vyměnila displej za mobil a automatizace
+Publikováno 10. 12. 2026
+Klasickou meteostanici postavíte na poličku v obýváku a ráno u snídaně zkontrolujete teplotu venku. EMOS GoSmart E6000 tenhle rituál ruší. V obýváku po ní zůstane jen šest centimetrů velká krabička v zásuvce a veškerá data míří rovnou do vašeho telefonu. Oproti běžným domácím modelům měří rychlost i směr větru, srážky a intenzitu UV záření.
+Inspirace
+Chytré detektory GoSmart – s čím vám pomůžou?
+Publikováno 10. 12. 2026
+Kouř v domácnosti, oxid uhelnatý u kamen nebo voda unikající z pračky. Detektory GoSmart vás dokážou na problém upozornit. Zimní období, kdy trávíme víc času doma a pouštíme se do drobných vylepšení svého bydlení, může být příležitostí podívat se také na zabezpečení domácnosti. A detektory jsou základ.
 Inspirace
 Noční světlo je praktický pomocník za pár korun. Jak si vybrat to správné?
 Publikováno 24. 11. 2026
@@ -88,20 +96,12 @@ Inspirace
 Podzimní šero je tady? Vraťte svým pokojovkám slunce
 Publikováno 10. 2. 2026
 Jakmile se dny zkrátí a sluníčka začne ubývat, naše domácí džungle to vycítí jako první. Listy ztrácí šťávu, bylinky na okně se smutně natahují za posledními paprsky a vy trnete, v jaké kondici nakonec letošní zimu přežijí. Přesně proto jsou tu naše LED pěstební lampy – spolehlivý životabudič pro chladné měsíce.
-Rady & návody
-PREMIUM CONNECT: Vytvořte si vánoční osvětlení podle svých představ
-Publikováno 6. 10. 2026
-Běžné vánoční osvětlení nádherně okrášlí váš dům, restauraci či provozovnu, často ale má své limity. Pokud plánujete výzdobu rozlehlejší zahrady, fasády nebo terasy, sáhněte po modulárním řešení EMOS PREMIUM CONNECT. Jednotlivé komponenty si snadno nakombinujete přesně svých požadavků a dispozic exteriéru nebo firemního prostoru.
-Inspirace
-EMOS GoSmart – chytrá domácnost pro každého
-Publikováno 10. 9. 2026
-Představte si chytrou domácnost jako stavebnici. Nemusíte hned měnit celou elektroinstalaci ani přesně vědět, jak má výsledný systém vypadat. Začnete jedním zařízením, vyzkoušíte si jeho možnosti a postupně přidáváte další. Právě v tom spočívá jedna z hlavních výhod systému EMOS GoSmart.
 Předchozí
 1
 2
 3
 ...
-14
+15
 Další
 Píšeme, radíme, inspirujeme a testujeme
 Hlavní odkazy

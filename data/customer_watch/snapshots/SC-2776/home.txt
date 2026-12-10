@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -84,18 +84,6 @@ Araç İçi Sürücü ve Yolcu İzleme Kameraları
 Dijital Ayna Kamera Sistemi
 Dış Hareket Algılama ve 360 Derece Görüş Sistemleri
 Sürücü Destek Sistemleri Merkezi Kontrol Birimi
-Sektörler
-Hizmetler
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Anasayfa
 Faaliyetler
 Geri
@@ -199,21 +187,6 @@ Elektronik Modüller
 Güç ve Aktarma Organları Elektroniği
 Otomotiv EMS
 Elektronik Üretim
-Geri
-Sektörler
-Geri
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Hizmetler
-Geri
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Yatırımcı İlişkileri
 Kurumsal
 Geri
@@ -280,6 +253,8 @@ Detaylı Bilgi
 03
 Haber
 Tümü
+Karel'in Yapay Zekâ Destekli SENTRA Projesine TESİD'den Ödül
+10 Aralık, 2026
 Karel, 2026'nın İlk Dokuz Ayında Operasyonel Performansını İyileştirdi
 06 Kasım, 2026
 Karel’in Ar-Ge Gücüne Savunma Sanayii Başkanlığı’ndan Ödül
@@ -288,8 +263,6 @@ Karel, Bütünleşik Taktik Haberleşme yaklaşımını Azerbaycan’da ilk kez 
 30 Eylül, 2026
 Karel, sürdürülebilirlikte attığı adımları verilerle paylaşmaya devam ediyor
 23 Eylül, 2026
-Karel, 40. yılında Ata’nın huzuruna çıktı
-17 Eylül, 2026
 Blog
 Tümü
 #Teknoloji ve İnovasyon

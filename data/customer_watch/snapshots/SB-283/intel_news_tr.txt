@@ -1,7 +1,3 @@
-# SB-283 oncuguvenlik.com.tr · intel_news_tr · https://news.google.com/rss/search?q=%22%C3%96NC%C3%9C%20G%C3%9CVENL%C4%B0K%20S%C4%B0STEMLER%C4%B0%22&hl=tr&gl=TR&ceid=TR:tr · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-283 oncuguvenlik.com.tr · intel_news_tr · https://news.google.com/rss/search?q=%22%C3%96NC%C3%9C%20G%C3%9CVENL%C4%B0K%20S%C4%B0STEMLER%C4%B0%22&hl=tr&gl=TR&ceid=TR:tr · fetched 2026-12-10T17:00:03Z · HTTP 200
+Sun, 23 Aug 2026 07:00:00 GMT	Opel Astra 35 yaşında - CNN Türk	https://news.google.com/rss/articles/CBMib0FVX3lxTFA0dGpTY2RGN1U5OHl6cXlpQ0ZqbmV6enRSM3plZEhEQXMzby1VN0JVWWd2b3c5c0NudmhtU2NCemtNeGpVTFZLQ0RDbFdxX3g3RU41TFlMWTlwTmVUcHVKU0U1VnoxUlU0d1N1UVVybw?oc=5
+Sun, 23 Aug 2026 07:00:00 GMT	Opel Astra’nın 35 Yıllık Başarısı Geleceğe Işık Tutuyor! - TeknoTalk	https://news.google.com/rss/articles/CBMikgFBVV95cUxQXzhnWEI4MlRBYUVuT0ZfdWJWbTZyME1OM3RGQ3lYb2hpYXlLSXlzZGtyOUpVZVBUeHlXcERMbUg3WHNqelZxa3I1RkxXbWxjdWpUMWxpX3o0MGd1TFJQb21uZTZ4Rmx5N3pja1RYVS04UFpFUl8tWF8tRHdxenU4MlUzekJ3T285NnA4UlozRm9KUQ?oc=5

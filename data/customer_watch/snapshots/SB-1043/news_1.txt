@@ -1,4 +1,4 @@
-# SB-1043 ipcamerawebwinkel.nl · news_1 · https://www.zeevalk.nl/portfolio-webdesign/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1043 ipcamerawebwinkel.nl · news_1 · https://www.zeevalk.nl/portfolio-webdesign/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Portfolio webdesign | Websites & webshops | Zeevalk IT
 Ga naar de inhoud
 Home
@@ -22,8 +22,11 @@ Camera bewaking
 WiFi installeren
 Internet installeren
 Computerhulp aan Huis
+Virus verwijderen
+Laptop traag
 PC installeren
 E-mail oplossingen
+Microsoft 365
 Zakelijke IT diensten
 Portfolio
 Websites en webshops
@@ -50,8 +53,11 @@ Camera bewaking
 WiFi installeren
 Internet installeren
 Computerhulp aan Huis
+Virus verwijderen
+Laptop traag
 PC installeren
 E-mail oplossingen
+Microsoft 365
 Zakelijke IT diensten
 Portfolio
 Websites en webshops
@@ -153,7 +159,10 @@ Camerabewaking
 Internet installeren
 Computerhulp aan Huis
 PC installeren
+Virus verwijderen
+Laptop traag
 Zakelijke IT diensten
+Microsoft 365
 E-mail oplossingen
 Portfolio ▼ Websites en webshops
 IT projecten

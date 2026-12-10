@@ -1,4 +1,4 @@
-# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-12-10T17:00:03Z · HTTP 200
 Articles
 Custom Cable Manufacturing in the USA Since 1997
 Home of
@@ -368,7 +368,6 @@ back
 12 Strand
 18 Strand
 24 Strand
-36 Strand
 48 Strand
 Multimode OM3 50/125
 back
@@ -810,4 +809,6 @@ back
 6 Fiber Outdoor Armored
 8 Fiber Outdoor Armored
 10 Fiber Outdoor Armored
-Outdoor IP68 Junction Box
+Outdoor IP68 Junction Boxes
+back
+1 

@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-10T17:00:03Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -507,6 +507,20 @@ Napište nám!
 Všechny
 Do košíku
 Náhled
+Kód: H1205
+784,70 Kč
+648,51 Kč bez DPH
+od 144,99 Kč
+Dostupný
+Do košíku
+Náhled
+Kód: H1105
+621,26 Kč
+513,44 Kč bez DPH
+od 144,99 Kč
+Dostupný
+Do košíku
+Náhled
 Dahua IPC-HDW2449TH-S-LED-0280B-PROX IP dome camera (4 Mpix, 2.8 mm, 0.00007 lx, white light 20 m, WizColorX)
 IP kamera Dahua 4 MP WizColor X s objektivem F0.8, barevným obrazem v noci, AI-ISP 2.0, SMD Plus a perimetrickou ochranou. LED osvětlovač s dosahem 20 m.
 • Rozlišení 4 Mpx (2560 × 1440) při 25 snímcích za sekundu, snímač 1/1,8" a citlivost 0,00007 lx,
@@ -600,13 +614,4 @@ Dahua IPC-HDW2849TM-S-IL-0280B-S2 IP dome camera (8 Mpix, 2.8 mm, 0.008 lx, IR 3
 • Inteligentní perimetrická ochrana
 • Vodotěsné pouzdro (IP67)
 • Možnost nahrávání na kartu microSD
-• Napájení DC 12 V nebo PoE (802.3af)
-Kód: Q0715
-8021,67 Kč
-6629,48 Kč bez DPH
-13150,28 Kč
-Předchozí nejnižší cena: 13150,28 Kč
-od 0,00 Kč
-Dostupný
-Náhled
-Dahua IPC-HDW
+• Napájení D

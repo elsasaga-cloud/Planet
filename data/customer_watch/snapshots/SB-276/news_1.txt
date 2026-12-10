@@ -1,4 +1,4 @@
-# SB-276 hanelektronik.com · news_1 · https://hanelektronik.com/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-276 hanelektronik.com · news_1 · https://hanelektronik.com/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
 ANA SAYFA
 KURUMSAL HAKKIMIZDA
 MİSYON & VİZYON
@@ -61,26 +61,26 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR ISAF 2017'NİN ALTIN SPONSORUYUZ!
-Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
-2020 ISAF Exclusive Ankara Güvenlik Fuarı
-2021 ISAF Fuarını Başarıyla Tamamladık
-A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
+Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
+2018 Yılına Çok Hızlı Giriyoruz
 7-8-9 Mart 2017 ISAF Exclusive’deyiz
 ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
-2018 Yılına Çok Hızlı Giriyoruz
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+2020 ISAF Exclusive Ankara Güvenlik Fuarı
+Yeni Mobil Uygulamamız Yayında!
 ISAF 2018 Fuarını Başarıyla Tamamladık
-HABERLER Solar Panel Destekli Wifi Kamera
-AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+HABERLER Akıllı Video Gözetim Sistemleri IVMS
 Axxonsoft Video Gözetim ve Güvenlik Çözümleri
-Ticari Araçlar İçin Yeni Düzenleme
-Güvenlik Kameraları için Bulut Rehberi
-Akıllı Video Gözetim Sistemleri IVMS
-Güvenlik Kamera Sisteminiz Proaktif mi?
-PTS Hakkında Önemli Bilgiler
 LoRaWAN ve IOT Teknolojileri
+Güvenlik Kamera Sisteminiz Proaktif mi?
+AxxonSoft Video Gözetim ve Güvenlik Çözümleri
 Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+Solar Panel Destekli Wifi Kamera
+PTS Hakkında Önemli Bilgiler
+Güvenlik Kameraları için Bulut Rehberi
+Ticari Araçlar İçin Yeni Düzenleme
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI
@@ -185,37 +185,37 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR ISAF 2017'NİN ALTIN SPONSORUYUZ!
-Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
-2020 ISAF Exclusive Ankara Güvenlik Fuarı
-2021 ISAF Fuarını Başarıyla Tamamladık
-A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
+Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
+2018 Yılına Çok Hızlı Giriyoruz
 7-8-9 Mart 2017 ISAF Exclusive’deyiz
 ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
-2018 Yılına Çok Hızlı Giriyoruz
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+2020 ISAF Exclusive Ankara Güvenlik Fuarı
+Yeni Mobil Uygulamamız Yayında!
 ISAF 2018 Fuarını Başarıyla Tamamladık
-HABERLER Solar Panel Destekli Wifi Kamera
-AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+HABERLER Akıllı Video Gözetim Sistemleri IVMS
 Axxonsoft Video Gözetim ve Güvenlik Çözümleri
-Ticari Araçlar İçin Yeni Düzenleme
-Güvenlik Kameraları için Bulut Rehberi
-Akıllı Video Gözetim Sistemleri IVMS
-Güvenlik Kamera Sisteminiz Proaktif mi?
-PTS Hakkında Önemli Bilgiler
 LoRaWAN ve IOT Teknolojileri
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-ÖNE ÇIKAN HABERLER
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-3 Şubat '26
-Akıllı Video Gözetim Sistemleri IVMS
-3 Temmuz '23
-ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-17 Ekim '19
 Güvenlik Kamera Sisteminiz Proaktif mi?
-5 Temmuz '23
+AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+Solar Panel Destekli Wifi Kamera
+PTS Hakkında Önemli Bilgiler
+Güvenlik Kameraları için Bulut Rehberi
+Ticari Araçlar İçin Yeni Düzenleme
+ÖNE ÇIKAN HABERLER
 Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
 8 Ocak '24
+LoRaWAN ve IOT Teknolojileri
+3 Temmuz '23
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+13 Mart '19
+Yeni Mobil Uygulamamız Yayında!
+18 Şubat '18
+ISAF 2018 Fuarını Başarıyla Tamamladık
+11 Ekim '18
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI

@@ -1,4 +1,5 @@
-# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T17:00:22+00:00	IP Security Camera Wiring Diagrams with Explanations (Basic - Moderate difficulty)	https://www.youtube.com/watch?v=JS60QwavfXs
 2026-12-01T13:30:39+00:00	How to export your IP Security Camera settings as a backup #securitytips #securitycamera #ipcamera	https://www.youtube.com/shorts/aAdFXSasRPM
 2026-12-01T12:00:34+00:00	Cloud Managed PoE Switches from Uniview	https://www.youtube.com/watch?v=0TCi2Zmmerc
 2026-11-27T17:00:34+00:00	Pan, Tilt, and Zoom to any spot in view, faster than ever before. #security #cctv	https://www.youtube.com/shorts/aacSqIos7x8
@@ -13,4 +14,3 @@
 2026-10-01T12:00:39+00:00	Zoom Faster than ever before with Uniview's 360° Multi Sensor PTZ IPC98344ER-GX42-E8-W-VH3	https://www.youtube.com/watch?v=7s1fNpWGXpM
 2026-08-31T17:06:04+00:00	Monitor Remote Locations with a SIM Card, an IP Camera, and a Solar Panel | IPC2A14LP-ADF40KC-4G-US	https://www.youtube.com/watch?v=59GC9CeRlnI
 2026-08-25T11:00:21+00:00	Univiews NVR has a new interface #security #securitycamera	https://www.youtube.com/shorts/IB65zHGoWzg
-2026-08-18T12:38:17+00:00	Ultra Long Range Surveillance | UNIVIEW | IPC6824ER-X42-W-VH2	https://www.youtube.com/watch?v=1_do6e5CU50

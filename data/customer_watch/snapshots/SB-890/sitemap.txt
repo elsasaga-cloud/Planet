@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-890 technopc.com.tr · sitemap · https://technopc.com.tr/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
 	https://technopc.com.tr/
 	https://technopc.com.tr/hakkimizda/
 	https://technopc.com.tr/kurumsal-urunler/
@@ -57,7 +57,6 @@
 	https://technopc.com.tr/technopc-ultrapad-tablet-up10.s36la/
 	https://technopc.com.tr/all-in-one/
 	https://technopc.com.tr/monitor/
-	https://technopc.com.tr/technopc-monitor-tpl24v-p/
 	https://technopc.com.tr/technopc-monitor-tpl24v-p-cs/
 	https://technopc.com.tr/technopc-monitor-tpl27cs/
 	https://technopc.com.tr/technopc-monitor-tpl27v-p-cs/
@@ -229,4 +228,5 @@
 	https://technopc.com.tr/ozel-siparis-urunleri-pos-pc/
 	https://technopc.com.tr/ozel-siparis-urunleri-nas-nvr/
 	https://technopc.com.tr/ozel-siparis-urunleri-rugged-el-terminali/
-	https://technopc.com.tr/ozel-siparis-urunleri-mini-p
+	https://technopc.com.tr/ozel-siparis-urunleri-mini-pc-m-serisi/
+	https://technopc.com.tr/ozel-siparis-ur

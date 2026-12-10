@@ -1,4 +1,4 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-09T15:06:35Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-10T17:00:03Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
@@ -8,57 +8,57 @@ Soluzioni Embedded per Edge Computing
 GOMA ELETTRONICA SPA è l'azienda leader di soluzioni edge computing avanzate per i mercati dell'aerospazio, della difesa navale e terrestre, dei trasporti e dell'industria.
 Esplora il catalogo Contattaci
 Nuovi Prodotti
-Controller ROS 2 con NVIDIA Jetson Orin NX o Orin Nano.
+Edge AI computer IP66 certificato EN 50155.
 PN
-RQX-31G
-Modulo AI
-NVIDIA Jetson Orin NX / Nano
-RAM
-fino a 16 GB LPDDR5
-Temperatura
-−20 a 60 °C
+ABOX-5221-PG-IP66
+Grafica
+NVIDIA RTX Ada 2000 · 3500 · 5000
+Ethernet
+2× 10GbE · 4× 2.5GbE su M12
+Qualifiche
+IP66 · EN 50155
 Vedi la scheda
 Nuovi Prodotti
-Panel PC industriale 15.6" con touch PCAP, Intel N97 e frontale IP65.
+Tablet rugged da 12,2" con processore Intel Core Ultra Series 3 e protezione IP66.
 PN
-AIO-W215-ASL-2L
-Display
-15.6″ FHD · PCAP 10 punti
+R12
 CPU
-Intel N97 · N150 · x7433RE
-Frontale
-IP65
+Intel Core Ultra Series 3
+RAM
+16 a 64 GB LPDDR5x
+Qualifiche
+IP66 · MIL-STD-810 · 461
 Vedi la scheda
 Nuovi Prodotti
-Scheda FPGA 3U VPX SOSA con Virtex UltraScale+ XCVU13P e 100G Ethernet.
+Scheda FPGA 3U VPX allineata SOSA, AMD Xilinx Versal Prime e sito FMC+.
 PN
-VP892
+VP241
 FPGA
-AMD Virtex UltraScale+ VU13P
+AMD Versal Prime · Core · Edge
 Standard
 SOSA · 3U VPX
 Espansione
 1× FMC+ HSPC
 Vedi la scheda
 Nuovi Prodotti
-Extreme Rugged Edge Server con protezione IP54.
+Server rugged 2U da rack 19″, doppio socket.
 PN
-XRS-3U-IP-S8-SOLO
+GAP-245P-S9
 CPU
-Intel Xeon Scalable 4ª/5ª gen
+2× Intel Xeon 6700/6500
 RAM
-fino a 2 TB DDR5 ECC
+fino a 4 TB DDR5
 Qualifiche
-IP54 · MIL-STD-810 · 461
+MIL-STD-810 · 461 · 167-1
 Vedi la scheda ↗
 Nuovi Prodotti
-Switch Ethernet 12 porte, IP30 su guida DIN.
+Switch Ethernet unmanaged con 8 porte, IP40 su guida DIN.
 PN
-IGS-3084GP-LA
+IES-C1062P-L
 Porte
-8× RJ45 · 4× SFP
+6× RJ45 · 2× SFP
 Gestione
-Managed
+Unmanaged
 Temperatura
 −40 a 75 °C
 Vedi la scheda
@@ -116,7 +116,7 @@ IGPS-1082GP-BT →
 Ogni mese nuove referenze selezionate a catalogo.
 Vedi tutte le novità →
 Un catalogo, cinque domini
-Oltre 2.000 prodotti dei principali partners internazionali, organizzati per trovarli in fretta.
+Oltre 2.100 prodotti dei principali partners internazionali, organizzati per trovarli in fretta.
 Sistemi e Piattaforme
 Edge AI, computer embedded e sistemi rugged COTS pronti all'impiego.
 Computer Embedded 133
@@ -128,13 +128,13 @@ Server e Workstation Rugged 88
 494 prodotti →
 HMI e Panel PC
 Monitor industriali e rugged, panel PC, tastiere, consolle e cassetti KVM da rack.
-Monitor Industriali 195
-Panel PC Industriali 155
+Monitor Industriali 197
+Panel PC Industriali 159
 Monitor Rugged 35
-Monitor Industriali 195
-Panel PC Industriali 155
+Monitor Industriali 197
+Panel PC Industriali 159
 Monitor Rugged 35
-476 prodotti →
+482 prodotti →
 Schede e Moduli
 VME, OpenVPX, CompactPCI, COM e mezzanine: l'embedded scheda per scheda.
 Moduli Mezzanine 210
@@ -163,7 +163,7 @@ Armadi IP e EMC 5
 Armadi Server 5
 Armadi a Rack 19″ da Parete 4
 23 prodotti →
-2.000 +
+2.100 +
 Tutto il catalogo
 Cerca per categoria, architettura, standard o part number.
 Esplora tutto il catalogo →

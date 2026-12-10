@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -175,14 +175,14 @@ Ukládání energie
 TV a multimédia LED televizory
 Interaktivní tabule
 Audio a video příslušenství
-Kabely, HDMI kabely ,
-Audio systémy ,
-Párty reproduktory ,
-Multimediální přehrávače ,
-Držáky na TV ,
-Multimediální příslušenství ,
+HDMI kabely ,
+Audio-video adaptéry a redukce ,
+HDMI rozbočovače a přepínače ,
 Převodníky a extendery HDMI ,
-Bezdrátové HDMI
+Bezdrátové HDMI ,
+Multimediální přehrávače a Smart TV boxy ,
+TV držáky a stojany ,
+Ozvučení
 Satelitní a pozemní TV
 Satelitní antény ,
 DVB-T2 antény ,
@@ -380,6 +380,11 @@ Rackové skrine a skrinky
 Regálové skrine a skrinky Nástenné skrine
 Audio/video Priemyselné monitory
 Napájanie UPS
+Interkomové a videointerkomové systémy Montážne prvky Rámy
+Interkomové a videointerkomové systémy Montážne prvky Prístrešky
+Interkomové a videointerkomové systémy Dverové vstupné systémy Videointerkomové panely
+Interkomové a videovrátniky Dverové panely Moduly
+Uzavretý televízny okruh Rekordéry Rekordéry 5v1
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -465,25 +470,25 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-275,72 Kč
+274,50 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 250,47 Kč
-Dvoukanálové dálkové ovládání NICE ERA INTI2
-329,97 Kč
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 2 646,27 Kč
+Dvoukanálové dálkové ovládání NICE ERA INTI2
+329,97 Kč
 OPTICKÝ KABEL DAC 12J
 14,19 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-310 Kč
+308 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
-59,89 Kč
+60,42 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
 67,10 Kč
-Výstupní tlačítko VIDOS OP04
-443,22 Kč
-Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
-288,59 Kč
+Adata Flash disk UV250 32GB USB2.0 Metal
+198 Kč
+Adata Flash disk UV250 64GB USB2.0 Metal
+193 Kč
 Blog
 Výpis článků
 Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
@@ -492,9 +497,4 @@ Prasklá hadice pračky, netěsnící spoj pod kuchyňským dřezem nebo porucha
 Jak doplnit otevírání dveří nebo branky kódem a čipem
 13.11.2026
 Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna...
-Kam umístit PIR čidlo a jak předejít falešným poplachům?
-13.10.2026
-Pohybové čidlo může být správně zapojené, a přesto nezachytit člověka procházejícího místností nebo naopak spouštět alarm bez zjevné příčiny. Problém ...
-Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
-9.10.2026
-Bezpečnostní kamera může mít kvalit
+Kam umístit PIR čidlo a jak předejít f

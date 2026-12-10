@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Everfocus | Edge AI Computers, Industrial PCs & AI Cameras
 PRODUCTS
 Products
@@ -55,6 +55,7 @@ Analog Camera
 Software
 Management Viewer
 Accessories
+Specialty Camera
 EMV1600 FHD-AI Hybrid Ｍobile DVR
 Hybrid Mobile DVR incorporates advanced AI Smart Driving Assistance features.
 Video Recorder
@@ -217,6 +218,7 @@ AI Mirror / Camera Monitor System
 Mobile Camera
 Software
 Accessories
+Specialty Camera
 CCTV Surveillance
 Video Recorder
 Cameras

@@ -1,4 +1,4 @@
-# SB-541 kbcnetworks.com · news_2 · https://kbcnetworks.com/news-events/events · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-541 kbcnetworks.com · news_2 · https://kbcnetworks.com/news-events/events · fetched 2026-12-10T17:00:03Z · HTTP 200
 KBC Networks - EVENTS
 PRODUCTS
 NETWORK SWITCHES
@@ -124,7 +124,7 @@ Other subject not listed
 Submit
 reCAPTCHA *
 This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.
-Last Name
+Message
 ×
 KBC Employee Registration
 Employee Portal Registration
@@ -385,7 +385,7 @@ Yemen
 Zambia
 Zimbabwe
 Submit
-First Name
+Message
 ×
 Select Country
 Afghanistan
@@ -655,4 +655,4 @@ Plant / Operations Management
 Procurement / Vendor Evaluation
 Other
 Submit
-Last Name
+Name

@@ -1,4 +1,4 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-10T17:00:03Z · HTTP 200
 News
 Skip to content
 Shop Products
@@ -130,7 +130,7 @@ Go to slide 2
 Go to slide 3
 Go to slide 4
 Customers are saying
-4.70 ★ ( 186 )
+4.70 ★ ( 187 )
 Verified
 Google Review
 Love our products? Please leave a Google review here
@@ -393,19 +393,19 @@ Montavue Powered by Shopify
 We accept
 ★ Reviews
 Let customers speak for us
-186 reviews
+187 reviews
 Write a review
-84%
+83%
 (156)
 10%
 (19)
 2%
 (3)
 2%
-(3)
+(4)
 3%
 (5)
-82
+83
 M
 MAC22MON | 22" 1080p Industrial High Definition Monitor
 Manny Yakis

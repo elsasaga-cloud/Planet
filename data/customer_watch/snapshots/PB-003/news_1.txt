@@ -1,4 +1,4 @@
-# PB-003 Konsorcjum FEN Sp. z o.o. · news_1 · https://fen.pl/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# PB-003 Konsorcjum FEN Sp. z o.o. · news_1 · https://fen.pl/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Wiedza o IT dla partnerów i integratorów | FEN
 +48 61 66 90 700
 sales@fen.pl
@@ -15,6 +15,7 @@ Elektronika domowa
 Backup & Storage
 QNAP
 Synology
+Synology Care
 Przechowywanie danych w chmurze
 Impossible Cloud
 Cybersecurity
@@ -37,6 +38,7 @@ Elektronika domowa
 Backup & Storage
 QNAP
 Synology
+Synology Care
 Przechowywanie danych w chmurze
 Impossible Cloud
 Cybersecurity

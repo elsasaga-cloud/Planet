@@ -1,7 +1,7 @@
-# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
-2026-12-09T14:51:53.111Z	https://www.simplifinetworks.com/
-2026-12-09T14:51:53.111Z	https://www.simplifinetworks.com/products
-2026-12-09T14:51:53.111Z	https://www.simplifinetworks.com/products-catalogs
+# SB-1076 simplifinetworks.com · sitemap · https://simplifinetworks.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T15:13:51.794Z	https://www.simplifinetworks.com/
+2026-12-10T15:13:51.794Z	https://www.simplifinetworks.com/products
+2026-12-10T15:13:51.794Z	https://www.simplifinetworks.com/products-catalogs
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/services
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/blog
 2026-12-01T00:00:00.000Z	https://www.simplifinetworks.com/news-articles
@@ -23,12 +23,9 @@
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/huawei-s310-48p4x
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/huawei-s310-24pn4x
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-nbs3300-8mg2xs-p
-2026-12-07T13:05:10.000Z	https://www.simplifinetworks.com/products/ltap
-2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/lhg-lte-kit
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/u7-pro-max-u7-pro-max
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/unifi-dream-machine
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/hap-ac
-2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/mta-radome-kit
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-rap2266-wi-fi-6-ax3000-indoor-ceiling-mount-access-point
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/huawei-s310-24u4x
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/fiber-patch-cord-simplex-upc-lcfc
@@ -102,4 +99,5 @@
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-es210gc-lp-10-port-gigabit-smart-cloud-managed-poe-switch
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-es216gc-v2-16-port-gigabit-smart-cloud-managed-switch
 2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-es220gs-p-20-port-gigabit-smart-cloud-managed-poe-switch
-2026-10-15T11:1
+2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-es224gc-v2-24-port-gigabit-smart-cloud-managed-switch
+2026-10-15T11:19:09.000Z	https://www.simplifinetworks.com/products/ruijie-reyee-rg-es226gc-p-26-port-gigabit-sm

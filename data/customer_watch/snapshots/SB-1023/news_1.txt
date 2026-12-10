@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-10T17:00:03Z · HTTP 200
 Shopping, Novos produtos
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -507,6 +507,34 @@ Escreva-nos!
 Todos
 Ao carrinho
 Visualização
+Cabo HDMI ótico ativo (AOC) de 20 m
+Este cabo foi concebido para ligar recetores de satélite HD, consolas de jogos e computadores a televisores. O cabo transmite tanto vídeo como áudio.
+• Comprimento: 20 m
+• Suporta a norma HDMI 2.0 – largura de banda: 18 Gb/s
+• Suporta 4K UHD, 3D, Deep Colour, HDR 10,
+• Canal de retorno de áudio
+• Canal Ethernet
+• Elevada flexibilidade
+Código: H1205
+€36.21
+€29.44 s/IVA
+Disponível
+Ao carrinho
+Visualização
+Cabo HDMI ótico ativo (AOC) de 10 m
+Este cabo foi concebido para ligar recetores de satélite HD, consolas de jogos e computadores a televisores. O cabo transmite tanto vídeo como áudio.
+• Comprimento: 10 m
+• Suporta a norma HDMI 2.0 – largura de banda: 18 Gb/s
+• Suporta 4K UHD, 3D, Deep Colour, HDR 10,
+• Canal de retorno de áudio
+• Canal Ethernet
+• Elevada flexibilidade
+Código: H1105
+€28.67
+€23.31 s/IVA
+Disponível
+Ao carrinho
+Visualização
 Câmara IP dome Dahua IPC-HDW2449TH-S-LED-0280B-PROX (4 Mpix, 2,8 mm, 0,00007 lx, luz branca 20 m, WizColorX)
 Câmara IP Dahua WizColor X de 4 MP com lente F0.8, visão noturna a cores, AI-ISP 2.0, SMD Plus e proteção perimetral. Iluminador LED de 20 m.
 • Resolução de 4 Mpx (2560 × 1440) a 25 fps, sensor de 1/1,8" e sensibilidade de 0,00007 lx,
@@ -553,30 +581,4 @@ Temporariamente indisponível
 Ao carrinho
 Visualização
 Câmara IP Dahua IPC-HDW2449TM-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 30 m)
-Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção perimetral inteligente e um iluminador híbrido.
-Código: Q0712
-€290.96
-€236.55 s/IVA
-€476.98
-Preço mais baixo anterior: €476.98
-Disponível
-Ao carrinho
-Visualização
-Câmara IP tipo tubo Dahua IPC-HFW2449S-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 20 m)
-Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção perimetral inteligente e um iluminador híbrido.
-• Resolução de 4 MP
-• Lente de foco fixo de 2,8 mm
-• Tecnologia Starlight – elevada sensibilidade
-• Iluminador híbrido com comutação inteligente
-• Microfone incorporado
-• Imagens a cores em condições de pouca luz
-• SMD Plus (Smart Motion Detection Plus)
-• Proteção perimetral inteligente
-• Estrutura à prova de água (IP67)
-• Gravação em cartão microSD
-• Alimentação: 12 V DC ou PoE (802.3af)
-Código: Q0758
-€290.96
-€236.55 s/IVA
-€476.98
-Preço mais ba
+Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção 

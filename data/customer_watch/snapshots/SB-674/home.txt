@@ -1,4 +1,4 @@
-# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-674 noxel.pl · home · https://noxel.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Noxel.pl | Monitoring IP, szafy rack, termowizja, wideodomofony
 538 101 396
 Skorzystaj z darmowej dostawy powyżej 299zł
@@ -46,7 +46,7 @@ Polecane produkty
 U nas, znajdziesz rozwiązania na każdy obiekt.
 Szafa RACK 18U 600×450 wisząca + akcesoria RL-4518WRE Racktel
 Racktel
-979,00 zł
+1119,00 zł
 Szafa RACK 27U 600×600 stojąca + akcesoria RL-6627SRE Racktel
 Racktel
 1899,00 zł

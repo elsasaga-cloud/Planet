@@ -1,297 +1,40 @@
-# SB-670 monkas.com.tr · home · https://www.apronx.com.tr/ · fetched 2026-12-09T15:06:35Z · HTTP 200
-apronX
-USD: 51,15
-EUR: 55,55
-KATEGORİLER
-Kameralar
-Solar 4G Kameralar
-Solar Wi-Fi Kameralar
-Wi-Fi Kameralar
-HD Kameralar
-HD Bullet Kameralar
-HD Dome Kameralar
-IP Kameralar
-IP Bullet Kameralar
-IP Dome Kameralar
-Speed Dome Kameralar
-Ip Speed Dome
-Aksiyon Kameraları
-Araç Kameraları
-Kayıt Cihazları
-Hybrid
-Nvr
-Güvenlik Sarf
-Adaptörler
-Kabinet
-Kablolar&Sarf
-Konnektör&Power Kablo
-Lens&Mikrofon&Keypad&Led
-Network
-Adsl Modem&Router
-Access Point
-Switch
-Fiber Optik
-Fiber Optik Kablolar
-Data Lan Aksesuarlar
-Fiber Optik Aksesuarlar
-Oem
-Monitor
-Harddisk
-Bellekler
-Alarm
-Alarm Paneli
-Alarm Çevre Birimleri
-Ups
-Line Interactive
-Geçiş Kontrol
-Arama
-Markalar
-Adata
-Ajax
-Almera
-Apronx
-Cambox
-Dahua
-Gabble
-Hikvision
-Hilook
-IMOU
-Joysee
-Kingston
-Nivatech
-No Name
-Onmi
-Raynox
-Sandisk
-Seagate
-Toshiba
-Tp-Link
-Trio
-Western Digital
-Wisetech
-ZKTeco
-Sihirbazlar
-Yeni
-Kamera Sihirbazı
-Bayi Girişi
-Tüm Kategoriler
-Kameralar
-Solar 4G Kameralar
-Solar Wi-Fi Kameralar
-Wi-Fi Kameralar
-HD Kameralar
-HD Bullet Kameralar
-HD Dome Kameralar
-IP Kameralar
-IP Bullet Kameralar
-IP Dome Kameralar
-Speed Dome Kameralar
-Ip Speed Dome
-Aksiyon Kameraları
-Araç Kameraları
-Kayıt Cihazları
-Hybrid
-Nvr
-Güvenlik Sarf
-Adaptörler
-Kabinet
-Kablolar&Sarf
-Konnektör&Power Kablo
-Lens&Mikrofon&Keypad&Led
-Network
-Adsl Modem&Router
-Access Point
-Switch
-Fiber Optik
-Fiber Optik Kablolar
-Data Lan Aksesuarlar
-Fiber Optik Aksesuarlar
-Oem
-Monitor
-Harddisk
-Bellekler
-Alarm
-Alarm Paneli
-Alarm Çevre Birimleri
-Ups
-Line Interactive
-Geçiş Kontrol
-Kampanyalar
-Yeni Ürünler
-En Çok Satanlar
-Outlet-Fırsat Ürünleri
-Ana Sayfa
-Kategoriler
-Yeni Ürünler
-YENİ
-No:
-6786
-Stok:
-400+
-onmi 1Tb 2,5" SataIII (6Gb/s) 550Mb/s/450Mb/s SSD Harddisk
-$250,00 + KDV
-12.787,50 TL + KDV
-YENİ
-No:
-6785
-Stok:
-700+
-Joysee 128Gb Micro SD A1 U3 TF Hafıza Kartı
-$45,00 + KDV
-2.301,75 TL + KDV
-YENİ
-No:
-6784
-Stok:
-1000+
-Joysee 64Gb Micro SD A1 U3 TF Hafıza Kartı
-$23,00 + KDV
-1.176,45 TL + KDV
-YENİ
-No:
-6782
-Stok:
-700+
-Joysee 32Gb Micro SD A1 U3 TF Hafıza Kartı
-$15,00 + KDV
-767,25 TL + KDV
-YENİ
-No:
-6781
-Stok:
-1000+
-onmi PG1-SC-12 Fiber Pigtail (SC/PC/SM/1 Core/0.9/LSZH/1m/G657 A1)
-$0,45 + KDV
-23,02 TL + KDV
-YENİ
-No:
-6780
-Stok:
-100+
-onmi fa705 10G SFP Single Mode LC 10Km
-$50,00 + KDV
-2.557,50 TL + KDV
-YENİ
-No:
-6776
-Stok:
-20+
-Hilook DVR-208G-K1(S) 8 Kanal HD1080P Lite h265 Pro+ 1Hdd Dvr
-$85,00 + KDV
-4.347,75 TL + KDV
-YENİ
-No:
-6774
-Stok:
-20+
-Nivatech NTC-5220 5"li 5m Akım Korumalı Priz
-$25,00 + KDV
-1.278,75 TL + KDV
-Fırsatı Kaçırma!
-apronx apx-cr45 rj45 Pense Seti Cat5/Cat6/Cat7
-$19,00 + KDV
-971,85 TL+ KDV
-apronx apx-4k105 1,5m 4K Ultra HD 2.0v Hdmi Kablo
-$3,00 + KDV
-153,45 TL+ KDV
-Apronx apx-wsp464 9Mp AOV 4G 2 Solar Panel Üç Kamera PTZ
-$99,00 + KDV
-5.063,85 TL+ KDV
-Apronx apx-wsp465 12Mp AOV 4G 2 Solar Panel Dört Kamera PTZ
-$115,00 + KDV
-5.882,25 TL+ KDV
-Apronx apx-wsp368 12Mp AOV 4G Aydınlatma + 2 Solar Panel Dört Kamera PTZ
-$129,00 + KDV
-6.598,35 TL+ KDV
-Joysee SW3 9Mp AOV 3.6mm 2x2.8mm Solar Wifi Üç Kamera 19IR+18Led PTZ
-$89,00 + KDV
-4.552,35 TL+ KDV
-Joysee SW4 12Mp AOV 2X3.6mm 2x3.6mm 2x2.8mm Solar Wifi Dört Kamera 22IR+12Led PZ
-$99,00 + KDV
-5.063,85 TL+ KDV
-onmi X10 Araç Kamerası Ön ve Arka 2K+1K 2 Kamera
-$75,00 + KDV
-3.836,25 TL+ KDV
-onmi X13 Araç Kamerası Ön ve Arka 4K+2K+2K 3 Kamera
-$99,00 + KDV
-5.063,85 TL+ KDV
-onmi X16 Araç Kamerası Ön ve Arka 4K+2K+2K+2K 4 Kamera
-$119,00 + KDV
-6.086,85 TL+ KDV
-onmi X18 Araç Kamerası Ön ve Arka 4K+2K+2K 3 Kamera
-$110,00 + KDV
-5.626,50 TL+ KDV
-onmi 5V-3A Araç Kamera Çakmaklık Adaptör
-$8,00 + KDV
-409,20 TL+ KDV
-apronx RJ-45 Cat6 UTP Kırmızı Yeni Nesil Bottle Modular Plug (100 Adet)
-$9,00 + KDV
-460,35 TL+ KDV
-apx-fa201-12 Fiber Pigtail (SC/PC/SM/1 Core/0.9/1.5metre /G652D)
-$0,45 + KDV
-23,02 TL+ KDV
-apx-fa202-12 Renkli Fiber Pigtail (SC/PC/SM/1 Core/0.9/1.5m/G652D)
-$0,45 + KDV
-23,02 TL+ KDV
-Apronx apx-wp363oz 9Mp 10x Zoom 2.8mm-12mm İki Kamera Wifi PTZ
-$75,00 + KDV
-3.836,25 TL+ KDV
-Apronx apx-wp373oz 9Mp 10x Zoom 2.8mm-12mm İki Kamera Wifi PTZ
-$78,00 + KDV
-3.989,70 TL+ KDV
-Apronx AX-BW122S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
-$30,00 + KDV
-1.534,50 TL+ KDV
-Apronx AX-BW124S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
-$29,00 + KDV
-1.483,35 TL+ KDV
-Apronx AX-BW121S 2Mp 2.8mm Full Color Mikrofonlu Bullet Ahd Kamera
-$29,00 + KDV
-1.483,35 TL+ KDV
-Apronx AX-DN150S 2Mp 2.8mm Full Color Mikrofonlu Dome Ahd Kamera
-$25,00 + KDV
-1.278,75 TL+ KDV
-Apronx AX-BN130 3Mp 3.6mm Full Color Mikrofonlu WIFI Kamera
-$39,00 + KDV
-1.994,85 TL+ KDV
-Apronx AX-DN230 3Mp 3.6mm Full Color Mikrofonlu PTZ WIFI Kamera
-$42,00 + KDV
-2.148,30 TL+ KDV
-Apronx BS420 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. Wifi Set
-$250,00 + KDV
-12.787,50 TL+ KDV
-Apronx DS440 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. PTZ Wifi Set
-$275,00 + KDV
-14.066,25 TL+ KDV
-Apronx BSM400 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. + 10" Lcd Wifi Set
-$350,00 + KDV
-17.902,50 TL+ KDV
-Apronx DSM600 4 Kanal Nvr + 3Mp 4 Kamera Full Color Mik. + 10" Lcd Wifi Set
-$450,00 + KDV
-23.017,50 TL+ KDV
-Apronx apx-wsp242 6Mp 2.8mm 4G Solar Çift Kamera 19 Led PTZ
-$99,00 + KDV
-5.063,85 TL+ KDV
-apx-utp24 24 Port UTP Blank (Boş) Patch Panel EUTP24
-$13,00 + KDV
-664,95 TL+ KDV
-apx-utp24b 24 Port FTP24 Blank (Boş) Zırhlı Patch Panel EBUTP24
-$17,00 + KDV
-869,55 TL+ KDV
-Apronx AX-N116 16 Kanal 4K Nvr Kayıt Cihazı
-$89,00 + KDV
-4.552,35 TL+ KDV
-MAİL BÜLTENİ
-Kampanyalardan anında haber olmak için
-E-Posta Adresi
-Abone Ol
-İletişim Merkezi
-0 (312) 222 17 78
-apronxsec@gmail.com
-Hızlı Bağlantılar
-İletişim
-Sipariş
-Kampanyalar
-Yeni Ürünler
-© apronX - Her Hakkı Saklıdır.
-Datastil Yazılım tarafından hazırlanmıştır.
+# SB-670 monkas.com.tr · home · https://www.apronx.com.tr/ · fetched 2026-12-10T17:00:03Z · HTTP 500
+Değer null olamaz.
+Parametre adı: source
+'/' Uygulamasında Sunucu Hatası.
+Değer null olamaz.
+Parametre adı: source
+Açıklama: Geçerli web isteği yürütülürken işlenmemiş özel durum oluştu. Lütfen hata ve kod içinde kaynaklandığı yer hakkında daha fazla bilgi almak için yığın izlemesini gözden geçirin.
+Özel Durum Ayrıntıları: System.ArgumentNullException: Değer null olamaz.
+Parametre adı: source
+Kaynak Hatası:
+Geçerli web isteği yürütülürken işlenmeyen bir özel durum üretildi. Özel durumun kaynağı ve konumuna ilişkin bilgiler aşağıdaki özel durum yığını izlemesi kullanılarak belirlenebilir.
+Yığın İzleme:
+[ArgumentNullException: Değer null olamaz.
+Parametre adı: source]
+System.Linq.Enumerable.Where(IEnumerable`1 source, Func`2 predicate) +6342894
+b2b_3D.Controllers.HomeController.UpdateFirsatUrunleri(ViewModel model) in D:\Projects\b2b-MonkasSonKullanıcı\Controllers\HomeController.cs:91
+b2b_3D.Controllers.HomeController.Index() in D:\Projects\b2b-MonkasSonKullanıcı\Controllers\HomeController.cs:50
+lambda_method(Closure , ControllerBase , Object[] ) +87
+System.Web.Mvc.ControllerActionInvoker.InvokeActionMethod(ControllerContext controllerContext, ActionDescriptor actionDescriptor, IDictionary`2 parameters) +35
+System.Web.Mvc.Async.<>c.<BeginInvokeSynchronousActionMethod>b__9_0(IAsyncResult asyncResult, ActionInvocation innerInvokeState) +39
+System.Web.Mvc.Async.WrappedAsyncResult`2.CallEndDelegate(IAsyncResult asyncResult) +77
+System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeActionMethod(IAsyncResult asyncResult) +42
+System.Web.Mvc.Async.<>c__DisplayClass11_0.<InvokeActionMethodFilterAsynchronouslyRecursive>b__0() +80
+System.Web.Mvc.Async.<>c__DisplayClass11_2.<InvokeActionMethodFilterAsynchronouslyRecursive>b__2() +396
+System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeActionMethodWithFilters(IAsyncResult asyncResult) +42
+System.Web.Mvc.Async.<>c__DisplayClass3_6.<BeginInvokeAction>b__4() +50
+System.Web.Mvc.Async.<>c__DisplayClass3_1.<BeginInvokeAction>b__1(IAsyncResult asyncResult) +188
+System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeAction(IAsyncResult asyncResult) +38
+System.Web.Mvc.<>c.<BeginExecuteCore>b__152_1(IAsyncResult asyncResult, ExecuteCoreState innerState) +29
+System.Web.Mvc.Async.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult) +73
+System.Web.Mvc.Controller.EndExecuteCore(IAsyncResult asyncResult) +52
+System.Web.Mvc.Async.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult) +39
+System.Web.Mvc.Controller.EndExecute(IAsyncResult asyncResult) +38
+System.Web.Mvc.<>c.<BeginProcessRequest>b__20_1(IAsyncResult asyncResult, ProcessRequestState innerState) +43
+System.Web.Mvc.Async.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult) +73
+System.Web.Mvc.MvcHandler.EndProcessRequest(IAsyncResult asyncResult) +38
+System.Web.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute() +426
+System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step) +172
+System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously) +158
+Sürüm Bilgisi: Microsoft .NET Framework Sürümü:4.0.30319; ASP.NET Sürümü:4.8.9316.0

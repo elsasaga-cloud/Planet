@@ -1,7 +1,2 @@
-# SB-1086 teamtelecom.ro · intel_news_ro · https://news.google.com/rss/search?q=%22TEAM%20TELECOM%22&hl=ro&gl=RO&ceid=RO:ro · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-1086 teamtelecom.ro · intel_news_ro · https://news.google.com/rss/search?q=%22TEAM%20TELECOM%22&hl=ro&gl=RO&ceid=RO:ro · fetched 2026-12-10T17:00:03Z · HTTP 200
+Tue, 01 Oct 2024 07:00:00 GMT	O călăreață din Germania a scris istorie la cea de-a noua ediție a Karpatia Horse Show - PRESShub	https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1FnbS03Z0R2MTF4VTVUSXQ5eUw1cFpTc3NJQTlUV2V1MW5iTmRUa0tjMjdmSGw2OFhzczFuNWlJVDVxZDBJa2Ria1lzUmpHcGpWZjhVcUFkMzBHMFRDZTVpcjhTVXdkNW1zbDd0Y3lwbUN5OXNnZDJPbHd1enkxVGIxS1REVFhCOEtmSEZmMHhRN01vb0REMmN6LUMtS0pRY1ltakV2MUcxNTZvOFJoai1lQy1aQmhtTHc?oc=5

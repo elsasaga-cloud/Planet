@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-09T12:29:33+00:00	GDS Manager 2 | Gestión centralizada de videoporteros IP Grandstream	https://www.youtube.com/watch?v=8lN6cpRd_Ww
 2026-12-04T07:45:22+00:00	UniFi Network 11.1 en español | Supernets, Blueprints y Wi-Fi Hotspot	https://www.youtube.com/watch?v=2MIXqsYgK6I
 2026-12-01T16:40:22+00:00	Webinar Grandstream | Megafonía IP con UCM y altavoces GSC35XX (grabación)	https://www.youtube.com/watch?v=-3jvlDuCXKM

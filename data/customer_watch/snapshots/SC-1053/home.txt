@@ -1,4 +1,4 @@
-# SC-1053 casmarglobal.com · home · https://casmarglobal.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-1053 casmarglobal.com · home · https://casmarglobal.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 CASMAR | Distribuidor de tecnologías de seguridad electrónica
 0 0
 Idioma es | es
@@ -554,6 +554,10 @@ Accesorios pulsadores
 Sirenas
 Accesorios sirenas
 Incendio especial Incendio especial
+Transmisores de alarma certificados EN54-21
+Transmisores universales
+Transmisores específicos por central
+Accesorios para transmisores de alarma
 Detección de humo por aspiración
 Detectores
 Accesorios
@@ -624,10 +628,4 @@ Unidades de control
 Extensiones
 Accesorios
 Micrófonos
-Atenuadores de línea
-Montaje sistema NEO+/NEO
-Montaje sistema ONE-500
-Cargadores de baterías
-Altavoces certificados EN54-24
-Software
-Terminales para puertas
+Atenuadores

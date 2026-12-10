@@ -1,4 +1,4 @@
-# SB-205 barox.de · youtube · https://www.youtube.com/@baroxkommunikationag4606 · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-205 barox.de · youtube · https://www.youtube.com/@baroxkommunikationag4606 · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-09T08:30:32+00:00	Seamless Integration of Advancis WinGuard PSIM and barox Switch Management (Long Version)	https://www.youtube.com/watch?v=lcqXGFRWERg
 2026-12-08T07:30:25+00:00	Seamless Integration of Advancis WinGuard PSIM and barox Switch Management (Short Version)	https://www.youtube.com/watch?v=ohNG-yzpDLs
 2026-11-06T07:40:01+00:00	Integrating DW Spectrum IPVMS into barox Switch Management	https://www.youtube.com/watch?v=1Xr6afZKoTM

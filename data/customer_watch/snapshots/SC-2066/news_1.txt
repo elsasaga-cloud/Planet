@@ -1,9 +1,5 @@
-# SC-2066 ethoswitch.com · news_1 · https://www.ethoswitch.com/Install/Key · fetched 2026-12-09T15:06:35Z · HTTP 200
-Update License Key
-Update your license key using one of the options below:
-Enter License Key
-License Key
-*
-(e.g. FD6B09C0-2AC9-4059-AE89-F27AB9285AAF)
-Upload License File
-Key File
+# SC-2066 ethoswitch.com · news_1 · https://www.ethoswitch.com/Install/Key · fetched 2026-12-10T17:00:03Z · HTTP 403
+403 - Forbidden: Access is denied.
+Server Error
+403 - Forbidden: Access is denied.
+You do not have permission to view this directory or page using the credentials that you supplied.

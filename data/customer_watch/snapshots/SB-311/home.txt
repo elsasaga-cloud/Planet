@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -536,22 +536,6 @@ Dahua IPC-HFW3649T1-AS-PV-0280B-PRO IP bullet camera (6 MP, 2.8 mm, 0.0002 lx, T
 Předchozí nejnižší cena: 17727,71 Kč
 11345,73 Kč
 9376,64 Kč bez DPH
-Kód: Q0654
-Do košíku
-Náhled
-Dahua IPC-HFW2449TL-S-LED-0280B-PROX IP bullet camera (4 Mpix, 2.8 mm, 0.00007 lx, white light 20 m, WizColor X)
-12261,54 Kč
-Předchozí nejnižší cena: 12261,54 Kč
-8583,07 Kč
-7093,45 Kč bez DPH
-Kód: Q471520B
-Do košíku
-Náhled
-Držák se sloupovým adaptérem pro kompaktní a stropní kamery Dahua PFA152-E-B
-825,83 Kč
-Předchozí nejnižší cena: 825,83 Kč
-578,08 Kč
-477,75 Kč bez DPH
 Zobrazit všechny
 Kód: E1015_500
 Do košíku
@@ -623,4 +607,5 @@ V posledním zpravodaji
 Nová metoda může zvýšit životnost perovskitových článků bez ztráty účinnosti.
 Vědci z Hongkongské univerzity vědy a technologie (HKUST) vyvinuli technologii spojování vrstev v perovskitových solárních článcích, která může vyřešit jeden z hlavních problémů této technologie, a to omezenou životnost. Toto řešení využívá speciální nanospojky, které posilují spojení mezi jednotlivými vrstvami článku. Díky tomu je konstrukce odolnější vůči mechanickému poškození, které je jednou z hlavních příčin degradace tohoto typu zařízení. Výsledky výzkumu byly publikovány v časopise Natu...
 Pokračovat ve čtení
-Integrace venkovní kamery
+Integrace venkovní kamery s videovrátným Dahua – alternativní zdroj obrazu.
+Ve standardní konfiguraci videodomofonu Dahua se při příchozím hovoru z bránového panelu zobrazí obraz z kamery zabudované v tomto panelu. To však není vždy optimální řešení, zejména v případě nemovitostí, kde jsou nainstalovány další bezpečnostní kamery pokrývající vchod nebo příjezdovou cestu. Je dobré vědět, že systém Dahua umožňuje využít jiné 

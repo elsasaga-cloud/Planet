@@ -1,5 +1,6 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
+JUEVES DE HIK-MASTERS | Soluciones de Asistencia que Cumplen con la Nueva Reforma Laboral — Únete aquí Ver más
 Productos
 0
 Noticias 0 Especiales
@@ -170,37 +171,42 @@ Carrito
 Productos
 Noticias
 Ver todas
-Nicolas · 27m · Videovigilancia
+Fernando · 1h · Redes
+Un inyector para todo el parque de radios del WISP.
+Cambiar de marca de antena ya no implica cambiar de inyector: el WI-POE62-24V entrega 24 V pasivo en pines 4,5(+) 7,8(-), el estándar de facto de Ubiquiti, Cambium, Mimosa y MikroTik. Entrada 9-32 Vcc, 24 W de salida, -20 a 70 °C.
+Conoce el inyector que sirve con todas tus antenas
+Leopoldo · 1h · Audio e Intercom
+Un SKU para todo el AV sobre IP. O cinco, si el proyecto lo pide.
+La familia KDS-17 de Kramer mueve 4K60 4:4:4 con códec visualmente sin pérdidas por cobre o fibra SFP: KDS-17EN codifica con Dante 2x2 y hub USB 3.0, KDS-17EN-SW2 suma switcher 2x1 y USB-C PD 60 W, KDS-17DEC decodifica, KDS-17-LITE hace encoder o decoder con el mismo modelo y ZMPNUC-F administra hasta 120 nodos. AES-256, HDCP 2.3, HDR10 y PoE+.
+Conoce la familia KDS-17 completa
+Nicolas · 2h · Videovigilancia
+Ocho cámaras, ocho cables de red y un solo enchufe.
+El DS-7608NXI-K1/8P(E) de Hikvision graba 8 canales IP hasta 12 MP con H.265+ y 80 Mbps de entrada. Sus 8 puertos PoE+ 802.3af/at entregan 75 W: la cámara cuelga del grabador y no pide inyector. AcuSense filtra personas y vehículos en los 8 canales, el reconocimiento facial guarda 20,000 rostros y el modo extendido lleva PoE a 300 m. Un HDD de 16 TB, HDMI 4K y Hik-Connect.
+Conoce el NVR que alimenta 8 cámaras
+Gregorio · 2h · Telefonía IP
+Yealink UH34: Una solución de audio profesional para cada entorno de trabajo
+Descubre la serie UH34 de Yealink, diademas USB ligeras y cómodas con micrófono con cancelación de ruido y audio de alta calidad. Disponibles en versiones Mono y Dual, ideales para oficinas, centros de contacto y entornos de trabajo híbrido.
+Encuentra tu UH34 en SYSCOM
+Axel · 18h · Data Center
+El cuello de botella ya no es la red. Es el disco.
+Los nuevos SSD eKitStor de Huawei llegan en formato U.2 de 2.5" con PCIe Gen 5: hasta 14,800 MB/s de lectura secuencial. Tres capacidades para arrancar: 3.84 TB (8,500 MB/s, 1 DWPD), 7.68 TB (11,000 MB/s, 1 DWPD) y 15.36 TB LC (4,500 MB/s, 0.6 DWPD). Ya en stock en SYSCOM.
+Conoce los SSD eKitStor de Huawei
+Nicolas · 19h · Videovigilancia
+El encuadre ya no se corrige subiendo a la escalera.
+La DS-2CE19H0T-AIT3ZF(C) es bala TurboHD de 5 MP (2560 x 1944) con lente motorizado de 2.7 a 13.5 mm y 5x de zoom: el ángulo se ajusta de 95.7° a 29.1° desde el grabador, sin tocar la cámara. 40 m de IR EXIR, dWDR, 3D-DNR, cuatro tecnologías TVI-AHD-CVI-CVBS, IP67 en metal de -40 a 60 °C, 12 Vcc o 24 Vca.
+Conoce la bala que ajusta el zoom sin escalera
+Angel · 19h · Redes
+La ONU que ya no obliga a cambiar el equipo cuando el cliente sube de plan.
+La V2802AC-H de V-SOL es ONU dual GPON/EPON con Wi-Fi AC de doble banda 2.4 y 5 GHz, hasta 1200 Mbps, 2 puertos LAN Gigabit y puerto SC/UPC. Compatible con EasyMesh para armar malla, gestión remota por V-SOL INCE, Web, Telnet y CLI, y 12 W de consumo máximo.
+Conoce la ONU que crece con el plan
+Leopoldo · 1d · Audio e Intercom
+El ruido no viene del micrófono. Viene del cable que no lo protege.
+El CMCMF3MM3L5M de Cosmiconn es XLR de 3 polos hembra-macho, Serie M, con triple blindaje contra interferencias, conductores de cobre y contactos dorados de 24K. Carcasa de nylon flexible y 5 m de longitud para cruzar el escenario sin perder señal.
+Conoce el XLR que no deja pasar el ruido
+Yohana · 1d · Audio e Intercom
+La bocina que rompió récord este año no es la más grande. Es la que va en el plafón y no pide amplificador.
+El DS-QAZ1203G1-BE de Hikvision es altavoz IP de 3 W con PoE+ 802.3at, Bluetooth, 4 GB internos para audios en MP3 y WAV, síntesis de voz y calendarización. Se liga a la cámara y voceas desde el celular por Hik-Connect.
+Conoce la bocina que no necesita amplificador
+Nicolas · 1d · Videovigilancia
 Ocho megapíxeles en un turret que no necesita reflector.
-La DS-2CD2387G3-LI2UY es turret IP de 8 MP (3840 x 2160) con lente F1.0 de 2.8 mm y 108.8°. Dual Light: 30 m de IR EXIR y 30 m de luz blanca que entra solo con el evento. AcuSense 3.0 separa personas de vehículos, WDR 130 dB, doble micrófono, PoE 802.3at, micro SD de 512 GB, IP67 en metal de -30 a 60 °C.
-Conoce el turret 8 MP que ve a color de noche
-Nicolas · 17h · Videovigilancia
-El 4K ya no pide cambiar el cableado. Solo la cámara.
-La DS-2CE16U0T-LTS es bala TurboHD de 8 MP (3840 x 2160) con lente de 2.8 mm y 113°. Dual Light: 30 m de IR inteligente y 20 m de luz blanca que entra con el evento. Micrófono y bocina integrados: hablas y te contestan por el mismo par trenzado con videobaluns, hasta 120 m del grabador XT o AcuSense. IP67 en metal, 12 Vcc a 5.3 W, de -40 a 60 °C.
-Conoce la bala 4K que te escucha y contesta
-Yohana · 18h · Audio e Intercom
-Qué trae la caja: dos micrófonos de mano hipercardioide, un receptor de 2 canales y su fuente.
-El DS-QAPMKHC2-2U de Hikvision opera en UHF de 821 a 942 MHz con True Diversity, sincronización infrarroja de canal, 96 dB de rango dinámico, respuesta de 30 Hz a 20 kHz, salida balanceada XLR más 6.35 mm, y 8 horas de autonomía con dos AA.
-Conoce el kit completo de 2 canales
-Julio · 22h · Alarmas e Intrusión
-VIGICONTROL: El control de rondines ya no se firma en una libreta al final del turno
-VigiControl, la app de SoftGuard, convierte el celular del guardia en el punto de control: cada arribo y partida queda con posición GPS validada y hora. Cinco botones: SOS con foto o nota de voz, Ronda, Hombre Vivo aleatorio, Novedades con QR o NFC y Asignación al punto donde entró la alerta. Todo llega en línea a la central por TCP-IP, o por SMS si no hay datos.
-Conoce cómo se audita un rondín
-Yohana · 22h · Audio e Intercom
-Hipercardioide es el patrón polar: capta con fuerza lo que está al frente y rechaza los lados y la parte de atrás. Frente a un cardioide normal, recorta más el ruido del público y el retorno de las bocinas, así que sube más antes de acoplar. El DS-QAPMKHC2-2U de Hikvision trae dos micrófonos de mano con ese patrón, en UHF 821-942 MHz con True Diversity.
-Descubre el patrón que rechaza el ruido
-Leopoldo · 23h · Audio e Intercom
-El proyector está al fondo de la sala. El rack, hasta adelante.
-El kit TP-580TR de Kramer trae transmisor TP-580T y receptor TP-580R en la misma caja: HDMI 4K@60 (4:2:0) hasta 40 m y Full HD hasta 70 m por un solo par trenzado. RS-232 e IR bidireccionales viajan en el mismo cable, audio sin compresión hasta 32 canales, HDCP 2.2 y gabinete DigiTOOLS de aluminio sin ventilador.
-Conoce el kit que lleva 4K a 40 m
-Roberto · 1d · Redes
-El switch de la sala de monitoreo no necesita administración. Necesita ocho puertos.
-El DS-3E0108D-O de Hikvision suma 8 puertos Fast Ethernet 10/100 Mbps en carcasa compacta, con fuente de 5 Vcc / 0.6 A incluida. Plug and play: se conecta y reparte, sin IP que configurar ni consola. LEDs por puerto para ver el enlace y operación de -10 a 50 °C.
-Conoce el switch que no pide configuración
-Nicolas · 1d · Videovigilancia
-El poste ya no necesita a alguien girando la cámara a mano.
-La DS-2DE4A425IWG1-E es mini domo PTZ IP de 4 MP (2560 x 1440) con zoom óptico 25x de 4.8 a 120 mm. Paneo 360°, tildeo de -5° a 90°, 300 presets y autoseguimiento: al cruce de línea sigue el objeto sola. 50 m de IR Smart, WDR real 120 dB, H.265+, PoE+ 802.3at, IP66 de -30 a 65 °C y micro SD de 256 GB con ANR.
-Conoce la PTZ que sigue el objeto sola
-Nicolas · 1d · Videovigilancia
-El DVR no se tira: se convierte en NVR cuando lo necesitas.
-El iDS-7208HUHI-M1/T de Hikvision graba 8 canales TurboHD hasta 4K y 8 IP al mismo tiempo, 16 en total. Apaga un canal TurboHD y liberas uno IP: llega a 16 IP. AcuSense en 4 canales y AcuSense Lite en todos filtra personas y vehículos. Audio bidireccional por Coaxitron sobre el mismo par trenzado con videobaluns,
+La DS-2CD2387G3-LI2UY es turret IP de 8 MP (3840 x 2160) 

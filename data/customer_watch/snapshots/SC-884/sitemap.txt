@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -123,10 +123,10 @@
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01gb-pv-link-poe-inzhektor-v-2141-52sht-v-2141
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01ms-pv-link-splitter-v-2140-250sht-v-2140
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe02fe-pv-link-udlinitel-v-2071-200-sht-v-2071
-	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2234
 	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2056
-	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-v-2235
+	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2234
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-pv-link-konnektor-bnc-v-2112-xx-sht-v-2112
+	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-v-2235
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2bnc-ver-k92
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-t2bnc-v-2239
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-t2f-v-2237

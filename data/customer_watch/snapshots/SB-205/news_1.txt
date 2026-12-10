@@ -1,4 +1,4 @@
-# SB-205 barox.de · news_1 · https://www.barox.ch/en-us/news/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-205 barox.de · news_1 · https://www.barox.ch/en-us/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 News | barox.ch
 Support
 Contact
@@ -27,6 +27,7 @@ Careers
 Team
 History
 Company
+Distribution & Sales Partners
 Sustainability
 Downloads
 Software
@@ -219,4 +220,4 @@ With the RY-LGSO38-10, barox introduces a managed multi-gigabit Switch that cent
 LEARN MORE
 Products | 05.04.2024
 Geutebrück and Barox – Excellence Together
-The new Geutebrück integration brochure highlights the key factors for ensuring a robust and highly secure network infrastructure in conjunct
+The new Geutebrück integration brochure highlights the key factors for ensuring a robust and highly secure netw

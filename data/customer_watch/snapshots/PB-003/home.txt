@@ -1,4 +1,4 @@
-# PB-003 Konsorcjum FEN Sp. z o.o. · home · https://fen.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# PB-003 Konsorcjum FEN Sp. z o.o. · home · https://fen.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Dystrybutor IT dla firm w Polsce | FEN
 +48 61 66 90 700
 sales@fen.pl
@@ -15,6 +15,7 @@ Elektronika domowa
 Backup & Storage
 QNAP
 Synology
+Synology Care
 Przechowywanie danych w chmurze
 Impossible Cloud
 Cybersecurity
@@ -37,6 +38,7 @@ Elektronika domowa
 Backup & Storage
 QNAP
 Synology
+Synology Care
 Przechowywanie danych w chmurze
 Impossible Cloud
 Cybersecurity
@@ -269,4 +271,4 @@ Arkanet
 Jestem spokojny, kiedy moją wizję realizuję z zespołem z FEN.
 Piotr Mikoluk, IT Technical Engineer
 Climate Control
-FEN to firma, z którą współpracuję od dawna, nie jest to typowy dystrybutor – nazwałbym ich partnerem biznesowym. Nie odcinają się jak inni od swoich klientów, oni wiedzą, że sprzedać to nie wszystko. Wszelakie sprawy można z FEN przedyskutować, są elastyczni, pomoc techniczna i 
+FEN to firma, z którą współpracuję od dawna, nie jest to typowy dystrybutor – nazwałbym ich partnerem biznesowym. Nie odcinają się jak inni od swoich klientów, oni wiedzą, że sprzedać to nie wszystko. Wszelakie sprawy można z FEN przedyskutować, są ela

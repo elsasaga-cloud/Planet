@@ -1,4 +1,4 @@
-# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Direktronik - dataprodukter utöver det vanliga
 Varukorg
 Summa produkter:
@@ -435,7 +435,7 @@ i5100, i6100, i7100, i7500, BBP11, BBP12, BBP72, BBP81
 BBP85
 J2000 J4000 J5000
 J7300
-S3700, S3100, i3300, i5300, BBP33, i4311
+i3311, i4311, i5311, S3700, S3100
 Wraptor A6200
 Wraptor A5500
 Wraptor A6500
@@ -653,4 +653,4 @@ exkl. moms
 Ange konfiguration
 Best.nr 133-0770
 Omanagerad switch för DIN-skena, 5× 1 GbE Rj45
-EX42000 serien från Etherwan är ett ekonomiskt och utrymmesbesparande al
+EX42000 serien från Etherwan är ett ekonomiskt och utrymmesbesparande alternati

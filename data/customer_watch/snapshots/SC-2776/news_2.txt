@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · news_2 · https://www.karel.com.tr/haberler · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2776 karel.com.tr · news_2 · https://www.karel.com.tr/haberler · fetched 2026-12-10T17:00:03Z · HTTP 200
 Haberler | Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -84,18 +84,6 @@ Araç İçi Sürücü ve Yolcu İzleme Kameraları
 Dijital Ayna Kamera Sistemi
 Dış Hareket Algılama ve 360 Derece Görüş Sistemleri
 Sürücü Destek Sistemleri Merkezi Kontrol Birimi
-Sektörler
-Hizmetler
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Anasayfa
 Faaliyetler
 Geri
@@ -199,21 +187,6 @@ Elektronik Modüller
 Güç ve Aktarma Organları Elektroniği
 Otomotiv EMS
 Elektronik Üretim
-Geri
-Sektörler
-Geri
-Tüketici Elektroniği
-Savunma ve Havacılık
-Otomotiv
-Telekomünikasyon
-Sağlık
-Hizmetler
-Geri
-Tasarım ve Mühendislik
-Yeni Ürün Tanıtımı (NPI)
-Üretim ve Test
-Kalite
-Tedarik Zinciri Yönetimi
 Yatırımcı İlişkileri
 Kurumsal
 Geri
@@ -250,6 +223,8 @@ EN
 Sayfa yolu
 Ana Sayfa
 Haberler
+Karel'in Yapay Zekâ Destekli SENTRA Projesine TESİD'den Ödül
+10 Aralık, 2026
 Karel, 2026'nın İlk Dokuz Ayında Operasyonel Performansını İyileştirdi
 06 Kasım, 2026
 Karel’in Ar-Ge Gücüne Savunma Sanayii Başkanlığı’ndan Ödül
@@ -266,8 +241,6 @@ Vodafone’dan Karel’e teşekkür plaketi
 27 Temmuz, 2026
 Karel’in Bağlı Ortaklığı Daiichi’den Otomotiv Elektroniğinde 100 Milyon Dolarlık Yeni İş Hacmi
 30 Haziran, 2026
-Karel, Türkiye’nin en değerli 125 şirketi arasında
-18 Haziran, 2026
 1
 2
 3

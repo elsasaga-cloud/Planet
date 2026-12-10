@@ -1,30 +1,30 @@
-# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Desecure Technology | Kritik Tesis Güvenlik Teknolojileri
 İçeriğe geç Geç
-Çözümler AI Güvenlik Teknolojileri Görüntüyü güvenlik operasyonuna dönüştüren analiz
-Video Gözetim ve Akıllı Kamera Her saha için doğru kamera, doğru senaryo
+Çözümler AI Güvenlik Teknolojileri Kamerada insanı, aracı ve hayvanı ayıran analiz
+Video Gözetim ve Akıllı Kamera Termal, PTZ ve panoramik kamera seçimi
 Çevre Güvenliği 3D LiDAR, entegre radar ve termal kamera
-Yangın Algılama ve Erken Uyarı Sıcaklık artışını alev oluşmadan görmek
-IoT ve Entegrasyon Sensörler, BESS ve çok lokasyon
+Yangın Algılama ve Erken Uyarı Termal kamerayla erken ısınma uyarısı
+IoT ve Entegrasyon Sensörler, BESS ve çok tesisli izleme
 Giriş Kontrol Sistemleri Gate Defence ve Access Control
 Tüm çözümler ->
 Hizmetler Alarm İzleme Merkezi 7/24 · 5188 7/24 doğrulama, müdahale ve raporlama
-Uzaktan Video İzleme Bağlantı, kayıt, VMS ve çok lokasyon altyapısı
+Uzaktan Video İzleme Bağlantı, kayıt, VMS ve uzaktan bakım
 Tüm hizmetler ->
 Proaktif Teknolojiler Mobil Güvenlik Sistemleri MİK, MAS, MİD, MİA ve MGK; altyapısız sahalar
 Canlı İletişim Desecure Vision, Desecure One ve Desecure MGS
 Tüm proaktif teknolojiler ->
 Sektörler Enerji ve Yenilenebilir RES, GES, BESS ve hibrit santraller
 Üretim ve Fabrika Çevre hattı, giriş kontrol, İSG ve yangın riski
-Sanayi ve OSB Çok tesisli bölgelerde ortak prosedür
+Sanayi ve OSB Bölgedeki tesisleri tek merkezden izleme
 Lojistik ve Depolama Araç giriş çıkışı, yükleme alanı, açık saha
-Maden ve Saha Geniş açık saha, uzun çevre hattı, uzak lokasyon
-Havalimanı ve Liman Terminal alanları, araç ve ekipman takibi
+Maden ve Saha Geniş açık saha, uzun çevre hattı, uzak saha
+Havalimanı ve Liman Terminal alanları, araç parkı ve giriş kapıları
 İnşaat ve Şantiye Altyapısız sahada mobil izleme birimleri
 Tüm sektörler ->
 Kurumsal Hakkımızda Kim olduğumuz, grup yapısı ve operasyon ağı
 Neden Desecure Saha deneyimi, 7/24 izleme ve kurulum sonrası destek
-Yaklaşımımız Olay olmadan önce yöneten proaktif model
+Yaklaşımımız Keşiften rapora altı adım
 Basında Biz Yayın organlarında çıkan haber ve röportajlar
 İletişim
 Kaynaklar Blog Teknik yazılar ve saha rehberleri
@@ -59,7 +59,7 @@ Basında Biz
 Kaynaklar + Kaynaklar ->
 Blog
 Sıkça Sorulan Sorular
-20+ yıl saha deneyimi · 7/24 Alarm İzleme Merkezi
+7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 RİSKLERİ OLUŞMADAN YÖNETİYORUZ
 ALARM İZLEME MERKEZİ · 7/24 İZLEME · VİDEO DOĞRULAMA
 Teklif Al Çözümleri İncele
@@ -67,45 +67,42 @@ Teklif Al Çözümleri İncele
 RİSKLERİ OLUŞMADAN YÖNETİYORUZ
 ALARM İZLEME MERKEZİ · 7/24 İZLEME · VİDEO DOĞRULAMA
 Teklif Al Çözümleri İncele
-20+ yıl saha deneyimi · 7/24 Alarm İzleme Merkezi
+7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 444 76 49
-Kurumsal Kanıt Sayıları
-20+ yıl saha güvenliği deneyimi
-317+ kurumsal müşteri
-7/24 kesintisiz izleme
-1.400+ personel
-10 lokasyon
+Kısaca Desecure Technology
+7/24 canlı izleme
+Türkiye genelinde hizmet ağı
 5188 sayılı kanun kapsamında ruhsatlı Alarm İzleme Merkezi
 Konumlandırma
-Desecure Technology, kritik tesislerin güvenlik ihtiyaçlarını teknoloji, mühendislik ve 7/24 Alarm İzleme Merkezi operasyonuyla yöneten bir güvenlik teknolojileri şirketidir. Sahaya özel güvenlik mimarileri tasarlar, sistemleri entegre eder, uzaktan izler ve sürdürülebilirliğini sağlar.
+Enerji santralleri, fabrikalar, lojistik ve şantiye sahaları için güvenlik sistemi kuruyoruz. Keşifte sahayı yerinde inceliyor, kamerayı ve sensörü o sahanın riskine göre seçiyoruz. Kurulumdan sonra sistemi Alarm İzleme Merkezi'nden 7/24 izliyoruz, bakımını da biz yapıyoruz.
 0 1 Yerli teknoloji
-Mobil İzleme Kulesi'nden Desecure Vision'a kadar saha bileşenlerini kendimiz tasarlıyoruz. Hepsi Alarm İzleme Merkezi'ne bağlanır ve aynı merkezden izlenir.
+Mobil İzleme Kulesi'nden Desecure Vision'a kadar saha bileşenlerini kendimiz tasarlıyoruz. Hepsinin alarmı Alarm İzleme Merkezi'ne düşüyor.
 0 2 Güçlü operasyon
-Alarm İzleme Merkezi gelen her alarmı canlı görüntüyle doğrular, sahaya canlı sesli anons yapar ve müdahale sürecini yönetir.
+Alarm geldiğinde Alarm İzleme Merkezi'ndeki operatör önce canlı görüntüye bakıyor; ihlal gerçekse sahaya sesli anons yapıyor ve tesisin prosedürünü başlatıyor.
 0 3 Proaktif güvenlik
-Geleneksel sistemler olay olduktan sonra kayıt sunar; Desecure modeli tehdidi olay gerçekleşmeden tespit eder, teyit eder, müdahale eder, caydırır ve raporlar.
+Kayıt, olay olduktan sonra ne olduğunu gösterir. Biz alarmı olay sürerken görüyor, operatörün sesiyle sahaya o anda müdahale ediyoruz.
 Hibrit model nasıl çalışır
-Proaktif güvenlik döngüsü, yapay zeka analizini Alarm İzleme Merkezi operatörünün teyidi ve canlı müdahaleyle birleştiren beş adımlı bir süreçtir.
+Alarm geldiğinde beş adımda çalışıyoruz: yapay zeka analizi algılıyor, Alarm İzleme Merkezi'ndeki operatör canlı görüntüyle teyit ediyor ve müdahaleyi başlatıyor.
 01
 Tespit Et
 Yapay zeka analizi
-Tespit Et adımında yapay zeka destekli kameralar insan, araç, alan ihlali veya şüpheli davranışı algılar ve alarmı saniyeler içinde Alarm İzleme Merkezi'ne iletir.
+Kamera bir insanı, aracı ya da yasak alana girişi algıladığında alarm Alarm İzleme Merkezi'ne düşer.
 02
 Teyit Et
 Canlı görüntü + operatör
-Teyit Et adımında Alarm İzleme Merkezi operatörü, işaretlenen olayı canlı görüntü üzerinden inceleyerek gerçek tehdidi yanlış alarmdan ayırır.
+Operatör canlı görüntüye bakar; rüzgârda sallanan bir dalı çite yaklaşan bir kişiden burada ayırır.
 03
 Müdahale Et
 Canlı sesli anons + saha prosedürü
-Müdahale Et adımında operatör IP hoparlör, siren veya interkom üzerinden sahaya canlı sesli anons yapar ve tesise özel prosedürü başlatır.
+Tehdit gerçekse operatör IP hoparlörden ya da interkomdan sahaya seslenir ve tesisin prosedürünü başlatır.
 04
 Caydır
 Siren + kolluk koordinasyonu
-Caydır adımında canlı anons ve siren, tehdidi olay gerçekleşmeden sahadan uzaklaştırmayı amaçlar; gerektiğinde kolluk kuvvetleriyle koordinasyon yürütülür.
+Anons ve siren, kişiyi sahadan uzaklaştırmak için. Gerekirse kolluğa haber veriyoruz.
 05
 Raporla
 Zaman damgası + olay kaydı
-Raporla adımında olayın tüm akışı zaman damgası, görüntü kaydı ve olay raporuyla kayıt altına alınır ve müşteriye sunulur.
+Olayın saati, görüntüsü ve o sırada yapılanlar raporla size iletilir.
 Teknoloji ve saha operasyonu tek çatıda
 Desecure grubunda güvenlik teknolojisinden Desecure Technology, sahadaki güvenlik operasyonundan Desecure Özel Güvenlik sorumludur.
 Desecure Technology
@@ -150,7 +147,7 @@ Ekipman, sıcaklık ve ortam sensörlerini Alarm İzleme Merkezi'ne bağlar; bat
 -> İncele
 Altyapısız sahalar için mobil birimler
 Mobil güvenlik sistemleri ->
-Desecure Technology'nin mobil güvenlik birimleri, elektrik ve internet altyapısı bulunmayan alanlarda kurulan taşınabilir güvenlik birimleridir. Şantiye, enerji sahası ve geçici operasyonlarda altyapı beklemeden çalışır ve Alarm İzleme Merkezi'ne bağlanır.
+Elektrik ve internet altyapısı olmayan alanlar için taşınabilir güvenlik birimleri tasarlıyoruz. Şantiyede, enerji sahasında ve geçici operasyonlarda altyapı beklemeden çalışıyor, Alarm İzleme Merkezi'ne bağlanıyorlar.
 MİK , Mobil İzleme Kulesi
 Orta ve büyük ölçekli işletmeler için elektriksiz ve internetsiz çalışan taşınabilir güvenlik kulesi.
 MAS , Mobil Alarm Standı
@@ -173,31 +170,31 @@ Desecure Technology tanıtım filmi
 ALARM İZLEME MERKEZİ SAHA MOBİL SİSTEMLER
 Sektörler
 Tüm sektörler ->
-Korunacak alan sektöre göre değişir: fabrikada yükleme rampası, limanda konteyner sahası, santralde şalt alanı. Keşif ekibi kamerayı ve sensörü bu alanın riskine göre seçer. Öncelikli sektörümüz enerji ve yenilenebilir tesislerdir.
+Korunacak alan sektöre göre değişir: fabrikada yükleme rampası, limanda konteyner sahası, santralde şalt alanı. Keşif ekibimiz kamerayı ve sensörü bu alanın riskine göre seçiyor. Önceliğimiz enerji ve yenilenebilir tesisler.
 Enerji ve Yenilenebilir
-RES, GES, enerji depolama ve şalt sahalarında çevre hattını, ekipmanı ve sıcaklığı Alarm İzleme Merkezi izler, ihlalde müdahaleyi başlatır. Güvenliğini sağladığımız enerji santralleri 2024 yılında yaklaşık 338,6 milyon kWh elektrik üretti.
+RES, GES, enerji depolama ve şalt sahalarında çevre hattını, ekipmanı ve sıcaklığı Alarm İzleme Merkezi izliyor; ihlal olduğunda müdahale başlıyor.
 Sektör sayfası ->
 Üretim ve Fabrika
 ->
 Çevre hattı, giriş kontrol, iş sağlığı ve güvenliği uygunsuzlukları, yangın riski ve sevkiyat alanı hareketi aynı anda izlenir.
 Sanayi ve OSB
 ->
-Tesis sayısı arttıkça standart dağılabilir; her tesis farklı sistem ve prosedür kullanabilir.
+Her tesis kendi kamerasını ve rapor biçimini seçince yönetim tesisleri birbiriyle karşılaştıramıyor.
 Lojistik ve Depolama
 ->
 Araç giriş çıkışı, yükleme rampalarındaki trafik, açık sahadaki ekipman ve sürekli değişen personel aynı sahada hareket eder.
 Maden ve Saha
 ->
-Sahalar geniş, açık ve çoğu zaman uzak lokasyonlardır; sahanın bir bölümünde altyapı hiç bulunmaz.
+Çevre hattı uzun, ocağın bir kısmına ne elektrik ulaşıyor ne internet; gece vardiyasında bazı noktalarda tek kişi çalışıyor.
 Havalimanı ve Liman
 ->
-Sahalar geniş, hareket sürekli ve giriş noktaları kontrollüdür.
+Konteyner sahasında, apronda ve araç parkında hareket gece gündüz sürüyor; saha tek kameranın göremeyeceği kadar geniş.
 İnşaat ve Şantiye
 ->
-Saha açıktır, iş makineleri ve malzeme değerlidir; elektrik ile internet altyapısı çoğu zaman henüz kurulmamıştır.
+Saha açık, iş makinesi ve malzeme değerli; elektrik ve internet çoğu zaman henüz gelmemiş.
 Güven ve Yetkinlik
 Alarm İzleme Merkezi, tesislerden gelen alarmı ve kamera görüntüsünü aşağıdaki ruhsatla ve KVKK'ya uygun olarak izler ve kaydeder.
-Alarm İzleme Merkezi İçişleri Bakanlığı ruhsatlıdır; müdahale süreci 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında yürütülür.
+Alarm İzleme Merkezi İçişleri Bakanlığı ruhsatıyla çalışıyor; müdahale süreci 5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanun kapsamında yürüyor.
 -> İÇİŞLERİ BAKANLIĞI RUHSATI
 Görüntüler KVKK'ya uygun işlenir ve saklanır.
 -> KVKK UYUMU
@@ -205,6 +202,12 @@ Teklif için önce tesisinizi yerinde inceliyoruz
 Teklif Al ->
 Çözümleri Keşfet ->
 Site haritası ve künye
+RİSKLERİ OLUŞMADAN YÖNETİYORUZ
+Desecure Teknoloji A.Ş.
+444 76 49 bilgi@desecuretechnology.com Genel Müdürlük Vadistanbul, Ayazağa Mah. Azerbaycan Cad. 3/I 2A Blok No: 89, Sarıyer 34396 , İstanbul
+Operasyon ve Teknoloji Merkezi Desecure Plaza, Topraklık Mah. İzmir Bulvarı No: 17, Pamukkale 20150 , Denizli
+Bütün adresler
+Desecure grubu şirketi. Fiziki güvenlik hizmetleri: desecure.com.tr
 Çözümler
 AI Güvenlik Teknolojileri
 Video Gözetim ve Akıllı Kamera
@@ -228,14 +231,7 @@ Teklif Al
 Kaynaklar ve Yasal
 Blog
 Sıkça Sorulan Sorular
-KVKK
 Kişisel Verilerin Korunması ve İşlenmesi Politikası
 KVKK Aydınlatma Metni
-Çerez Politikası
 İlgili Kişi Başvuru Formu
-Desecure Teknoloji A.Ş.
-Genel Müdürlük Vadistanbul, Ayazağa Mah. Azerbaycan Cad. 3/I 2A Blok No: 89, Sarıyer 34396 , İstanbul
-Operasyon ve Teknoloji Merkezi Desecure Plaza, Topraklık Mah. İzmir Bulvarı No: 17, Pamukkale 20150 , Denizli
-444 76 49 bilgi@desecuretechnology.com LinkedIn ->
-Desecure grubu şirketi. Fiziki güvenlik hizmetleri: desecure.com.tr
-Çerez tercihleri
+© 2026 Desecure Teknoloji A.Ş. KVKK Çerez Politikası Çerez tercihleri

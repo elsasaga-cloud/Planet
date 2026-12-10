@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -19,9 +19,9 @@ All Categories
 Back Antennas
 Back Omni Antennas (87) Directional Antennas (398) Sector Antennas (92) Antenna Accessories (277)
 Wireless
-Back Point-to-Point (226) Point-to-Multipoint (212)
+Back Point-to-Point (226) Point-to-Multipoint (211)
 Wi-Fi
-Back Indoor Access Points (171) Outdoor Access Points (42) Wi-Fi Accessories (24)
+Back Indoor Access Points (171) Outdoor Access Points (43) Wi-Fi Accessories (24)
 Networking
 Back Switches (350) Routers & Gateways (164) SFP & Transceivers (123) Controllers (7) Remote Management (0) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
 Cellular & LTE
@@ -33,7 +33,7 @@ Back Ethernet Cables (101) Coaxial Cables & Jumpers (110) Fiber Optic Cables (78
 Mounting & Enclosures
 Back Mounts & Brackets (264) Enclosures (111)
 Voice & Conferencing
-Back IP Phones (197) PBX & Gateways (67) Conferencing (47) Paging & Intercoms (39) Voice Accessories (282)
+Back IP Phones (197) PBX & Gateways (67) Conferencing (47) Paging & Intercoms (39) Voice Accessories (281)
 Surveillance & Security
 Back Cameras (319) NVRs & Storage (98) Access Control (97) Surveillance Accessories (135) Sensors & IoT (37)
 Audio

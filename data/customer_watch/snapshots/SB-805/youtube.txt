@@ -1,4 +1,4 @@
-# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-07T14:58:51+00:00	Hikvision: 1970 г. – защо всички камери изчезнаха от Hik-Connect?	https://www.youtube.com/shorts/d1Tw_xh32aM
 2026-12-01T15:28:09+00:00	Hikvision VALKI – нова серия соларни Wi-Fi и 4G камери	https://www.youtube.com/shorts/6Gf1eueCRdk
 2026-11-27T16:28:20+00:00	Ezviz & Hikvision: Камерите са на позиция. Остава да събудим системата!🔥	https://www.youtube.com/shorts/lYsW6C_snR8

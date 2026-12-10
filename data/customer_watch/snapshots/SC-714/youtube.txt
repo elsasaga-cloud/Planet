@@ -1,4 +1,5 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T10:36:18+00:00	Почему нельзя увеличить лицо с камеры, как в кино?	https://www.youtube.com/shorts/U0tZ3R-3Tt4
 2026-12-09T11:32:38+00:00	Настройка домофонии TalkVu от Hikvision прямо с видеодомофона.	https://www.youtube.com/shorts/HifzopZvRiU
 2026-12-08T10:08:13+00:00	Не можете найти событие в архиве? Проверьте время на камерах ⏱️	https://www.youtube.com/shorts/mjcqrm_zfWM
 2026-12-07T10:47:25+00:00	Модульная домофония Hikvision: подключение и монтаж	https://www.youtube.com/shorts/I0omio3jcyY
@@ -13,4 +14,3 @@
 2026-11-20T12:34:05+00:00	16, 80, а может, сразу 128 Мп и искусственный интеллект — на маркетплейсе обещать могут многое 😅	https://www.youtube.com/shorts/gIgtyK_5VLA
 2026-11-18T09:40:05+00:00	5 технологий Hikvision, которые делают камеры умнее🔥	https://www.youtube.com/shorts/fCpwTWfeXw4
 2026-11-17T10:14:36+00:00	🔥 7 топовых моделей Hikvision и iFLOW по спецценам!	https://www.youtube.com/shorts/P1hjLTYD1DA
-2026-11-13T10:26:11+00:00	Как подключить терминал распознавания лиц к контроллеру СКУД по Wiegand 26 или Wiegand 34?🤔	https://www.youtube.com/shorts/_sGWRoVrh2o

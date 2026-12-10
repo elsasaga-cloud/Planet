@@ -1,7 +1,4 @@
-# SB-218 nag.ru · intel_news_ru · https://news.google.com/rss/search?q=%22%D0%9E%D0%9E%D0%9E%20%C2%AB%D0%9D%D0%90%D0%93%C2%BB%22&hl=ru&gl=RU&ceid=RU:ru · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-218 nag.ru · intel_news_ru · https://news.google.com/rss/search?q=%22%D0%9E%D0%9E%D0%9E%20%C2%AB%D0%9D%D0%90%D0%93%C2%BB%22&hl=ru&gl=RU&ceid=RU:ru · fetched 2026-12-10T17:00:03Z · HTTP 200
+Tue, 25 Mar 2025 07:00:00 GMT	По Уралу и не только. Где искать идеи для поездок и как стать профи в сфере путешествий - DK.RU	https://news.google.com/rss/articles/CBMiR0FVX3lxTE9ISW8wV2pFQVE1SFdIcGE0TUZKaDNxNEYyUkdwT1FVSmVIbmRTTURqVHJVUHNlMklZSkVITUpqeTJ3Z0NEX0hZ0gFMQVVfeXFMTmEzdl9YZ3dURjc0OFU4SnBkQUpjOGtfNXptT045YmtGTEk1Q19fNjh5UXdwODZHLTdld2lPeHBBRDl1THBlcjNscWY2RQ?oc=5
+Fri, 21 Jan 2022 08:00:00 GMT	Производитель телеком-оборудования НАГ откроет офис в Узбекистане - Spot.uz	https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1T3BWWEpSZmRTZ2pwTTE4VDBwRFE1NDJGdWhwcnVFTmJObHZRMjVEZlM1cU1jRk1IblRpUUxneThlT2kyT01fekxjamFGdFBfWlI5ZQ?oc=5
+Tue, 14 Feb 2017 08:00:00 GMT	Далеко ли можно уехать на китайской STB? / Хабр - Хабр	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DeUlLTlg0NzF3OURKWi16T0tGdXpPcGZ6ajdyRkN4WldzSVVDNy1FQ3JPbVE4OG9RbjlZd3BLdktLSURObXJUZ1IxQ05JUmVoSk94SGJtVGdtcTREUFo0?oc=5

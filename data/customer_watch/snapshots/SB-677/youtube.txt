@@ -1,4 +1,4 @@
-# SB-677 perkotek.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChxRFzKn9Vq-71GzItRCbDQ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-677 perkotek.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChxRFzKn9Vq-71GzItRCbDQ · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-04T06:32:49+00:00	Perkotek SR 6 Otopark Bariyeri	https://www.youtube.com/shorts/trBsv3rsfQ8
 2026-11-28T07:22:20+00:00	Perkotek P 56 Paslanmaz Çelik Tam Boy Turnikesi	https://www.youtube.com/shorts/dPDt_z-mECw
 2026-11-10T06:18:02+00:00	PERKOTEK Turnike Sistemleri	https://www.youtube.com/watch?v=izv0tSDOwsg

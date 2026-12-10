@@ -1,4 +1,4 @@
-# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-09T15:06:35Z · HTTP 200
+# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blog: Lakeland Engineering Equipment Co. - Lakeland Engineering
 Skip to content
 855-544-0321
@@ -43,6 +43,9 @@ Contact
 Lakeland Engineering Blogs
 Discover the latest in industrial automation, electrical controls, and power solutions with the Lakeland Engineering blog. Whether you’re troubleshooting complex systems, exploring new technologies, or optimizing your operations, our blog delivers expert insights tailored to your needs.
 From product spotlights and application tips to updates on industry-leading brands like Fluke, Yaskawa, ABB, Eaton, and PULS, each article is designed to help you make informed decisions and stay ahead in a fast-moving industry.
+What Should You Check Before Replacing an Existing PLC With a Unitronics PLC?
+Swapping out an existing controller for a Unitronics PLC is usually a straightforward upgrade, but the details decide whether the machine is back in production in one shift or sitting idle while parts are reordered. An I/O type that doesn’t match, a protocol the new controller can’t speak, or a
+Read More
 How to Choose the Right Proximity Sensor for Your Industrial Application
 Proximity sensors play an important role in industrial automation. They allow machines to detect objects, monitor positions, and identify movement without requiring physical contact. From tracking products on a conveyor to monitoring machine components, these sensors help keep automated processes operating accurately and reliably. However, not every proximity sensor is
 Read More
@@ -69,9 +72,6 @@ With 38 years of experience in electrical distribution, Gerry brings a wealth of
 Read More
 Power Logger Rental Guide: What to Rent and How to Prepare
 A power logger rental gives electricians, facility managers, and energy engineers access to calibrated measurement equipment for a specific project without a capital purchase. The right rental captures clean, defensible data on the first deployment. The wrong one can mean a second site visit, a second rental period, and a
-Read More
-Bionix R7000: Electrical Receptacle Testing for Hospital Safety and Compliance
-Electrical receptacles are easy to overlook, but in a hospital, they play an essential role in patient care. From patient rooms and intensive care units to operating rooms and clinical spaces, outlets must be properly maintained and tested to help ensure the safe operation of electrical equipment. The Bionix R7000
 Read More
 « Previous
 Page 1

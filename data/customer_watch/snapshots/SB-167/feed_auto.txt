@@ -1,2 +1,2 @@
-# SB-167 ONSIS ELEKTRONIK · feed_auto · https://onsis.com.tr/feed · fetched 2026-12-09T15:06:35Z · HTTP 404
+# SB-167 ONSIS ELEKTRONIK · feed_auto · https://onsis.com.tr/feed · fetched 2026-12-10T17:00:03Z · HTTP 404
 {"error":"Page not found"}

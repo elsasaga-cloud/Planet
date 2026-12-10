@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -360,12 +360,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-HIKVISION | SPECIAL OFFERS
-```
-LOWEST PRICE IN EUROPE
-Hikvision DS-KIS604-S | The smart video intercom for your home
-```
-See who is at your door and manage ...
+VIGI & OMADA | PROMOTIONS
+OMADA: SPEDIZIONE GRATUITA*
+* Su una selezione di prodotti e raggiungendo la spesa minima di 100€
+...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -374,7 +372,7 @@ SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
 
-IN STOCK: 19
+IN STOCK: 20
 Pieces
 *}
 IN PROMOTION
@@ -388,7 +386,7 @@ from
 35,09 €
 -10%
 
-IN STOCK: 8
+IN STOCK: 9
 Pieces
 *}
 BEST PRICE
@@ -410,7 +408,7 @@ VIEW PRICE
 €778.36
 -45%
 
-IN STOCK: 8
+IN STOCK: 7
 Pieces
 *}
 38168.56.WH1 - AJAX Professional Wireless GPRS / Ethernet Alarm Kit
@@ -436,7 +434,7 @@ HYU-261 Hyundai Outdoor PTZ IP Bullet Camera. 1 / 2.8 "CMOS sensor, 4 MP resolut
 VIEW PRICE
 €708.04
 
-IN STOCK: 23
+IN STOCK: 19
 Pieces
 *}
 IN PROMOTION
@@ -461,7 +459,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 57
+IN STOCK: 55
 Pieces
 *}
 IN PROMOTION
@@ -483,10 +481,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-THE OUT OF THE BOX RENEWS ITSELF: NEW SUPER DISCOUNTED PRODUCTS
-More than 40 items discounted up to 80% off!
-Here you can find a complete list of products
-in promotion, all new and with 2 years wa...
+UPS READY FOR DELIVERY GIVE AWAY...
+FREE SHIPPING!
+Choose a UPS in stock and we will pay for shipping!
+Continuity of service for your systems, ze...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -532,3 +530,5 @@ Aggiunta al Carrello
 This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find out more here .
 Accept
 
+×
+

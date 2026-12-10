@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -431,7 +431,7 @@ Delta-Opti
 WJ-34/3X2.5/3M
 58,34 zł
 Dostawa:
-do wtorku, 15.12
+do środy, 16.12
 10 szt.
 Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
 Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 3 m ; Kolor: Czarny ;
@@ -444,7 +444,7 @@ Delta-Opti
 WJ-34/3X2.5/5M
 90,17 zł
 Dostawa:
-do wtorku, 15.12
+do środy, 16.12
 10 szt.
 Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
 Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 5 m ; Kolor: Czarny ;
@@ -457,7 +457,7 @@ Hikvision
 DS-D5227F3-1P0SV/D
 3 608,27 zł
 Dostawa:
-do wtorku, 15.12
+do środy, 16.12
 1 szt.
 Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
 Przekątna matrycy: 27 " ; Rozdzielczość nominalna: 1920 x 1080 px ; Proporcje ekranu: 16 : 9 ; Gniazda podłączeniowe: 1 x HDMI, 1 x RJ45 - Ethernet, 2 x USB 2.0, 1 x Audio, 1 x Zasilanie ; Standard mocowania monitora: VESA 75 ; Wybrane funkcje: Możliwość dekodowania obrazu do 32 Mpx (łącznie), Obsługiwane kodeki : Smart H.265, Smart H.264, H.265, H.264,...
@@ -465,12 +465,12 @@ Dodaj do koszyka
 Nowy
 Ostatnie sztuki w magazynie
 Kamery IP
-HYBRYDOWA KAMERA TERMOWIZYJNA IP HM-TD1228-2/G1/T3A 2.1 mm - 720p 2.2 mm - 5 Mpx Hikvision
+KAMERA IP ANPR DS-TCG406-E(S)(12V/POE)(2812) - 4 Mpx 2.8 ... 12 mm - MOTOZOOM Hikvision
 Hikvision
-HM-TD1228-2/G1/T3A
-2 728,20 zł
+DS-TCG406-E(S)(12V/POE)(2812)
+6 827,98 zł
 Dostawa:
-do wtorku, 15.12
+do środy, 16.12
 1 szt.
 Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Przetwornik: Niechłodzony mikrobolometr VOx ; Wielkość matrycy: 256 
+Przetwornik: 1/1.8 " Progressive Scan CMOS ; Rozdzielczość: max.

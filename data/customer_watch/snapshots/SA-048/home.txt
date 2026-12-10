@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 November 2026
@@ -362,41 +362,48 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-Corning – LC-LC Patch Cord duplex single-mode 9/125, 1m
+COMMSCOPE NETCONNECT Category 6 U/UTP Cable, LSZH, white jacket, 4 pair count, 1000 ft (305 m) length
+⃁ 1,290.00 Original price was: ⃁1,290.00. ⃁ 860.00 Current price is: ⃁860.00.
 Copper
-Corning – CAT6A-MJ-UTP Category 6A Modular Jack
-⃁ 15.75
+RAMCRO – Security & Amp; Sound 3 Conductor 22 AWG BC Riser
 Copper
-CABCOMM – STP Patch Panel 24 Port Unloaded with Cable Management
-⃁ 340.00
+Honeywell – NB-0007/C6 LJU6C RJ45 Cat6 UTP Data Module
 Copper
-HUBBELL – NextSpeed Category 6 Slim Patch Cord, 15ft (4.6m), Gray
+SIEMON – Z-max 6A shielded (s/ftp) double-ended stranded modular cord clear boot T568A/B CM/ LS0H
 Copper
-COMMSCOPE – SYSTIMAX? GigaSPEED XL? 3071E Category 6 U/UTP LSZH Cable, 4-Pair, 23 AWG, 305m
-⃁ 6.00
+HUBBELL – 1-Punch Punch Down Tool with Interchangeable Head & Blades (Pack of 25)
+⃁ 300.00
 Copper
-LEVITON – Cat 6A Patch Cord ? F/UTP, 1 Meter, LSZH Jacket, Blue
-⃁ 72.00
+COMMSCOPE – 1572A Category 6 F/UTP Outdoor Filled Cable, 23 AWG, 4-Pair, Black, 305 m Reel
+⃁ 1,800.00
+Copper
+LEVITON – 49255-H48 Flat QUICKPORT? Patch Panel, 48-Port, 2RU, Black with Cable Management Bar
+⃁ 702.00
 Adaptors
-CABCOMM – Fiber Adaptor Protection box
-⃁ 28.00
+TP-Link – UB400 Bluetooth 4.0 Nano USB Adapter
+⃁ 35.00 Original price was: ⃁35.00. ⃁ 31.50 Current price is: ⃁31.50.
 Cabinet Accessories
-LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
-⃁ 128.00
+COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
+⃁ 105.00
 CCTV
-XRN-410S
-⃁ 3,365.00
-CCTV
-VIVOTEK – AT-SUN-001 Sunshield for AT-CAx Series Cabinet
-⃁ 270.00
-CCTV
-VIVOTEK – AM-52E Mounting Adapter for Outdoor Dome
-⃁ 135.00
+VIVOTEK – CC9381-HV-V2
+⃁ 2,681.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
+Cabinet Accessories
+CABCOMM 1U Solid 19″ Rack Blank Panel
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
+⃁ 160.00
+Quick View
+Wishlist
+Add to cart
 Cabinet Accessories
 LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
 Quick View
@@ -431,17 +438,6 @@ Add to cart
 Cabinet Accessories
 LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
 ⃁ 360.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM Fixed Shelf for 800mm Depth rack
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
-⃁ 100.00
 Quick View
 Wishlist
 Add to cart
@@ -500,72 +496,73 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-VIVOTEK – CC9391-HV
-⃁ 3,206.00
+QNO-7010R
+⃁ 480.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AO-006 IO Cable for Multi-Sensor Cameras
-⃁ 75.00
+VIVOTEK – CU9171-H Pinhole Network Camera
+⃁ 836.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-51G Adapting Plate for 3.5″ Electrical Octagon Box
+VIVOTEK – AM-71E Outdoor Conduit Box
 ⃁ 90.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-10F Recessed Kit for Multi-Sensor Camera
-⃁ 697.50
+VIVOTEK – AM-221 Gooseneck Mounting Bracket
+⃁ 652.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – IE9281-FM Facial Recognition CMS
-⃁ 15,975.00
+VIVOTEK – FD837-HTV 5MP AI Outdoor Fixed Dome Network Camera with Motorized Varifocal Lens & 50m IR
+⃁ 1,785.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-QND-7010R
-⃁ 536.00
+XRN-410S
+⃁ 3,365.00
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – S110-24LP2SR (24*10/100/1000BASE-T ports
-⃁ 1,098.00
+HUAWEI – 2*GE combo WAN 8*GE LAN 2*USB 2*SIC
+⃁ 2,735.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – SFP-10G-iLR 10GBASE-iLR Single-Mode Fiber Optic Transceiver Module
+Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
+⃁ 2,133.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – Optical Access Point F500D
-⃁ 412.00 Original price was: ⃁412.00. ⃁ 230.08 Current price is: ⃁230.08.
-Quick View
-Wishlist
-Add to cart
-Adaptors
-HUAWEI eKitEngine – AC650-1KAP Wireless Access Controller Mainframe | 10× GE RJ45 Ports | 2× 10GE SFP+ Uplink Ports | AC/DC Adapter
+Huawei – S-SFP-GE-LH40-SM1310 1000BASE-EX Single-Mode Fiber Optic Transceiver Module
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-HUAWEI – 1*GE WAN 4*GE LAN up to 150 users
+Huawei eKitEngine – AP673 Wi-Fi 7 Access Point
+⃁ 1,582.00 Original price was: ⃁1,582.00. ⃁ 769.72 Current price is: ⃁769.72.
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – Data Communication, S220-48P4S, S220-48P4S, S220-48P4S
-⃁ 2,927.00 Original price was: ⃁2,927.00. ⃁ 1,596.00 Current price is: ⃁1,596.00.
+Huawei eKitEngine – S530-48ST4XE Managed Layer 3 Enterprise Fiber Switch
+Quick View
+Wishlist
+Add to cart
+Equipment’s
+Huawei – Data Communication, S310-48P4S, S310-48P4S, S310-48P4S
+⃁ 3,518.00
 Quick View
 Wishlist
 Add to cart

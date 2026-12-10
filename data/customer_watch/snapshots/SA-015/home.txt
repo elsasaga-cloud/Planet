@@ -1,4 +1,4 @@
-# SA-015 megnet.co.uk · home · https://megnet.co.uk/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SA-015 megnet.co.uk · home · https://megnet.co.uk/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Megnet | Compatible & OEM Network Transceivers, DAC & AOC
 Call us 24/7 +44 08451301585
 Next Day Delivery Across - UK & Europe, KSA & UAE
@@ -197,28 +197,28 @@ Patch Cable
 Bestsellers
 Popular items
 Quick view
-CHPC-SC-SC/APC-4M-OS1-DPX
+CHPC-SC-E2000/APC-4M-OM5-SPX
 Rated 0 out of 5
 Quick view
-CHPC-SC-FC-20M-OS1-SPX
+CHPC-SC-E2000/APC-10M-OM3-DPX
 Rated 0 out of 5
 Quick view
-CH-5302120
+CHPC-LC-LC-OS2-2M-DPX
 Rated 0 out of 5
 Quick view
-SFP-10G-SR
+CHPC-LC-LC/APC-1M-OS2-SPX
 Rated 0 out of 5
 Quick view
-CHPC-LC/APC-LC/APC-45M-OM3-SPX
+CHT-ALC-SFP-1G-BXU-10
 Rated 0 out of 5
 Quick view
-CHPC-SC-FC-5M-OM5-DPX
+CHT-CIS-DWDM-SFP-1531.12-80km
 Rated 0 out of 5
 Quick view
-UFGLULU62-NEW
+SM-S-BLANK-REF
 Rated 0 out of 5
 Quick view
-CHPC-LC/APC-LC-3M-OS2-SPX
+CHT-CIS-DWDM-SFP-1558.98-80km
 Rated 0 out of 5
 Lifetime Warranty
 On All Chimera Products
@@ -237,18 +237,18 @@ Add to cart
 CHPC-LC-FC-15M-OM5-DPX
 Add to cart
 Specials
-AA799064
-Add to cart
 470-ACEU
+Add to cart
+AA799064
 Add to cart
 CHPC-LC-LC-25M-OM5-SPX
 Add to cart
 Sale
-CHT-MSA-SFP-1G-SX-RGD
+CHPC-LC-SC-4M-OM1-DPX
 Add to cart
-CHPC-LC/APC-LC/APC-45M-OS2-DPX
+CHPC-SC-ST-50M-OM3-DPX
 Add to cart
-Cisco-SFP-10G-SR
+CHT-MSA-DWDM-SFP-1559.79-80km
 Add to cart
 Shop by Popular Categories
 AOC (162)

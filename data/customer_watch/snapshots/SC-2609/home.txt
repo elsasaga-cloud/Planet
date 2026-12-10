@@ -1,4 +1,4 @@
-# SC-2609 partizanstore.eu · home · https://www.partizanstore.eu/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2609 partizanstore.eu · home · https://www.partizanstore.eu/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Partizan Store Europe – You see. You control.
 Cookie consent
 Tento web používá soubory cookie. Dalším procházením tohoto webu vyjadřujete souhlas s jejich používáním. Více informací zde
@@ -94,12 +94,6 @@ Skladem
 (>20 ks)
 Kód: 6004
 Novinka
-8Mp 8kanálů AHD rekordér ADH-18V UltraHD v5.1
-Momentálně nedostupné
-(1 ks)
-Detail
-Kód: 6630
-Novinka
 8Mp PTZ IP kamera IPS-230X-IR 4K FADA SH
 Skladem
 (8 ks)
@@ -119,6 +113,11 @@ Novinka
 Skladem
 (11 ks)
 Kód: 3685
+Novinka
+5Mp varifokální AHD kamera COD-VF3SE SuperHD Full Colour
+Skladem
+(9 ks)
+Kód: 1800
 Partizan je evropská bezpečnostní značka založená v roce 2008.
 Vyrábíme hardware a vyvíjíme vlastní software pro profesionální CCTV a systémy kontroly přístupu. Zaměřujeme se na to, na čem záleží, a omezujeme zbytečné funkce, abychom zjednodušili používání pokročilých technologií a vytvořili spolehlivá řešení, se kterými profesionálové rádi pracují.
 O nás

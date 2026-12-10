@@ -1,4 +1,4 @@
-# SC-2542 gridconnect.com · youtube · https://www.youtube.com/user/gridconnect · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-2542 gridconnect.com · youtube · https://www.youtube.com/user/gridconnect · fetched 2026-12-10T17:00:03Z · HTTP 200
 2026-12-01T16:56:20+00:00	Modbus RTU to a live Grafana dashboard in minutes | GRID485 + Quick Launcher demo	https://www.youtube.com/watch?v=ReMYc2cDVA4
 2026-12-01T06:15:11+00:00	Modbus RTU to MQTT and AWS IoT Core | GRID485-GEN2-MBTCP-MQTT Quick Start	https://www.youtube.com/watch?v=MiUT-pYEthI
 2026-09-09T22:05:52+00:00	Protocol Mapper Demo	https://www.youtube.com/watch?v=NHsMvb7PLHM

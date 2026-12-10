@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -31,11 +31,11 @@ Kontakty
 Přihlásit se
 Vyberte si pobočku
 Brno - Kšírova (centrála)
-Zavíráme za 5 minut
+Zavřeno · otevíráme zítra od
 Brno - Řečkovice
-Zavíráme za 35 minut
+Zavřeno · otevíráme zítra od
 Blansko
-Zavíráme za 5 minut
+Zavřeno · otevíráme zítra od
 Bystřice nad Pernštejnem
 Zavřeno · otevíráme zítra od
 Čáslav
@@ -44,9 +44,9 @@ Zavřeno · otevíráme zítra od
 Zavřeno · otevíráme zítra od
 11. 12. 7.00-15.00
 Hradec Králové
-Zavíráme za 5 minut
+Zavřeno · otevíráme zítra od
 Hustopeče
-Zavíráme za 5 minut
+Zavřeno · otevíráme zítra od
 18. 12. od 11.00 hod INVENTURA
 Chotěboř
 Zavřeno · otevíráme zítra od
@@ -182,8 +182,6 @@ Ostatní svítilny
 Příslušenství pro přenosná svítidla
 Reflektorová svítidla
 LED reflektory
-Halogenová svítidla
-Výbojková svítidla
 Příslušenství a náhradní díly pro reflektorová svítidla
 Dekorativní a vánoční osvětlení
 Česká Klasika
@@ -202,27 +200,26 @@ Ostatní příslušenství a komponenty svítidel
 Armatury a skla
 Kondenzátory
 Systémy řízení osvětlení
-Předřadníky
 Objímky a patice
-Další kategorie
 Tlumivky
+Další kategorie
 Transformátory
 Zapalovače
 Startéry pro svítidla
 Kryty a skla
+Předřadníky
 Výprodej svítidel
 Interiérová svítidla a příslušenství
 Výprodej exteriérových svítidel
-Inteligentní osvětlení výprodej
 Přenosná svítidla
 Veřejné osvětlení
 Vánoční a dekorativní osvětlení
-Další kategorie
 LED pásky a příslušenství výprodej
+Další kategorie
 Lištový systém
-Reflektorová svítidla
 Kancelářská svítidla výprodej
 Nouzová svítidla
+Reflektorová svítidla
 Příslušenství a komponenty svítidel
 Lištový systém 3F vč. příslušenství
 Světelné zdroje
@@ -287,13 +284,12 @@ Ochrana zraku
 Domovní spínače a zásuvky
 ABB spínače a zásuvky
 Přístroje
-Neo, Neo Tech ABB
 Zoni ABB
 Busch-axcent
 Levit, Levit M ABB
 Element ABB
+Time, Time Arbo ABB
 Další kategorie
-Time, Time Arbo
 Tango ABB
 Swing, Swing L ABB
 Solo, Solo carat ABB
@@ -317,14 +313,13 @@ Audio ELKO EP
 RF prvky
 LOGUS90
 Hager spínače a zásuvky
-Berker WG UP IP44 Hager
 Berker Q.7 Hager
 Berker W.1 Hager
 Berker - Přístroje
 Lumina Hager
 Berker Serie Glas Hager
-Další kategorie
 Berker Serie R.classic Hager
+Další kategorie
 Berker B.3 Hager
 Berker B.7 Hager
 Berker Serie 1930 Hager
@@ -353,18 +348,15 @@ Suno
 Valena Legrand
 Valena LIFE Legrand
 Valena Allure
-Obzor spínače a zásuvky
 SEZ spínače a zásuvky
 Schneider spínače a zásuvky
 Asfora Schneider
 Cedar plus
 Merten Schneider
 Mureva Styl - IP55
-Sedna Schneider
 Sedna Design & Elements
-Další kategorie
 Nová Unica Schneider
-Unica Schneider
+Další kategorie
 Ostatní řady Schneider
 Mechanické časové spínače
 Šňůrové spínače
@@ -475,8 +467,6 @@ Chytré vytápění
 Chytré zabezpečení
 Centrální jednotky a startovací kity
 Příslušenství pro chytrou domácnost
-ABB-free@home
-PocketHOme
 Chytrá domácnost SOMFY
 Chytrá domácnost
 Vrata a brány
@@ -495,12 +485,12 @@ Pohony vrat a bran
 Pro dvoukřídlá vrata
 Příslušenství k pohonům vrat
 Pro posuvná vrata
-Chytré zámky Nuki
-Chytré termostaty tado°
 Chytrá domácnost Sonoff
 Inteligentní ovládání
 Home Assistant
 Chytrá domácnost Homey
+Chytré zámky Nuki
+Chytré termostaty tado°
 iNELS Smart Home
 Chytrá domácnost Shelly
 Chytré jističe
@@ -529,14 +519,13 @@ Siemens KNX
 Siemens Connected Home
 Kabely, vodiče a příslušenství
 Kabely
-Kabely optické
 Kabely zabezpečovací
 Kabely instalační
 Kabely silové 0,6/ 1kV
 Kabely silové nad 1kV
 Kabely pro solární systémy
-Další kategorie
 Kabely pryžové
+Další kategorie
 Kabely pro ovládání a elektroniku
 Kabely ohniodolné a oheň retardující /bezhalogenové/
 Koaxiální
@@ -553,7 +542,6 @@ Autovodiče
 Vodiče speciální
 Holé vodiče
 Propojovací vodiče
-Přípojnicové systémy
 Kabelové příslušenství
 Značení vodičů kabelové příslušenství
 Ostatní kabelové příslušenství
@@ -563,4 +551,12 @@ Kabelové spojky
 Izolační pásky
 Další kategorie
 Kabelové vidlice
-O
+Ochranné oplety
+Sady koncovek a konektorů
+Cupalové podložky a plechy
+Teplem smrštitelné trubice
+Izolační trubičky
+Kabelové dutinky
+Kabelové kolíky
+Kabelové konektory a fastony
+Přípojn

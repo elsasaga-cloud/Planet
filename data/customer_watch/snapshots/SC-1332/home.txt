@@ -1,23 +1,23 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
-Dash Cameras & Displays
-Wired Routers & Gateways
 WiFi Routers
-Core Routers
+Wired Routers & Gateways
 Alarms & Security
-Firewalls
+Core Routers
 LTE Routers
+Firewalls
 WiFi Mesh Systems
 WiFi Range Extenders
-Routers & Firewalls
 WiFi & Home Networking
+Dash Cameras & Displays
 Ceiling Access Points
+Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Audio Visual
 Outdoor Access Points
+Audio Visual
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -32,22 +32,22 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
-Dash Cameras & Displays
-Wired Routers & Gateways
 WiFi Routers
-Core Routers
+Wired Routers & Gateways
 Alarms & Security
-Firewalls
+Core Routers
 LTE Routers
+Firewalls
 WiFi Mesh Systems
 WiFi Range Extenders
-Routers & Firewalls
 WiFi & Home Networking
+Dash Cameras & Displays
 Ceiling Access Points
+Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Audio Visual
 Outdoor Access Points
+Audio Visual
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -111,61 +111,52 @@ Aggregation & Fibre Switches Show All
 PoE Extenders Show All
 Shop All Switching
 Products
-WiFi Cameras Show All
+WiFi & 4G Cameras Show All
 PoE Cameras Show All
-Doorbells Show All
+Security Camera Kits Show All
 NVR & Home Hubs Show All
-Camera Accessories Show All
 Camera Brackets & Enclosures Show All
+Camera Accessories Show All
+Doorbells & Intercoms Show All
 Shop All IP Surveillance Products
+Hubs & Kits Show All
 Keypads & Buttons Show All
-Sensors Show All
-Hubs Show All
-Range Extenders Show All
+Motion Detectors Show All
+Door, Glass Break & Fire Detectors Show All
 Sirens Show All
-Relays & Accessories Show All
+Range Extenders Show All
+Relays, Modules & Accessories Show All
 Shop All Alarm
 Products
-SFP Optical Modules Show All
-1G SFP
-2.5G SFP
-10G SFP+
-40G QSFP
+SFP Modules Show All
+DAC & AOC Cables Show All
 OLTs Show All
 ONUs / ONTs Show All
-Drop Cable Show All
-Pre-terminated Drop Cables Show All
-DACs (Direct Attach Cables) Show All
-Fibre Flyleads (Patch Cords) Show All
-Pigtails Show All
-Splitters Show All
-FAST Connectors Show All
-Mid-Couplers Show All
 Fibre Media Converters Show All
-Termination Boxes Show All
-Fusion Splicers Show All
+Drop Cables & Kits Show All
+Patch Cords & Pigtails Show All
+Splitters Show All
+Connectors & Couplers Show All
+Termination Boxes & Panels Show All
 Fibre Tools & Test Equipment Show All
 Shop All Fibre Networking Products
-Batteries Show All
-Mini DC UPS Show All
+UPS & Batteries Show All
+DC Cables & Connectors Show All
 Multi-Plugs Show All
 Extension & Power Cords Show All
 Power Supplies & Adaptors Show All
-PoE Injectors & Passive PoE Strips Show All
-PoE Splitters Show All
+PoE Injectors Show All
+PoE Splitters & Converters Show All
 Shop All Power & UPS Products
-IP Phones Show All
-WiFi IP Phones Show All
-Doorbells Show All
-VoIP Accessories Show All
+Desk IP Phones Show All
+Cordless & DECT Phones Show All
+Doorbells & Intercoms Show All
 Shop All VoIP Products
-HDMI Extenders Show All
 HDMI Cables Show All
 HDMI Fibre Cables Show All
-HDMI Adapters Show All
-HDMI Splitters Show All
-HDMI Convertors Show All
-HDMI Switches Show All
+HDMI Extenders Show All
+HDMI Splitters & Switches Show All
+HDMI Adapters & Converters Show All
 Dash Cameras & Displays Show All
 Shop All Audio Visual Products
 Crimping & Termination Tools Show All
@@ -196,12 +187,12 @@ Ubiquiti
 UF-Tools
 UltraLAN
 Yeelight
-Keypads & Buttons 7 products
-Sensors 18 products
-Hubs 5 products
-Range Extenders 3 products
+Hubs & Kits 5 products
+Keypads & Buttons 8 products
+Motion Detectors 11 products
 Sirens 3 products
-Relays & Accessories 3 products
+Range Extenders 3 products
+Relays, Modules & Accessories 4 products
 Shop All AJAX Products
 Axxe Dash Cameras 3 products
 Axxe Cables 4 products
@@ -263,7 +254,7 @@ Reolink Accessories 13 products
 Shop All Reolink Products
 Ruijie Reyee Home Routers (EW Series) 7 products
 Ruijie Reyee Gateway Routers (EG Series) 10 products
-Ruijie Reyee Access Points (RAP Series) 18 products
+Ruijie Reyee Access Points (RAP Series) 17 products
 Ruijie Reyee Range Extenders & Mesh Units 1 products
 Ruijie Reyee Switches 35 products
 Ruijie Reyee Firewalls 7 products
@@ -298,7 +289,6 @@ Screwdrivers & Tool Sets 7 products
 Ratchet Sets 3 products
 Miscellaneous Tools 2 products
 Shop All UF-Tools Products
-Fibre Relocation Kits 4 products
 UltraLAN Antennas 5 products
 UltraLAN Brackets 10 products
 UltraLAN Cabinet Accessories 33 products
@@ -383,61 +373,52 @@ Aggregation & Fibre Switches Show All
 PoE Extenders Show All
 Shop All Switching
 Products
-WiFi Cameras Show All
+WiFi & 4G Cameras Show All
 PoE Cameras Show All
-Doorbells Show All
+Security Camera Kits Show All
 NVR & Home Hubs Show All
-Camera Accessories Show All
 Camera Brackets & Enclosures Show All
+Camera Accessories Show All
+Doorbells & Intercoms Show All
 Shop All IP Surveillance Products
+Hubs & Kits Show All
 Keypads & Buttons Show All
-Sensors Show All
-Hubs Show All
-Range Extenders Show All
+Motion Detectors Show All
+Door, Glass Break & Fire Detectors Show All
 Sirens Show All
-Relays & Accessories Show All
+Range Extenders Show All
+Relays, Modules & Accessories Show All
 Shop All Alarm
 Products
-SFP Optical Modules Show All
-1G SFP
-2.5G SFP
-10G SFP+
-40G QSFP
+SFP Modules Show All
+DAC & AOC Cables Show All
 OLTs Show All
 ONUs / ONTs Show All
-Drop Cable Show All
-Pre-terminated Drop Cables Show All
-DACs (Direct Attach Cables) Show All
-Fibre Flyleads (Patch Cords) Show All
-Pigtails Show All
-Splitters Show All
-FAST Connectors Show All
-Mid-Couplers Show All
 Fibre Media Converters Show All
-Termination Boxes Show All
-Fusion Splicers Show All
+Drop Cables & Kits Show All
+Patch Cords & Pigtails Show All
+Splitters Show All
+Connectors & Couplers Show All
+Termination Boxes & Panels Show All
 Fibre Tools & Test Equipment Show All
 Shop All Fibre Networking Products
-Batteries Show All
-Mini DC UPS Show All
+UPS & Batteries Show All
+DC Cables & Connectors Show All
 Multi-Plugs Show All
 Extension & Power Cords Show All
 Power Supplies & Adaptors Show All
-PoE Injectors & Passive PoE Strips Show All
-PoE Splitters Show All
+PoE Injectors Show All
+PoE Splitters & Converters Show All
 Shop All Power & UPS Products
-IP Phones Show All
-WiFi IP Phones Show All
-Doorbells Show All
-VoIP Accessories Show All
+Desk IP Phones Show All
+Cordless & DECT Phones Show All
+Doorbells & Intercoms Show All
 Shop All VoIP Products
-HDMI Extenders Show All
 HDMI Cables Show All
 HDMI Fibre Cables Show All
-HDMI Adapters Show All
-HDMI Splitters Show All
-HDMI Convertors Show All
-HDMI Switches Show All
+HDMI Extenders Show All
+HDMI Splitters & Switches Show All
+HDMI Adapters & Converters Show All
 Dash Cameras & Displays Show All
 Shop All Audio Visual Products
 Crimping & Termination Tools Show All
@@ -468,12 +449,12 @@ Ubiquiti
 UF-Tools
 UltraLAN
 Yeelight
-Keypads & Buttons 7 products
-Sensors 18 products
-Hubs 5 products
-Range Extenders 3 products
+Hubs & Kits 5 products
+Keypads & Buttons 8 products
+Motion Detectors 11 products
 Sirens 3 products
-Relays & Accessories 3 products
+Range Extenders 3 products
+Relays, Modules & Accessories 4 products
 Shop All AJAX Products
 Axxe Dash Cameras 3 products
 Axxe Cables 4 products
@@ -485,4 +466,6 @@ Cudy Wired Routers 1 products
 Cudy WiFi Mesh Systems 12 products
 Cudy WiFi Range Extenders 3 products
 Cudy USB Adapters 2 products
-Cudy Switches 14 
+Cudy Switches 14 products
+Shop All Cudy Products
+DTECH HDMI Extenders 6 pr

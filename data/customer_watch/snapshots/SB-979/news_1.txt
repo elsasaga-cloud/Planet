@@ -1,4 +1,4 @@
-# SB-979 iOneresources · news_1 · https://ioneresources.net/category/blog/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-979 iOneresources · news_1 · https://ioneresources.net/category/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 Blog | iOne Resources, Inc
 sales@ioneresources.net
 About Us
@@ -18,7 +18,6 @@ by admin | Mar 30, 2026 | Blog , News
 iOne Resources, Inc. has successfully passed its integrated ISO 27001 and ISO 9001 standards assessment, reinforcing the company’s commitment to quality management, information security, operational discipline, and continual improvement. The audit was conducted by...
 Connecting the Nation, One Transmission at a Time
 by Richard Grimaldo | Mar 17, 2026 | Blog , Feature , News
-SPECIAL FEATURE iOne’s Journey in Powering COMELEC’s NLE 2025 Connecting the Nation, One Transmission at a Time The road was rough, the sea was restless, and the signal bars were empty. Yet for the iOne SETS Delivery Team, this was exactly where they needed to be. So,...
 NAMRIA and iOne Resources Forge Strategic Partnership to Advance Maritime Mapping and Geospatial Services in the Philippines
 by admin | Sep 20, 2025 | Blog , News
 Manila, Philippines -The National Mapping and Resource Information Authority (NAMRIA) has entered into a strategic partnership with iOne Resources, Inc., a leading provider of maritime and geospatial technology solutions in the Philippines. This collaboration will...

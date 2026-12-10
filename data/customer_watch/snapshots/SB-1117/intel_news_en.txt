@@ -1,7 +1,4 @@
-# SB-1117 Switchcom Distribution (Pty) Ltd · intel_news_en · https://news.google.com/rss/search?q=%22Switchcom%20Distribution%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-09T15:06:35Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-1117 Switchcom Distribution (Pty) Ltd · intel_news_en · https://news.google.com/rss/search?q=%22Switchcom%20Distribution%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-10T17:00:03Z · HTTP 200
+Mon, 26 May 2025 07:00:00 GMT	TCS+ | Switchcom Distribution, and Huawei eKit in the hands of installers - TechCentral	https://news.google.com/rss/articles/CBMifEFVX3lxTFBIUXF2WjlCNWNRMXhFQ0Jfd0dqdlhHNnZrZk9oSEVGQjlxTF92clpDQ3MxX3FsQWVIcnM4NU5wdTVGaS1DV1dmNUxaR2xqUEpwOTY3dDJQN2pCMXYzT3NDc21UUWdDMjFJeWpQVFhHVEFUdDFyY3g3Y3ptTF8?oc=5
+Mon, 08 Aug 2022 07:00:00 GMT	MikroTik product news: Chateau 5G ax & LTE18 ax (WiFi6) - YouTube	https://news.google.com/rss/articles/CBMiogFBVV95cUxORHpwWW1FaVc0Z3p1WHZLZmp2UjBjWXk3dmh3TXRsb0ZEX1k3WW13YlptcDF6RjdFTkhadEQxcmZmUWJxZXNlRXR4MGVSX1lLMWVQaEdQVmV4NWFzS3UxR1podUhQOVRfZE9vWXRQQ2lRSXJBUTBCWEU3SmtJckc3UHhrVWVFNFpiNU56bDh1RW5NRXBydGdBMGFYNmhhUGdDOUE?oc=5
+Fri, 10 Jul 2020 07:00:00 GMT	The 10 Best MikroTik Products and Accessories - The Citizen	https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1lYUVAxVFVlOVBVOGgzYWJRTWtZZHd0TXE4UWFmOTV5NDZYU0k2VGdNM0puU1praGpIMGJqWERKLXhYMllCS2xOVnctMFpna01na1NtdF96SHdBd2pFc3ZLSzEzNXdhV3Z5R04xYXQ5d3p2RkRUZmZvdEVudzBGTjMxYVVBUzE5MWxOMlBIQUFnWElZdC1Ocm55dWZmYmZhS3l4Ty1BcE1GU2NkRHJR?oc=5

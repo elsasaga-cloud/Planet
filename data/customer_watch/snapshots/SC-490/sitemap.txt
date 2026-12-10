@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
 2021-05-05	https://www.hattelandtechnology.com/blog/why-more-and-more-marine-businesses-are-opting-for-one-stop-shop-technology-suppliers
 2023-06-28	https://www.hattelandtechnology.com/news/merger-announcement-1
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
@@ -21,6 +21,7 @@
 2024-11-01	https://www.hattelandtechnology.com/blog/cctv-solutions-for-application-in-hazardous-areas-and-explosive-atmospheres
 2026-11-10	https://www.hattelandtechnology.com/view_product/hd-13t21-std_monitor_204
 2023-06-28	https://www.hattelandtechnology.com/news/24-inch-wide-screen-fhd-the-ultimate-size-for-ecdis
+2025-01-07	https://www.hattelandtechnology.com/blog/3d-videoanalyse-l%C3%B8fter-trafikksikkerheten-i-norske-tunneler-opp-til-et-nytt-niv%C3%A5
 2026-11-17	https://www.hattelandtechnology.com/view_product/ld-001_accessory_491
 2025-01-22	https://www.hattelandtechnology.com/blog/meet-mehdi-our-man-in-the-mediterranean
 2026-11-03	https://www.hattelandtechnology.com/markets/defence/command-and-control
@@ -34,8 +35,6 @@
 2026-11-16	https://www.hattelandtechnology.com/view_product/ht-00225-opt_accessory_80
 2026-11-17	https://www.hattelandtechnology.com/view_product/tp52-tc01-1.8m_accessory_400
 2023-06-28	https://www.hattelandtechnology.com/news/21-inch-industrial-crt-monitor-obsolete
-2024-06-25	https://www.hattelandtechnology.com/product_request_drawing
-2020-06-25	https://www.hattelandtechnology.com/en/events/webinar-on-demand/mileston_exprotect_add_ons
 2026-11-13	https://www.hattelandtechnology.com/view_product/ht-b06cm_computer_184
 2023-06-29	https://www.hattelandtechnology.com/news/welcome-to-the-june-edition-of-visions
 2026-11-17	https://www.hattelandtechnology.com/view_product/jh-19ved-std_accessory_132
@@ -73,7 +72,6 @@
 2023-06-28	https://www.hattelandtechnology.com/news/welcome-to-visions
 2026-11-17	https://www.hattelandtechnology.com/view_product/fce17-e2w2ss-2n0_accessory_395
 2026-11-17	https://www.hattelandtechnology.com/view_product/jh-26tap-std_accessory_147
-2019-10-24	https://www.hattelandtechnology.com/how-to-buy/dealers-0
 2026-11-12	https://www.hattelandtechnology.com/view_product/jh-19t01-mil_monitor_377
 2023-06-29	https://www.hattelandtechnology.com/news/new-main-phone-number
 2023-06-29	https://www.hattelandtechnology.com/news/32-inch-multi-vision-display
@@ -85,7 +83,6 @@
 2026-11-16	https://www.hattelandtechnology.com/view_product/jh-19t01-mmc_panel-computer_386
 2026-11-16	https://www.hattelandtechnology.com/view_product/hd-17t21-mmc_panel-computer_297
 2026-03-31	https://www.hattelandtechnology.com/events-blog/milestone-xcde-kurs-13-14-april-2026-trondheim
-2021-12-17	https://www.hattelandtechnology.com/en/events/webinar-on-demand/tech-talk-milestone-and-markedplace
 2026-11-10	https://www.hattelandtechnology.com/view_product/hd-19t27-mmd_monitor_563
 2023-06-29	https://www.hattelandtechnology.com/news/new-product-19-inch-/-4u-maritime-rack-computer
 2022-02-17	https://www.hattelandtechnology.com/news/introducing-series-x-our-next-generation-of-displays-and-panel-computers
@@ -93,11 +90,9 @@
 2024-11-28	https://www.hattelandtechnology.com/blog/what-is-a-smart-ship
 2026-11-12	https://www.hattelandtechnology.com/products/mil-qualified-accessories
 2021-09-08	https://www.hattelandtechnology.com/blog/4g-lte-network-expansion
-2026-01-26	https://www.hattelandtechnology.com/blog
 2020-03-09	https://www.hattelandtechnology.com/blog/paneelitietokoneista-t%C3%A4ydellisi%C3%A4-prosessien-automatisointiin
 2023-06-28	https://www.hattelandtechnology.com/news/new-main-us-office
 2026-10-21	https://www.hattelandtechnology.com/view_product/hd-12t21-mmd_monitor_202
-2026-01-26	https://www.hattelandtechnology.com/news
 2025-09-17	https://www.hattelandtechnology.com/blog/talking-moxa-with-goran-labraa
 2026-11-17	https://www.hattelandtechnology.com/view_product/ht-00264-opt_accessory_91
 2023-06-29	https://www.hattelandtechnology.com/news/website-design-datasheets-manuals-and-overall-information-revised
@@ -133,4 +128,8 @@
 2020-04-29	https://www.hattelandtechnology.com/blog/dnv-certification
 2023-06-29	https://www.hattelandtechnology.com/news/hatteland-display-as-kj%C3%B8per-guardrec-as
 2023-06-28	https://www.hattelandtechnology.com/news/hatteland-display-more-than-displays
-2021-03-22	https://www.hattelandtechnology.com/en/events/webinar-on-de
+2023-06-29	https://www.hattelandtechnology.com/news/visions-issue-4-2010
+2026-11-13	https://www.hattelandtechnology.com/view_product/ht20370_computer_419
+2023-06-29	https://www.hattelandtechnology.com/news/visions-short-news-2
+2026-11-03	https://www.hattelandtechnology.com/view_product/hd-43t40-mvd-d_monitor_544
+2026-11-16	https://www.hattelandtechnology.com/view_product/hd-15t26-

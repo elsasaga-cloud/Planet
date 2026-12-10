@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,6 +111,18 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+DAHUA-5536
+DHI-DSSPro8-Video Analysis-Module-License
+Dahua DSS Professional V8 ...
+View price
+DAHUA-5509
+DH-IPC-HDBW3649R1P-ZAS-PV-2712-PRO
+Dahua WizSense 3 TiOC Pro ...
+View price
+DAHUA-5508
+DH-IPC-HDBW3449R1P-ZAS-PV-2712-PRO
+Dahua WizSense 3 TiOC Pro ...
+View price
 DAHUA-5507
 DH-IPC-HDBW2849EP-S-IL-0280B-S2
 Dahua WizSense 2 8MP IP mi...
@@ -131,18 +143,6 @@ DAHUA-4424-V2
 DH-IPC-HDW2249TP-ZS-IL-27135-S2
 Dahua WizSense 2 2MP IP tu...
 View price
-DAHUA-5492
-DH-SDT4E425-8P-GB-A-PV1-0280-S2-SL
-Dahua WizSense X-Spans TiO...
-View price
-DAHUA-4930
-DAE-CFM5230-CYP
-Dahua ADAS 2MP front-view ...
-View price
-DAHUA-4669-V2
-DHI-KTP01L(F)/DHI-VTO2201F-P-S2/DHI-VTH2421FW-P-S2
-Dahua IP video intercom ki...
-View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 All
@@ -159,17 +159,17 @@ All
 News
 Newsletters
 VIEW ALL
-26 de noviembre de 2026
+10 de diciembre de 2026
 0 0
+VESTA integrates with Cudy, OPTEX and UR FOG
+26 de noviembre de 2026
 VESTA smoke detectors with siren for intrusion and fire protection
+0 0
 23 de noviembre de 2026
 Black Friday 2026 at By Demes: over 1,400 products on offer
 0 0
 19 de noviembre de 2026
 VESTA Advanced Video: new cameras with intelligent fire detection
-0 0
-18 de noviembre de 2026
-Exclusive By Demes offer on Western Digital Purple hard drives
 0 0
 VIEW ALL
 All your solutions from one supplier

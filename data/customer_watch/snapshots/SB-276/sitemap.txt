@@ -1,5 +1,5 @@
-# SB-276 hanelektronik.com · sitemap · https://hanelektronik.com/sitemap.xml · fetched 2026-12-09T15:06:35Z · HTTP 200
-2026-12-09T02:00:18+03:00	https://www.hanelektronik.com/
+# SB-276 hanelektronik.com · sitemap · https://hanelektronik.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+2026-12-10T02:00:17+03:00	https://www.hanelektronik.com/
 2023-01-03T15:45:46+03:00	https://www.hanelektronik.com/banka-bilgileri
 	https://www.hanelektronik.com/iletisim
 2023-07-07T17:36:58+03:00	https://www.hanelektronik.com/magazalar
@@ -18,6 +18,9 @@
 2024-09-24T19:10:55+03:00	https://www.hanelektronik.com/misyon-ve-vizyon
 2024-09-18T13:26:34+03:00	https://www.hanelektronik.com/bayimiz-olun
 2025-01-06T17:44:21+03:00	https://www.hanelektronik.com/canli-yayin-demolari
+2026-10-07T04:10:00+03:00	https://www.hanelektronik.com/panasonic-fas-6377-uniguard-4-tup-dedektor-haznesi
+2026-10-07T04:09:59+03:00	https://www.hanelektronik.com/panasonic-fas-4481re-dahili-izolatorlu-flasor-tavan-tipi-kirmizi
+2026-12-04T16:01:06+03:00	https://www.hanelektronik.com/ipc-d124-pf28-40-mp-28-mm-lens-h265-ip67-ik10-plastik-dome-ip-kamera
 2026-12-02T16:01:14+03:00	https://www.hanelektronik.com/spy-sp-m23-in-ex-arac-ici-ek-mobil-arac-kamerasi
 2026-12-07T17:01:14+03:00	https://www.hanelektronik.com/uniwiz-xvr-108f-8-kanal-1080p-coax-destekli-h265-1x6tb-xvr-kayit-cihazi
 2026-12-07T10:01:12+03:00	https://www.hanelektronik.com/grundig-gu-rn-ac8116p-16-kanal-16-poe-nvr-12-mp-h265-4k-destekli-2x10tb-hdd
@@ -40,7 +43,6 @@
 2026-10-07T04:09:20+03:00	https://www.hanelektronik.com/sp-m1s-mobil-arac-kamerasi-metal-harici-kamera
 2026-11-13T14:01:31+03:00	https://www.hanelektronik.com/milesight-ms-c5376-pa-50-mp-168-mm-180-panoramik-lens-ai-h265-smart-ir-led-mini-dome-ip-kamera
 2026-12-04T16:01:06+03:00	https://www.hanelektronik.com/videopark-vp-13pe-out-10100m-outdoor-poe-extender-130w-poe-in-330w-poe-out
-2026-11-04T13:00:53+03:00	https://www.hanelektronik.com/milesight-ms-c5375-fpd-50-mp-27-135-mm-motorize-lens-ai-h265-smart-ir-mini-dome-ip-kamera
 2026-10-07T04:09:21+03:00	https://www.hanelektronik.com/xvr-sp-7216n-s1-16-kanal-akilli-xvr-1080p-lite-h264-1x6-tb-hdmivga
 2025-10-13T23:53:11+03:00	https://www.hanelektronik.com/sp-sfp-module
 2026-11-10T10:01:08+03:00	https://www.hanelektronik.com/milesight-ms-c9674-pa-120-mp-117-198-mm-360-panoramik-lens-ai-h265-6-smart-ir-ii-fisheye-ip-kamera
@@ -54,6 +56,7 @@
 2026-11-25T15:01:16+03:00	https://www.hanelektronik.com/grundig-gu-ci-hp5647p-50-mp-43-142-mm-motorize-lens-33x-wdr-ai-h265-poe-ptz-speed-dome-ip-kamera
 2026-11-11T11:10:51+03:00	https://www.hanelektronik.com/grundig-gu-ci-ac5637t-50-mp-28-12-mm-motorize-lens-ai-h265-ir-bullet-ip-kamera
 2026-11-10T10:01:08+03:00	https://www.hanelektronik.com/milesight-ms-c5363-pe-50-mp-4-mm-lens-ai-h265-array-led-ir-bullet-ip-kamera-ses-io-alarm-io-12v
+2026-12-09T15:01:05+03:00	https://www.hanelektronik.com/alienfence-af1pro-mini-pc
 2026-10-07T04:09:43+03:00	https://www.hanelektronik.com/cambox-tb25-uzatma
 2026-12-07T18:01:09+03:00	https://www.hanelektronik.com/uniwiz-uwz-2a02-f2a-b-28-mm-sabit-lensli-dahili-mikrofonlu-coax-destekli-mini-bullet-analog-kamera
 2026-10-07T04:09:31+03:00	https://www.hanelektronik.com/vp-24pg-4sfp-l2-300w-24-port-gbit-poe-4-port-sfp-fiberuplink-combo-300w-layer-2-yonetilebilir-poe-switch-dahili-power
@@ -66,6 +69,7 @@
 2026-10-31T21:00:56+03:00	https://www.hanelektronik.com/cambox-evo-128-kamera-montaj-buati-tabanli
 2026-11-20T16:01:19+03:00	https://www.hanelektronik.com/axxon-one-professional-lisans-100-kanala-kadar-kanal-basi-lisans-ucreti
 2026-11-20T17:01:09+03:00	https://www.hanelektronik.com/sp-601d-kablosuz-manyetik-kontak
+2026-12-09T16:01:04+03:00	https://www.hanelektronik.com/panasonic-fas-4439-dahili-izolatorlu-yangin-ihbar-butonu-arka-kutu-ve-buton-anahtari-dahil-ip66
 2026-10-07T04:09:46+03:00	https://www.hanelektronik.com/fiber-cfc-gig-lh10-sfp-modul
 2026-12-04T10:01:17+03:00	https://www.hanelektronik.com/ipc-t312-apkz-20-mp-28-12-mm-motorize-lens-h265-t-wdr-ip67-ik10-dahili-mikrofon-dome-ip-kamera
 2026-12-01T12:01:09+03:00	https://www.hanelektronik.com/panasonic-fas-4401w-mikroislemci-kontrollu-interaktif-fotoelektrik-duman-dedektoru
@@ -73,6 +77,7 @@
 2026-12-07T10:01:12+03:00	https://www.hanelektronik.com/grundig-gu-rn-ap8216n-16-kanal-nvr-12-mp-h265-4k-e-sata-destekli-2x10tb-hdd
 2026-10-07T04:09:46+03:00	https://www.hanelektronik.com/sp-202ss-kablosuz-solar-siren
 2026-11-16T17:01:50+03:00	https://www.hanelektronik.com/sp-501r-uzaktan-kumanda-v-oval
+2026-12-09T19:00:57+03:00	https://www.hanelektronik.com/milesight-ms-c5375-fpd-50-mp-27-135-mm-motorize-lens-ai-h265-smart-ir-mini-dome-ip-kamera
 2026-10-07T04:10:08+03:00	https://www.hanelektronik.com/nevio-nv-g3-p3-5m-mobil-arac-kablosu-5-metre
 2026-10-07T04:10:08+03:00	https://www.hanelektronik.com/averguard-ag-33z-kapi-tipi-metal-ust-arama-dedektoru
 2026-10-07T04:09:59+03:00	https://www.hanelektronik.com/panasonic-fas-4481wh-dahili-izolatorlu-flasor-tavan-tipi-beyaz
@@ -85,14 +90,11 @@
 2026-12-04T13:01:00+03:00	https://www.hanelektronik.com/foredge-sf412a-lc-10km-10g-single-mode-sfp-module
 2026-10-07T04:09:38+03:00	https://www.hanelektronik.com/w60ap-indoor-access-point-wifi-6-1200mbps-at-5ghz-600mbps-at-24ghz-wan11000mbps-lan41000mbps-cloud-destekli
 2026-11-19T15:00:57+03:00	https://www.hanelektronik.com/sp-401k-kablolu-keypad-sp-401ip-panel-icin
-2026-12-01T13:01:07+03:00	https://www.hanelektronik.com/vp-24p-2upg-1sfp-400w-24-port-poe-2-port-gbit-uplink-1-port-sfp-400w-poe-switch-dahili-power
+2026-12-09T18:01:04+03:00	https://www.hanelektronik.com/vp-24p-2upg-1sfp-400w-24-port-poe-2-port-gbit-uplink-1-port-sfp-400w-poe-switch-dahili-power
 2026-10-07T04:09:44+03:00	https://www.hanelektronik.com/sp-cf-wa800-merkez-access-point
 2026-12-08T17:00:56+03:00	https://www.hanelektronik.com/spy-sp-540b-50-mp-36-mm-mp-lens-h265-ir-bullet-ip-kamera
 2025-10-13T23:52:28+03:00	https://www.hanelektronik.com/nvr-ad-7008t-nvr-adaptorsuz-8-kanal-5mp-h265-nvr-1x10tb-hdd-4k-hdmivga
 2026-10-07T04:08:50+03:00	https://www.hanelektronik.com/ac-wss004-4-kanal-role-cihazi
-2026-12-03T15:01:06+03:00	https://www.hanelektronik.com/averfire-af-1014b-akilli-adresli-tekrar-kurulabilir-kisa-devre-izolatorlu-yangin-alarm-butonu
-2026-12-07T10:01:13+03:00	https://www.hanelektronik.com/uniwiz-cat6-utp-kablo-305m
-2026-12-03T13:01:06+03:00	https://www.hanelektronik.com/averfire-af-2480p-akilli-adresli-yangin-alarm-paneli-2-loop
 2026-10-09T18:01:07+03:00	https://www.hanelektronik.com/w618ap-indoor-access-point-wifi-6-1200mbps-at-5ghz-574mbps-at-24ghz-1wan1lan-full-gigabit-cloud-destekli
 2026-10-07T04:09:42+03:00	https://www.hanelektronik.com/adaptor-sp-1012-dc-12v-2ah-switchmode
 2026-10-13T18:00:59+03:00	https://www.hanelektronik.com/milesight-ms-c5364-fpe-50-mp-27-135-mm-motorize-lens-ai-h265-smart-mini-ir-bullet-ip-kamera-ik10
@@ -103,6 +105,4 @@
 2026-10-07T04:09:50+03:00	https://www.hanelektronik.com/aku-12v-45-ah
 2026-12-07T13:01:09+03:00	https://www.hanelektronik.com/panasonic-fas-4482re-dahili-izolatorlu-flasorlu-siren-kirmizi
 2026-10-07T04:10:07+03:00	https://www.hanelektronik.com/9u-400-soho-duvar-tipi-kabinet
-2026-10-07T04:09:43+03:00	https://www.hanelektronik.com/power-jack-kablolu-2
-2026-10-07T04:09:49+03:00	https://www.hanelektronik.com/sp-80bd-beam-dedektor
-2026-12-01T13:01:07+03:00	https://www.hanelektronik.com/vp-8pg-2upg-8-port-gbit-poe-2-port-gbit-uplink-120w-poe-swit
+2026-10-07T04:09:43+03:00	https:/
