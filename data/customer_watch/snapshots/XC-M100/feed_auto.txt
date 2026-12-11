@@ -1,4 +1,9 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-10T17:00:03Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-11T18:24:54Z · HTTP 200
+11.12.2026 13:17:14	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0002/chalmit-driverassembly-3h-for-pr4b-prrb-02l-em
+11.12.2026 13:16:09	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0004/chalmit-driverassembly-3h-for-pr4b-prrb-05l-em
+11.12.2026 13:13:41	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0006/chalmit-driverassembly-3h-for-pr4b-prrb-07l-em
+11.12.2026 10:18:41	COMX 100CA-DP Hilscher (DPM)	https://www.adeptor.no/hilscher-gmbh/1531410-dpm/comx-100ca-dp-hilscher-dpm-kommunikasjons-modul-profibus-dp
+11.12.2026 09:22:04	Bobcat Rail Performance ethernet switch	https://www.adeptor.no/hirschmann/brp30-01/bobcat-rail-performance-ethernet-switch-brp30-1612000d90g90b90b90-sfdz99hhse2a
 10.12.2026 13:51:38	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3299fbr-38mm-10/tvbtech-video-pipe-inspection-camera-3299fbr-rainresistent-38mm-10-monitor
 10.12.2026 13:48:41	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3299fbr-38mm-120m/tvbtech-video-pipe-inspection-camera-38mm-120m-cable-10monitor-w-dvr-feature
 10.12.2026 13:47:01	TVBTech, Video Pipe Inspection Camera	https://www.adeptor.no/tvbtech/3299fbr-38mm-100m/tvbtech-video-pipe-inspection-camera-38mm-100m-cable-10monitor-w-dvr-feature
@@ -85,8 +90,4 @@
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1440kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-48/elr-21000-dynamic-test-system-1440kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1200kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-40/elr-21000-dynamic-test-system-1200kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 960kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-32/elr-21000-dynamic-test-system-960kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 720kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-24/elr-21000-dynamic-test-system-720kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 480kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-16/elr-21000-dynamic-test-system-480kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 240kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-08/elr-21000-dynamic-test-system-240kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 210kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-07/elr-21000-dynamic-test-system-210kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 180kW	http
+21.09.2026 13:50:38	ELR 21000 Dynamic Test System 720kW	https://www.adeptor.no/regenerative-dc-last

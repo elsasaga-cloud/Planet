@@ -1,4 +1,4 @@
-# XC-M148 Lakeland Engineering Equipment Company · feed_auto · https://www.lakelandengineering.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# XC-M148 Lakeland Engineering Equipment Company · feed_auto · https://www.lakelandengineering.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Thu, 10 Dec 2026 16:14:00 +0000	What Should You Check Before Replacing an Existing PLC With a Unitronics PLC?	https://www.lakelandengineering.com/what-to-check-before-replacing-a-plc-with-a-unitronics-plc/?utm_source=rss&utm_medium=rss&utm_campaign=what-to-check-before-replacing-a-plc-with-a-unitronics-plc
 Tue, 08 Dec 2026 17:09:06 +0000	How to Choose the Right Proximity Sensor for Your Industrial Application	https://www.lakelandengineering.com/how-to-choose-proximity-sensor/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-choose-proximity-sensor
 Thu, 03 Dec 2026 17:26:50 +0000	How to Choose the Right Temperature Sensor	https://www.lakelandengineering.com/how-to-choose-the-right-temperature-sensor/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-choose-the-right-temperature-sensor

@@ -1,4 +1,4 @@
-# SB-338 MAX protect · home · https://max-protect.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-338 MAX protect · home · https://max-protect.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Max Protect Hammamet – Caméras, alarmes et sécurité en Tunisie
 Appelez-nous : 72 324 111
 Français
@@ -171,8 +171,8 @@ Produits populaires
 Neuf
 
 Aperçu rapide
-Elkron HPA700P – Sirène extérieure autoalimentée avec flash LED
-189,000 TND
+Armature (contre-plaque) en L pour ventouse électromagnétique 280 kg (LMB-280ZL)
+79,000 TND
 
 
 
@@ -182,8 +182,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-SPAUN – Switch PoE 24 ports + 2 uplink Gigabit + 1 SFP (SPN-24H-2G-1SFP)
-659,000 TND
+Dahua AirShield – Interrupteur mural connecté sans fil, pilotable par smartphone (ARM7012-W2)
+159,000 TND
 
 
 
@@ -193,8 +193,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-Cordon de brassage Cat6 UTP 3 m
-16,000 TND
+Support mural déporté 30 cm pour caméra de surveillance
+35,000 TND
 
 
 
@@ -204,8 +204,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-Batterie rechargeable plomb 12 V 2 Ah pour alarme et sirène (RB19)
-69,000 TND
+Ventouse électromagnétique 280 kg avec LED (GT-Y280S-5BOL)
+235,000 TND
 
 
 
@@ -215,8 +215,85 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-Dahua KTA02M – Kit visiophone analogique 4 fils avec écran 7" (DHI-KTA02M)
-385,000 TND
+Rack armoire réseau 9U 19" profondeur 400 mm (C60003)
+320,000 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Ruijie Reyee – Switch 24 ports Gigabit, rackable 19" (RG-ES124G-L)
+450,000 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Uniview – Switch PoE 10 ports dont 8 PoE (NSW2020-10T-POE-IN)
+149,000 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+D-Link – Noyau RJ45 Cat6 UTP keystone pour panneau de brassage, blanc (NKJ-C6WHI1B21)
+7,900 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Ajax KeyPad Plus Jeweller – Clavier tactile sans fil avec lecteur de badge (blanc)
+369,500 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Support mural déporté 60 cm pour caméra de surveillance
+45,000 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Dahua AirShield – Détecteur de mouvement infrarouge sans fil (DHI-ARD1233-W2)
+125,000 TND
+
+
+
+
+
+Ajouter au panier
+Neuf
+
+Aperçu rapide
+Splitter HDMI 4K 1 entrée / 2 sorties
+65,000 TND
 
 
 
@@ -237,8 +314,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-SPAUN – Switch PoE 24 ports + 2 uplink Gigabit (SPN-24H-2G)
-739,000 TND
+Splitter HDMI 4K 1 entrée / 4 sorties
+89,000 TND
 
 
 
@@ -248,8 +325,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-Armoire réseau murale 6U 19" (520 × 400 mm)
-199,000 TND
+DMTech – Détecteur de fumée optique conventionnel (DMT-D9000-SR)
+49,000 TND
 
 
 
@@ -259,85 +336,8 @@ Ajouter au panier
 Neuf
 
 Aperçu rapide
-Dahua 2MP – Caméra IP tourelle Smart Dual Light avec micro, PoE (IPC-HDW1239T1-A-IL)
-215,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-Dahua 2MP – Caméra IP tube Smart Dual Light avec micro, PoE (IPC-B1E29-A-IL)
-195,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-SPAUN – Switch PoE 16 ports + 2 uplink Gigabit + 1 SFP (SPN-16H-2G-1SFP)
-445,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-SPAUN – Switch PoE 16 ports + 2 uplink Gigabit (SPN-16H-2G)
-399,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-D-Link DES-1008C – Switch 8 ports 10/100 Mbps, blanc
-69,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-Ajax HubKit – Kit alarme sans fil complet avec Hub, détecteurs et télécommande, blanc (AJ-HUBKIT-W)
-1 199,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-Elkron IT700-GSM – Module de communication GSM pour centrale d’alarme MEDEA (IT700-GSM)
-405,000 TND
-
-
-
-
-
-Ajouter au panier
-Neuf
-
-Aperçu rapide
-Fiche BNC pour câble coaxial
-2,500 TND
+Dahua 4MP – Caméra IP tube Smart Dual Light avec micro, PoE (IPC-HFW1439S1-A-IL)
+259,000 TND
 
 
 

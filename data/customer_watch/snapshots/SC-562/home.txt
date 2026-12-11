@@ -1,7 +1,7 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
-MikroTik WiFi 7 Giveawy by Baltic Networks
+MikroTik Network Equipment | Baltic Networks
 In-stock gear ready to ship • Free shipping on orders $150+
 Menu
 Search
@@ -121,21 +121,6 @@ View All
 Shop
 MikroTik
 View All
-MikroTik Intercell 10 B38+B39 Outdoor TDD-LTE Dual Carriers Base Station for Bands 38 and 39 [P02003-B38B39-10W]
-Original price
-$3,500.00
--
-Original price
-$3,500.00
-Original price
-$3,500.00
--
-$3,500.00
-Current price
-$3,500.00
-| /
-The MikroTik Intercell 10 B38+B39 [P02003-B38B39-10W] is an outdoor TDD-LTE dual carriers base station with 2*(2*10W) output power (each carrier su...
-View full details
 MikroTik CCR2216-1G-12XS-2XQ Cloud Core Router with 12x 25G SFP28 and 2x 100G QSFP28
 Original price
 $2,795.00
@@ -155,64 +140,8 @@ $2,495.00
 | /
 The MikroTik CCR2216-1G-12XS-2XQ is a high-performance Cloud Core Router designed for networks that require extremely fast fiber connectivity, larg...
 View full details
-MikroTik CRS520-4XS-16XQ-RM 100G Switch with 16x QSFP28, 4x 25G SFP28 and 2x 10G Ethernet
-Original price
-$2,195.00
-Original price
-$2,195.00
--
-Original price
-$2,195.00
-Original price
-$2,195.00
-Current price
-$1,975.00
--
-$1,975.00
-Current price
-$1,975.00
-| /
-The MikroTik CRS520-4XS-16XQ-RM is a high-density 100 Gigabit switch for data centers, ISP aggregation, and enterprise networks. With sixteen 100G ...
-View full details
-MikroTik ROSE Data Server (RDS) [RDS2216-2XG-4S+4XS-2XQ]
-Original price
-$1,950.00
-Original price
-$1,950.00
--
-Original price
-$1,950.00
-Original price
-$1,950.00
-Current price
-$1,799.00
--
-$1,799.00
-Current price
-$1,799.00
-| /
-The MikroTik ROSE Data Server (RDS2216-2XG-4S+4XS-2XQ) is an all-in-one enterprise platform for storage, networking, containers, and virtualized wo...
-View full details
-MikroTik CRS518-16XS-2XQ-RM 16-Port 25G SFP28 Switch with 2 × 100G QSFP28 Uplinks
-Original price
-$1,595.00
-Original price
-$1,595.00
--
-Original price
-$1,595.00
-Original price
-$1,595.00
-Current price
-$1,450.00
--
-$1,450.00
-Current price
-$1,450.00
-| /
-The MikroTik CRS518-16XS-2XQ-RM is a high-density switch designed for enterprise distribution, data center connectivity, and high-capacity aggregat...
-View full details
 MikroTik CRS804 DDQ Cloud Router Switch [CRS804-4DDQ-hRM]
+Pre-order, ships when stock lands
 Original price
 $1,295.00
 Original price
@@ -231,26 +160,6 @@ $1,195.00
 | /
 Pre-order: Orders will ship when inventory becomes available.
 The MikroTik CRS804 DDQ Cloud Router Switch (CRS804-4DDQ-hRM) is a compact 400 Gi...
-View full details
-Mikrotik CRS812 DDQ Cloud Router Switch [CRS812-8DS-2DQ-2DDQ-RM]
-Original price
-$1,295.00
-Original price
-$1,295.00
--
-Original price
-$1,295.00
-Original price
-$1,295.00
-Current price
-$1,195.00
--
-$1,195.00
-Current price
-$1,195.00
-| /
-Pre-order: Orders will ship when inventory becomes available.
-The MikroTik CRS812 DDQ Cloud Router Switch (CRS812-8DS-2DQ-2DDQ-RM) is a high-pe...
 View full details
 MikroTik CCR2116-12G-4S+ Cloud Core Router with 12x Gigabit Ethernet and 4x 10G SFP+
 Original price
@@ -271,25 +180,6 @@ $915.00
 | /
 The MikroTik CCR2116-12G-4S+ is a high-performance Cloud Core Router built for large ISPs and demanding networks that require powerful routing perf...
 View full details
-MikroTik CRS326-4C+20G+2Q+RM Cloud Router Switch w/ 2.5 Gigabit Ethernet and 40 Gbps QSFP+
-Original price
-$999.00
-Original price
-$999.00
--
-Original price
-$999.00
-Original price
-$999.00
-Current price
-$900.00
--
-$900.00
-Current price
-$900.00
-| /
-The MikroTik CRS326-4C+20G+2Q+RM is a top-of-the-line switch with incredible 2.5 Gigabit port density, combo ports, and even a pair of 40 Gbps QSFP...
-View full details
 MikroTik CRS510-8XS-2XQ-IN 8-Port 25G SFP28 Switch with 2 × 100G QSFP28 Uplinks
 Original price
 $999.00
@@ -308,6 +198,143 @@ Current price
 $895.00
 | /
 The MikroTik CRS510-8XS-2XQ-IN combines eight 25G SFP28 ports and two 100G QSFP28 uplinks for data centers, ISP aggregation, and high-speed enterpr...
+View full details
+MikroTik CRS326-24S+2Q+RM 24-Port 10G SFP+ Switch with 2 × 40G QSFP+ Uplinks
+Original price
+$599.00
+Original price
+$599.00
+-
+Original price
+$599.00
+Original price
+$599.00
+Current price
+$535.00
+-
+$535.00
+Current price
+$535.00
+| /
+The MikroTik CRS326-24S+2Q+RM is a high-density fiber aggregation switch featuring 24 × 10G SFP+ ports and two 40G QSFP+ uplinks. It provides high-...
+View full details
+Mikrotik CRS812 DDQ Cloud Router Switch [CRS812-8DS-2DQ-2DDQ-RM]
+Pre-order, ships when stock lands
+Original price
+$1,295.00
+Original price
+$1,295.00
+-
+Original price
+$1,295.00
+Original price
+$1,295.00
+Current price
+$1,195.00
+-
+$1,195.00
+Current price
+$1,195.00
+| /
+Pre-order: Orders will ship when inventory becomes available.
+The MikroTik CRS812 DDQ Cloud Router Switch (CRS812-8DS-2DQ-2DDQ-RM) is a high-pe...
+View full details
+MikroTik CRS312-4C+8XG-RM 10G Switch with 8x RJ45 and 4x RJ45/SFP+ Combo Ports
+Original price
+$699.00
+Original price
+$699.00
+-
+Original price
+$699.00
+Original price
+$699.00
+Current price
+$620.00
+-
+$620.00
+Current price
+$620.00
+| /
+The MikroTik CRS312-4C+8XG-RM is a 10 Gigabit Cloud Router Switch for networks handling large file transfers, shared storage, and demanding worksta...
+View full details
+MikroTik CRS520-4XS-16XQ-RM 100G Switch with 16x QSFP28, 4x 25G SFP28 and 2x 10G Ethernet
+Pre-order, ships when stock lands
+Original price
+$2,195.00
+Original price
+$2,195.00
+-
+Original price
+$2,195.00
+Original price
+$2,195.00
+Current price
+$1,975.00
+-
+$1,975.00
+Current price
+$1,975.00
+| /
+The MikroTik CRS520-4XS-16XQ-RM is a high-density 100 Gigabit switch for data centers, ISP aggregation, and enterprise networks. With sixteen 100G ...
+View full details
+MikroTik CRS518-16XS-2XQ-RM 16-Port 25G SFP28 Switch with 2 × 100G QSFP28 Uplinks
+Pre-order, ships when stock lands
+Original price
+$1,595.00
+Original price
+$1,595.00
+-
+Original price
+$1,595.00
+Original price
+$1,595.00
+Current price
+$1,450.00
+-
+$1,450.00
+Current price
+$1,450.00
+| /
+The MikroTik CRS518-16XS-2XQ-RM is a high-density switch designed for enterprise distribution, data center connectivity, and high-capacity aggregat...
+View full details
+MikroTik RB5009UPr+S+IN PoE Router (2.5G Ethernet & 10G SFP+)
+Original price
+$299.00
+Original price
+$299.00
+-
+Original price
+$299.00
+Original price
+$299.00
+Current price
+$262.00
+-
+$262.00
+Current price
+$262.00
+| /
+The MikroTik RB5009UPr+S+IN is a compact PoE router designed for small and medium ISPs and networks that need high-speed connectivity with flexible...
+View full details
+MikroTik RB5009UG+S+IN Compact Router (7x GbE, 2.5GbE, 10G SFP+)
+Original price
+$219.00
+Original price
+$219.00
+-
+Original price
+$219.00
+Original price
+$219.00
+Current price
+$205.00
+-
+$205.00
+Current price
+$205.00
+| /
+The MikroTik RB5009UG+S+IN is a compact, high-performance router built for demanding home labs and network environments that need flexible Gigabit,...
 View full details
 hAP be³ Media
 Get ready for next-generation Wi-Fi. Reserve the new MikroTik hAP be³ Media today!
@@ -576,40 +603,4 @@ $1,799.00
 Current price
 $1,799.00
 | /
-The Ubiquiti UniFi AI Multi Sensor 4 Camera, Black [UVC-AI-MS-4-B] is an all-weather PoE++ 32MP multi-sensor camera featuring a Multi-TOPS AI engin...
-View full details
-Shop New Ubiquiti
-Ubiquiti UISP Fiber OLT XGS [UISP-FIBER-OLT-XGS]
-Original price
-$2,499.00
--
-Original price
-$2,499.00
-Original price
-$2,499.00
--
-$2,499.00
-Current price
-$2,499.00
-| /
-Quantity
-Add to cart
-View full details
-Top Categories
-Accessories
-Cameras
-Indoor Wireless
-Outdoor Wireless
-Routers
-Switches
-Top
-Back to top
-Follow us
-Email Baltic Networks
-Find us on Facebook
-Find us on LinkedIn
-Find us on X
-Find us on YouTube
-Main
-Home
-Our Prod
+The Ubiquiti UniFi AI Multi Sensor 4 Camera, Black [UVC-AI-MS-4-B] is an all-weather PoE++ 32MP multi-sensor came

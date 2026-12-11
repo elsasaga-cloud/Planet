@@ -1,4 +1,4 @@
-# SB-419 avproglobal.com · home · https://www.avproglobal.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-419 avproglobal.com · home · https://www.avproglobal.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Audio. Video. Control.
 – AVPro Global
 AVPro Edge
@@ -523,6 +523,12 @@ TAA - EZ Rack Extender Rack Mount
 TAA - MXNet 10G Heavy Duty Rack (Coming Soon)
 Product Index
 (17)
+ISE Barcelona | February 2-5 2027
+Learn more
+ISE Barcelona | February 2-5, 2027
+Register for ISE
+Register with code: ISE271134
+Preview What to Expect
 Design Services from AVPro
 Expert consultation at zero cost. Custom design solutions catered to your specific needs.
 Learn More
@@ -571,6 +577,4 @@ Our CTS Certified Tech Support team has a unique philosophy. Instead of providin
 THE DEVELOPMENT EDGE
 AVPro Edge designs, engineers, and manufactures our products. Because of this, we are typically first to market with the latest technologies. This also means that we have unique features not seen from other companies.
 THE MANUFACTURING EDGE
-AVPro owns our manufacturing in Shenzhen, China. This allows us to control the entire process down to component selection for circuit boards inside our products. The more of the process you control, the more the cost goes down and the quality goes up.
-THE MURIDEO EDGE
-Our roots are deep in picture quality and accuracy. We were 
+AVPro owns our manufacturing in Shenzhen, China. This allows us to control the entire process down to component selection for circuit boards inside our products. The more of the p

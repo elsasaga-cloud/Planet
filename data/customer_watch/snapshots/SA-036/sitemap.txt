@@ -1,4 +1,4 @@
-# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-11T18:24:54Z · HTTP 200
 	https://svn-video.ru/wi-fi-oborudovanie/kabel-utp-4pr-24awg-cat5e-305m
 	https://svn-video.ru/konnektery-razemy/soedinitel-rca-papa--rca-papa-
 	https://svn-video.ru/index.php?route=product/product&product_id=672
@@ -210,10 +210,13 @@
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-300r13xm
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-500pl13
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-800eco13
+	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-300r14xm
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-500pl14
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-800eco14
+	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-300r15xm
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-500pl15
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-800eco15
+	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-300r16xm
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-800pl16
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/topaz-800eco16
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-300r2xm
@@ -225,7 +228,4 @@
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500sbc2
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-800mbaf2
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-800sba2
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-300r3xm
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-200pl3
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500ta3
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yant
+	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/ya

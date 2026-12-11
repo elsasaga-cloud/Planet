@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 Security Camera News
 Visiotech | Security Systems Supplier
 Products IP
@@ -590,15 +590,21 @@ Project Development
 Discover our project planning and development service
 Client view as:
 Exit client view
+Sports streaming solution for clubs using the Uniview tracking camera
+2026-12-11
+.vt{
+--red:#ca181a;--red-link:#a80717;--red-dk:#8c0512;--red-sf:#fcf3f3;
+--h1:#4d4d4d;--h2:#707070;--txt:#808080;--txt-dk:#333333;
+--line:#
 How to transform your home with Govee smart lighting
 2026-09-28
 Smart lighting is becoming increasingly common in homes, but achieving a truly connected experience remains a challenge. In many homes, different l
 New two-factor authentication system
 2026-09-24
 With the aim of strengthening the security of user accounts and protecting transactions carried out via our website, at Visiotech we have introduce
-Cómo potenciar negocios con pantallas LED de interior
+How to boost business with indoor LED screens
 2026-08-10
-En un entorno cada vez más competitivo, captar la atención de los clientes se ha convertido en un factor clave para cualquier negocio. Comercios, hote
+In an increasingly competitive environment, capturing customers' attention has become a key factor for any business. Shops, hotels, restaurants, shopp
 Cómo automatizar el check-in sin llave para alojamientos turísticos con Shelly
 2026-07-30
 Gestionar la entrada de huéspedes ya no tiene por qué implicar esperas, llaves físicas o desplazamientos innecesarios. Gestionar la entrada de huésped
@@ -623,18 +629,15 @@ The demand for storage unit rentals has grown significantly in recent years. The
 Smart electric vehicle charging solutions for businesses
 2025-10-07
 The increasing use of plug-in hybrid and electric vehicles has led to the need for charging infrastructure not only at the residential level, but also
-¿Cómo cubrir las necesidades de conectividad para el sector hotelero?
+How to meet the connectivity needs of the hospitality sector?
 2025-09-25
-Los entornos de hospitality como los hoteles o grandes resorts están pensados para ofrecer una experiencia de usuario cuidada, con especial atención a
+Hospitality settings such as hotels or large resorts are designed to offer a carefully crafted user experience, with special attention to detail and c
 Clarification statement on Ruijie Networks’s non-involvement in cyber-espionage allegations
 2025-09-17
 In light of the information recently published by the National Security Agency of the United States (NSA), the National Cyber Security Centre of the
 Comprehensive security solution for homes and businesses with Ajax CCTV
 2025-07-04
 Single-family homes, flats in residential communities, and businesses in the retail sector share a number of common security needs: protection of prop
-Smart electric vehicle charging solutions in residential installations
-2025-06-20
-The increase in the use of electric and plug-in hybrid vehicles has created a clear need: having an efficient vehicle charging infrastructure, safe an
 Page 1 of 11
 Start
 Prev

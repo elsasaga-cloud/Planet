@@ -1,4 +1,4 @@
-# SB-426 helmholz.de · home · https://www.helmholz.de/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-426 helmholz.de · home · https://www.helmholz.de/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Home
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -175,16 +175,16 @@ Von maßgeschneiderten Lösungen für die sichere Maschinenintegration bis hin z
 unsere Produkte bieten innovative Lösungen für Ihre Anforderungen.
 Bleiben Sie auf dem Laufenden und erfahren Sie mehr über unsere Produktnews.
 Produktneuheit
+FLEXtra SLIM PROFINET-Switch, FO – mehr Konnektivität auf kleinstem Raum
+Kupfer und Glasfaser auf nur 25 mm Baubreite: Der neue FLEXtra SLIM PROFINET-Switch, FO eröffnet flexible Möglichkeiten für die industrielle Vernetzung.
+Mehr lesen
+Produktneuheit
 Schützt das Herz Ihrer Anlage. Der neue Cabinet Guard.
 Der Schaltschrank ist das zentrale Nervensystem jeder Anlage – genau hier sorgt der neue Cabinet Guard für Echtzeit-Zustandsüberwachung.
 Mehr lesen
 Produktneuheit
 FLEXtra SLIM PROFINET Switches – Kompakt, intelligent und extrem platzsparend.
 Die neuen FLEXtra SLIM PROFINET Switches ermöglichen die kompakte und zuverlässige Vernetzung von PROFINET-Geräten – ideal für den Einsatz in beengten Industrieumgebungen.
-Mehr lesen
-Produktneuheit
-FLEXtra SLIM SPE-Switch – platzsparend vernetzt per Single Pair Ethernet
-Der neue FLEXtra SLIM SPE-Switch ermöglicht die kompakte und effiziente Anbindung von bis zu vier SPE-Geräten auf Distanzen bis zu 1000 m – inklusive Spannungsversorgung über zwei Adern (PoDL).
 Mehr lesen
 Success Stories
 Entdecken Sie unsere Erfolgsgeschichten und erfahren Sie, wie wir mit unserem Know-How und unserer Erfahrung individuelle und zuverlässige Netzwerklösungen für Industrieanlagen etablieren. Zusammen mit unseren Kunden optimieren wir Produktionsprozesse, entwickeln effiziente Netzwerkarchitekturen und bereiten unsere Kunden auf die Integration von IoT-Technologien vor.

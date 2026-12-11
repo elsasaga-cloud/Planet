@@ -1,4 +1,6 @@
-# SB-371 wirewerks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKplNTWACOCc9VnsFAi_ApQ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-371 wirewerks.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKplNTWACOCc9VnsFAi_ApQ · fetched 2026-12-11T18:24:54Z · HTTP 200
+2026-12-10T19:39:09+00:00	NextSTEP 1S Patch Module Installation Video	https://www.youtube.com/watch?v=jcMYVsXS11s
+2026-12-10T19:31:55+00:00	NextSTEP 1S Module Product Overview	https://www.youtube.com/watch?v=oaRUQ8rC37U
 2025-08-20T16:01:51+00:00	NextSTEP 3S Dual FLEX - Vidéo d’installation	https://www.youtube.com/watch?v=JyEjtdQ8zD0
 2025-08-20T15:56:01+00:00	NextSTEP 3S Dual FLEX - Installation Video	https://www.youtube.com/watch?v=1x_lRNHFh_E
 2025-06-19T19:06:45+00:00	LGXtra 2 Strip Wall Mount Patch Panel - Installation Video	https://www.youtube.com/watch?v=bpzA-kyM9i0
@@ -12,5 +14,3 @@
 2023-09-22T16:00:22+00:00	NextSTEP Minus1U - Installation Video	https://www.youtube.com/watch?v=SzSM9u3HUos
 2023-09-08T18:13:39+00:00	FastPunch Tool - Installation Video	https://www.youtube.com/watch?v=19BdHsKlDCM
 2023-09-05T19:16:36+00:00	Cable Management Tray - Installation Video	https://www.youtube.com/watch?v=XRw1cq-LxW0
-2023-08-24T17:00:17+00:00	LGXtra Hybrid Patch Module - Installation Video	https://www.youtube.com/watch?v=9d-6LoQeACM
-2023-08-04T19:09:05+00:00	LGXtra Hybrid Compact Wall-Mount Enclosure - Installation Video	https://www.youtube.com/watch?v=XgTiEGDmR-U

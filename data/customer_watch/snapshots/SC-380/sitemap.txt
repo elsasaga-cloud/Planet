@@ -1,4 +1,4 @@
-# SC-380 iptime.com · sitemap · https://iptime.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-380 iptime.com · sitemap · https://iptime.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 	https://iptime.com/
 	https://iptime.com/products
 	https://iptime.com/notices
@@ -207,7 +207,7 @@
 2026-11-13T02:24:35.960Z	https://iptime.com/products/178
 2026-11-13T02:24:35.960Z	https://iptime.com/products/179
 2026-11-13T02:24:35.960Z	https://iptime.com/products/180
-2026-12-04T08:05:36.531Z	https://iptime.com/products/181
+2026-12-10T23:54:34.059Z	https://iptime.com/products/181
 2026-11-13T02:24:35.960Z	https://iptime.com/products/182
 2026-11-13T02:24:35.960Z	https://iptime.com/products/183
 2026-11-13T02:24:35.960Z	https://iptime.com/products/184

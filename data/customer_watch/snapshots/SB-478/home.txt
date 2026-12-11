@@ -1,4 +1,4 @@
-# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Eurocam Güvenlik | Güvenlik Kameraları, CCTV & IP Kamera İthalatçısı
 Ürün ara
 ×
@@ -215,6 +215,16 @@ TAVAN TİPİ
 ANFİ
 Tümünü gör →
 ★★★★★
+1TB SEAGATE SKYHAWK 256MB 7/24 ST1000VX013
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: 1TB SEAGATE SKYHAWK 256MB 7/24 ST1000VX013
+Marka: SEAGATE
+★★★★★
 TTEC IPBP-2330M-M-Lite 2MP 2.8mm Sabit Lensli IR IP Bullet Kamera
 Bayilere Özel
 −
@@ -285,404 +295,394 @@ Bayilere Özel
 Stok Kodu: EC-SL-AOV-6800
 Marka: EUROCAM
 ★★★★★
-Hikvision DS-K2801 Access Geçiş Kontrol Paneli
+Hikvision DS-7716NI-K4 16 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2801
+Stok Kodu: DS-7716NI-K4
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2802 Access Geçiş Kontrol Paneli
+Hikvision DS-7716NI-I4 16 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2802
+Stok Kodu: DS-7716NI-I4
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2804 Access Geçiş Kontrol Paneli
+Hikvision DS-8616NI-K8 16 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2804
+Stok Kodu: DS-8616NI-K8
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2601 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE2204IW-DE3 2MP IP Mini PTZ Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2601
+Stok Kodu: DS-2DE2204IW-DE3
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2602 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE4215IW-DE 2MP IP IR PTZ Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2602
+Stok Kodu: DS-2DE4215IW-DE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2604 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE4225IW-DE(S5) 2MP IP PTZ Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2604
+Stok Kodu: DS-2DE4225IW-DE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K27M01 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE5225IW-AE 2MP IP PTZ Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K27M01
+Stok Kodu: DS-2DE5225IW-AE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K27M02 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE7230IW-AE 2MP IP PTZ Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K27M02
+Stok Kodu: DS-2DE7230IW-AE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K27M04 Access Geçiş Kontrol Paneli
+Hikvision DS-2DE7430IW-AE 4MP IP PTZ Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K27M04
+Stok Kodu: DS-2DE7430IW-AE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K2700 Master Access Geçiş Kontrol Paneli
+Hikvision DS-1200KI Network Kontrol Klavyesi Keyboard
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K2700
+Stok Kodu: DS-1200KI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1A802MF Parmak izi ve Kart Okuyucu
+Hikvision DS-1100KI Network Kontrol Klavyesi Keyboard
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1A802MF
+Stok Kodu: DS-1100KI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T804MF Parmak İzi ve Kart Okuyucu
+Hikvision DS-1005KI USB Kontrol Klavyesi Keyboard
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T804MF
+Stok Kodu: DS-1005KI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T105M Mifare Kart Okuyucu
+Hikvision DS-1006KI USB Kontrol Klavyesi Keyboard
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T105M
+Stok Kodu: DS-1006KI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T501SF Parmak İzi ve Kart Okuyucu
+Hikvision DS-1602ZJ PTZ Kamera Montaj Ayağı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T501SF
+Stok Kodu: DS-1602ZJ
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T201MF Parmak İzi ve Kart Okuyucu
+Hikvision DS-2CE56D0T-IT3F 2MP HD-TVI IR Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T201MF
+Stok Kodu: DS-2CE56D0T-IT3F
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1A802EF Parmak İzi Okuyucu
+Hikvision DS-7204HGHI-F1 4 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1A802EF
+Stok Kodu: DS-7204HGHI-F1
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T804EF Parmak İzi ve Kart Okuyucu
+Hikvision DS-7204HQHI-K1 4 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T804EF
+Stok Kodu: DS-7204HQHI-K1
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T201EF Parmak İzi ve Kart Okuyucu
+Hikvision DS-7204HUHI-K1 4 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T201EF
+Stok Kodu: DS-7204HUHI-K1
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1801MK Mifare Kart Okuyucu
+Hikvision DS-7204HTHI-K1 4 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1801MK
+Stok Kodu: DS-7204HTHI-K1
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1101M Mifare Kart Okuyucu
+Hikvision DS-7208HTHI-K2 8 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1101M
+Stok Kodu: DS-7208HTHI-K2
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1802MK Mifare Kart Okuyucu
+Hikvision DS-2AE4225TI-D 2MP HD-TVI Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1802MK
+Stok Kodu: DS-2AE4225TI-D
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1802EK Mifare Kart Okuyucu
+Hikvision DS-2AE4223TI-D 2MP HD-TVI Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1802EK
+Stok Kodu: DS-2AE4223TI-D
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1107M Mifare Kart Okuyucu
+Hikvision DS-2AE5223TI-A 2MP HD-TVI Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1107M
+Stok Kodu: DS-2AE5223TI-A
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1101MK Mifare Kart Okuyucu
+Hikvision DS-2AE7230TI-A 2MP HD-TVI Speed Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1101MK
+Stok Kodu: DS-2AE7230TI-A
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1103M Mifare Kart Okuyucu
+Hikvision DS-1LN6-UU Network Kablosu
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1103M
+Stok Kodu: DS-1LN6-UU
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1108M Mifare Kart Okuyucu
+Hikvision DS-3E0109P-E 8 Port Poe Switch
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1108M
+Stok Kodu: DS-3E0109P-E
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1102M Mifare Kart Okuyucu
+Hikvision BLAZER EXPRESS/16 16 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1102M
+Stok Kodu: BLAZEREXPRESS16
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T801M Mifare Kart Okuyucu
+Hikvision DS-9632NI-I8 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T801M
+Stok Kodu: DS-9632NI-I8
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1107MK Mifare Kart Okuyucu
+Hikvision DS-9664NI-I8 64Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1107MK
+Stok Kodu: DS-9664NI-I8
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1103MK Mifare Kart Okuyucu
+Hikvision DS-9664NI-I16 64 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1103MK
+Stok Kodu: DS-9664NI-I16
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1102MK Mifare Kart Okuyucu
+Hikvision DS-96128NI-I16 128 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1102MK
+Stok Kodu: DS-96128NI-I16
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1108MK Mifare Kart Okuyucu
+Hikvision DS-96128NI-I24 128 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1108MK
+Stok Kodu: DS-96128NI-I24
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T802M Mifare Kart Okuyucu
+Hikvision iDS-9632NXI-I8/16S 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T802M
+Stok Kodu: iDS-9632NXI-I8/16S
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1801EK Proximity Kart Okuyucu
+Hikvision DS-M5504HNI/GW/WI 4 Kanal Mobil NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1801EK
+Stok Kodu: DS-M5504HNI/GW/WI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1107E Proximity Kart Okuyucu
+Hikvision DS-M5504HNI/GLF/WI EU 4 Kanal Mobil NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1107E
+Stok Kodu: DS-M5504HNI/GLF/WI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1102E Proximity Kart Okuyucu
+Hikvision DS-2XM6612FWD-I 1.3 MP IP Mobil Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1102E
+Stok Kodu: DS-2XM6612FWD-I
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1108E Proximity Kart Okuyucu
+Hikvision DS-2XM6622FWD-I 2MP IP Mobil Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1108E
+Stok Kodu: DS-2XM6622FWD-I
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1T801E Proximity Kart Okuyucu
+Hikvision DS-2CD6510D-IO 1.3 MP IP Mobil Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1T801E
+Stok Kodu: DS-2CD6510D-IO
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-K1107EK Proximity Kart Okuyucu
+Hikvision DS-2CD6520D-IO 2MP IP Mobil Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-K1107EK
-Marka: HIKVISION
-★★★★★
-Hikvision DS-K1102EK Proximity Kart Okuyucu
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-K1102EK
+Stok Kodu: DS-2CD6520D-IO
 Marka: HIKVISION
 ★★★★★
 EC-3400-GS 4MP SESLİ DUAL LED IP DOME KAMERA
@@ -902,37 +902,4 @@ Bayilere Özel
 +
 ♥
 İncele
-Stok Kodu: EC-6920
-Marka: EUROCAM
-★★★★★
-5 MEGAPİKSEL IP FULL COLOR İÇ ORTAM SESLİ DOME KAMERA
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: EC-6420
-Marka: Eurocam
-★★★★★
-EC-IPC-6320 4 MP IP DUAL LED İÇ ORTAM HOPARLÖR + MİKROFON DOME KAMERA
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: EC-IPC-6320
-Marka: EUROCAM
-★★★★★
-EC-IPC-8325 IP 2,8/12 MM MOTORİZE IP DOME KAMERA
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: EC-IPC-8325 MT
-Marka: EUROCAM
-★★★★★
-EC-WF-1000 3 
+

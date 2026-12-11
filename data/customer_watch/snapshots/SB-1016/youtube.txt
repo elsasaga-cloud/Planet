@@ -1,4 +1,4 @@
-# SB-1016 cae-groupe.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCpEDKsvqXdjBGn6Pw7k7GMQ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1016 cae-groupe.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCpEDKsvqXdjBGn6Pw7k7GMQ · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-08T13:40:37+00:00	🚀 Baie ACCESS, la solution en KIT - MMC ADALTRA	https://www.youtube.com/watch?v=OnyJLHovhtc
 2026-11-30T09:05:12+00:00	🚀 ADALTRA au Data Centre World Paris 2026	https://www.youtube.com/watch?v=QRF06Y4n_EQ
 2026-10-05T10:18:57+00:00	Simplifiez la distribution TV avec le Switch TV Casanova	https://www.youtube.com/watch?v=FJ6suG9lMyo

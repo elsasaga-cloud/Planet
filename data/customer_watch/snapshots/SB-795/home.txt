@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-795 yachtgurus.us · home · https://yachtgurus.us/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Your local boat and yacht supplier.
 – Yacht Gurus, inc
 Skip to content
@@ -23,14 +23,16 @@ Trailer & RV
 Ventilation & Climate
 Watersports & Fishing
 Wipers, Windows & Shades
-Catalog
 Interior
 Decor
 Table Settings
 Uniforms
+Services
 Provisioning
 Yacht Logistics
 VesselOS
+Onboard AI
+Digitizing
 News
 Contact Us
 Log in
@@ -774,14 +776,16 @@ Trailer & RV
 Ventilation & Climate
 Watersports & Fishing
 Wipers, Windows & Shades
-Catalog
 Interior
 Decor
 Table Settings
 Uniforms
+Services
 Provisioning
 Yacht Logistics
 VesselOS
+Onboard AI
+Digitizing
 News
 Contact Us
 Country/region
@@ -1653,9 +1657,4 @@ Regular price
 $75.00 USD
 Regular price
 Sale price
-$75.00 USD
-Unit price
-/
-per
-Choose options
-View full 
+$75.00 

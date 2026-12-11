@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-11T18:24:54Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,41 +66,41 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Ethernet Cat.6A kytkentäkaapeli, SLIM 3,8 mm U/UTP LSZH, keltainen, 7,50 m, SlimLine
-Ethernetkaapeli Cat.6A...
-9,90 €
-USB 2.0 Cat.5e/Cat6 extender 50m (PoE)
-USB 2.0 Cat.5 -laajenninadapteri, jopa 50 m.
-LogiLink USB 2.0 -kaapeli ulottuu...
-69,00 €
+VALKOTAULUTUSSI 2 MM ORANSSI PYÖREÄ KÄRKI 351-4 STAEDTLER 1 kpl
+VALKOTAULUTUSSI 2 MM ORANSSI PYÖREÄ KÄRKI
+351-4 STAEDTLER...
+2,05 €
+D-Sub 9-nastainen uros ja 10-pin riviliitin DIN-kiskoon
+DIN-kiskoon D-Sub 9-nastainen uros ja 10-pin riviliitin
+Mukana toimitetuilla...
+14,90 €
+Delock 10″ Keystone Patch Panel 12 Port metal grey
+Description This Patch Panel by Delock can be mounted in a 10″ cabinet. With its standardized dimensions, it...
+13,00 €
+19" seinäteline / pöytäteline, 4 U, musta
+19" räkkikiinnike on täydellinen ratkaisu pieniin toimistoihin tai kotitoimistoihin. Se...
+38,90 €
+Saatavilla 5 kpl
+Ethernetkaapeli RJ45 Cat.6 UTP Ultra Slim, lyhyt liitin, keltainen 2,0 m
+Tietoliikennekaapeli RJ45 Cat.6 UTP...
+5,80 €
+Wi-Fi 6E 5,8 GHz:n USB-sovitin, jopa 1201 Mbit/s, 4 dBi:n antenni, hotspot-toiminto
+Koe huippunopea ja vakaa internet LogiLink...
+33,00 €
 Saatavilla 1 kpl
-Fixpoint tinaimunauha 1.0mm 1.5m
-Tinaimunauha juotostinan poistamiseen.
-Leveys 1.0mm, pituus 1.5m.
-3,90 €
-Saatavilla 7 kpl
-Delock USB-C + A 5 Gbps Data linkkikaapeli + KM Switch 2 m
-Tätä Delockin kaapelia voidaan käyttää kahden tietokoneen yhdistämiseen. Sillä on...
-66,00 €
-Delock paneelikiinnike DC 5.5 x 2.1 mm naaras - uros, musta
-Tämä Delockin DC-naarasliitin voidaan asentaa tai kaapeloida koteloon...
-8,20 €
-Delock USB Type-C 2 x Gigabit LAN adapteri
-Delockin USB-C™-sovittimessa on 2 verkkoporttia, joiden tiedonsiirtonopeus on...
-80,00 €
-Ethernetkaapeli ristiinkytketty Cat.6 S/FTP, 2m
-Crossover patch cord to connect 2 PC's directly Type: Cat.6, S/FTP, AWG27/7 Shielding: Pairs in metal foil, overall braiding...
-8,90 €
+CANON CLI-551 C/M/Y/BK MultiPack mustekasetit
+Canon mustekasettipaketti sisältää
+Musta, cyan, magenta, keltainen...
+64,00 €
 Saatavilla 0 kpl
-Ethernet Cat.6A (Class EA) Data Center kaapeli, LSOH, Slim, valkoinen, 0.15 m
-Erittäin laadukas Roline Cat.6A ethernet kaapeli.
-Suojaamaton...
-2,40 €
-Saatavilla 25 kpl
-Nollamodeemikaapeli DB9 n-n Full Handshaking 1,0 m
-Tämä Delockin sarjakaapeli on full handshake-nollamodeemikaapeli, jossa...
-6,20 €
-Saatavilla 3 kpl
+USB 3.0 adapteri uros-naaras, kulma 270 ° pystysuorassa
+Tätä Delockin USB 3.0 -sovitinta voidaan käyttää USB-laitteiden liittämiseen...
+6,80 €
+Saatavilla 2 kpl
+Delock rivilitinadapteri USB 3.2 Gen 1 Type-A uros
+Rivilitinadapteri USB 3.2 Gen 1 Type-A uros
+Tätä Delockin...
+16,50 €
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

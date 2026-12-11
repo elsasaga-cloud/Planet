@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Everfocus | Edge AI Computers, Industrial PCs & AI Cameras
 PRODUCTS
 Products
@@ -118,14 +118,14 @@ Deutsch
 Europe
 ABOUT
 EVERFOCUS
-We take pride in our strict quality standards, holding ISO9001, ISO 14001, and IATF 16949:2016 certifications. EverFocus has also been recognized as a Gold Tier member of Intel IPA, and joined the NVIDIA Preferred Partner Program.
+Founded in 1995 and headquartered in Taiwan, EverFocus designs and manufactures hardware for vision AI, robotics and physical AI, with subsidiaries and service bases in Japan, the United States and China. We are an NVIDIA Preferred Partner and a Gold Tier member of Intel IPA, hold ISO 9001, ISO 14001 and IATF 16949 certifications, and have won multiple Taiwan Excellence Awards.
 VIEW MORE
 NVIDIA Preferred Partner
 Intel IPA Gold Tier Member
 Taiwan Excellence Award
 IATF 16949:2016 Certification
 OUR SOLUTIONS
-Leveraging the deep expertise across diverse vertical markets, we provide a wide range of solutions and customized services to address the needs of evolving industries, large-scale projects, and OEM / ODM requirements, empowering our clients and users to achieve outstanding results.
+We bring edge AI to real projects in commercial vehicles, smart surveillance, industrial automation, robotics and communication networks, and adapt our products for large-scale deployments and OEM/ODM needs.
 Edge AI
 Computing
 Commercial Vehicles
@@ -138,20 +138,19 @@ Robotics
 Network &
 Communication
 OUR PRODUCTS
-EverFocus is a world-leading provider of smart security and transportation solutions. The range of products
-offered includes edge AI systems, commercial vehicle safety solutions, surveillance systems and cameras.
+Our range covers edge AI computers, robotic controllers and industrial PCs; edge AI cameras and GMSL cameras for vision AI; MDVR systems and cameras for commercial vehicle safety; and surveillance systems for security projects.
 VIEW MORE
 THE BEST SERVICES
-EverFocus is renowned for its robust after-sales service and highly skilled integration team. We are committed to providing prompt and effective support to ensure our customers receive seamless and reliable service.
+From product selection and system integration to customization and after-sales support, our engineering and service teams stay with customers from the first sample to full deployment.
 Technology Centric
-EverFocus leads in video processing, edge AI, and IoT connectivity, delivering advanced solutions to protect lives and property.
+EverFocus combines in-house expertise in video processing, edge AI and connectivity to build hardware ready for real-world vision AI.
 Integration Flexibility
-Your system, your rules. EverFocus delivers integration flexibility for a smart solution that fits customer’s unique needs.
+Your system, your rules. We adapt I/O, software and form factor so our products fit the way your system works.
 Domain Know-how
-With decades of industry expertise, EverFocus provides purpose-built solutions and solves challenges with precision.
+With decades of industry expertise, EverFocus knows what heat, vibration, dust and long operating hours do to hardware in the field, and designs for it.
 OUR
 PARTNERS
-This combination of strong after-sales support and an exceptional integration team positions EverFocus as a trusted partner for customers.
+We work with technology, software and distribution partners worldwide, from chip and platform leaders to video analytics and system integration specialists, so customers get a complete, tested solution.
 FAQ
 news
 support

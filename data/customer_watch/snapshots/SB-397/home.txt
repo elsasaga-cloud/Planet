@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,7 +25,7 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4023)
+Svi proizvodi (4021)
 Kablovi (485)
 UTP, FTP, SFTP (213)
 Puna žica - solid (24)
@@ -321,7 +321,7 @@ Failover kutije (2)
 PoE svičevi
 PoE komponente
 USB telefoni i gejtveji (4)
-Ethernet svičevi (621)
+Ethernet svičevi (620)
 Neupravljivi svičevi (68)
 24 porta (1)
 8 portova (4)
@@ -334,18 +334,18 @@ Upravljivi svičevi (155)
 Fiber svičevi (30)
 Layer 3 svičevi (76)
 Industrijski svičevi (62)
-PoE svičevi (77)
+PoE svičevi (76)
 Fiber moduli (79)
 Šasije - modularne (35)
 SFP+ i QSFP+ kablovi (10)
 L3 svicevi - ruteri (24)
-PoE (Power-over-Ethernet) (71)
+PoE (Power-over-Ethernet) (70)
 Ekstenderi dometa
 Mreža preko struje (4)
-Fiber optička aktivna oprema (150)
+Fiber optička aktivna oprema (149)
 Fiber svičevi (29)
 Fiber moduli (79)
-Fiber konverteri (37)
+Fiber konverteri (36)
 Fiber šasije
 Fiber-coax konverteri
 Industrijska oprema (5)
@@ -510,9 +510,9 @@ Izdavanje opreme je do h
 NETIKS d.o.o. Bregalnička 9a
 11000 Beograd
 Kursna lista
-EUR = 118
-USD = 110
-odnos USD/EUR 0.932
+EUR = 119
+USD = 111
+odnos USD/EUR 0.933
 Dinar
 Euro
 US Dollar

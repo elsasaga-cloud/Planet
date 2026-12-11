@@ -1,4 +1,4 @@
-# SC-729 brownbear.ru · sitemap · https://brownbear.ru/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 404
+# SC-729 brownbear.ru · sitemap · https://brownbear.ru/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 404
 404 ошибка
 Пн-Пт: с до
 Сб, Вс: выходной

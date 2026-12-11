@@ -1,4 +1,4 @@
-# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Infinite Cables | Your Online Source for Connectivity Solutions
 Skip to content
 Home
@@ -101,9 +101,21 @@ Special prices on selected items. Limited quantity
 CLICK HERE
 New Products
 View all
+OM3 Multimode Bulk Cable OM3 Multimode 50 Micron Duplex Zip Cord - 2mm Jacket - OFNP Plenum Fiber Bulk Cable (per meter) - 2-strand
+BK-F2Z-OM3B-P-T
+Sale price $1.22 CAD
+Cable Hangers Swivel Beam Clamp Mount J-Hook 25 Pack
+JH-BC075-25
+Sale price From $68.78 CAD
+Cable Hangers Magnetic Ceiling Mount J-Hook 25 Pack
+JH-MG075-25
+Sale price From $176.96 CAD
+Cable Hangers Batwing Style Mount J-Hook 25 Pack
+JH-BW075-25
+Sale price From $42.80 CAD
 Cable Hangers Wall Mount J-Hook 25 Pack
 JH-WM075-25
-Sale price From $18.30 CAD
+Sale price From $13.56 CAD
 USB Cables USB 3.2 AOC Type-C Male to Type-A Female Cable 10G 900mA - CMP Plenum Rated - Black
 USB-326AOC-3M
 Sale price From $88.00 CAD
@@ -125,30 +137,6 @@ Sale price $4.90 CAD
 Alkaline Batteries Ultra Alkaline D LR20 1.5V Batteries (2 Pack)
 BT-LR20-2B
 Sale price $4.00 CAD
-Hook-and-Loop Wraps & Fasteners 150ft Tightly Woven Nylon with Hook & Loop - Black
-BS-DWN100-150BK
-Sale price From $787.50 CAD
-Unloaded Patch Panels 48-Port Keystone UTP Panel 1U w/ Cable Manager - Unloaded
-PP-48KSUM-1U
-Sale price $62.25 CAD
-AC Power Cords IEC C20 to IEC C21 Power Cable - SJT Jacket - 12AWG (250V 20A)
-PWC-123-03
-Black
-+6
-Blue
-+5
-Green
-+4
-Red
-+3
-White
-+2
-Yellow
-+1
-Sale price From $12.40 CAD
-CAT6A Patch Panels 0.5U 24-Port CAT6A Patch Panel, 19" Rackmount, 110 Punch-Down, With Cable Management
-PP-24C6A0U
-Sale price $75.20 CAD
 Distributors
 Resellers
 Installers

@@ -1,4 +1,4 @@
-# SB-370 wildix.com · feed_auto · https://www.wildix.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-370 wildix.com · feed_auto · https://www.wildix.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 16:31:42 +0000	Wildix Sales Academy Participants Record 41% Year‑over‑Year Revenue Growth	https://www.wildix.com/wildix-sales-academy-participants-record-41-year-over-year-revenue-growth/
 Tue, 01 Dec 2026 12:29:15 +0000	Wildix Holds Its First Global Partner Advisory Board in London	https://www.wildix.com/global-partner-advisory-board-london/
 Thu, 05 Nov 2026 18:54:18 +0000	Beyond Telephony: How Challenger Business Communications Turns AI‑Driven Communications into Business Advantage	https://www.wildix.com/challenger-business-communications-partner-story/

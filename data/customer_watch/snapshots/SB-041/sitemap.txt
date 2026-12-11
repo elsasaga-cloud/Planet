@@ -1,11 +1,15 @@
-# SB-041 Telcam Fire&securoty Ltd · sitemap · https://telcam.co.uk/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · sitemap · https://telcam.co.uk/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 	https://telcam.co.uk/
 	https://telcam.co.uk/about-us/
 	https://telcam.co.uk/access-control/
 	https://telcam.co.uk/access-point-installation/
 	https://telcam.co.uk/automation-and-control/
 	https://telcam.co.uk/blog/
+	https://telcam.co.uk/blog/evaluating-electrical-faults/
+	https://telcam.co.uk/blog/fitting-commercial-electrical-systems/
+	https://telcam.co.uk/blog/fitting-office-wifi/
 	https://telcam.co.uk/blog/why-access-control-matters/
+	https://telcam.co.uk/blog/why-structured-data-cabling-is-important-for-your-business/
 	https://telcam.co.uk/business-security/
 	https://telcam.co.uk/business-wifi-solutions/
 	https://telcam.co.uk/careers/

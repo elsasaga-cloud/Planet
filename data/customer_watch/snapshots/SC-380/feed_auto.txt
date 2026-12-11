@@ -1,4 +1,4 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20 배포	https://iptime.com/notices/28052
 Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20	https://iptime.com/support/downloads/28051
 Tue, 08 Dec 2026 02:00:50 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.18 배포	https://iptime.com/notices/28050

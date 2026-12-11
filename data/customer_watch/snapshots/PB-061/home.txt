@@ -1,13 +1,13 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 4991 › Monitoring IP
-Zobacz całą kategorię (4991) →
-Kamery IP 3116 Kamery IP zewnętrzne 2652
+▾ Monitoring IP 4993 › Monitoring IP
+Zobacz całą kategorię (4993) →
+Kamery IP 3118 Kamery IP zewnętrzne 2653
 Kamery IP PTZ 487
 Kamery samochodowe 70
 Kamery IP fisheye 44
@@ -169,7 +169,7 @@ FLIR 4
 Fujinon 3
 G
 Genway 33
-GeoVision 563
+GeoVision 565
 H
 Hanwha Techwin 1105
 Hikvision 1890
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 4991 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2732 Marki
+Monitoring IP 4993 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2732 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,7 +311,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-4991 produktów
+4993 produktów
 → Zestawy monitoringu
 198 produktów
 → Monitoring analogowy
@@ -327,6 +327,20 @@ Monitoring IP
 Świeżo na półkach
 Nowości
 Wszystkie nowości →
+geovision · ID 68522
+GV-GBLF2802-2F ★ 0.0 · 0 opinii
+Dostępny
+Wysyłka 24h
+571,13 zł netto
+Do koszyka ♡
+Dodaj do porównania
+geovision · ID 68517
+GV-EBFC5800 ★ 0.0 · 0 opinii
+Dostępny
+Wysyłka 24h
+967,16 zł netto
+Do koszyka ♡
+Dodaj do porównania
 geovision · ID 67522
 GV-TBL2706 ★ 0.0 · 0 opinii
 Dostępny
@@ -339,21 +353,6 @@ Vivotek IB9391-HT ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
 5600,00 zł netto
-Do koszyka ♡
-Dodaj do porównania
-vivotek · ID 63773
-Vivotek IB9391-EHT ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-5495,00 zł netto
-Do koszyka ♡
-Dodaj do porównania
-Promocja
-genway · ID 62206
-Panel zewnętrzny CM-02NE-6 ★ 4.0 · 1 opinii
-Dostępny
-Wysyłka 24h
-600,00 zł netto
 Do koszyka ♡
 Dodaj do porównania
 ◆ Doradca CTR

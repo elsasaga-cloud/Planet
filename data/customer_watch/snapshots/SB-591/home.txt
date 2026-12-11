@@ -1,10 +1,19 @@
-# SB-591 elementuengenharia.com.br · home · https://www.elementuengenharia.com.br/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-591 elementuengenharia.com.br · home · https://www.elementuengenharia.com.br/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Elementu engenharia e integração | integração | Rua Pedro José Laroca, 1667 Jardim Santa Marta Araraquara – SP, 14808-300
 top of page
 Início
 Quem somos
 Governança, Qualidade & Compliance
 Serviços
+Serviço_Elétrica
+Serviço_CFTV
+Serviço_DAI
+Serviço_Redes Ópticas
+Serviço_PMV
+Serviço_SAT
+Serviço_Infraestrutura
+Serviço_Cabeamento Estruturado
+Serviço_ITS
 Galeria / Fotos
 Galeria Empresa
 Galeria Rodovias
@@ -23,9 +32,9 @@ Proteja-se e cuide de seus colegas de trabalho. Porque na Elementu Engenharia, c
 Sistema de Pesagem em Movimento de Alta Velocidade (HS-WIM)
 A Elementu Engenharia e Integração é especializada na instalação do Sistema de Pesagem em Movimento de Alta Velocidade (HS-WIM), uma...
 Implantação de 15 Pórticos e 15 PMV’s. Concessionária Ecovias do Araguaia
-Fone: 📞 16 3357 2697 | 3397 9746 Conheça nosso site: https://www.elementuengenharia.com.br #PMV #Iluminacao #Rodovias #engenharia...
+Fone: 📞 16 3357 2697 Conheça nosso site: https://www.elementuengenharia.com.br #PMV #Iluminacao #Rodovias #engenharia #ElementuEngenharia #RedesSociais #Instagram #EngenhariaAraraquara #eng #civil #engenheiro #tecnologia #RedeOtica #FibraOtica #RedesOticas
 Execução de fundações para Pórticos
-Execução de fundações para Pórticos Fone: 📞 16 3357 2697 | 3397 9746 Conheça nosso site: https://www.elementuengenharia.com.br #Porticos...
+Execução de fundações para Pórticos Fone: 📞 16 3357 2697 Conheça nosso site: https://www.elementuengenharia.com.br #Porticos #FundacoesParaPorticos #Rodovias #engenharia #ElementuEngenharia #RedesSociais #Instagram #EngenhariaAraraquara #eng #civil #engenheiro #tecnologia #RedeOtica #FibraOtica #RedesOticas
 Sediada na cidade de Araraquara - SP, a Elementu é uma empresa especializada em soluções tecnológicas em ambientes de infraestrutura viária com grande experiência em integrações de equipamentos periféricos em projetos de ITS e Redes Ópticas. Como empresa integradora de tecnologia, disponibiliza através de sua estrutura, soluções personalizadas para cada cliente de acordo com suas necessidades. Com profissionais altamente qualificados atuamos nas áreas de consultoria, treinamento, execução de infraestrutura, instalação de software, hardware e equipamentos de segurança em redes ITS. Possuímos vários cases no Rodoviário e atuamos em algumas das principais Concessionárias do País.
 Canal Elementu
 Faça login

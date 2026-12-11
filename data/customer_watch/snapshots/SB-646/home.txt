@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -47,28 +47,28 @@ Uranium
 2010 · PSU, kasa
 Sensei
 2010 · Çevre birimi
-130 markanın tamamı A'dan Z'ye.
+131 markanın tamamı A'dan Z'ye.
 Tüm Markalar
 Kurumsal Markalar Ürün Kategorileri Çözümler Faydalı Araçlar E-Hizmetler Haberler Kariyer İletişim B2B Giriş Bayi Başvurusu
 Dell 2025 · En Çok Ciro Yapan Ara Dağıtıcı Türkiye'nin Lider Teknoloji Dağıtıcısı
-22 yıldır 130 küresel markayı 5.000'den fazla bayiye ulaştırıyoruz. Bilgisayar, güvenlik, ağ ve baskı çözümlerinde — tek tedarikçi.
-Bayi Başvurusu 130 Markaya Göz At
+22 yıldır 131 küresel markayı 5.000'den fazla bayiye ulaştırıyoruz. Bilgisayar, güvenlik, ağ ve baskı çözümlerinde — tek tedarikçi.
+Bayi Başvurusu 131 Markaya Göz At
 Canlı Vitrin ‹ ›
 Bu Hafta En Çok İncelenen Seagate 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Stokta
 Ürünü İncele
-Yeni Geldi Hp HP WS EG4E7ES Z2 G1İ U9-285K 1X32GB 1TB SSD RTX 5070 12GB WIN11PRO 3 Yıl Yerinde Garanti
+Yeni Geldi Hikvision Hikvision DS-2CV2041G2-IDW 4MP 2.8MM Sabit Lens 30 Metre IR 2.4GHZ WiFi IP Bullet Kamera
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka HP
-4.464 ürün
-HP Ürünleri
+Öne Çıkan Marka Hikvision
+1.207 ürün
+Hikvision Ürünleri
 Son Haber AMD, AM5 için 7 Yeni Ryzen 8000 İşlemci Ekledi
 10 Aralık 2026
 Haberi Oku
 22 +
 Yıllık Deneyim
-130
+131
 Dağıtılan Marka
 5.000 +
 Kayıtlı Bayi
@@ -85,9 +85,9 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-888 ürün
+887 ürün
 Güvenlik Ürünleri
-918 ürün
+920 ürün
 Ağ Ürünleri
 771 ürün
 Baskı Çözümleri
@@ -107,14 +107,14 @@ Seagate
 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Leaderhub
 Leaderhub U24M 24.5INC 1920×1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Seagate
-4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
 Lenovo
 Lenovo WS Tower P2 30JQ0037TR ULTRA7 265 32GB 1TB SSD RTX2000 16GB W11P 3 Yıl Yerinde Garanti
+Seagate
+4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
+Leaderhub
+Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Leaderhub
 Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
-Asus
-Asus Ascent GX10 GX10-GG0027BN GB10 Blackwell GPU 128GB DDR5 RAM 4TB SSD NVIDIA Dgx OS Kompact Yapay Zeka Bilgisayar
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 12 markadan 28 ödül. Tedarik gücümüzün üçüncü taraf onayı.
@@ -134,7 +134,7 @@ En Çok Ciro Yapan Ara Dağıtıcı
 En Yüksek Büyüme Gösteren Ara Dağıtıcı İş Ortağı
 Marka Portföyü
 Öne Çıkan Markalarımız
-Dağıttığımız 130 markanın içinden bayilerimizin en çok tercih ettikleri.
+Dağıttığımız 131 markanın içinden bayilerimizin en çok tercih ettikleri.
 Tüm Markalar
 Lenovo
 Seagate
@@ -231,3 +231,6 @@ Bayi Başvurusu Evraklar B2B Portal (pcbayi.com) Garanti Sorgulama SSS Destek Ta
 Yasal
 KVKK Gizlilik Bildirimi Çerez Politikası Kullanım Şartları
 © 2026 Art Sistem · Tüm Hakları Saklıdır Art Sistem Bilgisayar ve Güvenlik Teknolojileri Ltd. Şti. · MERSİS: 0085030634800001
+🍪 Çerezler
+Sitemiz; oturum, deneyim iyileştirme ve istatistik için çerez kullanır. KVKK uyumlu üç kategori: zorunlu, işlevsel, pazarlama.
+Tümünü kabul et Sadece zorunlu Tercihleri yönet

@@ -1,4 +1,5 @@
-# SC-1379 parks.com.br · youtube · https://www.youtube.com/@parksbrasil · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1379 parks.com.br · youtube · https://www.youtube.com/@parksbrasil · fetched 2026-12-11T18:24:54Z · HTTP 200
+2026-12-10T21:45:25+00:00	Monetize Wi-Fi Gerenciado com um Kit de Rede Redundante #shorts	https://www.youtube.com/shorts/sxn-4eiDpek
 2026-12-10T14:27:18+00:00	4 Links de Internet, Balanceamento e Failover: Conheça o roteador Multi WAN PK600-5T #shorts	https://www.youtube.com/shorts/NWr00as_NTI
 2026-12-09T20:49:40+00:00	Quantos Dispositivos um Access Point Wi-Fi Suporta de Verdade? #shorts	https://www.youtube.com/shorts/50JD2Iu-Vq4
 2026-12-09T14:33:39+00:00	Wi-Fi 6 com 30% mais cobertura: conheça a Fiberlink 612 #shorts	https://www.youtube.com/shorts/IGyWPiV4hvI
@@ -13,4 +14,3 @@
 2026-11-24T14:41:38+00:00	Wi-Fi Gerenciado com o PK-AP3000: Mais Conexão e Alcance para Pequenos Negócios #shorts	https://www.youtube.com/shorts/Q2iZh_Fiy4I
 2026-11-19T11:30:29+00:00	Redundância fácil de configurar e escalar com o PK600 #shorts	https://www.youtube.com/shorts/UsgcnWfKs6I
 2026-11-18T14:49:30+00:00	OLT Fiberlink 40001 de Uma Porta: A Solução de Baixo Custo para Redes Internas #shorts	https://www.youtube.com/shorts/KxHCQMFfjQM
-2026-11-18T11:09:21+00:00	TR-369 conecta sensores com privacidade #shorts	https://www.youtube.com/shorts/2qLkUhQsb_I

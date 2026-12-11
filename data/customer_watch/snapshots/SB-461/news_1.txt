@@ -1,4 +1,4 @@
-# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
 Píšeme, radíme, inspirujeme a testujeme | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -14,17 +14,17 @@ Prázdný
 Doprava zdarma. Na vše!
 Vyberte si kategorii
 Žárovky
-(278)
+(277)
 Svítilny a čelovky
-(110)
+(109)
 LED osvětlení
-(345)
+(343)
 Reflektory
-(105)
+(104)
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(252)
+(251)
 Meteostanice a budíky
 (37)
 Váhy
@@ -50,7 +50,7 @@ Koaxiální, datové a AV kabely
 Multimetry, zkoušečky, měřidla
 (47)
 Instalační materiál
-(346)
+(344)
 Elektronika pro domácí mazlíčky
 (9)
 Novinky
@@ -58,7 +58,7 @@ Novinky
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(126)
+(124)
 Jaro / léto
 (175)
 Hledat

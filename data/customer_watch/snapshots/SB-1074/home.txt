@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -360,10 +360,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-VIGI & OMADA | PROMOTIONS
-OMADA: SPEDIZIONE GRATUITA*
-* Su una selezione di prodotti e raggiungendo la spesa minima di 100€
-...
+THE OUT OF THE BOX RENEWS ITSELF: NEW SUPER DISCOUNTED PRODUCTS
+More than 40 items discounted up to 80% off!
+Here you can find a complete list of products
+in promotion, all new and with 2 years wa...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -372,7 +372,7 @@ SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
 
-IN STOCK: 20
+IN STOCK: 18
 Pieces
 *}
 IN PROMOTION
@@ -386,7 +386,7 @@ from
 35,09 €
 -10%
 
-IN STOCK: 9
+IN STOCK: 7
 Pieces
 *}
 BEST PRICE
@@ -408,7 +408,7 @@ VIEW PRICE
 €778.36
 -45%
 
-IN STOCK: 7
+IN STOCK: 5
 Pieces
 *}
 38168.56.WH1 - AJAX Professional Wireless GPRS / Ethernet Alarm Kit
@@ -434,7 +434,7 @@ HYU-261 Hyundai Outdoor PTZ IP Bullet Camera. 1 / 2.8 "CMOS sensor, 4 MP resolut
 VIEW PRICE
 €708.04
 
-IN STOCK: 19
+IN STOCK: 22
 Pieces
 *}
 IN PROMOTION
@@ -459,7 +459,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 55
+IN STOCK: 54
 Pieces
 *}
 IN PROMOTION
@@ -481,10 +481,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-UPS READY FOR DELIVERY GIVE AWAY...
-FREE SHIPPING!
-Choose a UPS in stock and we will pay for shipping!
-Continuity of service for your systems, ze...
+Four Aces | Up to 20% off and free shipping
+FOUR ACES
+Up to 20% off and free shipping
+The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -527,8 +527,4 @@ Postepay · Bank transfer · Cash on delivery
 Some text in the modal.
 Chiudi
 Aggiunta al Carrello
-This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find out more here .
-Accept
-
-×
-
+This site uses cookies. By continuing to browse the site you are agreeing to our use of co

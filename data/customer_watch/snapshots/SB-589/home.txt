@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,6 +111,22 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+DAHUA-5540
+DH-IPC-HDBW3249FP-AS-IL-0210B
+Dahua WizSense 2MP IP mini...
+View price
+DAHUA-5559
+DH-IPC-HDBW3249FP-AS-IL-0280B-Black
+Dahua WizSense 2MP IP mini...
+View price
+DAHUA-5673
+IPMECD-0262-M2745
+Dahua 2.7 to 4.5 m telesco...
+View price
+DAHUA-5317
+DHI-ART-ARC3800H-03-CAM-FW2(868)
+Dahua AirShield Grade 2 wi...
+View price
 DAHUA-5536
 DHI-DSSPro8-Video Analysis-Module-License
 Dahua DSS Professional V8 ...
@@ -126,22 +142,6 @@ View price
 DAHUA-5507
 DH-IPC-HDBW2849EP-S-IL-0280B-S2
 Dahua WizSense 2 8MP IP mi...
-View price
-DAHUA-4704-V2
-DH-IPC-HDW2849TP-ZS-IL-27135-S2
-Dahua WizSense 2 8MP IP tu...
-View price
-DAHUA-038-V2
-DH-IPC-HFW2449TP-AS-IL-0360B-S2
-Dahua WizSense 2 4MP IP bu...
-View price
-DAHUA-4426-V2
-DH-IPC-HDW2449TP-ZS-IL-27135-S2
-Dahua WizSense 2 4MP IP tu...
-View price
-DAHUA-4424-V2
-DH-IPC-HDW2249TP-ZS-IL-27135-S2
-Dahua WizSense 2 2MP IP tu...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
@@ -159,17 +159,17 @@ All
 News
 Newsletters
 VIEW ALL
-10 de diciembre de 2026
+11 de diciembre de 2026
 0 0
+IP or WiFi camera: what is it and how does it work?
+10 de diciembre de 2026
 VESTA integrates with Cudy, OPTEX and UR FOG
+0 0
 26 de noviembre de 2026
 VESTA smoke detectors with siren for intrusion and fire protection
 0 0
 23 de noviembre de 2026
 Black Friday 2026 at By Demes: over 1,400 products on offer
-0 0
-19 de noviembre de 2026
-VESTA Advanced Video: new cameras with intelligent fire detection
 0 0
 VIEW ALL
 All your solutions from one supplier

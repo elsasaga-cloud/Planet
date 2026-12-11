@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -424,53 +424,53 @@ Zapytaj o cenę
 ›
 Nowości w ofercie
 Nowy
-Dostępne
-Kable zasilające
-PRZEWÓD SIECIOWY WJ-34/3X2.5/3M 3 m JONEX
-Delta-Opti
-WJ-34/3X2.5/3M
-58,34 zł
-Dostawa:
-do środy, 16.12
-10 szt.
-Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
-Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 3 m ; Kolor: Czarny ;
-Dodaj do koszyka
-Nowy
-Dostępne
-Kable zasilające
-PRZEWÓD SIECIOWY WJ-34/3X2.5/5M 5 m JONEX
-Delta-Opti
-WJ-34/3X2.5/5M
-90,17 zł
-Dostawa:
-do środy, 16.12
-10 szt.
-Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
-Rodzaj złącza: Wtyk prosty CEE 7/7 (Schuko) ; Przewód: 3 x 2.5 mm² ; Długość kabla: 5 m ; Kolor: Czarny ;
-Dodaj do koszyka
-Nowy
-Ostatnie sztuki w magazynie
-Osprzęt monitoringu
-MONITOR PRZEMYSŁOWY Z DEKODEREM WIDEO HDMI, RJ45, USB, AUDIO DS-D5227F3-1P0SV/D 27 "...
-Hikvision
-DS-D5227F3-1P0SV/D
-3 608,27 zł
-Dostawa:
-do środy, 16.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Przekątna matrycy: 27 " ; Rozdzielczość nominalna: 1920 x 1080 px ; Proporcje ekranu: 16 : 9 ; Gniazda podłączeniowe: 1 x HDMI, 1 x RJ45 - Ethernet, 2 x USB 2.0, 1 x Audio, 1 x Zasilanie ; Standard mocowania monitora: VESA 75 ; Wybrane funkcje: Możliwość dekodowania obrazu do 32 Mpx (łącznie), Obsługiwane kodeki : Smart H.265, Smart H.264, H.265, H.264,...
-Dodaj do koszyka
-Nowy
 Ostatnie sztuki w magazynie
 Kamery IP
-KAMERA IP ANPR DS-TCG406-E(S)(12V/POE)(2812) - 4 Mpx 2.8 ... 12 mm - MOTOZOOM Hikvision
-Hikvision
-DS-TCG406-E(S)(12V/POE)(2812)
-6 827,98 zł
+KAMERA IP IPC-HFW1239TC1-A-LED-0280B-PRO WizColor Lite - 1080p 2.8 mm DAHUA
+DAHUA
+IPC-HFW1239TC1-A-LED-0280B-PRO
+477,56 zł
 Dostawa:
-do środy, 16.12
-1 szt.
-Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
-Przetwornik: 1/1.8 " Progressive Scan CMOS ; Rozdzielczość: max.
+do czwartku, 17.12
+2 szt.
+Maksymalna dostępna ilość: 2 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rozdzielczość: max. 1920 x 1080 ; Przetwornik: 1/2.9 " ; Kąt widzenia: 101 ° ; Zasięg oświetlacza światła białego (LED): 20 m ; Audio: Wbudowany mikrofon, ; Zasilanie: PoE (802.3af/at), 12 V DC ;
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Akcesoria
+BRAMKA WIFI ACOGO!-2.0-P-WIFI-DIN ACO
+ACO
+ACOGO!-2.0-P-WIFI-DIN
+1 563,95 zł
+Dostawa:
+do czwartku, 17.12
+2 szt.
+Maksymalna dostępna ilość: 2 szt. Większą ilość możemy sprowadzić na zapytanie.
+Współpraca: ACO CDNP, Inspiro, Familio P/PV ; Interfejs sieciowy: WiFi LAN (RJ-45) ; Zasilanie: 15 V DC / 500 mA ; Kolor: Biały ;
+Dodaj do koszyka
+Nowy
+Dostępne
+Kamery IP
+KAMERA WANDALOODPORNA IP DS-2CD2643G2-LIZS2U(2.8-12MM)/BLACK Smart Hybrid Light...
+Hikvision
+DS-2CD2643G2-LIZS2U(2.8-12MM)/BLACK
+2 089,74 zł
+Dostawa:
+do czwartku, 17.12
+3 szt.
+Maksymalna dostępna ilość: 3 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rozdzielczość: max. 2688 x 1520 ; Przetwornik: 1/3 " ; Kąt widzenia: 102 ° ... 31 ° ; Zasięg oświetlacza światła białego (LED): 60 m ; Zasięg oświetlacza IR: 60 m ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ; Audio: Wbudowany mikrofon, Zgodność ze standardem AAC ; Zasilanie: PoE (802.3at), 12 V DC ;
+Dodaj do koszyka
+Nowy
+Dostępne
+WLAN
+KARTA WLAN USB NC-1800-WI Wi-Fi 6, 574 Mb/s + 1201 Mb/s Lanberg
+LANBERG
+NC-1800-WI
+111,88 zł
+Dostawa:
+do czwartku, 17.12
+5 szt.
+Maksymalna dostępna ilość: 5 szt. Większą ilość możemy sprowadzić na zapytanie.
+Obsługi

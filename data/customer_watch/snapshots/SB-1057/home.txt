@@ -1,4 +1,4 @@
-# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1057 mondoplast.ro · home · https://www.mondoplast.ro/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Mondo Plast - Cabluri si echipamente pentru telecomunicatii
 Cariere
 Produse
@@ -44,159 +44,164 @@ Producatori
 Galerie foto
 Diplome si premii
 Curs valutar
-10-Dec-2026
-1 EURO = 5.3497 RON
-1 USD = 4.9206 RON
+11-Dec-2026
+1 EURO = 5.3496 RON
+1 USD = 4.9396 RON
 Mondo Plast
 fibra optica switch router poe gigabit router wireless switch gigabit ap sfp stabilizator de tensiune ceiling tavan cablu utp z-wave switch cu management industrial cabinet 19" 10g statie radio cb
 ANPC
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-Balun pasiv 1 canal video AHD, HDCVI, HDTVI, Video Balun VB108, cleme, IP68, blister/ pereche
-Braun Group - VB-108
-7.76 LEI
+Receptor Satelit DVB S2 + IPTV STALKER H.265 HEVC
+Medialink - ML7200
+314.74 LEI
 pret fara TVA
-cuTVA: 9.39 LEI
-Set/ Kit PoE pasiv, injector & splitter pentru camere supraveghere IP, peste cablu cat5E, 10/100
-Braun Group - POE-KIT-F, POEKIT pasiv
-13.99 LEI
+cuTVA: 380.83 LEI
+LNC cu feed pentru antene offset
+Opticum - ALPS-Single
+33.06 LEI
 fara TVA
-9.95 LEI
+20.07 LEI
+pret per bucata
 pret fara TVA
-cuTVA: 12.03 LEI
-Sursa alimentare DC12V/ 3A Full protection
-Braun Group - YK30-12V3A
-26.71 LEI
+cuTVA: 24.28 LEI
+Receptor HD satelit MIRA 3 WiFi Amiko
+Amiko - Mira 3 WiFi
+147.00 LEI
 pret fara TVA
-cuTVA: 32.32 LEI
-Sursa 15V 1200mA, tripla protectie, pt alimentare AP, camere, pe cablu la distante mari, 18W
-BraunGroup - EN-EU15V1200
-26.75 LEI
+cuTVA: 177.87 LEI
+Receptor Amiko Mini 4K UHD cu Conax încorporat și tunere DVB-S2
+Amiko - Amiko Mini 4K UHD
+214.00 LEI
+pret fara TVA
+cuTVA: 258.94 LEI
+Receptor de cablu DVB-C AMIKO Impulse 4K UHD
+Amiko - Amiko Impulse 4K
+208.00 LEI
+pret fara TVA
+cuTVA: 251.68 LEI
+Receptor cablu si terestrial Amiko Impulse 3 T2/C H265
+Amiko - Amiko Impulse 3
+151.26 LEI
+pret fara TVA
+cuTVA: 183.02 LEI
+Antena mobila CB27MHz cu montura magnetica
+INTEK - MAG-1349
+132.63 LEI
 fara TVA
-13.91 LEI
+113.68 LEI
 pret fara TVA
-cuTVA: 16.83 LEI
-Sursa alimentare 5V-2A cu mufa USB, full protection,2000-3000mA,15W,alb,5020
-Braun Group - PSU 5V/2A USB
-8.77 LEI
-pret fara TVA
-cuTVA: 10.62 LEI
-Sursa alimentare 5V-1A cu mufa USB, full protection,1000-1600mA,8W,alb,5010
-Braun Group - PSU 5V/1A USB
-6.74 LEI
-pret fara TVA
-cuTVA: 8.16 LEI
-Adaptor DC mama la microUSB
-Braun Group - DCMCRUSB
-3.16 LEI
-pret fara TVA
-cuTVA: 3.82 LEI
-720P HD Wireless P/T Cloud IP camera, night vision, mike
-Stonet - SEC110
-294.23 LEI
+cuTVA: 137.55 LEI
+Set 2 buc Statii portabile PMR 446MHz
+INTEK - i-Talk T40
+126.31 LEI
 fara TVA
-85.60 LEI
+63.15 LEI
 pret fara TVA
-cuTVA: 103.57 LEI
-Camera IP WiFi 1.0 Mpx, Audio, PIR
-Qihan - QH-NM311-WP
-505.26 LEI
+cuTVA: 76.41 LEI
+Set 2 buc Statii portabile PMR 446MHz
+INTEK - i-Talk T30
+164.20 LEI
 fara TVA
-443.99 LEI
+63.15 LEI
 pret fara TVA
-cuTVA: 537.23 LEI
-Camera dome AHD 1.3 Mpx LED Array
-Braun Group - AHD-PE20A-130
-203.06 LEI
+cuTVA: 76.41 LEI
+Sursa laborator QJ-1922 cu borne, buton On/off, 13.8V/ 5 Amper (7A surcharge), comutatie EPS5/7
+Braun Group - QJ1922SW -12V5A
+160.49 LEI
 fara TVA
-44.74 LEI
+50.82 LEI
 pret fara TVA
-cuTVA: 54.14 LEI
-Camera de supraveghere IP senzor CMOS 2Megapixel IR
-Braun Group - BGIP-200P40
-577.30 LEI
+cuTVA: 61.49 LEI
+HUB USB 3.0, carcasa Aluminiu, 4 porturi Type A fem ( 1 x USB 3.0 5Gbsp, 3 x USB 2.0), blister, USB4AHUB
+na - USB4A HUB A-809
+18.72 LEI
+pret fara TVA
+cuTVA: 22.66 LEI
+Type C to USB2.0 -cablu calitate, USB 3.1 high speed 10GBps certified, 5A fast charge, material DPE 10X stronger, 1.2m
+Stonet - C3-TypeC SuperSpeed+
+26.79 LEI
 fara TVA
-198.22 LEI
+18.72 LEI
 pret fara TVA
-cuTVA: 239.84 LEI
-DVR Turbo HD Hikvision 8 canale
-Hikvision - DS-7108HQHI-F1N
-500.56 LEI
-pret fara TVA
-cuTVA: 605.68 LEI
-DVR Turbo HD Hikvision 4 canale
-Hikvision - DS-7104HQHI-F1N
-317.57 LEI
-pret fara TVA
-cuTVA: 384.26 LEI
-KIT 4 Camere digitale AHD-720P+DVR
-Qihan - QH-D5004AHHC-M340 premium
-897.23 LEI
+cuTVA: 22.66 LEI
+Cablu 3RCA (tata) la 3 RCA (tata) audio/video, 1.8m
+Braun Group - E04363
+4.96 LEI
 fara TVA
-422.92 LEI
+2.17 LEI
 pret fara TVA
-cuTVA: 511.74 LEI
-KIT Wireless 4 Camere IP & NVR & HDD 1TB Seagate Surveillance preinstalat, SEK204KIT, plug & play
-Stonet - SEK204 & 1TB NVRKIT
-1,150.00 LEI
-fara TVA
-680.00 LEI
+cuTVA: 2.63 LEI
+Mini PC Optiplex 3050 MICRO, Intel Core i5-7500T, 16GB RAM, 256GB SSD
+Dell - Optiplex 3050 I5-7500T
+1,176.91 LEI
 pret fara TVA
-cuTVA: 822.80 LEI
-NVR - WiFi Recorder retea 4 canale +HDD Seagate
-Stonet - SEV204+1TB
-695.46 LEI
-fara TVA
-481.47 LEI
-pret fara TVA
-cuTVA: 582.58 LEI
-CAB OUT-16U-600 INOX, Rack industrial outdoor (600x600x817mm), IP55, 19inch 16U , 2 fans, double layers, cu kit de montare pe stilpi
-Braun Group - CAB-OUT-16U-600 INOX
-2,460.86 LEI
-pret fara TVA
-cuTVA: 2,977.64 LEI
-CAB OUT-16U-600, Rack industrial outdoor (600x600x817mm), IP55, 19inch 16U , 2 fans, double layers, cu kit de montare pe stilpi
-Braun Group - CAB-OUT-16U-600 N
-1,310.68 LEI
-pret fara TVA
-cuTVA: 1,585.92 LEI
-Rack industrial pentru exterior 12U-600 IP55, montanti 19inch 12Unitati, 2 fans, double layers
-LMS Data - CAB-OUT-12U600
-919.99 LEI
-pret fara TVA
-cuTVA: 1,113.19 LEI
-Cutie distributie fibra optica pentru 12 conexiuni
-Braun Group - FDB-12M
-154.77 LEI
-fara TVA
-128.39 LEI
-pret fara TVA
-cuTVA: 155.36 LEI
-Osciloscop digital
-Atten - ADS2202SA
-3,851.02 LEI
-fara TVA
-2,936.08 LEI
-pret fara TVA
-cuTVA: 3,552.65 LEI
-Osciloscop digital
-Atten - ADS2202CA
-4,291.37 LEI
-fara TVA
-3,423.65 LEI
-pret fara TVA
-cuTVA: 4,142.62 LEI
-Lupa cu iluminare 40 LED variabila pentru statii de lipit, alimentare 220V
-Yihua - YH-628
-164.46 LEI
-pret fara TVA
-cuTVA: 199.00 LEI
+cuTVA: 1,424.06 LEI
 Cable USB 3.0 type c male to USB C,0.5m
 Braun Group - USB3-1A-05M
 0.80 LEI
 pret fara TVA
 cuTVA: 0.97 LEI
+Jack Power USB cable,type A male to standard Jack 5.5/2.5 mm,1A,1m
+Braun Group - POWER-TA-1A 1m
+2.19 LEI
+pret fara TVA
+cuTVA: 2.65 LEI
+Cablu USB - Micro USB v.2.0, 2m
+Braun Group - E04349
+5.90 LEI
+fara TVA
+2.48 LEI
+pret fara TVA
+cuTVA: 3.00 LEI
+LED Flood Light
+Braun Group - GT-LED-FL-003-50W-WW
+144.00 LEI
+fara TVA
+70.73 LEI
+pret fara TVA
+cuTVA: 85.59 LEI
+LED Flood Light
+Braun Group - GT-LED-FL-003-30W-PW
+86.52 LEI
+fara TVA
+46.74 LEI
+pret fara TVA
+cuTVA: 56.55 LEI
+LED Flood Light
+Braun Group - GT-LED-FL-003-10W-PW
+39.16 LEI
+fara TVA
+22.74 LEI
+pret fara TVA
+cuTVA: 27.51 LEI
+LED Underground Light
+Braun Group - GT-LED-UGL-001-5W
+113.68 LEI
+fara TVA
+86.52 LEI
+pret fara TVA
+cuTVA: 104.69 LEI
+Bec led glob 5x1W- E14
+Braun Group - BZ5-QP539e14-5W
+24.67 LEI
+fara TVA
+15.23 LEI
+pret fara TVA
+cuTVA: 18.43 LEI
+Bec led glob 12W- E27
+Braun Group - BZ12-QP544-12W
+56.53 LEI
+fara TVA
+35.42 LEI
+pret fara TVA
+cuTVA: 42.85 LEI
+Spot E27 cu bec LED 5 watt
+Light Net - TD2501-lamp E27
+23.02 LEI
+pret fara TVA
+cuTVA: 27.86 LEI
 Pagini produse: 1 2 3 4 5 6 7 8 9 10 11
-Pagina generata in : 0.140 s
+Pagina generata in : 0.136 s
 ©2004 - 2026 mondo plast srl (cod fiscal RO-12755240 / Reg. Com. J 11/53/2000) . Toate drepturile rezervate. Termeni si conditii .
 Pentru orice problema referitoare la acest site contactati webmaster
 Utilizăm cookie-uri pentru a îmbunătăți experiența site-ului și pentru a analiza traficul și publicul pe site. Continuând să navigați pe site-ul nostru, sunteți de acord cu acceptarea utilizării cookie-urilor în conformitate cu Politica de utilizare a cookie-urilor, de acord cu Politica de prelucrare a datelor personale și ați notat Notă de procesare a informațiilor personale. Accept

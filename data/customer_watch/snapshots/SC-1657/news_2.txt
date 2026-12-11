@@ -1,4 +1,4 @@
-# SC-1657 San Telequip Pvt. Ltd. · news_2 · https://santelequip.com/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1657 San Telequip Pvt. Ltd. · news_2 · https://santelequip.com/news/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 News - San Telequip
 SEARCH
 Home
@@ -196,6 +196,10 @@ Oil & Gas
 Blog
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
 News
+SAN Telequip Introduces New BACnet Gateway Series
+December 11, 2026
+SAN Telequip Introduces New BACnet Gateway Series Download Brochure Pune, India | 11 December 2026...
+Read More
 SAN Telequip Expands Its MTCTE-Certified Industrial Ethernet Switch Portfolio
 June 2, 2026
 SAN Telequip Expands Its MTCTE-Certified Industrial Ethernet Switch Portfolio Pune, India – June 02...

@@ -1,5 +1,5 @@
-# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
-Industrial Automation Control Solutions
+# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+HMIs, PLCs, Industrial PCs & More | Maple Systems
 Skip to content
 Login/Register
 0
@@ -439,5 +439,4 @@ Android Rugged Tablets
 PLCs & Control
 Fixed I/O PLCs
 Expandable I/O PLCs
-Remote I/O
-PLC Sof
+Remote I

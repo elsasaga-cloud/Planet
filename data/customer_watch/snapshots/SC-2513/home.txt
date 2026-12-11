@@ -1,4 +1,4 @@
-# SC-2513 microtech.net.pk · home · https://microtech.net.pk/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2513 microtech.net.pk · home · https://microtech.net.pk/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Tech Solutions & Networking in Pakistan | Microtech - 1997
 +923399906003
 Support
@@ -181,7 +181,7 @@ Cart
 Enter Your Keywords
 Search
 Popular Keywords
-Rack Fiber Switch Huawei Unifi
+Rack Fiber Switch Unifi Huawei
 Popular Keywords
 Categories
 Total Results

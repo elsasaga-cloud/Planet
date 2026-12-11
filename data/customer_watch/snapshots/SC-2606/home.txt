@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-11T18:24:54Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -185,11 +185,6 @@ LTC-7PN
 (0)
 $20.00
 In stock.
-435NBX-N700-D
-Gateway ASCII to Allen-Bradley PLC. Move ASCII serial data to and from a MicroLogix, ControlLogix, CompactLogix, PLC-5, and SLC5/05 Allen Bradley PLC over EtherNet/IP. Din Rail Mount. Requieres 12 to 24 VDC power supply (power supply not included)
-(0)
-$941.28
-In stock.
 TCW122B-CM
 Remote I/O module with SNMPv1 support with authentication (SSL/TLS not supported), web-based intelligent temperature and humidity monitoring and control, 2 AI 0-60Vdc, 2 DI, 2 DO relay NO/NC, alerts by mail, HTTP and XML API commands.
 (0)
@@ -209,11 +204,6 @@ In stock.
 Dynamic Signal Analyzer Model DT9837A. USB-powered Dynamic Signal Analyzer Model DT9837A; 24-bit, 52.7 kHz, 4 IEPE AI, 1 AO, 1 Tach, AO Readback
 (0)
 $2,234.00
-In stock.
-P5070NB
-Fatek Advanced HMI Screen P5B Series 7"TFT LCD Flash 256Mb RAM 128Mb 32bit CPU with RTC, Serial 1 (RS-232) 2 (RS-422/485, RS-485) Ethernet(10M/100M) USB2.0 Mini USB PLC port, Audio, Power supply 24Vdc(12.48W), plastic enclosure, supports Fatek IoT
-(0)
-$391.76
 In stock.
 PR58-1_MQTT_2001
 This WiFi Temperature Humidity Sensor for MQTT was developed to work with any MQTT Broker. As one of the world's most popular IoT protocols, MQTT is an essential, easy to use tool for viewing data from a wireless sensor device. Therefore, connectivity of the NCD ecosystem of IoT wireless sensors remains a top priority for the NCD engineering team.
@@ -249,6 +239,11 @@ D-8601
 Industrial keyboard in Spanish with 65 keys laser engraved including ñ key and function keys (with FN key). USB interface. 304 Stainless Steel front panel with IP65 Protection. Dimensions: 300 x 110 mm
 (0)
 $150.50
+Check availability in chat.
+P5070NB
+Fatek Advanced HMI Screen P5B Series 7"TFT LCD Flash 256Mb RAM 128Mb 32bit CPU with RTC, Serial 1 (RS-232) 2 (RS-422/485, RS-485) Ethernet(10M/100M) USB2.0 Mini USB PLC port, Audio, Power supply 24Vdc(12.48W), plastic enclosure, supports Fatek IoT
+(0)
+$391.76
 Check availability in chat.
 RHTemp1000Ex
 ATEX/IECex Approved Humidity and Temperature Data Logger
@@ -289,6 +284,11 @@ FSH03953
 LTH350 , 250 lb , Through Hole Donut Load Cell , RoHS Compliant, Material - 17-4 PH S.S. , 3/8" [9.53 mm] ID , 4 Pin Micro Receptacle
 (0)
 $1,098.00
+Check availability in chat.
+435NBX-N700-D
+Gateway ASCII to Allen-Bradley PLC. Move ASCII serial data to and from a MicroLogix, ControlLogix, CompactLogix, PLC-5, and SLC5/05 Allen Bradley PLC over EtherNet/IP. Din Rail Mount. Requieres 12 to 24 VDC power supply (power supply not included)
+(0)
+$941.28
 Check availability in chat.
 Z111
 Z111 allows a conversion of a frequency signal and provides a mA/V standard output signal.
@@ -351,4 +351,4 @@ Terminal block Kit, break out DB37 connectors to screw terminals
 $78.00
 Check availability in chat.
 MICROTEMP
-Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ memory size 32/767 measures. Include
+Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ 

@@ -1,4 +1,4 @@
-# SB-762 groundcontrol.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCRQpZYI4SY4x9768uaPmrPQ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-762 groundcontrol.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCRQpZYI4SY4x9768uaPmrPQ · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-08T10:53:46+00:00	RockBLOCK 9604 & 9604 Mini: Iridium SBD, LTE-M and GNSS on One Board	https://www.youtube.com/watch?v=KvCFI8s5znI
 2026-11-05T12:46:22+00:00	RockBLOCK APNT: Iridium PNT Positioning and Timing for Uncrewed Systems	https://www.youtube.com/watch?v=UCohCfbMLLI
 2026-10-15T13:58:20+00:00	RockFLEET Assured & RockBLOCK APNT Tested at Jammertest 2026 | Ground Control	https://www.youtube.com/watch?v=h42EOjj_Ru4

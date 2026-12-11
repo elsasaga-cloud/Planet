@@ -1,4 +1,4 @@
-# SB-449 bvsecurity.com · home · https://bvsecurity.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-449 bvsecurity.com · home · https://bvsecurity.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Skip to content
 Log in or Create account for Wholesale Price
 Menu
@@ -206,7 +206,7 @@ per
 697
 Reviews
 )
-Sale
+Sold out
 BV-Tech 8 Port PoE+ Gigabit Ethernet Switch with 2 Uplinks - 130W | SW802G
 $64.99
 $99.99

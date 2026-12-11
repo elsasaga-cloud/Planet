@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 TVCenLínea.com Mayorista Soluciones de Seguridad Electrónica
 Ingresa a
 tu cuenta
@@ -11,30 +11,18 @@ Menú de navegación
 ⭐ Recomendados
 Eventos y certificaciones
 Ver todas
-10 de diciembre
--
-FIESTA DE ANIVERSARIO
-Evento
-Presencial
-MEX-IZTACALCO
-CAFETAL 445, GRANJAS MEXICO
-11 de diciembre
--
-UNIARCH | SOLUCIONES ANALÓGICAS
-Capacitación Comercial
-En línea
-11 de diciembre
--
-UNIARCH | TALLER: EXPLORA Y DOMINA LAS CONFIGURACIONES DE UNIARCH (1 DÍA)
-Capacitación Comercial
-Presencial
-JAL-GUADALAJARA
-PROGRESO 73, AMERICANA
 14 de diciembre
 -
 UNIARCH | PRESENTACIÓN DEL PORTAFOLIO
 Capacitación Comercial
 En línea
+15 de diciembre
+-
+UNIARCH | TALLER: EXPLORA Y DOMINA LAS CONFIGURACIONES DE UNIARCH (1 DÍA)
+Capacitación Comercial
+Presencial
+MERIDA
+36A 436, JESUS CARRANZA
 15 de diciembre
 -
 ZKTECO | NUEVA REFORMA A LA LEY FEDERAL DEL TRABAJO: CONTROL DE ASISTENCIA (1 DÍA)
@@ -45,6 +33,11 @@ CAFETAL 445, GRANJAS MEXICO
 17 de diciembre
 -
 ZKTECO | TU RECEPCIÓN, MÁS INTELIGENTE: DESCUBRE LA GESTIÓN DE VISITANTES CON ZKBIO ZLINK
+Capacitación Comercial
+En línea
+18 de diciembre
+-
+UNIARCH | SOLUCIONES ANALÓGICAS
 Capacitación Comercial
 En línea
 No hay eventos que coincidan con los filtros seleccionados.

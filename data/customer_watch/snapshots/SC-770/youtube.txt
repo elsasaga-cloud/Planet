@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-09T12:10:26+00:00	Lokalne AI w przemyśle: relacja z Local AI Day 2026 w Elmark	https://www.youtube.com/watch?v=cgN7t-Eqcmc
 2026-12-08T11:43:40+00:00	Lokalne AI: wyciągasz kabel i pracujesz dalej	https://www.youtube.com/shorts/BLqaNbMYecs
 2026-12-04T10:50:30+00:00	Zasilacze SPWM w KNX. Konfiguracja, ukryte funkcje i pokaz DEMO	https://www.youtube.com/shorts/6_nlVg-7T4w

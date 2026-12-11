@@ -1,4 +1,4 @@
-# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Securame
 Contacte con nosotros
 Servicio al cliente
@@ -578,7 +578,6 @@ Retenedores
 Cables incendio bobinas
 Contacte con nosotros
 Inicio
-<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Video
 Intrusión
 Accesos
@@ -586,9 +585,30 @@ Software
 kits
 Accesorios
 INCENDIOS
+<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Más vendidos
 Ofertas
 Novedades
+7
+MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
+Precio
+0,45 €
+Añadir al carrito
+7
+MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
+Precio
+0,45 €
+Añadir al carrito
+7
+MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
+Precio
+0,45 €
+Añadir al carrito
+7
+MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
+Precio
+0,45 €
+Añadir al carrito
 7
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
@@ -599,35 +619,15 @@ CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
 0,20 €
 Añadir al carrito
-3
-CON280A Conector alimentación 2.1mm hembra rápido
+2
+CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
-0,74 €
+0,20 €
 Añadir al carrito
 2
-CON285A Conector alimentación 2.1mm macho rápido
+CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
-0,74 €
-Añadir al carrito
-2
-DH-HAC-HDW1200CLQP-IL-A-0280B-S6 - Domo 4 en 1 de 2MP de exterior 2.8mm micrófono IR20m
-Precio
-23,15 €
-Añadir al carrito
-2
-BA612P-HAC (par) Transceptor pasivo de video HD por par trenzado
-Precio
-5,78 €
-Fuera de stock
-1
-Fuente de alimentación (transformador) 12VDC 5A con 4 salidas 2.1mm DC12V5A
-Precio
-15,70 €
-Añadir al carrito
-2
-Pila CR123A 3.0V Litio - Compatible con diferentes productos de nuestro catálogo - No recargable
-Precio
-1,82 €
+0,20 €
 Añadir al carrito
 Distribuidor
 Hikvision
@@ -762,4 +762,4 @@ Propósito
 Caducidad
 PHP_SESSID
 www.securame.com
-La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de 
+La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de una cookie temporal, que se conoce comúnmente como una cookie de sesión. Estas Cookies s

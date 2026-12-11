@@ -1,4 +1,4 @@
-# SB-089 Winsonic Electronics Co., Ltd. · home · https://ewinsonic.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-089 Winsonic Electronics Co., Ltd. · home · https://ewinsonic.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Industrial Panel PC, Fanless Box PC, LCD monitor - Winsonic
 Home lg ... /
 Products Industrial Motherboards
@@ -97,7 +97,6 @@ About Us
 6
 7
 8
-9
 Why Choose Winsonic as Your Motherboard Manufacturer?
 Intel & ARM Platform Support: From x86 to ARM Cortex, Supporting a wide range of computing brands.
 Extended Lifecycle: Long-term availability and revision control for mission-critical environments

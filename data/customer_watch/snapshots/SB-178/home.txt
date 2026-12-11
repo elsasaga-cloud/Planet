@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -25,9 +25,9 @@ Kontakt
 Kategorie
 Access Pointy (660)
 Akcesoria (444)
-Akcesoria GSM/LTE (378)
-Anteny (377)
-Automatyka i Przemysł (453)
+Akcesoria GSM/LTE (388)
+Anteny (386)
+Automatyka i Przemysł (454)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
@@ -39,22 +39,22 @@ Monitoring (319)
 Okablowanie (698)
 Platformy WLAN (2)
 Radiolinie (85)
-Routery (185)
+Routery (186)
 Routery ADSL (5)
-Światłowody (1712)
-Switche (687)
-Szafy rack 10/19 cali (505)
+Światłowody (1714)
+Switche (688)
+Szafy rack 10/19 cali (507)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
-Zasilanie (835)
+Zasilanie (837)
 Zdrowie (10)
 Złącza (248)
-MikroTik (406)
-Solarix (140)
-Teltonika (402)
+MikroTik (410)
+Solarix (142)
+Teltonika (412)
 Tenda (175)
 TP-Link (489)
-Ubiquiti (807)
+Ubiquiti (809)
 ♻️ Towary refurbished (2)
 Wybierz producenta
 Wybierz
@@ -93,7 +93,7 @@ Dahua (10)
 Dell (3)
 Delock (3)
 Delta Electronics (7)
-Dipol (28)
+Dipol (29)
 Draka (6)
 Edimax (2)
 Elboxrf (2)
@@ -148,7 +148,7 @@ Mean Well (67)
 Merawex (8)
 Mercusys (35)
 Microsoft (1)
-MikroTik (519)
+MikroTik (523)
 Mimosa (24)
 Modecom (2)
 MW Power (74)
@@ -167,7 +167,7 @@ Planet (15)
 PowerWalker (63)
 Pulsar (28)
 Quectel (6)
-QuWireless (132)
+QuWireless (136)
 Racom (5)
 Raspberry (6)
 Reisecom (1)
@@ -185,13 +185,13 @@ Signal (13)
 Signal Fire (8)
 Signamax (1)
 Simet (1)
-Solarix (150)
+Solarix (152)
 SparkLAN (3)
 StalFlex (279)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
-Teltonika (316)
+Teltonika (322)
 Tenda (222)
 Tinycontrol (71)
 Tonze (1)
@@ -204,7 +204,7 @@ TrendNet (3)
 TriBrer (6)
 Triset (4)
 TVIP (1)
-Ubiquiti (867)
+Ubiquiti (869)
 UltiPulse (4)
 UNI-T (4)
 UPLink (27)
@@ -291,51 +291,51 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
+Szafkowy zasilacz buforowy ZBF-R35E
+183,27 zł z VAT
+232,47 zł
+149,00 zł netto
+szt
+Najniższa cena z 30 dni: 232,47 zł
 WYPRZEDAŻ
-Tenda B6 Stacja bazowa 5 GHz
-244,77 zł z VAT
-372,00 zł
-199,00 zł netto
+MikroTik wAP ac LTE kit (wAPGR-5HacD2HnD&EC200A-EU)
+564,57 zł z VAT
+648,95 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 372,00 zł
+Najniższa cena z 30 dni: 648,95 zł
 WYPRZEDAŻ
-MikroTik RB5009UPr+S+OUT
-1 105,77 zł z VAT
-1 251,81 zł
-899,00 zł netto
+IP-COM Pro-S8-150W
+564,57 zł z VAT
+629,70 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 1 251,81 zł
+Najniższa cena z 30 dni: 629,70 zł
 WYPRZEDAŻ
-Pigtail MMCX - N/ż [short head] (20 cm)
-12,18 zł z VAT
-18,94 zł
-9,90 zł netto
+Przetwornica 24V-48V 200W 4.2A, SD-200B-48
+246,00 zł z VAT
+335,79 zł
+200,00 zł netto
 szt
-Najniższa cena z 30 dni: 18,94 zł
-WYPRZEDAŻ
-MikroTik R11e-4G (R11e-4G)
-184,50 zł z VAT
-216,48 zł
-150,00 zł netto
-szt
-Najniższa cena z 30 dni: 216,48 zł
-Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
-2,34 zł z VAT
-6,77 zł
-1,90 zł netto
-szt
-Najniższa cena z 30 dni: 6,77 zł
+Najniższa cena z 30 dni: 335,79 zł
 Quectel EM160R-GL Modem M.2 LTE Cat.16
 736,77 zł z VAT
 1 105,77 zł
 599,00 zł netto
 szt
 Najniższa cena z 30 dni: 1 105,77 zł
+WYPRZEDAŻ
+USR-M100-EAU
+367,77 zł z VAT
+475,55 zł
+299,00 zł netto
+szt
+Najniższa cena z 30 dni: 475,55 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
-1 302,00 zł z VAT
-1 058,54 zł netto
+1 309,91 zł z VAT
+1 064,97 zł netto
 szt
 NOWOŚĆ
 Przedłużacz bębnowy Tracer ED15, 4 gniazda, IP44, 15m
@@ -369,13 +369,13 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-7 978,59 zł z VAT
-6 486,66 zł netto
+8 027,25 zł z VAT
+6 526,22 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
-16 485,11 zł z VAT
-13 402,53 zł netto
+16 585,64 zł z VAT
+13 484,26 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania

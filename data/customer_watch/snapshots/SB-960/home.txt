@@ -1,4 +1,4 @@
-# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Steren La Mejor Tienda de Electrónica en México
 La tienda no funciona correctamente con las cookies desactivadas.
 Ir al contenido Desde
@@ -34,13 +34,6 @@ $99 00 $9.90 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Oferta
-Kit para pintar tu lámpara luna
-SKU: MOON-PAINT
-Precio anterior: $149 00 Ahorra $50 (30%)
-$99 00 $9.90 abonado a tu SterenCard
-En stock
-Agregar al carrito Agregar
-Oferta
 Aerodisco flotante tricolor
 SKU: DISC-105-TRI
 Precio anterior: $199 00 Ahorra $100 (50%)
@@ -52,6 +45,14 @@ Esfera para masaje + pilas alcalinas AAA (MSG-100 + BAT-AAA4)
 SKU: COMBO-MSG
 Precio anterior: $348 00 Ahorra $149 (40%)
 $199 00 $19.90 abonado a tu SterenCard
+En stock
+Agregar al carrito Agregar
+Oferta
+Kit solar 6 en 1 para armar
+SKU: K-555
+3.5 (2)
+Precio anterior: $199 00 Ahorra $100 (50%)
+$99 00 $19.80 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Oferta
@@ -293,11 +294,6 @@ $949 00 $94.90 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Los favoritos de Steren
-Calentador eléctrico Wi-Fi* con efecto flama tipo chimenea
-SKU: SHOME-HEAT-F
-$1,990 00 $199.00 abonado a tu SterenCard
-En stock
-Agregar al carrito Agregar
 Monitor portátil HDR de 15.6" para laptop
 SKU: DIS-116
 4.7 (40)
@@ -413,4 +409,10 @@ $1,340 00 $134.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Oferta
-Arrancador para auto compacto o SUV, inflador de llantas, power 
+Arrancador para auto compacto o SUV, inflador de llantas, power bank y linterna LED
+SKU: PB-CAR80
+5.0 (1)
+Precio anterior: $1,790 00 Ahorra $400 (20%)
+$1,390 00 $139.00 abonado a tu SterenCard
+En stock
+Agregar al carri

@@ -1,4 +1,5 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-11T18:24:54Z · HTTP 200
+Fri, 11 Dec 2026 09:00:00 +0000	Edge Computing frente a Cloud Computing en IoT: Por qué los gateways almacenan, filtran y reenvían datos	https://www.davantel.com/edge-computing-frente-a-cloud-computing-en-iot-por-que-los-gateways-almacenan-filtran-y-reenvian-datos
 Thu, 10 Dec 2026 09:00:00 +0000	¿Cómo monitorizar routers industriales con SNMP, Zabbix o PRTG?	https://www.davantel.com/como-monitorizar-routers-industriales-con-snmp-zabbix-o-prtg
 Wed, 09 Dec 2026 10:35:36 +0000	RutOS 7.26: AWS IoT Greengrass V2 y novedades del último firmware de Teltonika	https://www.davantel.com/rutos-7-26-aws-iot-greengrass-v2-y-novedades-del-ultimo-firmware-de-teltonika
 Tue, 08 Dec 2026 09:00:00 +0000	Protocolos TSN: Cuatro Categorías Fundamentales	https://www.davantel.com/protocolos-tsn-cuatro-categorias-fundamentales
@@ -55,5 +56,4 @@ Fri, 18 Sep 2026 08:00:00 +0000	Cuatro Formas en que la IA Generativa Ha Mejorad
 Thu, 17 Sep 2026 09:30:15 +0000	Solución de alta precisión para la detección de daños destinada a flotas de alquiler y vehículos de reparto	https://www.davantel.com/presentamos-una-solucion-de-alta-precision-para-la-deteccion-de-danos-destinada-a-flotas-de-alquiler-de-vehiculos-y-de-reparto
 Wed, 16 Sep 2026 08:00:00 +0000	¿El kernel de tu equipo constituye un riesgo de seguridad?	https://www.davantel.com/el-kernel-de-tu-equipo-constituye-un-riesgo-de-seguridad
 Mon, 14 Sep 2026 08:00:00 +0000	Robustel E2C Trinity: la plataforma edge que unifica fábrica, campo e instalaciones	https://www.davantel.com/robustel-e2c-trinity-la-plataforma-edge-que-unifica-fabrica-campo-e-instalaciones
-Fri, 11 Sep 2026 08:00:00 +0000	Edge Computing IoT en Entornos Industriales: El Papel de los Gateways Edge	https://www.davantel.com/edge-computing-iot-entornos-industriales-gateways-edge
-Wed, 09 Sep 2026 08:00:00 +0000	Tarjetas SIM IoT Prepago: Todo lo que necesitas saber antes de usarlas	https://www.davantel.com/tarjetas
+Fri, 11 Sep 2026 08:00:00 +0000	Edge Computing IoT en Ento

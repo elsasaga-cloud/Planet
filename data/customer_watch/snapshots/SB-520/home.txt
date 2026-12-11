@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Individuální přístup
 Rychlé dodání
@@ -75,85 +75,85 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-Ubiquiti UACC-Cable-USB-100W-2M-BK, USB-C kabel s displejem, 2m
-USB-C kabel délky 2 m s podporou Power Delivery až 100 W pro nabíjení telefonů, notebooků a powerbank. Integrovaný displej zobrazuje aktuální nabíjecí výkon, opletený plášť kombinuje materiály PP a PET.
-649 Kč bez DPH
-785 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-EcoFlow Alternátorový nabíječ 600 W, 1ECOALTCHARG600-EU
-Alternátorový nabíječ pro 12/24V vozidla dobíjí přenosnou bateriovou stanici za jízdy výkonem až 600 W. Wi-Fi a Bluetooth doplňuje údržba autobaterie do 100 W a zpětné nabíjení, oba režimy s kabelem XT150 pořizovaným samostatně.
-5 179 Kč bez DPH
-6 267 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-5M-BK, UniFi patch kabel, 5m, černý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, černý.
-160 Kč bez DPH
-194 Kč s DPH
+Ubiquiti UACC-Cable-Patch-0.2M-W, UniFi patch kabel, 0.2m, bílý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý.
+55 Kč bez DPH
+67 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-BK-50, UniFi patch kabel, 0.4m, černý, 50-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, černý. Balení 50 ks.
-2 285 Kč bez DPH
-2 765 Kč s DPH
+Cudy FS1016 Switch
+Síťový switch se 16 porty 10/100 Mb/s pro umístění na stůl nebo do 19" racku. Podporuje oddělení portů a prodloužení dosahu až na 250 m při rychlosti 10 Mb/s na portech 1–14. Napájení 230 V AC, rackové úchyty v balení.
+571 Kč bez DPH
+691 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-MikroTik IAQM-THC2V-G, CLAIRÉ Lite monitor kvality vzduchu, šedý
-Šedý monitor kvality vnitřního vzduchu s měřením CO2, VOC, teploty a vlhkosti. CO2 senzor pracuje v rozsahu 400–2000 ppm. Barevný 2” displej s automatickým jasem, Matter přes Thread a Bluetooth pro párování. Napájení USB-C či 5 V DC.
-1 550 Kč bez DPH
-1 876 Kč s DPH
+Ubiquiti UACC-Cable-Patch-1M-W-10, UniFi patch kabel, 1m, bílý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, bílý. Balení 10 ks.
+792 Kč bez DPH
+958 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Ubiquiti UACC-OM-MM-1G-D-I, SFP optický modul, Multi-Mode, 550m, 1G, 850nm
-Průmyslový optický modul Ubiquiti nabízí stabilní a rychlé připojení prostřednictvím multimódového optického vlákna. Podporuje přenosovou rychlost 1 Gbps na vzdálenost až 550 metrů při vlnové délce 850 nm. Dva LC konektory zajišťují obousměrný přenos po d
-317 Kč bez DPH
-384 Kč s DPH
+Ubiquiti UACC-Cable-Patch-1M-BL, UniFi patch kabel, 1m, modrý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, modrý.
+87 Kč bez DPH
+105 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Teltonika PR1DCA70, Venkovní LTE a 5G/Wi-Fi/GPS anténa
+Venkovní kombinovaná anténa pro 4G/5G, Wi-Fi 2,4/5 GHz a GNSS má 4× SMA male pro mobilní modem, 2× RP-SMA male pro Wi-Fi a 1× SMA male pro GNSS. Anténní box zahrnuje montážní držák a průchodky pro dva ethernetové kabely i napájení.
+4 986 Kč bez DPH
+6 033 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Cudy LT300 Bezdrátový 4G LTE router, N300
+4G LTE router s nano SIM slotem, stahováním až 150 Mb/s a odesíláním až 50 Mb/s. Wi-Fi 2,4 GHz dosahuje až 300 Mb/s. Má 1× LAN a 1× LAN/WAN 10/100 Mb/s, VPN klienta OpenVPN a WireGuard a správu přes aplikaci.
+743 Kč bez DPH
+899 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+MikroTik G1317-0600W - Hot Swap 600W napájecí DC zdroj pro CRS320
+Výměnný DC/DC napájecí zdroj 600 W pro switch MikroTik CRS320-8P-8B-4S+RM. Přijímá vstup 36–72 V DC a poskytuje výstup 54,5 V / 10,35 A. Funkce Hot Swap umožňuje výměnu za provozu při dostatečném výkonu druhého zdroje.
+4 148 Kč bez DPH
+5 019 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-0.4M-W-24, UniFi patch kabel, 0.4m, bílý, 24-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, bílý. Balení 24 ks.
+1 201 Kč bez DPH
+1 453 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-MikroTik GPOE-CON-mini, 2.5G PoE konvertor, 802.3af/at na 24V
-PoE konvertor se vstupem 802.3af/at a výstupem pasivního PoE 24 V až 12 W pro Ethernet do 2,5 Gb/s. Napájení na pinech 4,5 (+) a 7,8 (-). Rozměry 87 × 33 × 20 mm; venkovní použití s pouzdrem GPeR-IP67-Case.
-517 Kč bez DPH
-626 Kč s DPH
+Ubiquiti UACC-Cable-Patch-12M-BL, UniFi patch kabel, 12m, modrý
+Ultratenký síťový patch kabel Cat5e v délce 12 m pro vnitřní instalace. Podporuje 10 GbE a PoE+++, má konstrukci U/UTP, měděné vodiče, 32 AWG a průměr 2,9 mm. Dodává se v modré barvě.
+396 Kč bez DPH
+479 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Solární panel Victron Energy 30Wp/12V Mono
-Monokrystalický solární panel 30 Wp pro menší 12V fotovoltaické systémy. Konstrukce s 36 články, eloxovaným hliníkovým rámem a tvrzeným sklem; bypass diody omezují pokles výkonu při zastínění. Rozměry 380 × 450 × 25 mm.
-638 Kč bez DPH
-772 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-3M-W, UniFi patch kabel, 3m, bílý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 3 m, bílý.
-133 Kč bez DPH
-161 Kč s DPH
+MikroTik IAQM-THC2PV-W, CLAIRÉ monitor kvality vzduchu, bílý
+Bílý monitor kvality vnitřního vzduchu s měřením CO2, PM2,5, PM10, VOC, teploty a vlhkosti. CO2 senzor pracuje v rozsahu 400–2000 ppm. Barevný 2” displej s automatickým jasem, Matter přes Thread a Bluetooth pro párování. Napájení USB-C či 5 V DC.
+1 815 Kč bez DPH
+2 196 Kč s DPH
 Novinka
 Porovnat
 Není skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-BL-50, UniFi patch kabel, 0.2m, modrý, 50-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, modrý. Balení 50 ks.
-2 148 Kč bez DPH
-2 599 Kč s DPH
-Novinka
-Porovnat
-skladem
 Přidat do košíku
 Přejít do poradny
 Aktuality

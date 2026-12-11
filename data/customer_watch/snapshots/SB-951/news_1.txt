@@ -1,7 +1,8 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 News
 Skip to content
 Shop Products
+Shop All
 DEALS
 Montavue Vantage Series Full Collection
 8, 16, & 32 Camera Packages
@@ -26,8 +27,10 @@ Help Center
 Support Page
 Nexus User Guide
 Explore Our Blogs
+Compatibility Information
 2026 Vantage Catalog
 Contact Us
+Returns, Warranty, Tech Service
 Meet the Team
 Partner Program
 Navigation
@@ -35,6 +38,7 @@ Montavue
 Newsletter
 0
 Shop Products
+Shop All
 DEALS
 Montavue Vantage Series Full Collection
 8, 16, & 32 Camera Packages
@@ -59,8 +63,10 @@ Help Center
 Support Page
 Nexus User Guide
 Explore Our Blogs
+Compatibility Information
 2026 Vantage Catalog
 Contact Us
+Returns, Warranty, Tech Service
 Meet the Team
 Partner Program
 Login
@@ -130,7 +136,7 @@ Go to slide 2
 Go to slide 3
 Go to slide 4
 Customers are saying
-4.70 ★ ( 187 )
+4.70 ★ ( 188 )
 Verified
 Google Review
 Love our products? Please leave a Google review here
@@ -393,10 +399,10 @@ Montavue Powered by Shopify
 We accept
 ★ Reviews
 Let customers speak for us
-187 reviews
+188 reviews
 Write a review
-83%
-(156)
+84%
+(157)
 10%
 (19)
 2%
@@ -405,7 +411,7 @@ Write a review
 (4)
 3%
 (5)
-83
+84
 M
 MAC22MON | 22" 1080p Industrial High Definition Monitor
 Manny Yakis

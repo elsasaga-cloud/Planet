@@ -1,2 +1,7 @@
-# SB-269 contradata.it · intel_news_it · https://news.google.com/rss/search?q=%22Contradata%20Milano%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-10T17:00:03Z · HTTP 200
-Tue, 30 Sep 2025 07:00:00 GMT	ITS Academy Angelo Rizzoli: Raffaele Angelillo al microfono di AO - Automazione Plus	https://news.google.com/rss/articles/CBMisgFBVV95cUxQUmxkUmdIbjR1eFIyY1VZSmVoUXJtRDZRbkd0ZW54RURhc3ZVc19ObWM4TTg2LXItR3pGZlhWd19LYU1vb0VTeWJyMkFVQlBobXVfRVVwbWZuQVJsUXVWTHVfVDg3bzZRTGpMODg1bnFFSGVSVGJBUVowV2VhZXRScDM0cEFzMFJoUTQ4U3Y1Yk5xMW9Fb3pGRWxROFllWGFTOWdQaHpVbmNBZklUR3Y1aGdB?oc=5
+# SB-269 contradata.it · intel_news_it · https://news.google.com/rss/search?q=%22Contradata%20Milano%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-11T18:24:54Z · HTTP 503
+Sorry... G o o g l e
+Sorry...
+We're sorry...
+... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
+See Google Help for more information.
+Google Home

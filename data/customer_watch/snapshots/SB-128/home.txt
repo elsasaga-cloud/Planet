@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -544,20 +544,12 @@ New products
 See all
 
 
+-35%
 New
-Suprema BioStation 3 Max BS3M-OAPB AI-powered biometric terminal. Facial and fingerprint authentication
-€2,929.41
-Terminals
-
-
-
-
-
-Add to cart
-New
-Suprema BioStation 3 Max BS3M-ODB AI-powered biometric terminal. Facial and fingerprint authentication
-€2,602.71
-Terminals
+Hisense 75E8S TV 75" UHD MINILED SMART TV 144HZ
+€1,248.03
+€1,920.05
+Monitors/tv
 
 
 
@@ -566,10 +558,10 @@ Terminals
 Add to cart
 -35%
 New
-Western digital 1TB-WDPURPLE 1TB WD Purple Hard Drive for Video Surveillance,…
-€224.67
-€345.65
-Storage/memories
+Hisense 65E8S TV 65" UHD MINILED SMART TV 144HZ
+€924.23
+€1,421.90
+Monitors/tv
 
 
 
@@ -578,10 +570,10 @@ Storage/memories
 Add to cart
 -35%
 New
-Cables esla 002-1202208 100m roll of white flexible 8-wire shielded LSZH…
-€64.94
-€99.91
-Cables
+Hisense 55E8S TV 55" UHD MINILED SMART TV 144HZ
+€740.88
+€1,139.81
+Monitors/tv
 
 
 
@@ -590,20 +582,10 @@ Cables
 Add to cart
 -35%
 New
-CSMR ABS-FLEX-2500P CSMR
-€192.83
-€296.67
-Fire
-
-
-
-
-
-Add to cart
-New
-Suprema BioStation 3 Max BS3M-APB AI Biometric Terminal. Facial Authentication.
-€2,428.47
-Terminals
+SFP Transceiver for OLT512EVO, Class B+ GPON, 1 SC/UPC fiber Televes
+€181.34
+€278.98
+Transceivers / converters
 
 
 
@@ -612,17 +594,20 @@ Terminals
 Add to cart
 -35%
 New
-Streamax ST-DS100 - ADAS y DSC integrados: 4 avisos ADAS y 7 DSC, Doble…
-€309.33
-€475.89
-Access Controls
-More information
--35%
+SFP Transceiver for OLT512EVO, Class C+ GPON, 1 SC/UPC fiber Televes
+€204.66
+€314.85
+Transceivers / converters
+
+
+
+
+
+Add to cart
 New
-Imou IPC-S2EP-5R0T-EU-IMOU - Cámara motorizada Ranger 2 Pro 5 MP, Conectividad…
-€63.31
-€97.41
-CCTV IP
+Ubiquiti USW-Enterprise-48-POE Switch L3 48x2.5G
+€1,999.96
+Switch
 
 
 
@@ -631,10 +616,10 @@ CCTV IP
 Add to cart
 -35%
 New
-Imou IPC-K2CP-5R1S-IMOU - Cámara motorizada Ranger RC 5MP-R1, WiFi 6 Dual /…
-€52.46
-€80.71
-Consumer IP Cameras
+Implaser EV373N-CAT Emergency sorted senyal 32x16cm
+€3.49
+€5.37
+Signaling
 
 
 
@@ -643,10 +628,32 @@ Consumer IP Cameras
 Add to cart
 -35%
 New
-Imou IPC-K2CP-3R1S-IMOU - Cámara motorizada Ranger RC 3MP-R1, WiFi 6 Dual /…
-€37.08
-€57.05
-Consumer IP Cameras
+Implaser EV373N Emergency Exit Sign 32x16cm
+€3.49
+€5.37
+Signaling
+
+
+
+
+
+Add to cart
+New
+Western Digital My Passport 4TB Red
+€218.43
+Hard drives
+
+
+
+
+
+Add to cart
+-35%
+New
+Implaser EV360N Exit sign for ramp or left stairs 32x16cm
+€3.49
+€5.37
+Signaling
 
 
 
@@ -657,11 +664,31 @@ Featured products
 See all
 
 
+Fermax Kit Portero Citymax 1L AG 230V TEL. BL
+€45.96
+Videointercom kits
+
+
+
+
+
+Add to cart
+-35%
+Dahua DH-IPC-HDW1439VP-A-IL-0280B-S6-QH Dahua Entry Series IP…
+€55.64
+€85.60
+Domo
+
+
+
+
+
+Add to cart
 -40%
-Fermax 2984 LOCK RELEASE MOD.8000N WITH CHAIN
-€39.93
-€66.55
-Locks/door openers
+Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
+€80.59
+€134.31
+Accessories
 
 
 
@@ -669,10 +696,10 @@ Locks/door openers
 
 Add to cart
 -35%
-Hikvision Value DS-7104NI-Q1/4P(D) - Hikvision, VALUE range, NVR for IP cameras, 4 CH video…
-€107.02
-€164.64
-IP NVR recorders
+Paradox PMD85 Outdoor Digital Dual-Optic High-Performance PIR…
+€57.78
+€88.90
+Magellan
 
 
 
@@ -680,71 +707,9 @@ IP NVR recorders
 
 Add to cart
 -35%
-Hikvision DS-PDPG12P-EG2-WE PIR and glass breakage detector via…
-€70.44
-€108.37
-Intrusion /Alarms
-
-
-
-
-
-Add to cart
--35%
-Kilsen KL731A - Analog optical fire detector, Certificate EN54 part 7,…
-€90.54
-€139.30
-Vanderbilt
-
-
-
-
-
-Add to cart
-Comelit 6721W SIMPLEBUS2 MINI HANDS-FREE MONITOR
-€112.98
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
-Viark SAT Full HD DVB-S2 H.265 HEVC satellite receiver
-€135.00
-Satellite
-
-
-
-
-
-Add to cart
--35%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€144.36
-€222.10
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
--28%
-Golmar Spare CAR SOUL Front cover Soul
-€40.08
-€55.66
-Spare parts
-
-
-
-
-
-Add to cart
--35%
-Notifier NFXI-OPT Optical smoke detector with built-in isolator, white
-€80.09
-€123.21
+Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
+€78.38
+€120.59
 Detectors
 
 
@@ -752,9 +717,50 @@ Detectors
 
 
 Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
-Satellite
+-35%
+Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
+€153.76
+€236.56
+Terminals
+
+
+
+
+
+Add to cart
+-35%
+Risco RK515DTBGL0A Detector DT BWARE. Risco Bus.
+€44.86
+€69.02
+Risco
+
+
+
+
+
+Add to cart
+-35%
+Dahua OEM IPC-K42P WiFi IP compact camera
+€84.19
+€129.52
+Consumer IP Cameras
+More information
+-35%
+Dahua DH-IPC-HFW2441SP-S-0280B Dahua WizSense IP Camera
+€99.29
+€152.75
+Bullet
+
+
+
+
+
+Add to cart
+-35%
+Dahua DHI-ASC4204B-S Dahua stand-alone access controller
+€133.22
+€204.95
+Controllers
 
 
 
@@ -890,4 +896,18 @@ Personalize the content of the website based on your browsing.
 Allow
 Preferences
 Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
-(Ch
+(Check all)
+(Uncheck all)
+Name
+Provider
+What it does
+Expiry
+Allow
+Name
+Provider
+What it does
+Expiry
+Allow
+Language Selector
+PrestaShop
+Cookie we use to offer you the possibility to switch the language of our contents. If cookie is disabled you'll see the site in the ori

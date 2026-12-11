@@ -1,4 +1,4 @@
-# SB-584 vanphatdat.vn · feed_auto · https://vanphatdat.vn/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-584 vanphatdat.vn · feed_auto · https://vanphatdat.vn/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Fri, 19 Jul 2024 02:28:43 +0000	Meta gia nhập Apple trong việc ngăn chặn người dùng EU truy cập các mô hình AI	https://vanphatdat.vn/meta-gia-nhap-apple-trong-viec-ngan-chan-nguoi-dung-eu-truy-cap-cac-mo-hinh-ai/
 Fri, 19 Jul 2024 02:14:48 +0000	SoftBank mua lại nhà sản xuất chip AI Graphcore của Anh	https://vanphatdat.vn/softbank-mua-lai-nha-san-xuat-chip-ai-graphcore-cua-anh/
 Thu, 11 Jul 2024 03:48:30 +0000	Microsoft và Apple rút lui khỏi ban quản trị của OpenAI	https://vanphatdat.vn/microsoft-va-apple-rut-lui-khoi-ban-quan-tri-cua-openai/

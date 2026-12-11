@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,77 +8,82 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Ubiquiti UACC-Cable-Patch-0.2M-W-24, UniFi patch cable, 0.2m, white, 24-pack
-41.31 EUR excl. VAT
-MikroTik IAQM-THC2PV-W, CLAIRÉ air quality monitor, white
-71.45 EUR excl. VAT
-Teltonika TSW410, 2.5G AC/DC DIN switch, SFP+ uplink
-187.57 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-BL, UniFi patch cable, 2m, blue
+Ubiquiti UACC-Cable-Patch-3M-BK-10, UniFi patch cable, 3m, black, 10-pack
+47.81 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-BK, UniFi patch cable, 2m, black
 4.25 EUR excl. VAT
-Ubiquiti USW-Flex-3, UniFi PoE switch, 3-pack
-267.24 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-BK, UniFi patch cable, 1m, black
+Ubiquiti UACC-Cable-Patch-1M-BK-24, UniFi patch cable, 1m, black, 24-pack
+73.36 EUR excl. VAT
+Ubiquiti U7-Industrial, Outdoor UniFi Wi-Fi 7 AP
+340.09 EUR excl. VAT
+Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
+925.21 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BL-10, UniFi patch cable, 3m, blue, 10-pack
+47.81 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BL, UniFi patch cable, 3m, blue
+5.19 EUR excl. VAT
+Teltonika TSW400, 2.5G PoE DIN switch, SFP+ uplink
+225.91 EUR excl. VAT
+Teltonika RUTC16, Industrial 4G Wi-Fi 6 router, eSIM
+520.23 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-W-10, UniFi patch cable, 2m, white, 10-pack
+39.31 EUR excl. VAT
+Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
+1 391.91 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-W, UniFi patch cable, 1m, white
 3.39 EUR excl. VAT
-MikroTik IAQM-THC2V-G, CLAIRÉ Lite air quality monitor, grey
-61.23 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-BK-50, UniFi patch cable, 0.2m, black, 50-pack
-83.72 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-W, UniFi patch cable, 0.2m, white
-2.13 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-10, UniFi patch cable, 0.4m, blue, 10-pack
-22.25 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch cable, 0.4m, white, 10-pack
-22.25 EUR excl. VAT
-Teltonika WANplex, Bonding-only license for 1 device, 1 year
-16.28 EUR excl. VAT
-Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
-2 272.80 EUR excl. VAT
+MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
+153.53 EUR excl. VAT
+Teltonika RUTM50, Industrial 5G Wi-Fi 5 router
+637.92 EUR excl. VAT
+Teltonika WANplex, Bonding-only license for 1 device, 5 years
+27.09 EUR excl. VAT
+Ubiquiti UACC-PSU-12V-550W, Power module, 550W
+134.98 EUR excl. VAT
 Ubiquiti UACC-Cable-Patch-0.2M-BL-24, UniFi patch cable, 0.2m, blue, 24-pack
-41.31 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-12M-BK, UniFi patch cable, 12m, black
-15.38 EUR excl. VAT
-Huawei IdeaHub B3 Base, Interactive display, 98"
-5 366.46 EUR excl. VAT
-Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
-317.26 EUR excl. VAT
+41.44 EUR excl. VAT
 Show next news
-Masterlan comfort patch cable UTP, flat, Cat6, 1m, blue
-1.47 EUR excl. VAT
-Solarix blind cover for modular panels or sockets, black
-0.38 EUR excl. VAT
-Masterlan comfort patch cable UTP, extra slim, Cat6, 0,5m, grey
-1.08 EUR excl. VAT
+Masterlan comfort patch cable UTP, flat, Cat6, 0,5m, black
+1.22 EUR excl. VAT
+Masterlan fiber optic coupler LC-LC, UPC, Singlemode, Duplex
+1.19 EUR excl. VAT
+MaxLink 10G SFP+ optical module, MM, 850nm, 300m, 2x LC connector, DDM
+8.17 EUR excl. VAT
 Ubiquiti U-PoE++ Gigabit PoE injector, 48V / 1,25A (60W)
-23.31 EUR excl. VAT
-Masterlan Cable Management Panel 1U, 24 spaces, plastic
-6.05 EUR excl. VAT
-Masterlan fiber optic patch cord, LCupc/LCupc, Duplex, Singlemode 9/125, 1m
-3.48 EUR excl. VAT
-Ubiquiti UniFi Switch USW-Flex-Mini
-26.50 EUR excl. VAT
-Ubiquiti UCG-Fiber, UniFi Cloud Gateway Fiber
-267.24 EUR excl. VAT
-Masterlan splice sleeve 2.2 x 60mm, 1mm steel rod
-0.12 EUR excl. VAT
-Masterlan patch cable UTP, Cat5e, 0,25m, gray
-0.51 EUR excl. VAT
-Ubiquiti UACC-Rack-Panel-Patch-Blank-24, patch panel, unequipped
-26.63 EUR excl. VAT
-Masterlan comfort patch cable U/FTP, extra slim, Cat6A, 1m, blue, LSZH
-2.17 EUR excl. VAT
-Ubiquiti G6 Turret - UniFi Protect camera, 8MP, black
-192.23 EUR excl. VAT
-Masterlan 19" distribution panel 8x230V, black, 2m, aluminium
-23.19 EUR excl. VAT
-Ubiquiti UniFi switch USW-Ultra-210W
-190.14 EUR excl. VAT
+23.38 EUR excl. VAT
+Masterlan comfort patch cable U/FTP, extra slim, Cat6A, 0,5m, blue, LSZH
+1.58 EUR excl. VAT
+Ubiquiti UACC-CM-RJ45-1G (UF-RJ45-1G), 1G Copper Module
+14.88 EUR excl. VAT
+Masterlan patch cable UTP, Cat5e, 1m, gray
+0.63 EUR excl. VAT
+MikroTik Power Adapter 24V 2A
+8.38 EUR excl. VAT
+Triton rackmount screws and cage nuts (4 pcs)
+0.95 EUR excl. VAT
+MikroTik Passive Gigabit PoE adapter with LED
+4.09 EUR excl. VAT
+Ubiquiti U-Cable-Patch-1M-RJ45, UniFi Ethernet Patch Cable, 1m, Cat6, white
+2.29 EUR excl. VAT
+Masterlan fiber optic coupler SC-SC, APC, Singlemode, Simplex
+0.69 EUR excl. VAT
+Ubiquiti UniFi switch USW-Ultra, power adapter not included
+98.45 EUR excl. VAT
+TP-Link Tapo T310 - Smart temperature and humidity sensor
+15.49 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BK, UniFi patch cable, 0.4m, black
+2.33 EUR excl. VAT
 Sale out
 Unpacked and used
 News
 Informations
 Products tip
 Events
+Opening Hours over Christmas and New Year 2026/2027
+Informations TOP
+11.12.2026
+Please see our adjusted opening hours during the Christmas holidays and over the New Year period. From 5 January 2027, we will be back to our regular opening hours. Thank you for your continued support and cooperation. We wish you a Merry Christmas and a Happy New Year!
+Read more
 Huawei eKit Discount: Reward for Cooperation – Free Headphones!
 News 20.11.2026
 Take advantage of special promotional prices on Huawei eKit products. Purchase the complete Bundle 1 between 20 November and 20 December 2026 and, if you are a registered HUAWEI eKit Installer Partner in your local Huawei region with a valid Partner Code and meet the campaign conditions, you may also qualify for a free pair of Huawei FreeBuds NEO wireless earphones (approx. value: EUR 100).
@@ -104,10 +109,6 @@ We have expanded the Masterlan product range for optical networks
 Products tip 17.12.2024
 Under the Masterlan brand, you will now find several products that will make building, repairing, and maintaining optical networks easier and more efficient .
 We have expanded the range of optical patch cords with the frequently requested 0.5m length in various versions . For working with optical fibers, we have added tools and devices , such as laser locators, optical fiber cleavers, stripper, and a new optical fiber fusion splicer. For maintaining existing optical networks, you can use accessories for cleaning ferrules and fibers . We have also expanded our existing portfolio of optical splice boxes .
-October News in the Maxlink Portfolio
-Products tip 7.10.2024
-The Maxlink POE injector offer expands with a total of 4 new models starting in October! Another new addition is the enhanced optical outdoor patch cords, which we included in the offer based on customer demand. The new product portfolio is rounded off by Singlemode BiDi SFP28 modules.
-Read more
 Next news
 Sale out
 Unpacked and used
@@ -118,10 +119,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-Lattice masts
-Tools for rent
-IP NVR Recorders
-Mast brackets
+UniFi Switches
+Industrial powersource
+SFP+ optical modules
+19" Data cabinets
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -154,7 +155,7 @@ Login
 Compare
 Remove all
 Compare products
-Wireless WiFi Routers WiFi 4 , WiFi 5 , WiFi 6 / 6E , WiFi 7
+Wireless WiFi Routers WiFi 4 , WiFi 5 , WiFi 6 / 6E , WiFi 7 , WiFi 8
 Access Points UniFi , Deco , Halo Mesh , Huawei eKit , CnPilot , EAP , Other
 Outdoor units AirMAX , AirMAX AC , LTU , MikroTik , Mimosa , Tachyon , Cambium , Other
 Antennas Antennas with TwistPort , TwistPort and other adapters , Sector antennas , Directional antennas , Omnidirectional antennas , Interference cover , Radom shields
@@ -234,4 +235,4 @@ IP camera sets
 Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
 LCD monitor HDMI, Displayport cables
 Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
-Cameras accessories Ilumination , Lenses , Rackmount ears , Solar p
+Cameras accessories Ilumination , Lenses , 

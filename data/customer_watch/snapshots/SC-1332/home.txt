@@ -1,23 +1,23 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
-WiFi Routers
 Wired Routers & Gateways
-Alarms & Security
+WiFi Routers
 Core Routers
-LTE Routers
+Alarms & Security
 Firewalls
+LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
+Routers & Firewalls
 WiFi & Home Networking
 Dash Cameras & Displays
 Ceiling Access Points
-Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Outdoor Access Points
 Audio Visual
+Outdoor Access Points
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -32,22 +32,22 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
-WiFi Routers
 Wired Routers & Gateways
-Alarms & Security
+WiFi Routers
 Core Routers
-LTE Routers
+Alarms & Security
 Firewalls
+LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
+Routers & Firewalls
 WiFi & Home Networking
 Dash Cameras & Displays
 Ceiling Access Points
-Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Outdoor Access Points
 Audio Visual
+Outdoor Access Points
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -228,7 +228,7 @@ Shop All GOLF Products
 MikroTik Ethernet Routers 12 products
 MikroTik WiFi Routers 14 products
 MikroTik Access Points (cAP & wAP) 5 products
-MikroTik 5GHz Wireless (ISP) 14 products
+MikroTik 5GHz Wireless (ISP) 12 products
 MikroTik 60GHz Wireless (ISP) 4 products
 MikroTik LTE Products 10 products
 MikroTik Cloud Core Routers (CCR) 5 products
@@ -254,7 +254,7 @@ Reolink Accessories 13 products
 Shop All Reolink Products
 Ruijie Reyee Home Routers (EW Series) 7 products
 Ruijie Reyee Gateway Routers (EG Series) 10 products
-Ruijie Reyee Access Points (RAP Series) 17 products
+Ruijie Reyee Access Points (RAP Series) 15 products
 Ruijie Reyee Range Extenders & Mesh Units 1 products
 Ruijie Reyee Switches 35 products
 Ruijie Reyee Firewalls 7 products
@@ -263,7 +263,7 @@ Ruijie Reyee Wireless Bridges (AirMetro) 6 products
 Ruijie Reyee e-Lighten Fibre 7 products
 Ruijie Reyee Accessories 4 products
 Shop All Ruijie/Reyee Products
-Tenda WiFi Routers 6 products
+Tenda WiFi Routers 4 products
 Tenda WiFi Mesh Systems 3 products
 Tenda LTE Routers 2 products
 Tenda xPON Fibre Products 1 products
@@ -292,7 +292,7 @@ Shop All UF-Tools Products
 UltraLAN Antennas 5 products
 UltraLAN Brackets 10 products
 UltraLAN Cabinet Accessories 33 products
-UltraLAN Cabinets & Racks 37 products
+UltraLAN Cabinets & Racks 39 products
 UltraLAN Coaxial Cable (RG59) 4 products
 UltraLAN Consumables 33 products
 UltraLAN Ethernet Patch Cords 3 products
@@ -311,7 +311,7 @@ UltraLAN Power Extension Cords 6 products
 UltraLAN Power Supplies 3 products
 UltraLAN Structured Cabling Products 35 products
 UltraLAN Switches 18 products
-UltraLAN Tools & Tool Kits 37 products
+UltraLAN Tools & Tool Kits 36 products
 Shop All UltraLAN Products
 Yeelight Desk Light 1 products
 Yeelight Motion Sensor Light 1 products

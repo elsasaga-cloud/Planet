@@ -1,4 +1,4 @@
-# SA-087 norelcosafecam.com · home · https://www.nsidistribution.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-087 norelcosafecam.com · home · https://www.nsidistribution.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 NSI | Home
 English
 Français
@@ -161,20 +161,11 @@ AP's, Routers & Bridges
 Faceplates
 Modular Ends
 Patch Panels
-Patch Cords
-CAT6A PATCH CORDS
-BLACK-CAT6A
-BLUE-CAT6A
-WHITE-CAT6A
-YELLOW-CAT6A
-RED-CAT6A
-GREEN-CAT6A
-CAT6 PATCH CORDS
-RED-CAT6
-YELLOW-CAT6
-BLUE-CAT6
-BLACK-CAT6
-WHITE-CAT6
+Switches
+Non-POE Switches
+POE Switches
+Patch Cable
+Ethernet Patch Cords
 CAT5E PATCH CORDS
 GREEN-CAT5E
 RED-CAT5E
@@ -182,10 +173,19 @@ WHITE-CAT5E
 BLUE-CAT5E
 BLACK-CAT5E
 YELLOW-CAT5E
-Switches
-Non-POE Switches
-POE Switches
-Patch Cable
+CAT6 PATCH CORDS
+RED-CAT6
+YELLOW-CAT6
+BLUE-CAT6
+BLACK-CAT6
+WHITE-CAT6
+CAT6A PATCH CORDS
+BLACK-CAT6A
+BLUE-CAT6A
+WHITE-CAT6A
+YELLOW-CAT6A
+RED-CAT6A
+GREEN-CAT6A
 Fiber Optic
 Fiber Housing
 Fiber Patch Cable
@@ -294,12 +294,12 @@ Montreal
 Surrey
 Popular Categories
 View all
-Alarm Security (432)
-Access Control (279)
+Alarm Security (434)
+Access Control (280)
 Audio & Paging (245)
 Bulk Cable (168)
-CCTV Security (401)
-Networking (477)
+CCTV Security (411)
+Networking (383)
 Shop Your Favorite Brands
 View all
 Pro Power Audio

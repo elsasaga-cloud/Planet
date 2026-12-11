@@ -1,4 +1,4 @@
-# SB-419 avproglobal.com · news_1 · https://www.avproglobal.com/blogs/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-419 avproglobal.com · news_1 · https://www.avproglobal.com/blogs/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 News
 – AVPro Global
 AVPro Edge
@@ -106,6 +106,11 @@ ThenAudio
 AVPro Global
 All
 News
+December 11 2026 ,
+by Ashley Stuntebeck
+AVPro Edge Best-In-Class Long-Distance 4K HDMI™ Extension
+FOR IMMEDIATE RELEASE AVPro Edge Best-In-Class Long-Distance 4K HDMI™ Extension Delivers 18Gbps 4K HDMI Up to 100 Meters Over a Single Category Cable Utilizing proprietary...
+Read more
 November 19 2026 ,
 by Ashley Stuntebeck
 Industry 48Gbps HDMI 2.1 Scaler and Down-Mixer Solutions
@@ -176,12 +181,7 @@ by Ashley Stuntebeck
 Meet the Team Behind the Support: Customer Success Coordinators
 At AVPro, we believe a great product experience starts long before a box ships and continues well after it arrives. It starts with the people...
 Read more
-March 04 2026 ,
-by Steve Chase
-STILE App: Complete Setup Walkthrough
-Managing multiple HDMI sources, displays, and audio systems has never been simpler. The STILE app from AVPro brings everything together through the AVPro Edge AC-MV-41...
-Read more
-15 out of 617 Blog posts
+15 out of 618 Blog posts
 1
 2
 …

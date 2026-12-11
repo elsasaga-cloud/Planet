@@ -1,7 +1,8 @@
-# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-951 montavue.com · home · https://montavue.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Montavue - 4K & 2K Security Systems for Home and Business - No Fees
 Skip to content
 Shop Products
+Shop All
 DEALS
 Montavue Vantage Series Full Collection
 8, 16, & 32 Camera Packages
@@ -26,8 +27,10 @@ Help Center
 Support Page
 Nexus User Guide
 Explore Our Blogs
+Compatibility Information
 2026 Vantage Catalog
 Contact Us
+Returns, Warranty, Tech Service
 Meet the Team
 Partner Program
 Navigation
@@ -35,6 +38,7 @@ Montavue
 Newsletter
 0
 Shop Products
+Shop All
 DEALS
 Montavue Vantage Series Full Collection
 8, 16, & 32 Camera Packages
@@ -59,8 +63,10 @@ Help Center
 Support Page
 Nexus User Guide
 Explore Our Blogs
+Compatibility Information
 2026 Vantage Catalog
 Contact Us
+Returns, Warranty, Tech Service
 Meet the Team
 Partner Program
 Login
@@ -145,22 +151,22 @@ Choose an option 4 / White
 Add to cart
 Currently out of stock. Order now for shipment when available.
 View product ↗
+Montavue Vantage 8MP 4K Advanced AI Bullet IP PoE Security Camera System with 8-Port PoE NVR & 4TB HDD - V-CB8P
+$1,032.71 $1,214.95
+Choose an option 4 / White
+4 / Black
+6 / White
+6 / Black
+8 / White
+8 / Black
+Add to cart
+Currently out of stock. Order now for shipment when available.
+View product ↗
 Montavue Vantage 8MP 4K Smart Turret IP PoE Security Camera System with 32-Channel 24-Port PoE NVR & 6TB HDD - V-CT8A
 $2,294.96 $2,699.95
 Choose an option 16 / White
 24 / White
 32 / White
-Add to cart
-Currently out of stock. Order now for shipment when available.
-View product ↗
-Montavue Vantage 8MP 4K Advanced AI Vandal Dome IP PoE Security Camera System with 32-Channel 24-Port PoE NVR & 6TB HDD - V-CD8P
-$3,272.46 $3,849.95
-Choose an option 16 / White
-16 / Black
-24 / White
-24 / Black
-32 / White
-32 / Black
 Add to cart
 Currently out of stock. Order now for shipment when available.
 View product ↗
@@ -277,7 +283,7 @@ Go to slide 2
 Go to slide 3
 Go to slide 4
 Customers are saying
-4.70 ★ ( 187 )
+4.70 ★ ( 188 )
 Verified
 Google Review
 Love our products? Please leave a Google review here
@@ -464,11 +470,4 @@ Papua New Guinea (USD $)
 Paraguay (USD $)
 Peru (USD $)
 Philippines (USD $)
-Pitcairn Islands (USD $)
-Poland (USD $)
-Portugal (USD $)
-Qatar (USD $)
-Réunion (USD $)
-Romania (USD $)
-Russia (USD $)
-Rwanda (USD 
+Pitcairn Islands (U

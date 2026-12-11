@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · news_2 · https://www.elmark.com.pl/blog/?news=on · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-770 elmark.com.pl · news_2 · https://www.elmark.com.pl/blog/?news=on · fetched 2026-12-11T18:24:54Z · HTTP 200
 Moje konto Zaloguj się
 Centrum wiedzy
 Szkolenia
@@ -83,16 +83,22 @@ Logistyka
 Górnictwo
 Filtruj
 Ekspert poleca
+How to
+Poradnik cyberbezpieczeństwa Moxa | Cybersecurity
+09.08.2021
 Informacje produktowe
 Nowy RealWear Navigator 520 z większym wyświetlaczem Hyperdisplay
 13.02.2023
 How to
-Co to jest przemysłowy router komórkowy i jak go skonfigurować?
-28.01.2021
-How to
-Pytania i odpowiedzi o zasilacze LED - MEAN WELL
+Pytania i odpowiedzi o zasilanie - MEAN WELL
 09.12.2020
-07.12.2026 How to
+11.12.2026 ROBOTYZACJA
+Studia przypadków
+Informacje produktowe
+Robot mobilny w produkcji: jak działa i co może przejąć w Twoim zakładzie
+W wielu fabrykach pracownicy codziennie dowożą części do linii, a potem odbierają z nich gotowe wyroby i odstawiają puste palety. Te kursy może przejąć autonomiczny robot mobilny (AMR), który przewozi materiał po zakładzie bez operatora i bez taśm naklejonych na podłodze. Podobnie jak samochód autonomiczny, sam rozpoznaje otoczenie i wyznacza trasę. Ustępuje przy tym ludziom, a w wolnej chwili jedzie do ładowarki. Na przykładzie robotów MiR wyjaśniamy, jak to działa i co zyskuje na tym produkcja.
+07.12.2026 ROBOTYZACJA
+How to
 MiR250: Jak połączyć robota z siecią Wi-Fi krok po kroku
 Masz już rozpakowanego i uruchomionego robota MiR250 z podłączoną baterią – teraz połączysz się z jego interfejsem i skonfigurujesz sieć, żeby zarządzać nim bez kabla. To druga część cyklu o pracy z robotami MiR.
 04.12.2026 KOMUNIKACJA PRZEMYSłOWA
@@ -126,11 +132,6 @@ Sprawdź, co naprawdę decyduje o tym, czy inwestycja w robota się zwróci!
 Case studies
 Panel HMI do zadań specjalnych: mycie ciśnieniowe i strefy zagrożenia wybuchem
 IP69K (woda 80 °C, 100 bar), ATEX do stref 2 i 22, dotyk w rękawicach. Łączy się z PLC Siemens, Allen-Bradley, Omron i z MES
-05.11.2026 How to
-Studia przypadków
-Informacje produktowe
-Cyberbezpieczna ciepłownia bez rewolucji w OT: koncepcja do pobrania
-Cyberbezpieczeństwo ciepłowni w praktyce. Poznaj rozwiązania.
 z 84
 Rodzaj Studia przypadków
 Aktualności
@@ -173,16 +174,22 @@ Logistyka
 Górnictwo
 Filtruj
 Ekspert poleca
+How to
+Poradnik cyberbezpieczeństwa Moxa | Cybersecurity
+09.08.2021
 Informacje produktowe
 Nowy RealWear Navigator 520 z większym wyświetlaczem Hyperdisplay
 13.02.2023
 How to
-Co to jest przemysłowy router komórkowy i jak go skonfigurować?
-28.01.2021
-How to
-Pytania i odpowiedzi o zasilacze LED - MEAN WELL
+Pytania i odpowiedzi o zasilanie - MEAN WELL
 09.12.2020
-07.12.2026 How to
+11.12.2026 ROBOTYZACJA
+Studia przypadków
+Informacje produktowe
+Robot mobilny w produkcji: jak działa i co może przejąć w Twoim zakładzie
+W wielu fabrykach pracownicy codziennie dowożą części do linii, a potem odbierają z nich gotowe wyroby i odstawiają puste palety. Te kursy może przejąć autonomiczny robot mobilny (AMR), który przewozi materiał po zakładzie bez operatora i bez taśm naklejonych na podłodze. Podobnie jak samochód autonomiczny, sam rozpoznaje otoczenie i wyznacza trasę. Ustępuje przy tym ludziom, a w wolnej chwili jedzie do ładowarki. Na przykładzie robotów MiR wyjaśniamy, jak to działa i co zyskuje na tym produkcja.
+07.12.2026 ROBOTYZACJA
+How to
 MiR250: Jak połączyć robota z siecią Wi-Fi krok po kroku
 Masz już rozpakowanego i uruchomionego robota MiR250 z podłączoną baterią – teraz połączysz się z jego interfejsem i skonfigurujesz sieć, żeby zarządzać nim bez kabla. To druga część cyklu o pracy z robotami MiR.
 04.12.2026 KOMUNIKACJA PRZEMYSłOWA
@@ -216,11 +223,6 @@ Sprawdź, co naprawdę decyduje o tym, czy inwestycja w robota się zwróci!
 Case studies
 Panel HMI do zadań specjalnych: mycie ciśnieniowe i strefy zagrożenia wybuchem
 IP69K (woda 80 °C, 100 bar), ATEX do stref 2 i 22, dotyk w rękawicach. Łączy się z PLC Siemens, Allen-Bradley, Omron i z MES
-05.11.2026 How to
-Studia przypadków
-Informacje produktowe
-Cyberbezpieczna ciepłownia bez rewolucji w OT: koncepcja do pobrania
-Cyberbezpieczeństwo ciepłowni w praktyce. Poznaj rozwiązania.
 z 84
 Skontaktuj się z ekspertem
 Mailowo [email protected]

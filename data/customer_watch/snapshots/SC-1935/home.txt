@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -185,10 +185,10 @@ Lieferzeit:
 TOP
 12-port full Gigabit managed Ethernet switch,...
 Lieferzeit:
-> 4 Wochen
+1-3 Tage
 2.239,76 EUR
 Lieferzeit:
-> 4 Wochen
+1-3 Tage
 TOP
 -26%
 RARITAN Dominion KX4 101 single port KVM...
@@ -363,4 +363,4 @@ Remote I/O & Controller
 I/O-Controller für SCADA und HMI, Modbus, wireless I/O, Fieldbus.
 Moxa und mehr
 Industrie-Komponenten
-Embedded Computer, Industrial
+Embedded Computer, Industrial Dis

@@ -1,4 +1,4 @@
-# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-915 radwin.com · sitemap · https://www.radwin.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-06	https://www.radwin.com/about
 2026-11-12	https://www.radwin.com/app/suint
 2026-12-06	https://www.radwin.com/become-a-partner
@@ -108,13 +108,16 @@
 	https://www.radwin.com/shop
 	https://www.radwin.com/
 	https://www.radwin.com/website/info
+	https://www.radwin.com/jobs/it-systems-helpdesk-administrator-50-position-266
 	https://www.radwin.com/jobs/pre-sales-bd-manager-transportation-india-apac-247
 	https://www.radwin.com/jobs/senior-hardware-engineer-digital-power-and-fpga-260
 	https://www.radwin.com/jobs/wifi-tech-engineer-249
 	https://www.radwin.com/jobs
+	https://www.radwin.com/jobs/apply/it-systems-helpdesk-administrator-50-position-266
 	https://www.radwin.com/jobs/apply/pre-sales-bd-manager-transportation-india-apac-247
 	https://www.radwin.com/jobs/apply/senior-hardware-engineer-digital-power-and-fpga-260
 	https://www.radwin.com/jobs/apply/wifi-tech-engineer-249
+	https://www.radwin.com/jobs/detail/it-systems-helpdesk-administrator-50-position-266
 	https://www.radwin.com/jobs/detail/pre-sales-bd-manager-transportation-india-apac-247
 	https://www.radwin.com/jobs/detail/senior-hardware-engineer-digital-power-and-fpga-260
 	https://www.radwin.com/jobs/detail/wifi-tech-engineer-249
@@ -172,5 +175,4 @@
 	https://www.radwin.com/blog/pr-archive-6/fcc-grants-radwin-s-waiver-enabling-jet-point-to-multipoint-beamforming-5ghz-base-stations-to-operate-at-a-higher-power-during-the-covid-19-pandemic-56
 	https://www.radwin.com/blog/pr-archive-6/radwin-professional-services-provides-network-optimization-assistance-worldwide-during-covid-19-55
 	https://www.radwin.com/blog/pr-archive-6/introducing-radwin-s-new-and-innovative-multisectortm-ptmp-dual-carrier-base-station-series-54
-	https://www.radwin.com/blog/pr-archive-6/radwin-introduces-terrabridge-a-cutting-edge-mmwave-solution-for-the-transportation-market-53
-	https://www.radwin.com/blog/pr-archive-6/virgin-hyperloop-joins-forces-with-radwin-to-implement-a-cutting-edge-communications-system-for-its-ultra-high-speed-transportation-po
+	https://www.radwin.com/blog/pr-archive-6/radwin-introduces-te

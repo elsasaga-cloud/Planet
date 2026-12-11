@@ -1,4 +1,4 @@
-# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 TV Signal, CCTV & Wi-Fi Products - Blake UK
 Free delivery available
 Google Reviews 4.9
@@ -598,15 +598,14 @@ View All
 Kits
 Perfectly Curated Bundles for You
 View All
-4G Wi-Fi/Mi-Fi Kit Featuring Router and MiMo Panel Antenna
-BLA4GROUTER-KIT
-4G Class 4 150Mbps Mi-Fi Router
-5G MiMo Cross Polarised Panel Antenna
-Suitable for Caravans, Motorhomes, Rural Areas
-Includes Internal Aerials, Patch Lead, PSU
-Easy Installation
-£202.76 Inc VAT
-£168.97 Exc VAT
+9x9 Welded Wall Bracket Painted & Kit
+WALLFIXKIT2A
+Kit for installing an aerial on a wall
+Wall bracket, pole & fixing kit
+Ideal for temporary installs
+Suitable for TV & Wi-Fi aerials
+£24.30 Inc VAT
+£20.25 Exc VAT
 Add To Basket More Info
 Aerial Fixing Kit For Wall Mounting - Up To 4 TVs
 AERIALKIT-WALL-4
@@ -617,6 +616,16 @@ Includes all necessary parts
 Comes with 100m of RG6 cable
 £346.74 Inc VAT
 £288.95 Exc VAT
+Add To Basket More Info
+Fibre Optical Isopropyl Alcohol Cleaning Kit
+BFHYG-KIT-1
+Contains 50 Sachet Wipes
+Includes 25 Cleaning Sticks
+High-Purity Solution
+Versatile Application
+Portable and Economical
+£72.62 Inc VAT
+£60.52 Exc VAT
 Add To Basket More Info
 Fibre Optical Tool Kit
 BFTL-KIT-1
@@ -636,37 +645,26 @@ Comes with 4x 100m and 1x 3m CAT6 patch lead
 £673.18 Inc VAT
 £560.98 Exc VAT
 Add To Basket More Info
-Fibre Optical Isopropyl Alcohol Cleaning Kit
-BFHYG-KIT-1
-Contains 50 Sachet Wipes
-Includes 25 Cleaning Sticks
-High-Purity Solution
-Versatile Application
-Portable and Economical
-£72.62 Inc VAT
-£60.52 Exc VAT
-Add To Basket More Info
 New
 View All
 New
 Explore Our Latest Innovations
 View All
-Blake QuikCab 4G/5G Antenna
-BLA-QUIKCAB-LTE
-4G and 5G cellular coverage
-12dBi antenna gain
-Vertical polarisation
-50 Ohm impedance
-Compatible with the Blake QuikCab range
-£34.20 Inc VAT
-£28.50 Exc VAT
+Mk4 LNB Legacy Adapter Converts a 40mm LNB to fit mk4 Sky Dish Zone 1 ...
+BLASAT-LNB-HOLDER
+Fits standard 40mm neck LNBs
+Secure grip for stable signal hold
+Quick and easy to install
+Durable and weather-resistant build
+UV-stable plastic for long outdoor use
+£3.95 Inc VAT
+£3.29 Exc VAT
 Add To Basket More Info
-0.5m Black Slimline CAT6 Patch Lead
-BLAUUTP-005M-BLACK
-Efficient CAT6 networking
-Slim for tight spaces
-Gold-plated connectors
-Easy length identification
-Red ends for quick setup
-£1.92 Inc VAT
-£1.60 Exc V
+Blake QuikCab 1.5m Cable
+BLA-QUIKCAB-1.5M
+1.5m RG174 RF jumper cable
+SMA male to female connection
+50 Ohm impedance
+IP65 rated cable assembly
+Compatible with the Blake QuikCab range
+£34.20 I

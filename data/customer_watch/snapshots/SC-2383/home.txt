@@ -1,4 +1,4 @@
-# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2383 3grouterstore.co.uk · home · https://routerstore.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 4G & 5G Routers, IoT Gateways, Antennas & SIM Cards | The Router Store
 Skip to content Christmas opening: last orders for dispatch before Christmas are 2pm on Wednesday 23 December. We reopen at 9am on Monday 4 January.
 Authorised Teltonika reseller
@@ -48,8 +48,8 @@ Satellite broadband
 Bonded 5G
 Routers, gateways or modems?
 Antennas 5G Antennas
-4x4 MiMo 5G Antennas
-2x2 MiMo 5G Antennas
+4x4 MIMO 5G Antennas
+2x2 MIMO 5G Antennas
 Omni-Directional 5G Antennas
 Directional Antennas
 Vehicle 5G Antennas
@@ -180,9 +180,9 @@ Outdoor routers
 IoT gateways
 Serial, Modbus and I/O · 14 products
 5G antennas
-2x2 and 4x4 MIMO · 56 products
+2x2 and 4x4 MIMO · 55 products
 4G antennas
-Omni, directional, vehicle · 57 products
+Omni, directional, vehicle · 60 products
 Networking
 Switches and Wi-Fi · 22 products
 Accessories
@@ -270,8 +270,8 @@ Price on request
 Request a price
 Antennas
 View all ‹ ›
-Fullband MIMORAD (200mm Housing) - Outdoor 4G/5G MIMO Antenna 5dBi Peak Gain with 2 x 5m cables with SMA Male Connectors
-The Fullband MIMORAD 200 is a compact outdoor 2x2 MIMO omni-directional 4G/5G antenna with 5 dBi peak gain, 2 x SMA male connectors and 2 x 5 m LMR195 low-loss cables.
+Fullband MIMORAD Outdoor 4G/5G 2x2 MIMO Antenna, 5 dBi (2 x 5 m SMA)
+The Fullband MIMORAD is an outdoor 2x2 MIMO omni-directional 4G/5G antenna with 5 dBi peak gain, 2 x SMA male connectors and 2 x 5 m LMR195 low-loss cables.
 £ 49.00 ex VAT £ 58.80 inc VAT
 Add to basket
 Fullband GXS606 4G/5G Antenna - SiSO Outdoor Mount Antenna 5dBi Peak Gain - 2G/4G/5G LTE frequencies - 5m long cable with SMA/M
@@ -287,8 +287,8 @@ The Fullband FB4X4MIMO-5G is an outdoor 4x4 MIMO omni-directional 4G/5G dome ant
 £ 95.00 Excl VAT
 Select options
 This product has multiple variants. The options may be chosen on the product page
-Panorama BSM-6-60-5SP 2x2 MIMO 5G/4G LTE Base Station Antenna 5dBi Peak Gain 2 x 5m cables
-The Panorama BSM-6-60-5SP is a 2x2 MIMO omni-directional 4G/5G base station antenna with 5 dBi peak gain, 2 x SMA male connectors and 2 x 5 m low-loss cables.
+Panorama BSM-6-60 2x2 MIMO Omni 4G/5G Antenna (5 m SMA)
+The Panorama BSM-6-60-5SP is a 2x2 MIMO omni-directional 4G/5G antenna in a tough IP67 tube, for wall, rail or mast mounting.
 £ 95.25 ex VAT £ 114.30 inc VAT
 Add to basket
 LMO6138 Outdoor MiMo 4G/5G Antenna with 2 x 10cm (LMO6138-WB-SMSM)
@@ -300,4 +300,7 @@ The Fullband FBXPMIMO is an outdoor cross-polarised 2x2 MIMO 4G/5G antenna with 
 £ 84.00 ex VAT £ 100.80 inc VAT
 Add to basket
 Fullband FB4GPUCK-2 4G 2x2 MIMO Screw / Panel Mount Puck Antenna 4dBi Peak Gain 2.5m cable SMA Male
-The Fullband FB4GPUCK-2 is a compact 2x2 MIMO 4G puck a
+The Fullband FB4GPUCK-2 is a compact 2x2 MIMO 4G puck antenna with 4 dBi peak gain, 2 x SMA male connectors and 2 x 2.5 m LL100 cables.
+£ 19.00 ex VAT £ 22.80 inc VAT
+Add to basket
+Poynt

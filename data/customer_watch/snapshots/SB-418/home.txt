@@ -1,4 +1,4 @@
-# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 ﻿
 Atel Electronics - Import i dystrybucja
 Ta strona wykorzystuje pliki cookies w celu świadczenia usług, dostosowania serwisu do preferencji użytkowników oraz w celach statystycznych i reklamowych.
@@ -7,94 +7,94 @@ Kontynuując, przyjmujemy Twoją zgodę na wdrażanie plików cookies i ich zapi
 MENU
 dostarczamy nowoczesne technologie
 tel.: 77 455 60 76 | cust@atel.com.pl
-Czwartek, 10 grudnia
+Piątek, 11 grudnia
 [ Zaloguj się ]
-SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
-Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
-Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"
 VUTLAN - Monitoring parametrów środowiskowych Serwerowni
 Przewody koncentryczne H155, RG174, RG213, RG58, RG59, RG6
-Urządzenia zgodne z normą kolejową EN50155
-Ekonomiczne Kamery Termowizyjne
-Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
-Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
 Sieci Przemysłowe - ORing Industrial Networking
-Kabel UTP i FTP, Skrętka, kat. 5e, 6, 6a, 7 - WAVE CABLES
+Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
+Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"
+Ekonomiczne Kamery Termowizyjne
 PATCHCORDY, miedziane i światłowodowe
-#03141
-2 520,00 PLN
-Vutlan VT825GG, Kontroler IP 19" 1U; 8x analog; 16x wejść bezpotencjałowych; 1x CAN / Monitoring Serwerowni
-#04134
+Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
+Urządzenia zgodne z normą kolejową EN50155
+Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
+SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
+Kabel UTP i FTP, Skrętka, kat. 5e, 6, 6a, 7 - WAVE CABLES
+#09787
+8 590,00 PLN
+Edge-corE ECS4650-54P, Switch zarządzalny, 48x 10/100/1000 RJ-45 PoE, 6x 25G SFP28, 19" / Switche
+#06092
+5 290,00 PLN
+Konsola KVM LCD Full HD, Wave KVM, 17", 16-portowy KVM HDMI, 1U, pojedyncza szyna / KVM
+#06091
+4 800,00 PLN
+Konsola KVM LCD Full HD, Wave KVM, 17", 8-portowy KVM HDMI, 1U, pojedyncza szyna / KVM
+#06093
+4 450,00 PLN
+Konsola KVM LCD Full HD, Wave KVM, 19", 1-portowy KVM HDMI, 1U, pojedyncza szyna / KVM
+742,00 PLN
+#07292
+Przewód S/FTP (PiMF) Wave Cables, kat.6A, wewnętrzny, szary, LSOH/LSZH, 4x2x26 AWG, Cu, 305 m, linka
+27,40 PLN
+#04119
+Patchcord LSH/UPC-LSH/UPC, SM, 9/125, simpleks, włókno G652D, 3 m
+34,80 PLN
+#03150
+Przyłącze 3m do czujników Vutlan 6P4C AWG24
+5 250,00 PLN
+#06094
+Konsola KVM LCD Full HD, Wave KVM, 19", 8-portowy KVM HDMI, 1U, pojedyncza szyna
+26,70 PLN
+#04117
+Patchcord LSH/UPC-LSH/UPC, SM, 9/125, simpleks, włókno G652D, 1 m
 42,60 PLN
-Patchcord SC/UPC-LC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m / Patchcordy światłowodowe
-#04136
-5,00 PLN
-Adapter światłowodowy LC/UPC quad, OM3, wielomodowy / Adaptery światłowodowe
-#04133
-36,50 PLN
-Patchcord SC/UPC-SC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m / Patchcordy światłowodowe
-302,00 PLN
-#03153
-Bezprzewodowy czujnik dymu, temperatury i wilgotności LoRaWAN (Vutlan LR560)
-6,00 PLN
-#03323
-Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 1 m
-6,65 PLN
-#03325
-Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 3 m
-2,75 PLN
-#04981
-Puszka natynkowa, 1x keystone z zapadką
-1,00 PLN
-#03148
-Uchwyt samoprzylepny/przykręcany do kabli WLC 5,5mm
-3 710,00 PLN
-#07034
-Edge-corE ECS4150-54T, Switch zarządzalny, 48x 10/100/1000 RJ-45, 6x 25G SFP28, 19"
+#04134
+Patchcord SC/UPC-LC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m
 więcej nowości »
-#09524
-158,00 PLN
-155,00 PLN
-Przenośny hotspot LTE (TP-Link Mercusys MT110) / Standard N
-#09108
-123,00 PLN
-121,00 PLN
-Bezprzewodowy router dwupasmowy Dual-band AC1900, standard AC, 1900Mb/s (TP-Link Mercusys MR50G) / Standard AC
-#09371
-2 180,00 PLN
-2 150,00 PLN
-TP-Link DECO BE65(2-Pack), Router Mesh Deco BE65 2-pack, BE9300 / 802.11bx (WiFi 7)
-#09633
-74,20 PLN
-73,00 PLN
-TP-Link Tapo RVA105, Zestaw szczotek i filtrów do Robota odkurzającego Tapo / Smart home
-#09062
-99,00 PLN
-97,30 PLN
-TP-Link RE190, Wzmacniacz sygnału bezprzewodowego, AC750, 750Mb/s / Standard AC
-99,00 PLN 97,30 PLN
-#09062
-Wzmacniacz sygnału bezprzewodowego, AC750, 750Mb/s (TP-Link RE190)
-161,00 PLN 158,00 PLN
-#09409
-Dwupasmowa bezprzewodowa karta AX3000 USB 3.0 (TP-Link Archer TX50UH)
-34,30 PLN 33,80 PLN
-#09114
-Dwupasmowa bezprzewodowa karta AC650 USB 2.0 (TP-Link Mercusys MU6H)
-173,00 PLN 170,00 PLN
-#09546
-Hub USB-C, 9-w-1 (TP-Link UH9120C)
-77,90 PLN 76,60 PLN
-#09332
-Bezprzewodowa żarówka LED Smart RGB ze ściemniaczem (TP-Link Tapo L535E)
-22,10 PLN 21,70 PLN
-#09530
-Adapter USB Bluetooth 5.3 (TP-Link Mercusys MA530)
+#09632
+64,30 PLN
+63,30 PLN
+TP-Link Tapo RVA202, Jednorazowe worki na kurz do stacji Robota odkurzającego Tapo / Smart home
+#09734
+1 030,00 PLN
+1 010,00 PLN
+4 Mpx Kamera sieciowa zewnętrzna typu bullet obiektyw 2.8mm (TP-Link InSight S345 2.8mm) / Smart home
+#09217
+595,00 PLN
+585,00 PLN
+TP-Link EAP670, Gigabitowy bezprzewodowy punkt dostępowy, AX5400, 5400Mbps / 802.11ax (WiFi 6)
+#09441
+52,10 PLN
+51,20 PLN
+Ściereczki mopujące do Robota odkurzającego Tapo (TP-Link Tapo RVA300) / Smart home
+#09225
+126,00 PLN
+124,00 PLN
+TP-Link Tapo L920-5, Bezprzewodowa taśma LED Smart RGB WiFi / Smart home
+126,00 PLN 124,00 PLN
+#09225
+Bezprzewodowa taśma LED Smart RGB WiFi (TP-Link Tapo L920-5)
+917,00 PLN 902,00 PLN
+#09138
+Switch inteligentny, 26x 10/100/1000 RJ-45, 2x SFP, PoE+, 19" (TP-Link TL-SG1428PE)
+1 110,00 PLN 1 090,00 PLN
+#09651
+5 Mpx Kamera sieciowa zewnętrzna typu bullet obiektyw 2,8mm (TP-Link InSight S355 2,8mm)
+952,00 PLN 936,00 PLN
+#09729
+4 Mpx Kamera sieciowa zewnętrzna typu turret (TP-Link InSight S445(2.8mm))
+306,00 PLN 301,00 PLN
+#09289
+4 Mpx Kamera sieciowa zewnętrzna typu turret obiektyw 4mm (TP-Link VIGI C440 4mm)
+212,00 PLN 208,00 PLN
+#09433
+Bezprzewodowa kamera FullHD (TP-Link Tapo C120)
 więcej obniżek »
 Wyprzedaż produktów poserwisowych i poekspozycyjnych OUTLET
 Informujemy Państwa o wyprzedaży pełnosprawnych produktów poserwisowych i poekspozycyjnych. Teraz mogą Państwo nabyć, w wyjątkowo atrakcyjnej cenie , produkty nie odbiegające funkcjonalnością od ich nowych odpowiedników. Szczegółów na temat towarów poserwisowych udzielą Państwu pracownicy Działu Handlowego. więcej»
 Produkty firm:
-WAVE CABLES
+WAVE OPTICS
 NAJPOPULARNIEJSZE
 Zaciskarka RJ45 (8p), RJ12, RJ11 (6p), czołowa (AT-2810R) / Zaciskarki złączy modularnych
 Mastech MS6818 - Profesjonalny lokalizator przewodów, rur, metalu / Lokalizatory i detektory
@@ -104,17 +104,16 @@ NOYAFA NF-8209, Tester okablowania RJ45, PoE, LCD / Testery okablowania
 NOYAFA
 Patchcord światłowodowy, MM SC/UPC-SC/UPC, 50/125, dupleks, OM2 1m / Patchcordy światłowodowe
 WAVE OPTICS
-Termometr bezdotykowy, do pomiaru temperatury ciała, HT11D / Pirometry
 Kabel koncentryczny, RG213, linka, czarny, 100m / Przewody koncentryczne
-Listwa zasilająca rack 19", 9 gniazd, z wyłącznikiem / Listwy zasilające
+Termometr bezdotykowy, do pomiaru temperatury ciała, HT11D / Pirometry
 FLUKE 1AC II - próbnik napięcia / Testery napięcia
 FLUKE
+Listwa zasilająca rack 19", 9 gniazd, z wyłącznikiem / Listwy zasilające
+Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
 Kabel UTP, Skrętka, kat5e, wewnętrzny, szary, drut miedziany 24AWG, rolka 305m / Skrętka
 WAVE CABLES
-Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
 Kabel światłowodowy jednomodowy, światłowód, 4x9/125, G652D, LSOH/LSZH / Kable światłowodowe
-Moduł SFP/miniGBIC, 1Gb, LC SM, 20km, TX:1310nm / Moduły SFP, SFP28, QSFP, GBIC
-WAVE OPTICS
+Patchcord, UTP, kat.5e, 1,0m, szary / Patchcordy
 O firmie
 Atel Electronics
 Partnerzy handlowi
@@ -176,7 +175,7 @@ WAVE INDUSTRIAL
 WAVE KVM
 WAVE OPTICS
 TAGI:
-switch , patch panel , rejestrator temperatury , kabel utp kat 6 , oring switch , przewód utp , UniFi , keystone , kabel utp , zaciskarka rj45 , multimetr , IEC 61850-3 , utp 5e , FTTH , IEC 62443-4-2 , szafa rack 19 , patchcord 6a , multimetry , przewód koncentryczny , switch poe , patchpanel , M12 , szafa rack , SFP28 , szafy teleinformatyczne , mierniki cęgowe , opaski kablowe , switch M12 , ZigBee , True RMS , kabel skrętka , przełącznik kvm , miernik uniwersalny , kamery termowizyjne , pirometr , LSZH , miernik jakości powietrza , PoE , miernik elektryczny , SFP+ , sfp wdm , LSOH , skrętka kat 6 , slot SFP , SFP , przewody koncentryczne , 8p8c , pigtail , keystone , kabel światłowodowy , utp lsoh , kabel ftp , miernik cęgowy , anteny lte , patchcord , kabel antenowy , szafa serwerowa , detektor przewodów , zaciskarka do konektorów , switch przemysłowy , LoRa , lsa , patch cord utp , switch zarządzalny , szafy serwerowe , skrętka utp , kabel koncentryczny , utp kabel , EN50155 , zaciskarka bnc , PoE plus , Smart Grid
+keystone , przewód koncentryczny , szafa serwerowa , PoE , zaciskarka rj45 , szafy serwerowe , lsa , kabel utp , skrętka utp , keystone , zaciskarka bnc , patch cord utp , rejestrator temperatury , M12 , SFP+ , LoRa , kamery termowizyjne , przełącznik kvm , switch M12 , kabel skrętka , multimetr , pigtail , patch panel , Smart Grid , SFP , switch , pirometr , ZigBee , miernik cęgowy , utp kabel , detektor przewodów , szafy teleinformatyczne , anteny lte , kabel utp kat 6 , LSZH , miernik jakości powietrza , SFP28 , kabel ftp , szafa rack 19 , slot SFP , patchpanel , oring switch , sfp wdm , miernik elektryczny , przewód utp , IEC 62443-4-2 , opaski kablowe , utp lsoh , skrętka kat 6 , EN50155 , zaciskarka do konektorów , miernik uniwersalny , FTTH , LSOH , przewody koncentryczne , kabel antenowy , patchcord , patchcord 6a , kabel światłowodowy , szafa rack , utp 5e , switch poe , mierniki cęgowe , UniFi , 8p8c , switch przemysłowy , PoE plus , switch zarządzalny , multimetry , True RMS , kabel koncentryczny , IEC 61850-3
 ©2026 Atel Electronics
 Zasady sprzedaży Reklamacje Ochrona środowiska Polityka dotycząca plików cookies Polityka prywatności
 Siedziba zgodnie z KRS: ATEL ELECTRONICS Spółka z ograniczoną odpowiedzialnością, ul. Oleska 121, 45-231 Opole; Kapitał zakładowy: 50.000,00; KRS 0001010225; Sąd Rejonowy w Opolu, VIII Wydział Gospodarczy Krajowego Rejestru Sądowego; REGON: 524050890; NIP: 7543356130

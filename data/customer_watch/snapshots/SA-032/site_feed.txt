@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+Fri, 11 Dec 2026 12:59:22 +0000	10.1-Inch Fanless Industrial Panel PC with GPIO & Rich I/O Ports | Sundar Techno Solutions, Bangalore	https://sundartechno.com/2026/12/11/sts-10-1-inch-fanless-industrial-panel-pc-gpio/
+Fri, 11 Dec 2026 12:43:58 +0000	RUGGED WINDOWS TABLETS FOR CONTAINER TERMINAL GATE OPERATIONS	https://sundartechno.com/2026/12/11/rugged-windows-tablet-container-terminal/
+Fri, 11 Dec 2026 10:58:15 +0000	SUNDAR TECHNO SOLUTIONS – INDUSTRIAL ETHERNET SWITCH MANUFACTURER IN INDIA**	https://sundartechno.com/2026/12/11/industrial-ethernet-switches/
+Fri, 11 Dec 2026 10:04:58 +0000	STS 1U RACKMOUNT FIREWALL COMPUTER – BUILT IN INDIA, BUILT FOR CUSTOMISATION	https://sundartechno.com/2026/12/11/sts-1u-firewall-computer-6-lan/
+Fri, 11 Dec 2026 09:47:43 +0000	STS RACKMOUNT FIREWALLS FOR HIGHWAY TRAFFIC MANAGEMENT NETWORKS	https://sundartechno.com/2026/12/11/sts-rackmount-firewalls-for-highway-networks/
+Fri, 11 Dec 2026 09:39:12 +0000	LIQUID COOLED HPC 2U CHASSIS	https://sundartechno.com/2026/12/11/liquid-cooled-hpc-2u-chassis/
+Fri, 11 Dec 2026 09:03:11 +0000	STS 6 LAN IDUSTRIAL EMBEDDED COMPUTEER FOR MEDICAL ROBOTICS AND SURGICAL AUTOMATION	https://sundartechno.com/2026/12/11/sts-imb6li7-6-lan-idustrial-embedded-computer/
 Thu, 10 Dec 2026 04:28:17 +0000	SUPER CAPACITOR FOR INDUSTRIAL COMPUTER	https://sundartechno.com/2026/12/10/supercapacitor-for-industrial-computer/
 Wed, 09 Dec 2026 07:27:00 +0000	4U INDUSTRIAL PC FOR LEGACY PCI DAQ CARDS Powered By 12th Gen Intel Core	https://sundartechno.com/2026/12/09/sts-680h-4u-industrial-pc-legacy-pci-daq-cards/
 Wed, 09 Dec 2026 07:10:43 +0000	ISA BASED PICMG 1.0 SBC FOR CNC WIRE CUT EDM CONTROLLER ON DOS	https://sundartechno.com/2026/12/09/isa-picmg-1-0-sbc-cnc-wire-cut-edm-controller/
-Wed, 09 Dec 2026 06:54:11 +0000	STS 14-Inch Rugged Laptop For Field Service	https://sundartechno.com/2026/12/09/sts-14-inch-rugged-laptop/
-Wed, 09 Dec 2026 06:36:00 +0000	IBASE IB838F-N305 Embedded Board | 9–36 V DC Input | 8 GB DDR5 + 256 GB NVMe SSD	https://sundartechno.com/2026/12/09/ibase-ib838f-n305-embedded-board/
-Wed, 09 Dec 2026 06:22:53 +0000	PLC to SCADA over optical fibre | From the pump panel to the control room	https://sundartechno.com/2026/12/09/plc-to-scada-over-optical-fibre/
-Tue, 08 Dec 2026 12:22:05 +0000	Rugged Tablets for SHIPBUILDING	https://sundartechno.com/2026/12/08/rugged-tablets-for-shipbuilding/
-Tue, 08 Dec 2026 12:10:25 +0000	Rugged Tablet for Mining Fleets | STS-Q8A14T from Sundar Techno Solutions	https://sundartechno.com/2026/12/08/sts-q8a14t-rugged-tablet-for-mining-fleets/
-Tue, 08 Dec 2026 11:54:47 +0000	STS RACK MOUNT PC IN ALUMINUM EXTRUSION FACTORY	https://sundartechno.com/2026/12/08/4u-rackmount-industrial-pc-aluminum-extrusion/
-Tue, 08 Dec 2026 11:42:22 +0000	Sugar Plant Bagasse Conveyor Monitoring | Four Drives, Eight Signals, One Control-Room View	https://sundartechno.com/2026/12/08/sugar-plant-bagasse-conveyor-monitoring-usr-io808-ewr-v2/

@@ -1,11 +1,11 @@
-# SB-355 gaotek.com · feed_auto · https://gaotek.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-355 gaotek.com · feed_auto · https://gaotek.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+Fri, 11 Dec 2026 13:18:07 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification-2/
+Fri, 11 Dec 2026 13:17:49 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification/
+Fri, 11 Dec 2026 10:08:54 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title-4/
+Fri, 11 Dec 2026 09:40:04 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title-3/
+Fri, 11 Dec 2026 09:39:47 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title-2/
+Fri, 11 Dec 2026 01:59:50 +0000	Recent calls have a history even on the smallest bingo display	https://gaotek.com/uncategorized/recent-calls-have-a-history-even-on-the-smallest-bingo-display/
+Thu, 10 Dec 2026 23:31:14 +0000	Connection test — please ignore	https://gaotek.com/uncategorized/connection-test-please-ignore/
+Thu, 10 Dec 2026 23:31:02 +0000	Homepage probe	https://gaotek.com/uncategorized/homepage-probe/
+Thu, 10 Dec 2026 23:19:22 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title/
 Tue, 01 Dec 2026 12:45:30 +0000	Télécharger 1xbet en Algérie : guide complet d’installation Android et iOS	https://gaotek.com/uncategorized/telecharger-1xbet-en-algerie-guide-complet-d-installation-android-et-ios/
-Tue, 01 Dec 2026 10:43:29 +0000	Code promo 1xBet 2026 – bonus, méthodes de paiement et inscription en Algérie	https://gaotek.com/uncategorized/code-promo-1xbet-2026-bonus-methodes-de-paiement-et-inscription-en-algerie/
-Tue, 01 Dec 2026 09:24:30 +0000	Royal Slots App: Schritte und Methoden für Registrierung, Bonus & Zahlungen in Österreich	https://gaotek.com/uncategorized/royal-slots-app-schritte-und-methoden-fur-registrierung-bonus-zahlungen-in-osterreich/
-Tue, 01 Dec 2026 06:56:18 +0000	Rox Casino Bonus: Alles, was österreichische Spieler wissen müssen	https://gaotek.com/uncategorized/rox-casino-bonus-alles-was-osterreichische-spieler-wissen-mussen/
-Tue, 01 Dec 2026 05:20:35 +0000	PortBet App: Schritte & Methoden für Registrierung, Bonus & Mobile Nutzung	https://gaotek.com/uncategorized/portbet-app-schritte-methoden-fur-registrierung-bonus-mobile-nutzung/
-Tue, 01 Dec 2026 04:26:44 +0000	Naobet Casino Test: App & Mobile Guide für Österreich	https://gaotek.com/uncategorized/naobet-casino-test-app-mobile-guide-fur-osterreich/
-Tue, 01 Dec 2026 03:27:11 +0000	Naobet Casino offizielle Website – Ihr kompletter Guide für Österreich	https://gaotek.com/uncategorized/naobet-casino-offizielle-website-ihr-kompletter-guide-fur-osterreich/
-Tue, 01 Dec 2026 02:02:27 +0000	Mino Casino Bonus: Alles, was österreichische Spieler wissen müssen	https://gaotek.com/uncategorized/mino-casino-bonus-alles-was-osterreichische-spieler-wissen-mussen/
-Tue, 01 Dec 2026 01:37:49 +0000	Millioner Casino Österreich – Sicherheitsguide für sicheres Spielen	https://gaotek.com/uncategorized/millioner-casino-osterreich-sicherheitsguide-fur-sicheres-spielen/
-Mon, 30 Nov 2026 20:11:27 +0000	Lolo Casino Österreich – Schritt‑für‑Schritt Anleitung: Registrierung, Bonus, Zahlungen & mobile App	https://gaotek.com/uncategorized/lolo-casino-osterreich-schritt-fur-schritt-anleitung-registrierung-bonus-zahlungen-mobile-app/

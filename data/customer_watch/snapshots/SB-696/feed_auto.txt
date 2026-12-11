@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Tue, 01 Dec 2026 08:28:31 +0000	Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation	https://aironix.co.il/articles/vecow-introduces-new-edge-ai-pcie-expansion-cards-for-machine-vision-autonomous-systems-industrial-automation/
 Thu, 26 Nov 2026 09:33:45 +0000	Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems	https://aironix.co.il/articles/physical-ai-robotics-the-future-of-industrial-computing-aironix-systems/
 Mon, 23 Nov 2026 08:36:33 +0000	CTC Union: Building Reliable Networks for Demanding Environments	https://aironix.co.il/articles/aironix-x-ctc-union-building-reliable-networks-for-demanding-environments/

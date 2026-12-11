@@ -1,4 +1,4 @@
-# SB-775 patton.com · home · https://www.patton.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-775 patton.com · home · https://www.patton.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Patton Electronics | US Manufactured Network Equipment
 Toggle navigation
 COMPANY
@@ -49,6 +49,7 @@ PoE Extenders
 xDSL Products | DSL Modems, DSL VoIP, DSL Router Modems
 Routers
 Dial-Up Access
+Passive Optical Networking
 All Products
 Industrial Connectivity
 Industrial PoE Products
@@ -142,7 +143,7 @@ Link Up for Less
 Leading the Edge
 WAN Access Without Excess
 News Alert:
-New STM-1 Module Expands Patton's Portfolio of TDM-over-IP SFP Solutions | 12.9.2026
+Patton Expands TDM-over-IP Portfolio with STM-1/OC-3 Gateway in an SFP Module | 12.11.2026
 Patton Delivers TDM-over-IP Technology in an SFP Module, Preserving Mission-Critical T1/E1 Services | 10.28.2026
 Patton and alfanar Partner to Accelerate the Secure Digital Transformation of Saudi Power Infrastructure | 9.2.2026
 Tone Commander Secure SIP Phones Obtain Fresh JITC/STIG Certifications | 8.20.2026

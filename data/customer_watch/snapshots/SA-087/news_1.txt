@@ -1,4 +1,4 @@
-# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
 NSI | Blog
 English
 Français
@@ -161,20 +161,11 @@ AP's, Routers & Bridges
 Faceplates
 Modular Ends
 Patch Panels
-Patch Cords
-CAT6A PATCH CORDS
-BLACK-CAT6A
-BLUE-CAT6A
-WHITE-CAT6A
-YELLOW-CAT6A
-RED-CAT6A
-GREEN-CAT6A
-CAT6 PATCH CORDS
-RED-CAT6
-YELLOW-CAT6
-BLUE-CAT6
-BLACK-CAT6
-WHITE-CAT6
+Switches
+Non-POE Switches
+POE Switches
+Patch Cable
+Ethernet Patch Cords
 CAT5E PATCH CORDS
 GREEN-CAT5E
 RED-CAT5E
@@ -182,10 +173,19 @@ WHITE-CAT5E
 BLUE-CAT5E
 BLACK-CAT5E
 YELLOW-CAT5E
-Switches
-Non-POE Switches
-POE Switches
-Patch Cable
+CAT6 PATCH CORDS
+RED-CAT6
+YELLOW-CAT6
+BLUE-CAT6
+BLACK-CAT6
+WHITE-CAT6
+CAT6A PATCH CORDS
+BLACK-CAT6A
+BLUE-CAT6A
+WHITE-CAT6A
+YELLOW-CAT6A
+RED-CAT6A
+GREEN-CAT6A
 Fiber Optic
 Fiber Housing
 Fiber Patch Cable

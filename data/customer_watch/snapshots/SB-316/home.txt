@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -195,20 +195,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-58016BLKC
-ONETOP L&Z EM3500: L&Z Bracket for In-Swing Door Installation c/w BLACK COVER
+48250
+Wi-Tek WI-PCES206-O:4x 100Mbps PoE Ports+ 2x 100Mbps RJ45, 60W O/D Switch IP65
 POA
 More Info
-33581
-Provision-ISR 4CH NVR5 KIT: With 1Tb & 2x 4MP B-Sight Turrets 2.8mm
+48350
+Wi-Tek WI-CPE110-KIT V2:100Mbps PoE Ports, 2.4GHz, 1Km, 24V PoE, Bridge
 POA
 More Info
-13980
-Qolsys Alarm.com Kit: 1x Hub, 1x Remote, 2x Pet PIRs, 1x Door Contact "ADC"
+31370
+Watchman AJ-K102: Relay Switch 6V-36V DC
 POA
 More Info
-51220
-Watchman WM-ND2200: Ultra-Thin 22" LED Monitor, TFT, 1920 x 1080, VESA 75 x 75mm
+47870
+Wi-Tek WI-IOTBOXMINI: O/D Cabinet 300x 300x 206.5mm, Fan, Tamper, IP65, IK10
 POA
 More Info
 Products

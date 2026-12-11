@@ -1,4 +1,4 @@
-# SC-2262 1st-embedded.com · home · https://1st-embedded.com/en_US/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2262 1st-embedded.com · home · https://1st-embedded.com/en_US/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 1ST-embedded B2B: 5G Router,Embedded mini PC,Firewall,VPN
 Skip to Content
 Products
@@ -28,8 +28,7 @@ Embedded Motherboards
 Together we will find a solution for your specific requirements
 Let us know your requirements
 Fanless Mini-PC 24/7
-compact and powerful
-with 2.5 GbE, USB, HDMI®, SIM slot, WLAN/BT
+compact and powerful: with 2,5 GbE, USB, HDMI®, SIM slot, WiFi/BT
 Contact 1ST-embedded experts
 5G Industrial Mobile Routers
 for stable and secure IoT and M2M communication
@@ -47,7 +46,7 @@ Optical Transceivers and Fiber Optic Cables
 for fast and reliable data communication
 Contact 1ST-embedded experts
 Fanless Industrial Computers
-custom-assembled industrial box PCs
+customized assembled industrial box PCs: compact and powerful
 Contact the 1ST-embedded experts
 Zurück
 Weiter
@@ -73,9 +72,6 @@ Industrial Ethernet switches managed or unmanaged, rack-mounted or DIN rail-moun
 In factory automation, intelligent transport systems, video surveillance systems, IT & IA networks, etc., intelligent switches with high-grade industrial hardware specifications and numerous IT and telecommunications-related software functions, as well as an enhanced network security management are essential for use in critical environments. Together with our partner ISON Technology we offer a comprehensive range of world-class industrial Ethernet switches: managed or unmanaged, rack or DIN rail-mounted , AC or DC power supply, redundant or non-redundant, with or without PoE .
 Optical Transceivers and Fiber Optic Cables
 Fiber optic transceiver modules 1G, 10G, 25G, 40G, 48G, 100G, 200G and faster for reliable data communication in data centers, for cloud service providers, telecommunications, data communication, storage servers, video surveillance, industrial controls, 5G/4G/LTE backhaul, and broadcasting applications. We work with leading Asian manufacturers such as. Formerica Optoelectronics Inc. together.
-Robust industrial tablet PCs
-These industrial and outdoor tablets enable wireless connectivity via mobile networks, dual-band Wi-Fi, Bluetooth, and GPS.
-The extended temperature range, MIL-STD-810G and the IP68 certifications ensure safe operation in mobile industrial and outdoor use: industry, logistics, forestry, automotive, police, fishing, agriculture, service sector/outside sales, emergency services, hospitality, healthcare, municipal facilities such as fire departments.
 Industrial Panel PCs
 For various applications, we offer fanless industrial panel PCs with resistive touchscreen or capacitive PCAP multitouch . The panel PCs feature expansion slots for functional upgrades with PCI or PCIe cards . With their aluminum cast housing, they are extremely robust and suitable as both embedded devices and as stand-alone devices with VESA mounting. The IP-65 protection class is offered on the front as standard. For applications that require all-around protection, we offer waterproof panel PCs in stainless steel enclosures .
 Industrial touchscreen monitors: Capacitive/Resistive, IP65 protection
@@ -225,4 +221,20 @@ Keeps a live chat going: which conversation is yours, who you spoke to last and 
 Up to 7 days
 pwaService.installationState
 This website
-Remembers whether you were already offered to install this site as an app, so the offer is not
+Remembers whether you were already offered to install this site as an app, so the offer is not repeated once you have answered it.
+Until the browser storage is cleared
+Statistics
+Help us understand how the site is used, by collecting visit and interaction data. This is used to improve the site, not to advertise to you.
+Cookies used (2)
+Name
+Provider
+Purpose
+Retention
+_ga
+Google Ireland Limited
+Distinguishes visitors for Google Analytics reporting.
+2 years
+_gid
+Google Ireland Limited
+Distinguishes visitors for Google Analytics reporting.
+24 ho

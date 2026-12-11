@@ -1,4 +1,4 @@
-# SB-426 helmholz.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCD13AjgtNmJdLSQaD19qYjg · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-426 helmholz.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCD13AjgtNmJdLSQaD19qYjg · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-10T12:34:21+00:00	Helmholz at SPS 2026 – Event Highlights | Industrial Automation	https://www.youtube.com/watch?v=Z5-jn47iY2g
 2026-12-10T12:29:46+00:00	Helmholz auf der SPS 2026 – Messehighlights | Industrielle Automatisierung	https://www.youtube.com/watch?v=wawRqoQ64-o
 2026-09-28T08:50:28+00:00	Cabinet Guard: Condition Monitoring einfach gemacht | aaa Chemnitz 2026	https://www.youtube.com/watch?v=8FMKeeR0-ms

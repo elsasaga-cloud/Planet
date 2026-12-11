@@ -1,4 +1,4 @@
-# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-652 comxus.com · feed_auto · https://comxus.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 11:04:32 +0000	What Is ECMP Routing and How Does It Improve Network Performance?	https://comxus.com/what-is-ecmp-routing-and-how-does-it-improve-network-performance/
 Mon, 07 Dec 2026 11:36:54 +0000	CXL in Data Centres: What Compute Express Link Means for Memory and Server Design	https://comxus.com/cxl-in-data-centres/
 Fri, 04 Dec 2026 11:36:47 +0000	Green Data Centre Networking: How to Improve Energy Efficiency	https://comxus.com/green-data-centre-networking-how-to-improve-energy-efficiency/

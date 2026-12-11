@@ -1,6 +1,6 @@
-# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 2024-10-02	https://www.sisegusa.com/catalogo
-2026-12-08	https://www.sisegusa.com/contactus
+2026-12-11	https://www.sisegusa.com/contactus
 2026-12-04	https://www.sisegusa.com/home
 2026-07-20	https://www.sisegusa.com/quienes-somos
 2025-12-05	https://www.sisegusa.com/quieres-ser-nuestro-distribuidor
@@ -65,12 +65,13 @@
 	https://www.sisegusa.com/shop/pt-hz-600-600-pt-hz-7967
 	https://www.sisegusa.com/shop/tp-eap245-access-point-450mbps-doble-banda-2-4-5-ghz-omada-3006
 	https://www.sisegusa.com/shop/tp-eap620-hd-access-point-ax1800-wireless-dual-band-para-techo-wifi-6-1-puerto-gigabite-rj45-omada-3436
+	https://www.sisegusa.com/shop/ds-3wap6230-ei-access-point-de-techo-wifi-6-3000-mbps-10696
 	https://www.sisegusa.com/shop/ub-nbe-5ac-gen2-access-point-nano-beam-5ghz-nanobeam-ac-19dbi-gen2-7950
 	https://www.sisegusa.com/shop/ub-uk-ultra-access-point-swiss-army-knife-ultra-3748
 	https://www.sisegusa.com/shop/tp-eap225-ou-access-point-tplink-omada-ac1200-gigabit-mu-mimo-ip65-exterior-3065
 	https://www.sisegusa.com/shop/tp-eap225-access-point-tplink-omada-ac1350-wireless-dual-band-para-techo-3064
-	https://www.sisegusa.com/shop/tp-eap625-outdoor-hd-access-point-tplink-omada-ax1800-mbps-wifi-6-dual-band-8176
 	https://www.sisegusa.com/shop/tp-eap623-outdoor-hd-access-point-tplink-omada-ax1800-mbps-wifi-6-dual-band-8747
+	https://www.sisegusa.com/shop/tp-eap625-outdoor-hd-access-point-tplink-omada-ax1800-mbps-wifi-6-dual-band-8176
 	https://www.sisegusa.com/shop/tp-eap615-wall-access-point-tplink-omada-ax1800-wifi-6-dual-band-montaje-en-pared-4487
 	https://www.sisegusa.com/shop/tp-eap653-access-point-tplink-omada-ax3000-wifi-6-dual-band-4255
 	https://www.sisegusa.com/shop/tp-eap650-outdoor-access-point-tplink-omada-ax3000-wifi-6-dual-band-exterior-4117
@@ -88,6 +89,9 @@
 	https://www.sisegusa.com/shop/hw-ap761-access-point-wifi-6-exterior-ax1800-huawei-10070
 	https://www.sisegusa.com/shop/hw-ap673-access-point-wifi-7-alta-densidad-de-techo-13-66gbps-doble-banda-huawei-10466
 	https://www.sisegusa.com/shop/hw-ap371-access-point-wifi-7-de-techo-3-57gbps-doble-banda-huawei-10465
+	https://www.sisegusa.com/shop/hw-ap771-access-point-wifi-7-para-exterior-omnidireccional-360deg-3-57gbps-doble-banda-huawei-10699
+	https://www.sisegusa.com/shop/hw-ap772-access-point-wifi-7-para-exterior-omnidireccional-360deg-6-45gbps-doble-banda-huawei-10700
+	https://www.sisegusa.com/shop/hw-ap772e-access-point-wifi-7-para-exterior-punto-a-punto-6-45gbps-doble-banda-huawei-10701
 	https://www.sisegusa.com/shop/xt-k-cat6-a-cat6-acoplador-utp-en-linea-cat-6-10377
 	https://www.sisegusa.com/shop/hy-ps2023-adaptador-de-voltaje-110vac-5v-2amp-3315
 	https://www.sisegusa.com/shop/hy-ps1014-adaptador-de-voltaje-12v-1amp-3313
@@ -124,9 +128,4 @@
 	https://www.sisegusa.com/shop/ub-am-5g20-90-antena-sectorial-20dbi-5ghz-90deg-2802
 	https://www.sisegusa.com/shop/hy-an0435w09-antena-uhf-de-16cm-para-radio-400-470mhz-3278
 	https://www.sisegusa.com/shop/hy-an0435h13-antena-uhf-de-9cm-para-radio-uhf-400-470mhz-para-radios-bd-y-pd-4209
-	https://www.sisegusa.com/shop/hy-an0485h05-antena-uhf-de-9cm-para-radio-uhf-450-520mhz-para-radios-bd-y-pd-4210
-	https://www.sisegusa.com/shop/hy-an0485h20-antena-uhf-de-9cm-para-radio-uhf-450-520mhz-para-radios-bp-4211
-	https://www.sisegusa.com/shop/hy-an0141h08-antena-vhf-de-12cm-para-radio-136-147mhz-1575mhz-3275
-	https://www.sisegusa.com/shop/hy-an0160h13-antena-vhf-de-15cm-para-radio-146-174mhz-3277
-	https://www.sisegusa.com/shop/hy-an0155h08-antena-vhf-de-20cm-para-radio-136-147mhz-1575mhz-3276
-	https://www.sisegusa.com/shop/zk-zkam10-esclavo-antena
+	https://www.sisegusa.com/shop/hy-an0485h05-antena-uhf-de-9cm-para-radio-uhf-450-520mh

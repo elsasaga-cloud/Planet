@@ -1,4 +1,4 @@
-# SC-2383 3grouterstore.co.uk · feed_auto · https://routerstore.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2383 3grouterstore.co.uk · feed_auto · https://routerstore.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 10:20:44 +0000	New Teltonika Industrial Switches: TSW213, TSW223 and the TSW4 Series	https://routerstore.com/teltonika-tsw213-tsw223-tsw4-series-industrial-switches/
 Mon, 19 Oct 2026 10:44:27 +0000	IoT SIM cards for vending machines: multi-network 4G for cashless and telemetry	https://routerstore.com/iot-sim-cards-for-vending-machines/
 Tue, 06 Oct 2026 13:09:18 +0000	Lift SIM cards: multi-network 4G VoLTE SIMs for lift autodiallers	https://routerstore.com/lift-sim-cards/

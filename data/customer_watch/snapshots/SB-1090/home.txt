@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Grupo Trama Reputale | Agência de Comunicação Corporativa em SP Grupo Trama Reputale | Agência de Comunicação Corporativa em SP
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -103,18 +103,18 @@ Cada Passo Conta
 E Alguns de nossos clientes
 Veja todos os trabalhos
 ' Blog da Trama
+Prêmios
+Grupo Trama Reputale vence Prémios Lusófonos com Castrol
+O case “Onde a paixão acelera” conquista reconhecimento internacional ao conectar a história da Castrol a novas gerações por meio do Marketing de Influência.
+11 dezembro 2026
+Clipping
+Grupo Trama Reputale é destaque na revista Comunicação Corporativa do Valor Econômico
+Leila Gasparindo e Denise Pragana participam da Revista Comunicação Corporativa, publicada pelo Valor Econômico em parceria com a Aberje.
+10 dezembro 2026
 Comunicação Interna
 Comunicação na mesa de decisão: o que muda e quais competências serão decisivas
 O futuro da comunicação corporativa exige mais participação nas decisões das empresas. A partir dos debates dos Comitês da Aberje 2026, conheça as tendências e competências que vão transformar a atuação dos comunicadores, da gestão de crises ao uso da inteligência artificial.
 9 dezembro 2026
-Prêmios
-Grupo Trama Reputale vence Brasil Digital Awards 2026
-Agência conquista prêmio na categoria Gestão de Mídias Sociais com case desenvolvido para a Fundação Grupo Volkswagen, que colocou histórias reais no centro da comunicação sobre mobilidade social.
-8 dezembro 2026
-Criação e Design
-Tendências de design 2027: 7 estilos para inspirar sua marca
-Conheça oito tendências de design gráfico para 2027, da cor do ano Pantone às colagens digitais. Veja como usar essas ideias na comunicação da sua marca.
-4 dezembro 2026
 Veja o blog completo
 Treinamentos em Comunicação Corporativa
 A competência comunicativa é cada vez mais exigida de todos os empregados e, principalmente, das lideranças. Oferecemos um amplo portfólio de treinamentos para melhorar o desempenho comunicacional do seu time. Atuamos com um casting de profissionais (mestres e doutores da USP, Top Voices do LinkedIn) altamente especializado em diversos temas.
@@ -124,7 +124,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-Comments
+Name
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

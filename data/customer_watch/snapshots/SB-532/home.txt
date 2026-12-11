@@ -1,4 +1,4 @@
-# SB-532 eclipsecctv.com · home · https://www.eclipsecctv.com · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-532 eclipsecctv.com · home · https://www.eclipsecctv.com · fetched 2026-12-11T18:24:54Z · HTTP 200
 Eclipse CCTV - HD Security Cameras and CCTV Systems. IP, HD-CVI, HD-SDI, HD-TVI, AHD
 0
 888-422-8826
@@ -122,8 +122,8 @@ Select Options
 Quick View
 ECL-ACC860 Smart Wi-Fi Video Doorbell Access Control Reader
 (0)
-56
-In Stock.
+0
+Back Order.
 Select Options
 Quick View
 Eclipse ESG-IPBL5F4 5MP Starlight HD IP Bullet Camera

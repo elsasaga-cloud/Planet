@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Aktualności | Info | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -419,10 +419,7 @@ Newsletter
 kanały RSS
 Komunikaty wychodzące
 Aplikacje
-10.12.2026
-Poznań Ice Festival nadchodzi
+11.12.2026
+Weekend w Poznaniu
 - czytaj więcej
-Już w weekend, 11-13 grudnia poznański Stary Rynek znów zamieni się w lodową krainę. Do stolicy Wielkopolski przyjadą rzeźbiarze z całego świata, by zaprezentować się na Poznań Ice Festival. Tegoroczna edycja wydarzenia będzie wyjątkowa - impreza odbywa się już po raz 20. Przygotowano wiele niespodzianek.
-Czytaj artykuł
-10.12.2026
-Największe wydarzenie jeźd
+Przed nami kolejny grudniowy weekend w Poznaniu, który zapowiada się pełen kulturalnych wydarzeń i świątecznych atrakcji. W programie znalazły się spektakle teatralne i muzyczne, wystawy, targi rękodzieła oraz jubileuszowa edycja festiwalu rzeźbienia w lodzie. Nie zabraknie propozycji dla miłośników sztuki, rodzin z dziećmi i wszystkich, którzy chcą poczuć atmosferę z

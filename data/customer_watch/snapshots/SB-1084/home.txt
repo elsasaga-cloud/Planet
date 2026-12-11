@@ -1,9 +1,11 @@
-# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1084 targoncavilla.com · home · https://www.frekvent.com/Villa · fetched 2026-12-11T18:24:54Z · HTTP 200
 Targoncavilla - Targonca alkatrész
 Viszonteladói árakért keresse munkatársunkat!
 Érdekel
 Keresés
 Elérhetőség
+HU
+/
 FT (HUF)
 Belépés
 A kosár üres
@@ -210,4 +212,4 @@ Alkatrészcsoport:
 Targoncavilla
 Alkatrésztípus:
 Targoncavilla
-ISO/FEM osztály <p>AZ ISO/FEM osztály határozza meg a villapajzs magasságát, így azt is, hogy melyik villát vagy adaptert lehet felhúzni a v
+ISO/FEM osztály <p>AZ ISO/FEM osztály határozza meg a villapajzs magasságát, így azt is, hogy melyik villát vagy adaptert lehet felhúzn

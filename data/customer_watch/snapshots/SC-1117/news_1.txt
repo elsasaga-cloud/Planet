@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
@@ -26,33 +26,33 @@ Blog SYSCOM
 NAS con IA embebida de UGREEN: el almacenamiento que procesa en tu propia red
 UGREEN trae a SYSCOM dos NAS de 6 bahías con IA local de fábrica: el iDX6011 y el iDX6011 Pro. Hasta 208 TB, doble 10GbE, doble Thunderbolt 4 y un modelo de lenguaje corriendo dentro del equipo, sin nube y sin suscripciones.
 CM
-Cecilia Martinez · hace 2 días
+Cecilia Martinez · hace 3 días
 Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
-Zaira Romero · hace 2 días
-Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
 Zaira Romero · hace 3 días
+Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
+Zaira Romero · hace 4 días
 Almacenamiento Redes e IT
 Serie iDX de UGREEN: dos NAS con IA local, seis bahías y doble 10GbE
-ALBAMARIA MARQUEZ MARQUEZ · hace 5 días
+ALBAMARIA MARQUEZ MARQUEZ · hace 6 días
 Jabra PanaCast U30: la sala pequeña, por fin bien equipada
-Zaira Romero · hace 5 días
+Zaira Romero · hace 6 días
 Iluminación Material Eléctrico
 Iluminación LED en SYSCOM: Lithonia Lighting, Tecnolite, JWJ y EPCOM Industrial
-Jorge Saad · hace 5 días
+Jorge Saad · hace 6 días
 Control de acceso Automatización
 Akubela y Shelly ya son compatibles: domótica y automatización en una sola pantalla
-Jorge Saad · hace 5 días
+Jorge Saad · hace 6 días
 Networking Wireless
 LINKPlanner 6.5.0 de Cambium Networks: qué cambia y cómo migrar tus proyectos de Airspan
-RAFAEL CENICEROS MU&Ntilde;OZ · hace 6 días
+RAFAEL CENICEROS MU&Ntilde;OZ · hace 1 semana
 hikvision Audio e Intercom
 DS-QAPPU1212-N de Hikvision: el DSP que ordena el audio de la sala de juntas
-YOHANA LISSET VALENZUELA BARRIO · hace 6 días
+YOHANA LISSET VALENZUELA BARRIO · hace 1 semana
 Almacenamiento Redes e IT
 Serie DXP de UGREEN: la familia NASync que escala desde tu primera nube privada hasta el almacenamiento empresarial
-ALBAMARIA MARQUEZ MARQUEZ · hace 6 días
+ALBAMARIA MARQUEZ MARQUEZ · hace 1 semana
 Fanvil CA200: compartir pantalla en 4K sin cables, sin software y sin fricción en la sala de juntas
-Adan Corona · hace 6 días
+Adan Corona · hace 1 semana
 Control de acceso M2M Services
 M2MAXS: control de acceso con 4G incluido, sin red, sin software y sin obra
 VICTOR MANUEL VEGA GONZALEZ · hace 1 semana

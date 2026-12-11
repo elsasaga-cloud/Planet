@@ -1,4 +1,4 @@
-# SB-1126 klinger.fi · feed_auto · https://klinger.fi/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1126 klinger.fi · feed_auto · https://klinger.fi/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 06:50:35 +0000	Kokonaisvaltaiset tuotemerkintäratkaisut tuovat huolettomuutta Delipapin tuotantoon	https://klinger.fi/sisallot-ja-uutiset/kokonaisvaltaiset-tuotemerkintaratkaisut-tuovat-huolettomuutta-delipapin-tuotantoon/
 Mon, 23 Nov 2026 06:55:41 +0000	KLINGER Finlandin ja SUL yhteistyö lasten ja nuorten liikunnan hyväksi tuottaa tuloksia	https://klinger.fi/sisallot-ja-uutiset/klinger-finlandin-ja-sul-yhteistyo-lasten-ja-nuorten-liikunnan-hyvaksi-tuottaa-tuloksia/
 Mon, 16 Nov 2026 13:45:40 +0000	Arctic Lion 2026 – KLINGER Finland esittelee koneautomaation ja kamerateknologian ratkaisuja	https://klinger.fi/sisallot-ja-uutiset/arctic-lion-2026-klinger-finland-esittelee-koneautomaation-ja-kamerateknologian-ratkaisuja/

@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -119,6 +119,9 @@ Sale and delivery conditions
 Data protection policy
 For Slovakia and Czech Republic
 NEWS AND ARTICLES
+Fiber Optic Flex Shuffle for High-Density Connectivity
+Flexible optical circuits simplify fiber routing, save space and reduce installation complexity in AI clusters, data centres and other high-density applications.
+Read more
 D38999 Connectors for Defence and Industry
 MIL-DTL-38999 connectors with M29504 optical termini provide rugged fiber optic connectivity for demanding applications in defence, aerospace and industrial environments.
 Read more
@@ -209,5 +212,4 @@ Read more
 Foss Fiber Optics Participates in India–Slovakia Defence Industry Hybrid Seminar
 Foss Fibre Optics took part in the India–Slovakia Defence Industry Hybrid Seminar held on March 11, 2026. The event brought together companies from both countries to present their technologies and explore opportunities for cooperation in the defence sector.
 Read more
-Training at 3M: Expanded Beam Optical 3M™ EBO Connector
-Members of the Foss Fiber Optics team in Slovakia recently participated in specialized training at 3M, focused on the Expanded Beam Optical 3M™ EBO Optical Interconnect solution. The trai
+Training at 3M: 

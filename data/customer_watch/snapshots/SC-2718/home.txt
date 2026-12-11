@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -387,6 +387,34 @@ Precio
 Añadir al carrito
 Nuevo
  Vista rápida
+RG-CS62-48GT4XS
+Switch gestionable Capa 3 48 puertos Gb 4 SFP+ 10G Ruijie Cybrey
+Ruijie Cybrey
+Switch de acceso gestionable capa 3
+48 puertos GE y 4 uplinks SFP+ 10G
+Sin PoE (variante -P con PoE+ 370 W)
+Doble flash, arranque y bin
+Gestión con Cybrey Cloud y CLI
+Precio
+1.879,31 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CS62-48GT4XS-P
+Switch PoE+ Gestionable Capa 3 48 Puertos Gb 4 SFP+ 10G Ruijie Cybrey
+Ruijie Cybrey
+Switch de acceso gestionable capa 3
+48 puertos GE con PoE+ de 370 W
+4 uplinks SFP+ de 1G/2,5G/10G
+Doble flash, arranque y bin
+Gestión con Cybrey Cloud , Web y CLI
+Precio
+2.619,33 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CS62-24GT4XS
 Switch gestionable L3 24 puertos Gigabit y 4 SFP+ 10G Ruijie Cybrey
 Ruijie Cybrey
@@ -453,34 +481,6 @@ Apilamiento VSU de hasta 8 equipos
 Cybrey Cloud, eWeb y CLI
 Precio
 1.453,74 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CR510XS
-Router empresarial Ruijie Cybrey con puertos 2,5G y 10G SFP+
-Gateway multiservicio cloud para PYME
-6 x GE, 2 x 2.5GE y 2 x SFP+ 10G 1U
-Borde WAN multioperador con failover
-SD-WAN y VPN IPsec, SSL y WireGuard
-DPI L7: filtrado de URL y aplicaciones
-Hasta 1500 clientes concurrentes
-Precio
-1.358,40 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS61-10GT2MS-P
-Switch gestionable Ruijie Cybrey 10 puertos Gigabit 8 PoE+ 2 SFP 2,5G
-Ruijie Cybrey
-Switch de acceso gestionable capa 3
-8 de los 10 puertos GE con PoE+
-2 uplinks SFP de 1G/2,5G
-Apilamiento VSU de hasta 8 equipos
-Cybrey Cloud, eWeb y CLI
-Precio
-864,97 €
 
 Añadir al carrito
 Nuevo

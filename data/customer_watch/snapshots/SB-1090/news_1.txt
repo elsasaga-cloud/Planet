@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Blog da Trama | Um canal cheio de Comunicação e Conteúdo Blog da Trama | Um canal cheio de Comunicação e Conteúdo
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -74,6 +74,29 @@ Blog
 Últimas da Trama
 Pesquise no blog
 Todas as categorias
+Imprensa
+Internet
+Diversidade
+Economia
+Educação Corporativa
+Influenciadores Digitais
+Novos clientes
+Cidadania
+Marketing de Influência
+Comunicação Corporativa
+Terceiro Setor
+Digital
+Comunicação Interna
+Branding
+Media Training
+Sem categoria
+Marketing Digital
+Storytelling
+Startups
+Bastidores da Trama
+Logística
+Marketing
+Employer Branding
 Marketing de Busca
 Transporte
 Relações Públicas
@@ -105,70 +128,48 @@ Prêmios
 Inovação
 Indústria
 Cultura Organizacional
+Clipping
 Comunicação
 Petróleo e Gás
 Design da Narrativa
-Imprensa
-Internet
-Diversidade
-Economia
-Educação Corporativa
-Influenciadores Digitais
-Novos clientes
-Cidadania
-Marketing de Influência
-Comunicação Corporativa
-Terceiro Setor
-Digital
+Prêmios Grupo Trama Reputale vence Prémios Lusófonos com Castrol
+O case “Onde a paixão acelera” conquista reconhecimento internacional ao conectar a história da Castrol a novas gerações por meio do Marketing de Influência.
+11 dezembro 2026 | Grupo Trama Reputale
+Clipping
+Grupo Trama Reputale é destaque na revista Comunicação Corporativa do Valor Econômico
+Leila Gasparindo e Denise Pragana participam da Revista Comunicação Corporativa, publicada pelo Valor Econômico em parceria com a Aberje.
+10 dezembro 2026 | Grupo Trama Reputale
 Comunicação Interna
-Branding
-Media Training
-Sem categoria
-Marketing Digital
-Storytelling
-Startups
-Bastidores da Trama
-Logística
-Marketing
-Employer Branding
-Comunicação Interna Comunicação na mesa de decisão: o que muda e quais competências serão decisivas
+Comunicação na mesa de decisão: o que muda e quais competências serão decisivas
 O futuro da comunicação corporativa exige mais participação nas decisões das empresas. A partir dos debates dos Comitês da Aberje 2026, conheça as tendências e competências que vão transformar a atuação dos comunicadores, da gestão de crises ao uso da inteligência artificial.
 9 dezembro 2026 | Leila Gasparindo
 Prêmios
 Grupo Trama Reputale vence Brasil Digital Awards 2026
 Agência conquista prêmio na categoria Gestão de Mídias Sociais com case desenvolvido para a Fundação Grupo Volkswagen, que colocou histórias reais no centro da comunicação sobre mobilidade social.
 8 dezembro 2026 | Grupo Trama Reputale
-Criação e Design
-Tendências de design 2027: 7 estilos para inspirar sua marca
+Criação e Design Tendências de design 2027: 7 estilos para inspirar sua marca
 Conheça oito tendências de design gráfico para 2027, da cor do ano Pantone às colagens digitais. Veja como usar essas ideias na comunicação da sua marca.
 4 dezembro 2026 | Grupo Trama Reputale
 Prêmios
 Grupo Trama Reputale é Agência de Relações Públicas do Ano 2026
 Agência conquista o Prêmio Conrerp 2026 com case desenvolvido em parceria com o UNICEF para ampliar a cobertura jornalística sobre os direitos de crianças e adolescentes.
 3 dezembro 2026 | Grupo Trama Reputale
-Marketing Digital Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
+Marketing Digital
+Ser encontrado ou ser citado? O que três IAs revelaram sobre SEO e reputação digital
 A busca com IA está mudando como as pessoas encontram informações sobre marcas. Entenda como SEO, AEO e GEO se complementam e o que sua empresa pode fazer para melhorar sua visibilidade e garantir informações claras e confiáveis nas respostas das IAs.
 30 novembro 2026 | Isadora Toledo
 Prêmios
 Grupo Trama Reputale é finalista do Brasil Digital Awards 2026
 Case desenvolvido com a Fundação Grupo Volkswagen concorre na categoria Gestão de Mídias Sociais, com uma estratégia que ampliou a visibilidade da mobilidade social e o acesso a oportunidades.
 23 novembro 2026 | Grupo Trama Reputale
-Comunicação Interna
-Diversidade nas empresas: o papel da Comunicação Interna
+Comunicação Interna Diversidade nas empresas: o papel da Comunicação Interna
 Grandes empresas estão revendo suas políticas de diversidade e inclusão. Como a Comunicação Interna pode ajudar a proteger esses compromissos e fortalecer a cultura organizacional?
 16 novembro 2026 | Michel Baptista
-Inteligência Artificial
-Business Hub: ChatGPT agora permite que empresas gerenciem um perfil de marca
-OpenAI lança o Business Hub, ferramenta que permite atualizar informações corporativas e acompanhar como empresas aparecem na plataforma. Entenda o impacto para a reputação digital.
-13 novembro 2026 | Grupo Trama Reputale
-Digital Foi feito por IA? O que o AI slop revela sobre a comunicação da sua empresa
-O excesso de conteúdo gerado por inteligência artificial já afeta a confiança nas marcas. Entenda os limites da detecção e por que a criatividade humana ganha importância nesse cenário.
-12 novembro 2026 | Veridiana Augusto dos Santos
 Anteriores
 Próximos
 Receba o boletim diálogos
 Newsletter semanal com curadoria de conteúdo desenvolvida por nós. Uma visão integrada e de futuro da comunicação. Assine.
-URL
+LinkedIn
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *
@@ -178,7 +179,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-X/Twitter
+Instagram
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

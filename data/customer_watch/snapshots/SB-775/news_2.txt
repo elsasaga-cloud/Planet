@@ -1,4 +1,4 @@
-# SB-775 patton.com · news_2 · https://www.patton.com/press/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-775 patton.com · news_2 · https://www.patton.com/press/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Patton - Press Room
 Toggle navigation
 COMPANY
@@ -49,6 +49,7 @@ PoE Extenders
 xDSL Products | DSL Modems, DSL VoIP, DSL Router Modems
 Routers
 Dial-Up Access
+Passive Optical Networking
 All Products
 Industrial Connectivity
 Industrial PoE Products
@@ -123,9 +124,9 @@ Home
 >
 News Room
 Latest News
-New STM-1 Module Expands Patton's Portfolio of TDM-over-IP SFP Solutions
-New ForeFront FF-STM1-SFP from PATTON delivers carrier-grade STM-1/OC-3 migration to packet networks in a module th. . .
-12.9.2026
+Patton Expands TDM-over-IP Portfolio with STM-1/OC-3 Gateway in an SFP Module
+Patton's new ForeFront FF-STM1-SFP module enables cost-effective migration of legacy SONET/SDH services to modern p. . .
+12.11.2026
 Patton Delivers TDM-over-IP Technology in an SFP Module, Preserving Mission-Critical T1/E1 Services
 Announcing Pattons new ForeFront FF-T1E1-SFP module that empowers carriers, mobile operators, utilities, and missi. . .
 10.28.2026
@@ -288,4 +289,4 @@ SmartLink M-ATA • 319-kbyte • JPEG • RGB
 SmartLink M-ATA • Top • 1340-kbyte • JPEG • RGB
 SmartLink M-ATA • 479-kbyte • JPEG • RGB
 SmartNode 4524 • Front/Rear • 1050-kbyte • JPEG • RGB
-SmartNode 4960 • Front/Rear • 671
+

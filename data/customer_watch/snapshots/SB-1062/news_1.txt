@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -176,12 +176,18 @@ Partner Stories
 Business Hacks
 Success Stories
 Loading...
-1828 result(s)
+1830 result(s)
 Loading...
-1828 result(s)
+1830 result(s)
+Business Hacks
+How to Migrate Data from Excel and Accounting Software to Odoo Safely Without Discrepancies
+December 10, 2026
+Business Hacks
+How to Do Your Inventory with Barcodes in Odoo?
+December 10, 2026
 Customer Reviews
 RENUBOX and Odoo: building a single source of truth
-December 9, 2026
+December 10, 2026
 Business Hacks
 Connecting Sales, Inventory, and Accounting in Odoo: Data Flows and Reconciliation for Vietnamese Businesses
 December 9, 2026
@@ -208,12 +214,6 @@ Proingenieros Connects Engineering and Construction Operations with Odoo
 December 3, 2026
 Customer Reviews
 Powering Skilled Trades Education: How North Park Innovations Group Uses Odoo
-December 3, 2026
-Odoo News
-CGI and Odoo Join Forces to Support the Digital Transformation of Small and Medium-Sized Businesses in Germany
-December 3, 2026
-Customer Reviews
-From homemade ERP to centralized management system: Laboratoire Lips France's digital transformation with Odoo
 December 3, 2026
 1
 2

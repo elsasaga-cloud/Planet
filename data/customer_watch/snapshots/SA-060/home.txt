@@ -1,9 +1,9 @@
-# SA-060 gofiberx.com · home · https://gofiberx.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-060 gofiberx.com · home · https://gofiberx.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Homepage | FiberX
 Skip links
 Skip to primary navigation
 Skip to content
-li > a"}'> Home
+li > a", "trackWindowScroll": true}'> Home
 Enterprise
 Dedicated Internet Access (DIA)
 MPLS Transport

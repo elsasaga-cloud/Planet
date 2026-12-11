@@ -1,4 +1,4 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-10T17:00:03Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-11T18:24:54Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
@@ -129,12 +129,12 @@ Server e Workstation Rugged 88
 HMI e Panel PC
 Monitor industriali e rugged, panel PC, tastiere, consolle e cassetti KVM da rack.
 Monitor Industriali 197
-Panel PC Industriali 159
+Panel PC Industriali 173
 Monitor Rugged 35
 Monitor Industriali 197
-Panel PC Industriali 159
+Panel PC Industriali 173
 Monitor Rugged 35
-482 prodotti →
+496 prodotti →
 Schede e Moduli
 VME, OpenVPX, CompactPCI, COM e mezzanine: l'embedded scheda per scheda.
 Moduli Mezzanine 210

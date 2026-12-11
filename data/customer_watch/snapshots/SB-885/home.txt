@@ -1,4 +1,4 @@
-# SB-885 riverplus.com · home · https://riverplus.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-885 riverplus.com · home · https://riverplus.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Riverplus 20th - Leading in Digital and Industry 4.0 Solutions
 Skip to content
 Close
@@ -424,11 +424,11 @@ ARCHMI812 12.1" Intel® Celeron® N2930 RAM 4GB / SSD 512GB / Windows 10 IoT Pan
 Add To Cart
 Sale Off
 ARCHMI812 12.1" Intel® Celeron® N2930 RAM 8GB / SSD 128GB / Wi-Fi / Windows 10 IoT Panel PC
-36,900.00 ฿
+39,290.00 ฿ 36,900.00 ฿
 Add To Cart
 Sale Off
 NISE 107-E3930 Atom® x5-E3930 Dual Core RAM 4GB / SSD 128GB Fanless System without OS
-15,500.00 ฿
+17,000.00 ฿ 15,500.00 ฿
 Add To Cart
 Sale Off
 ARCHMI-810 N2930/RAM8/SSD128GB/1280x800 Panel PC
@@ -441,4 +441,4 @@ Best seller Product
 ที่เราคัดสรรมารอให้คุณได้เป็นเจ้าของ
 View all Solution
 Sale Off
-Teltonika RUT200 — Industrial 4G LTE Rout
+Teltonika RUT200 

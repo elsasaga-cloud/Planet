@@ -1,4 +1,2 @@
-# SB-255 switchtek · sitemap · https://www.switchtec.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 403
-Azure WAF
-An unexpected error occured.
-20261210T170618Z-18675555bc9rw9mnhC1CO17nen0000001c80000000000v5s
+# SB-255 switchtek · sitemap · https://www.switchtec.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
+

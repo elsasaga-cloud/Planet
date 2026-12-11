@@ -1,4 +1,5 @@
-# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+Wed, 09 Dec 2026 14:02:32 +0000	Cassetto ottico estraibile MPO/MTP rack 19″ 1U per 4 moduli | 4Net	https://www.4power.it/cassetto-ottico-mpo-mtp-rack-19-1u-4-moduli/
 Mon, 12 Oct 2026 23:43:28 +0000	4Net 4N-WSG24P2F: switch PoE Web Smart 24 porte Gigabit, 2 SFP, 300 W	https://www.4power.it/4n-wsg24p2f-switch-web-smart-24p1000-poe-8023at-300w-2p1000-sfp/
 Sat, 26 Sep 2026 07:29:04 +0000	PLANET CB-QSFP100G-5M: cavo DAC QSFP28 100G da 5 m	https://www.4power.it/planet-cb-qsfp100g-5m-cavo-dac-100g/
 Sat, 26 Sep 2026 07:28:35 +0000	PLANET CB-QSFP100G-3M: cavo DAC QSFP28 100G da 3 m	https://www.4power.it/planet-cb-qsfp100g-3m-cavo-dac-100g/
@@ -8,4 +9,3 @@ Fri, 25 Sep 2026 21:19:40 +0000	Eurogroup Micro Pro LCD 1000: UPS 1000 VA / 600 
 Fri, 25 Sep 2026 21:19:40 +0000	Eurogroup Micro Pro LCD 1200: UPS 1200 VA / 720 W | MLPMM120010T	https://www.4power.it/eurogroup-micro-pro-lcd-1200-ups-1200va/
 Fri, 25 Sep 2026 21:19:39 +0000	Eurogroup Micro Pro LCD 850: UPS 850 VA / 480 W | MLPMM085010T	https://www.4power.it/eurogroup-micro-pro-lcd-850-ups-850va/
 Fri, 25 Sep 2026 21:19:38 +0000	Eurogroup Micro Pro LCD 650: UPS 650 VA / 360 W | MLPMM065010T	https://www.4power.it/eurogroup-micro-pro-lcd-650-ups-650va/
-Fri, 25 Sep 2026 20:54:23 +0000	Eurogroup Micro 650: UPS 650 VA / 360 W | MCRMM065010T	https://www.4power.it/ups-micro-650-potenza-nominale-650va/

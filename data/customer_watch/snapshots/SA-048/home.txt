@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 November 2026
@@ -271,6 +271,16 @@ Save:$340
 Sold: 0
 Available: 95
 SALE
+42%
+Quick View
+Wishlist
+Add to cart
+Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
+⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
+Save:$205
+Sold: 0
+Available: 8
+SALE
 29%
 Quick View
 Wishlist
@@ -290,16 +300,6 @@ Linksys – EA7300-ME AC1750 Dual-Band MU-MIMO Gigabit WiFi Router
 Save:$219
 Sold: 0
 Available: 15
-SALE
-42%
-Quick View
-Wishlist
-Add to cart
-Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
-⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
-Save:$205
-Sold: 0
-Available: 8
 SALE
 56%
 Quick View
@@ -362,69 +362,37 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-COMMSCOPE NETCONNECT Category 6 U/UTP Cable, LSZH, white jacket, 4 pair count, 1000 ft (305 m) length
-⃁ 1,290.00 Original price was: ⃁1,290.00. ⃁ 860.00 Current price is: ⃁860.00.
+COMMSCOPE – NETCONNECT RJ45 Patch Cord, category 6, U/UTP, LSZH, 1M , White
+⃁ 30.00
 Copper
-RAMCRO – Security & Amp; Sound 3 Conductor 22 AWG BC Riser
+RAMCRO – Security & Amp; Sound (#22-8c BC CMR)
 Copper
-Honeywell – NB-0007/C6 LJU6C RJ45 Cat6 UTP Data Module
+DATWYLER – 1411153 Cat.6A Shielded RJ45 Keystone Module ? Toolless Termination
+⃁ 24.00
 Copper
-SIEMON – Z-max 6A shielded (s/ftp) double-ended stranded modular cord clear boot T568A/B CM/ LS0H
+RAMCRO – R1193 MOD-BUS Data Cable ? 1 Pair, 18 AWG, Shielded, PVC Jacket
+⃁ 960.00
 Copper
-HUBBELL – 1-Punch Punch Down Tool with Interchangeable Head & Blades (Pack of 25)
-⃁ 300.00
+HUBBELL – NEXTSPEED Cat6 UTP Patch Cord, RJ45 to RJ45, 24 AWG, Blue
 Copper
-COMMSCOPE – 1572A Category 6 F/UTP Outdoor Filled Cable, 23 AWG, 4-Pair, Black, 305 m Reel
-⃁ 1,800.00
+COMMSCOPE – GigaSPEED X10D? 360GS10E Solid LSZH CAT6A Patch Cord, WHITE, 10 FT (3M)
+⃁ 109.14
 Copper
-LEVITON – 49255-H48 Flat QUICKPORT? Patch Panel, 48-Port, 2RU, Black with Cable Management Bar
-⃁ 702.00
+LEVITON Atlas-X1 Shielded QuickPort Jack ? Cat 6A, Green
+⃁ 150.00
 Adaptors
-TP-Link – UB400 Bluetooth 4.0 Nano USB Adapter
-⃁ 35.00 Original price was: ⃁35.00. ⃁ 31.50 Current price is: ⃁31.50.
+HOME BEST – 13A Adaptor
+⃁ 28.00
 Cabinet Accessories
-COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
-⃁ 105.00
+LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
 CCTV
-VIVOTEK – CC9381-HV-V2
-⃁ 2,681.00
+VIVOTEK – AO-004 M12(D Code 4-Pin Male) to RJ45 Cable (60cm)
+⃁ 45.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
-Cabinet Accessories
-CABCOMM 1U Solid 19″ Rack Blank Panel
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
-⃁ 160.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM 2U Solid 19 inch Rack Blank Panel
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-Cisco – CP-PWR-CORD-UK UK Power Cord for Cisco IP Phones and Network Devices
-⃁ 12.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-LEVITON – 41AB2-1F4 – Giga Max Cat 5e 110-Style Wall-Mount Wiring Block Kit
-Quick View
-Wishlist
-Add to cart
 Cabinet Accessories
 CABCOMM Fixed Shelf for 1000mm Depth rack
 Quick View
@@ -438,6 +406,41 @@ Add to cart
 Cabinet Accessories
 LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
 ⃁ 360.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM Fixed Shelf for 800mm Depth rack
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
+⃁ 100.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+JUNIPER NETWORKS – Rack Mount Kit – 19″ PSU Tray Only
+⃁ 750.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM Sliding shelf For 1000mm
+⃁ 320.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM – 19″ Fixed Shelf, 450mm Depth, Perforated Steel Design
+⃁ 66.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
+⃁ 128.00
 Quick View
 Wishlist
 Add to cart
@@ -496,73 +499,71 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-QNO-7010R
-⃁ 480.00
+QNO-6072R
+⃁ 634.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – CU9171-H Pinhole Network Camera
-⃁ 836.00
+VIVOTEK – SD9384-EHL 5MP AI PTZ Camera
+⃁ 9,075.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-71E Outdoor Conduit Box
-⃁ 90.00
+VIVOTEK – AM-71C Waterproof Junction Box
+⃁ 180.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-221 Gooseneck Mounting Bracket
-⃁ 652.50
+VIVOTEK – AM-21P Easy Installation Wall Mount Bracket
+⃁ 817.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – FD837-HTV 5MP AI Outdoor Fixed Dome Network Camera with Motorized Varifocal Lens & 50m IR
-⃁ 1,785.50
+CP PLUS – CP-URC-DC51PL3C 5MP IR Analog HD Dome Camera
 Quick View
 Wishlist
 Add to cart
 CCTV
-XRN-410S
-⃁ 3,365.00
+XRN-810S
+⃁ 3,720.00
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-HUAWEI – 2*GE combo WAN 8*GE LAN 2*USB 2*SIC
-⃁ 2,735.00
+HUAWEI – 1*GE WAN 4*GE LAN (PoE+ 50W)
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
-⃁ 2,133.00
+Huawei – eKitEngine AP361 Access Point
+⃁ 400.00 Original price was: ⃁400.00. ⃁ 238.20 Current price is: ⃁238.20.
+Quick View
+Wishlist
+Add to cart
+Accessories
+Huawei – SFP+STACK-CU0M5 0.5m Dedicated Stack Cable
+⃁ 255.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – S-SFP-GE-LH40-SM1310 1000BASE-EX Single-Mode Fiber Optic Transceiver Module
+Huawei eKitEngine – AP771 Outdoor Wi-Fi 7 Access Point
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AP673 Wi-Fi 7 Access Point
-⃁ 1,582.00 Original price was: ⃁1,582.00. ⃁ 769.72 Current price is: ⃁769.72.
+Huawei eKitEngine – AP572 Indoor Wi-Fi 7 Dual-Radio Access Point
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S530-48ST4XE Managed Layer 3 Enterprise Fiber Switch
-Quick View
-Wishlist
-Add to cart
-Equipment’s
-Huawei – Data Communication, S310-48P4S, S310-48P4S, S310-48P4S
-⃁ 3,518.00
+Huawei – L2+ (static route), 24*10/100/1000BASE-T ports
+⃁ 1,500.00
 Quick View
 Wishlist
 Add to cart

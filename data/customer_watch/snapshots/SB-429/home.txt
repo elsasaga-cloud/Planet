@@ -1,4 +1,4 @@
-# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wir sind Experte für Automatisierungslösungen | Murrelektronik
 Kundenportal
 Start
@@ -106,7 +106,13 @@ zurück
 Kontakt
 Adressen & Kontakte
 Onlineshop
-Enter the bold side of automation
+DECENTRALIZED AUTOMATION WITH VARIO-X Maschinen­design neu denken
+Mit Vario-X denken Sie Ihre Architektur konsequent von der Maschine aus: dezentral, modular und offen.
+Mehr erfahren
+uKonn-X Creaited Electrical Design,
+Reimagined
+Mit der digitalen Lösung uKonn-X Creaited wird aus Ihren Maschinenanforderungen in wenigen Minuten ein regelbasiert erzeugtes Installationskonzept.
+Mehr erfahren
 Dezentrale Automatisierung ist der Weg zur einfacheren Maschine. Und Sie funktioniert am besten als System: wenn maßgeschneiderte Installationskonzepte, vollelektrische, steckfertige Lösungen, Software und geführte Installation zusammenspielen. Und weil jede Maschine anders ist, helfen Beratung und digitale Werkzeuge dabei, aus der ersten Anforderung eine Lösung zu entwickeln, die zur Maschine passt — und sicher in Betrieb geht. Wenn die Maschine läuft, sorgen Service und digitale Transparenz dafür, dass sie auch im laufenden Betrieb verstanden, gewartet und weiter verbessert werden kann.
 26
 Niederlassungen
@@ -117,23 +123,6 @@ EXPERTEN
 50
 Länder
 Lernen Sie uns kennen
-Be part of our GreenXperience
-Wir laden Sie herzlich ein, unsere GreenXperience hautnah in unserem Headquarter in Oppenweiler zu erleben. Entdecken Sie unsere dezentralen Automatisierungslösungen interaktiv, praxisnah und in entspannter Atmosphäre. Interessiert? Dann melden Sie sich jetzt für einen unverbindlichen Termin bei uns an!
-Details zu Ihrer Anfrage
-Firma
-Telefonnummer
-E-Mail
-Beschreibung Ihres Anliegens
-Absenden
-Details zu Ihrer Anfrage
-Firma
-Telefonnummer
-E-Mail
-Beschreibung Ihres Anliegens
-Absenden
-GreenXperience on the road
-Keine Zeit für die Messe? Wir kommen zu Ihnen!
-Erleben Sie unsere Lösungen unkompliziert bei sich vor Ort. Mit unseren voll ausgerüsteten Solution Vans kommen wir direkt zu Ihnen. Ein Parkplatz und ein Stromanschluss reichen völlig aus – den Kaffee bringen wir mit.
 Messen und Events
 News Neuigkeiten rund um Automatisierung mit Murrelektronik
 28.11.2026

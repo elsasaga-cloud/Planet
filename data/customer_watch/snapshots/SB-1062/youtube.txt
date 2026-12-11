@@ -1,6 +1,8 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-11T18:24:54Z · HTTP 200
+2026-12-11T12:30:38+00:00	La méthode Quickstart | Odoo Essentials	https://www.youtube.com/watch?v=szU7rQAIGn4
+2026-12-10T19:30:08+00:00	Analyse du marché Odoo pour Quebec	https://www.youtube.com/watch?v=9aTE_zPelDs
+2026-12-10T17:18:26+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4
 2026-12-10T15:30:25+00:00	Odoo Insider - Session Questions-Réponses en direct - FR	https://www.youtube.com/watch?v=ftnCqEJi1TU
-2026-12-01T07:58:08+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4
 2026-12-10T11:26:10+00:00	Webinar - Le novità di Odoo 20: Sito Web & E-Commerce	https://www.youtube.com/watch?v=npND6kGJcWA
 2026-12-10T10:42:29+00:00	Odoo Insider - Regular Live Q&A with Richard	https://www.youtube.com/watch?v=SPvMmMbWag0
 2026-12-10T07:37:19+00:00	Odoo Insider Live Tech Q&A - Focus on OWL 3 with Armin	https://www.youtube.com/watch?v=I-FPjioR1kc
@@ -12,5 +14,3 @@
 2026-12-09T12:58:19+00:00	Odoo Insider Tech Live Q&A : What's Slowing Down Your Odoo Code?	https://www.youtube.com/watch?v=CSqYfojjLHk
 2026-12-09T12:50:11+00:00	Odoo Insider - Live Q&A - First 2027 session with Antoine 🥳	https://www.youtube.com/watch?v=7z0mDEJSdpM
 2026-12-09T11:15:14+00:00	Webinar - Odoo 20 - Was ist neu in den Dienstleistungsapps?	https://www.youtube.com/watch?v=lydR7q-n-wE
-2026-12-09T07:02:20+00:00	Webinaire - Explorez Odoo Événements et Rendez-vous	https://www.youtube.com/watch?v=y1c0d-DUajM
-2026-12-08T19:52:34+00:00	Marktanalyse van Odoo voor het Nederlands Caribisch gebied	https://www.youtube.com/watch?v=OmYyYBiUsJY

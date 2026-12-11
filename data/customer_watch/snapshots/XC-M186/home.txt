@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-10T17:00:03Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-11T18:24:54Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -319,6 +319,7 @@ Network Optix
 Raytec
 RISCO
 Seagate
+SEWOSY
 Tecnovideo
 TVT
 VDL Masten
@@ -1232,11 +1233,6 @@ At Network Optix, video management goes beyond technology alone.
 A redesigned SmartSD website
 Discover the latest features of the SmartSD website: simplified navigation, an improved search function, the Athéna chatbot, and easy access to your personal My SmartSD account.
 SmartSD trainings
-Axis Webinars
-11 December
-@ Online
-15 December
-@ Online
 Acre ACTpro Access Control
 14 December
 @ SmartSD Merchtem (BE)
@@ -1269,6 +1265,11 @@ Ajax Hands-On Training
 @ SmartSD Merchtem (BE)
 11 March
 @ SmartSD Portet-sur-garonne (FR)
+Axis Webinars
+11 December
+@ Online
+15 December
+@ Online
 Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 16 December
 @ SmartSD Breda (NL)
@@ -1286,15 +1287,11 @@ Bandit Fog Generators
 18 December
 @ SmartSD Breda (NL)
 Dahua Basic Training & Hands-on
-10 December
-@ SmartSD Saint-herblain (FR)
 5 January
 @ SmartSD Breda (NL)
 4 February
 @ SmartSD Saint-herblain (FR)
 2N CIP Certified Training
-10 December
-@ SmartSD Merchtem (BE)
 12 January
 @ SmartSD Breda (NL)
 Akuvox Intercom Basics
@@ -1351,4 +1348,7 @@ Contact and Our stores
 Overview of our branches and contact form
 About SmartSD
 Management
-Jo
+Jobs
+Terms of sale
+Netherlands - SmartSD BV (NL)
+BeLux - SmartSD NV/SA (N

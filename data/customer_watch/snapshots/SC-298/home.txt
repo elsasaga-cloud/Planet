@@ -1,7 +1,2 @@
-# SC-298 miro.co.za · home · https://miro.co.za/ · fetched 2026-12-10T17:00:03Z · HTTP 503
-Our new website is almost here | MiRO
-Launching soon
-Our new website is almost here
-We are putting the finishing touches to the new MiRO website and will open it very soon. Thank you for your patience. In the meantime, our team is ready to help by phone or email.
-This page refreshes by itself
-Call us on +27 12 657 0960 or email sales@miro.co.za
+# SC-298 miro.co.za · home · https://miro.co.za/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+MiRO | Data Networking and Wireless IP Convergence Distributor

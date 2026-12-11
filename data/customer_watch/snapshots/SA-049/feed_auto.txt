@@ -1,2 +1,2 @@
-# SA-049 iotsistem.com · feed_auto · https://www.iotsistem.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-049 iotsistem.com · feed_auto · https://www.iotsistem.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Sat, 18 Mar 2017 19:07:14 +0000	Yeni sitemiz yayında !	https://www.iotsistem.com/yeni-sitemiz-yayinda/

@@ -1,4 +1,4 @@
-# SB-256 tvprzemyslowa.pl · home · https://uniforce.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-256 tvprzemyslowa.pl · home · https://uniforce.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Uniforce - Elektroniczne systemy zabezpieczeń i drony
 zł
 Język i waluta:
@@ -6,7 +6,7 @@ pl | zł
 Dostawa do:
 Polska
 Waluta zł
-EUR (1 zł = 0.2246EUR)
+EUR (1 zł = 0.2233EUR)
 Zastosuj zmiany
 Zaloguj się Listy zakupowe 0
 Dodaj do nich produkty, które lubisz i chcesz kupić później.
@@ -78,6 +78,10 @@ Zaloguj się Zarejestruj się Sprawdź status zamówienia
 Uniforce
 Dostarczamy nowoczesne rozwiązania z zakresu elektronicznych i optoelektronicznych systemów zabezpieczeń, bezzałogowych systemów latających (UAV), analityki obrazu oraz taktycznych systemów wizyjnych.
 Aktualności
+2026-12-11
+Uniforce dostarczy systemy na uwięzi dla Wojska Polskiego
+Na podstawie umowy zawartej z 21 Bazą Lotnictwa Taktycznego w Świdwinie, Uniforce dostarczy dla Wojska Polskiego bezzałogowe systemy powietrzne na uwięzi Fotokite Sigma+. To kolejna umowa, jaką Uniforce realizuje na potrzeby wojska.
+Czytaj więcej
 2026-11-26
 Wieża do monitoringu, drony i systemy monitoringu na Security Expo 2026
 Już w przyszłym tygodniu będziemy na Warsaw Security Expo – specjalistycznych targach branży systemów zabezpieczeń i ochrony, organizowanych w Ptak Warsaw Expo, największym centrum targowym w Europie Środkowej.
@@ -97,10 +101,6 @@ Czytaj więcej
 2026-07-06
 MRM2-10AI: nowy dron Orqi oferuje funkcje AI oraz łączy sterowanie radiowe i światłowodowe
 Orqa, wiodący europejski projektant i producent dronów wytwarzanych bez wykorzystania chińskich komponentów, ogłosił wprowadzenie na rynek modelu MRM2-10AI; to wariant modelu MRM2-10, zaprojektowany z myślą o warunkach panujących na polu walki oraz realiach współczesnej wojny elektronicznej.
-Czytaj więcej
-2026-06-17
-Zapraszamy na Granice 2026
-Już w przyszłym tygodniu w Lublinie będzie okazja, by zapoznać się z wybranymi produktami z oferty Uniforce. Na Targach Ochrony Granic GRANICE 2026 zaprezentujemy m.in. drona Martlet NXT, charakteryzującego się wyjątkowo długim, ok. 2-godzinnym, czasem lotu.
 Czytaj więcej
 Kontakt
 Kariera

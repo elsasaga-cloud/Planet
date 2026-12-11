@@ -1,4 +1,4 @@
-# SB-804 bm-switch.com · news_1 · https://bm-switch.com/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-804 bm-switch.com · news_1 · https://bm-switch.com/blog/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Blog – All about bare metal switches
 Skip to content
 Shop

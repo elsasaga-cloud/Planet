@@ -1,4 +1,4 @@
-# SC-2941 digitx.it · home · https://www.digitx.it/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-2941 digitx.it · home · https://www.digitx.it/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 DigitX - Soluzioni per l'Elettronica Industriale
 [0]
 Wishlist
@@ -109,7 +109,7 @@ Alimentatori Mean Well
 SPEDIZIONI
 GRATUITE
 DigitX ti offre la consegna gratuita
-per gli ordini superiori a €79,00 + iva
+per gli ordini superiori a €150,00 + iva
 solo per ordini effettuati online escluso gli Armadi Rack
 Novità
 Armadi Rack Personalizzati: Allestimenti e Soluzioni su Misura

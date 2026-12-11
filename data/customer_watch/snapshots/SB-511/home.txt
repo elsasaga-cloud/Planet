@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -101,12 +101,12 @@ USB
 넥시 SATA1 -자 락형 사타케이블
 상품요약정보 : 0.3M 0.5M 1M
 판매가 : 270원
-넥시 USB 3.1 C타입 to HDMI MHL 케이블
-상품요약정보 : 1.8M, 3M
-판매가 : 10,700원
 넥시 HDMI 케이블 V2.1
 상품요약정보 : 0.5M, 1M, 1.5M, 2M, 3M, 5M
 판매가 : 2,350원
+프린터 케이블 USB 2.0 프린트 연결선 B타입 연장
+상품요약정보 : 0.3M, 0.6M, 1.2M, 1.8M, 3M, 5M
+판매가 : 560원
 CAT6 UTP 1G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
 상품요약정보 : 1M, 2M, 3M, 5M, 10M, 15M, 20M, 30M
 판매가 : 680원

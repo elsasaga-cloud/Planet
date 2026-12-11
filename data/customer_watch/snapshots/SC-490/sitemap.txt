@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 2021-05-05	https://www.hattelandtechnology.com/blog/why-more-and-more-marine-businesses-are-opting-for-one-stop-shop-technology-suppliers
 2023-06-28	https://www.hattelandtechnology.com/news/merger-announcement-1
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
@@ -24,7 +24,6 @@
 2025-01-07	https://www.hattelandtechnology.com/blog/3d-videoanalyse-l%C3%B8fter-trafikksikkerheten-i-norske-tunneler-opp-til-et-nytt-niv%C3%A5
 2026-11-17	https://www.hattelandtechnology.com/view_product/ld-001_accessory_491
 2025-01-22	https://www.hattelandtechnology.com/blog/meet-mehdi-our-man-in-the-mediterranean
-2026-11-03	https://www.hattelandtechnology.com/markets/defence/command-and-control
 2026-03-27	https://www.hattelandtechnology.com/markets/augmented-reality
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020589_accessory_500
 2023-06-29	https://www.hattelandtechnology.com/news/organizational-change-information
@@ -132,4 +131,5 @@
 2026-11-13	https://www.hattelandtechnology.com/view_product/ht20370_computer_419
 2023-06-29	https://www.hattelandtechnology.com/news/visions-short-news-2
 2026-11-03	https://www.hattelandtechnology.com/view_product/hd-43t40-mvd-d_monitor_544
-2026-11-16	https://www.hattelandtechnology.com/view_product/hd-15t26-
+2026-11-16	https://www.hattelandtechnology.com/view_product/hd-15t26-mmc_panel-computer_524
+2026-11-16	https://www.hattelandtechnology.com/view_product/

@@ -1,4 +1,4 @@
-# SC-382 securitywarehouse.co.za · feed_auto · https://securitywarehouse.co.za/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-382 securitywarehouse.co.za · feed_auto · https://securitywarehouse.co.za/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 09 Dec 2026 07:09:00 +0000	Important Notice about Repairs	https://securitywarehouse.co.za/blog/important-notice-about-repairs/
 Wed, 02 Dec 2026 07:57:13 +0000	Our December Trading Hours	https://securitywarehouse.co.za/blog/our-december-trading-hourse/
 Wed, 25 Nov 2026 07:07:36 +0000	We’ve Got You Covered! Complete Solution Design, Setup & Training!	https://securitywarehouse.co.za/blog/weve-got-you-covered-complete-solution-design-setup-training-3/

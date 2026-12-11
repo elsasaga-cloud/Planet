@@ -1,4 +1,4 @@
-# SB-070 neowine · news_2 · https://neowine.com/bbs/board.php?bo_table=neowine · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-070 neowine · news_2 · https://neowine.com/bbs/board.php?bo_table=neowine · fetched 2026-12-11T18:24:54Z · HTTP 200
 Press 1 페이지 | neowine
 Company Logo
 cha
@@ -10,7 +10,6 @@ Location
 Product
 ALPU
 DALPU
-MCU
 AI Solution
 R&D Projects
 Business
@@ -49,28 +48,28 @@ Press 목록
 작성자
 45
 지디넷 | "스마트폰으로 번호판 0.1초내 판독"...네오와인, '누구차' 앱 개발
-2일 전
-21
+3일 전
+25
 neowine
 44
 보안뉴스 | 네오와인, 복제 방지 칩으로 대만 시장 공략 나서
 26.06.08
-808
+811
 neowine
 43
 전자신문 | 이효승 한국시스템반도체협동조합 이사장 “국방반도체, K팹리스 키우는 마중물”
 26.02.24
-1331
+1332
 neowine
 42
 전자신문 | 40나노 파운드리, 늦었지만 반드시 가야 할 길
 26.01.07
-1521
+1524
 neowine
 41
 아이뉴스24 | 제3회 팹리스인의 날 기념식 '네오와인' 성남시장 표창
 25.12.02
-1460
+1463
 neowine
 40
 디일렉 | (방송본) 대한민국 AI 반도체, 이렇게 가면 망합니다
@@ -90,12 +89,12 @@ neowine
 37
 지디넷 | 네오와인, 엔비디아 쿠다 필요없는 NPU 선보여
 24.10.29
-2463
+2464
 neowine
 36
 전자신문 | 시스템반도체 후발주자 韓, 'MPCs' 도입 시급
 24.07.11
-3005
+3006
 neowine
 35
 지디넷 | 네오와인, 서울대 차세대반도체혁신융합대학과 챗GPT 활용 교육 수행

@@ -1,4 +1,4 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-11T18:24:54Z · HTTP 200
 10.12.2026 09:26:40	Austin Hughes IPDU 16A, 400V 3-fas, Blå	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_b/austin-hughes-ipdu-16a-400v-3-fas-bl%c3%a5-24xcombo-c13-c19-iec60309-3m
 10.12.2026 09:23:01	Austin Hughes IPDU 16A, 400V 3-fas, Red	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_r/austin-hughes-ipdu-16a-400v-3-fas-red-24xcombo-c13-c19-iec60309-3m
 04.12.2026 10:31:13	Enoc Koblings kit F1 / F3 / S1 Hvit	https://www.alcadon.no/enoc/58281/enoc-koblings-kit-f1-f3-s1-hvit-pakker-med-2-stk-festes-i-tak

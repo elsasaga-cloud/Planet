@@ -1,4 +1,4 @@
-# SB-070 neowine · home · https://neowine.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-070 neowine · home · https://neowine.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 neowine
 팝업레이어 알림
 팝업레이어 알림이 없습니다.
@@ -12,7 +12,6 @@ Location
 Product
 ALPU
 DALPU
-MCU
 AI Solution
 R&D Projects
 Business
@@ -67,30 +66,30 @@ Video
 ‹
 ›
 Video 더보기
+온디바이스 ALPR '누구차' : 주차 관리를 위한 번호판 인식 앱
+2026.12.09
+온디바이스 ALPR '누구차' : 명부대조편
+2026.12.09
+AI 차량 번호판 인식 APP '누구차' 플레이스토어 출시 (B2B 맞춤형·온디바이스 지원)
+2026.06.23
+ALPU 복제방지칩: 펌웨어 및 기술 복제 차단 [무음]
+2026.06.17
+ALPU Hardware Copy Protection Chip: Ultimate Defense for Your Firmware & Technology (No Audio)
+2026.06.17
 디일렉 | 네오와인-하이퍼비주얼에이아이, GPU·NPU 결합한 엣지 AI칩 GPNPU 개발
 2026.02.02
 AI 골프 플랫폼 소개영상 (한글)
 2025.12.16
+AI Golf Platform (EN)
+2025.12.10
 디일렉 | HBM 수율 99.9% 실현? 네오와인의 파격 특허 제안
 2025.06.10
+NEOAI AI 불법복제품 판독시스템 DEMO 2 (2025)
+2025.05.25
 NEOAI 화재연기인식 데모 (2025.3)
 2025.03.04
 NPU Inference Demo (네오와인 인공지능 반도체 추론 데모)
 2024.07.23
-NEOAI 번호판 인식 데모 2 (2024.6)
-2024.06.25
-NEOAI AI 불법복제품 판독시스템 DEMO 1 (2023)
-2024.06.25
-[홍사훈의 경제쇼] 이효승ㅡ왜 한국은 대만에 게임이 안될까?ㅣKBS 230412 방송
-2023.04.17
-AI 반도체 ONNX와 네오와인의 도전
-2021.11.22
-IoT Security IC DALPU | ENG (2021)
-2021.04.19
-IoT CAS olution based Worldwide_영문
-2021.04.19
-복제방지반도체 ALPU (2021)
-2021.04.19
 NOTICE
 [전시참가결과] 스마트라이프위크 2026 (10/6~10/8, Coex, B홀 G30)
 2026.10.16

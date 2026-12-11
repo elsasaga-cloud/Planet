@@ -1,7 +1,10 @@
-# SB-462 Eter biometric technologies Srl · youtube · https://www.youtube.com/@eterbiometric2178 · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-462 Eter biometric technologies Srl · youtube · https://www.youtube.com/@eterbiometric2178 · fetched 2026-12-11T18:24:54Z · HTTP 200
+2026-12-11T08:02:59+00:00	Hikvision Mini Panoramic Scanner	https://www.youtube.com/watch?v=d3ikv06BgRU
+2026-12-11T07:16:42+00:00	Hikvision 16 MP Fisheye Cameras	https://www.youtube.com/watch?v=tAXBLC8sWQM
+2026-12-11T06:57:51+00:00	Inside Guanlan Scape-Episode 2-Perimeter Protection	https://www.youtube.com/watch?v=QX4qAD4ylmM
 2026-12-10T09:45:47+00:00	Inside Guanlan Scape-Episode 1-AI Detection and Analysis	https://www.youtube.com/watch?v=cRybhExOJ44
 2026-12-10T08:42:59+00:00	Beyond the Spotlight | Non Video Products	https://www.youtube.com/watch?v=zgHXiD8hW-U
-2026-12-08T03:37:34+00:00	Unlock AI: Hikvision SMB Coverged Solution	https://www.youtube.com/watch?v=n1Mkv7fwn4U
+2026-12-08T03:37:34+00:00	Hikvision Unlock AI, Unlock SMB Solution for Offices	https://www.youtube.com/watch?v=n1Mkv7fwn4U
 2026-12-07T07:55:20+00:00	Hikvision One-Stop LED & Control Solution	https://www.youtube.com/watch?v=eGoofniK8Pk
 2026-12-07T07:51:06+00:00	Beyond the Spotlight | Vehicle Access Control and Parking Management Products	https://www.youtube.com/watch?v=W3_Q9js0WW8
 2026-12-07T07:48:40+00:00	Hikvision SMB Launch Event 2026 Replay | Unlock AI, Unlock SMB Growth	https://www.youtube.com/watch?v=qXyf1Y6Y-AY
@@ -11,6 +14,3 @@
 2026-12-04T07:48:42+00:00	One Cable, Simplified AV Connections | Hikvision ProAV	https://www.youtube.com/watch?v=GtbqvqobVWg
 2026-12-04T05:54:22+00:00	Beyond the Spotlight | ProAV Audio Products	https://www.youtube.com/watch?v=H84rf9BHKtA
 2026-12-02T09:22:54+00:00	Case study: Spanish food manufacturer ALBO builds smarter manufacturing with Hikvision	https://www.youtube.com/watch?v=vb7pLTMOa9k
-2026-12-02T08:22:34+00:00	Beyond the Spotlight | Intelligent Vehicle Solutions	https://www.youtube.com/watch?v=F8iBWRQX_So
-2026-12-02T01:54:51+00:00	SMB Exhibition Board Explanation-Shops	https://www.youtube.com/watch?v=U0kn4EvgB8g
-2026-12-01T08:28:25+00:00	Ask HIKO: Faster Video Search with Hik-Connect V7.0 Video Q&A	https://www.youtube.com/shorts/CxDRCuH361Y

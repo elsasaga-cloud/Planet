@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · news_2 · https://www.hattelandtechnology.com/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-490 hattelandtechnology.com · news_2 · https://www.hattelandtechnology.com/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 Newsroom | Hatteland Technology
 Skip to content
 Close
@@ -9,22 +9,23 @@ High Security & Retail
 Transportation
 Industrial Automation
 Products
-HATTELAND® Products
+HATTELAND® MARINE
 Monitors
-Naval & Defence
 Panel Computers
 Computers
 Cameras
 Network Switches
 Accessories
 Factory Options
-ENIX Products
-Industrial Monitors
+HATTELAND® DEFENCE
+Monitors
+Panel Computers
+Accessories
+Other
+Enix Industrial Monitors
 Customized Products
-Traded Products
-Industrial Computing
-Industrial Networking
-Security & Surveillance
+In-house Technologies
+Technology Partners
 Support
 Technical Support
 Product Notifications
@@ -67,22 +68,23 @@ High Security & Retail
 Transportation
 Industrial Automation
 Products
-HATTELAND® Products
+HATTELAND® MARINE
 Monitors
-Naval & Defence
 Panel Computers
 Computers
 Cameras
 Network Switches
 Accessories
 Factory Options
-ENIX Products
-Industrial Monitors
+HATTELAND® DEFENCE
+Monitors
+Panel Computers
+Accessories
+Other
+Enix Industrial Monitors
 Customized Products
-Traded Products
-Industrial Computing
-Industrial Networking
-Security & Surveillance
+In-house Technologies
+Technology Partners
 Support
 Technical Support
 Product Notifications
@@ -213,6 +215,7 @@ Load more posts
 Get in touch
 Contact
 About us
+Where to buy
 Support
 Technical support
 Repair

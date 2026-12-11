@@ -1,4 +1,4 @@
-# SB-206 brainboxes.com · news_2 · https://www.brainboxes.com/case-study/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-206 brainboxes.com · news_2 · https://www.brainboxes.com/case-study/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Case Studies - Brainboxes
 Skip to content
 Contact Us
@@ -25,6 +25,8 @@ Redefining Warehouse Robotics: Enabling Intelligent Collaboration Beyond Automat
 Integrating Brainboxes’ BB-400 and Remote IO devices into the same environment as logistics robots turns a basic automated setup into a truly intelligent system
 Navigating the Deep: Seamless Subsea Connectivity with Pure Embedded Ethernet
 Brainboxes Pure Embedded Switch Range ensures seamless connectivity in the most challenging environments, shaping the next generation of innovations beneath the earth’s surface and beyond
+Keeping PCB Production Lines Moving
+Nutek use Brainboxes US-101 USB to Serial adapter to upgrade production line conveyor belts in the field
 Beyond the Horizon – Transforming Atmospheric Data Collection with Pure Embedded Ethernet
 Brainboxes Pure Embedded Ethernet switches in high-altitude applications: transmit data more reliably, in real-time, while significantly minimising the impact on payload weight and size
 Optimising Gas Flow: The Key to Efficient Semiconductor Fabrication
@@ -41,8 +43,6 @@ Smart Energy Monitoring Drives Sustainability
 In an era marked by unprecedented surges in global electricity demand and energy market volatility, smart energy monitoring and management using IIoT solutions can help
 SFP & Sustainable Energy Management
 The integration of versatile SFP tech with Gigabit Ethernet’s high-speed capabilities enables seamless scalability, allows businesses to easily expand and adapt their networks as their
-Accurately Analysing Traffic Scenes
-Utilising the Brainboxes Industrial Ethernet Switches, GovComm can monitor the data & determine when a vehicle is travelling the wrong way on a highway exit
 Studies
 Locations
 Brainboxes Limited (UK):

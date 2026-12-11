@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 2026-12-09T16:22:46+00:00	https://www.xlrsecurity.com/
 2026-08-16T20:13:21+00:00	https://www.xlrsecurity.com/blog/
 2026-12-09T19:59:35+00:00	https://www.xlrsecurity.com/pay/
@@ -38,12 +38,19 @@
 2025-04-17T20:02:36+00:00	https://www.xlrsecurity.com/restaurants/
 2025-04-17T19:27:42+00:00	https://www.xlrsecurity.com/warehouses-factories/
 2023-02-01T22:26:43+00:00	https://www.xlrsecurity.com/access-control/
+2026-12-11T15:07:24+00:00	https://www.xlrsecurity.com/product/unv-2150c0b2/
+2026-12-11T14:45:31+00:00	https://www.xlrsecurity.com/product/unv-2150c0b1/
+2026-12-11T11:26:31+00:00	https://www.xlrsecurity.com/product/ae-tr-jb03-h-in/
+2026-12-11T11:26:31+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p4-4t4dl-2tb/
+2026-12-10T23:25:44+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p8-6t4dl-2tb/
+2026-12-10T22:25:18+00:00	https://www.xlrsecurity.com/product/mw-lc24-uniview-24-inch-led-monitor/
+2026-12-10T20:25:47+00:00	https://www.xlrsecurity.com/product/nvr504-32b-p16/
+2026-12-10T09:25:49+00:00	https://www.xlrsecurity.com/product/ipc3534sr4-adzk-h-bk/
 2026-12-09T21:25:20+00:00	https://www.xlrsecurity.com/product/tr-up06-c-in/
 2026-12-09T16:04:22+00:00	https://www.xlrsecurity.com/product/ipc3638se-adf28k-wp-i1/
 2026-12-08T23:14:03+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p4-4t4dl-1tb/
 2026-12-08T22:25:20+00:00	https://www.xlrsecurity.com/product/smbox01-r-us/
 2026-12-08T22:25:20+00:00	https://www.xlrsecurity.com/product/ipc2a14lp-adf40kc-4g-us/
-2026-12-08T22:16:37+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p4-4t4dl-2tb/
 2026-12-08T20:25:19+00:00	https://www.xlrsecurity.com/product/hdd-tos-s3008tb/
 2026-12-07T20:16:01+00:00	https://www.xlrsecurity.com/product/pn-s8230-24p-800/
 2026-12-07T20:15:44+00:00	https://www.xlrsecurity.com/product/pn-s8252-48p-800/
@@ -88,7 +95,6 @@
 2026-12-03T18:43:23+00:00	https://www.xlrsecurity.com/product/mze-wr-wave-kit/
 2026-12-03T18:43:23+00:00	https://www.xlrsecurity.com/product/mze-wr-eb-kit/
 2026-12-03T18:05:00+00:00	https://www.xlrsecurity.com/product/ipc3524sr-adf28km-wp-bk/
-2026-12-02T21:25:36+00:00	https://www.xlrsecurity.com/product/mw-lc24-uniview-24-inch-led-monitor/
 2026-12-01T22:26:02+00:00	https://www.xlrsecurity.com/product/tr-jb06-a-in/
 2026-12-01T21:07:17+00:00	https://www.xlrsecurity.com/product/mze-es228/
 2026-12-01T21:07:17+00:00	https://www.xlrsecurity.com/product/mze-es228s/
@@ -139,10 +145,4 @@
 2026-11-30T20:33:35+00:00	https://www.xlrsecurity.com/product/nvr502-16b-p16-iq/
 2026-11-30T20:33:35+00:00	https://www.xlrsecurity.com/product/pw2020-4tenc11-ex/
 2026-11-30T20:33:35+00:00	https://www.xlrsecurity.com/product/rg-rap1260/
-2026-11-30T20:33:35+00:00	https://www.xlrsecurity.com/product/pn-pse101hn/
-2026-11-30T20:33:34+00:00	https://www.xlrsecurity.com/product/ae-tr-up08-a/
-2026-11-30T20:33:34+00:00	https://www.xlrsecurity.com/product/ae-tr-jb05-b-in/
-2026-11-30T20:33:34+00:00	https://www.xlrsecurity.com/product/ipc3738se-adzk-i0/
-2026-11-30T20:33:34+00:00	https://www.xlrsecurity.com/product/ipc3734se-adzk-i0/
-2026-11-30T20:25:18+00:00	https://www.xlrsecurity.com/product/ae-tr-cm24-in/
-2026-11-30T16:58:48+00:00	https://www.xlrs
+2026-11-30T20:33:35+00:00	http

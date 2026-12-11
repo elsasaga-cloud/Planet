@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -85,60 +85,141 @@ How to Capture License Plates with Uniview’s 8MP OwlView Plus
 Uniview's latest camera is their 8MP OwlView Plus. It performs well at night, but is it able to capture license…
 August 8, 2025
 Latest Products
-Door Controls , Push Buttons
-PBL55BL
-Login for Pricing
-Uniview NVR
-NVR508-64E-IM
-Login for Pricing
-Hard Drives
-HDD-SG-SKY8TB
-Login for Pricing
-Hard Drives
-HDD-SG-SKY4TB
-Login for Pricing
-Uniview NVR
-NVR504-32E-IM
+Uniview Package Kit
+UNV-KIT-301-P4-4T4DL-2TB – Uniview 4 Camera Dual Light Kit
 Login for Pricing
 IP Cameras
-IPC98344ER-GX42-E8-W-VH3
-Login for Pricing
-Monitors
-ADU8812-E-V3
+IPC3634SR-ADZK-DL3
 Login for Pricing
 IP Cameras
-IPC876SE-ADF20KMC-I1
+IPC3534SR-ADZK-DL3
 Login for Pricing
 IP Cameras
-IPC816SB-ADF16KMC-I1
+IPC6234LR-AX5C-VG3
 Login for Pricing
-Accessories , Uniview Camera Accessories
-TR-UP06-C-IN
+IP Cameras
+IPC314SB-ADF28KMC-DL-I1
 Login for Pricing
-Uniview NVR
-XVR302-16Q4
+PoE Switches , Switches & Routers
+NSW3000-24T1GT1GC-POE-IN
 Login for Pricing
-Uniview NVR
-XVR302-32Q4
+PoE Switches , Switches & Routers
+NSW3000-16T1GT1GC-POE-IN
+Login for Pricing
+IP Cameras
+IPC6628SR-X25E-VH2
+Login for Pricing
+IP Cameras
+IPC6622SR-X33-VD2
+Login for Pricing
+Door Operators , Swing Door Operators
+OA100-SM-LH-PULL
+Login for Pricing
+Door Operators , Swing Door Operators
+OA100-SM-RH-PULL
+Login for Pricing
+Door Operators , Swing Door Operators
+OA100-SM-LH-PUSH
 Login for Pricing
 Security Cameras & Video Recorders
+IP Cameras
+IPC3618SR-ADF28KM-H
+Login for Pricing
+IP Cameras
+IPC3624SR-ADF28KM-WP
+Login for Pricing
+IP Cameras
+IPC3628SR-ADF28KM-WP-BK
+Login for Pricing
+IP Cameras
+IPC3K28SE-ADF28KMC-DL-I0
+Login for Pricing
+IP Cameras
+IPC6434LR-X16-VG1
+Login for Pricing
+IP Cameras
+IPC6612SR-X25-VG
+Login for Pricing
+IP Cameras
+IPC86CEB-AF18KC-I0
+Login for Pricing
+Uniview NVR
+NVR501-04B-P4
+Login for Pricing
+Uniview NVR
+NVR501-08B-P8
+Login for Pricing
+Uniview NVR
+NVR502-16B-P16
+Login for Pricing
+Uniview NVR
+NVR504-32B-P16
+Login for Pricing
+Uniview NVR
+NVR516-128E-R
+Login for Pricing
+Uniview NVR
+NVR824-256R
+Login for Pricing
 Networking Equipment
 Lysora Technology , Wireless APs
-L6Lite
+L6Pro-T
 Login for Pricing
-Lysora Technology , Wireless Bridges
-CPE5
+Lysora Technology , Managed Switches
+LS2T-8GT2SFP-HP
 Login for Pricing
-Lysora Technology , Wireless Bridges
-CPE3-P
+Lysora Technology , Managed Switches
+LCST-8GT2SFP-HP
 Login for Pricing
-Routers
-RG-EG105GW-X
+Lysora Technology , Managed Switches
+LS3-12XS
 Login for Pricing
-Routers
-RG-EG310GH-P-E
+Lysora Technology , Managed Switches
+LS3-24SFP/8GT4XS
+Login for Pricing
+Lysora Technology , Managed Switches
+LS2P-16MG4XS-HP
+Login for Pricing
+Lysora Technology , Managed Switches
+LS2P-8MG2XS-P
+Login for Pricing
+Lysora Technology , Managed Switches
+LS2-8GT2SFP-P
+Login for Pricing
+Lysora Technology , Managed Switches
+LS2-24GT4SFP-P
+Login for Pricing
+Lysora Technology , Routers
+LR1500XS
+Login for Pricing
+Lysora Technology , Routers
+LR100G
+Login for Pricing
+Lysora Technology , Managed Switches
+LS2-48GT4SFP-P
 Login for Pricing
 PoE Switches
+PoE Switches , Switches & Routers
+PN-D5006-4P-60
+Login for Pricing
+PoE Switches
+PN-S7010-8P-IG
+Login for Pricing
+PoE Switches
+PN-S7005-4P-I
+Login for Pricing
+PoE Switches , Switches & Routers
+PN-D7028-24P-360
+Login for Pricing
+PoE Switches , Switches & Routers
+PN-D7020-16P-250
+Login for Pricing
+PoE Switches , Switches & Routers
+PN-D7012-8P-120
+Login for Pricing
+PoE Switches , Switches & Routers
+PN-D7006F-4P-60
+Login for Pricing
 Installer Tools
 Specifically designed for Uniview. Design your next project using our installer tools.
 Lens Preview

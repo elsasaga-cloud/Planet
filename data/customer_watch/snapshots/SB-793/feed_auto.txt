@@ -1,4 +1,5 @@
-# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-09T15:06:35Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+Thu, 10 Dec 2026 02:13:00 +0000	9 Essential Access Control Features That Matter	https://worldstarsecuritycameras.com/essential-access-control-features/
 Tue, 08 Dec 2026 02:13:24 +0000	How Many Cameras Per Switch? Size It Right	https://worldstarsecuritycameras.com/how-many-cameras-per-switch/
 Sun, 06 Dec 2026 02:20:41 +0000	Camera Installation Permits: What to Check	https://worldstarsecuritycameras.com/camera-installation-permits/
 Fri, 04 Dec 2026 02:22:08 +0000	How to Install Door Strikes for Access Control	https://worldstarsecuritycameras.com/how-to-install-door-strikes/
@@ -8,4 +9,3 @@ Mon, 30 Nov 2026 02:22:11 +0000	A Practical Guide to ONVIF Compatibility	https:/
 Sat, 28 Nov 2026 02:21:50 +0000	Are Facial Recognition Cameras Accurate in 2026?	https://worldstarsecuritycameras.com/are-facial-recognition-cameras-accurate/
 Thu, 26 Nov 2026 02:13:44 +0000	How to Migrate Analog CCTV Systems Without Rewiring	https://worldstarsecuritycameras.com/migrate-analog-cctv-systems-without-rewiring/
 Tue, 24 Nov 2026 02:24:05 +0000	PTZ Cameras: When Moving Coverage Pays Off	https://worldstarsecuritycameras.com/ptz-cameras-moving-coverage/
-Sun, 22 Nov 2026 02:14:46 +0000	The Access Control Future Is Built for Scale	https://worldstarsecuritycameras.com/access-control-future-built-for-scale/

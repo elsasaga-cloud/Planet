@@ -1,4 +1,4 @@
-# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-655 digisol.com · feed_auto · https://www.digisol.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Wed, 25 Nov 2026 10:00:25 +0000	Aheesa and Digisol partner to build networking products on indigenous VIHAAN chipset	https://www.digisol.com/aheesa-and-digisol-partner-to-build-networking-products-on-indigenous-vihaan-chipset/
 Thu, 05 Nov 2026 10:00:25 +0000	Digisol Launches Q3 GO MAX Scheme for T2 Channel Partners, offering a Chance to Win a Car, Motorcycle and Scooters Up to Worth ₹8 lakhs	https://www.digisol.com/digisol-launches-q3-go-max-scheme-for-t2-channel-partners
 Sun, 25 Oct 2026 04:46:05 +0000	Wi-Fi 6 vs Wi-Fi 7: Which Standard Should Indian SIs Deploy Next?	https://www.digisol.com/wifi-6-vs-wifi-7-which-standard-for-indian-networks/

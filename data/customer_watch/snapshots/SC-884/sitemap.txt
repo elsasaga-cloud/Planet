@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -62,8 +62,8 @@
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4651
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-kit-black-v-4648
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-kit-white-v-4647
-	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-white-v-4050
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-white-v-4650
+	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-white-v-4050
 	https://www.novicam.ru/doorphones/doorphones_accessories/msk-v-4289
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/legend-black-v-4602
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/legend-bronze-v-4601
@@ -133,8 +133,8 @@
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-link-pv-t2f-ver-k90
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-link-pv-t2m-ver-k91
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-t2m-v-2238
-	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2rca-ver-2006
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-t2rca-v-2236
+	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-link-pv-t2rca-ver-2006
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mesh-sistemy/pv-wf25mesh2a1-v-2114
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf2bcl-v-2136
 	https://www.novicam.ru/setevoe-oborudovanie/wi-fi-mosty/pv-wf5bcl-v-2139

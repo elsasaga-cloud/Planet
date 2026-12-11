@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -41,39 +41,45 @@ Počítače a komponenty
 Merch
 Akce a novinky
 Nové produkty
-Hikvision IP bullet kamera DS-2CD1T47G3-LIU(2.8mm), 4Mpx, 2.8mm, ColorVu 3.0
-Hikvision IP turret hybrid kamera DS-2CD1323G3-LIU(2.8mm), 2Mpx, 2.8mm
-Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 30m
-680 Kč bez DPH
-823 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2123G2-LIS2U(2.8mm)(BLACK), 2Mpx, 2.8mm, AcuSense, Černá
-Hikvision IP bullet kamera DS-2CD2T83G2-2LI(2.8mm), 8Mpx, 2.8mm, 60m LED/IR, AcuSense
-TP-Link UH5010C Dokovací stanice 5v1, USB-C, 4K, 140W
-610 Kč bez DPH
-738 Kč s DPH
-TP-Link Tapo RVA110, Náhradní sada pro Tapo robotické vysavače Tapo
-1 464 Kč bez DPH
-1 771 Kč s DPH
-SanDisk Extreme PRO Micro SDXC 512GB + SD adaptér
-3 964 Kč bez DPH
-4 797 Kč s DPH
-Teltonika TeltoCharge Držák kabelu na zeď pro elektronabíječku EVC2
-428 Kč bez DPH
-518 Kč s DPH
-WD RED Pro NAS (6FFBX), 3.5", 4TB
-5 822 Kč bez DPH
-7 045 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 3m, 50 pack
-2 889 Kč bez DPH
-3 496 Kč s DPH
-Hikvision IP mini dome hybrid kamera DS-2CD2583G2-LIS2U(2.8mm), 8Mpx, 2.8mm, AcuSense
-Hikvision IP bullet kamera DS-2CD1047G3-LIU(2.8mm), 4Mpx, 2.8mm, ColorVu 3.0
-Ubiquiti UniFi patch kabel, 3m, Cat5e, bílý
-143 Kč bez DPH
-173 Kč s DPH
-Lexar Micro SDXC 256GB BLUE PLUS
-1 562 Kč bez DPH
-1 890 Kč s DPH
+Conexpro sada 4 plastových vyvazovacích háčků do racku pro kabely 37 x 39mm, šedý
+69 Kč bez DPH
+83 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm)(BLACK), 4Mpx, 2.8mm, Černá
+Ubiquiti UniFi patch kabel, 1m, Cat5e, černý, 24 pack
+1 977 Kč bez DPH
+2 392 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 10 pack
+1 012 Kč bez DPH
+1 225 Kč s DPH
+Ubiquiti UniFi patch kabel, 2m, Cat5e, černý, 24 pack
+2 311 Kč bez DPH
+2 796 Kč s DPH
+TP-Link Tapo RVA520, Omyvatelný HEPA filtr pro robotický vysavač Tapo
+464 Kč bez DPH
+561 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1643G3-LIZSU(2.8-12mm)/BLACK, 4Mpx, 2.8-12mm, Černá
+DEYE Solární hybridní bazénové čerpadlo
+17 585 Kč bez DPH
+21 278 Kč s DPH
+Hikvision IP dome kamera DS-2CD1147G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
+SanDisk Micro SDHC Ultra GO 32GB
+434 Kč bez DPH
+526 Kč s DPH
+Teltonika Security EXM800, Rozšiřující modul pro 8 zón
+533 Kč bez DPH
+645 Kč s DPH
+TP-Link ES210XPP-M2 Omada Easy PoE Switch
+5 624 Kč bez DPH
+6 805 Kč s DPH
+Teltonika WANPLEX SD-WAN bonding licence na 10 let
+828 Kč bez DPH
+1 002 Kč s DPH
+Ubiquiti Easy Cable venkovní prodlužovací spojka
+276 Kč bez DPH
+334 Kč s DPH
+Ubiquiti UniFi patch kabel, 5m, Cat5e, černý
+173 Kč bez DPH
+209 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

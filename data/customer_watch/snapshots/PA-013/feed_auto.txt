@@ -1,4 +1,7 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-10T17:00:03Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-11T18:24:54Z · HTTP 200
+11.12.2026 13:51:57	HighSecLabs Secure IP Matrix Management	https://www.leteng.no/highseclabs/mck11ec-m/highseclabs-secure-ip-matrix-management-10gbps
+11.12.2026 10:45:45	Smartkeeper Essential Mini HDMI - Grå	https://www.leteng.no/smartkeeper/hmd04pk-gy/smartkeeper-essential-mini-hdmi-gr%c3%a5-hdmi-l%c3%a5s-4stk--plus--n%c3%b8kkel
+11.12.2026 10:38:51	Smartkeeper Essential DP - Grå	https://www.leteng.no/smartkeeper/dl04pkgy/smartkeeper-essential-dp-gr%c3%a5-dp-port-l%c3%a5s-4stk--plus--n%c3%b8kkel-basic
 10.12.2026 14:31:27	HSL Secure Audio Isolator	https://www.leteng.no/highseclabs/fa10am-4/hsl-secure-audio-isolator-audio-diode-analog-til-analog
 10.12.2026 12:50:20	BETTEAR B-Caster-XD Auracast™ transmitte	https://www.leteng.no/bettear/btr-caster-x-dnt-wh/bettear-b-caster-xd-auracast-transmitte-2-x-ethernet-1-x-stereo-in-dante
 10.12.2026 12:36:27	EFB Rack Skap X Vegg 19" 15U	https://www.leteng.no/efb-elektronik/wgx-1506gr-dot-g1/efb-rack-skap-x-vegg-19-15u-rack-15u-gr%c3%a5-maks-60kg
@@ -96,6 +99,3 @@
 17.09.2026 10:50:30	Aten KVM Switch 2-Port DP USB3 8K	https://www.leteng.no/aten/cs1942dpa-at-g/aten-kvm-switch-2-port-dp-usb3-8k-displayport-usb3-audio-4xkabel
 17.09.2026 10:39:28	Aten KVM Switch 4-Port DP USB3 8K	https://www.leteng.no/aten/cs1924atc-at-g/aten-kvm-switch-4-port-dp-usb3-8k-displayport-usb3-audio-4xkabel
 17.09.2026 09:22:09	UTP Patch Cat.6 - 1,5 m Gul	https://www.leteng.no/act/ib8851/utp-patch-cat-dot-6-1-5-m-gul-nettverkskabel-250mhz-24awg
-16.09.2026 13:52:58	Dante AVIO Install Output Adapter 2x2 Ch	https://www.leteng.no/audienate/avio-a-2in2out-eb/dante-avio-install-output-adapter-2x2-ch
-16.09.2026 12:16:28	SFTP Patch Cat.7- Rull 100m Gul LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100y/sftp-patch-cat-dot-7-rull-100m-gul-lszh-600mhz-26-27awg-pimf-halogenfri-snagless
-15.09.2026 14:33:36	SFTP Patch Cat.7- Rull 100m Oransje LSZH	https://www.leteng.no/efb-elektronik/mk7104-dot-100o/sftp-patch-cat-dot-7-rull-100m-oransje-lszh-600mhz-26-27awg-pimf-halogenfri-snagless

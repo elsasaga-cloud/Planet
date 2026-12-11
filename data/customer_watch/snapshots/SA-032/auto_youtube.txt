@@ -1,4 +1,5 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-11T18:24:54Z · HTTP 200
+2026-12-11T16:57:44+00:00	3 STS Private AI Servers Explained | Fanless Box PC, STS-680H 4U Rack PC & GPU Server_SUNDAR TECHNO	https://www.youtube.com/shorts/mknvPJE2h6I
 2026-12-10T12:35:47+00:00	STS 6-LAN Industrial Embedded Computer (STS-IMB6LI7) for Medical Robotics and Surgical Automation	https://www.youtube.com/shorts/eoBBjCUtvtc
 2026-12-10T11:17:43+00:00	Liquid Cooled 2U HPC Rackmount Computer | Car Aerodynamics & CFD Simulation | STS India	https://www.youtube.com/shorts/KsP-Z2iHMQ0
 2026-12-10T10:13:40+00:00	Industrial Rackmount Firewall for Smart Highways | Intel Xeon 2U NGFW | Network Cybersecurity by STS	https://www.youtube.com/shorts/NZd8IVuY5Zg
@@ -13,4 +14,3 @@
 2026-12-01T12:56:40+00:00	PLC to SCADA over 20 m of Optical Fibre | Allen-Bradley Micro850 & STS Rackmount PC_SUNDAR TECHNO	https://www.youtube.com/watch?v=hvADr_tZtFI
 2026-11-27T14:38:38+00:00	STS 14-Inch Rugged Laptop 360° Walkaround | Intel Core Ultra 5, IP65 & 1,000-Nit Touchscreen	https://www.youtube.com/watch?v=aLXg-N62Ong
 2026-11-27T12:52:32+00:00	Suggested title: Half-Length ISA SBC for a Legacy CNC Wire EDM Controller | Sundar Techno Solutions	https://www.youtube.com/watch?v=jPRyF7dcAW4
-2026-11-27T11:45:36+00:00	Legacy PCI DAQ Cards on a 12th Gen Industrial PC | STS-680H 4U Rack PC_SUNDAR TECHNO SOLUTIONS_INDIA	https://www.youtube.com/shorts/Xm3-DkXVpGo

@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-11T18:24:54Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -23,14 +23,16 @@ Trailer & RV
 Ventilation & Climate
 Watersports & Fishing
 Wipers, Windows & Shades
-Catalog
 Interior
 Decor
 Table Settings
 Uniforms
+Services
 Provisioning
 Yacht Logistics
 VesselOS
+Onboard AI
+Digitizing
 News
 Contact Us
 Log in
@@ -774,14 +776,16 @@ Trailer & RV
 Ventilation & Climate
 Watersports & Fishing
 Wipers, Windows & Shades
-Catalog
 Interior
 Decor
 Table Settings
 Uniforms
+Services
 Provisioning
 Yacht Logistics
 VesselOS
+Onboard AI
+Digitizing
 News
 Contact Us
 Country/region
@@ -1546,7 +1550,9 @@ Catalog
 Contact Us
 News
 VesselOS
-Your privacy choices
+Yacht Logistics
+Onboard AI
+Digitizing
 Country/region
 United States |
 USD
@@ -1579,16 +1585,4 @@ $
 Anguilla
 XCD
 $
-Antigua & Barbuda
-XCD
-$
-Argentina
-USD
-$
-Armenia
-AMD
-դր.
-Aruba
-AWG
-ƒ
-
+Antig

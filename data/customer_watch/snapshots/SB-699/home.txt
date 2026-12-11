@@ -1,19 +1,10 @@
-# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-699 ccdact.com.au · home · https://ccd.au/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 CCD Networking - Computer Networking Products Australia
 Skip to content
+Menu
+Search
 Home
 Products
-Account
-Contact
-Login
-Facebook
-Instagram
-LinkedIn
-Search
-Site navigation
-CCD Networking
-Home Home
-Products Products
 Media Converters
 New PoE Series
 CCD-POE-4100
@@ -35,127 +26,22 @@ CAT6a Ultra-Thin
 CAT6a S/FTP
 Display Cables
 Network Cards
-Account Account
+Account
 Orders
 Addresses
 Logout
-Contact Contact
+Contact
+CCD Networking
 Search
 Login
-Open cart
-0
-, 0 items
-Site navigation
 Cart
+0 items
 0
-, 0 items
-Recently viewed
-Cart
-Your cart is currently empty.
-Continue shopping
-Spend $150.00 more to reach free shipping!
-Order note
-Shipping
-Order special instructions
-Order note
-Apply
-Estimate shipping
-Tax included. Shipping calculated at checkout.
-Subtotal
-$0.00 AUD
-Check out
-View cart
-Recently viewed
-Search
-Clear
-Since 2008
-CCD Networking began producing media converters and cables to deliver a budget-friendly option in Australia.
-View Products
-.card" tabindex="0">
-Converters
-Fibre
-Copper
-Transceivers
-Display Cables
-Browse Our Products
-Converters
-SFP Modules
-Network Cards
-.card" tabindex="0">
-CCD POE Fibre Optic Media Converter
-From $314.50 AUD
-CCD-9100 Fibre Optic 10G Media Converter
-From $410.00 AUD
-CCD-POE-4100 Fibre Optic Gigabit Media Converter
-From $239.00 AUD
-CCD-7100 Fibre Optic Gigabit Media Converter
-From $145.00 AUD
-CCD 14-Slot Media Converter Chassis
-$360.00 AUD
-CCD-Serial RS-232 DB-9 Fibre Optic Media Converter
-From $320.00 AUD
-CCD-Serial RS-232/485/422 Terminal Block (Phoenix) Fibre Optic Media Converter
-From $320.00 AUD
-CCD-5100 10/100Mbps Fibre Optic Media Converter
-From $70.00 AUD
-About us
-Established in the capital of Australia over a decade ago, our dedication to quality service remains unwavering.
-Contact Us
-Explore Our Cable Range
-Fibre Cables
-CAT Cables
-Display Cables
-.card" tabindex="0">
-Single-Mode OS2 Fibre Optic Cable
-From $10.40 AUD
-Yellow + Blue Connector
-Red + Blue Connector
-Blue + Blue Connector
-Red
-+5
-Multi-Mode OM4 Fibre Optic Cable
-From $9.30 AUD
-Red + Aqua Boots
-Red
-Black + Aqua Boots
-Black
-+6
-Multi-Mode OM1 Fibre Optic Cable
-From $8.80 AUD
-Aqua
-Black
-Blue
-Red
-+2
-CCD MPO-12 Multimode OM4 Fibre Optic Cable
-From $50.00 AUD
-Multi-Mode OM3 Fibre Optic Cable
-From $9.30 AUD
-Blue + Aqua Boots
-Blue
-Black + Aqua Boots
-Black
-+6
-CCD MPO-16 Multimode OM4 Fibre Optic Cable
-From $85.00 AUD
-CCD MPO-12 Singlemode OS2 Fibre Optic Cable
-From $62.00 AUD
-Customer Service
-Proudly Canberra-based, our long-term commitment is to deliver safety and quality to our community.
-Get In Touch
-Customer Service
-Technical Sales Support Available
-Free Shipping
-For Orders Above $150
-14 Day Delivery
-Faster When Available
-Secure Payment
-Powered by Global Leaders
+Home
+Products
+Account
 Contact
-1300 371 049
-sales@ccd.au
-4/10 Maryborough St
-Fyshwick ACT 2609
+Account
 Products
 Media Converters
 SFP Modules
@@ -163,16 +49,180 @@ Fibre Cables
 CAT Cables
 Display Cables
 Network Cards
-Quick Links
+Account
+Orders
+Addresses
+Logout
+Media Converters
+New PoE Series
+CCD-POE-4100
+CCD-5100
+CCD-7100
+CCD-9100
+CCD-Serial-TB
+CCD-Serial-DB9
+14-Slot Chassis
+CAT Cables
+CAT5e
+CAT5e Ultra-Thin
+CAT6
+CAT6 Ultra-Thin
+CAT6a
+CAT6a Ultra-Thin
+CAT6a S/FTP
+0
+Your cart is empty
+Continue shopping
+Clear
+Close
+Main menu
+Home
+Products
+Account
+Contact
+The New PoE Series Media Converter
+Power Your Network
+View Our Media Converters
+The Art of Network Cabling
+Networking Cables
+View Our Cables
+Gigabit Fibre Media Converter
+Fibre to Copper
+CCD-7100 Series
+10Gbps Fibre Media Converter
+High Speed Conversion
+CCD-9100 Series
+Gigabit PoE Fibre Media Converter
+Power Over Ethernet
+CCD-POE-4100 Series
+Go to item 1
+Go to item 2
+Go to item 3
+Go to item 4
+Go to item 5
+Categories
+View all
+Converters
+Copper
+SFP
+Fibre
+Previous
+Next
+*">
+CCD-9100 Fibre Optic 10G Media Converter
+Sale price From $410.00 AUD
+CCD-7100 Fibre Optic Gigabit Media Converter
+Sale price From $145.00 AUD
+CCD-POE-4100 Fibre Optic Gigabit Media Converter
+Sale price From $239.00 AUD
+CCD POE Fibre Optic Media Converter
+Sale price From $314.50 AUD
+CCD-Serial RS-232/485/422 Terminal Block (Phoenix) Fibre Optic Media Converter
+Sale price From $320.00 AUD
+CCD-Serial RS-232 DB-9 Fibre Optic Media Converter
+Sale price From $320.00 AUD
+CCD-5100 10/100Mbps Fibre Optic Media Converter
+Sale price From $70.00 AUD
+CCD 14-Slot Media Converter Chassis
+Sale price $360.00 AUD
+CCD-GLC Gigabit SFP Module
+Sale price From $55.00 AUD
+CCD Gigabit BASE-T SFP Module
+Sale price $55.00 AUD
+CCD 10Gbps SFP+ Module
+Sale price From $65.00 AUD
+CCD 10Gbps BASE-T SFP+ Module
+Sale price $190.00 AUD
+CCD CAT5e Ethernet Patch Cable
+Sale price From $3.50 AUD
+Colour
+Red
+Black
+Blue
+Pink
++1
+CCD CAT6 Ethernet Patch Cable
+Sale price From $4.00 AUD
+Colour
+Red
+Black
+Blue
+Pink
++1
+CCD CAT6a S/FTP Ethernet Patch Cable
+Sale price From $8.00 AUD
+Colour
+Black
+Red
+Blue
+Pink
++1
+CCD CAT6a Ethernet Patch Cable
+Sale price From $5.00 AUD
+Colour
+Red
+Black
+Blue
+Pink
++1
+CCD DisplayPort Cable
+Sale price From $9.25 AUD
+CCD HDMI Display Cable
+Sale price From $5.25 AUD
+Multi-Mode OM4 Fibre Optic Cable
+Sale price From $9.30 AUD
+Colour
+Red + Aqua Boots
+Red
+Black + Aqua Boots
+Black
++6
+Single-Mode OS2 Fibre Optic Cable
+Sale price From $10.40 AUD
+Colour
+Yellow + Blue Connector
+Red + Blue Connector
+Blue + Blue Connector
+Red
++5
+Supporting Australia Since 2008
+CCD Networking is an Australian-owned company. We are grateful for the opportunities to collaborate with the Australian community, businesses, and governmental organizations.
+About Us
+Established in 2008, CCD Networking began production of media converters and cables to offer a cost-effective solution for Australia . Serving the Australian market for more than 15 years, CCD Networking specializes in these products while maintaining a strong focus on customer satisfaction.
+Australian Owned
+CCD Networking is an Australian-owned company committed to fostering strong connections within the local community. We believe in supporting Australian businesses and individuals by providing innovative networking solutions that drive growth and success.
+Quality and Trust
+Our commitment to quality extends to the products and materials we source, ensuring that our clients receive the most value for their investment. We pride ourselves on our open and transparent business practices, building trust and fostering long-lasting relationships.
+Previous
+Next
+Free shipping
+Free Shipping for Orders Above $150
+Customer service
+Technical Sales Support Available
+Delivery in 14 Days
+Depending on Stock and Order Size
+Go to item 1
+Go to item 2
+Go to item 3
+Is it possible for one human being to achieve perfect understanding of another?
+3, 2, 1, Shadows! 🏀
+Subscribe Via Email
+E-mail
+Subscribe
+4/10 Maryborough Street
+Fyshwick ACT 2609
+Email: sales@ccd.au
+Phone: 1300 371 049
+ABN: 22 134 085 644
+Media Converters
+SFP Modules
+Fibre Cables
+CAT Cables
+Display Cables
+Network Cards
 Log In
 Privacy Policy
 Refund Policy
 Shipping Policy
 Terms of Service
-CCD Networking
-Sign Up for the Newsletter
-Enter your email
-3, 2, 1, Shadows! 🏀
-© 2026 CCD Networking. Powered by Shopify
-Choosing a selection results in a full page refresh.
-Opens in a new window.
+© 2026, CCD Networking.

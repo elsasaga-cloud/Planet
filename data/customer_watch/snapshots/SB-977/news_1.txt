@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -385,6 +385,11 @@ Interkomové a videointerkomové systémy Montážne prvky Prístrešky
 Interkomové a videointerkomové systémy Dverové vstupné systémy Videointerkomové panely
 Interkomové a videovrátniky Dverové panely Moduly
 Uzavretý televízny okruh Rekordéry Rekordéry 5v1
+Zásuvky, zástrčky, montážne príslušenstvo Elektrické krabice na zapustenú montáž
+Automatizácia budov Ovládaná zásuvka pohonom
+Interkomové a videointerkomové systémy Prijímače Uniphone
+Automatizácia budov Iné
+Hardvér Prenosné počítače / notebooky
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -473,28 +478,25 @@ Dálkové ovládání FAAC XT4 433 RC
 274,50 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 250,47 Kč
-Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
-2 646,27 Kč
 Dvoukanálové dálkové ovládání NICE ERA INTI2
 329,97 Kč
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+2 646,27 Kč
 OPTICKÝ KABEL DAC 12J
 14,19 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-308 Kč
+301 Kč
+Adata microSD Premier 128GB UHS1/CL10/A1+adaptér
+553 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 60,42 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
-67,10 Kč
+133,01 Kč
 Adata Flash disk UV250 32GB USB2.0 Metal
 198 Kč
-Adata Flash disk UV250 64GB USB2.0 Metal
-193 Kč
 Blog
 Výpis článků
 Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
 9.12.2026
 Prasklá hadice pračky, netěsnící spoj pod kuchyňským dřezem nebo porucha bojleru mohou způsobit rozsáhlé škody, zvlášť pokud k úniku vody dojde během ...
-Jak doplnit otevírání dveří nebo branky kódem a čipem
-13.11.2026
-Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna...
-Kam umístit PIR čidlo a jak předejít f
+Ja

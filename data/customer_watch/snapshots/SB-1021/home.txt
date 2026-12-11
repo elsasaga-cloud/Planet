@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,8 +40,8 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2759)
-Wszystkie 2759
+Urządzenia (2764)
+Wszystkie 2764
 Switche 1024
 Access Pointy 188
 Routery WiFi 391
@@ -59,7 +59,7 @@ Telefony i bramki VoIP 22
 Akcesoria dedykowane 25
 Modemy LTE/5G 8
 Lokalizatory GPS 9
-Teltonika 120
+Teltonika 125
 VDSL, G.SHDSL, ADSL 1
 Światłowody (5134)
 Wszystkie 5134
@@ -206,8 +206,8 @@ Kable koncentryczne 28
 Zaciskarki do kabli koncentrycznych 23
 Anteny GPS/GNSS (6)
 Wszystkie 6
-Kontrola dostępu (17)
-Wszystkie 17
+Kontrola dostępu (18)
+Wszystkie 18
 Zasilacze i akumulatory 0
 Interfejsy komunikacyjne 0
 Ekspandery i moduły I/O 0
@@ -217,7 +217,7 @@ Przyciski wyjścia i awaryjne 0
 Zamki, elektrozaczepy i zwory 2
 Monitory i stacje odbiorcze 0
 Terminale kontroli dostępu 0
-Zestawy kontroli dostępu 1
+Zestawy kontroli dostępu 2
 Kontrolery i centrale 3
 Czytniki dostępu 2
 Wideodomofony i interkomy IP 8
@@ -278,6 +278,18 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
+Hikvision DS-2CD1H43G2-IZ(S) kamera IP wieżyczkowa 4 MP motozoom
+820.22 zł netto
+Do koszyka
+Kamera IP Hikvision DS-2CD1361G2-LIU 2.8mm PL 6 MP
+314.83 zł netto
+Do koszyka
+Hikvision DS-2CD1323G2-LIUF/SL 2.8mm PL kamera IP 2 MP
+410.24 zł netto
+Do koszyka
+Ubiquiti UniFi Access G2 Starter Kit UA-G2-SK zestaw kontroli dostępu
+1160.98 zł netto
+Do koszyka
 Lanberg LCU5-15CC-0305-BK kabel sieciowy U/UTP kat. 5e CCA 305 m czarny
 140.63 zł netto
 Do koszyka
@@ -289,18 +301,6 @@ Lanberg LCU6-15CC-0305-R kabel sieciowy U/UTP kat. 6 CCA 305 m czerwony
 Do koszyka
 Lanberg LCU6-15CC-0305-B kabel sieciowy U/UTP kat. 6 CCA 305 m niebieski
 190.13 zł netto
-Do koszyka
-Lanberg LCU6-15CC-0305-G kabel sieciowy U/UTP kat. 6 CCA 305 m zielony
-190.13 zł netto
-Do koszyka
-Hikvision DS-2CD1041G2-LIU 2.8mm PL kamera IP tubowa 4 MP
-270.72 zł netto
-Do koszyka
-Kamera IP Hikvision DS-2CD1023G2-LIU 2.8mm PL#PL 2 MP
-391.22 zł netto
-Do koszyka
-ZTE U50 router mobilny 5G Wi-Fi 6
-618.46 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

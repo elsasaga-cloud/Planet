@@ -1,6 +1,5 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-11T18:24:54Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
-JUEVES DE HIK-MASTERS | Soluciones de Asistencia que Cumplen con la Nueva Reforma Laboral — Únete aquí Ver más
 Productos
 0
 Noticias 0 Especiales
@@ -171,42 +170,40 @@ Carrito
 Productos
 Noticias
 Ver todas
-Fernando · 1h · Redes
+Jose · 24m · Alarmas e Intrusión
+Securithor suma un operador gratis en diciembre
+SYSCOM y MCDI abren diciembre con una promoción para centros de monitoreo: al comprar la licencia servidor STSV2 junto con una estación STW, la segunda estación STW va sin costo. Como STSV2 ya incluye una STW, la central queda con tres operadores simultáneos sobre la misma base de datos, con cuentas ilimitadas y un año de soporte MCDI. Vigencia del 1 al 31 de diciembre de 2026.
+Arma tu central con 3 operadores
+Fernando · 2h · Redes
+El switch quedó afuera. Y ahí sigue.
+El WI-IOTBOX02 (V3) es gabinete de acero SPCC de 680 x 480 x 315 mm con IP55, disipación térmica y rieles DIN: monta switch industrial, router 4G o AP de malla en poste, pared o piso. Cuatro placas laterales para equipos por fuera y microswitch en puerta para alarma.
+Conoce el gabinete que aguanta la intemperie
+Leopoldo · 3h · Audio e Intercom
+La pantalla táctil está al frente. La PC, en el rack del cuarto de equipo.
+El VE803 de ATEN lleva HDMI 1080p y USB por un solo Cat 5e hasta 40 m: la señal viaja por el cable que ya está en la pared. El USB es bidireccional, así que el táctil responde en la pantalla y el equipo se queda en el rack. 6.75 Gbps, HDCP, caja metálica y alimentación por USB, sin adaptador externo.
+Conoce el extensor que lleva el USB al táctil
+Yohana · 3h · Audio e Intercom
+20 W que aguantan la lluvia de diciembre.
+El kit DS-QAE0420G1-V/KIT de Hikvision llega con dos columnas de 20 W sobre línea de 100 V, 96 dB y rejilla de metal. Carcasa IP66 y soporte en L ajustable: se atornilla a la pared y aguanta lluvia, polvo y sol todo el año. Es pasiva, así que el amplificador DS-QAE o DS-QAZ que le conectes define la escala del proyecto.
+Conoce el kit de bocinas para exterior
+Nicolas · 3h · Videovigilancia
+La cámara ya no espera a que llegue la policía. Avisa ella.
+La DS-2CD2047G3-LI2UY/SRB es bala IP de 4 MP (2688 x 1520) con lente F1.0 de 2.8 mm y 108.8°. Al cruce de línea enciende 40 m de luz blanca, sirena y estrobo rojo-azul: el evento queda a color y el intruso se va. AcuSense 3.0 separa personas de vehículos, WDR 130 dB, doble micrófono, PoE 802.3af, micro SD de 512 GB, IP67 en metal de -30 a 60 °C.
+Conoce la bala que ahuyenta con luz y sirena
+Yohana · 20h · Audio e Intercom
+Cuatro bocinas, un amplificador y cero configuración de red.
+El kit DS-QAE0KA60206-4 de Hikvision llega armado: amplificador Bluetooth con 4 altavoces de plafón de 6 W en 100 V, 96 dB y abrazadera de resorte que se instala sin obra. Música ambiental para la sucursal que no quiere un proyecto de audio, sino música el lunes.
+Conoce el kit de audio que llega armado 1
+Nicolas · 21h · Videovigilancia
+La luz blanca ya no se queda prendida toda la noche.
+La DS-2CE76K0T-LMFS es turret TurboHD 3K (2960 x 1665) con lente de 2.8 mm y 104.9°. Dual Light: 30 m de IR y 20 m de luz blanca que entra solo con el evento. Micrófono integrado que viaja por el mismo par trenzado con videobaluns, 0.01 lux a color, dWDR, IP67 en metal de -40 a 60 °C y 12 Vcc a 2.9 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
+Conoce el turret que se alumbra con el evento 1
+Fernando · 1d · Redes
 Un inyector para todo el parque de radios del WISP.
 Cambiar de marca de antena ya no implica cambiar de inyector: el WI-POE62-24V entrega 24 V pasivo en pines 4,5(+) 7,8(-), el estándar de facto de Ubiquiti, Cambium, Mimosa y MikroTik. Entrada 9-32 Vcc, 24 W de salida, -20 a 70 °C.
 Conoce el inyector que sirve con todas tus antenas
-Leopoldo · 1h · Audio e Intercom
+Leopoldo · 1d · Audio e Intercom
 Un SKU para todo el AV sobre IP. O cinco, si el proyecto lo pide.
 La familia KDS-17 de Kramer mueve 4K60 4:4:4 con códec visualmente sin pérdidas por cobre o fibra SFP: KDS-17EN codifica con Dante 2x2 y hub USB 3.0, KDS-17EN-SW2 suma switcher 2x1 y USB-C PD 60 W, KDS-17DEC decodifica, KDS-17-LITE hace encoder o decoder con el mismo modelo y ZMPNUC-F administra hasta 120 nodos. AES-256, HDCP 2.3, HDR10 y PoE+.
 Conoce la familia KDS-17 completa
-Nicolas · 2h · Videovigilancia
-Ocho cámaras, ocho cables de red y un solo enchufe.
-El DS-7608NXI-K1/8P(E) de Hikvision graba 8 canales IP hasta 12 MP con H.265+ y 80 Mbps de entrada. Sus 8 puertos PoE+ 802.3af/at entregan 75 W: la cámara cuelga del grabador y no pide inyector. AcuSense filtra personas y vehículos en los 8 canales, el reconocimiento facial guarda 20,000 rostros y el modo extendido lleva PoE a 300 m. Un HDD de 16 TB, HDMI 4K y Hik-Connect.
-Conoce el NVR que alimenta 8 cámaras
-Gregorio · 2h · Telefonía IP
-Yealink UH34: Una solución de audio profesional para cada entorno de trabajo
-Descubre la serie UH34 de Yealink, diademas USB ligeras y cómodas con micrófono con cancelación de ruido y audio de alta calidad. Disponibles en versiones Mono y Dual, ideales para oficinas, centros de contacto y entornos de trabajo híbrido.
-Encuentra tu UH34 en SYSCOM
-Axel · 18h · Data Center
-El cuello de botella ya no es la red. Es el disco.
-Los nuevos SSD eKitStor de Huawei llegan en formato U.2 de 2.5" con PCIe Gen 5: hasta 14,800 MB/s de lectura secuencial. Tres capacidades para arrancar: 3.84 TB (8,500 MB/s, 1 DWPD), 7.68 TB (11,000 MB/s, 1 DWPD) y 15.36 TB LC (4,500 MB/s, 0.6 DWPD). Ya en stock en SYSCOM.
-Conoce los SSD eKitStor de Huawei
-Nicolas · 19h · Videovigilancia
-El encuadre ya no se corrige subiendo a la escalera.
-La DS-2CE19H0T-AIT3ZF(C) es bala TurboHD de 5 MP (2560 x 1944) con lente motorizado de 2.7 a 13.5 mm y 5x de zoom: el ángulo se ajusta de 95.7° a 29.1° desde el grabador, sin tocar la cámara. 40 m de IR EXIR, dWDR, 3D-DNR, cuatro tecnologías TVI-AHD-CVI-CVBS, IP67 en metal de -40 a 60 °C, 12 Vcc o 24 Vca.
-Conoce la bala que ajusta el zoom sin escalera
-Angel · 19h · Redes
-La ONU que ya no obliga a cambiar el equipo cuando el cliente sube de plan.
-La V2802AC-H de V-SOL es ONU dual GPON/EPON con Wi-Fi AC de doble banda 2.4 y 5 GHz, hasta 1200 Mbps, 2 puertos LAN Gigabit y puerto SC/UPC. Compatible con EasyMesh para armar malla, gestión remota por V-SOL INCE, Web, Telnet y CLI, y 12 W de consumo máximo.
-Conoce la ONU que crece con el plan
-Leopoldo · 1d · Audio e Intercom
-El ruido no viene del micrófono. Viene del cable que no lo protege.
-El CMCMF3MM3L5M de Cosmiconn es XLR de 3 polos hembra-macho, Serie M, con triple blindaje contra interferencias, conductores de cobre y contactos dorados de 24K. Carcasa de nylon flexible y 5 m de longitud para cruzar el escenario sin perder señal.
-Conoce el XLR que no deja pasar el ruido
-Yohana · 1d · Audio e Intercom
-La bocina que rompió récord este año no es la más grande. Es la que va en el plafón y no pide amplificador.
-El DS-QAZ1203G1-BE de Hikvision es altavoz IP de 3 W con PoE+ 802.3at, Bluetooth, 4 GB internos para audios en MP3 y WAV, síntesis de voz y calendarización. Se liga a la cámara y voceas desde el celular por Hik-Connect.
-Conoce la bocina que no necesita amplificador
-Nicolas · 1d · Videovigilancia
-Ocho megapíxeles en un turret que no necesita reflector.
-La DS-2CD2387G3-LI2UY es turret IP de 8 MP (3840 x 2160) 
+Nicolas · 1d · Video
