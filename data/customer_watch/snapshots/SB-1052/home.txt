@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -51,17 +51,6 @@ Megrendelésre 1 héten belül
 db
 Kosárba
 Részletek
-Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K50VE-95450
-Ár:
-38.900 Ft + ÁFA
-(49.403 Ft)
-Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
 Vertikális villamos elosztó 1fázis , 32A 24xC13, 4xC19 DN-95451
 ÚJDONSÁG!
 Villámnézet
@@ -91,6 +80,17 @@ Cikkszám: K50VE-95453
 Ár:
 49.900 Ft + ÁFA
 (63.373 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95450
+Ár:
+38.900 Ft + ÁFA
+(49.403 Ft)
 Megrendelésre 2hét a beérkezése
 db
 Kosárba
@@ -136,6 +136,50 @@ Cikkszám: TOD-DN-606020
 48.100 Ft + ÁFA
 (61.087 Ft)
 Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+8P8C Cat8.1 toolless mod. dugó DN-93838
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K2993838TD
+Ár:
+0 Ft + ÁFA
+(0 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP010C6APU
+Ár:
+1.160 Ft + ÁFA
+(1.473 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP020C6APU
+Ár:
+1.920 Ft + ÁFA
+(2.438 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP050C6APU
+Ár:
+4.265 Ft + ÁFA
+(5.417 Ft)
+Előrendelhető h
 db
 Kosárba
 Részletek
@@ -190,50 +234,6 @@ Cikkszám: TA-PFTP200C6APU
 Ár:
 15.900 Ft + ÁFA
 (20.193 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-8P8C Cat8.1 toolless mod. dugó DN-93838
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K2993838TD
-Ár:
-0 Ft + ÁFA
-(0 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP010C6APU
-Ár:
-1.160 Ft + ÁFA
-(1.473 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP020C6APU
-Ár:
-1.920 Ft + ÁFA
-(2.438 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP050C6APU
-Ár:
-4.265 Ft + ÁFA
-(5.417 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -359,6 +359,72 @@ Előrendelhető h
 db
 Kosárba
 Részletek
+Industrial 16+2-Port L2 Gigabit switch DN-651158
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651158
+Ár:
+135.783 Ft + ÁFA
+(172.444 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit PoE DN-651159
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651159
+Ár:
+150.393 Ft + ÁFA
+(190.999 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 8-port Gigabit Switch DN-651108
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651108
+Ár:
+47.378 Ft + ÁFA
+(60.170 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 5 port Gigabit Switch Flat DN-651126
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651126
+Ár:
+32.432 Ft + ÁFA
+(41.189 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16 port Gigabit Switch DN-651129
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651129
+Ár:
+80.982 Ft + ÁFA
+(102.847 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 16+2 port Gigabit Switch DN-651138
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651138
+Ár:
+108.615 Ft + ÁFA
+(137.941 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 Industrial 4+2 port Gigabit PoE switch DN-651149
 ÚJDONSÁG!
 Villámnézet
@@ -436,72 +502,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651158
-Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit PoE DN-651159
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651159
-Ár:
-150.393 Ft + ÁFA
-(190.999 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 8-port Gigabit Switch DN-651108
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651108
-Ár:
-47.378 Ft + ÁFA
-(60.170 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 5 port Gigabit Switch Flat DN-651126
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651126
-Ár:
-32.432 Ft + ÁFA
-(41.189 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16 port Gigabit Switch DN-651129
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651129
-Ár:
-80.982 Ft + ÁFA
-(102.847 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 16+2 port Gigabit Switch DN-651138
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651138
-Ár:
-108.615 Ft + ÁFA
-(137.941 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Tooltest - 4p,6p,8p fogó + teszter
 ÚJDONSÁG!
 Villámnézet
@@ -510,39 +510,6 @@ Cikkszám: HOBHTC-0022
 28.640 Ft + ÁFA
 (36.373 Ft)
 2 db raktáron
-db
-Kosárba
-Részletek
-1U panel for D-type modules, 12-port DN-97696
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-97696
-Ár:
-2.480 Ft + ÁFA
-(3.150 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-2U panel for D-type modules, 24-port DN-97697
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-97697
-Ár:
-4.380 Ft + ÁFA
-(5.563 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-8P8C Cat6a UTP toolless mod. dugó DN-93633
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K289543TD
-Ár:
-810 Ft + ÁFA
-(1.029 Ft)
-38 db raktáron
 db
 Kosárba
 Részletek
@@ -587,6 +554,39 @@ Cikkszám: HDIG-DN-97695
 3.870 Ft + ÁFA
 (4.915 Ft)
 Előrendelhető h
+db
+Kosárba
+Részletek
+1U panel for D-type modules, 12-port DN-97696
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-97696
+Ár:
+2.480 Ft + ÁFA
+(3.150 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+2U panel for D-type modules, 24-port DN-97697
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-97697
+Ár:
+4.380 Ft + ÁFA
+(5.563 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+8P8C Cat6a UTP toolless mod. dugó DN-93633
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K289543TD
+Ár:
+810 Ft + ÁFA
+(1.029 Ft)
+88 db raktáron
 db
 Kosárba
 Részletek

@@ -1,2 +1,4 @@
-# SB-1133 netram.de · sitemap · https://www.netram.de/sitemap_index.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
-
+# SB-1133 netram.de · sitemap · https://www.netram.de/sitemap_index.xml · fetched 2026-12-12T17:02:39Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

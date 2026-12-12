@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-12T17:02:39Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-11	https://market-telecom.kz/blog
+2026-12-12	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -63,7 +63,7 @@
 2026-11-09	https://market-telecom.kz/smarthome
 2026-11-09	https://market-telecom.kz/raschet-obema-hdd
 2026-11-09	https://market-telecom.kz/airc
-2026-11-09	https://market-telecom.kz/equip
+2026-12-12	https://market-telecom.kz/equip
 2026-11-09	https://market-telecom.kz/pc-config
 2026-11-09	https://market-telecom.kz/entry-control
 2026-11-09	https://market-telecom.kz/fire-alarm
@@ -78,15 +78,15 @@
 2026-09-16	https://market-telecom.kz/news/trebovaniya-videonablyudenie-kazakhstan
 2026-12-02	https://market-telecom.kz/blog/stabilizator-dlya-otopleniya
 2026-12-02	https://market-telecom.kz/blog/zachem-hipoe
-2026-09-02	https://market-telecom.kz/blog/nizkoe-napryazhenie-v-seti
+2026-12-12	https://market-telecom.kz/blog/nizkoe-napryazhenie-v-seti
 2026-09-02	https://market-telecom.kz/blog/uborka-urojai
 2026-09-03	https://market-telecom.kz/blog/kolichestvi-tochek-dostupa-wi-fi
 2026-12-02	https://market-telecom.kz/blog/stabilizator-na-dom
 2026-09-08	https://market-telecom.kz/blog/kak-vybrat-videonablyudenie
 2026-12-04	https://market-telecom.kz/blog/invertor-akkumulyator-raschet
 2026-12-07	https://market-telecom.kz/blog/uchet-vremeni-skud
-2026-09-02	https://market-telecom.kz/blog/stabilizatory
-2026-10-06	https://market-telecom.kz/blog/low-dc
+2026-12-12	https://market-telecom.kz/blog/stabilizatory
+2026-12-12	https://market-telecom.kz/blog/low-dc
 2026-10-20	https://market-telecom.kz/blog/trubl-1c
 2026-06-15	https://market-telecom.kz/blog/correct-tender
 2026-06-10	https://market-telecom.kz/blog/ai-analitic-video
@@ -94,20 +94,20 @@
 2026-06-01	https://market-telecom.kz/news/kaspersky
 2026-05-27	https://market-telecom.kz/blog/internet-na-transporte
 2026-05-22	https://market-telecom.kz/news/fanvil-avantage
-2026-12-11	https://market-telecom.kz/blog/rabota-podavitelya
+2026-12-12	https://market-telecom.kz/blog/rabota-podavitelya
 2026-11-20	https://market-telecom.kz/blog/em-zamok
 2026-11-09	https://market-telecom.kz/blog/freeze-camera
 2026-12-03	https://market-telecom.kz/blog/ups-gaz
 2026-11-17	https://market-telecom.kz/blog/ubiquiti-and-video
 2026-04-23	https://market-telecom.kz/blog/avtonomiya
 2026-04-13	https://market-telecom.kz/works/local-wifi-kvartira
-2026-05-07	https://market-telecom.kz/blog/akkumulyatory-svc
+2026-12-12	https://market-telecom.kz/blog/akkumulyatory-svc
 2026-11-09	https://market-telecom.kz/blog/wifi-ethernet
 2026-12-02	https://market-telecom.kz/blog/what-passivepoe
 2026-06-23	https://market-telecom.kz/blog/ofice-2026
 2026-09-01	https://market-telecom.kz/blog/zh-vorota-parking
 2026-10-05	https://market-telecom.kz/news/high-price-hdd
-2026-03-19	https://market-telecom.kz/blog/mark-svc
+2026-12-12	https://market-telecom.kz/blog/mark-svc
 2026-04-23	https://market-telecom.kz/blog/video-wildberries
 2026-11-17	https://market-telecom.kz/blog/wifi-bridge-2026
 2026-09-28	https://market-telecom.kz/blog/vybor-ipphone2026
@@ -183,7 +183,7 @@
 2025-11-27	https://market-telecom.kz/blog/racii-building
 2026-12-10	https://market-telecom.kz/blog/switch-100-1000
 2025-10-04	https://market-telecom.kz/blog/ups-case
-2026-08-16	https://market-telecom.kz/blog/rabota-ups
+2026-12-12	https://market-telecom.kz/blog/rabota-ups
 2025-09-09	https://market-telecom.kz/blog/softwareucm
 2025-11-20	https://market-telecom.kz/blog/4k-switch-poe
 2025-08-29	https://market-telecom.kz/news/grandstream-com

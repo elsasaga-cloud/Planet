@@ -1,4 +1,4 @@
-# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Innowatt - Tecnologia innovativa al tuo servizio
 Vai direttamente ai contenuti
 Il tuo carrello è vuoto
@@ -169,11 +169,11 @@ Tutto il catalogo →
 Telecamere
 e video
 Telecamere IP e WiFi, videoregistratori, monitor
-788 articoli
+785 articoli
 Sicurezza
 e allarmi
 Antifurto Ajax, controllo accessi, videocitofoni
-624 articoli
+620 articoli
 Reti
 e smart home
 Switch PoE, WiFi, Shelly, Aqara, domotica
@@ -181,7 +181,7 @@ Switch PoE, WiFi, Shelly, Aqara, domotica
 Energia
 e accessori
 Fotovoltaico, alimentazione, materiale elettrico
-1257 articoli
+1256 articoli
 Kit già configurati
 Tutto in una scatola sola
 Tutti i kit →

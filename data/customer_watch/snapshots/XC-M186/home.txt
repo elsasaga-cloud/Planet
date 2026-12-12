@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-11T18:24:54Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-12T17:02:39Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -504,6 +504,7 @@ RISCO
 Rosslare
 SmartSD
 STid
+TVT
 Vauban Systems
 Monitors
 Bysecur
@@ -1266,8 +1267,6 @@ Ajax Hands-On Training
 11 March
 @ SmartSD Portet-sur-garonne (FR)
 Axis Webinars
-11 December
-@ Online
 15 December
 @ Online
 Risco LightSYS+ Technical/Commercial Introduction & Expert Session
@@ -1351,4 +1350,5 @@ Management
 Jobs
 Terms of sale
 Netherlands - SmartSD BV (NL)
-BeLux - SmartSD NV/SA (N
+BeLux - SmartSD NV/SA (NL)
+BeLux - SmartS

@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-12T17:02:39Z · HTTP 200
 2026-12-11T12:30:38+00:00	La méthode Quickstart | Odoo Essentials	https://www.youtube.com/watch?v=szU7rQAIGn4
 2026-12-10T19:30:08+00:00	Analyse du marché Odoo pour Quebec	https://www.youtube.com/watch?v=9aTE_zPelDs
 2026-12-10T17:18:26+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4

@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -393,9 +393,9 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-piątek, 11 grudnia 2026
-1 o C
-POCHMURNIE
+sobota, 12 grudnia 2026
+0 o C
+OPADY ŚNIEGU
 jakość powietrza:
 BARDZO DOBRA
 Pogoda
@@ -413,4 +413,4 @@ Konkurs Małej Rzeźby rozpoczął Poznań Ice Festival. Uczestnicy otrzymali 2,
 PositiveWays wspiera Dom Pomocy Społecznej
 Kolejne 100 tysięcy złotych zebrane podczas charytatywnej imprezy PositiveWays trafiło do Poznania. Tym razem pieniądze pomogą podopiecznym Domu...
 11.12.2026
-Na Miłostowie przygotowano kwate
+Na Miłostowie przygotowano kwa

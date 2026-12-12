@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-12T17:02:39Z · HTTP 200
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 10 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-10/fout-mm-mpo-apc16f-16xlc-pc-b-10-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 7 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-07/fout-mm-mpo-apc16f-16xlc-pc-b-7-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 5 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-05/fout-mm-mpo-apc16f-16xlc-pc-b-5-m-50-om4-bif-base-12-erika-fiolett-elite

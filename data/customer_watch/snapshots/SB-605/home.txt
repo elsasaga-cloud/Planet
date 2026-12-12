@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -37,12 +37,11 @@ Zavřeno · otevíráme v pondělí od
 Blansko
 Zavřeno · otevíráme v pondělí od
 Bystřice nad Pernštejnem
-Zavřeno · otevíráme zítra od
+Zavřeno · otevíráme v pondělí od
 Čáslav
 Zavřeno · otevíráme v pondělí od
 Česká Třebová
 Zavřeno · otevíráme v pondělí od
-11. 12. 7.00-15.00
 Hradec Králové
 Zavřeno · otevíráme v pondělí od
 Hustopeče
@@ -90,7 +89,6 @@ Velké Meziříčí
 Zavřeno · otevíráme v pondělí od
 Vysoké Mýto
 Zavřeno · otevíráme v pondělí od
-11. 12. 6.30-11.30, 12.30-14.30
 Zábřeh
 Zavřeno · otevíráme v pondělí od
 Zastávka u Brna
@@ -104,6 +102,8 @@ Hledat
 Zapnout/vypnout vyhledávací panel
 Přihlásit/registrovat účet
 AKČNÍ NABÍDKA
+ABB výprodej
+Ďábelská nadílka
 Zimní výprodej
 Vytápění, klimatizace a TUV
 Svítidla a světelné zdroje
@@ -113,8 +113,6 @@ Poslední kusy
 Elektroinstalák
 Další kategorie
 Elektrické a ruční nařadí
-ABB výprodej
-Ďábelská nadílka
 Svítidla
 Exteriérová svítidla
 LED svítidla
@@ -130,8 +128,8 @@ Solární svítidla exteriérová
 Svítidla s krytím IP65
 Příslušenství a náhradní díly pro exteriérová svítidla
 Interiérová svítidla
-Dle místnosti
 Bodová svítidla interiérová
+Dle místnosti
 Dětská interiérová svítidla
 Koupelnová interiérová svítidla
 Kuchyňská interiérová svítidla
@@ -146,7 +144,6 @@ Zápustná, vestavná interiérová svítidla
 Závěsná interiérová svítidla
 Ostatní interiérová svítidla
 Náhradní díly ke svítidlům
-Prokognitivní LED osvětlení
 Kancelářská svítidla
 Downlight svítidla
 Přisazená/závěsná svítidla
@@ -159,6 +156,7 @@ Eglo connect
 Immax Neo
 Ledvance
 Ostatní výrobci inteligentního osvětlení
+Prokognitivní LED osvětlení
 LED pásky a příslušenství
 LED pásky
 Napájecí zdroje LED pásky
@@ -296,19 +294,19 @@ Ochrana zraku
 Domovní spínače a zásuvky
 ABB spínače a zásuvky
 Přístroje
+Neo, Neo Tech ABB
 Zoni ABB
 Busch-axcent
 Levit, Levit M ABB
 Element ABB
-Time, Time Arbo ABB
 Další kategorie
+Time, Time Arbo ABB
 Tango ABB
 Swing, Swing L ABB
 Solo, Solo carat ABB
 Future linear ABB
 Classic ABB
 Decento ABB
-Neo, Neo Tech ABB
 Bezdrátové ovládání ABB
 Pohybová čidla ABB
 Přístroje do hořlavých podkladů
@@ -369,11 +367,11 @@ Asfora Schneider
 Cedar plus
 Merten Schneider
 Mureva Styl - IP55
-Sedna Design & Elements
 Sedna Schneider
+Sedna Design & Elements
 Další kategorie
-Unica Schneider
 Nová Unica Schneider
+Unica Schneider
 Ostatní řady Schneider
 Mechanické časové spínače
 Šňůrové spínače
@@ -550,4 +548,7 @@ Koaxiální
 Kabely speciální
 Kabely a vodiče tepelně odolné
 Flexo přívody
-Kab
+Kabely sdělovací
+Dvojlinky
+Kabely spirálové
+Kabely

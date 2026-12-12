@@ -1,4 +1,4 @@
-# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Solimedia: The Best Deals on Mikrotik and Grandstream
 Skip to content
 Search ×
@@ -171,17 +171,17 @@ Register an account
 click here to Register
 Featured Products
 Quick View
-RB4011iGS+RM
-$ 306.69 CAD
+5G- LTE swivel antenna
+$ 11.92 CAD
+Quick View
+BDCOM IES200-L25-4P2S
+$ 191.68 CAD
 Quick View
 Optcore 10G pair SFP BIDI Fibre 10KM
 $ 115.01 CAD
 Quick View
-ROSE Data server (RDS)
-$ 2,875.26 CAD
-Quick View
-MaGiC SFP 1G – High Freq.
-$ 84.05 CAD
+GWN7661
+$ 129.76 CAD
 Customers Reviews
 Always great support by knowledgeable people. A nice change in today's world of offshore support. Personal service is excellent.
 Bruce Sanderson

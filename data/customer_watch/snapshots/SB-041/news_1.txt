@@ -1,4 +1,4 @@
-# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-12T17:02:39Z · HTTP 200
 Security guides for fire and CCTV | Telcam
 0208 840 2111 Open 24 hours, 365 days a year
 Home
@@ -154,6 +154,18 @@ Sort by Newest first Newest first
 Oldest first
 Newest first
 Oldest first
+Fire Alarm Solutions
+A Guide to Fire Alarm Installation
+Fire alarm systems are a crucial part of any building's safety features, providing early warning of a fire and helping to prevent damage and loss of life. In this article, we will explore the key considerations for fire alarm installation, including the different types of systems available, how to choose the right system for your building, and what to expect from the installation process.
+Read More →
+EV Charging Installation
+Why Workplace EV Charging Matters
+Workplace EV charging is becoming increasingly important for businesses, with many employees and visitors expecting to be able to charge their electric vehicles on site. Installing EV charge points can have numerous benefits for businesses, including improved employee satisfaction and attracting customers who own electric vehicles.
+Read More →
+Emergency Alarms & CCTV Installs
+Fitting Emergency Alarms with CCTV for Enhanced Security
+Discover how combining emergency alarms with CCTV can provide an additional layer of security and protection for your home or business. Learn about the benefits and installation process of these systems.
+Read More →
 Electrical Fault Finding
 Effective Electrical Fault Finding for Businesses
 Learn how to identify and respond to electrical faults in your commercial property, minimising downtime and ensuring safety.

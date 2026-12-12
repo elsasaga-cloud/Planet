@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -10,10 +10,10 @@ Firewalls
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
-Routers & Firewalls
 WiFi & Home Networking
 Dash Cameras & Displays
 Ceiling Access Points
+Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
 Audio Visual
@@ -40,10 +40,10 @@ Firewalls
 LTE Routers
 WiFi Mesh Systems
 WiFi Range Extenders
-Routers & Firewalls
 WiFi & Home Networking
 Dash Cameras & Displays
 Ceiling Access Points
+Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
 Audio Visual

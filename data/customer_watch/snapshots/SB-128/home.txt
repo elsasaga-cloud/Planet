@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,6 +546,27 @@ See all
 
 -35%
 New
+CSMR MOD-6E CSMR
+€43.74
+€67.29
+Fire
+More information
+-35%
+New
+CSMR MOD-14E CSMR
+€54.90
+€84.46
+Fire
+More information
+-35%
+New
+Implaser EV373N-20M-CAT Emergency sorted senyal 64x32cm. 20m
+€8.72
+€13.42
+Signaling
+More information
+-35%
+New
 Hisense 75E8S TV 75" UHD MINILED SMART TV 144HZ
 €1,248.03
 €1,920.05
@@ -626,47 +647,31 @@ Signaling
 
 
 Add to cart
--35%
-New
-Implaser EV373N Emergency Exit Sign 32x16cm
-€3.49
-€5.37
-Signaling
-
-
-
-
-
-Add to cart
-New
-Western Digital My Passport 4TB Red
-€218.43
-Hard drives
-
-
-
-
-
-Add to cart
--35%
-New
-Implaser EV360N Exit sign for ramp or left stairs 32x16cm
-€3.49
-€5.37
-Signaling
-
-
-
-
-
-Add to cart
 Featured products
 See all
 
 
-Fermax Kit Portero Citymax 1L AG 230V TEL. BL
-€45.96
-Videointercom kits
+Comelit 4680C SIMPLEBUS AUDIO/VIDEO GROUP 1
+€215.99
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+Comelit 6741W HANDS-FREE MINI WI-FI MONITOR. SB2
+€179.00
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+Comelit KAE5064 AUDIO KIT 5 WIRE FOUR EXTRA-MINI HOUSINGS
+€158.99
+Video intercoms/intercoms
 
 
 
@@ -674,32 +679,19 @@ Videointercom kits
 
 Add to cart
 -35%
-Dahua DH-IPC-HDW1439VP-A-IL-0280B-S6-QH Dahua Entry Series IP…
-€55.64
-€85.60
-Domo
+Hikvision Pro DS-2CD2443G2-IW(2.8MM) - Hikvision, IP Cube Camera PRO range, Resolution 4…
+€96.31
+€148.16
+Consumer IP Cameras
 
 
 
 
 
 Add to cart
--40%
-Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
-€80.59
-€134.31
-Accessories
-
-
-
-
-
-Add to cart
--35%
-Paradox PMD85 Outdoor Digital Dual-Optic High-Performance PIR…
-€57.78
-€88.90
-Magellan
+Viark SAT Full HD DVB-S2 H.265 HEVC satellite receiver
+€135.00
+Satellite
 
 
 
@@ -707,10 +699,32 @@ Magellan
 
 Add to cart
 -35%
-Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
-€78.38
-€120.59
-Detectors
+Anker - Eufy EUFY-ALARM-SMOKE-E10 - Eufy Smoke Detector E10, Wireless 868 MHz, Compatible…
+€46.13
+€70.97
+SmartHome / home automation
+
+
+
+
+
+Add to cart
+-35%
+Queclink QL-GL320MG - People and Asset Tracker, 4G LTE Cat M1/NB2 con…
+€90.45
+€139.15
+GPS/Trackers
+
+
+
+
+
+Add to cart
+-35%
+Paradox IP180-IPW IP module with MQTT technology
+€47.58
+€73.19
+Paradox
 
 
 
@@ -729,38 +743,10 @@ Terminals
 
 Add to cart
 -35%
-Risco RK515DTBGL0A Detector DT BWARE. Risco Bus.
-€44.86
-€69.02
-Risco
-
-
-
-
-
-Add to cart
--35%
-Dahua OEM IPC-K42P WiFi IP compact camera
-€84.19
-€129.52
-Consumer IP Cameras
-More information
--35%
-Dahua DH-IPC-HFW2441SP-S-0280B Dahua WizSense IP Camera
-€99.29
-€152.75
-Bullet
-
-
-
-
-
-Add to cart
--35%
-Dahua DHI-ASC4204B-S Dahua stand-alone access controller
-€133.22
-€204.95
-Controllers
+Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
+€41.15
+€63.31
+Magellan
 
 
 
@@ -910,4 +896,4 @@ Expiry
 Allow
 Language Selector
 PrestaShop
-Cookie we use to offer you the possibility to switch the language of our contents. If cookie is disabled you'll see the site in the ori
+Cookie we use to offer you the possibility to switch the language of our contents. If cookie is dis

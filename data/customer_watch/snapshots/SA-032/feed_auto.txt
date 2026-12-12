@@ -1,4 +1,5 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+Sat, 12 Dec 2026 04:45:40 +0000	ANALOG & IP-BASED KVM CONSOLES – CENTRALIZED CONTROL OF MULTIPLE COMPUTERS	https://sundartechno.com/2026/12/12/sts-analog-kvm-consoles/
 Fri, 11 Dec 2026 12:59:22 +0000	10.1-Inch Fanless Industrial Panel PC with GPIO & Rich I/O Ports | Sundar Techno Solutions, Bangalore	https://sundartechno.com/2026/12/11/sts-10-1-inch-fanless-industrial-panel-pc-gpio/
 Fri, 11 Dec 2026 12:43:58 +0000	RUGGED WINDOWS TABLETS FOR CONTAINER TERMINAL GATE OPERATIONS	https://sundartechno.com/2026/12/11/rugged-windows-tablet-container-terminal/
 Fri, 11 Dec 2026 10:58:15 +0000	SUNDAR TECHNO SOLUTIONS – INDUSTRIAL ETHERNET SWITCH MANUFACTURER IN INDIA**	https://sundartechno.com/2026/12/11/industrial-ethernet-switches/
@@ -8,4 +9,3 @@ Fri, 11 Dec 2026 09:39:12 +0000	LIQUID COOLED HPC 2U CHASSIS	https://sundartechn
 Fri, 11 Dec 2026 09:03:11 +0000	STS 6 LAN IDUSTRIAL EMBEDDED COMPUTEER FOR MEDICAL ROBOTICS AND SURGICAL AUTOMATION	https://sundartechno.com/2026/12/11/sts-imb6li7-6-lan-idustrial-embedded-computer/
 Thu, 10 Dec 2026 04:28:17 +0000	SUPER CAPACITOR FOR INDUSTRIAL COMPUTER	https://sundartechno.com/2026/12/10/supercapacitor-for-industrial-computer/
 Wed, 09 Dec 2026 07:27:00 +0000	4U INDUSTRIAL PC FOR LEGACY PCI DAQ CARDS Powered By 12th Gen Intel Core	https://sundartechno.com/2026/12/09/sts-680h-4u-industrial-pc-legacy-pci-daq-cards/
-Wed, 09 Dec 2026 07:10:43 +0000	ISA BASED PICMG 1.0 SBC FOR CNC WIRE CUT EDM CONTROLLER ON DOS	https://sundartechno.com/2026/12/09/isa-picmg-1-0-sbc-cnc-wire-cut-edm-controller/

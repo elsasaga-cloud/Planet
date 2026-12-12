@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,6 +8,8 @@ Payment Protected
 Call 08047641506 88% Response Rate
 SEND EMAIL
 X
+OURDOOR POE INJECTOR Price: ₹ 6,250 / Piece
+Get Best Quote
 10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W) Price: ₹ 1.50 Lakh / Piece
 Get Best Quote
 EMBEDDED COMPUTING PRODUCTS PORTWELL Price: ₹ 25,000 / Piece
@@ -21,8 +23,6 @@ Get Best Quote
 STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch Price: ₹ 32,750 / Piece
 Get Best Quote
 FZ55 Panasonic Toughbook Rugged Laptop 13th Generation Price: ₹ 1.90 Lakh / Piece
-Get Best Quote
-STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP Price: ₹ 5.95 Lakh / Piece
 Get Best Quote
 About Us »
 Corporate Video
@@ -94,12 +94,12 @@ Wifi Router
 Sensors
 Switch Mode Power Supply
 SENSOR
+Poe Injector
 Touch Screen Panel
 embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
-Poe Injector
 Home Appliances
 RUGGED MILITARY DISPLAY
 Keyboard
@@ -117,6 +117,7 @@ Computer Power Supply
 Control Panel
 New Items
 Contact Us
+OURDOOR POE INJECTOR
 10.1INCH MARINE GRADE RUGGED TABLET (STS-RTMG-10W)
 EMBEDDED COMPUTING PRODUCTS PORTWELL
 GPIO Industrial PC
@@ -124,7 +125,6 @@ C&T RCO-6000-CML-2C FANLESS EMBEDDED COMPUTER
 STS Rail Computer Transportation EN50155 IBASE Model: MPT-7000V BOX...
 STS 8-Port 10/100/1000BASE-TX+4G SFP Managed Industrial PoE Switch
 FZ55 Panasonic Toughbook Rugged Laptop 13th Generation
-STS 15.6 inch i7 NVIDIA GeForce RTX4060 G INDUSTRIAL RUGGED LAPTOP
 About Company
 Nature of Business Manufacturer
 GST Registration Date 20-01-2019

@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-12T17:02:39Z · HTTP 200
 2026-12-10T18:00:21+00:00	PLC İle HMI Nasıl Bağlanır? Düğme Yansa da Motor Neden Çalışmaz?	https://www.youtube.com/shorts/eJlaVQ1X9Ro
 2026-12-08T14:00:17+00:00	Modbus Nedir? İki PLC Birbiriyle Nasıl Haberleşir?	https://www.youtube.com/shorts/6HFF3sbbmIo
 2026-12-06T14:00:03+00:00	Acil Stop PLC İle Yapılır mı? Neden Standart PLC'ye Bırakılmaz?	https://www.youtube.com/shorts/VWWlF6NyJGw

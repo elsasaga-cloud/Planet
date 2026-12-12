@@ -1,4 +1,7 @@
-# SB-355 gaotek.com · feed_auto · https://gaotek.com/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-355 gaotek.com · feed_auto · https://gaotek.com/feed/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+Sat, 12 Dec 2026 16:17:55 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification-4/
+Sat, 12 Dec 2026 16:17:35 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification-3/
+Sat, 12 Dec 2026 08:48:41 +0000	Paysafecard Einzahlung: Schritt für Schritt sicher und einfach	https://gaotek.com/spiele/paysafecard-einzahlung-schritt-fur-schritt-sicher-und-einfach/
 Fri, 11 Dec 2026 13:18:07 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification-2/
 Fri, 11 Dec 2026 13:17:49 +0000	Link Factory verification	https://gaotek.com/uncategorized/link-factory-verification/
 Fri, 11 Dec 2026 10:08:54 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title-4/
@@ -6,6 +9,3 @@ Fri, 11 Dec 2026 09:40:04 +0000	Test post title	https://gaotek.com/uncategorized
 Fri, 11 Dec 2026 09:39:47 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title-2/
 Fri, 11 Dec 2026 01:59:50 +0000	Recent calls have a history even on the smallest bingo display	https://gaotek.com/uncategorized/recent-calls-have-a-history-even-on-the-smallest-bingo-display/
 Thu, 10 Dec 2026 23:31:14 +0000	Connection test — please ignore	https://gaotek.com/uncategorized/connection-test-please-ignore/
-Thu, 10 Dec 2026 23:31:02 +0000	Homepage probe	https://gaotek.com/uncategorized/homepage-probe/
-Thu, 10 Dec 2026 23:19:22 +0000	Test post title	https://gaotek.com/uncategorized/test-post-title/
-Tue, 01 Dec 2026 12:45:30 +0000	Télécharger 1xbet en Algérie : guide complet d’installation Android et iOS	https://gaotek.com/uncategorized/telecharger-1xbet-en-algerie-guide-complet-d-installation-android-et-ios/

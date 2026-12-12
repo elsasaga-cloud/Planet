@@ -1,4 +1,5 @@
-# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+Fri, 11 Dec 2026 22:20:52 +0000	Junos Show Logged In Users	https://www.seei.biz/junos-show-logged-in-users/
 Sun, 22 Nov 2026 18:41:48 +0000	Juniper SRX and EX Switch Routing Engine Temperature	https://www.seei.biz/juniper-srx-and-ex-switch-routing-engine-temperature/
 Mon, 16 Nov 2026 15:46:17 +0000	Set Linux CPU Speed	https://www.seei.biz/set-linux-cpu-speed/
 Mon, 14 Sep 2026 12:50:17 +0000	Configure BIND to prefer IPv4 without disabling IPv6	https://www.seei.biz/configure-bind-to-prefer-ipv4-without-disabling-ipv6/
@@ -8,4 +9,3 @@ Mon, 18 May 2026 20:41:01 +0000	Steps to Enable Pop-Ups in Brave Browser	https:/
 Mon, 18 May 2026 17:54:41 +0000	URL Shortcut on Synology NAS	https://www.seei.biz/url-shortcut-on-synology-nas/
 Sun, 17 May 2026 23:48:04 +0000	Signal Desktop on Fedora using Snap	https://www.seei.biz/signal-desktop-on-fedora-using-snap/
 Sun, 17 May 2026 18:53:04 +0000	favicon.ico	https://www.seei.biz/favicon-ico/
-Thu, 19 Mar 2026 13:03:44 +0000	Hole Sizes For Sheet Metal Screws In 3d Printed PETG	https://www.seei.biz/hole-sizes-for-sheet-metal-screws-in-3d-printed-petg/

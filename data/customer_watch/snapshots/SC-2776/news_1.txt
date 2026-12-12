@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · news_1 · https://www.karel.com.tr/blog · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SC-2776 karel.com.tr · news_1 · https://www.karel.com.tr/blog · fetched 2026-12-12T17:02:39Z · HTTP 200
 Blog | Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -228,33 +228,31 @@ Teknoloji ve İnovasyon
 BT ve Trendler
 İletişim Sistemleri
 Güvenlik Sistemleri
+2026 ve Ötesinin En Önemli ve Stratejik 10 Teknoloji Trendi: Yapay Zeka, Güvenlik ve Dijital Egemenliğin Yeni Çağı
+Dijital Çağın Vazgeçilmezi: CRM Programları
 #Teknoloji ve İnovasyon
-Her Bilgisayar Kullanıcısının Mutlaka Bilmesi Gereken 7 İpucu
+2025 ve Sonrasında Önem Kazanacak Teknoloji Trendleri
 #Teknoloji ve İnovasyon
-Bilişim Sektöründe Yerli Üretim Neden Önemli?
-#BT ve Trendler
-Teknoloji Alanında Çalışıyorsanız Mutlaka İzlemeniz Gereken Ekonomi Sunumu
-#BT ve Trendler
-IT Strateji Günü 2018 Sunumları
+6G, Sektörleri Nasıl Şekillendirecek?
 #İletişim Sistemleri
-Sağlık Kurumlarında İletişim Teknolojisi Sorunları ve Çözümleri
-#İletişim Sistemleri
-Video Konferansları Verimli Hale Getirecek 9 Öneri
+İşletmeniz için En Uygun İletişim Ürünleri Nelerdir?
 #Güvenlik Sistemleri
-Arabaların Hacklenmesi Mümkün mü?
+Şifreleme (Encryption) Nedir? Şifreleme Neden Önemlidir?
+#İletişim Sistemleri
+IP Santrallar ve Geleceğin İletişim Altyapısı: Karel ile Geleceğe Adım Atın
+#Güvenlik Sistemleri
+Yapay Zekaya Güvenebilir Miyiz?
 #Teknoloji ve İnovasyon
-Design Thinking Nedir, Neden Önemlidir?
-#BT ve Trendler
-2018 Türkiye Bilişim Pazarı
-13
-14
-15
-16
-17
-18
-19
-20
-21
+Otomobillerin Geleceği: Yaşam Biçimine Göre Dizayn - Karel'in Yeni Teknolojiler Çalışmaları
+1
+2
+3
+4
+5
+6
+7
+8
+9
 Faaliyetler
 İletişim Teknolojileri
 Savunma Teknolojileri

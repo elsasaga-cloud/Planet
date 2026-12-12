@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-10T17:00:03Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -51,12 +51,12 @@ UISP РОУТЕР 3
 UNIFI DREAM MACHINE 6
 UNIFI SECURITY GATEWAY 6
 CLOUD GATEWAY 3
-КОММУТАТОРЫ 86
+КОММУТАТОРЫ 87
 AGGREGATION 4
 EDGESWITCH 15
 ENTERPRISE 8
 PRO MAX & XG 13
-PROFESSIONAL 8
+PROFESSIONAL 9
 STANDART 26
 UNIFI SWITCH 14
 UISP SWITCH 2

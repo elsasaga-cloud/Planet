@@ -1,4 +1,4 @@
-# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Batna24.com | Network equipment store
 Menu
 Search
@@ -61,8 +61,9 @@ Powerline
 Voip
 Power supply Kable zasilające i akcesoria
 PoE power supplies and injectors
-Zasilacze buforowe
-Zasilacze sieciowe i przemysłowe
+Battery-backed power supplies
+Mains and industrial power supplies
+Power cables and accessories
 Network accessories
 Brackets and masts
 Smart home
@@ -387,31 +388,31 @@ New
 favorite
 favorite_border
 Rack cable organizers and blanking panels Ubiquiti UACC-Rack-Panel-Patch-Blank-24 Patch Panel, 1U, 24 Ports
-145.37 zł gross
+146.64 zł gross
 Add to basket
 New
 favorite
 favorite_border
 Fiber optic splice closures
-551.19 zł gross
+556.02 zł gross
 Add to basket
 New
 favorite
 favorite_border
 File servers Ubiquiti UNAS-Pro NAS Server, 2U, 7x HDD, 1x SFP+, 1x GbE RJ45
-2,755.69 zł gross
+2,779.91 zł gross
 Add to basket
 New
 favorite
 favorite_border
 Sensors and detectors
-220.49 zł gross
+222.43 zł gross
 Add to basket
 New
 favorite
 favorite_border
 CCTV accessories
-179.91 zł gross
+181.49 zł gross
 Add to basket
 New
 favorite

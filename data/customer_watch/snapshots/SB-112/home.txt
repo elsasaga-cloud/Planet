@@ -1,4 +1,4 @@
-# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Opax Alarm Sistemleri | Kablolu, Kablosuz, WiFi ve GSM Alarm Çözümleri - Kablosuz Yangın Sistemleri
 Alışveriş Sepetim ×
 Sepeti Boşalt Alışverişe Devam Et Sepete Git Kapat
@@ -218,17 +218,6 @@ $124,80 (6.402,24 TL)
 Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
-Yeni Ürünler
-Yeni
-4G SİM KART MODÜLÜ (4G-2647) | OPAX-2545 / 2646 / 2747 Uyumlu Stok Kodu: 2396
-$100,00 (5.130,00 TL) +KDV
-$120,00 (6.156,00 TL)
-Sepete Ekle Ürünü İncele
-- + ADET
-Sepete Ekle
-SZR-1881 KABLOLU LCD EKRANLI RFID DESTEKLİ KEYPAD / TUŞ TAKIMI (2545/2646/2747 Paneller için) Stok Kodu: 2123
-Sepete Ekle Ürünü İncele
-Sepete Ekle
 Çok Satanlar
 Opax HY-SSA01 Photoelectric Kombine Kablosuz Duman & ISI Dedektörü ve Alarmı Stok Kodu: 2360
 $70,00 (3.591,00 TL) +KDV
@@ -409,4 +398,4 @@ Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
 Blog
-Manyetik Kontak Klimaya Nasıl Bağlanır? Pencere Açıldığında Klima Kapatma ve Enerji Tasarrufu Rehber Manyetik kontak klimaya nasıl bağlanır? Pencere veya balkon kapısı açıldığında klimanın otomatik ol
+Manyetik Kontak Klimaya Nasıl Bağlanır? Pencere Açıldığında Klima Kapatma ve Enerji Tasarrufu Rehber Manyetik kontak klimaya nasıl bağlanır? Pencere veya balkon kapısı açıldığında klimanın otomatik olarak durdurulmasını sağlayan OPAX manyetik kontak ve Klima Enerji Tasarruf Röle Modülü uygulamalarını keşfedin. Split, Inverter, VRF, VRV, kaset tipi, gizli kanallı ve Fan Coil klima sistemleri için bağlantı prensipleri, kuru kontak (Dry Contact) kontrolü, röle modülü seçimi, otel enerji tasarrufu ve teknik montaj hakkında kapsamlı, gör

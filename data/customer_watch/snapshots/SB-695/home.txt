@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,79 +421,66 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
-MDR-10 Fonte CA/CC 10 Watts Trilho DIN Compacta para Automação Industrial MeanWell
-R$ 120,83
+Par de Conversores de Mídia 1 Porta RS-485 para 1 Porta Fibra Dupla Multimodo - LRI-MC-485MM
+R$ 714,00
 R$
-117 , 21
+692 , 58
 à vista
 com desconto Pix - Vindi
-Ver opções
+Comprar
+Ver ficha técnica
+LRI-CON-7521U Conversor/Splitter Isolado RS-485/RS-232/TTL para 4 Canais RS-485
+R$ 499,00
+R$
+484 , 03
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
+R$ 5.400,00
+R$
+5.238 , 00
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 -50%
-Fonte de Alimentação Chaveada Industrial para Trilho DIN de 24W, 24V - LRI-PS2424
-R$ 165,00
-R$ 82,50
+Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 24V - LRI-PS6524
+R$ 255,00
+R$ 127,50
 R$
-80 , 03
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-LRI-SWI-8G - Switch Ethernet Industrial não Gerenciável 8 Portas Gigabit RJ45, Trilho DIN
-R$ 499,00
-R$
-484 , 03
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
-R$ 499,00
-R$
-484 , 03
+123 , 68
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
 Lançamentos
-Módulo Termopar de 2 Canais com Interface Modbus RTU TST320
-R$ 1.321,66
-R$
-1.282 , 01
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-MODBUS RTU Módulo de Saída de Relé TDO340
-R$ 985,28
-R$
-955 , 72
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Sensor de Luz Ambiente TSL200 Interface 1-Wire
-R$ 735,95
-R$
-713 , 87
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Detector de Vazamento de Água Modbus TSF400-4
+1-Wire Sensor de Tensão TSV200-60i
 Sob consulta
 Saiba mais
 Pedir cotação
+1-Wire Sensor de Temperatura e Umidade TSM400-1-TH
+Sob consulta
+Saiba mais
+Pedir cotação
+Ethernet Módulo E/S TCW241
+R$ 2.445,24
+R$
+2.371 , 88
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Módulo de Entrada Analógica TSA202 com Interface 1-Wire
+R$ 1.558,55
+R$
+1.511 , 79
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 Depoimentos
-Nome: Djalma Filho
-Avaliação: Positivo
-Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Comentado em: 09/01/2024
-LRI Automação Industrial
-Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Written by: Djalma Filho
-LRI Automação Industrial
-1 / 1 stars
-1255
 Nome: Manoel
 Avaliação: Positivo
 Depoimento: Atendimento/entrega rápida e eficiente
@@ -504,6 +491,16 @@ Written by: Manoel
 LRI Automação Industrial
 1 / 1 stars
 1200
+Nome: Djalma Filho
+Avaliação: Positivo
+Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Comentado em: 09/01/2024
+LRI Automação Industrial
+Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Written by: Djalma Filho
+LRI Automação Industrial
+1 / 1 stars
+1255
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -550,5 +547,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.807 secs - 11-12-2026  - node: commerce-web3-tiny-lw - store
+Load time: 1.121 secs - 12-12-2026  - node: commerce-web3-bot-lw - store
 ×

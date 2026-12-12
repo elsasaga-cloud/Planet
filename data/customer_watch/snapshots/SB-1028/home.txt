@@ -1,4 +1,4 @@
-# SB-1028 fibersavvy.com · home · https://www.fibersavvy.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1028 fibersavvy.com · home · https://www.fibersavvy.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Fiber Savvy | Home
 Skip to content
 The best in fiber optic cables and wiring. Call today to learn about our latest discounts!
@@ -305,6 +305,10 @@ From $15.26
 SKU: FO-1
 Polywater® Type FO™ Fiber Optic Cleaner, Fiber Optic Cable Cleaners
 Polywater
+From $2,665.00
+SKU: TKT-UNICAM-PFC
+Corning UniCam Connector High-Performance Installation Fiber Tool Kit
+Corning
 From $24.99
 SKU: FB25-6196STP36
 Fiber Splice Tray, 36 Single Fusion Splices, Aluminum, 11.75" x 4" x 0.48"
@@ -313,10 +317,6 @@ From $29.80
 SKU: TL5-2963
 5-In-1 Fiber Optic Stripper
 Fiber Savvy
-From $2,665.00
-SKU: TKT-UNICAM-PFC
-Corning UniCam Connector High-Performance Installation Fiber Tool Kit
-Corning
 From $712.85
 SKU: FB26-3921-FTK
 Basic Fiber Optic Cable Termination Tool Kit

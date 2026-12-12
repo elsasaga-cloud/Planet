@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-12T17:02:39Z · HTTP 200
 2022-03-07	https://www.ceragon.com/blog/how-ceragon-and-ip-infusion-use-disaggregation-to-disrupt-the-5g-market
 2026-11-05	https://www.ceragon.com/news/ceragon-reports-2026-third-quarter-financial-results
 2025-08-13	https://www.ceragon.com/blog/when-fiber-cant-multihaul-tg-can
@@ -31,15 +31,16 @@
 2026-07-15	https://www.ceragon.com/products/fibeairip-20c
 2025-12-07	https://www.ceragon.com/news/tier-1-operator-in-india-places-initial-15-million-orders-for-nationwide-4g-expansion-with-ceragon
 2026-07-15	https://www.ceragon.com/products/pointlink-long-haul
+2026-12-12	https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679
 2025-09-08	https://www.ceragon.com/blog/facilitating-multimedia-in-public-safety
 2025-12-07	https://www.ceragon.com/blog/apac-operator-migrates-installs-large-nms-remotely
+2026-12-12	https://www.ceragon.com/about-ceragon/careers/system-administrator-de-478
 2026-04-30	https://www.ceragon.com/blog/avoiding-5g-aggregation-site-bottleneck
 2023-02-01	https://www.ceragon.com/blog/growing-demand-and-proven-benefits-of-disaggregated-cell-site-gateways
 2026-11-17	https://www.ceragon.com/43a01809-77ea-4647-b200-a3f4ebd7d6a0
 2024-07-10	https://www.ceragon.com/blog/case-study-resolving-urban-network-challenges
 2026-08-25	https://www.ceragon.com/markets/energy
 2021-04-26	https://www.ceragon.com/blog/recap-of-key-5g-news-jan
-2026-12-11	https://www.ceragon.com/about-ceragon/careers/sme-ceragon-b9-37f
 2026-04-30	https://www.ceragon.com/blog/can-5g-hauling-capacity-requirements-be-satisfied-only-by-mmw-solution
 2024-12-24	https://www.ceragon.com/blog/unlocking-potential-for-utilities-municipalities-energy-and-public-safety
 2025-03-05	https://www.ceragon.com/support
@@ -66,7 +67,6 @@
 2026-11-25	https://www.ceragon.com/blog/5g-macrocell-connectivity-flexible-approach
 2026-06-17	https://www.ceragon.com/investors/corporate-governance
 2025-12-07	https://www.ceragon.com/news/tier-1-nigerian-operator-globacom-signs-network-expansion-deal-with-ceragon
-2026-12-11	https://www.ceragon.com/about-ceragon/careers/product-line-manager-private-networks-solutions-07-576
 2025-08-20	https://www.ceragon.com/blog/go-for-gold-with-ip50gp
 2024-09-24	https://www.ceragon.com/blog/modernize-your-critical-infrastructure-network
 2024-11-18	https://www.ceragon.com/blog/ceragon-enables-large-mobile-operator-in-asia-to-reach-over-50-population-coverage-in-record-time
@@ -79,7 +79,6 @@
 2024-11-13	https://www.ceragon.com/blog/light-up-your-citys-connectivity-with-smart-street-lighting
 2024-09-25	https://www.ceragon.com/blog/backhaul-101
 2024-09-16	https://www.ceragon.com/blog/firstnet-is-coming-but-what-about-the-need-for-ng-9-1-1
-2026-12-11	https://www.ceragon.com/about-ceragon/careers/algorithm-engineer-team-lead-70-f65
 2026-11-25	https://www.ceragon.com/blog/cost-effective-connectivity-for-remote-islands
 2026-04-30	https://www.ceragon.com/blog/future-on-the-frontlines-connectivity-for-public-safety
 2025-06-10	https://www.ceragon.com/news/ceragon-to-participate-in-the-roth-london-conference
@@ -94,6 +93,7 @@
 2026-04-21	https://www.ceragon.com/blog/moving-from-lmr-p25-towards-lte
 2025-08-20	https://www.ceragon.com/blog/100k-linkedin-followers-strong
 2025-12-07	https://www.ceragon.com/blog/isp-achieves-rapid-market-penetration-with-e-band
+2026-12-12	https://www.ceragon.com/about-ceragon/careers/bookkeeper-2e-57d
 2025-06-19	https://www.ceragon.com/news/ceragon-introduces-ip-50exp-delivering-millimeter-wave-capacity-over-microwave-distances
 2026-10-19	https://www.ceragon.com/disaggregated-cell-site-gateways
 2026-04-30	https://www.ceragon.com/blog/overcoming-wireless-backhaul-challenges-with-less-resources-3-deployment
@@ -126,6 +126,6 @@
 2025-12-24	https://www.ceragon.com/blog/utility-network-upgrade
 2024-08-28	https://www.ceragon.com/news/ceragon-launches-the-markets-first-radio-aware-disaggregated-cell-site-gateway-ip-50fx
 2022-05-08	https://www.ceragon.com/news/ceragon-networks-announces-date-for-second-quarter-2021-financial-results
-2026-12-11	https://www.ceragon.com/about-ceragon/careers/bookkeeper-2e-57d
 2022-02-16	https://www.ceragon.com/blog/ceragon-stabilizes-upgrades-critical-overwater-link-for-leading-energy-company
-2026-11-25	https://www.ceragon.com/resou
+2026-11-25	https://www.ceragon.com/resources
+2026-04-21	https://www.ceragon.com/blog/private-network-innovation-integration-insight-improvemen

@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · sitemap · https://www.luxritesecurity.com/sitemap.xml · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-1054 luxritesecurity.com · sitemap · https://www.luxritesecurity.com/sitemap.xml · fetched 2026-12-12T17:02:39Z · HTTP 200
 2026-11-24T12:33:00+00:00	https://www.luxritesecurity.com/contact
 2024-01-16T16:21:00+00:00	https://www.luxritesecurity.com/careers
 2026-11-23T14:17:00+00:00	https://www.luxritesecurity.com/martyns-law-education
@@ -76,13 +76,13 @@
 2026-11-25T17:38:00+00:00	https://www.luxritesecurity.com/dhipnvr64-a9-2l
 2026-12-10T10:07:00+00:00	https://www.luxritesecurity.com/dhipnvr08-a9
 2026-12-10T10:07:00+00:00	https://www.luxritesecurity.com/vi-mtr06-g
-2026-11-09T14:54:00+00:00	https://www.luxritesecurity.com/dhipd120_28lrg-m
 2026-11-09T14:53:00+00:00	https://www.luxritesecurity.com/dhipd120_28lrw-m
+2026-11-09T14:54:00+00:00	https://www.luxritesecurity.com/dhipd120_28lrg-m
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/hdmimonitor-22-k
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/vi-dbkit02-b
 2026-12-10T10:07:00+00:00	https://www.luxritesecurity.com/dhanpripq40_2712r
-2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd40_28lrw-m-e
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd40_28lrg-m-e
+2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd40_28lrw-m-e
 2026-12-10T10:07:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrw-ms
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd80_28lrv-m-w
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd80_28lrg-ms
@@ -92,13 +92,13 @@
 2026-11-02T09:17:00+00:00	https://www.luxritesecurity.com/dhptz20_25xr-v4
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhd50-28lrw-4-m
 2026-12-01T16:31:00+00:00	https://www.luxritesecurity.com/dhd50_28lrg-4-m
-2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhd50_28rw_30-4-m-v2
 2026-12-01T17:44:00+00:00	https://www.luxritesecurity.com/dhd50_28rg-30-4m-v2
+2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhd50_28rw_30-4-m-v2
 2026-12-01T16:33:00+00:00	https://www.luxritesecurity.com/DHD50_28RG-T-M-POC
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhd80_28lrw-4-m
 2026-12-04T09:35:00+00:00	https://www.luxritesecurity.com/dhd80_28lrg-4-m-v2
-2026-12-07T10:00:00+00:00	https://www.luxritesecurity.com/dhd80_28rw_30-4-m
 2026-12-07T10:00:00+00:00	https://www.luxritesecurity.com/dhd80_28rg_30-4-m
+2026-12-07T10:00:00+00:00	https://www.luxritesecurity.com/dhd80_28rw_30-4-m
 2026-05-13T17:31:00+00:00	https://www.luxritesecurity.com/alarmbox01
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhdvr24-b5-v5
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhdvr06-b5-v5
@@ -138,8 +138,8 @@
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrg-ms
 2026-12-10T10:07:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrg_30-d-v5
 2026-12-08T09:38:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrw_30-d-v5
-2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrw-m-e
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrg-m-e
+2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipd60_28lrw-m-e
 2026-09-30T17:54:00+00:00	https://www.luxritesecurity.com/dhipptz80_25xr-ai-v2
 2026-12-11T09:38:00+00:00	https://www.luxritesecurity.com/dhipq80_28lrw-ms
 2026-11-11T09:32:00+00:00	https://www.luxritesecurity.com/dhipq80_28lrw_30-d-v5

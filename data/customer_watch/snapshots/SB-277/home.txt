@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · home · https://www.instantbyte.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-277 instantbyte.com · home · https://www.instantbyte.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
 Instant Byte - Mayorista Wifi, Camaras IP, VoIP, Networking, Wireless, Wimax, Fibra, Antenas, Multimedia, Ubiquiti, Huawei, Grandstream, Yealink, Mikrotik, Yealink, TP-Link, Cambium, Alfa, D-Link, Linksys, Cisco, Meraki, Aruba, Netgear, Sennheiser, Tenda
 91 084 10 11 Atención comercial: Lunes a jueves de a , y los viernes de a Instant Blog Estilo vintage Categorías clásicas ES EN PT
 Mayoristas especializados Soluciones networking.
@@ -398,9 +398,9 @@ ZTE
 Ofertas
 Liquidación
 ¿Eres profesional del sector? Date de alta y accede a los precios más competitivos del sector Quiero ver los precios Ofertas Ver todas
-HILOOK THC-T220-M(3.6mm) 2MP, Metal, IP66, 2MP CMOS Sensor, 40m IR, Outdoor EXIR Eyeball, ICR, 0.01 Lux/F1.2, 12 VDC, Smart IR, Ver precio −35 %
-Conceptronic CNB90V19 Alimentador de corriente universal (9 conectores) 90W, 19V, para portátil Ver precio −54 %
-Lancom AirLancer Extender O-360ag 2.4 and 5 GHz Dual Band Outdoor Antenna, +6 dBi, 360 x 180°, for all 802.11a LANCOM WLAN Acces Ver precio −70 %
+Dahua DH-IPC-HDW2449TMP-S-IL-0280B-S2 Cámara IP WizSense 4MP, sensor CMOS 1/2.9", lente fija 2.8mm, Smart Dual Light, IP67, PoE, micrófono integrado, H.265+, almacenamiento SD hasta 256GB Ver precio −15 %
+RF ELEMENTS UMAC STATIONBOX S RTIKNFMMCX StationBox® S with two preinstalled N-female to MMCX pigtails Ver precio −33 %
+Cambium Networks C600510C031B 60GHz Bridge in a box 2Gb, Kit de dos cnWave V2000 preconfigurados para PtP hasta 1 Km. con cable EU Ver precio −17 %
 Grandes OFERTAS en productos Huawei seleccionados % % % WIFI 6 WIFI 6 HUAWEI eKit Transceiver
 óptico eSFP-GE-SX-MM850 Punto
 de acceso AP361 Punto
@@ -432,21 +432,21 @@ Calendario
 Certificación oficial Ubiquiti Madrid 16, 17 y 18 de diciembre de 2026 - Unifi All in One: UFSP, UWA, URSCA 749,95 € + IVA
 Productos destacados
 Ver todos
-Huawei eKit Datacom AP361 −30 %
-Punto de acceso para interior WiFi 6 (80211ax) 2+2 dual band antena inteligente 1775 Gbps WPA3 Cifrado hardware DTLS Ver precio
 Huawei eKit Datacom S110-8P2ST −16 %
 Switch 8xBASE-T 10/100/1000, PoE+, 1xGE SFP, 1xGE. Capacidad de switching: 20Gbps. Forwarding Capacity: 14,88 Mpps. Agregación y aislamiento de puertos. Ver precio
-Huawei eKit Ideahub IHS2-65SA
-Pantalla inteligente Ideahub S2, 65 inch. Blanco jade. BYOM. WiFi6. Latencia escritura 16ms. Pantalla y camara 4K. Sonido HD (4 altavoce 40dB). Micrófonos alcance 12m. Low Blue Light. Ver precio
+Interline INT-FEE-xx/5x-HV
+Feeder / Alimentador para Disco Parabólico 5 Ghz Ver precio
+Grandstream GHP611
+Teléfono IP compacto negro,2 cuentas/lineas SIP, programables y 5 de función.1 puerto 10/100 PoE.Conferencia de 3 vías.Escritorio o pared.Compatible GDMS. Ver precio
+Yeastar P560
+Centralita IP PBX modular. 100 usuarios (ampliable a 200), 30 llamadas (ampliable a 60), hasta 8x FXS,FXO,BRI, hast Ver precio
+Huawei eKit Datacom AP361 −30 %
+Punto de acceso para interior WiFi 6 (80211ax) 2+2 dual band antena inteligente 1775 Gbps WPA3 Cifrado hardware DTLS Ver precio
 Ubiquiti U6-LR
 Punto de acceso de alto rendimiento con tecnología WiFi 6. Ofrece una velocidad de hasta 3.0 Gb Ver precio
-Huawei eKit MiniFTTO F1001-AC −8 %
-MiniFTTO OLT GPON y Controladora WiFi 1xUplink XGPON 4xGE WAN/LAN 8 x Downlink XC/UPC POF (Power over Fiber) 16 puertos SC/UPS 300 clientes WiFi Roaming 50 ms 6 Gbit/s VXLAN 200 Mbits Ver precio
-Huawei Optixtar EG8145X6-10
-GPON ONT con Wi-Fi 6 AX3000, 4x GE, 1x POTS (RJ11), 1x USB 2.0, 1x SC/APC Ver precio
+Grandstream GXW4248 v2
+GXW4248v2 Gateway SIN puertos RJ11, lleva 2 puertos Telco de 50 pines (48 activos) e incluye DOS cables RJ21 Telco Amphenol. Apto para gestión mediante plataforma GDMS. Ver precio
 Yealink BH72 Lite Teams Light Gray USB-A
 BH72 Lite UC / Teams Light Gray USB-A. Auricular binaural Bluetooth y USB, 35H conversación, gris, dongle USB para PC Ver precio
-Grandstream GCC6010
-Todo en uno:VPN router, firewall,IP PBX y switch. Puertos configurables LAN/WAN (max.3 WAN):2x 2,5Gbps SFP, 5x GbE, 4x PoE (36W). PBX voz/video: 12 usuarios, 4 llamadas simultáneas Ver precio
-Dahua DHI-ASI6214J-MFW
-Terminal control de accesos Dahua con detección facial
+Grandstream GWN7665
+Punto de acceso Wifi 6E de interior, velocidad máxima 5,4Gbps. Cobertura +175m. Soporta +384 clientes. Puertos: 1x GbE y 1x 2,5GbE PoE. Certificado para 
