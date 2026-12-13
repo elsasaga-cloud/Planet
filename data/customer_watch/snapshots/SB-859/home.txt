@@ -1,8 +1,8 @@
-# SB-859 baburtech.com · home · https://www.baburtech.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-859 baburtech.com · home · https://www.baburtech.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Baburtech | Laptop Yedek Parça ve Bilgisayar Donanımı
 5000 TL ve üzeri siparişlerinizde kargo ücretsiz!
-ÜCRETSİZ TESLİMAT İMKANI
-KOŞULSUZ İADE HAKKI
+5.000 TL VE ÜZERİ ÜCRETSİZ KARGO
+14 GÜN İÇİNDE İADE HAKKI
 SÜRDÜRÜLEBİLİR ÜRÜNLER
 Ara
 Üye Ol & Giriş yap
@@ -624,4 +624,4 @@ LAPTOP EKRAN DATA KABLOSU
 FUJITSU SIEMENS LAPTOP EKRAN DATA KABLOSU
 LG LAPTOP EKRAN DATA KABLOSU
 SAMSUNG LAPTOP EKRAN DATA KABLOSU
-CASPER LAPTOP EKRAN DATA KAB
+CASPER LAPTOP E

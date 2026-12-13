@@ -1,4 +1,4 @@
-# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-13T16:14:58Z · HTTP 200
 DUYURULAR
 ANA SAYFA
 KURUMSAL HAKKIMIZDA
@@ -62,26 +62,26 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
-2020 ISAF Exclusive Ankara Güvenlik Fuarı
-2021 ISAF Fuarını Başarıyla Tamamladık
-ISAF 2026 FUARINI BAŞARIYLA TAMAMLADIK!
-ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+BLOG DUYURULAR Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
+A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+Bültenimizin İlk Sayısı Yayınlandı
 ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-Yeni Mobil Uygulamamız Yayında!
 Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
+HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
 ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
-HABERLER Ticari Araçlar İçin Yeni Düzenleme
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Güvenlik Kameraları için Bulut Rehberi
-LoRaWAN ve IOT Teknolojileri
-PTS Hakkında Önemli Bilgiler
+Yeni Mobil Uygulamamız Yayında!
+7-8-9 Mart 2017 ISAF Exclusive’deyiz
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+HABERLER Güvenlik Kamera Sisteminiz Proaktif mi?
 Akıllı Video Gözetim Sistemleri IVMS
-Solar Panel Destekli Wifi Kamera
-Güvenlik Kamera Sisteminiz Proaktif mi?
-Axxonsoft Video Gözetim ve Güvenlik Çözümleri
 AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+PTS Hakkında Önemli Bilgiler
+Axxonsoft Video Gözetim ve Güvenlik Çözümleri
+Güvenlik Kameraları için Bulut Rehberi
+Solar Panel Destekli Wifi Kamera
+LoRaWAN ve IOT Teknolojileri
+Ticari Araçlar İçin Yeni Düzenleme
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI
@@ -186,36 +186,36 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
-2020 ISAF Exclusive Ankara Güvenlik Fuarı
-2021 ISAF Fuarını Başarıyla Tamamladık
-ISAF 2026 FUARINI BAŞARIYLA TAMAMLADIK!
-ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+BLOG DUYURULAR Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
+A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+Bültenimizin İlk Sayısı Yayınlandı
 ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-Yeni Mobil Uygulamamız Yayında!
 Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
+HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
 ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
-HABERLER Ticari Araçlar İçin Yeni Düzenleme
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Güvenlik Kameraları için Bulut Rehberi
-LoRaWAN ve IOT Teknolojileri
-PTS Hakkında Önemli Bilgiler
+Yeni Mobil Uygulamamız Yayında!
+7-8-9 Mart 2017 ISAF Exclusive’deyiz
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+HABERLER Güvenlik Kamera Sisteminiz Proaktif mi?
 Akıllı Video Gözetim Sistemleri IVMS
-Solar Panel Destekli Wifi Kamera
-Güvenlik Kamera Sisteminiz Proaktif mi?
-Axxonsoft Video Gözetim ve Güvenlik Çözümleri
 AxxonSoft Video Gözetim ve Güvenlik Çözümleri
-ÖNE ÇIKAN HABERLER
-ISAF 2017'NİN ALTIN SPONSORUYUZ!
-11 Şubat '17
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+PTS Hakkında Önemli Bilgiler
+Axxonsoft Video Gözetim ve Güvenlik Çözümleri
+Güvenlik Kameraları için Bulut Rehberi
+Solar Panel Destekli Wifi Kamera
+LoRaWAN ve IOT Teknolojileri
 Ticari Araçlar İçin Yeni Düzenleme
-8 Eylül '25
-Güvenlik Kamera Sisteminiz Proaktif mi?
-5 Temmuz '23
+ÖNE ÇIKAN HABERLER
+Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
+21 Ekim '26
+PTS Hakkında Önemli Bilgiler
+3 Temmuz '23
 Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!
 5 Kasım '25
 Güvenlik Kameraları için Bulut Rehberi
+3 Temmuz '23
+Akıllı Video Gözetim Sistemleri IVMS
 3 Temmuz '23
 DESTEK DESTEK BOT
 TEKNİK DESTEK

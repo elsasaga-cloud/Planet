@@ -1,4 +1,7 @@
-# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-13T16:14:58Z · HTTP 200
+2026-12-13T11:56:25+00:00	Special Briefing by Minister of Commerce and Industries	https://www.youtube.com/watch?v=emZsGhpwxwI
+2026-12-13T10:23:32+00:00	India- Canada: Exchange of MoUs and Press Statements	https://www.youtube.com/watch?v=QIighuYQLOY
+2026-12-12T18:42:46+00:00	Special Briefing by MEA on the visit of PM to Canada	https://www.youtube.com/watch?v=uPnwEjePHc0
 2026-12-12T15:33:42+00:00	Prime Minister’s address to the Indian Community in Canada	https://www.youtube.com/watch?v=RwRc3VweF9g
 2026-12-11T16:23:16+00:00	Bharatiya Bhasha Diwas Celebrations	https://www.youtube.com/watch?v=SPsya6klMJw
 2026-12-11T09:34:43+00:00	Special Briefing by MEA on the visit of PM to the Czech Republic	https://www.youtube.com/watch?v=CRIUGhjTefg
@@ -11,6 +14,3 @@
 2026-12-08T09:33:39+00:00	Opening remarks : EAM’s meeting with FM Kenya	https://www.youtube.com/watch?v=ILW_qwCoI_E
 2026-12-05T14:21:42+00:00	Official Spokesperson on Myanmar (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/R3L6bcCvOuk
 2026-12-04T22:04:51+00:00	Bi-weekly Media Briefing by the Official Spokesperson (December 04, 2026)	https://www.youtube.com/watch?v=lNPfwCj7K4I
-2026-12-04T19:08:05+00:00	Official Spokesperson on Global Technology Summit (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/nB6sWHPBebk
-2026-12-04T19:07:11+00:00	Official Spokesperson on comments from Bangladesh (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/PMcaXXLE528
-2026-12-04T19:06:38+00:00	Official Spokesperson on Indian Seafarers (Biweekly Media Briefing - December 04, 2026)	https://www.youtube.com/shorts/bcTxKpwqbpk

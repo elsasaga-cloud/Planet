@@ -1,4 +1,4 @@
-# SB-752 enika.cz · home · https://www.enika.eu/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-752 enika.cz · home · https://www.enika.eu/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Enika Nova Paka
 Contact us
 Load
@@ -88,7 +88,7 @@ Years in the market
 Export countries
 77
 Employees
-15223
+15222
 Items on eshop
 Do you have a query?
 +420 493 773 331

@@ -1,4 +1,2 @@
-# XC-M073 Ритбул ЕООД（Rittbul EOOD） · sitemap · https://rittbul.bg/sitemap.xml · fetched 2026-12-12T17:02:39Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# XC-M073 Ритбул ЕООД（Rittbul EOOD） · sitemap · https://rittbul.bg/sitemap.xml · fetched 2026-12-13T16:14:58Z · HTTP 200
+

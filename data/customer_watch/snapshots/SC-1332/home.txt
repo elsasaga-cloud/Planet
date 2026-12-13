@@ -1,13 +1,13 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
-Wired Routers & Gateways
 WiFi Routers
+Wired Routers & Gateways
 Core Routers
 Alarms & Security
-Firewalls
 LTE Routers
+Firewalls
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
@@ -16,8 +16,8 @@ Ceiling Access Points
 Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Audio Visual
 Outdoor Access Points
+Audio Visual
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -32,12 +32,12 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
-Wired Routers & Gateways
 WiFi Routers
+Wired Routers & Gateways
 Core Routers
 Alarms & Security
-Firewalls
 LTE Routers
+Firewalls
 WiFi Mesh Systems
 WiFi Range Extenders
 WiFi & Home Networking
@@ -46,8 +46,8 @@ Ceiling Access Points
 Routers & Firewalls
 Fibre Networking
 Wall & In-Wall Access Points
-Audio Visual
 Outdoor Access Points
+Audio Visual
 Switching
 Power & UPS
 Wireless Networking (ISP)
@@ -270,10 +270,10 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
-Ubiquiti UniFi Protect 6 products
 Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products
+Ubiquiti UniFi Protect 6 products
 Ubiquiti UniFi Access Points 16 products
 Ubiquiti UniFi Switches 25 products
 Ubiquiti UniFi Gateways 9 products

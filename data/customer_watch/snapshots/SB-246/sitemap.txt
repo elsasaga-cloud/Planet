@@ -1,4 +1,2 @@
-# SB-246 isnetworks.pl · sitemap · https://isnetworks.pl/sitemap_index.xml · fetched 2026-12-12T17:02:39Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-246 isnetworks.pl · sitemap · https://isnetworks.pl/sitemap_index.xml · fetched 2026-12-13T16:14:58Z · HTTP 200
+

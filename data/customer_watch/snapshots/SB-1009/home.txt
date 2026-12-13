@@ -1,4 +1,4 @@
-# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-1009 batna24.com · home · https://www.batna24.com/gb/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Batna24.com | Network equipment store
 Menu
 Search
@@ -387,7 +387,7 @@ Next
 New
 favorite
 favorite_border
-Rack cable organizers and blanking panels Ubiquiti UACC-Rack-Panel-Patch-Blank-24 Patch Panel, 1U, 24 Ports
+Rack cable organizers and blanking panels Ubiquiti UACC-Rack-Panel-Patch-Blank-24 | Patchpanel | 1U, 24 port
 146.64 zł gross
 Add to basket
 New
@@ -399,19 +399,19 @@ Add to basket
 New
 favorite
 favorite_border
-File servers Ubiquiti UNAS-Pro NAS Server, 2U, 7x HDD, 1x SFP+, 1x GbE RJ45
+File servers Ubiquiti UNAS-Pro | NAS Server | 2U, 7x HDD, 1x SFP+, 1x GbE RJ45
 2,779.91 zł gross
 Add to basket
 New
 favorite
 favorite_border
-Sensors and detectors
+Sensors and detectors UBIQUITI USL-ENVIRONMENTAL BATTERY-POWERED SUPERLINK SENSOR
 222.43 zł gross
 Add to basket
 New
 favorite
 favorite_border
-CCTV accessories
+CCTV accessories UBIQUITI UACC-G6-PTZ-ICM-W
 181.49 zł gross
 Add to basket
 New

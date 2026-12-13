@@ -1,4 +1,4 @@
-# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-13T16:14:58Z · HTTP 200
 COMMANDO Networks – Telegram
 COMMANDO Networks
 @commandonetworks
@@ -72,7 +72,7 @@ HIGHLIGHTS:
 • IEEE 802.3af PoE and 12V DC Dual Power Input
 • Elegant Ceiling-Mount Design with Concealed Ports
 https://www.commandonetworks.com/wireless/AIRY-AP1500AX
-30 views
+31 views
 COMMANDO Networks
 AIRY-AP3000AX
 COMMANDO AirY 3000Mbps, 802.11ax OFDMA+MU-MIMO, WiFi 6 Access Point
@@ -104,7 +104,7 @@ HIGHLIGHTS:
 • IEEE 802.3at PoE+ and 12V DC Dual Power Input
 • Built-in High-Gain MIMO Antennas with Adjustable RF Power
 https://www.commandonetworks.com/wireless/AIRY-AP5000MB
-24 views
+25 views
 COMMANDO Networks
 AIRY-APO1200
 COMMANDO AirY 1200Mbps, 802.11ac, 360° Outdoor Access Point
@@ -248,7 +248,7 @@ HIGHLIGHTS:
 • Intelligent Channel Analysis with Automatic Optimal Channel Selection
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900-8K
-91 views
+92 views
 COMMANDO Networks
 COMMANDO IS TEC/MTCTE CERTIFIED! 🏆
 COMMANDO is TEC/MTCTE Certified — _ Compliant with Indian Telecom Regulatory Requirements _ — headquartered in Mumbai, INDIA and distribution centers in multiple countries.
@@ -259,7 +259,7 @@ CATALOG:
 https://commandonetworks.com/catalog
 BECOME CHANNEL PARTNER:
 https://www.commandonetworks.com/partners/partner_program
-78 views
+79 views
 COMMANDO Networks
 10G POE SWITCHES 🏁
 Deliver high-performance networking solutions at competitive prices, improve project margins and win more customer opportunities with COMMANDO.
@@ -276,7 +276,7 @@ Partner Locator:
 https://www.commandonetworks.com/partners/partner_locator
 Catalog:
 https://www.commandonetworks.com/catalog
-77 views
+78 views
 COMMANDO Networks
 ENTERPRISE SWITCHES 🏁
 _COMMANDO Core/Backbone Fiber Routing Switches w/ 10G 40G & 100G — for high performance heavy duty networking._

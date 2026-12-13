@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -161,48 +161,10 @@ Contacto Pre-registro WhatsApp Messenger Ventas Ayuda MCP - Agentes AI SYSCOM M�
 Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
-Productos
-Iniciar Sesión
 0
-Iniciar Sesión
-Carrito
+Noticias 0 Especiales
 0
+Noticias 0 Especiales
 Productos
-Noticias
-Ver todas
-Fernando · 1h · Redes
-Se cayó la fibra. El POS siguió cobrando.
-El WI-LTE117-O V2 opera en modo Eth-First o 4G-First: si el enlace principal falla, conmuta solo a la red celular y regresa cuando vuelve el cable. OpenVPN server/client para entrar al sitio sin abrir puertos. Hasta 150 Mbps de descarga y administración desde la nube de WI-TEK.
-Mira cómo conmuta el WI-LTE117-O V2
-Nicolas · 2h · Videovigilancia
-El domo que ve a color a las 3 de la mañana. Sin reflector.
-La DS-2CD2187G3-LIS2UY es domo IP de 8 MP (3840 x 2160) con lente F1.0 de 2.8 mm y 108.8°. Dual Light: 30 m de IR EXIR y 30 m de luz blanca que entra solo con el evento, así que el detalle a color llega hasta la banqueta. AcuSense 3.0 separa personas de vehículos, WDR 130 dB, doble micrófono, PoE 802.3at, micro SD de 512 GB, IP67 en aluminio de -30 a 60 °C.
-Conoce el domo que no necesita reflector
-Cesar · 19h · Control de Acceso
-Tu lector Wiegand ya puede entrar a UniFi Access.
-El UA-Retrofit-Hub-2 de Ubiquiti se alimenta por DC y controla entrada y salida de hasta 2 puertas sin cambiar los lectores que ya están instalados: habla Wiegand y OSDP y se administra desde UniFi Access, así que la migración es de controlador, no de infraestructura.
-Conoce el hub que reusa tus lectores 2
-Nicolas · 20h · Videovigilancia
-El patio trasero ya no se pierde a los 30 metros.
-La DS-2CE18K0T-LFS es bala TurboHD 3K (2960 x 1665) con lente de 2.8 mm y 104.9°. Dual Light: 60 m de IR inteligente y 60 m de luz blanca que entra solo con el evento, así que el detalle a color llega hasta la reja del fondo. Micrófono integrado que viaja por el mismo par trenzado con videobaluns, dWDR, IP67 en metal y policarbonato, 12 Vcc a 9.8 W. Cuatro tecnologías: TVI, AHD, CVI y CVBS.
-Conoce la bala que ve a 60 metros
-Jose · 23h · Alarmas e Intrusión
-Securithor suma un operador gratis en diciembre
-SYSCOM y MCDI abren diciembre con una promoción para centros de monitoreo: al comprar la licencia servidor STSV2 junto con una estación STW, la segunda estación STW va sin costo. Como STSV2 ya incluye una STW, la central queda con tres operadores simultáneos sobre la misma base de datos, con cuentas ilimitadas y un año de soporte MCDI. Vigencia del 1 al 31 de diciembre de 2026.
-Arma tu central con 3 operadores
-Fernando · 1d · Redes
-El switch quedó afuera. Y ahí sigue.
-El WI-IOTBOX02 (V3) es gabinete de acero SPCC de 680 x 480 x 315 mm con IP55, disipación térmica y rieles DIN: monta switch industrial, router 4G o AP de malla en poste, pared o piso. Cuatro placas laterales para equipos por fuera y microswitch en puerta para alarma.
-Conoce el gabinete que aguanta la intemperie
-Leopoldo · 1d · Audio e Intercom
-La pantalla táctil está al frente. La PC, en el rack del cuarto de equipo.
-El VE803 de ATEN lleva HDMI 1080p y USB por un solo Cat 5e hasta 40 m: la señal viaja por el cable que ya está en la pared. El USB es bidireccional, así que el táctil responde en la pantalla y el equipo se queda en el rack. 6.75 Gbps, HDCP, caja metálica y alimentación por USB, sin adaptador externo.
-Conoce el extensor que lleva el USB al táctil
-Yohana · 1d · Audio e Intercom
-20 W que aguantan la lluvia de diciembre.
-El kit DS-QAE0420G1-V/KIT de Hikvision llega con dos columnas de 20 W sobre línea de 100 V, 96 dB y rejilla de metal. Carcasa IP66 y soporte en L ajustable: se atornilla a la pared y aguanta lluvia, polvo y sol todo el año. Es pasiva, así que el amplificador DS-QAE o DS-QAZ que le conectes define la escala del proyecto.
-Conoce el kit de bocinas para exterior
-Nicolas · 1d · Videovigilancia
-La cámara ya no espera a que llegue la policía. Avisa ella.
-La DS-2CD2047G3-LI2UY/SRB es bala IP de 4 MP (2688 x 1520) con lente F1.0 de 2.8 mm y 108.8°. Al cruce de línea enciende 40 m de luz blanca, sirena y estrobo rojo-azul: el evento queda a color y el intruso se va. AcuSense 3.0 separa personas de vehículos, WDR 130 dB, doble micrófono, PoE 802.3af, micro SD de 512 GB, IP67 en metal de -30 a 60 °C.
-Conoce 
+Nuevos Demos Para Ti Caja Abierta Eventos Soporte
+Apps

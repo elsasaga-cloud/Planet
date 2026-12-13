@@ -1,4 +1,4 @@
-# SB-823 synchronet.net · news_1 · https://synchronet.net/blog/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-823 synchronet.net · news_1 · https://synchronet.net/blog/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 IT Support Blog - SynchroNet
 Skip to content
 716-677-2677
@@ -29,6 +29,7 @@ About
 Guarantee
 Vendors
 Areas We Serve
+Contact
 Resources
 Blog
 Downloads
@@ -63,17 +64,17 @@ Ransomware Protection
 SynchroNet Updates
 Tech
 Manufacturing Network Security: Protecting Connected Factories from Cyber Threats
-By SynchroNet Team
+By Jerry Sheehan
 |
 December 3, 2026
 Ten years ago, manufacturing looked different. Many machines and production systems operated more independently from the business network. Today, production...
 Is Your Small Business Ready for the Next Power Outage, Cyberattack or IT Failure? Building Operational Resilience in Western New York
-By SynchroNet Team
+By Jerry Sheehan
 |
 November 24, 2026
 When an unexpected disruption hits your business, the clock starts ticking. Whether it’s a small outage during a winter storm...
 Why Your Backup Strategy May Not Protect Your Erie, PA Business From Ransomware
-By SynchroNet Team
+By Jerry Sheehan
 |
 November 17, 2026
 For business leaders in Erie, Pennsylvania, having a backup system in place offers some peace of mind. If ransomware affects...
@@ -83,7 +84,7 @@ By Jerry Sheehan
 October 16, 2026
 Microsoft 365 has become a core part of how many businesses operate in Western New York. Manufacturers use applications like...
 Top 5 Small Business IT Problems That Can Disrupt Your Western New York Business
-By SynchroNet Team
+By Jerry Sheehan
 |
 October 1, 2026
 For many Western New York businesses, technology problems don't stay isolated for long. Manufacturers, healthcare organizations, logistics companies and professional...
@@ -205,6 +206,7 @@ About
 FAQs
 Careers
 Areas We Serve
+Contact
 Since 1998, SynchroNet has focused on building lasting partnerships with businesses throughout Buffalo , Rochester and Western New York, as well as Erie, PA . We believe IT should provide long-term value, which is why we offer dedicated support that evolves with your needs. From managed IT services and cybersecurity to cloud solutions and ransomware protection , we help maintain the continuity and compliance necessary for your business to scale. Whether you need a fully outsourced it partner or extra hands to support your internal IT team, we’re at your side every step of the way.
 Book a Quick Meeting
 © 2026 SynchroNet. All Rights Reserved. View Our Privacy Policy .

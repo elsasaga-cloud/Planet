@@ -1,2 +1,2 @@
-# SB-162 optigo.net · sitemap · https://www.optigo.net/sitemaps.xml · fetched 2026-12-12T17:02:39Z · HTTP 403
-Just a moment...
+# SB-162 optigo.net · sitemap · https://www.optigo.net/sitemaps.xml · fetched 2026-12-13T16:14:58Z · HTTP 200
+

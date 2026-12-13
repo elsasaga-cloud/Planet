@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-13T16:14:58Z · HTTP 200
 2026-12-11T15:00:08+00:00	Как замерить сигнал и усилить связь? ДалСВЯЗЬ поможет	https://www.youtube.com/shorts/ODX5XRzKAVA
 2026-12-07T15:00:02+00:00	Секретная функция домофонов Novicam: групповые звонки	https://www.youtube.com/shorts/8GdBU3BKC8E
 2026-12-04T15:00:11+00:00	У каждого оператора своя частота - подберём усилитель правильно	https://www.youtube.com/shorts/CfrYv_l1nXg

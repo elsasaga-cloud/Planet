@@ -1,3 +1,5 @@
-# SC-2885 LS Networks (Pty) Ltd · news_2 · https://plugandplay.co.za/project-1-mayville-mall/ · fetched 2026-12-12T17:02:39Z · HTTP 200
-One moment, please...
-Please wait while your request is being verified...
+# SC-2885 LS Networks (Pty) Ltd · news_2 · https://plugandplay.co.za/project-1-mayville-mall/ · fetched 2026-12-13T16:14:58Z · HTTP 404
+404 Not Found
+404
+Not Found
+The resource requested could not be found on this server!

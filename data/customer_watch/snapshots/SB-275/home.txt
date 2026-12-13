@@ -1,3 +1,546 @@
-# SB-275 gelecekbt.com · home · https://gelecekbt.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
-One moment, please...
-Please wait while your request is being verified...
+# SB-275 gelecekbt.com · home · https://gelecekbt.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+GelecekBT – Ağ, Fiber, Endüstriyel Haberleşme, CCTV ve Datacenter
+E-Posta
+İletişim
+Sohbet başlat
+$ US Dollar
+Euro €
+Türk Lirası TL
+$ US Dollar
+0 ürün - $0,00 Alışveriş sepetiniz boş!
+MENU
+Anasayfa
++
+Markalar
++
+Çözümlerimiz Ağ Çözümleri ve Entegrasyon
+Görüntü ve Ses Sistemleri
+Endüstriyel Haberleşme Çözümleri
+Endüstri 4.0 Çözümleri
+CCTV Güvenlik Çözümleri
+RF Haberleşme Çözümleri
+BT Kablolama Çözümleri
+Veri Depolama Çözümleri
+Sunucu Çözümleri
+Sanallaştırma Çözümleri
+BT Güvenlik Çözümleri
+Teknik Bilgiler
++
+Kurumsal GelecekBT Hakkında
+İletişim Bilgileri
+Banka Hesap Bilgileri
+Müşteri Memnuniyet Anketi
+İnsan Kaynakları
+Referanslarımız
++
+Teknik Destek Teknik Şartnameler
+Teknik Çözümler
+Uygulama Dokümanları
+Teknik Eğitim
+Referanslarımız
+Garanti Sayfası
+Network Hesaplama Araçları
++
+Web Adreslerimiz Telkolink Kurumsal
+Ethernet Switch Merkezi
+SFP&GBIC Modül
+Test ve Ölçüm Cihazları
+Netkablo BT Kablolama
++
+Kategoriler
+Ethernet Switch
++
+Ethernet Switch
+Ethernet POE Switch
+Endüstriyel Switch
+Endüstriyel POE Switch
+Endüstriyel Omurga Switch
+Omurga Fiber Switch
+10Gigabit Switch
+Multirate Switch
+Ethernet SFP Modül
+POE Switch AI
+PD POE Switch
+SFP Modül
++
+800G
+100M SFP Modül
+1.25G SFP Modül
+2.5G SFP Modül
+10G SFP+ Modül
+10G XFP Modül
+25G SFP28 Modül
+40G QSFP Modül
+100G QSFP28 Modül
+200G QSFP56 Modül
+400G QSFP-DD Modül
+DAC/AOC/MPO Kablolar + MPO Fiber Optik Kablo
+DAC Kablo [10/25/40/100G]
+AOC Fiber Kablo
+Endüstriyel SFP
+HP Uyumlu SFP
+Bidi SFP Modül
+RJ45 SFP Modül
+Fiber Kanal SFP
+SDH STM SFP
+Transceivers
+CFP Modül
+GPON SFP
+Media Converter
++
+Fast Ethernet Çevirici
+Gigabit Ethernet Çevirici
+10G Ethernet Çevirici
+Endüstriyel Media Converter
+Fiber Mode Converter
+Media Converter Şasi
+Video - Fiber Çevirici
+Telefon - Fiber Çevirici
+HDMI - Fiber Çevirici
+Kuru Kontakt F/O Çevirici
+Canbus - Fiber Çevirici
+POE Media Converter
+Video & Audio Ürünleri
++
+USB Ürünleri + USB to RJ45
+USB AOC Fiber Kablo
+USB to Fiber
+Görüntü Sistemleri + HDMI Extender
+HDMI KVM Extender
+HDMI F/O Çevirici
+HDMI Matriks & Switch
+HDMI Kablosuz
+HDMI Splitter
+HDMI Video Wall
+HDMI Multiviewer
+HDMI Kablo + Hdmi 1.4 Kablo
+HDMI 2.0 Kablo
+HDMI 2.1 Kablo
+Hdmi Fiber Kablo
+Hdmi ve Sdi Encoder
+HDMI Sunucu
+Display Port
+HDMI Diğer Ürünler
+Ses Sistemleri + Audio - Fiber Çevirici
+Audio Video over IP
+Audio Kablolar
+Audio Cihazları
+VGA/DVI/SDI + VGA KVM Extender
+VGA KVM Switch
+SDI Fiber Converter
+SDI Video Kablosu
+DVI Fiber Converter
+VGA SDI DVI HDMI Kablo
+Digital Signage
+Video Konferans
+Wi-Fi & Wireless
++
+Wi-Fi Kablosuz Ağ + Indoor AP
+Ceiling AP
+Outdoor AP
+PTP/PTMP Bridge
+4G/5G Wireless CPE
+Anten ve Aksesuarlar
+4G/5G LTE VPN Router
+LoraWAN & IIoT
+Antenler
+Helium Lora Networks
+Mobil & GSM
+Superbox
+Endüstriyel Haberleşme
++
+Field Bus + EtherCAT
+Canbus
+Modbus
+Profibus/Profinet
+Bacnet Gateway
+M-Bus Gateway
+Otomasyon Switch + EN50155 Railway
+IEC 61850 Switch
+ITxPT Switch
+Profinet Switch
+TSN Switch
+PTP Switch
+Scada & PLC & RTU
+Edge Computing
+Kuru Kontakt F/O Çevirici
+Input & Output Modüller
+Endüstriyel IPC & HMI
+AI Edge Kameralar
+Elektronik Geliştirme
+Datacenter
++
+Datacenter Switch & SFP
+KVM Switch
+Akıllı IP PDU
+ATS
+Ortam İzleme Sistemleri
+Datacenter Interconnect - DCI
+Seri Haberleşme
++
+Seri Ethernet Sunucu
+Seri Fiber Optik Çevirici
+RS232/422/485 Çevirici
+Seri to Hücresel Ağ
+Seri TTL Çevirici
+Seri USB Converter
+IT & BT Kablolama
++
+Fiber Optik + Fiber Optik Kablo + F/O Kablo SM
+F/O Kablo MM OM1
+F/O Kablo MM OM2
+F/O Kablo MM OM3
+F/O Kablo MM OM4
+Fiber Zipcord
+FO Kablo MM OM5
+Fiber Armoured Zipcord
+Fiber OBK Kablo
+Fiber Sonlandırma Kutuları + Rack Tipi Patch Panel
+Duvar Tipi Patch Panel
+Ray Tipi F/O Kutu
+Arazi Tip Fiber Ek Kutusu
+Pivot Tipi Panel
+F/O Plastik Ek Kutusu
+Fiber Optik Patch Cord + FO Patch Kablo - SM
+FO Patch Kablo MM OM1
+FO Patch Kablo MM OM2
+FO Patch Kablo MM OM3
+FO Patch Kablo MM OM4
+Fiber Breakout Kablo
+FO Çelik Zırhlı P. Cord
+F/O G.657 Patch Cord
+Fiber Patch OM5
+MTP/MPO Fiber Kablolama + MPO Fiber Kablo PB
+MPO Fiber Kablo PA
+MPO Kaset ve Panel
+MPO to LC Breakout
+Fiber Optik Adaptör
+Fiber Konnektör
+Fiber Optik Pigtail
+Fiber Optik Splitter
+Çıplak Fiber Adaptörü
+Fiber Optik Attenuator
+Fiber Optik Priz
+F/O Temizleme Ürünleri
+Fiber E2000 Ürünler
+Fiber MTRJ Ürünler
+Fiber Kılavuz
+FTTH Kablolama
+FTTA Kablolama
+Polishing Zımpara
+POF Plastik Fiber
+ONET VELOCITY™
+DAS / DTS
+Yapısal Kablolama + Ağ Kablosu + Dahili Tip Ağ Kablosu
+Harici Tip Ağ Kablosu
+Stranded Ağ Kablosu
+SWA & SWB Ağ Kablosu
+Data Patch Cord + CAT6 Patch Cord
+CAT6A Patch Cord
+CAT7 Patch Kablo
+CAT8 Patch Cord
+Special Patch Cord
+Çelik Zırhlı Patch Cord
+Data Patch Panel + Dolu Patch Panel
+Modüler Patch Panel
+RJ45 to RJ45 Panel
+RJ45 Keystone Jack
+RJ45 Konnektör - Plug
+RJ45 Data Prizi
+Din Rail RJ45
+CAT8 Kablolama
+M12 Patch & Konnektör + M12 Konnektör
+M12 Patch Kablo
+Onet Magnus
+RJ45 / RJ45 Adaptör
+Panel Mount
+Koaksiyel Kablolama + LMR Serisi Kablolama
+MIL-C-17 Koaksiyel Kablo
+BNC Panel & Patch Cord
+Konnektör & Adaptör
+Koaksiyel Patch Kablo
+RG Serisi Kablolar
+Microwave RF Ürünleri
+Semi Rigid Kablo
+RF Haberleşme + RF Kablo
+RF Jumper
+RF Konnektör & Adaptör
+RF Ürünler
+Telsiz Çözümleri
+Telefon Kablolama + Reglet & Modül
+Reglet Çatısı
+Telefon Kutuları
+Test Kordonu & Camper
+Telefon Patch Panel
+El Aletleri + Kablo Etiketleme
+Fiber El Aletleri
+Bakır Kablolama El Aletleri
+Waterproof Konnektörler
+Rack Kabinet + Kabinet Aksesuar
+Duvar Tipi Kabinet
+Dikili Tip Kabinet
+SOHO Kabinet
+Outdoor Kabinet
+Test & Ölçüm Cihazları
++
+Fiber Ek Cihazları
+OTDR Test Cihazları
+OTDR Tampon Kablosu
+F/O Test Cihazları + Fiber Işık Test Cihazları
+Fiber Optik Güç Ölçer
+Fiber Optik Light Source
+Fiber Optik İdentifier
+Ayarlanabilir Attenuator
+Ağ Test Cihazları
+Telekom Test Cihazları
+CCTV Test Cihazları
+RF Test Cihazları
+Telekomünikasyon
++
+CWDM / DWDM
+PRI / Fiber Optik Çevirici
+Ethernet to E1 Çevirici
+PRI / V.35 Çevirici
+Telekom Test Cihazları
+SDH Sistemleri
+DSL Ürünler
+DDF Ürünleri
+CCTV Güvenlik
++
+Analog F/O Çevirici
+PoE Enjektörler
+POE Extender
+Ethernet Extender
+Kameralar + IP Kameralar
+Termal Kameralar
+Kayıt Cihazları
+Güvenlik Diski
+CCTV Monitör
+CCTV Diğer Ürünler
+EOC Ethernet to Koaksiyel
+Otomasyon Sistemleri
++
+Haberleşme Arayüzleri
+Bina Otomasyonu
+Akıllı Sensörler
+Remote Kontrol
+Datalogger
+Endüstri 4.0 - IoT
+Otomasyon ve Kontrol Kabloları
+Sunucu & Server
++
+Fiber Kanal SFP
+KVM Switch
+Sunucular & Server
+PCIe Fiber Kartlar
+Sunucu Aksesuarları
+İş İstasyonu
+AI / Mini PC Server
+Sunucu Bellekleri
+Veri Depolama
++
+NAS / SAN
+Veri Depolama Diski
+Güvenlik Harddisk
+Bulut Depolama
+Ağ Güvenliği
++
+Firewall
+Ağ Analizi
+DLP - Veri Yedekleme ve Kurtarma
+Kurumsal Antivirüs
+Ağ Ürünleri
++
+Load Balancer
+NTP/PTP
+Router & Modem
+Ağ Çevre Birimleri
+Enerji / Elektrik
++
+AC/DC Çevirici
+DC/AC Çevirici
+DC/DC Çevirici
+Akü Şarj Cihazı
+PDU Grup Priz
+Bürotik Priz
+Power Güç Kablosu
+Güç Adaptörleri
+Metal Kasa Güç Kaynağı
+KGK (UPS)
+Enerji Kabloları
+Topraklama Sistemleri
+Elektrik Malzemeleri
+Elektrik Ölçü ve Test
+IP68 Bağlantı
+LED Driver
+Yıldırım Koruma
++
+Ethernet Surge Arrester
+Seri Surge Arrester
+Koaksiyel & RF Surge Arrester
+Telefon ve DSL Surge Arrester
+Santral & PBX
++
+Analog Telefon F/O Çevirici
+IP PBX Santral
+IP Telefon
+VoIP Gateway
+Bilgisayar ve Çevre Birimleri
++
+VGA
+PCI Kart
+Hard Disk
+Centronics Konnektör
+RS232
+Monitör
+Projeksiyon Cihazları
+Teknik Eğitim & Çözümler
++
+Teknik Eğitim
+Teknik Uygulamalar
+Zayıf Akım
++
+TV Yayın Sistemi + IP TV
+Canlı Yayın Sistemi
+Uydu ve Kablolu TV
+Yangın İhbar + Adresli Yangın Algılama
+Konvansiyonel Yangın Alarm
+Dedektörler
+Haberleşme Sistemleri
+Butonlar
+Geçiş Kontrol + Parmak İzi Okuyucular
+Yüz Okuma Sistemi
+Kartlı Geçiş Sistemleri
+Plaka Tanıma Sistemi
+Bariyer Sistemleri
+Diğer Ürünler
+GelecekBT – Ağ, Fiber Optik ve Endüstriyel Haberleşme Ürünleri
+Ağ Cihazları
+SFP Modül
+HDMI Ürünler
+Media Converter
+Fiber Optik
+CCTV
+Seri Ethernet
+Test & Ölçüm
+Otomasyon
+Ek Cihazı
+CLR Networks
+POE Switch
+ONET
+10G SFP+ Modül
+Ağ Güvenliği
+Fieldbus
+Son Eklenenler
+İletişime Geçiniz
+2.5G POE Multirate L3 Switch 30 Port 6x10G Uplink CLR-MRS-8330P
+CLR-MRS-8330P 24 Port 2.5 Gigabit RJ45 POE + 6x10G SFP Layer 3 Multirate Switch ..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+Endüstriyel PoE Switch 8 Port 100Mbps RJ45 PoE @ CLR-IES-80P
+CLR-IES-80P # DIN Rail 8 port 10/100Base-TX RJ45 PoE Endüstriyel Ethernet PoE Sw..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+4G M2M IoT Modem 2 port 10/100M RJ45 ve RS232 RS485 Seri Port CLR-CNS-L406
+CLR-CNS-L406 @ 4G M2M Modem Dual Seri Port (RS232+RS485) CLR-CNS-L406 RS232 ve RS485 4G..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+WAP4600 1200Mbps 802.11ac Outdoor 5km Wireless CPE
+WAP4600 1200Mbps 802.11ac Outdoor 5km Wireless CPE Noktadan-nokta..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+RS485 to LoRaWAN Converter CLR-LORA-C485D
+CLR-LORA-C485D Industrial DIN Rail RS485 to LoRaWAN Converter LoRaWAN Proto..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+LoRaWAN Gateway Helium Miner Hotspot # UG65
+Endüstriyel LoRaWAN Gateway Helium Miner Hotspot - Milesight UG65 Helyum..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-TGS-B40A @ Tek Core BiDi SFP+ Modül 10GBase-BX LC Simplex SM 40km
+CLR-TGS-B40A 10 Gigabit SFP+ Transceiver Modül 10GBase-ER, Tek kıl BiDi SFP TX: ..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+ON-MPO-F310C @ 40/100Gbps Multimode OM3 8-Core MPO PB Kablo 10m
+ON-MPO-F310C # 40/100Gbps Multimode OM3 8-Core MPO Polarite B Kablo 10m..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-CPRI-S1040A @ 10G CPRI Endüstriyel Bidi SFP+ Modül 40km
+CLR-CPRI-S1040A @ 10GBase-LR SFP+ CPRI Endüstriyel Bidi Modül 40km..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+ON-MPO-F305C @ 40/100Gbps Multimode OM3 8-Core MPO PB Kablo 5m
+ON-MPO-F305C # 40/100Gbps Multimode OM3 8-Core MPO Polarite B Kablo 5m..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+ON-DAC-C255M @ 25Gbps SFP28 DAC Bakır Kablo 5m
+ON-DAC-C255M # DAC (Direct Attached Cable) SFP28 25G 5m Bakır Kablo ..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+400G QSFP-DD DAC Cable 30AWG 1m CLR-400G-D1001
+CLR-400G-D1001 400G QSFP-DD DAC Cable 30AWG 1m CLR-400G-D1001 400G QSFP-DD ..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-HDMI-L10 @ 4K*2K 30Hz HDMI Ethernet Extender HDbitT 120m Seti
+CLR-HDMI-L10 # 4K*2K 30Hz HDMI TCP/IP Cat6 Ethernet Mesafe Uzatıcı HDbitT 120m S..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+ATEN VE8662 4K HDMI H.265 IP Tabanlı Alıcı-Verici (Transceiver)
+ATEN VE8662 4K HDMI H.265 IP Tabanlı Alıcı-Verici (Transceiver) ATEN VE8662 modeli, p..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+4Kx2K HDMI 1.4 Extender 60 Metre # CLR-HDMI-E603
+CLR-HDMI-E603 4K*2K@30Hz HDMI 1.4 Cat6 Extender Seti 60Metre CLR-HDMI-E603,..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+İletişime Geçiniz
+Wireless HDMI Extender 200m CLR-WHD-K1200
+CLR-WHD-K1200 Wireless HDMI Extender 1920x1080p/60Hz 200 Metre Kablosuz HDM..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-HDMI-L12 @ HDMI 4K*2K 60Hz Cat6 Mesafe Uzatma Seti 100m
+CLR-HDMI-L12 # 4Kx2K@60Hz HDMI Cat6 Extender 100m, IR uzaktan kumanda, SET&n..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-HDMI-LLT @ HDMI TCPIP Extender HDbitT 150m Transmitter Lokal HDMI Çıkışlı
+CLR-HDMI-LLT # HDMI TCP/IP Cat6 Ethernet Mesafe Uzatıcı HDbitT 150m Transmitter (TX)&..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-MCF-10 @ Fast Ethernet Fiber Optik Media Converter SC MM
+CLR-MCF-10 1 Port Fast Ethernet Fiber Optik Media Çevirici/Dönüştür&..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-FXS/FXO-321SF @ 32 Hat Analog Telefon 1 Port 10/100M Ethernet Fiber Optik Çevirici
+CLR-FXS/FXO-321SF 32-Hat Analog Telefon 1-Port Fast Ethernet Fiber Optik Çevir..
+Sepete Ekle
+Favorilere Ekle
+Karşılaştırma listesine ekle
+CLR-MCF-B15 @ Fast Ethernet BiDi Fiber Optik Media Converter SM 20km
+CLR-MCF-B15 # 1 P

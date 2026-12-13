@@ -1,4 +1,4 @@
-# SB-750 enableit.com · home · https://enableit.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-750 enableit.com · home · https://enableit.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Ethernet Extender & PoE Extender Solutions | Enable-IT USA
 Skip to content
 (888) 309-0910 Mon - Fri: 5AM - 4PM PST
@@ -40,7 +40,7 @@ Solution Installation Videos
 Business Policies
 Buyer Security Risks
 WE ROCK ETHERNET
-PoE Calculator & Distance Link Planner
+PoE Calc & Distance Planner
 USA Manufacturing
 Product Announcements and News
 Enable-IT We Are # 1
@@ -252,7 +252,7 @@ Solution Installation Videos
 Business Policies
 Buyer Security Risks
 WE ROCK ETHERNET Toggle child menu
-PoE Calculator & Distance Link Planner
+PoE Calc & Distance Planner
 USA Manufacturing
 Product Announcements and News
 Enable-IT We Are # 1

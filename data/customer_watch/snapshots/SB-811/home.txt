@@ -1,4 +1,4 @@
-# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 eSoft – Verkkokauppa – eSoft – Verkkokauppa
 Siirry sisältöön
 eSoft - Verkkokauppa
@@ -143,74 +143,75 @@ Lajittelu: ostetuin ensin
 Järjestä uusimman mukaan
 Lajittelu: halvin ensin
 Lajittelu: kallein ensin
-43,00 € veroton hinta 34,26 €
-HDMI 1.4 switch 3×1, IR, 4k
-Playvision HDS-931 on HDMI 1.4 kytkin (3×1) kolmella sisääntulolla ja yhdellä lähtöliitännällä. Laite mahdollistaa minkä hyvänsä sisääntulon ohjaamisen lähtöliitäntään. Kytkimessä on 4k x 2k ja 3D tuki 12/16-bittisellä värisyvyydellä. 3Gbps väylänopeus pi
-94,90 € veroton hinta 75,62 €
-Procet UltraPoE++ Injector 90W 10/100/1000BaseT
-Procet PT-PSE106GB-L on ammattikäyttöön suunniteltu seinäkiinnitettävä 802.3at / PoE++ standardin mukainen Ultra PoE (90W) injektori sisäänrakennetulla virtalähteellä, joka syöttää virtaa yhdelle 10/100/1000Base-T IEEE-802.3at PoE-laitteelle. PT-PSE106GB-L
-215,00 € veroton hinta 171,31 €
-8x 10/100/1000, -40…+75C Industrial Switch, IP30
-PLANET IGS-800T on pienikokoinen 8-porttinen Industrial- tason Gigabitin Ethernet-kytkin laajennetulla käyttölämpötila-alueella. Tekniset tiedot: • 8x 10/100/1000Base-TX RJ45 auto MDI/MDI-X • IP30 metallikotelo, DIN-kisko ja seinäkiinnitys • Käyttöjännit
-143,90 € veroton hinta 114,66 €
-USB to 2x RS-485 Serial adapter, Industrial
-Connective Peripherals USB2-H-5002-M on teollisuustason metallikoteloitu USB-sarjaliikennesovitin kahdella huippunopealla RS-485-sarjaportilla vaativiin toimintaympäristöihin. Laite toimii ilman ulkoista virtalähdettä, mutta siihen voidaan tarvittaessa ky
-119,90 € veroton hinta 95,54 €
-Industrial PoE IEEE802.3at Splitter 12/24VDC -40C…+75C
-PLANET IPOE-162S on teollisuusversioinen PoE-splitteri 10/100/1000Base-T lähiverkkoon. Se erottaa Ethernet- kaapelista PoE-jännitteen erilliselle virtaliittimelle, joka kytketään esim. WLAN- tukiaseman, IP- puhelimen tai sähkölukon virtaliittimeen. Uuden h
-199,90 € veroton hinta 159,28 €
-HRUI 24×10/100/1000 + 4xSFP Managed Switch L2, 19”
-HRUI HR-SWG20244S on hallittava 28-porttinen Gigabit-kytkin, joka tarjoaa 24x 10/100/1000BASE-T Ethernet -kupariporttia, 4x 1000BASE-X SFP uplink -moduulipaikkaa sekä erillisen konsoliportin. Kaikki portit tukevat automaattista nopeuden-ja kaapelityypin tu
-48,90 € veroton hinta 38,96 €
-5x 10/100/1000BaseT Metal Case
-PLANET GSD-503 on metallikoteloitu pienikokoinen 5-porttinen10/100/1000BaseT Gigabit Ethernet kytkin MDI/MDIX-porteilla. Pakkaus sisältää kytkimen lisäksi ulkoisen virtalähteen sekäenglanninkielisen pikaoppaan. Tekniset tiedot: • Ethernet-portit: 5x 10/1
-5,90 € veroton hinta 4,70 €
-CAT6A U/UTP Thin RJ45 1m YELLOW Patch Cable Latch Protection 30AWG, LSZH
-AVEC AVEC-6A30RUUTPZY on ohut ja notkea (U/UTP) keltainen CAT6A Ethernet-kytkentäkaapeli suojatuilla (n:o 715) RJ-45 liittimillä kaikkiin lähiverkon kytkentöihin. CAT6A-kaapeli soveltuu konesalien huippunopeisiin 10-GigabitEthernet-yhteyksiin, mutta pien
-171,90 € veroton hinta 136,97 €
-VoIP SIP Panic Button PoE Ethernet 10/100, IP66, IK10
-ZYCOO PB-S11 on IP-pohjainen hälytyspainike, joka on suunniteltu nopeaa avunpyyntöä ja hätäilmoituksia varten. Painiketta painamalla käyttäjä voi käynnistää hiljaisen hälytyspuhelun ennalta määritettyihin kohteisiin. Laite tukee SIP- ja P2P-viestintää, mi
-9,90 € veroton hinta 7,89 €
-SC/SC/SM 9/125 OS2 0.5m Simplex Kytkentäkuitu Singlemode
-DatoLink PCSUSU1SM-0.5 on laadukas 0.5m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC) simplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka kuitupar
-245,90 € veroton hinta 195,94 €
-Procet Industrial PoE+ 802.3at Switch 90W 4x 10/100/1000BaseT + SFP, -40…+65C, DIN
-Procet PT-PIS401GS-E on 802.3at standardin mukainen teollisuuskäyttöön tarkoitettu High PoE kytkin 4x 10/100/1000Base-T kupariportilla ja yhdellä SFP- kuitumoduulipaikalla. Laajennetulla käyttölämpötila-alueella varustettu PT- PIS401GS-E on alaspäin yhte
-171,90 € veroton hinta 136,97 €
-PCIe x8 Dual 10G Ethernet NIC SFP+ Bulk Broadcom BCM57810S
-Broadcom BCM57810S (OEM NeXtreme bulk) on PCI Express palvelinverkkokortti, jossa kaksi moduulipaikkaa 10 Gbitin SFP+ moduuleille. Tekniset tiedot: • Speed/port: 10Gbps • Ethernet controller: Broadcom BCM57810S • Maximum bus speed and slot width: PCI Exp
-28,90 € veroton hinta 23,03 €
-Tuya Langaton WiFi rele, 230VAC/30VDC @ 16A 1-vaihe, energiamittaus
-Tuya PE-01E on erittäin pienikokoinen WiFi- ohjausrele, jolla voidaan etäohjata sähkölaitteita / vaihetta sekä mittaamaan energiankulutusta. Pienikokoinen laite voidaan asentaa seinäpistorasian tai kytkimen sisälle ja se kytkeytyy langattomasti kohteen W
-143,90 € veroton hinta 114,66 €
-Heatit Wall Thermostat 16A White Z-Wave 3600W
-Heatit Wall Thermostat 5430499 (valkoinen) on Z-Wave Plus – yhteensopiva elektroninen termostaatti sähköiseen lattialämmitykseen. Termostaatissa on sisäinen huoneanturi, lattia-anturi sekä mahdollisuus liittää kaksi ulkoista NTC- anturia, ja se kestää eni
-80,90 € veroton hinta 64,46 €
-Wired Water Leak sensor
-Tuotekoodi:KINGPIGEON-WL-01 : Valmistajan koodi:WL-01 : Tuotteen nimi:Wired Water Leak sensor : Tuoteryhmä:Anturit/tarvikkeet hälyttimiin : Valmistaja:King Pigeon : Takuuaika:12 kk : Lisätiedot:Tuotesivu : Ohjekirja :
-14,90 € veroton hinta 11,87 €
-Zadako GECON RS-232 PC CABLE
-Tietokoneeseen kytkettävä ohjelmointikaapeli Zadako GECON Lite & 7 GSM-robottiin.
-360,90 € veroton hinta 287,57 €
-POS Kuittitulostin, musta USB, tulostus ylös
-Seiko Instruments RP-E-sarjan tulostimet ovat laadukkaita kuittitulostimia, jotka on suunniteltu käytettäväksi monissaeri ympäristöissä, kuten vähittäiskaupoissa, ravintoloissa ja hotelleissa. Tulostimien tarkkuus on 203 dpi, ja ne pystyvät tulostamaan ku
-59,00 € veroton hinta 47,01 €
-HDMI 1.4 matrix 2×2, EDID, 4k
-Playvision HDM-922E on HDMI 1.4 matriisikytkin (2×2) kahdella sisääntulolla ja kahdella lähtöliitännällä. Laite mahdollistaa minkä hyvänsä sisääntulon ohjaamisen samanaikaisesti mihin hyvänsä lähtöliitäntään. Suorituskykyisessä HDM-922E matriisikytkimessä
-16,90 € veroton hinta 13,47 €
-Toocki USB 2.0 Cable USB-A to USB-C 1m 66W/6A LED Display, 480MBit/s
-Toocki LS-USB-A-C-01-66W on laadukas teholaukseen tarkoitettu USB-välikaapeli USB A- ja C-liittimillä sekä LEDlataustehonäytöllä. Kaapelin avulla matkapuhelimet/tabletit saadaan yhdistettyä toisiinsa tai uudempiin tietokonemalleihin, joissa USB-C portti.
-34,90 € veroton hinta 27,81 €
-Din-Rail Power Supply 24VDC 2.5A 60W
-WEHO DR-60-24 on teollisuuskäyttöön suunniteltu DIN-kiskoon asennettava 24VDC virtalähde 60W tehonsyötöllä. Tekniset tiedot: • Ulostulojännite: 24VDC @ 2.5A, 60W – säädettävä +-10% • Sisääntulojännite: 85-264VAC tai 120-370VDC • Suojaukset: oikosulku / y
-274,90 € veroton hinta 219,04 €
-IQsocket Ethernet / IP Weather Station
-IQWS-4000 is a weather station with STORM detector and ethernet interface and embedded WEB server. Supported M2M communication protocols include SNMP, UDP and HTTP get. Unique features include: • M2M protocol compatibility with previous model GIOM 3000 •
+18,90 € veroton hinta 15,06 €
+SC/SC/SM 9/125 OS2 3m Duplex-kuitukaapeli LSZH UPC/UPC
+DatoLink PCSUSU2SM-03 on laadukas 3m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC) duplex-valokaapeli on yksittäispakattu suojamuovipussiin, jonka kuituparit o
+126,90 € veroton hinta 101,12 €
+Sebury Aluminium IP65 Access Control MIFARE 13.56MHz, PIN, 500 users
+Ominaisuudet: • Aluminum alloy structure, waterproof, fully potted, confirms to IP65 • Built-in 13.56MHz (MIFARE card) reader • Anti tamper, antistatic 15kV • Digital backlit keypad. The back light can be set to Normal ON, Normal OFF or Automatic mode. •
+185,90 € veroton hinta 148,13 €
+SECTEC 24-ch HDVR 2x SATA HDMI/VGA 24x720p, 3G support, P2P
+SECTEC ST-AHD24M on kehittynyt SATA-kiintolevypaikalla varustettu 24-kanavainen hybriditallennin (AHD + NVR). Tallennin on helppokäyttöinen ja se on varustettu suomenkielisellä käyttöliittymällä. Kameratallennin voidaan liittää lähiverkkoon sekä interneti
+13,90 € veroton hinta 11,08 €
+RJ45 Lightning Surge Protector, black
+AVEC RJ45-SURGE on ylijännitesuoja Ethernet-laitteille, joka kytketään mahdollisimman lähelle suojattavaa laitetta. Toimii myös PoE-tekniikkaa hyödyntävien laitteiden kanssa. Ylijännitesuoja on erityisen hyvä esim. suojaamaan kannettavan tietokoneen Ethern
 4,90 € veroton hinta 3,90 €
-Adapter Multimode OM3 SC Duplex, Aqua
-Datolink DTL-ADA-OM3DXSU on Duplex-valokuitusovitin monimuoto (OM3) valokuitujen yhteen kytkemiseen. Sovittimia käytetään mm. asennusrasioissa sekä kaapelien hdistämisessä/jatkamisessa. Sovitin on varustettu suojatulpilla. Tekniset tiedot: • Kuitutyyppi:
+CAT6 F/UTP RJ45 0.5m WHITE Patch Cable Bare Copper 26AWG Latch, LSZH
+AVEC S6SZ005 on laadukas foliosuojattu (F/UTP, FTP, STP) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Suojattuja kaapeleita käytetään, kun halutaan estää sähkömagneettisten häiriöiden (EMI = electromagn
+37,90 € veroton hinta 30,20 €
+SUNLUX Laser Scanner USB Black 0-330mm, 300 scan/s, IP54
+SUNLUX XL-6500 on kuluttajahintainen ammatitason laser- tekniikalla toteutettu viivakoodinlukija, joka kytketään tietokoneen USB-porttiin. XL-6500 lukee 300x sekunnissa ja sopii vaativammalle kuluttajalle sekä kaupan, teollisuuden tai logistiikan sovellus
+53,90 € veroton hinta 42,95 €
+SFP 1000Base-TX Copper RJ-45 100m, -40…+75C, CISCO Compatible
+DTL-GLC-T on Industrial tason 1000Base-TX SFP-moduuli laajennetulla käyttölämpötila-alueella Cisco Ethernet- kytkimiin, -reitittimiin ja tukiasemiin. Moduuli vastaa teknisesti Cisco GLC-T= / SFP-GE-T= / GLC-TE=/ GLC-T-RGD= SFP-moduulia. Tarkan listan yht
+67,90 € veroton hinta 54,10 €
+8×10/100/1000 Internal PSU Metal case
+PLANET GSD-805 on metallikoteloitu 8-porttinen 10/100/1000BaseT Ethernet kytkin MDI/MDIX-porteilla. Pienikokoinen pöytämalli sisäänrakennetulla virtalähteellä, jossa mukana seinäkiinnitysruuvit. Tekniset tiedot: • Ethernet-portit: 8x 10/100/1000 (RJ-45)
+89,90 € veroton hinta 71,63 €
+Din-Rail Power Supply 48VDC 5A 240W
+WEHO NDR-240-48 (MEAN WELL OEM) on teollisuuskäyttöön suunniteltu DIN-kiskoon asennettava 48VDC virtalähde 240W tehonsyötöllä. Tekniset tiedot: • Ulostulojännite: 48VDC @ 5A, 240W – säädettävä +- 10% • Sisääntulojännite: 85-264VAC tai 120-370VDC • Suoja
+3,90 € veroton hinta 3,11 €
+CAT6 U/UTP RJ45 0.25m GREY Patch Cable, AWG24 LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+22,90 € veroton hinta 18,25 €
+Yealink PSU for SIP-T42G/T41P/T26P/T28P 5VDC @ 1.2A
+Tuotekoodi:YEALINK-PSU-T42G : Valmistajan koodi:OH-1006B0501200U-VDE : Tuotteen nimi:Yealink PSU for SIP-T42G/T41P/T26P/T28P 5VDC @ 1.2A : Tuoteryhmä:VoIP-puhelimet ja -sovittimet : Valmistaja:Yealink Technology : Takuuaika:12 kk :
+43,90 € veroton hinta 34,98 €
+LC/LC/SM 9/125 OS2 30m Duplex-kuitukaapeli Singlemode
+TILAUSTUOTE 1-2 viikon toimitusajalla DatoLink PCLULU2SM-30 on laadukas 30m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Testattu (QC)
+67,90 € veroton hinta 54,10 €
+Yealink Entry level IP Phone 1x Account
+Yealink SIP-T19 uusi edullinen yhden VoIP-tilin peruskäyttöön suunniteltu IP-puhelin. SIP-T19 on varustettu 132 x 64-pixelin graafisella LCD-panelilla, joka mahdollistaa selkeän viiden merkkirivin näyttämisen. Puhelimessa on kaiutinpuhelintoiminto sekä li
 131,90 € veroton hinta 105,10 €
-Sebury Fingerprint Access Control 1000x finger, 2000x EM card, Wiegand-26
-Sebury F007EM-II on itsenäisesti toimiva koodilukko, jossa on sisäänrakennettu sormenjälkitunnistus sekä EM- kortinlukija. Lukijassa myös Wiegand-26 tuki, joten se voidaan liittää myös muihin ohjaimiin lukijaksi. Ominaisuudet: • Metallirakenne, vandaalik
-1046,00 € veroton hinta 833,47 €
-24×100/1000 SFP+4x10G TP, L3 Managed AC+DC 
+10/100/1000TX-FX Converter 2x 100/1000 SFP Redundant
+PLANET GT-1205A on metallikoteloitu gigabitin mediamuunnin kahdella SFP-moduulipaikalla sekä yhdellä 10/100/1000Base-T Ethernet-portilla. Muuntimeen voidaan asentaa haluttu/halutut SFP-moduulit käytettävien kuitutyyppien mukaan. Muunnin voidaan asentaa P
+107,90 € veroton hinta 85,98 €
+SFP+ 10GBase-LR SM 10km, 1310nm Singlemode, 10G, LC, DDM, HP/Aruba Compatible
+DTL-J9151E on 10 Gigabitin yksimuoto (singlemode) SFP+ moduuli DDM-tuella, joka toimii kaikissa SFP+ standardin mukaisissa tietoliikennelaitteissa. Moduuli on varustettu duplex LC-liittimillä. Moduuli vastaa tekniseltä toiminnallisuudeltaan HP/Aruba J915
+15,90 € veroton hinta 12,67 €
+CAT6 U/UTP RJ45 7m PURPLE Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+578,00 € veroton hinta 460,56 €
+8x1000T@4xPoE+, 2xSFP, Managed -40…+75C, IP30, DIN
+PLANET IGS-4215-4P4T2S on teollisuuskäyttöön suunniteltu 10-porttinen hallittava 10/100/1000 PoE+ Ethernet-kytkin laajennetulla käyttölämpötila-alueella sekä DIN- kiskokiinnityksellä. Kytkin on varustettu 8x 10/100/1000Base-T kupariporteilla, joista 4x o
+14,90 € veroton hinta 11,87 €
+THINK TIT-670 battery
+Vara-akku THINK TIT-670 GSM-yhdyskäytävään.
+119,90 € veroton hinta 95,54 €
+HRUI 8×10/100/1000(8x PoE+) + 2xSFP 90W 802.3af/at Switch
+HRUI HR-200-AFG-82NS-100 on 10-porttinen Gigabit PoE – kytkin, joka tarjoaa 8x 10/100/1000BASE-T PoE Ethernet – kupariporttia sekä 2x 1000BASE-X SFP uplink -moduulipaikkaa.RJ45-portit tukevat automaattista nopeuden- ja kaapelityypintunnistusta, ja kytkin
+15,90 € veroton hinta 12,67 €
+CAT6 U/UTP RJ45 7m WHITE Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
+452,90 € veroton hinta 360,88 €
+24xGiga (24x PoE+)+2xSFP 300W Managed Switch 19”
+PLANET GS-2410-24P2S on hallittava Gigabitin PoE+ kytkin 300W virransyöttökapasiteetilla. 19″ räkkiasennettavan kytkimen 24x kupariporttia on varustettu PoE+ (30W) virransyöttötuella ja laite on alaspäin yhteensopiva PoE (15.4W) laitteiden kanssa. Kytkime
+28,90 € veroton hinta 23,03 €
+SECTEC CS lens 6-60mm 1/3” F1.6, 51-6deg, DC Auto Iris
+SECTEC ST-SSV06060GNB on 6-60mm polttovälialueen CS- kiinnitteinen valvontalinssi, joka on suunniteltu 1/3″ CCTV-kameroille vaativiin valvontakohteisiin. Laaja zoom-alue mahdollistaa sekä yleiskuvan että tarkan kohteen lähiseurannan, ja valovoimainen F1.
+24,90 € veroton hinta 19,84 €
+ZYsecurity Junction box for 8100-series
+Tuotekoodi:ZY-8100-JUNCTION : Valmistajan koodi:ZY-8100-JUNCTION : Tuotteen nimi:ZYsecurity Junction box for 8100-series : Tuoteryhmä:IP-ulkokamerat : Valmistaja:ZYSECURITY Co. Ltd : Takuuaika:12 kk :
+34,90 € veroton hinta 27,81 €
+CAT6 U/UTP RJ45 20m GREY Patch Cable, 24AWG LSZH
+Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat

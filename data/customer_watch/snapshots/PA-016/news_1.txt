@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-12T17:02:39Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-13T16:14:58Z · HTTP 200
 | voip24sklep.pl - Better communication
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -47,15 +47,14 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
-Bezprzewodowe prezentacje
-Telewizory
 Ekrany projekcyjne
 Systemy rezerwacji sal
+Bezprzewodowe prezentacje
+Telewizory
 Projektory
 Monitory Wielkoformatowe
-Jednostki główne
-Licencje
-Akcesoria
+Biznesowe
+Hotelowe
 Lampowe
 Laserowe
 Akcesoria
@@ -63,23 +62,21 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
-Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
 Mediakonwertery
-Splittery HDMI
-Stacje dokujące
+Grabbery
 Uchwyty do projektorów
 Kable
 Extendery
+Splittery HDMI
+Stacje dokujące
 Uchwyty do monitorów
 HDMI
+USB
 USB A
 USB C
-Przedłużacze USB A
-HDMI
-USB
 Stałe
 Uchylne
 Na ramieniu
@@ -116,11 +113,11 @@ Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
-Higiena
 Słuchawki
 Mikrofony
 Ładowarki
 Walizki/Torby Transportowe
+Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
@@ -172,13 +169,13 @@ Wróć do:
 Przewodowe
 Bezprzewodowe
 Interkomy
-Karty i breloki
-Elektrozaczepy
-Przyciski wyjścia
 Elementy montażowe
 Ramki
 Moduły
 Daszki
+Karty i breloki
+Elektrozaczepy
+Przyciski wyjścia
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -332,14 +329,14 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
-Mikrofony
-Systemy mikrofonowe
-Źródła dźwięku
 Akcesoria
 Głośniki
 Wzmacniacze
 Miksery
 Matryce
+Mikrofony
+Systemy mikrofonowe
+Źródła dźwięku
 Kamery szerokokątne
 Wideobary
 Wideoterminale
@@ -352,15 +349,14 @@ Bezprzewodowe
 Do średniej sali do 20 osób
 Do małej sali do 8 osób
 Do dużej sali pow. 20 osób
-Bezprzewodowe prezentacje
-Telewizory
 Ekrany projekcyjne
 Systemy rezerwacji sal
+Bezprzewodowe prezentacje
+Telewizory
 Projektory
 Monitory Wielkoformatowe
-Jednostki główne
-Licencje
-Akcesoria
+Biznesowe
+Hotelowe
 Lampowe
 Laserowe
 Akcesoria
@@ -368,23 +364,21 @@ Bez dotyku
 Typu Digital Signage
 Dotykowe
 Komputery OPS
-Grabbery
 Kamery PTZ Obrotowe
 Statywy
 Mikrofony
 Mediakonwertery
-Splittery HDMI
-Stacje dokujące
+Grabbery
 Uchwyty do projektorów
 Kable
 Extendery
+Splittery HDMI
+Stacje dokujące
 Uchwyty do monitorów
 HDMI
+USB
 USB A
 USB C
-Przedłużacze USB A
-HDMI
-USB
 Stałe
 Uchylne
 Na ramieniu
@@ -426,11 +420,11 @@ Adaptery
 Dla magazynów/sieci handlowych
 Typu Tour guide
 Akcesoria
-Higiena
 Słuchawki
 Mikrofony
 Ładowarki
 Walizki/Torby Transportowe
+Higiena
 Słuchawki z radiotelefonem
 Słuchawki z bluetooth
 Słuchawki kablowe
@@ -490,13 +484,13 @@ Wielorodzinne
 Przewodowe
 Bezprzewodowe
 Interkomy
-Karty i breloki
-Elektrozaczepy
-Przyciski wyjścia
 Elementy montażowe
 Ramki
 Moduły
 Daszki
+Karty i breloki
+Elektrozaczepy
+Przyciski wyjścia
 BRAMY VOIP
 Wszystko z
 BRAMY VOIP
@@ -990,4 +984,9 @@ Technologia IP
 telefonowanie
 wykonywanie połączeń
 odbieranie połączeń
-Te
+Telefoniczny savoir vivre
+rozmowa telefoniczna
+komunikacja
+trudny klient
+Yealink
+num

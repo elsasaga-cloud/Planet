@@ -1,2 +1,207 @@
-# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-12T17:02:39Z · HTTP 202
-
+# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+PoEWit: Everyday lights that react.
+Skip to content Products
+Solutions
+Resources
+Partners
+Support Store Become a Dealer Dealer Login Get a Demo Products Products
+LED Drivers Constant Current Drivers MV-1 Constant Voltage Driver
+Indoor Lighting Panels HX-1 High Bay UX-1 High Bay Recessed Downlights
+Outdoor Lighting WP-6 Wall Pack WP-4-PT2 Wall Pack OS-3 Floodlight OS-4 Floodlight SX-1 Area Light CX-1 Canopy Light OA-1 Architectural
+Strip Lighting WitFlex LED Strips WitPixel LED Strips
+Custom Lights
+Networking PoE Switches Wireless Access Points Routers
+UPS
+Controls
+PoEWit Platform
+Controls & Sensors WS-X Wall Switch MD-2 Motion Sensor MD-1 Motion Sensor IP-1 Trigger
+PoEWit API
+Integrations Verkada Rhombus Eagle Eye Avigilon Alta Raptor Technologies Control4 Crestron URC Alarm panels and sensors
+Solutions Industries
+Commercial, Office & Retail Industrial & Warehouses Schools & Campuses Healthcare & Senior Living Multifamily & Hospitality Parking, Storage & Auto Lots Homes For Specifiers and Facility Managers
+Everyday Control Lights Off in Empty Rooms Daylight-Aware Lighting Schedules and After-Hours Shutoff Meeting Rooms and Classrooms Warm to Daylight White
+Adaptive Lighting Perimeter Security Parking Lot Security License Plate Capture Forced Door Vape Detection Lockdown Everything the lights do
+Resources Learn
+How It Works Compare Technology & Savings Glossary
+Build & Install
+Get Started Wiring & Power Integration Guides Data Sheets & Manuals API
+News
+Blog
+Trust
+Trust & Compliance
+Partners Dealers
+Become a Dealer Dealer Login Store
+Talk to us
+Support Contact Get a Demo
+Get a Demo Support Store Become a Dealer Dealer Login
+Everyday lights that react.
+Network-powered lighting
+Every PoEWit light is a network device, so it does far more than an ordinary light. Run schedules, dimming, sensors, switches and color from one app, the PoEWit API, or the camera, alert and control systems we already integrate with.
+Powered over Ethernet, the same cable as your cameras and other network devices, with no high voltage. When a camera, alarm or sensor detects something, the lights respond in half a second.
+Get a Demo See it in action
+Start with your project
+One platform for every kind of building
+Commercial & industrial lighting
+Panels, high bays and downlights for offices, warehouses, schools and stores. Schedules, motion and daylight sensors, on one low-voltage cable.
+See indoor lighting
+Homes
+Recessed lights in warm or daylight white, full color when you want it, and the landscape outside. Run them from the PoEWit app, Control4, Crestron or URC.
+See lighting for homes
+Adaptive lighting
+When a camera, alarm, door or sensor detects something, the lights nearby flood, strobe or change color in half a second.
+See adaptive lighting
+Lighting that works like the rest of your network
+Programmatic
+Reacts to anything on the network: wall switches, motion and daylight sensors, schedules, camera platforms, alarm and fire panels, and doors. The response can be on, off, dim, a color, flash or strobe.
+See what it reacts to
+Software-defined
+Wire it once. Every light has its own network address, so what controls what is changed in the app, not in the walls. Lights always return to normal after a temporary trigger.
+Learn how
+Installed by your team
+One Ethernet cable, low voltage, no electrician. The same tech who installs the cameras installs the lights.
+Learn how
+Every day
+Light every room the way it's used
+PoEWit lights are the everyday lights in the building. Every one can be scheduled, dimmed, grouped and set off by a sensor or a switch, from one app. The sensors and switches are on the network too, each with its own address, so any of them can run any light.
+Schedules that follow the sun
+Turn groups on, off or to a level at set times, or before or after sunrise and sunset. Schedules run on your network, not in the cloud.
+Dim any group
+Set a group anywhere from 10% to 100% in the app, or hold a wall switch button to dim it up or down.
+Empty rooms go dark
+PoEWit motion sensors bring the lights up when someone walks in, and let them go back after the time you choose, from one minute to an hour. You pick which lights each sensor runs.
+Lights that read the daylight
+A PoEWit sensor can set the lights by how bright the room already is: off in full sun, up when the clouds roll in, with up to five levels.
+The right white
+Tunable white lights go from warm 2700 K to daylight 6500 K. Full-color lights add any color.
+One switch, several groups
+A glass wall switch with two or four buttons. Each button can run its own group, even lights in another room, and you change which in the app, not in the wall.
+What the research says
+About 30% Lower install labor for PoE lighting
+GSA and Berkeley Lab, 2026
+About 11% Lower capital cost for PoE lighting
+GSA and Berkeley Lab, 2026
+49% Less lighting energy consumed, on average, with networked lighting controls
+DesignLights Consortium industry research, 2020 (194 buildings)
+46 states Offer incentives for networked lighting controls
+DesignLights Consortium industry research
+Industry research, not a promise for any one project. The energy savings come from the controls: schedules, motion and daylight sensors.
+Wired, not wireless. Every light, sensor and switch is on the network cable, so there's no radio to drop and no battery to change. Sensors, switches and schedules keep working on your network even if the internet goes down.
+See the platform How it works Essay: From the switch to software
+Many triggers, one light
+Every trigger knows its place
+Schedules, sensors, wall switches and cameras can all control the same light. A schedule or a switch sets the normal setting. Motion or a camera takes over for a while, and when it ends, the light goes back to normal on its own. It's patented: U.S. 11,310,319.
+How the platform does it
+Step through an evening in this lobby.
+Step 1 of 8 ·
+The schedule dims the lobby
+A schedule sets the evening level, 40%. That's the lobby's normal setting now.
+Normal setting (schedule, wall switch or app)
+Schedule: on at 40%
+Taking over for now (motion or camera)
+Nothing
+Back Next
+A demonstration on an illustration. The times and levels are examples: you choose your own settings in the app once, and from then on it runs on its own.
+Why can’t my regular lights do this?
+Regular lights are wired to a switch. PoEWit lights are on the network, so anything on the network can tell them what to do.
+The PoE in PoEWit is Power over Ethernet. One network cable carries both power and data, the same way it does for your cameras. Everything PoEWit makes works this way: the lights, wall switches, motion and daylight sensors, and the IP-1.
+See how it works
+See the full comparison
+Regular lights compared with PoEWit lights
+Regular lights
+PoEWit lights
+Who installs it
+An electrician, at high voltage
+The same tech who installs the cameras
+Wiring
+Line voltage to a wall switch
+One Ethernet cable, low voltage
+Reacts to cameras
+No
+Yes, in half a second
+Switches and sensors
+Wired to the lights in that room
+On the network, linked to any light
+Changing what controls what
+Open the walls and rewire
+Change it in the app
+Color and strobe
+Rarely
+Any light, on command
+How it works
+Every reaction follows the same three steps, whatever sets it off.
+Event
+A camera, door, alarm or sensor detects something.
+Group
+PoEWit finds the group of lights you linked to it.
+Response
+Every light in that group turns on, flashes or changes color in half a second.
+Adaptive lighting
+Your cameras detected it. Your PoEWit lights deterred it.
+Cameras record what happened. PoEWit lights change what happens next: the moment a camera, door or sensor detects something, the lights around it flood, strobe or turn red.
+. Quiet. The lights are on low.
+Try it. Pick what happens.
+A person at the fence A car in the lot Door 2 is forced The alarm trips
+A demonstration on a photo. On a real property, you choose which lights respond and how.
+Perimeter : A fence sensor reports a breach. Only that stretch of fence lights up red.
+Parking Lot : A car pulls into the lot after hours. The lot lights come up and change color.
+Forced Door : A door is forced or held open. The light above it turns red.
+Vape Detection : A vape sensor goes off in a restroom. The hallway light outside turns blue so staff know where to go.
+Fire Egress : The fire panel goes into alarm. The way out turns green and the way toward the fire turns red.
+Panic Button : A staff member presses a panic button. The light outside that room turns red, so responders find the door.
+A fence sensor reports a breach. Only that stretch of fence lights up red.
+Perimeter A fence sensor reports a breach. Only that stretch of fence lights up red.
+Parking Lot A car pulls into the lot after hours. The lot lights come up and change color.
+Forced Door A door is forced or held open. The light above it turns red.
+Vape Detection A vape sensor goes off in a restroom. The hallway light outside turns blue so staff know where to go.
+Fire Egress The fire panel goes into alarm. The way out turns green and the way toward the fire turns red.
+Panic Button A staff member presses a panic button. The light outside that room turns red, so responders find the door.
+All adaptive lighting
+Works with the systems you already install
+PoEWit API
+See all integrations
+Why facility, security and IT leaders choose PoEWit
+One cable, no high voltage Works with what you have Secure by design Keeps working Real support
+One cable. No high voltage.
+Lights, wall switches and sensors all run on the same Ethernet cable as your cameras, so the tech who installs the cameras installs them too. Low voltage is touch-safe.
+No electrician and no line-voltage runs
+About 30% lower install labor (GSA and Berkeley Lab, 2026)
+How it works
+Works with what you have
+Connect your camera platform in the PoEWit app, with no new cameras, servers or network changes. The IP-1 brings in anything with a contact, and the open API covers the rest.
+Cameras: Verkada, Rhombus, Eagle Eye and Avigilon Alta
+School safety: Raptor Technologies
+Control systems: Control4, Crestron and URC
+See integrations
+Secure by design
+Camera platforms, school alert systems and apps built on the PoEWit API talk to PoEWit cloud to cloud. There is no VPN, no on-site server and no port to open.
+You approve the connection, and can remove it any time in the app
+Each partner connects with its own key or sign-in, and every event is checked
+Raptor and the PoEWit API use OAuth 2.0, with access that expires on its own
+Passwords are never stored
+Trust and compliance
+Keeps working
+The cloud is for setup. After that, motion sensors, wall switches and schedules run on your network, so they keep working if the internet drops. Lights hold their state and catch up when it's back.
+No on-site controller or gateway
+In an outage, a PoEWit UPS turns on the lights you choose, no internet needed
+The platform
+Real support.
+Most problems are solved remotely, in the app, without rolling a truck.
+App for iOS, Android and the web
+Help with lighting and network plans
+The team behind Pakedge
+Become a Dealer
+Everything on one cable
+Platform Indoor Outdoor Controls & Sensors Power
+One app for every light and every trigger
+Set up groups and schedules, link sensors, switches and your camera platform, and control any light on the property from your phone.
+Groups: when this happens, these lights do that
+Schedules for every group
+Cloud for setup, then runs locally on your network
+Every building in one app, from anywhere
+An open API for everything else
+Explore the platform
+PoEWit Platform Groups, schedules and remote control in one app.
+Integrations Verkada, Rhombus, Eagle Eye, Control4 and more, plus alarm panels and sensors through the IP-1.
+PoEWit API Open to any account holder. Control any light from your own software.
+Indoor Lighting
+Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dimming, motion and daylight every day, and any of them c

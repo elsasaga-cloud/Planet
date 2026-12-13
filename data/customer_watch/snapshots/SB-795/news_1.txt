@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-13T16:14:58Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -31,7 +31,7 @@ Services
 Provisioning
 Yacht Logistics
 VesselOS
-Onboard AI
+Guru XO
 Digitizing
 News
 Contact Us
@@ -784,7 +784,7 @@ Services
 Provisioning
 Yacht Logistics
 VesselOS
-Onboard AI
+Guru XO
 Digitizing
 News
 Contact Us
@@ -1515,6 +1515,14 @@ View cart
 Check out
 Continue shopping
 News
+AC or DC? Single, Split or Three Phase? How to ...
+AC or DC? Single, split or three phase? Tell them apart on a boat by nameplate, wire colour, panel and shore power plug, and see why mixing them up is...
+AC or DC? Single, Split or Three Phase? How to ...
+AC or DC? Single, split or three phase? Tell them apart on a boat by nameplate, wire colour, panel and shore power plug, and see why mixing them up is...
+What's on the Dock Pedestal? How to Identify Ma...
+Identify the shore power receptacle on a marina pedestal (15A, 20A, 30A, 50A or 100A), tell the two 50A types apart, and choose the right adapter safely.
+What's on the Dock Pedestal? How to Identify Ma...
+Identify the shore power receptacle on a marina pedestal (15A, 20A, 30A, 50A or 100A), tell the two 50A types apart, and choose the right adapter safely.
 Which LED Bulb Fits Your Boat's Light? BA15s, B...
 How to read a boat light bulb base (BA15s, BA15d, BAY15d, E12, E14, G4), check your DC voltage and fixture space, and pick the right LED bulb.
 Which LED Bulb Fits Your Boat's Light? BA15s, B...
@@ -1531,14 +1539,6 @@ Oceanic Systems Circuit Stopped Working? Safe F...
 One circuit dead on your Oceanic Systems digital switching? Identify the module, read the lights and check breakers safely before you call a tech.
 Oceanic Systems Circuit Stopped Working? Safe F...
 One circuit dead on your Oceanic Systems digital switching? Identify the module, read the lights and check breakers safely before you call a tech.
-How to Order the Right Sleipner Thruster Propel...
-Read your Sleipner thruster label, match the tunnel size, and check the prop hub before you order a propeller, anode or coupler. Avoid wrong-part orders.
-How to Order the Right Sleipner Thruster Propel...
-Read your Sleipner thruster label, match the tunnel size, and check the prop hub before you order a propeller, anode or coupler. Avoid wrong-part orders.
-NMEA 2000 Network Showing No Data? The First Ch...
-NMEA 2000 network showing no data? Check corrosion, connections, power, termination and data sources in safe order before you replace a sensor.
-NMEA 2000 Network Showing No Data? The First Ch...
-NMEA 2000 network showing no data? Check corrosion, connections, power, termination and data sources in safe order before you replace a sensor.
 1
 2
 3
@@ -1551,7 +1551,7 @@ Contact Us
 News
 VesselOS
 Yacht Logistics
-Onboard AI
+Guru XO
 Digitizing
 Your privacy choices
 Country/region
@@ -1580,6 +1580,4 @@ DZD
 Andorra
 EUR
 €
-Angola
-USD
-$
+A

@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -31,78 +31,77 @@ Kontakty
 Přihlásit se
 Vyberte si pobočku
 Brno - Kšírova (centrála)
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Brno - Řečkovice
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Blansko
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Bystřice nad Pernštejnem
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Čáslav
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Česká Třebová
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Hradec Králové
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Hustopeče
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 18. 12. od 11.00 hod INVENTURA
 Chotěboř
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Jevíčko
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Kladno
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Kroměříž
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Liberec
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Pardubice
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Praha 13 - Stodůlky
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Praha 4 - Spořilov
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Praha 9 - Horní Počernice
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Prostějov
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Rychnov nad Kněžnou
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Sokolov
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Svitavy
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Šenov u Nového Jičína
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Tišnov
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Trutnov
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Třebíč
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Uherské Hradiště
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Uherské Hradiště - Jaktáře
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Velké Meziříčí
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Vysoké Mýto
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Zábřeh
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Zastávka u Brna
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Zlín
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Žďár nad Sázavou
-Zavřeno · otevíráme v pondělí od
+Zavřeno · otevíráme zítra od
 Mapa poboček
 Hledat
 Zapnout/vypnout vyhledávací panel
 Přihlásit/registrovat účet
 AKČNÍ NABÍDKA
-ABB výprodej
 Ďábelská nadílka
 Zimní výprodej
 Vytápění, klimatizace a TUV
@@ -110,9 +109,11 @@ Svítidla a světelné zdroje
 Spínací a jistící přístroje
 Skříně, rozváděče a rozvodnice
 Poslední kusy
-Elektroinstalák
+Měření a regulace
 Další kategorie
+Elektroinstalák
 Elektrické a ruční nařadí
+ABB výprodej
 Svítidla
 Exteriérová svítidla
 LED svítidla
@@ -483,6 +484,11 @@ Chytré zabezpečení
 Centrální jednotky a startovací kity
 Příslušenství pro chytrou domácnost
 ABB-free@home
+Chytrá domácnost SOMFY
+Chytrá domácnost
+Vrata a brány
+Ovladače a čidla
+Zabezpečení
 Chytrá domácnost AQARA
 Chytré kamery
 Chytré osvětlení AQARA
@@ -496,11 +502,6 @@ Pohony vrat a bran
 Pro dvoukřídlá vrata
 Příslušenství k pohonům vrat
 Pro posuvná vrata
-Chytrá domácnost SOMFY
-Chytrá domácnost
-Vrata a brány
-Ovladače a čidla
-Zabezpečení
 Chytré zámky Nuki
 Chytré termostaty tado°
 Chytrá domácnost Sonoff
@@ -535,13 +536,14 @@ Siemens KNX
 Siemens Connected Home
 Kabely, vodiče a příslušenství
 Kabely
+Kabely optické
 Kabely zabezpečovací
 Kabely instalační
 Kabely silové 0,6/ 1kV
 Kabely silové nad 1kV
 Kabely pro solární systémy
-Kabely pryžové
 Další kategorie
+Kabely pryžové
 Kabely pro ovládání a elektroniku
 Kabely ohniodolné a oheň retardující /bezhalogenové/
 Koaxiální
@@ -551,4 +553,11 @@ Flexo přívody
 Kabely sdělovací
 Dvojlinky
 Kabely spirálové
-Kabely
+Kabely textilní
+Vodiče
+Vodiče instalační
+Autovodiče
+Vodiče speciální
+Holé vodiče
+Propojovací vodiče
+Přípo

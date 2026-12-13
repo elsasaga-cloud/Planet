@@ -1,4 +1,4 @@
-# SB-649 basarimuhendislik.com · news_1 · https://www.basarimuhendislik.com/haberler/ · fetched 2026-12-12T17:02:39Z · HTTP 403
+# SB-649 basarimuhendislik.com · news_1 · https://www.basarimuhendislik.com/haberler/ · fetched 2026-12-13T16:14:58Z · HTTP 403
 403 Forbidden
 403
 Forbidden

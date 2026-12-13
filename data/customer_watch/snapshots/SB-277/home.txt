@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · home · https://www.instantbyte.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-277 instantbyte.com · home · https://www.instantbyte.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Instant Byte - Mayorista Wifi, Camaras IP, VoIP, Networking, Wireless, Wimax, Fibra, Antenas, Multimedia, Ubiquiti, Huawei, Grandstream, Yealink, Mikrotik, Yealink, TP-Link, Cambium, Alfa, D-Link, Linksys, Cisco, Meraki, Aruba, Netgear, Sennheiser, Tenda
 91 084 10 11 Atención comercial: Lunes a jueves de a , y los viernes de a Instant Blog Estilo vintage Categorías clásicas ES EN PT
 Mayoristas especializados Soluciones networking.
@@ -398,9 +398,9 @@ ZTE
 Ofertas
 Liquidación
 ¿Eres profesional del sector? Date de alta y accede a los precios más competitivos del sector Quiero ver los precios Ofertas Ver todas
-Dahua DH-IPC-HDW2449TMP-S-IL-0280B-S2 Cámara IP WizSense 4MP, sensor CMOS 1/2.9", lente fija 2.8mm, Smart Dual Light, IP67, PoE, micrófono integrado, H.265+, almacenamiento SD hasta 256GB Ver precio −15 %
-RF ELEMENTS UMAC STATIONBOX S RTIKNFMMCX StationBox® S with two preinstalled N-female to MMCX pigtails Ver precio −33 %
-Cambium Networks C600510C031B 60GHz Bridge in a box 2Gb, Kit de dos cnWave V2000 preconfigurados para PtP hasta 1 Km. con cable EU Ver precio −17 %
+Cambium C600500D003A 60GHz cnWave V3000 Client Node Antenna Assembly, 44.5 dBi, 4 Pack Ver precio −5 %
+Huawei USG6530F-DL-AC Firewall/VPN/UTM control de amenazas, antivirus, control de ancho de banda, Anti-DDoS, filtrado URL, filtrado de aplicaciones, Anti-botnet, 2x 10G SFP+, 2x 1G SF,P 8x 1G RJ45 + LTE Ver precio −4 %
+Tenda W300D Módem Router ADSL2+ WiFi 11n 2T2R , 4x 10/100Mbps LAN, 2x Antenas Fijas 5dBi, Annex A/M, TR069, PPPoE, PPP Ver precio −18 %
 Grandes OFERTAS en productos Huawei seleccionados % % % WIFI 6 WIFI 6 HUAWEI eKit Transceiver
 óptico eSFP-GE-SX-MM850 Punto
 de acceso AP361 Punto
@@ -432,21 +432,23 @@ Calendario
 Certificación oficial Ubiquiti Madrid 16, 17 y 18 de diciembre de 2026 - Unifi All in One: UFSP, UWA, URSCA 749,95 € + IVA
 Productos destacados
 Ver todos
-Huawei eKit Datacom S110-8P2ST −16 %
-Switch 8xBASE-T 10/100/1000, PoE+, 1xGE SFP, 1xGE. Capacidad de switching: 20Gbps. Forwarding Capacity: 14,88 Mpps. Agregación y aislamiento de puertos. Ver precio
-Interline INT-FEE-xx/5x-HV
-Feeder / Alimentador para Disco Parabólico 5 Ghz Ver precio
-Grandstream GHP611
-Teléfono IP compacto negro,2 cuentas/lineas SIP, programables y 5 de función.1 puerto 10/100 PoE.Conferencia de 3 vías.Escritorio o pared.Compatible GDMS. Ver precio
-Yeastar P560
-Centralita IP PBX modular. 100 usuarios (ampliable a 200), 30 llamadas (ampliable a 60), hasta 8x FXS,FXO,BRI, hast Ver precio
-Huawei eKit Datacom AP361 −30 %
-Punto de acceso para interior WiFi 6 (80211ax) 2+2 dual band antena inteligente 1775 Gbps WPA3 Cifrado hardware DTLS Ver precio
-Ubiquiti U6-LR
-Punto de acceso de alto rendimiento con tecnología WiFi 6. Ofrece una velocidad de hasta 3.0 Gb Ver precio
-Grandstream GXW4248 v2
-GXW4248v2 Gateway SIN puertos RJ11, lleva 2 puertos Telco de 50 pines (48 activos) e incluye DOS cables RJ21 Telco Amphenol. Apto para gestión mediante plataforma GDMS. Ver precio
-Yealink BH72 Lite Teams Light Gray USB-A
-BH72 Lite UC / Teams Light Gray USB-A. Auricular binaural Bluetooth y USB, 35H conversación, gris, dongle USB para PC Ver precio
+Interline IP-G14-F7988-HV
+Antena Direccional PANEL 14 dbi, 867-870 MHz (IoT M2M), N-hembra Ver precio
 Grandstream GWN7665
-Punto de acceso Wifi 6E de interior, velocidad máxima 5,4Gbps. Cobertura +175m. Soporta +384 clientes. Puertos: 1x GbE y 1x 2,5GbE PoE. Certificado para 
+Punto de acceso Wifi 6E de interior, velocidad máxima 5,4Gbps. Cobertura +175m. Soporta +384 clientes. Puertos: 1x GbE y 1x 2,5GbE PoE. Certificado para Wifi4EU. Ver precio
+Huawei Optixtar EG8145X6-10
+GPON ONT con Wi-Fi 6 AX3000, 4x GE, 1x POTS (RJ11), 1x USB 2.0, 1x SC/APC Ver precio
+D-Link DGS-1210-52MP/E
+DGS-1210-52MP 52-Port 10/100/1000 Mbps Gigabit Smart Switch 370W PoE budget - Power budget 370W - 48 x PoE 10/100/1000Mbp Ver precio
+Mikrotik CRS310-1G-5S-4S+OUT
+Switch de exterior con CPU ARMv7 800 MHz, 256 MB RAM, 4x SFP+, 5x SFP, 1x Gb (PoE-In) Ver precio
+Ubiquiti USW-PRO-48-POE
+UniFi Gigabit Switch con 48 puertos, capa 2 y capa 3. Incluye auto-sensing 802.3at PoE+ y 802.3bt PoE++. 40x PoE+ y 8x PoE++ RJ45. 4x SFP+ 10Gb. PoE budget 600W Ver precio
+Yealink SIP-T46U
+Teléfono Diseño 16 cuentas SIP, CON PoE, SIN PSU Soporta el codec Opus Dos puertos USB 2.0 Pantalla a color 4,3 Ver precio
+Mikrotik CRS326-24S+2Q+RM
+Cloud Router Switch 2x QSFP+ de 40G, 24x SFP+ de 10G, 1 puerto LAN para gestión, RouterOS L5 o SwitchO Ver precio
+Grandstream GCC6010
+Todo en uno:VPN router, firewall,IP PBX y switch. Puertos configurables LAN/WAN (max.3 WAN):2x 2,5Gbps SFP, 5x GbE, 4x PoE (36W). PBX voz/video: 12 usuarios, 4 llamadas simultáneas Ver precio
+Huawei eKit Ideahub IHS2-65SA
+Pantalla inteligente Ideahub S2, 65 inch. Blanco

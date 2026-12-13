@@ -1,4 +1,4 @@
-# SB-248 nellyssecurity.com · home · https://nellyssecurity.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-248 nellyssecurity.com · home · https://nellyssecurity.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Nelly's Security | CCTV, Access Control, and Intrusion Alarms
 Skip to content
 855-340-9999 / 9AM - 5PM CST / Monday - Friday
@@ -228,13 +228,6 @@ Uniview
 HD 3MP + 2MP Dual Lens Weatherproof Video Doorbell Wi-Fi Security Camera w/ 2-Way Audio, Human Body & Package Detection (ED-525B-WB)
 Regular price
 $469.00
-UNV 4MP Dual Lens Weatherproof PTZ IP Security Camera with a 25X Motorized Zoom Lens on Bottom and a Fixed 4mm Camera on Top (IPC94144SR-X25-F40C)
-Translation missing: en.products.product.sku: SKU# 3571
-Vendor:
-Uniview
-UNV 4MP Dual Lens Weatherproof PTZ IP Security Camera with a 25X Motorized Zoom Lens on Bottom and a Fixed 4mm Camera on Top (IPC94144SR-X25-F40C)
-Regular price
-$1,879.00
 L-Series 4K Ultra HD Weatherproof 24/7 Color Turret IP Security Camera with AI-Powered Smart Events, White Lights, IR Lights for Night Vision and a Built-in Mic (L8TW)
 Translation missing: en.products.product.sku: SKU# 3921
 Vendor:
@@ -249,6 +242,13 @@ $209.99
 Unit price
 /
 per
+UNV 4MP Dual Lens Weatherproof PTZ IP Security Camera with a 25X Motorized Zoom Lens on Bottom and a Fixed 4mm Camera on Top (IPC94144SR-X25-F40C)
+Translation missing: en.products.product.sku: SKU# 3571
+Vendor:
+Uniview
+UNV 4MP Dual Lens Weatherproof PTZ IP Security Camera with a 25X Motorized Zoom Lens on Bottom and a Fixed 4mm Camera on Top (IPC94144SR-X25-F40C)
+Regular price
+$1,879.00
 UNV 4K Wide Angle 180° FOV NDAA Compliant Weatherproof ColorHunter Tri-Guard 2.0 OmniView Series Fixed Turret IP Security Camera with Active Deterrence, 24/7 Color, Deep Learning AI Smart Events, Dual Mics (IPC3K28SE-ADF28KMC-DL-I0)
 Translation missing: en.products.product.sku: SKU# 3885
 Vendor:

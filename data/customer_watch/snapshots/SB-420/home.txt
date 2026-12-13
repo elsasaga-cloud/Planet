@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 CDR.pl - Dystrybutor dla operatorów internetowych. MikroTIK, Ubiquiti, TPLink, Anteny, Kable, Zasilanie
 Szukaj w opisach
 Kontakt
@@ -180,41 +180,41 @@ Bestsellery
 422,83 zł
 520,08 zł z VAT
 MikroTIk cAPGi-5HaxD2HaxD cAP ax dwuzakresowy punkt dostępowy Wi-Fi 6 AX1800, 2x GE
+317,01 zł
+389,92 zł z VAT
+MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
 258,40 zł
 317,83 zł z VAT
 MikroTik RouterBOARD D52G 5HacD2HnD TC hAP ac2 bezprzewodowy router dual band
-280,79 zł
-345,37 zł z VAT
-MikroTik wAP ax zewnętrzny punkt dostępowy Wi-Fi 6 AX3000, 2x GE, PoE IN
-61,04 zł
-75,08 zł z VAT
-Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT
+465,11 zł
+572,09 zł z VAT
+MikroTik C53UiG+5HPaxD2HPaxD hAP ax3 bezprzewodowy router Wi-Fi 6 AX1800, 1x 2.5GE, 4x GE
 Promocje
--14%
-9 999,00 zł
-8 598,00 zł
-10 575,54 zł z VAT
-HUAWEI MA5800-X7 GPON OLT bez płyty GPON, płyta kontrolna MPLA
--21%
-504,43 zł
-399,55 zł
-491,45 zł z VAT
-MikroTik RBLDFR&R11e-LTE6 LDF LTE6 kit radio z modemem LTE kat. 6
--29%
-21,78 zł
-15,47 zł
-19,03 zł z VAT
-BBS Power AGM6V7.2AH akumulator AGM VRLA 6 V, 7.2 Ah
--9%
-14 264,28 zł
-12 999,00 zł
-15 988,77 zł z VAT
-KSTAR BlueSpark trójfazowy system magazynowania energii 12 kW z 2 zestawami akumulatorów (9,2 kWh)
+-51%
+3 239,76 zł
+1 599,00 zł
+1 966,77 zł z VAT
+Opton 40G-SM-DF31-L40D wkładka QSFP+ 40 Gb/s, SM, TX1310, LC/UPC, 40km, DDM
+-55%
+159,00 zł
+71,11 zł
+87,47 zł z VAT
+Huawei OSG040001 wkładka eSFP, 1310nm, 1,25Gb/s, -5~0dBm, -23dBm, LC, SM, 40km
+-26%
+109,71 zł
+81,13 zł
+99,79 zł z VAT
+TwistPort Adaptor for UBNT Rocket 5ac PTP v2
+-31%
+132,52 zł
+91,85 zł
+112,98 zł z VAT
+Ubiquiti UniFi Video Camera Large Pole Mount
 Promocja!
--3%
-19 000,00 zł netto
-18 500,00 zł netto
-100 sztuk Huawei EG8145X6-10 (terminal GPON ONT Wi-Fi 6 AX3000) z wybraną nagrodą za 1 zł
+-20%
+25 000,00 zł netto
+19 999,00 zł netto
+100 sztuk Huawei EG8145B7N-50 (terminal GPON ONT Wi-Fi 7 BE3600) z wybraną nagrodą za 1 zł
 O sklepie
 Regulamin
 Katalog
@@ -222,7 +222,7 @@ Otrzymane dotacje
 Znajdziesz nas:
 Najczęściej kupowane
 zł
-Aktualna data: 2026-12-12 Data Ostatniej Aktualizacji: 19.06.2023
+Aktualna data: 2026-12-13 Data Ostatniej Aktualizacji: 19.06.2023
 © www.cdr.pl.Wszelkie Prawa Zastrzeżone.
 Oprogramowanie: KQS.store
 Strona używa cookies do obsługi koszyka, statystyk i reklam

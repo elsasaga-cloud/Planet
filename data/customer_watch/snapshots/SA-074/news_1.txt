@@ -1,4 +1,4 @@
-# SA-074 Elite Team Security Ltd · news_1 · https://elitteamsecurity.com/novini/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SA-074 Elite Team Security Ltd · news_1 · https://elitteamsecurity.com/novini/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Новини – ЕЛИТ–ТИМ-СЕКЮРИТИ ООД
 Поискай оферта
 ×
@@ -25,6 +25,7 @@
 Продукти
 блог
 За Нас
+Проект
 Контакти
 e_t_security@abv.bg
 0879 377 674

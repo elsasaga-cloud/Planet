@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -35,45 +35,48 @@ Rozvaděče
 Držáky a stožáry
 IoT a SMART
 Nářadí a instalační materiál
-Audio
-Počítače a komponenty
+Počítače a elektronika
 Školení a služby
-Merch
 Akce a novinky
 Nové produkty
-Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 30m
-686 Kč bez DPH
-830 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,4m, Cat5e, modrý, 10 pack
-602 Kč bez DPH
-729 Kč s DPH
-SanDisk Extreme PRO Micro SDXC 1TB + SD adaptér
-7 559 Kč bez DPH
-9 147 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2023G2-LI2U(4mm), 2Mpx, 4mm, AcuSense
-MEAN WELL DRS-240-24, Programovatelný zálohovaný zdroj na DIN lištu, 240W, 24V
-4 746 Kč bez DPH
-5 742 Kč s DPH
-SanDisk Micro SDXC Ultra GO 1.5TB
-9 340 Kč bez DPH
-11 302 Kč s DPH
-DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
-16 114 Kč bez DPH
-19 498 Kč s DPH
-SanDisk Micro SDHC 32GB, Class 4
-360 Kč bez DPH
-436 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2T23G2-2LI(4mm), 2Mpx, 4mm, 60m LED/IR, AcuSense
-Lexar Micro SDHC 32GB BLUE PLUS
-277 Kč bez DPH
-335 Kč s DPH
-Ubiquiti UniFi patch kabel, 5m, Cat5e, černý
-174 Kč bez DPH
-211 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2023G2-LI2U(2.8mm), 2Mpx, 2.8mm, AcuSense
-Teltonika Telematics 1GLOBAL Dobití SIM karty, Evropa - 38 zemí, 500 MB, 5 let
-309 Kč bez DPH
-374 Kč s DPH
+SanDisk Micro SDXC Extreme GO 512GB
+3 775 Kč bez DPH
+4 568 Kč s DPH
+Ubiquiti UniFi patch kabel, 2m, Cat5e, bílý, 24 pack
+2 321 Kč bez DPH
+2 809 Kč s DPH
+Ubiquiti UniFi patch kabel, 1m, Cat5e, modrý, 10 pack
+839 Kč bez DPH
+1 015 Kč s DPH
+NOYAFA NF-270 Ruční laserový dálkoměr do 70m
+303 Kč bez DPH
+366 Kč s DPH
+Ubiquiti UniFi patch kabel, 3m, Cat5e, černý
+144 Kč bez DPH
+174 Kč s DPH
+Hikvision IP dome kamera DS-2CD1147G3-LIU(2.8mm), 6Mpx, 2.8mm, ColorVu 3.0
+Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 1m, 50 pack
+2 714 Kč bez DPH
+3 284 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2083G2-LI2U(2.8mm)(BLACK), 8Mpx, 2.8mm, AcuSense, Černá
+Conexpro GNT-ES20GDH2-P, PoE switch, 18x LAN, 16x PoE, 2x 1/2.5G SFP
+2 310 Kč bez DPH
+2 795 Kč s DPH
+Dahua IP bullet kamera IPC-HFW3849T1-AS-PV-0360B-PRO, 8Mpx, 3.6mm, WizColor, SMD4
+13 148 Kč bez DPH
+15 910 Kč s DPH
+Teltonika Telematics ATC700, miniaturní tracker s 4G LTE Cat 1
+1 857 Kč bez DPH
+2 247 Kč s DPH
+Ubiquiti UniFi patch kabel, 0,2m, Cat5e, modrý, 24 pack
+1 106 Kč bez DPH
+1 338 Kč s DPH
+WD Ultrastar DC HC555, 3.5", 16TB, SATA
+24 051 Kč bez DPH
+29 102 Kč s DPH
+WD RED Pro NAS (6FFBX), 3.5", 4TB
+5 822 Kč bez DPH
+7 045 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

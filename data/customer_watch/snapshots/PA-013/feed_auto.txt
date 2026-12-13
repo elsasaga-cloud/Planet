@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-12T17:02:39Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
 11.12.2026 13:51:57	HighSecLabs Secure IP Matrix Management	https://www.leteng.no/highseclabs/mck11ec-m/highseclabs-secure-ip-matrix-management-10gbps
 11.12.2026 10:45:45	Smartkeeper Essential Mini HDMI - Grå	https://www.leteng.no/smartkeeper/hmd04pk-gy/smartkeeper-essential-mini-hdmi-gr%c3%a5-hdmi-l%c3%a5s-4stk--plus--n%c3%b8kkel
 11.12.2026 10:38:51	Smartkeeper Essential DP - Grå	https://www.leteng.no/smartkeeper/dl04pkgy/smartkeeper-essential-dp-gr%c3%a5-dp-port-l%c3%a5s-4stk--plus--n%c3%b8kkel-basic

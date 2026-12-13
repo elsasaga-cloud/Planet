@@ -1,269 +1,261 @@
-# SB-1042 iotkomponenty.sk · home · https://www.iotkomponenty.sk/en/ · fetched 2026-12-12T17:02:39Z · HTTP 200
-IOT Components
-Language:
-English
+# SB-1042 iotkomponenty.sk · home · https://www.iotkomponenty.sk/en/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+IoT Komponenty – PUSR converters and modules
+Skip to main content
+Contact us
 Slovenčina
 English
-Slovenčina
-English
-Currency:
-€ EUR
+Deutsch
 CZK Kč
 EUR €
-CZK Kč
-EUR €
-info@iotkomponenty.sk
-+421 905 509 859
+
 Sign in
-Or Register
-Menu
-All Categories
-Home
---Converters and modules
-----Serial-Ethernet
-------Embedded Ethernet Module
-------Serial Ethernet Converter
-------Modbus Gateways
-----Serial-Wifi
-------Embedded Wi-Fi Modules
-------Serial Wi-Fi Converter
-----Serial-GSM
-------2G GSM/GPRS Series
-------4G LTE Series
-------Embedded GSM modules
-----Serial-LoRa
-------LoRaWAN Series
-------LoRa USR IOT Series
-----Serial-CAN Bus
-----CLEARANCE SALE
---Accessories
---I/O Network Controllers
-----Ethernet / Wi-Fi
---Industrial network devices
-----Industrial routers
-----Industrial switches
-Search
+
+Cart
 0
-Your Cart
-€0.00
-No products in the cart.
-Navigation
-Converters and modules Serial-Ethernet Embedded Ethernet Module
+Converters and modules
+Serial-Ethernet
+Serial-Wifi
+Serial-GSM
+Serial-LoRa
+Serial-CAN Bus
+Serial-Bluetooth
+Embedded Ethernet Module
 Serial Ethernet Converter
 Modbus Gateways
-Serial-Wifi Embedded Wi-Fi Modules
+Embedded Wi-Fi Modules
 Serial Wi-Fi Converter
-Serial-GSM 2G GSM/GPRS Series
+2G GSM/GPRS Series
 4G LTE Series
 Embedded GSM modules
-Serial-LoRa LoRaWAN Series
-LoRa USR IOT Series
-Serial-CAN Bus
-CLEARANCE SALE
-I/O Network Controllers Ethernet / Wi-Fi
-Industrial network devices Industrial routers
+LoRaWAN Series
+LoRa PUSR Series
+I/O Network Controllers
+Ethernet / Wi-Fi
+Industrial network devices
+Industrial routers
 Industrial switches
 Accessories
+Sale
 Contact us
-Navigation
-Converters and modules Serial-Ethernet Embedded Ethernet Module
+
+
+All
+Converters and modules
+
+I/O Network Controllers
+
+Industrial network devices
+
+Accessories
+Sale
+Contact us
+Converters and modules
+Serial-Ethernet
+
+Serial-Wifi
+
+Serial-GSM
+
+Serial-LoRa
+
+Serial-CAN Bus
+Serial-Bluetooth
+Serial-Ethernet
+Embedded Ethernet Module
 Serial Ethernet Converter
 Modbus Gateways
-Serial-Wifi Embedded Wi-Fi Modules
+Serial-Wifi
+Embedded Wi-Fi Modules
 Serial Wi-Fi Converter
-Serial-GSM 2G GSM/GPRS Series
+Serial-GSM
+2G GSM/GPRS Series
 4G LTE Series
 Embedded GSM modules
-Serial-LoRa LoRaWAN Series
-LoRa USR IOT Series
-Serial-CAN Bus
-CLEARANCE SALE
-I/O Network Controllers Ethernet / Wi-Fi
-Industrial network devices Industrial routers
+Serial-LoRa
+LoRaWAN Series
+LoRa PUSR Series
+I/O Network Controllers
+Ethernet / Wi-Fi
+Industrial network devices
+Industrial routers
 Industrial switches
-Accessories
-Contact us
-USR-M511
-USR-G806
-USR-G781
-USR-TCP232-410S
-USR-K7
-USR-W610
-USR-CANET200
-USR-DR302
-Deal Of The Day
-On sale!
-Add to wishlist
-USR-G785
-Regular price
-€136.00
--20%
-Price
-€108.80
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR041
-Regular price
-€116.00
--50%
-Price
-€58.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR080
-Regular price
-€98.00
--50%
-Price
-€49.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR021
-Regular price
-€92.00
--50%
-Price
-€46.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR050
-Regular price
-€79.00
--50%
-Price
-€39.50
-Add to basket
-On sale!
-Add to wishlist
-USR-G761W
-Regular price
-€122.00
--70%
-Price
-€36.60
-Add to basket
-Featured products
-Add to wishlist
-USR-G806w
-Price
-€152.00
-Add to basket
-Add to wishlist
-USR-MB706
-Price
-€59.00
-Add to basket
-Add to wishlist
-USR-K5
-Price
-€9.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR021
-Regular price
-€92.00
--50%
-Price
-€46.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR041
-Regular price
-€116.00
--50%
-Price
-€58.00
-Add to basket
-On sale!
-Add to wishlist
-USR-SDR080
-Regular price
-€98.00
--50%
-Price
-€49.00
-Add to basket
-Add to wishlist
-USR-DR504
-Price
-€108.00
-Add to basket
-Add to wishlist
-USR-DR404
-Price
-€53.00
-Add to basket
-Add to wishlist
-USR-DR302
-Price
-€39.00
-Add to basket
-Add to wishlist
+
+Search
+
+
+Cancel
+
+
+0
+Bestseller #1 Converters and modules
+RS232 to the network Ethernet converter for DIN rail
+Miniature converter for two-way transparent communication between RS232 and Ethernet. Ideal for control cabinets.
+RS232 Ethernet DIN rail
+€39.00 excl. VAT €47.97 incl. VAT
+Add to cart
+Product details
+Bestseller #2 Industrial network devices
+Serial data over 4G 4G router and RS232/RS485 converter
+Connects serial and Ethernet devices to the internet over the 4G/3G mobile network.
+4G LTE RS232 RS485 Ethernet
+€164.00 excl. VAT €201.72 incl. VAT
+Add to cart
+Product details
+Bestseller #3 Converters and modules
+No cables, long range LoRa point-to-point link
+Two modules connect two serial interfaces wirelessly. No cables, no SIM card.
+LoRa Point-to-Point RS232 / RS485
+€42.00 excl. VAT €51.66 incl. VAT
+Add to cart
+Product details
+Bestseller #4 Converters and modules
+Serial data over Wi-Fi RS232/RS485 – Wi-Fi / 2× Ethernet
+Affordable converter for a stable wireless connection of industrial devices.
+RS232 RS485 Wi-Fi 2× Ethernet
+€67.00 excl. VAT €82.41 incl. VAT
+Add to cart
+Product details
+Bestseller #5 Converters and modules
+CAN bus to the network 2× CAN, RS485 and Ethernet
+Industrial converter that links the CAN bus with Ethernet and RS485 and extends its reach.
+2× CAN RS485 Ethernet
+€90.00 excl. VAT €110.70 incl. VAT
+Add to cart
+Product details
 USR-DR301
-Price
-€39.00
-Add to basket
-Add to wishlist
-DIN-Rail Power supply
-Price
-€12.00
-Add to basket
-Add to wishlist
-Spare Power adapter
-Price
-€8.00
-Add to basket
-Add to wishlist
-USR-K6
-Price
-€11.00
-Add to basket
-Add to wishlist
-USR-N668
-Price
-€214.00
-Add to basket
-Add to wishlist
-USR-N510
-Price
-€81.00
-Add to basket
-Add to wishlist
-USR-N520
-Price
-€103.00
-Add to basket
-Sign up to Newsletter
-You may unsubscribe at any moment. For that purpose, please find our contact info in the legal notice.
-We deliver to all EU countries
+USR-G781
+USR-LG206-P
+USR-W630
+USR-CANET200
+01 / 05
+Scroll
+PUSR components for industry and smart home
+Special deals
+-50%
+
+Quick view
+
+USR-SDR021
+€46.00
+€56.58 incl. VAT
+€92.00
+Rated out of 5 stars based on
+review(s)
+
+
+
+
+
+Add to cart
+-50%
+
+Quick view
+
+USR-SDR041
+€58.00
+€71.34 incl. VAT
+€116.00
+Rated out of 5 stars based on
+review(s)
+
+
+
+
+
+Add to cart
+-50%
+On order, delivery within 4 weeks
+
+Quick view
+
+USR-SDR160
+€109.00
+€134.07 incl. VAT
+€218.00
+Rated out of 5 stars based on
+review(s)
+See details
+-50%
+
+Quick view
+
+USR-SDR080
+€49.00
+€60.27 incl. VAT
+€98.00
+Rated out of 5 stars based on
+review(s)
+
+
+
+
+
+Add to cart
+All discounts
+
 MCV Systems s.r.o.
 Agátová 3412/7C
 841 01 Bratislava
-Slovak republic
+Slovak Republic
 Company ID: 47 378 352
 VAT ID: SK2023841930
-Phone:+ 421 905 509 859
-Email: info@iotkomponenty.sk
+Phone: +421 905 509 859
+E-mail: info@iotkomponenty.sk
 Products
+Toggle products links
+
 FAQ
-New products
-Best sales
+Answers about IoT, M2M, RS232/485/422 and LoRa/LoRaWAN, plus payments, shipping, complaints and withdrawal.
+Special offers | IoT Komponenty
+PUSR converters, modems and modules on special offer. In-stock goods are dispatched within 24 hours on working days from order confirmation (bank transfer: from receipt of payment). Delivery across the EU.
+Guides and how-tos
 Our company
-Payment and delivery
+Toggle our company links
+
+Shipping and payment
+EU shipping, prices and payment: Fio bank transfer with PAY by square QR, 24-pay, Google Pay, Apple Pay, PayPal and cash on delivery in Slovakia.
+Complaints procedure
+Complaints procedure: statutory consumer rights, notifying defects, replacement, repair, price reductions and refunds.
 Terms and conditions
+IoT Komponenty terms effective from 8 December 2026: orders, payments, delivery, complaints and withdrawal from the contract.
 About us
-Protection of personal data
+IOT Komponenty is run by MCV Systems s.r.o., an authorised PUSR distributor in Slovakia.
+Privacy policy
+Privacy policy: processing purposes, recipients including 24-pay and PayPal, retention periods and customer rights.
+Cookies
+Information about necessary cookies, 24-pay and PayPal payment gateways, Heureka tracking and consent settings.
+Withdrawal from the contract
+Consumer withdrawal: the 14-day period, online form, returning goods, refunds, exceptions and model withdrawal form.
+Contact us | IoT Komponenty
+Contact IoT Komponenty (MCV Systems s.r.o., Bratislava): info@iotkomponenty.sk, +421 905 509 859. We are happy to help you choose a converter.
 Sitemap
-Your account
-Personal info
-Orders
-Addresses
-Vouchers
-Nastavení souborů cookies
-© 2018 fofos.sk, s.r.o. All Rights Reserved
+Lost ? Find what your are looking for
+My account
+Toggle your account links
+
+Order tracking
+Sign in
+Create an account
+Cookie settings
+© 2026 - Ecommerce software by PrestaShop™
+Loading...
+We use necessary cookies. Analytics and marketing are enabled only with your consent. More about cookies
+Accept all
+Reject
+Settings
+Cookie settings
+Close
+Necessary
+Cart, login and saving your choice. Always enabled.
+Analytics
+Help us understand visits. Currently not used.
+Marketing
+Personalised advertising. Currently not used.
+Heureka conversion tracking is governed by the consent you gave (or did not give) on the Heureka portal, rather than these settings. Without that consent, tracking stores no data on your device. Details: Privacy policy
+More about cookies
+Save selection
+Accept all
+Reject
+Reload page
+Cookie settings
+Back to top

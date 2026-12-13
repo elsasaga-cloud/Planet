@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,45 +291,45 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Switch przemysłowy LNK-GY108G-SFP
-367,77 zł z VAT
-657,56 zł
-299,00 zł netto
+PowerWalker VI 1000 ERT HID, LCD Rack 19" (powystawowy)
+1 094,70 zł z VAT
+1 094,70 zł
+890,00 zł netto
 szt
-Najniższa cena z 30 dni: 657,56 zł
-Wisnetworks WIS-L520AC Sector Base Station
-479,70 zł z VAT
-805,90 zł
-390,00 zł netto
+Najniższa cena z 30 dni: 1 094,70 zł
+Pigtail U.FL - N/m (20 cm)
+8,49 zł z VAT
+18,91 zł
+6,90 zł netto
 szt
-Najniższa cena z 30 dni: 805,90 zł
+Najniższa cena z 30 dni: 18,91 zł
 WYPRZEDAŻ
-Teltonika TAP200 z zasilaczem 15W (TAP200000300)
-244,77 zł z VAT
-380,93 zł
-199,00 zł netto
+MikroTik RouterBoard R11e-LR2
+184,50 zł z VAT
+256,65 zł
+150,00 zł netto
 szt
-Najniższa cena z 30 dni: 380,93 zł
-NOWOŚĆ WYPRZEDAŻ
-Cudy RE3600
-244,77 zł z VAT
-289,00 zł
-199,00 zł netto
+Najniższa cena z 30 dni: 256,65 zł
+Zasilacz do laptopa Acer, 40W 2.1A 19V, Qoltec, (50058.40W)
+35,67 zł z VAT
+39,98 zł
+29,00 zł netto
 szt
-Najniższa cena z 30 dni: 289,00 zł
-Wireless Instruments ISA5-14V
-84,87 zł z VAT
-210,71 zł
-69,00 zł netto
+Najniższa cena z 30 dni: 39,98 zł
+NOWOŚĆ
+Teltonika ATRM50 router 5G
+2 890,50 zł z VAT
+3 969,53 zł
+2 350,00 zł netto
 szt
-Najniższa cena z 30 dni: 210,71 zł
+Najniższa cena z 30 dni: 3 969,53 zł
 WYPRZEDAŻ
-USR-IO4040
-97,17 zł z VAT
-124,56 zł
-79,00 zł netto
+USR-M300-EW (Ethernet+WiFi)
+490,77 zł z VAT
+635,42 zł
+399,00 zł netto
 szt
-Najniższa cena z 30 dni: 124,56 zł
+Najniższa cena z 30 dni: 635,42 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -379,15 +379,12 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
-FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14
+F

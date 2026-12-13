@@ -1,9 +1,8 @@
-# SA-041 lightoptics.pl · home · https://fibermarkt.com/pl · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SA-041 lightoptics.pl · home · https://fibermarkt.com/pl · fetched 2026-12-13T16:14:58Z · HTTP 200
 Urządzenia światłowodowe - Postaw na Fibermarkt
 Sklep nie będzie działał poprawnie w przypadku wyłączenia obsługi plików cookies.
 Język Język:
-.options", "triggerTarget":"#switcher-language-trigger", "closeOnMouseLeave": false, "triggerClass":"active", "parentClass":"active", "buttons":null}}'>
-angielski
+.options", "triggerTarget":"#switcher-language-trigger", "closeOnMouseLeave": false, "triggerClass":"active", "parentClass":"active", "buttons":null}}'> angielski
 niemiecki
 francuski
 hiszpański

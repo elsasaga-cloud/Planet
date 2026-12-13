@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-11T18:24:54Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Timbre Inal?mbrico para puerta, cuadrado para panel alarma 868mhz, LANTEK TB-206I
-$ 10 + IVA
-Cable de alarma 22/2 Trenzado 7 CM CL2 500FT Blanco UL, VERTICAL 210-222ST/5WH
-$ 54 + IVA
+Sensor exteriores PIR & MW cableado PET Waterproof 12m, LANTEK SEN.89
+$ 124 + IVA
+Contacto magnetico Slim inalambrico AX PRO, HIKVISION DS-PDMCS-EG2-WB(O-STD)
+$ 17 + IVA
 OTROS
 ENERGIA
 Search
@@ -204,37 +204,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Caja modular(Roseta) para fibra optica de 1 puerto...
-$ 1 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 10mts Fibra Optica, LANTEK ...
+$ 37 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 ESTRUCTURADO , GABINETES Y RACKS
-Soportes de montaje para Poste Gab.9u / 18u Exteri...
-$ 23 + IVA
+Soportes de montaje para Poste Gab.9U Exteriores K...
+$ 35 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ACCESORIOS CCTV , ENERGIA
-Fuente de poder 12vdc 1amp, LANTEK LTK-PS01V2
-$ 3 + IVA
+ACCESORIOS CCTV
+Extension coax RG59 + Corriente 20m, 65ft, EPCOM D...
+$ 16 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Patch cord fibra optica SC/LC Multimodo OM4 3 metr...
-$ 7 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI de 1 m (3.28 ft), LANTEK TTHDMI1M
+$ 5 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 SEGURIDAD , CONTROL DE ACCESO
-Kit Videoportero Analógico Pantalla LCD Color 7 I...
-$ 104 + IVA
+Control de acceso y asistencia 1000 usuarios huell...
+$ 64 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -267,37 +267,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-SWITCHES
-Inyector PoE 802.3bt de 90W POE 1/2.5/10 Gbe 55V 1...
-$ 62 + IVA
+REDES , SWITCHES
+Switch L2 / 16 RJ45 x 1GE / 2 SPF x 2.5GE / Gestio...
+$ 119 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 8 GE PoE+ / 2GE + 1 SFP(combo) uplink, 120W...
-$ 83 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-SWITCHES
-Consola KVM 17.3 8 Port CAT5 LCD KVM over IP Switc...
-$ 1,457 + IVA
+Switch L3 NeverDie/ 24 GE/ 4 x SFP+/ VSU, RIP, OSP...
+$ 437 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente poder 120w industrial externa para switch i...
-$ 55 + IVA
+Switch 4+1 GE PoE 54W / Vlan, Loop prevention, Rem...
+$ 44 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 SWITCHES
-Protector voltaje Gigabit PoE Surge Protector Leve...
-$ 20 + IVA
+Switch Acceso L2 / 24 GE / 4 SFP+, REYEE RG-NBS320...
+$ 365 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Fuente Redundante 740w para RG-S2910C 24 y 48 puer...
+$ 638 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos
