@@ -2,12 +2,14 @@
  "code": "SB-386",
  "name_official": "",
  "researched_at": "2026-10-21",
- "website_status": "快照失败（dvs.co.uk：HTTP 错误，2026-12-13，第 44 次）",
+ "website_status": "在线（dvs.co.uk，快照 2026-12-14）：DVS - Hikvision CCTV and Security Products distributor",
  "summary": "英国 DVS Ltd（英国大型 CCTV/安防分销商；表内「switch PoE 配件 有 Utepo 的」「可以多跟进一下」；KP Scott Abraham（Purchasing and Logistics Manager）；官网 http_error）；群发 16 次无回复。",
  "type": "安防分销商（英国，大型，Utepo 在供）",
  "size": "",
  "brands_seen": [
-  "Utepo"
+  "Utepo",
+  "Ajax",
+  "Hikvision"
  ],
  "evidence": [
   {
@@ -37,10 +39,11 @@
  ],
  "grade_override": null,
  "override_reason": "",
- "notes": "LT-T03 官网快照加厚（2026-12-13）：website_status/fail#44。\nLT-T03 官网快照加厚（2026-12-12）：website_status/fail#43。\nLT-T03 官网快照加厚（2026-12-11）：website_status/fail#42。\nLT-T03 官网快照加厚（2026-12-10）：website_status/fail#41。\nLT-T03 官网快照加厚（2026-12-09）：website_status/fail#40。\nLT-T03 官网快照加厚（2026-12-08）：website_status/fail#39。\nLT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
+ "notes": "LT-T03 官网快照加厚（2026-12-14）：website_status/brands_seen/site_contacts/deep/facts。\nLT-T03 官网快照加厚（2026-12-13）：website_status/fail#44。\nLT-T03 官网快照加厚（2026-12-12）：website_status/fail#43。\nLT-T03 官网快照加厚（2026-12-11）：website_status/fail#42。\nLT-T03 官网快照加厚（2026-12-10）：website_status/fail#41。\nLT-T03 官网快照加厚（2026-12-09）：website_status/fail#40。\nLT-T03 官网快照加厚（2026-12-08）：website_status/fail#39。\nLT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
  "deep": {
   "done_at": "2026-10-21",
-  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先）"
+  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先） + 官网快照（LT-T03 2026-12-14）",
+  "snapshot_at": "2026-12-14"
  },
  "company_facts": {
   "hq": "Unit 3, Neptune Point, Vanguard Way, Cardiff CF24 5PG",
@@ -130,6 +133,14 @@
     "quote": "DNS 2026-10-29 16:2xZ：dvs.co.uk MX eu-smtp-inbound-1.mimecast.com. / eu-smtp-inbound-2.mimecast.com.；A 104.18.5.120 / 104.18.4.120；NS troy.ns.cloudflare.com. / dell.ns.cloudflare.com.",
     "why": "长期客户群复核证据（非邮件事实，不计真回）",
     "url": ""
+   },
+   {
+    "date": "2026-12-14",
+    "dir": "查",
+    "who": "Agent 官网快照 LT-T03",
+    "quote": "DVS - Hikvision CCTV and Security Products distributor — DVS Ltd is the UK’s leading distributor of CCTV, Security and Fire Detections Solutions . Shop top brands with expert support, fast delivery, and trade-only pricing at dvs.co.uk",
+    "why": "官网快照（Actions 抓取）：在线 / 业务线 / 在卖品牌证据（非邮件事实，不计真回）",
+    "url": "https://www.dvs.co.uk/"
    }
   ],
   "proof_gaps": [],
@@ -184,7 +195,8 @@
    "2026-12-10T17:27:10Z",
    "2026-12-11T18:56:45Z",
    "2026-12-12T17:50:21Z",
-   "2026-12-13T16:45:17Z"
+   "2026-12-13T16:45:17Z",
+   "2026-12-14T18:15:09Z"
   ],
   "fails": [
    "2026-10-21",
@@ -232,7 +244,8 @@
    "2026-12-12",
    "2026-12-13"
   ],
-  "batch": "LT-T03"
+  "batch": "LT-T03",
+  "last_ok": "2026-12-14"
  },
  "lt_review": {
   "status": "留 B",
@@ -268,5 +281,32 @@
     "added": "2026-10-30"
    }
   ]
+ },
+ "site_contacts": {
+  "emails": [
+   "contact@dvs.co.uk"
+  ],
+  "phones": [
+   "+44 (0) 2920 455 512"
+  ],
+  "social": [
+   "https://www.facebook.com/DVSLimited/",
+   "https://www.instagram.com/dvsltd/",
+   "https://www.linkedin.com/company/dvsltd/",
+   "https://www.youtube.com/user/DVS299"
+  ],
+  "models_on_site": [
+   "DS-3E0505HP-E",
+   "TL-SG1005P",
+   "DS-3E1309P-EI",
+   "DS-3E0510HP-E",
+   "DS-3E1106HP-EI",
+   "TL-SF1006P",
+   "TL-SG1005P-PD",
+   "DS-3E1505P-EI"
+  ],
+  "url": "https://www.dvs.co.uk/",
+  "date": "2026-12-14",
+  "note": "官网公开页抓取（全量见 site_digest.json）；只作证据 / 路径备选，未写入群发邮箱"
  }
 }
