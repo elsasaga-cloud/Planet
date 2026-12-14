@@ -1,4 +1,4 @@
-# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Smart Systems | Online Computer Store in Amman
 Welcome visitor you can login or create an account .
 Home
@@ -21,6 +21,15 @@ Remax
 RAPOO
 Romoss
 Riello
+S
+Schneider Electric
+SAMSUNG
+SanDisk
+Seagate
+Share Technology
+Sony
+SUMFFIS
+Synology
 T
 TP-Link
 Tecnoware
@@ -82,14 +91,6 @@ Canon
 Clay Regazzoni
 Creative
 Crucial
-S
-SAMSUNG
-SanDisk
-Seagate
-Share Technology
-Sony
-SUMFFIS
-Synology
 M
 MSI
 Microsoft
@@ -361,6 +362,10 @@ Car Charger Maintenance
 Laptop maintenance
 Special Deals
 Stock Update
+Schneider Electric Easy Rack UPS 1 Ph On-Line, 3000VA / 2400W, Rackmount 2U, 230V, 6x IEC C13 + 1x IEC C19 outlets, Intelligent Card Slot, LCD, W/ Rail Kit
+JOD 579 . 00
+Earning In Reward Points:
+160
 Seagate ST4000VN006 - 4TB, 5400RPM, 256MB Cache 3.5" SATA 6Gb/s Hard Drive for Desktop / NAS / DVR / NVR
 JOD 209 . 00
 Earning In Reward Points:
@@ -403,10 +408,6 @@ Earning In Reward Points:
 0
 Vention Cat6 UTP Patch Cable 15M Black
 JOD 10 . 00
-Earning In Reward Points:
-0
-Vention Cat6 UTP Patch Cable 10M Black
-JOD 8 . 00
 Earning In Reward Points:
 0
 Trending

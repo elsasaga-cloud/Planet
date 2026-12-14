@@ -1,4 +1,4 @@
-# SB-437 tpole.it · news_1 · https://www.tpole.it/news/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-437 tpole.it · news_1 · https://www.tpole.it/news/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 News TPole | Soluzioni PC based per automazione industriale e applicazioni embedded
 Search
 it en
@@ -134,7 +134,7 @@ L’importanza di una corretta gestione delle immagini Windows nei sistemi indus
 Nel settore dei computer industriali e dei sistemi embedded, la corretta installazione e il deployment del sistema operativo sono un…
 20 agosto 2025
 CPU o GPU? Guida alla scelta hardware per sistemi di visione e intelligenza artificiale
-Molti progetti ai quali lavoriamo richiedono alta potenza di calcolo come in casi quali: La scelta del sistema di elaborazione…
+Molti progetti ai quali lavoriamo richiedono alta potenza di calcolo come in casi quali: analisi di immagini in tempo reale…
 13 agosto 2025
 Sfrutta al massimo il tuo computer industriale: gestisci i GPIO con facilità
 I computer industriali rappresentano il cervello di innumerevoli applicazioni di automazione, ma la loro potenza di calcolo deve potersi tradurre…
@@ -176,4 +176,4 @@ Duplicazione dei MAC address in azienda
 Il problema: due macchine, stesso MAC address? Immaginate la seguente situazione: due macchine nella vostra fabbrica manifestano comportamenti erratici, difficoltà…
 7 maggio 2025
 Sostituzione di un sistema EOL con soluzione full custom, rack 6U e upgrade all’architettura PCIe
-A noi di TPole piacciono le sfide; molti dei nostri clienti sono cons
+A noi di TPole piacciono le sfide; molti dei nostri clienti sono consape

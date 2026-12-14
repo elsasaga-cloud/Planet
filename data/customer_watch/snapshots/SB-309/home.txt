@@ -1,4 +1,4 @@
-# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-309 alternetivo.cz · home · https://www.alternetivo.cz/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Alternetivo | IT distributor | Switching/routing, monitoring, síťová bezpečnost, kabeláže, bezdrátové a optické sítě
 Jazyk / Language EN
 SK
@@ -110,6 +110,10 @@ Praha - ALT
 Zyxel - Technické školení
 Další školení a semináře
 Aktuality
+Top novinka
+PF 2027 - naše třicítka začíná!
+Děkujeme Všem obchodním partnerům za spolupráci v uplynulém roce a přejeme Vám šťastné a veselé Vánoce a vše nejlepší do nového roku.
+Celý text
 10.12.2026
 Teltonika Networks: šest nových průmyslových switchů!
 Teltonika Networks rozšiřuje portfolio průmyslových switchů na DIN lištu o dvě produktové skupiny.
@@ -147,10 +151,6 @@ Pro dealery
 Přeměňte elektrické vedení v datovou síť
 Řešíte přenos dat v místech, kde chybí datová kabeláž a Wi-Fi je bez signálu? Právě jsme do portfolia přidali průmyslový PLC komunikátor Comtrend PM-1540 !
 Celý text
-23.07.2026
-Novinka od Kontronu – kompaktní XGS-PON OLT Iskratel Lumia C8
-Nové OLT od předního evropského výrobce, firmy Kontron, je výkonné, a přesto velmi úsporné díky své velikosti a spotřebě. Pokud plánujete postupný přechod na novou technologii XGS-PON s možností poskytovat službu až 10 Gbps symetricky, Lumia C8 je ideální volbou.
-Celý text Další informace
 Všechny aktuality
 Speciální akce
 30.10.2026
@@ -239,4 +239,4 @@ V čisté síťařině nenechává Zyxel nic náhodě a plně pokrývá potřeby
 SPE, neboli Single Pair Ethernet
 SPE, neboli Single Pair Ethernet, je nová technologie Ethernetu, která umožňuje přenos dat a případně napájení přes jediný pár kroucených vodičů na velkou vzdálenost. Jedná se o efektivní a nákladově úsporné řešení pro průmyslové aplikace, automatizaci budov a automobilový průmysl.
 Nové typy transceiverů pro 400Gb/s a vyšší rychlosti: kam se posouvá optika pro datacentra a DCI
-Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech mod
+Růst provozu v datacentrech, cloudových službách a hlavně AI/HPC clusterech v posledních letech výrazně zrychlil přechod od 100G/200G linek k 400G a dál k 800G. Nejde přitom jen o „dvojnásobnou rychlost", ale o kombinaci změn v elektrickém rozhraní (SerDes), modulaci, optické architektuře i mechanických formátech modulů. V praxi se dnes trh dělí na dvě hlavní větve: na klientskou optiku" (krátký dosah uvnitř datacentra) a koherentní pluggable optiku pro datacenter interconnect (DCI) a met

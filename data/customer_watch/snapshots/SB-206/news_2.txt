@@ -1,4 +1,4 @@
-# SB-206 brainboxes.com · news_2 · https://www.brainboxes.com/case-study/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-206 brainboxes.com · news_2 · https://www.brainboxes.com/case-study/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Case Studies - Brainboxes
 Skip to content
 Contact Us
@@ -30,7 +30,7 @@ Nutek use Brainboxes US-101 USB to Serial adapter to upgrade production line con
 Beyond the Horizon – Transforming Atmospheric Data Collection with Pure Embedded Ethernet
 Brainboxes Pure Embedded Ethernet switches in high-altitude applications: transmit data more reliably, in real-time, while significantly minimising the impact on payload weight and size
 Optimising Gas Flow: The Key to Efficient Semiconductor Fabrication
-Utilizing Brainboxes Pure Embedded Switch allowed Pivotal Systems to resolve the challenges of regulating system-critical parameters within wafer production
+Brainboxes Pure Embedded Switch range allows Pivotal Systems to resolve the challenges of regulating system-critical parameters within wafer production
 Enhanced Immersive Experiences: Transform Control Systems with Remote IO
 Explore how Brainboxes Remote IO powers immersive experiences with precise automation, seamless integration, and synchronized multimedia effects
 From Grid Dependence to Energy Autonomy

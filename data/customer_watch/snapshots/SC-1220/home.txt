@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tilaa viimeistään 18.12. klo 12 mennessä, niin tilauksesi ehtii jouluksi perille. Koskee noutovarastossa olevia tuotteita. Pikkupaketilla viimeinen tilauspäivä on 16.12.
 Soita meille
@@ -58,9 +58,9 @@ Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Hakkuriteholähde 12Vdc 1A 12W
-SKU: PSS-12V1A (1-4 arkipäivässä)
-9,06 € ALV. 25.5%
+Asennusjohto litteä 3x1,5mm² valkoinen
+SKU: YDYP3X1.5 (1-4 arkipäivässä)
+3,73 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

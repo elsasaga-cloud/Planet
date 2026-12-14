@@ -1,4 +1,5 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-14T17:43:13Z · HTTP 200
+2026-12-13T22:28:37+00:00	Streamlining Your QLD Construction Business with Odoo	https://www.youtube.com/watch?v=4Ul2wg21DbU
 2026-12-11T12:30:38+00:00	La méthode Quickstart | Odoo Essentials	https://www.youtube.com/watch?v=szU7rQAIGn4
 2026-12-10T19:30:08+00:00	Analyse du marché Odoo pour Quebec	https://www.youtube.com/watch?v=9aTE_zPelDs
 2026-12-10T17:18:26+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4
@@ -13,4 +14,3 @@
 2026-12-09T14:00:07+00:00	How VanAir Used Odoo to Connect Their Operations and Scale Manufacturing	https://www.youtube.com/watch?v=cMvQVKqIC-0
 2026-12-09T12:58:19+00:00	Odoo Insider Tech Live Q&A : What's Slowing Down Your Odoo Code?	https://www.youtube.com/watch?v=CSqYfojjLHk
 2026-12-09T12:50:11+00:00	Odoo Insider - Live Q&A - First 2027 session with Antoine 🥳	https://www.youtube.com/watch?v=7z0mDEJSdpM
-2026-12-09T11:15:14+00:00	Webinar - Odoo 20 - Was ist neu in den Dienstleistungsapps?	https://www.youtube.com/watch?v=lydR7q-n-wE

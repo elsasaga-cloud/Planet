@@ -1,4 +1,4 @@
-# SA-055 NOVA Group Engineering Project Electronic Co LTD · home · https://www.novacom.com.tr/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-055 NOVA Group Engineering Project Electronic Co LTD · home · https://www.novacom.com.tr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Anasayfa - Novacom Technology
 Ürünlerimiz
 Güvenlik ve Ağ Ürünleri
@@ -152,50 +152,60 @@ Merkezi TV ve Uydu (SMATV)
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-Universal Premium Twin
+NMS-10/52P Sonlu Kaskat Multiswitch
+Merkezi TV ve Uydu (SMATV) , Multiswitch
+In stock
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+NMS-10/32P Sonlu Kaskat Multiswitch
+Merkezi TV ve Uydu (SMATV) , Multiswitch
+In stock
+SKU:
+9233
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+Inverto New Black Ultra Quad LNB
 Merkezi TV ve Uydu (SMATV) , (4K) Full HD LNB
 In stock
 SKU:
-10558
+6530
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-NMS-17/20P Multiswitch
-Merkezi TV ve Uydu (SMATV) , Multiswitch
-In stock
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-NMS-17/16P Multiswitch
-Merkezi TV ve Uydu (SMATV) , Multiswitch
-In stock
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-NVC-PDWP 4X1 4’lü Kapaklı Diseq-C Switch
-Merkezi TV ve Uydu (SMATV) , Diseq-C Switch
-In stock
-SKU:
-85
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-60cm Offset Çanak Anten
+100 cm Offset Çanak Anten
 Merkezi TV ve Uydu (SMATV) , Çanak Anten
 In stock
 SKU:
-328
+340
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+Universal Premium Quad
+Merkezi TV ve Uydu (SMATV) , (4K) Full HD LNB
+In stock
+SKU:
+10559
 NOVACOM SİNYAL AVCISI
 Sinyal Bulucular
 İncele
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-Gtmedia V8 Finder2
+DRHD-SAT06 HD Uydu Sinyal Bulucu
 Sinyal Bulucu
 In stock
 SKU:
-8880
+3204
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+Sathero SH-820HD Sinyal Bulucu
+Merkezi TV ve Uydu (SMATV) , Sinyal Bulucu
+In stock
+SKU:
+10236
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
@@ -207,19 +217,11 @@ SKU:
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-Sathero-820 HD Uydu ve Kamera Test Cihazı
+Gtmedia V8 Finder2
 Sinyal Bulucu
 In stock
 SKU:
-8635
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-Sathero SH-820HD Sinyal Bulucu
-Merkezi TV ve Uydu (SMATV) , Sinyal Bulucu
-In stock
-SKU:
-10236
+8880
 Güvenlik Ağ Ürünleri
 Novacom ile güvenliğiniz her zaman önde.
 0
@@ -231,45 +233,21 @@ Dk
 00
 Sn
 İncele
-NDS SFP Modul
-NVC-NDB601 (2.4G Wireless Kit)
-ND1PG0822A POE Switch
-NVC-G0802GBM
-HDVW08 4K 3X3 HDMI Video Wall Controller
+NVC-HDESF34 HDMI KVM Fiber Extender
+NVC-NDXD3000KM PoE Tavan Tipi Wi-Fi Router
+NVC-S2924GM-AP
+ND-XD1200KM Tavan Tipi Access Point
+9U 500×400 Rack Kabinet
 IPTV Ürünleri
 İncele
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-Homatics Type-C DVB-S/S2 Uydu Bağlantı Modülü
-IPTV Ürünleri , IPTV Set Top Box , Set Top Box
+NVC16-IPG IPTV Gateway
+IPTV Ürünleri , IPTV Gateway
 In stock
 SKU:
-8323
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-Homatics Box R 4K Plus
-IPTV Ürünleri , IPTV Set Top Box , Set Top Box
-In stock
-SKU:
-9604
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-Homatics Standard Kumanda
-IPTV Ürünleri , IPTV Set Top Box , Set Top Box
-In stock
-SKU:
-8387
-Karşılaştır
-Hızlı Görüntüle
-İstek Listesine Ekle
-SPYBOX S11CI Turbo Plus
-IPTV Set Top Box , Set Top Box
-In stock
-SKU:
-4505
+2015
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
@@ -278,6 +256,30 @@ IPTV Ürünleri , IPTV Set Top Box , Set Top Box
 In stock
 SKU:
 6879
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+Formuler GTV-BT1 Kumanda
+IPTV Ürünleri , IPTV Set Top Box , Set Top Box
+In stock
+SKU:
+5947
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+TBS2955 IPTV Streaming Server
+IPTV Ürünleri , IP Transcoder , IPTV Server
+In stock
+SKU:
+7336
+Karşılaştır
+Hızlı Görüntüle
+İstek Listesine Ekle
+Homatics Premium Kumanda
+IPTV Ürünleri , IPTV Set Top Box , Set Top Box
+In stock
+SKU:
+8690
 Fiber Optik TV
 Ürünleri
 Fiber Optik TV ürünlerinde geniş bir yelpaze sunuyoruz. Her ihtiyaca uygun çözümlerimizle kesintisiz bir TV deneyimi için Novacom'a göz atın.
@@ -297,19 +299,19 @@ Fiber LNB ile Tanışın!
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-Fiber Optik Ek Cihaz (A-70F)
-Fiber Optik TV Ürünleri , El Aleti
+FORX-24 Mini Fiber Optik Alıcı/Dönüştürücü
+Transmitter
 In stock
 SKU:
-11469
+1744
 Karşılaştır
 Hızlı Görüntüle
 İstek Listesine Ekle
-NVC-IPC OTDR MOT31 Fiber Optik Tester
-Fiber Optik TV Ürünleri , OTDR Test Cihazı
+SMA TV Fiber Optik Çoklayıcı
+Fiber Optik TV Ürünleri , Çoklayıcı
 In stock
 SKU:
-10592
+8290
 Son Görüntülenen Ürünler
 Bizden Haberler
 Novacom, ihtiyaçlarınızı karşılayan teknoloji çözümleri sunar.

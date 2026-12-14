@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -8,21 +8,22 @@ Payment Protected
 Call 08047641506 88% Response Rate
 SEND EMAIL
 X
-STS 27 INCH INDUSTRIAL TOUCH MINITOR Price: ₹ 35,000 / Piece
+IBASE Industrial Computer Price: ₹ 50,000 / Piece
 Get Best Quote
-STS HDMI INPUT + HDMI OUTPUT 32 INCH ANDROID ALL IN ONE Price: ₹ 48,500 / Piece
+STS FANLESS INDUSTRIAL PC WITH SFP PORT Price: ₹ 32,000 / Piece
 Get Best Quote
 15 Inch VGA Input LCD Monitor Industrial Use Monitor Price: ₹ 45,000 / Piece
 Get Best Quote
-STS 21.5 INCH FULLY WATERPROOF MONITOR Price: ₹ 69,000 / Piece
+Edge AI Industrial Computer Price: ₹ 86,000 / Piece
 Get Best Quote
-STS 15 Inch DVI-D Interface Industrial Display Price: ₹ 32,000 / Piece
+STS Intelligent Transportation Computer IBASE: MPT-7000R BOX PC Price: ₹ 1.55 Lakh / Piece
 Get Best Quote
-1 5 .1 INCH XGA Capacitive Touch Screen Monitor Price: ₹ 25,000 / Piece
+Fanless Computer Industrial box pc i5 7th Generation Price: ₹ 37,000 / Piece
 Get Best Quote
-STS 5.5 INCH INDUSTRIAL GRADE LCD DISPLAY Price: ₹ 11,000 / Piece
+Chipset : Integrated single chip in CPU. Memory : On-board DDR4 2133MHz 8GB Memory. Graphics : Integrated Intel HD Graphics 510 in CPU. Heat Dis...
+Industrial Embedded Fanless PC Intel Raptor Lake 14th Generation Core i9-14900 Price: ₹ 89,000 / Piece
 Get Best Quote
-OURDOOR POE INJECTOR Price: ₹ 6,250 / Piece
+11.6 Inch Industrial Tablet All in One PC with Windows Price: ₹ 40,000 / Piece
 Get Best Quote
 About Us »
 Corporate Video
@@ -35,31 +36,31 @@ Industrial PC
 Industrial Panel PC
 Rackmount Chassis
 Industrial Computer
-Managed Switches
 Embedded Computing
+Managed Switches
 Tablet Pc
 Kvm Switches
 Rugged Computer
+ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 Industrial Grade Mother Board
 Single Board Computer
 MEDIA CONVERTER
-ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 Rugged Tablet
 Protocol Converter
 Tough Book Panasonic
 INDUSTRIAL MONITOR
 Industrial Grade Ethernet Switch
 RACK MOUNT CHASSIS
-Network Switch
 Embedded Industrial BOX PC
+Network Switch
 KVM Console
 Industrial POE Switch
 Unmanaged Industrial Grade Ethernet Switch
 INDUSTRIAL EMBEDDED BOX PC
 Industrial Ethernet Switches
 mini-ITX Industrial Grade Mother Board
-Industrial Keyboard
 INDUSTRIAL Embedded Computer
+Industrial Keyboard
 Network Appliance Processor
 IOT GATEWAY
 RUGGED TABLET ANDROID
@@ -67,15 +68,15 @@ Modules
 INDUSTRIAL MOTHER BOARD
 ABB PRODUCTS
 HMI
+Human Machine Interface
 COM Express Carrier Board
 Profinet Switch
-Human Machine Interface
 Lite Managed Switch
 Computer Mouse
 Toughpad Panasonic
+Intelligent Transportation Processor
 Fiber Optic Converter
 PLC System
-Intelligent Transportation Processor
 Gps Antenna
 Lcd Monitor
 Fiber Media Converter
@@ -95,36 +96,36 @@ Sensors
 Switch Mode Power Supply
 SENSOR
 Poe Injector
+Home Appliances
 Touch Screen Panel
 Flat Panel Display
 embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
-Home Appliances
 RUGGED MILITARY DISPLAY
 Keyboard
 INDUSTRIAL SWITCH
+Computer Servers
 ATM KEYPAD
 KVM EXTENDER
 Control Card
 5G SIM DONGLE WITH DUAL SIM
 Ethernet Adapter
-Computer Servers
 PCI
 Profibus Connectors
 Computer Power Supply
 Control Panel
 New Items
 Contact Us
-STS 27 INCH INDUSTRIAL TOUCH MINITOR
-STS HDMI INPUT + HDMI OUTPUT 32 INCH ANDROID ALL IN ONE
+IBASE Industrial Computer
+STS FANLESS INDUSTRIAL PC WITH SFP PORT
 15 Inch VGA Input LCD Monitor Industrial Use Monitor
-STS 21.5 INCH FULLY WATERPROOF MONITOR
-STS 15 Inch DVI-D Interface Industrial Display
-1 5 .1 INCH XGA Capacitive Touch Screen Monitor
-STS 5.5 INCH INDUSTRIAL GRADE LCD DISPLAY
-OURDOOR POE INJECTOR
+Edge AI Industrial Computer
+STS Intelligent Transportation Computer IBASE: MPT-7000R BOX PC
+Fanless Computer Industrial box pc i5 7th Generation
+Industrial Embedded Fanless PC Intel Raptor Lake 14th Generation...
+11.6 Inch Industrial Tablet All in One PC with Windows
 About Company
 Nature of Business Manufacturer
 GST Registration Date 20-01-2019
@@ -182,12 +183,12 @@ Industrial PC
 Industrial Panel PC
 Rackmount Chassis
 Industrial Computer
-Managed Switches
 Embedded Computing
+Managed Switches
 Tablet Pc
 Kvm Switches
 Rugged Computer
-Industrial Grade Mother Board
+ARTIFICIAL INTELLIGENCE INDUSTRIAL COMPUTER
 +View All
 See All Products
 Click Here

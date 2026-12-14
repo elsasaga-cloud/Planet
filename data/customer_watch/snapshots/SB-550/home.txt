@@ -1,4 +1,4 @@
-# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 notebooks, PC components, harddrives and electronic at reichelt
 Please choose your location:
 Austria
@@ -298,12 +298,12 @@ Current edition
 Newsletter
 Subscribe now
 & benefit twice a week!
+949, 62
+*
 2.449,00
 2.244,-
 *
-29, 90
-*
-69, 90
+24, 99
 *
 Thema - Homeautomation Winter - 2026-12
 Indoor-Projekte
@@ -322,12 +322,12 @@ Durable and energy-efficient solutions
 pneumatic and electric drive systems.
 Discover innovative networking solutions
 for reliable and high-performance data transmission.
+PCE Instruments
+Where state-of-the-art measurement technology meets the highest precision.
 The heart of every efficient NAS environment
 Specifically designed for 24/7 performance and reliability.
 Approved Reseller
 The compact all-rounder with countless application possibilities. From HD media players and multimedia PCs to home automation and a wide variety of DIY projects.
-Innovative power supply solutions
-combining performance and reliability.
 Magazine
 Bringing Fibre into the Home: The Optical Termination Point as a Key Component
 Read now ►

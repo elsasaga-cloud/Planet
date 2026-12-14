@@ -1,4 +1,5 @@
-# SB-428 media-konwertery.pl · youtube · https://www.youtube.com/user/intercomppl · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-428 media-konwertery.pl · youtube · https://www.youtube.com/user/intercomppl · fetched 2026-12-14T17:43:13Z · HTTP 200
+2026-12-14T14:19:53+00:00	Hikvision HPP Designer – od projektu do gotowej wyceny - www.kamery-ip.com	https://www.youtube.com/watch?v=GxSeLij-iIs
 2026-11-06T15:27:52+00:00	Hikvision DS-K2622X - kontroler dostępu z serii PRO - www.kamery-ip.com	https://www.youtube.com/watch?v=FQ0-G7-iv_M
 2026-09-24T11:25:05+00:00	Hikvision DS-KV6124-WBE1 - stacja bramowa Hikvision TalkVu z klawiaturą - www.kamery-ip.com	https://www.youtube.com/watch?v=xAPaoj8362U
 2026-09-08T13:25:36+00:00	Hikvision DS-KV8114T-NWQE1 - stacja bramowa z ochroną perymetryczną - www.kamery-ip.com	https://www.youtube.com/watch?v=h6YO7H5eMzE
@@ -13,4 +14,3 @@
 2026-02-20T13:40:21+00:00	Dahua IPC-HFW8449J-Z-SC – kamera z funkcją samooczyszczania - www.kamery-ip.com	https://www.youtube.com/watch?v=EY3Ie8c1cy0
 2026-02-05T09:48:54+00:00	Hikvision Point-to-Point zoom - www.kamery-ip.com	https://www.youtube.com/watch?v=5kMlUQcIOv4
 2026-02-02T10:04:56+00:00	Zarządzanie .apk w stacjach wewnętrznych Hikvision TalkVu (Android 14) - www-kamery-ip.com	https://www.youtube.com/watch?v=deUoc35Wi9w
-2026-01-30T13:05:35+00:00	Hikvision TalkVu - stacja wewnętrzna i panel sterujący Android - www.kamery-ip.com	https://www.youtube.com/watch?v=AIC7FhUpn6Y

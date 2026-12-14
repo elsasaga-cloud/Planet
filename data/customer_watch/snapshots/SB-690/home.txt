@@ -1,4 +1,4 @@
-# SB-690 troyykontrol.com · home · https://www.troyykontrol.com/guvenliksistemleri/index.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-690 troyykontrol.com · home · https://www.troyykontrol.com/guvenliksistemleri/index.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
 Troyy Kontrol | Parmak izi Okuyucu | Turnike Sistemleri
 Download
 Anasayfa
@@ -56,9 +56,6 @@ detay
 Güvenlik Sistemleri
 Güvenlik Kamera Sistemleri 21. yüzyılda dünyanın neresinde olursak olalım asli ihtiyaçlarından biri haline dönüşen ‘’Güvenlik’’ in tanımı gün geçtikçe daha geniş ...
 detay
-12
-Nisan
-Parmak İzli Geçiş Sistemi
 24
 Ocak
 Güvenlik Sistemi Ankara
@@ -67,14 +64,18 @@ Güvenlik sistemi Ankara Türkiye'nin her ilinde olduğu gibi başkentte de tüm
 Ocak
 Parmak İzi Okuyucu Sistemleri Ankara
 Parmak izi okuyucu sistemleri Ankara ilinin politik konumu itibari ile kurumların ve kuruluşların yoğunluğundan dolayı geçiş kontrol sistemleri bünyesinde en fazla tercih edilen sistemdir diyebiliriz.
-23
+19
 Aralık
-Çankaya Kamera Sistemleri
-Çankaya kamera sistemleri Ankara ilinde yoğun nüfusa bağlı olarak ihtiyacın ve talebin fazla olduğu bölgelerin başında gelmektedir.
-20
+Ankara Güvenlik Sistemleri
+Ankara güvenlik sistemleri Türkiye'nin her ilinde olduğu gibi başkent Ankara ilinde ihtiyaca yönelik fazlaca talep görmektedir.
+16
 Aralık
-Ostim Kamera Sistemleri
-Ostim kamera sistemleri Ankara ilinde üretimin ve endüstriyel hizmetin kalbi sayılabilecek ostim de fabrikalar ve iş yerleri tarafından talep edilen güvenlik sistemleri ürünlerinin başında gelmektedir.
+Güvenlik Sistemleri Fiyat Listesi
+Güvenlik sistemleri fiyat listesi araştırılması ve üzerinde hassasiyetle durulması gereken durum olup güvenlik sistemleri firmaları tercih aşamasının en değerli konusudur.
+14
+Aralık
+Güvenlik Kamera Sistemleri
+Güvenlik kamera sistemleri iş dünyası başta olmak üzere özel mülkiyetlerde izleme noktası oluşturulan alanın güvenirliğini sağlamak maksadıyla tercih edilmektedir.
 Troyy Kontrol Çözümleri
 Troyy Kontrol Sistemleri olarak sektörün tüm ihtiyaçlarını firma çatımız altında bulabilirsiniz. Hizmetini sunmuş olduğumuz Geçiş Kontrol Sistemleri, Turnike Sistemleri ve Güvenlik Sistemleri konusunda Kurulum & Montaj, Yazılım Destek ve sonrasındaki Bakım & Onarım gibi ilgili t&u
 Bakım & Onarım
@@ -83,9 +84,9 @@ Yazılım Desteği
 Teknolojik gelişmelerle birlikte yazılım konusunda da kendimizi yenilemekteyiz.
 Kurulum - Montaj
 Her türlü kaliteli ve memnuniyet üretecek çözümlerle yanınızdayız.
-Firmamız kurumsallaşma yolunda emin adımlarla ilerlerken, Geçiş Kontol Sistemleri konusunda sağladıkları Turnikeli Parmak İzi Sistemi , kapılarımızda kartlı geçiş sistemleri ve personel takip sistemleri konusunda sundukları hizmetten ötürü Troyy Bilişim'e teşekkür ederiz.
-Taner KESER
-ATEŞÇİ MEDİKAL-İDARİ İŞLER SORUMLUSU
+Troyy Kontrol'e Parmak izi sistemi montaj ve kurulumu esnasında gösterdikleri titiz çalışmalarından dolayı teşekkür ederiz. Özellikle Murat Bey'e kurulum sırasında kablo çekiminden yazılımın kurulumuna kadarki hassasiyetine teşekkürler..
+Arif Cüneyt Kaya
+Kayalar Eczanesi Genel Müdürü
 REFERANSLAR
 TROYY KONTROL
 İvedik OSB 1354. Cad. Fora İşmerkezi A Blok 1. Kat No: 138/100 Yenimahalle / Ankara

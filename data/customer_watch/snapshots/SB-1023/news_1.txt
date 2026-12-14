@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1023 dipol.pt · news_1 · https://www.dipol.pt/novos_produtos,items-news.htm · fetched 2026-12-14T17:43:13Z · HTTP 200
 Shopping, Novos produtos
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -507,6 +507,20 @@ Escreva-nos!
 Todos
 Ao carrinho
 Visualização
+Painel de interligação de 19" para 24 módulos keystone RJ-45
+Um painel de ligações para bastidores de 19", com espaço para 24 módulos keystone RJ-45. Permite a instalação de módulos blindados e não blindados. A prateleira traseira destina-se à organização e fixação dos cabos.
+• Instalação em bastidor de 19"
+• 24 ranhuras para módulos • keystone• RJ-45
+• Adequado para módulos blindados e não blindados
+• Estrutura em aço com revestimento a pó preto
+• Suporte traseiro integrado para gestão de cabos
+• Cabo de ligação à terra com terminal de olhal
+Código: R9120324
+€20.66
+€16.80 s/IVA
+Disponível
+Ao carrinho
+Visualização
 Cabo HDMI ótico ativo (AOC) de 20 m
 Este cabo foi concebido para ligar recetores de satélite HD, consolas de jogos e computadores a televisores. O cabo transmite tanto vídeo como áudio.
 • Comprimento: 20 m
@@ -558,27 +572,11 @@ Código: Q0786
 €738.70
 Preço mais baixo anterior: €738.70
 Disponível
+Ao carrinho
 Visualização
 Câmara IP Dahua IPC-HFW2649S-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 20 m)
 Uma câmara de 6 megapixéis de gama básica. Possui um sistema inteligente de deteção de movimento SMD Plus, proteção perimetral inteligente e iluminador híbrido.
 • Resolução de 6 MP
 • Lente de distância focal fixa de 2,8 mm
 • Tecnologia Starlight – elevada sensibilidade
-• Iluminador híbrido com comutação inteligente
-• Microfone incorporado
-• Imagens a cores em condições de pouca luz
-• SMD Plus (Deteção Inteligente de Movimento Plus)
-• Proteção perimetral inteligente
-• Estrutura à prova de água (IP67)
-• Gravação em cartão microSD
-• Alimentação: 12 V DC ou PoE (802.3af)
-Código: Q0772
-€312.00
-€253.66 s/IVA
-€511.47
-Preço mais baixo anterior: €511.47
-Temporariamente indisponível
-Ao carrinho
-Visualização
-Câmara IP Dahua IPC-HDW2449TM-S-IL-0280B-S2 (4 Mpix, 2,8 mm, 0,006 lx, IR 30 m, luz branca 30 m)
-Uma câmara de 4 megapíxeis da gama de entrada. Dispõe do sistema de deteção inteligente de movimento SMD Plus, proteção 
+• Iluminador híbrido

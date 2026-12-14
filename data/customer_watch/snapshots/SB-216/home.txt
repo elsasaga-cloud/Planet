@@ -1,9 +1,9 @@
-# SB-216 ltsecurityinc.com.au · home · https://www.ltsecurityinc.com.au/ · fetched 2026-12-13T16:14:58Z · HTTP 429
+# SB-216 ltsecurityinc.com.au · home · https://www.ltsecurityinc.com.au/ · fetched 2026-12-14T17:43:13Z · HTTP 429
 Access denied | www.ltsecurityinc.com.au used Cloudflare to restrict access | www.ltsecurityinc.com.au | Cloudflare
 Please enable cookies.
 Error
 1015
-2026-12-13 UTC
+2026-12-14 UTC
 You are being rate limited
 What happened?
 The owner of this website (www.ltsecurityinc.com.au) has banned you temporarily from accessing this website.
@@ -17,6 +17,6 @@ Thank you for your feedback!
 Cloudflare
 •
 Click to reveal
-172.206.31.162
+9.234.182.75
 •
 Performance & security by Cloudflare

@@ -1,5 +1,5 @@
-# SB-1016 cae-groupe.com · home · https://www.cae-groupe.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
-Adaltra (ex CAE GROUPE) - We-make-the-connection
+# SB-1016 cae-groupe.com · home · https://www.cae-groupe.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+ADALTRA - We-make-the-connection
 The store will not work correctly when cookies are disabled.
 Nous rencontrons actuellement des problèmes techniques sur la vente de nos câbles à la coupe. En cas de difficulté,
 notre service client vous accompagne par téléphone au 01 73 37 79 91 . Nous restons à votre entière disposition.
@@ -322,4 +322,4 @@ Voir tous les livres blancs
 Ils nous font confiance
 Livraison en 24H / 72H
 Tarifs personnalisés
-P
+Paiement sécurisé

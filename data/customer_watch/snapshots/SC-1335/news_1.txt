@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-14T17:43:13Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -392,8 +392,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.3.2027
-Expected 30.3.2027
+shipmin: 20.1.2027
+Expected 20.1.2027
 Product description prepares.
 New product
 Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
@@ -406,8 +406,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.12.2077
-Ordered, unknown date
+shipmin: 20.1.2027
+Expected 20.1.2027
 The Ubiquiti Industrial DIN 8 is an industrial UniFi switch with a switching capacity of 20Gbps, (8) 1Gbps ports, (2) SFP slots, a USB-C console port and support for 3-sided DIN rail mounting. It supports redundant
 New product
 Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
@@ -420,8 +420,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.12.2077
-Ordered, unknown date
+shipmin: 10.4.2027
+Expected 10.4.2027
 The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switching capacity of 20Gbps, (8) 1Gbps PoE++ ports with up to 60W/port and a total budget of up to 480W, (2) SFP slots, a USB-C consol
 New product
 Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
@@ -434,8 +434,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.12.2077
-Ordered, unknown date
+shipmin: 20.1.2027
+Expected 20.1.2027
 The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a data rate of 1Gbps, wavelengths of 1310/1550nm and a BiDi LC/UPC connector for transmission over a single optical fiber at distances of up to
 New product
 Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
@@ -448,8 +448,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.12.2077
-Ordered, unknown date
+shipmin: 20.1.2027
+Expected 20.1.2027
 The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1Gbps, a wavelength of 850nm and a duplex LC/UPC connector for links of up to 550m. It has a wide operating temperature range of -40 to
 New product
 Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
@@ -462,8 +462,8 @@ _17:
 avail:0
 infocode: avail
 queu:
-shipmin: 30.12.2077
-Ordered, unknown date
+shipmin: 20.1.2027
+Expected 20.1.2027
 The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1Gbps, a wavelength of 1310nm and a duplex LC/UPC connector for links of up to 20km. It has a wide operating temperature range of -40 t
 New product
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
@@ -506,4 +506,4 @@ infocode: stock
 queu:
 shipmin:
 In Stock
-The MikroTik LtAP LTE12 ax is a 4G rout
+The MikroTik LtAP LTE12 ax is a 4G router with (3) 1Gbps po

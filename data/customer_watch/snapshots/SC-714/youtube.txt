@@ -1,4 +1,5 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-14T17:43:13Z · HTTP 200
+2026-12-14T12:10:15+00:00	🚨 Как камера определяет отсутствие каски и жилета?	https://www.youtube.com/shorts/kNjLMA3UqqU
 2026-12-11T10:24:37+00:00	GUF пользуется Hik-Connect? Вот что мы заметили🔥	https://www.youtube.com/shorts/I87I7QCDUdE
 2026-12-10T10:36:18+00:00	Почему нельзя увеличить лицо с камеры, как в кино?	https://www.youtube.com/shorts/U0tZ3R-3Tt4
 2026-12-09T11:32:38+00:00	Настройка домофонии TalkVu от Hikvision прямо с видеодомофона.	https://www.youtube.com/shorts/HifzopZvRiU
@@ -13,4 +14,3 @@
 2026-11-26T09:06:16+00:00	Беспроводная 4G-камера: почему ей всё равно нужен провод?	https://www.youtube.com/shorts/Bz6kmNise8Q
 2026-11-25T09:23:15+00:00	Hikvision DS-KD8005-IME1/S — основа модульной домофониии | ЧТО УМЕЕТ?	https://www.youtube.com/shorts/_8zEAN16_5s
 2026-11-20T12:34:05+00:00	16, 80, а может, сразу 128 Мп и искусственный интеллект — на маркетплейсе обещать могут многое 😅	https://www.youtube.com/shorts/gIgtyK_5VLA
-2026-11-18T09:40:05+00:00	5 технологий Hikvision, которые делают камеры умнее🔥	https://www.youtube.com/shorts/fCpwTWfeXw4

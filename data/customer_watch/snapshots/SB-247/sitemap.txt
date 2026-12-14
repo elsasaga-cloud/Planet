@@ -1,4 +1,4 @@
-# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
 	https://jpg.lt/
 	https://jpg.lt/gps-sekliai-priedai/
 	https://jpg.lt/vaizdo-stebejimo-sistemos/
@@ -151,12 +151,10 @@
 	https://jpg.lt/ip-kam-dahua-hdbw5442rase
 	https://jpg.lt/ip-kam-dahua-hfw5541t-ase
 	https://jpg.lt/dahua-ebw81242
-	https://jpg.lt/dahua-hdw3441t-zas
 	https://jpg.lt/dahua-hfw5442tas28
 	https://jpg.lt/dahua-ew5541-as
 	https://jpg.lt/ip-kamera-hdbw3841r-zs-8mp-ir-pasvietimas-iki-40m-2-7mm-13-5mm-113grad-31grad-smd-ivs-ai-ik10
 	https://jpg.lt/dahua-df1241-d3f4
-	https://jpg.lt/dahua-hdw5442t-ze
 	https://jpg.lt/dahua-hfw71242hpz
 	https://jpg.lt/dahua-hdw5242tzemf
 	https://jpg.lt/dahua-hfw5242ezemf
@@ -164,7 +162,6 @@
 	https://jpg.lt/dahua-hfw2531s-s28-juoda
 	https://jpg.lt/dahua-hfw3449ts328
 	https://jpg.lt/dahua-hfw3449ts336
-	https://jpg.lt/dahua-hfw3849ts328
 	https://jpg.lt/dahua-hfw3549ts336
 	https://jpg.lt/dahua-hdw3449hs336
 	https://jpg.lt/dahua-hdw3549hs336
@@ -174,7 +171,6 @@
 	https://jpg.lt/dahua-hum4231sl5s3
 	https://jpg.lt/dahua-hfw1430dtstw
 	https://jpg.lt/dahua-hdw1430dtstw
-	https://jpg.lt/dahua-hfw2231s-sb
 	https://jpg.lt/dahua-hfw5442e-zeb
 	https://jpg.lt/dahua-hfw1430dssaw
 	https://jpg.lt/dahua-hfw244ssil
@@ -186,7 +182,6 @@
 	https://jpg.lt/dahua-hfw2449ssilb
 	https://jpg.lt/dahua-hfw2449tasil
 	https://jpg.lt/dahua-hfw2849ssil
-	https://jpg.lt/dahua-hdw2441tmb
 	https://jpg.lt/dahua-hfw3841e-s36
 	https://jpg.lt/dahua-hdw5449hsd2
 	https://jpg.lt/dahua-hdbw3441epsb
@@ -233,4 +228,6 @@
 	https://jpg.lt/ip-kamera-t4a-pv-4mp-su-ir-iki-30m-wifi-sd-iki-256gb-2-8mm-98grad
 	https://jpg.lt/dahua-hdw2649tmsil
 	https://jpg.lt/ip-kam-kupol-4mp-12-9-cmos-2-8mm-101grad-f1-6-20-25fps-irled-30m-wdr-ivs-ip67-ik10mic
-	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-2-8mm-4mp-full-color-irled-pasvietimas-iki-30m-2-8mm-1
+	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-2-8mm-4mp-full-color-irled-pasvietimas-iki-30m-2-8mm-111grad-smd-ivs
+	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-3-6mm-4mp-full-color-irled-pasvietimas-iki-30m-3-6mm-95grad-smd-ivs
+	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pr

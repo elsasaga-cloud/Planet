@@ -1,4 +1,4 @@
-# SB-760 galaxysecurity.com · home · https://www.galaxysecurity.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-760 galaxysecurity.com · home · https://www.galaxysecurity.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Galaxy Security
 Skip to content
 4.9
@@ -332,12 +332,12 @@ Choose your option
 New Arrivals
 Shop All Products
 Add to cart
-GX-DDP-1500
-Galaxy Portable Solar Pole | Portable Solar Surveillance System GX-DDP-1500
+GX-K2M061
+Hikvision Secure Door Control Unit GX-K2M061
 Regular price
-$4,766.00
+$76.85
 Sale price
-$4,766.00
+$76.85
 Regular price
 Unit price
 / per
@@ -345,12 +345,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-DS-2TD95C8-300ZK4FL/W
-Hikvision Thermal & Optical Bi-spectrum Network Sphere Positioning System DS-2TD95C8-300ZK4FL/W
+GX-KD-BK
+Hikvision Blank Module for Modular Video Intercom GX-KD-BK
 Regular price
-$195,038.59
+$47.85
 Sale price
-$195,038.59
+$47.85
 Regular price
 Unit price
 / per
@@ -358,12 +358,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-TS12020-GIE/850
-Milesight 12 MP SingleVision TrafficX Camera TS12020-GIE/850
+GX-KV6113-WPE1(C)
+Hikvision 2 MP Wi-Fi Video Intercom Villa Door Station GX-KV6113-WPE1(C)
 Regular price
-$11,332.44
+$275.50
 Sale price
-$11,332.44
+$275.50
 Regular price
 Unit price
 / per
@@ -371,12 +371,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-TS12020-GIE/LTE-NA/850
-Milesight 12 MP SingleVision TrafficX Camera TS12020-GIE/LTE-NA/850
+GX-KV6103-PE1(C)
+Hikvision 2 MP Video Intercom Villa Door Station GX-KV6103-PE1(C)
 Regular price
-$12,088.44
+$182.70
 Sale price
-$12,088.44
+$182.70
 Regular price
 Unit price
 / per
@@ -384,12 +384,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-TS12020-GIE/740
-Milesight 12 MP SingleVision TrafficX Camera TS12020-GIE/740
+DS-2DE7A825IW-AEB(O-STD)
+Hikvision 8 MP 25X IR Network Speed Dome DS-2DE7A825IW-AEB(O-STD)
 Regular price
-$11,332.44
+$3,081.25
 Sale price
-$11,332.44
+$3,081.25
 Regular price
 Unit price
 / per
@@ -397,12 +397,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-TS12020-GIE/LTE-NA/740
-Milesight 12 MP SingleVision TrafficX Camera TS12020-GIE/LTE-NA/740
+IPC-T260HAD-LUF/SRB(180°)
+Hikvision 6 MP Dual Lens Stitched Wide Angle Smart Hybrid Light Fixed Turret Network Camera IPC-T260HAD-LUF/SRB(180°)
 Regular price
-$12,088.44
+$287.10
 Sale price
-$12,088.44
+$287.10
 Regular price
 Unit price
 / per
@@ -410,12 +410,12 @@ Add to cart
 View details
 Choose your option
 Add to cart
-SP111(ANPR, 16mm) + S100B96 + SA02 + A02
-Milesight 4G Solar-powered ANPR Camera Kit SP111(ANPR, 16mm) + S100B96 + SA02 + A02
+IPC-T280HAP-LUF/SL
+Hikvision 8 MP Smart Hybrid Light Fixed Turret Network Camera IPC-T280HAP-LUF/SL
 Regular price
-$6,806.25
+$234.90
 Sale price
-$6,806.25
+$234.90
 Regular price
 Unit price
 / per

@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -154,19 +154,14 @@ Sold Out
 판매가 : 435,600원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC8000G 산업용 관리형 L2 스위치 (1Gbps TP 8포트/1G SFP 2슬롯/2.5G SFP 2슬롯) (전원공급장치 포함)
-상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / 전원이중화 / S-Ring(복구타임
-판매가 : 618,200원
-LIKE IT ! 0
-Sold Out
 솔텍 SFC300GS 산업용 스위치 (1Gbps TP 2포트/1G SFP 2슬롯)
 상품요약정보 : 동작온도: -40~80 /전원 이중화 지원불가/ 37(W)x107.2(D)x96.5(H)mm
 판매가 : 202,400원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC8000S 산업용 관리형 L2 스위치 (1Gbps TP 4포트 + 2.5G SFP 2슬롯) (전원공급장치 포함)
-상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / S-Ring(복구타임
-판매가 : 553,300원
+솔텍 SFC8000G 산업용 관리형 L2 스위치 (1Gbps TP 8포트/1G SFP 2슬롯/2.5G SFP 2슬롯) (전원공급장치 포함)
+상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / 전원이중화 / S-Ring(복구타임
+판매가 : 618,200원
 LIKE IT ! 0
 Sold Out
 솔텍 SFC2000-TS 멀티모드 1Gbps 광컨버터
@@ -174,13 +169,14 @@ Sold Out
 판매가 : 118,800원
 LIKE IT ! 0
 Sold Out
+솔텍 SFC8000S 산업용 관리형 L2 스위치 (1Gbps TP 4포트 + 2.5G SFP 2슬롯) (전원공급장치 포함)
+상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / S-Ring(복구타임
+판매가 : 553,300원
+LIKE IT ! 0
+Sold Out
 12/18출고가능 생산필요_솔텍 SFC8000HP 산업용 관리형 L2 스위치 (1Gbps PoE 8포트/2.5G SFP 2슬롯) (전원공급장치 포함)
 상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 70°C / PoE 240W / 전원이중화 / S-Ring(복구타임
 판매가 : 699,600원
-LIKE IT ! 0
-Sold Out
-미니센 DC UPS 초소형 무정전 전원공급장치 MPS-L2406
-판매가 : 264,000원
 LIKE IT ! 0
 Sold Out
 솔텍 SFC300-POE (Power over Ethernet) 스위칭허브 V2
@@ -188,9 +184,13 @@ Sold Out
 판매가 : 249,700원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC501BT60 PoE 인젝터 (1Gbps TP 2포트)
-상품요약정보 : PoE bt 등급을 지원/ 최대 60Watt(bt) 공급 / -40 ~ 65℃ / 92.4(W) x 170(D) x 44(H)mm
-판매가 : 132,000원
+미니센 DC UPS 초소형 무정전 전원공급장치 MPS-L2406
+판매가 : 264,000원
+LIKE IT ! 0
+Sold Out
+솔텍 SFC2000-SFP/I 1Gbps 싱글/멀티모드 광컨버터 (전원내장형)
+상품요약정보 : 싱글/멀티모드, 10/100/1000M TP 1포트, 1000M SFP 1슬롯 / 118(W) X 184(D) X 34(H) /mm
+판매가 : 122,100원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -525,5 +525,4 @@ APC UPS 정품 교체 배터리 (RBC6)
 공지사항
 임시비밀번호 로그인 안내
 SOLTECH 전 회원 10% 할인 EVENT
-2026 추석 연휴 배송 안내
-
+2026 추석 연

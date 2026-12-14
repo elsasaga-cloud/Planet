@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -473,6 +473,12 @@ Descobrir mais
 Produtos recomendados
 Novos Produtos Novos itens
 Promoção Promoção
+Código: R9120324
+Ao carrinho
+Visualização
+Painel de interligação de 19" para 24 módulos keystone RJ-45
+€20.66
+€16.80 s/IVA
 Código: H1205
 Ao carrinho
 Visualização
@@ -502,6 +508,7 @@ Preço mais baixo anterior: €738.70
 €450.61
 €366.35 s/IVA
 Código: Q0772
+Ao carrinho
 Visualização
 Câmara IP Dahua IPC-HFW2649S-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 20 m)
 €511.47
@@ -533,23 +540,15 @@ Preço mais baixo anterior: €606.93
 €370.23
 €301.00 s/IVA
 Código: Q0717
+Ao carrinho
 Visualização
 Câmara IP dome Dahua IPC-HDW2649TM-S-IL-0280B-S2 (6 Mpix, 2,8 mm, 0,007 lx, IR 30 m, luz branca 30 m)
 €511.47
 Preço mais baixo anterior: €511.47
 €312.00
 €253.66 s/IVA
-Código: Q1265
-Ao carrinho
-Visualização
-Câmara IP bullet Dahua IPC-HFW3649T1-AS-PV-0280B-PRO (6 MP, 2,8 mm, 0,0002 lx, TiOC PRO, IR / luz branca até 40 m, WizColor)
-€818.20
-Preço mais baixo anterior: €818.20
-€523.65
-€425.73 s/IVA
 Ver todos
 Código: E1015_500
-Ao carrinho
 Visualização
 Cabo Coaxial (75 ohm, Classe A): TRISET-113 1.13/4.8/6.8 100 dB [500m]
 €444.67
@@ -615,4 +614,5 @@ Preço mais baixo anterior: €9.08
 €7.08 s/IVA
 Ver todos
 Na última Revisão Semanal
-Um novo método poderá aumentar 
+A televisão será criada por encomenda?
+A Google registou um pedido de patente para um conceito que envolve a criação de canai

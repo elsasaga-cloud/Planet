@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -42,14 +42,14 @@ Radiolinie (85)
 Routery (186)
 Routery ADSL (5)
 Światłowody (1714)
-Switche (688)
+Switche (687)
 Szafy rack 10/19 cali (508)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
 Zasilanie (839)
 Zdrowie (10)
 Złącza (248)
-MikroTik (410)
+MikroTik (409)
 Solarix (142)
 Teltonika (414)
 Tenda (175)
@@ -291,45 +291,42 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-PowerWalker VI 1000 ERT HID, LCD Rack 19" (powystawowy)
-1 094,70 zł z VAT
-1 094,70 zł
-890,00 zł netto
+Switch przemysłowy LNK-GY008
+244,77 zł z VAT
+383,58 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 1 094,70 zł
-Pigtail U.FL - N/m (20 cm)
-8,49 zł z VAT
-18,91 zł
-6,90 zł netto
+Najniższa cena z 30 dni: 383,58 zł
+Tenda IT6-PCS kamera 3MP UHD PoE
+159,90 zł z VAT
+173,80 zł
+130,00 zł netto
 szt
-Najniższa cena z 30 dni: 18,91 zł
-WYPRZEDAŻ
-MikroTik RouterBoard R11e-LR2
-184,50 zł z VAT
-256,65 zł
-150,00 zł netto
+Najniższa cena z 30 dni: 173,80 zł
+Tenda N3L-16H 16-kanałowy sieciowy rejestrator wideo HD
+276,75 zł z VAT
+308,79 zł
+225,00 zł netto
 szt
-Najniższa cena z 30 dni: 256,65 zł
-Zasilacz do laptopa Acer, 40W 2.1A 19V, Qoltec, (50058.40W)
-35,67 zł z VAT
-39,98 zł
-29,00 zł netto
+Najniższa cena z 30 dni: 308,79 zł
+Interline SECTOR HP
+92,25 zł z VAT
+202,95 zł
+75,00 zł netto
 szt
-Najniższa cena z 30 dni: 39,98 zł
-NOWOŚĆ
-Teltonika ATRM50 router 5G
-2 890,50 zł z VAT
-3 969,53 zł
-2 350,00 zł netto
+Najniższa cena z 30 dni: 202,95 zł
+Interline HORIZON maxi 6.1-6.5 GHz
+109,47 zł z VAT
+122,20 zł
+89,00 zł netto
 szt
-Najniższa cena z 30 dni: 3 969,53 zł
-WYPRZEDAŻ
-USR-M300-EW (Ethernet+WiFi)
-490,77 zł z VAT
-635,42 zł
-399,00 zł netto
+Najniższa cena z 30 dni: 122,20 zł
+IP-COM Pro-S24-410W
+1 291,50 zł z VAT
+1 620,53 zł
+1 050,00 zł netto
 szt
-Najniższa cena z 30 dni: 635,42 zł
+Najniższa cena z 30 dni: 1 620,53 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -379,12 +376,16 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Tenda CP6 obrotowa kamera do monitoringu domowego
-79,40 zł z VAT
-64,55 zł netto
+Cudy BU530
+14,76 zł z VAT
+16,87 zł
+12,00 zł netto
 more
+Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
-F
+FedEx: od 14.90 PLN (netto)
+Paczkomat: od 14 PLN (netto)
+P

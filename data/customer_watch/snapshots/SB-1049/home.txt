@@ -1,4 +1,4 @@
-# SB-1049 kdelectronics.ie · home · https://www.kdelectronics.ie/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1049 kdelectronics.ie · home · https://www.kdelectronics.ie/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 KD Electronics Ireland - Trade Supplier of CCTV, Security Systems, Audio Visual and Networking sol - CCTV, Fire, Security, TV, Audio & Networking Distributor Ireland
 ×
 Quick Order
@@ -16,15 +16,12 @@ menu
 account_circle
 Products
 Dahua Alarm Kits
-Change Currency (€)
-GBP (£)
 Trade Login
 Skip To
 Use ↑/↓ or Tab to move • Enter to select • Esc to close
 Alta Demo Book a call
-Returns
 Contact us
-RMA Policy
+Returns Form
 Support Center
 Quick Order
 account_circle
@@ -385,4 +382,5 @@ Ajax BulletCam HL (8 Mp/2.8 mm) Black
 126256
 Code: AJ-0344
 Loading...
-Favour
+Favourited'
+data-aria-add="Add Ajax Bull

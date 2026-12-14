@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Home - Aironix Systems Skip to content
 Home
 News
@@ -61,11 +61,11 @@ Partners
 We provide system solutions for ground, airborne, naval, medical, test, telecom and industrial requirements.
 Diagnostic testing is performed on integrated products and test reports issued.
 Our Blog
+Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing
+Rugged computing, operational resilience and intelligence at the edge The defense sector is undergoing a profound technological transformation. Modern military and security operations increasingly depend on reliable computing infrastructure capable of operating in challenging environments, supporting real-time information processing and
+Read More »
 Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation
 High-Performance Connectivity Solutions Available Through Aironix, Official Vecow Distributor in Israel As Edge AI continues to transform industrial automation, smart transportation, and autonomous technologies, the demands placed on industrial computing platforms are increasing. Modern AI applications require more than processing
-Read More »
-Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems
-Physical AI & Robotics: Powering the Next Industrial Revolution The evolution of intelligent machines, the rise of Edge AI, and the critical role of industrial computing infrastructure. An outlook toward 2031. Artificial Intelligence is entering a new phase of technological
 Read More »
 More Articles
 About

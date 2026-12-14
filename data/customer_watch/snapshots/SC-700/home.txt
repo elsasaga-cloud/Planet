@@ -1,4 +1,4 @@
-# SC-700 amc-systeme.de · home · https://www.amc-systeme.de/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-700 amc-systeme.de · home · https://www.amc-systeme.de/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 AMC - Analytik & Messtechnik GmbH Chemnitz - AMC
 Navigation überspringen
 Startseite
@@ -230,10 +230,11 @@ Test- und Prüfsysteme .
 Wer wir sind?
 AMC Firmenvorstellung
 AMC ist dabei!
-Wir sind beim NI Tech Forum 2026 in Düsseldorf vertreten!
-Am 8. Dezember 2026 dreht sich beim NI Tech Forum Düsseldorf alles um aktuelle Entwicklungen in den Bereichen Test, Validierung, Automatisierung und KI. Die Veranstaltung von NI (Part of Emerson) der Emerson Test and Measurement Business Group findet im Hilton Düsseldorf statt.
-Auch AMC ist vor Ort und gibt Einblicke in ausgewählte Test- und Prüflösungen auf Basis der NI-Technologie. Freuen Sie sich auf ein Anwendungsbeispiel mit PXI, CompactRIO und CompactDAQ sowie einem Retrofit-Szenario mit LabVIEW und NI Nigel.
-Nutzen Sie die Gelegenheit zum fachlichen Austausch und entdecken Sie neue Möglichkeiten für Ihre Test- und Messanwendungen.
+AMC auf der all about automation Berlin 2027
+Am 27. und 28. Januar 2027 ist AMC als Aussteller auf der all about automation in Berlin vertreten. Besuchen Sie uns am Stand 7-440 in Halle 7 und erfahren Sie mehr über unsere Lösungen rund um industrielle Messtechnik, Datenerfassung und Automatisierungstechnik.
+Im Mittelpunkt stehen unser AMC iFactoryX für intelligentes Monitoring und vorausschauende Wartung sowie unsere Kompetenzen in der industriellen Computertechnik und individuellen Systemlösungen.
+Sichern Sie sich jetzt Ihr kostenfreies Messeticket über unseren persönlichen Registrierungslink .
+Wir freuen uns auf Ihren Besuch in Berlin!
 Veranstaltungsübersicht
 Webinare
 Informationen zu neuen Webinaren folgen demnächst.

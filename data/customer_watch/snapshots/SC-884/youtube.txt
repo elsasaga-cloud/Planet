@@ -1,4 +1,5 @@
-# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-884 novicam.ru · youtube · https://www.youtube.com/user/novigroup · fetched 2026-12-14T17:43:13Z · HTTP 200
+2026-12-14T15:00:28+00:00	Хотите усилить связь, но не знаете с чего начать? Сделайте замер сигнала!	https://www.youtube.com/shorts/VvAMUEIi9H4
 2026-12-11T15:00:08+00:00	Как замерить сигнал и усилить связь? ДалСВЯЗЬ поможет	https://www.youtube.com/shorts/ODX5XRzKAVA
 2026-12-07T15:00:02+00:00	Секретная функция домофонов Novicam: групповые звонки	https://www.youtube.com/shorts/8GdBU3BKC8E
 2026-12-04T15:00:11+00:00	У каждого оператора своя частота - подберём усилитель правильно	https://www.youtube.com/shorts/CfrYv_l1nXg
@@ -13,4 +14,3 @@
 2026-11-09T15:00:39+00:00	Кнопка выхода для улицы: Novicam B70SLW BLACK с защитой IP66	https://www.youtube.com/shorts/NY0F_GfrQbI
 2026-11-06T15:00:26+00:00	На автомойке не ловит? Замерь сигнал и усиль связь #усилениесвязи #далсвязь	https://www.youtube.com/shorts/QR5wlAOqy-g
 2026-11-05T15:00:33+00:00	Бесконтактная кнопка выхода Novicam B70SLW BLACK! Поднёс руку - дверь открылась!	https://www.youtube.com/shorts/-x7dqvRAkyA
-2026-11-04T15:00:39+00:00	Гости не могут оплатить картой? Замерь сигнал в кафе! #далсвязь #усилениесвязи	https://www.youtube.com/shorts/5AjlO2Wc8to

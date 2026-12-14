@@ -1,2 +1,206 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-13T16:14:58Z · HTTP 409
-
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+oeMarket.com
+Top
+My products
+Your shopping cart is empty!
+Search
+Call us: +61-2-98991412
+New
+Featured
+Top sellers
+Specials
+Reviews
+Contacts
+Create an Account Log in
+US$- US Dollar
+A$- Australian Dollar
+US$- US Dollar
+€- Euro
+£- British Pound
+¥- Japanese Yen
+Home
+Opto-Electronics
+Media Converters (1)
+Photodetectors (18)
+Receiver Modules (4)
+Laser Diodes (19)
+Transceivers (14)
+Fiber Optics
+High Power (9)
+PM Products (19)
+Fiber Gratings (3)
+Optical Filters (6)
+Polarizers (2)
+Optical Switches (9)
+DWDM/CWDM (8)
+Circulators (11)
+Isolators/Mirrors (17)
+Optical Couplers (19)
+WDM Couplers (22)
+Attenuators (8)
+Fiber Connect
+Adapters (7)
+Patch Cords (11)
+Sub-Components (3)
+Optical Fiber (11)
+Test Equipment
+Broadband Sources (8)
+Others (12)
+Laser Sources (13)
+Power Meters (4)
+Optical Amplifiers (5)
+RF Components
+RF Filters (1)
+RF Adapters (3)
+About Us
+About Bitline System/oemarket
+Polarization Maintaining PM Optical Circulator - 3 Ports
+Optical fiber circulator, PM, 1550/1310/1064nm
+Buy at USD 289.00
+SHOP NOW!
+Inline Optical Fiber Faraday Rotator - 1x1
+1x1 Faraday rotator at 1550/1310/1480/1064nm, single mode fiber or PM fiber.
+From USD 69.99
+SHOP NOW!
+Handheld Optical Power Meter - General Model
+Six calibration wavelengths, FC/SC/ST adapters
+-70~+10dBm or -50~+26dBm Measurement Range
+1000 Data Records
+USD 168.00
+SHOP NOW!
+Welcome Guest! Would you like to log yourself in ? Or would you prefer to create an account ?
+Additional Price Break Discount at Checkout
+5% instant price break discount is offered automatically during your checkout, if your order amount is greater than USD1000. This discount increases to 6% and 7% , if your order amount is greater than USD5000 or USD10,000 respectively.
+Please proceed to the last page of online checkout process and you will see the discount applied to your total amount. These discounts are in-addtion to any price discount or special prices offered on our website. Higher discount is available for special large orders. Please enquire direclty (sales@oemarket.com).
+Special Prices from now to June 1st, 2026 :
+1. Visual Fiber Fault Finder - 10mW, 650nm , USD69.99 per unit
+2. Handheld Optical Power Meter - General Model , USD168.00 per unit
+3. Single Mode Optical Couplers - 5W CW Power Handling , from USD63.99 per unit
+4. Polarization Maintaining Optical Couplers - fused fiber or filter type , from USD239.00 per unit
+New
+Featured
+Popular
+Special
+Reviews
+1550nm Band Pass Filter
+This bandpass filter is f...
+Price: US$150.00
+Add to Cart Details
+InGaAs PIN Photodiode - 2mu
+This photodiode is design...
+Price: US$259.00
+Add to Cart Details
+Single Mode Optical Fiber Patch Cord - G657 Fiber
+ITU.T G 657 fibers are co...
+Price: US$7.59
+Add to Cart Details
+Optical Fiber Circulators 4-Port Wideband (C+L Bands)
+Four-port optical circulators are a special type of circulator th...
+Price: US$399.00
+Add to Cart Details
+-18%
+APD-TIA InGaAs Detector Module - 1.25Gbps, 2.5Gbps or 10Gbps, Pigtailed or Receptacle
+This photodetector module integrates an InGaAs avalanche photodio...
+Price: US$79.00 US$64.90
+Add to Cart Details
+Polarization Maintaining (PM) Optical Coupler
+Polarization maintaining couplers (PMC) combine or split the inco...
+Price: US$279.00
+Add to Cart Details
+Optical Fiber Cleaver
+-10%
+Price: US$399.00 US$359.00
+Add to Cart Details
+Optical Source DFB 1310nm
+Price: US$2,050.00
+Add to Cart Details
+Optical Fiber Polarization Controller
+-8%
+Price: US$195.00 US$179.00
+Add to Cart Details
+See all Popular
+WDM coupler for Raman Amplification - 1445/1550nm
+-8%
+Price: US$119.00 US$109.00
+Add to Cart Details
+1625nm Band Pass Filter
+-10%
+Price: US$145.00 US$129.99
+Add to Cart Details
+Optical Couplers - Special Wavelengths 532 630 830 980 1064 1480
+-13%
+Price: US$74.90 US$65.00
+Add to Cart Details
+See all Specials
+Mini Broadband ASE Light Source
+-14%
+ASE stands for amplified spontaneous emission. When a gain medium ...
+ASE Light Source - C+L Bands
+This instrument is a solid-built and very robust bench top produc ...
+1610nm Laser and 1550nm PIN Diode Assembly for PON
+1550nm PIN photodiode and 1610nm laser diode assembly is often us ...
+1310nm DFB MQW Laser - High Power Analog Module
+-7%
+MQW stands for Multi-Quantum Well.
+Quantum well laser diode is ...
+1310nm or 1550nm DFB Laser - Coaxial Pigtail
+-20%
+\"DFB\" here means distributed feedback.
+DFB laser diode is an ...
+Optical Fiber Bragg Gratings
+-23%
+Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
+980nm Pump Laser Diode Protection Filter
+-12%
+980nm laser diode is probably the most expensive component in an ...
+Silicon Photodiode - 650nm
+Silicon photodiode is made from a single crystal Si wafer. The ba ...
+Opto-Mechanical Optical Fiber Switch Module - 1xN
+-18%
+MEMS stands for Micro-Electro-Mechanical Systems.
+MEMS techno ...
+1x2/2x2 Single Mode Wideband Optical Couplers
+-18%
+Fused fiber couplers
+Fused fiber coupler is one of the lowest- ...
+See all Reviews
+Extra Discount
+Instant 5% off (orders>USD1000)
+SHOP NOW!
+Product Order Form
+Make Order Easy.
+CLICK HERE!
+Express Shipping
+EMS, Fedex or DHL available
+LEARN MORE!
+prev
+next
+Information
+Contact Us
+How to Order
+Warranty Shipping & Returns
+Privacy Notice
+Conditions of Use
+Our Offers
+Featured
+Specials
+New products
+Top sellers
+Reviews
+Your Account
+Log in
+Create an Account
+Shipping & Returns
+Order History
+Advanced Search
+Contact Us
+Bitline System Pty. Ltd. 10 Fishburns Road, Galston, NSW 2159, Australia
++61 2 98991412
+info@oemarket.com
+Stay Connected
+Facebook
+Twitter
+RSS
+Google+
+Youtube
+oeMarket.com © 2026

@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 CDR.pl - Dystrybutor dla operatorów internetowych. MikroTIK, Ubiquiti, TPLink, Anteny, Kable, Zasilanie
 Szukaj w opisach
 Kontakt
@@ -177,39 +177,39 @@ ZTE ZXHN F6705
 Terminal GPON ONT z Wi-Fi 7, 1 portem 2.5G Ethernet oraz 3 porty 1G Ethernet.
 Przejdź do produktu
 Bestsellery
-422,83 zł
-520,08 zł z VAT
+606,06 zł
+745,45 zł z VAT
 MikroTIk cAPGi-5HaxD2HaxD cAP ax dwuzakresowy punkt dostępowy Wi-Fi 6 AX1800, 2x GE
-317,01 zł
-389,92 zł z VAT
-MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
-258,40 zł
-317,83 zł z VAT
-MikroTik RouterBOARD D52G 5HacD2HnD TC hAP ac2 bezprzewodowy router dual band
-465,11 zł
-572,09 zł z VAT
+653,04 zł
+803,24 zł z VAT
 MikroTik C53UiG+5HPaxD2HPaxD hAP ax3 bezprzewodowy router Wi-Fi 6 AX1800, 1x 2.5GE, 4x GE
+61,04 zł
+75,08 zł z VAT
+Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT
+855,95 zł
+1 052,82 zł z VAT
+MikroTik Chateau PRO ax router Wi-Fi 6 AX3600 5x GE, USB, 1x PoE OUT
 Promocje
--51%
-3 239,76 zł
-1 599,00 zł
-1 966,77 zł z VAT
-Opton 40G-SM-DF31-L40D wkładka QSFP+ 40 Gb/s, SM, TX1310, LC/UPC, 40km, DDM
--55%
-159,00 zł
-71,11 zł
-87,47 zł z VAT
-Huawei OSG040001 wkładka eSFP, 1310nm, 1,25Gb/s, -5~0dBm, -23dBm, LC, SM, 40km
--26%
-109,71 zł
-81,13 zł
-99,79 zł z VAT
-TwistPort Adaptor for UBNT Rocket 5ac PTP v2
+-29%
+21,78 zł
+15,47 zł
+19,03 zł z VAT
+BBS Power AGM6V7.2AH akumulator AGM VRLA 6 V, 7.2 Ah
+-36%
+40,59 zł
+25,94 zł
+31,91 zł z VAT
+RED Power RP24V1A-PG-WM-EU zasilacz PoE, 24 V, 1 A, gigabit Ethernet (1 Gb/s)
+-3%
+19 000,00 zł
+18 500,00 zł
+22 755,00 zł z VAT
+100 sztuk Huawei EG8145X6-10 (terminal GPON ONT Wi-Fi 6 AX3000) z wybraną nagrodą za 1 zł
 -31%
-132,52 zł
-91,85 zł
-112,98 zł z VAT
-Ubiquiti UniFi Video Camera Large Pole Mount
+16,23 zł
+11,24 zł
+13,83 zł z VAT
+Zaciskarka złączy RJ45 HT-210C
 Promocja!
 -20%
 25 000,00 zł netto
@@ -222,7 +222,7 @@ Otrzymane dotacje
 Znajdziesz nas:
 Najczęściej kupowane
 zł
-Aktualna data: 2026-12-13 Data Ostatniej Aktualizacji: 19.06.2023
+Aktualna data: 2026-12-14 Data Ostatniej Aktualizacji: 19.06.2023
 © www.cdr.pl.Wszelkie Prawa Zastrzeżone.
 Oprogramowanie: KQS.store
 Strona używa cookies do obsługi koszyka, statystyk i reklam

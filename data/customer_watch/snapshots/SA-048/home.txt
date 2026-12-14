@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 December 2026
@@ -272,6 +272,16 @@ Save:$340
 Sold: 0
 Available: 95
 SALE
+42%
+Quick View
+Wishlist
+Add to cart
+Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
+⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
+Save:$205
+Sold: 0
+Available: 8
+SALE
 29%
 Quick View
 Wishlist
@@ -291,16 +301,6 @@ Linksys – EA7300-ME AC1750 Dual-Band MU-MIMO Gigabit WiFi Router
 Save:$219
 Sold: 0
 Available: 15
-SALE
-42%
-Quick View
-Wishlist
-Add to cart
-Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
-⃁ 484.00 Original price was: ⃁484.00. ⃁ 279.00 Current price is: ⃁279.00.
-Save:$205
-Sold: 0
-Available: 8
 SALE
 56%
 Quick View
@@ -363,85 +363,84 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-COMMSCOPE – NETCONNECT RJ45 Patch Cord, category 6, U/UTP, LSZH, 1M , White
-⃁ 30.00
+Legrand Patch Cord 3MTR CAT6 UTP Blue
+⃁ 45.20
 Copper
-RAMCRO – Security & Amp; Sound (#22-8c BC CMR)
+RAMCRO – Security & Sound 4 Conductor 22 AWG BC LSZH Eca
 Copper
-DATWYLER – 1411153 Cat.6A Shielded RJ45 Keystone Module ? Toolless Termination
-⃁ 24.00
+CABCOMM – Galvanized Steel Flexible Conduit ? 2″ (50mm) 15 Meter Roll
+⃁ 160.00
 Copper
-RAMCRO – R1193 MOD-BUS Data Cable ? 1 Pair, 18 AWG, Shielded, PVC Jacket
-⃁ 960.00
+ExTell – CAT6 UTP 24AWG PVC Patch Cord
+⃁ 14.16
 Copper
-HUBBELL – NEXTSPEED Cat6 UTP Patch Cord, RJ45 to RJ45, 24 AWG, Blue
+BUINE NETWORKS – Cat6A F/UTP Outdoor 23W 4 Pair, 305M PE, Black (Loose)
+⃁ 2.10
 Copper
-COMMSCOPE – GigaSPEED X10D? 360GS10E Solid LSZH CAT6A Patch Cord, WHITE, 10 FT (3M)
-⃁ 109.14
-Copper
-LEVITON Atlas-X1 Shielded QuickPort Jack ? Cat 6A, Green
-⃁ 150.00
+COMMSCOPE – SYSTIMAX? GigaSPEED XL? 3071E Category 6 U/UTP Horizontal Cable, LSZH, 23 AWG, 4-Pair, 305 m
+⃁ 1,775.00
 Adaptors
-HOME BEST – 13A Adaptor
-⃁ 28.00
-Cabinet Accessories
-LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
+HANWHA VISION – SBP-122HM Hanging Mount Adaptor
+⃁ 44.00
 CCTV
-VIVOTEK – AO-004 M12(D Code 4-Pin Male) to RJ45 Cable (60cm)
-⃁ 45.00
+QNO-8010R
+CCTV
+VIVOTEK – CU9171-HF Pinhole Network Camera
+⃁ 836.00
+CCTV
+VIVOTEK – AM-71F Indoor Conduit Box
+⃁ 60.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
 Cabinet Accessories
-CABCOMM Fixed Shelf for 1000mm Depth rack
+LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM – Fan For Wall Mounted cabinet
+COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
+⃁ 105.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
-⃁ 360.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM Fixed Shelf for 800mm Depth rack
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
-⃁ 100.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-JUNIPER NETWORKS – Rack Mount Kit – 19″ PSU Tray Only
-⃁ 750.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM Sliding shelf For 1000mm
-⃁ 320.00
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-CABCOMM – 19″ Fixed Shelf, 450mm Depth, Perforated Steel Design
-⃁ 66.00
+CABCOMM Casters For Floor rack (AS-CAS)
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
 LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
 ⃁ 128.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
+⃁ 675.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM 1U Solid 19″ Rack Blank Panel
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
+⃁ 160.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM 2U Solid 19 inch Rack Blank Panel
 Quick View
 Wishlist
 Add to cart
@@ -486,85 +485,84 @@ CISCO – SF220-24 Smart Switch – 24-Port 10/100 Fast Ethernet Managed Switch
 Quick View
 Wishlist
 Add to cart
-Power Solutions
-JUNIPER NETWORKS – JPSU-400W-AC Power Supply – 400W AC Output
-⃁ 3,000.00
-Quick View
-Wishlist
-Add to cart
 Equipment’s
 JUNIPER NETWORKS – Services Gateway Firewall Security Appliance
 ⃁ 15,000.00
 Quick View
 Wishlist
 Add to cart
+Power Solutions
+JUNIPER NETWORKS – JPSU-400W-AC Power Supply – 400W AC Output
+⃁ 3,000.00
+Quick View
+Wishlist
+Add to cart
 Top Selling Product
 CCTV
-QNO-6072R
-⃁ 634.00
+VIVOTEK – CU9183-H Fisheye Network Camera
+⃁ 1,031.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – SD9384-EHL 5MP AI PTZ Camera
-⃁ 9,075.00
+VIVOTEK – AM-71G Outdoor Conduit Box
+⃁ 255.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-71C Waterproof Junction Box
-⃁ 180.00
+VIVOTEK – AM-312 (60mm)
+⃁ 277.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-21P Easy Installation Wall Mount Bracket
-⃁ 817.50
+VIVOTEK – IB9387-LPR-V2-W 5MP AI License Plate Recognition Bullet Network Camera with White LED
+⃁ 2,803.25
 Quick View
 Wishlist
 Add to cart
 CCTV
-CP PLUS – CP-URC-DC51PL3C 5MP IR Analog HD Dome Camera
+LND-6010R
+⃁ 387.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-XRN-810S
-⃁ 3,720.00
+VIVOTEK – AT-SWH-000 Power Safety Kit
+⃁ 997.50
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-HUAWEI – 1*GE WAN 4*GE LAN (PoE+ 50W)
+Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – eKitEngine AP361 Access Point
-⃁ 400.00 Original price was: ⃁400.00. ⃁ 238.20 Current price is: ⃁238.20.
-Quick View
-Wishlist
-Add to cart
-Accessories
-Huawei – SFP+STACK-CU0M5 0.5m Dedicated Stack Cable
-⃁ 255.00
+Huawei S-SFP-GE-LH80-SM1550 1000BASE-ZX Single-Mode Fiber Optic Transceiver Module
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AP771 Outdoor Wi-Fi 7 Access Point
+Huawei eKitEngine – AP271E Wi-Fi 7 Wall-Plate Access Point
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AP572 Indoor Wi-Fi 7 Dual-Radio Access Point
+Huawei eKitEngine – S630-24X6Q 24-Port 10GE Managed Layer 3 Optical Switch
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – L2+ (static route), 24*10/100/1000BASE-T ports
-⃁ 1,500.00
+Huawei – Data Communication, S310-48T4X, S310-48T4X, S310-48T4X
+Quick View
+Wishlist
+Add to cart
+Equipment’s
+Huawei – S310-24ST4X Gigabit Ethernet Switch
+⃁ 1,925.00
 Quick View
 Wishlist
 Add to cart

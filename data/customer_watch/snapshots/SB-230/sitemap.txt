@@ -1,4 +1,4 @@
-# SB-230 adin.it · sitemap · https://adin.it/sitemap.xml · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-230 adin.it · sitemap · https://adin.it/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
 	https://adin.it/
 	https://adin.it/it/prodotti/
 	https://adin.it/it/k-new-2/
@@ -51,6 +51,7 @@
 	https://adin.it/it/supporto/
 	https://adin.it/it/contatti/
 	https://adin.it/it/news/
+	https://adin.it/it/news-2026-12-11-chiusura-di-fine-anno/
 	https://adin.it/it/news-2026-12-01-chiusura-7-e-8-dicembre/
 	https://adin.it/it/news-2026-11-06-scopri-subito-le-nuove-telecamere-tvt-s/
 	https://adin.it/it/news-2026-10-21-chiusura-30-ottobre-2026/
@@ -199,5 +200,4 @@
 2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivuswi08p2/
 2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivuswi08p2/
 2026-11-13	https://adin.it/it/switch-ethernet-da-rack/aivutp7624gsl3/
-2026-11-13	https://adin.it/en/switch-ethernet-da-rack/aivutp7624gsl3/
-2
+2026-11-13	h

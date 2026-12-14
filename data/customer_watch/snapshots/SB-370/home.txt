@@ -1,4 +1,4 @@
-# SB-370 wildix.com · home · https://www.wildix.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-370 wildix.com · home · https://www.wildix.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 AI-Powered VoIP, UCaaS & Business Phone System | Wildix
 About Us About Us About Us
 Wildix: an AWS partner
@@ -22,6 +22,7 @@ Kite: Omnichannel Customer Messaging
 Call Analytics Software (Cloud Analytics)
 x-caracal: Contact Center Analytics
 AI Solutions & Agentic AI Wilma AI: Agentic AI Assistant
+Wilma AI: Real-Time Agent Assist
 AI-Powered Business Communications
 Revenue Intelligence Software
 Cloud PBX & Calling Services VoIP Cloud Phone System
@@ -96,6 +97,7 @@ Kite: Omnichannel Customer Messaging
 Call Analytics Software (Cloud Analytics)
 x-caracal: Contact Center Analytics
 AI Solutions & Agentic AI Wilma AI: Agentic AI Assistant
+Wilma AI: Real-Time Agent Assist
 AI-Powered Business Communications
 Revenue Intelligence Software
 Cloud PBX & Calling Services VoIP Cloud Phone System
@@ -311,8 +313,4 @@ Phone: +1 614‑484‑1500
 Wildix OÜ – Holding Company
 Laeva tn. 2,
 10111, Tallinn, Estonia
-VAT ID: EE 101984698
-Phone: +372 (61) 89586
-Products
-AI Unified Communications
-AI Uni
+VAT ID: EE 10198469

@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-14T17:43:13Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -189,6 +189,10 @@ News
 Teklif karşılaştırmadan önce: şartname ve kapsam eşitliği
 Zayıf akım tekliflerinde fiyat farkı çoğu zaman kapsam farkından doğar. İki teklif ancak aynı şartname ve aynı kapsam üzerinden karşılaştırılabilir.
 Devamını Oku arrow_forward
+News
+Kart Yerine Telefon: PHERA ile Mobil Geçiş Kontrolü Nasıl Çalışır?
+PHERA geçiş kontrol sisteminde telefon, kart ve anahtarlık aynı okuyucuda çalışır. Web tabanlı yönetim, 2Crypt okuyucular ve proje tasarımında dikkat edilecek noktalar.
+Devamını Oku arrow_forward
 A member of
 VAG Group
 1990 yılından bu yana yangın algılama, CCTV, kartlı geçiş ve acil anons sistemlerinde uluslararası standartlarda güvenlik çözümleri sunan entegratör.
@@ -215,15 +219,4 @@ mail
 vag@varelalarm.com
 location_on
 E5 Karayolu Üstü Etap İş Merkezi
-A Blok Lavanta Sokak No:16
-Acıbadem – İstanbul / Türkiye
-Yetkili İş Ortaklıklarımız
-Varel Alarmgroep
-Siemens
-Solution Partner
-Building Technologies
-© 2026 Varel Alarm Sistemleri Tic. A.Ş. Tüm hakları saklıdır.
-Gizlilik Politikası
-Kullanım Koşulları
-Çerez Politikası
-keyboard_arrow_up
+A Blok Lavanta Soka

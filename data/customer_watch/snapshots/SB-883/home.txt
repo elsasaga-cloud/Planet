@@ -1,4 +1,4 @@
-# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Nhà phân phối sỉ & lẻ thiết bị công nghệ - Phương Dung Telecom
 Giới thiệu
 Tin tức
@@ -594,6 +594,30 @@ Hikvision
 Dahua
 Uniarch
 Xem thêm
+-56%
+Camera Dahua DH-HAC-B1A51P-U-IL-A
+Đã bán
+0
+352.000 đ
+800.000 đ
+-56%
+Camera Dahua DH-HAC-HFW1249XP-A-PRO
+Đã bán
+0
+682.000 đ
+1.550.000 đ
+-56%
+Camera Hikvision DS-2CD1021G2H-LIU
+Đã bán
+0
+748.000 đ
+1.700.000 đ
+-56%
+Camera Wifi 2MP Uniarch UHO-S1 + thẻ Imou 32GB
+Đã bán
+0
+426.800 đ
+970.000 đ
 -67%
 Camera IP Wifi 2MP UNIARCH T1L-2WT Kèm Thẻ Nhớ IMOU 64GB | Xem Từ Xa | Dễ Lắp Đặt
 Đã bán
@@ -606,32 +630,6 @@ Camera IP Wifi 2MP UNIARCH UHO-S2E Kèm Thẻ Nhớ IMOU 64GB | Xem Từ Xa | D�
 361
 624.000 đ
 924.000 đ
--33%
-Combo Camera IP Wifi UNIARCH UHO-S2 2MP Kèm Thẻ Nhớ IMOU 64GB | Phù Hợp Nhà & Cửa Hàng
-Đã bán
-168
-583.000 đ
-864.000 đ
--33%
-Combo Camera Wifi 2MP UNIARCH UHO-S1 + Thẻ Nhớ IMOU 64GB | Quan Sát 24/7 | Chính Hãng
-Đã bán
-153
-637.000 đ
-944.000 đ
--23%
-Camera IR Flame Sensor 4MP – Model HF-VR 343
-Đã bán
-31
-4.927.000 đ
-6.405.000 đ
-2
--23%
-Camera tích hợp đầu báo nhiệt 4MP – Model HF-VH 243
-Đã bán
-36
-1.430.000 đ
-1.859.000 đ
-2
 Báo Cháy, Báo Trộm
 Hochiki
 Kawasan
@@ -639,6 +637,12 @@ picotech
 Network
 Karassn
 Xem thêm
+-56%
+Thiết bị báo động báo cháy SS702B
+Đã bán
+0
+354.970 đ
+806.750 đ
 -23%
 Camera tích hợp đầu báo nhiệt – Model HF-VH 221
 Đã bán
@@ -674,13 +678,6 @@ Nút báo động thủ công Lora – Model J-SAP-HK-1104
 631.000 đ
 820.300 đ
 1
--41%
-Cảm biến rung không dây Picotech PC-971W, dùng cho nhà riêng, tiệm vàng, ATM
-Đã bán
-1520
-293.000 đ
-500.000 đ
-2
 Thiết bị kiểm soát
 PHGLock
 Zkteco
@@ -702,12 +699,12 @@ Máy chấm công khuôn mặt HIKVISION DS-K1T344MBFWX-E1, Đàm thoại 2 chi�
 5.016.000 đ
 5.500.000 đ
 1
--12%
-Máy chấm công và kiểm soát ra vào Hikvision DS-K1T342MFWX-E1
+-56%
+Chấm công Hikvision DS-K1T342MFWX-E1 khuôn mặt
 Đã bán
 759
-3.080.000 đ
-3.500.000 đ
+3.845.600 đ
+8.740.000 đ
 1
 -6%
 Máy chấm công khuôn mặt + vân tay + Thẻ Mifare HIKVISION DS-K1T343MFWX
@@ -737,6 +734,12 @@ Hikvision
 Vantech
 Kawasan
 Xem thêm
+-56%
+Công tắc phao Kawasan KW-M15-5M dây 5m IP68
+Đã bán
+0
+304.150 đ
+691.250 đ
 -23%
 VENTION Wireless PowerPoint Presentation Clicker with Green Laser Pointer – GRAY (KQJ-H0)
 Đã bán
@@ -772,13 +775,6 @@ Cáp sạc đa năng VENTION TRK 3-in-1
 228.140 đ
 296.582 đ
 1
--15%
-Quạt Cầm Tay F8X Plus 4500mAh Xanh lá
-Đã bán
-20
-266.200 đ
-314.600 đ
-4
 Thiết Bị Mạng
 MASTER CABLE
 D-Link
@@ -786,6 +782,30 @@ Uniarch
 Totolink
 Tplink
 Xem thêm
+-56%
+Thiết bị mạng MC212CS-20 chính hãng
+Đã bán
+0
+445.500 đ
+1.012.500 đ
+-56%
+Thiết bị mạng MC211CS-20 chính hãng
+Đã bán
+0
+445.500 đ
+1.012.500 đ
+-56%
+Cáp điện thoại ngầm Saicom 20x2x0.5 cho mạng
+Đã bán
+0
+64.152 đ
+145.800 đ
+-56%
+Cáp điện thoại ngầm Saicom 10x2x0.5 cho mạng
+Đã bán
+0
+38.016 đ
+86.400 đ
 -8%
 10G SFP+ with active optic cable AOC-1M
 Đã bán
@@ -800,34 +820,6 @@ SFP28 Bidi 10km (Industrial grade)YT-SFP28-BU-10I
 1.162.000 đ
 1.510.600 đ
 1
--23%
-SFP28 Bidi 10km (Industrial grade)
-Đã bán
-0
-1.162.000 đ
-1.510.600 đ
-1
--23%
-SFP28 Bidi 10km (commercial grade)
-Đã bán
-10
-1.027.000 đ
-1.335.100 đ
-1
--23%
-155M SFP SM WDM Tx1550/Rx1490 FP 120KM LC with DDM
-Đã bán
-36
-849.000 đ
-1.103.700 đ
-1
--23%
-155M SFP SM WDM Tx1490/Rx1550 FP 120KM LC with DDM
-Đã bán
-36
-849.000 đ
-1.103.700 đ
-2
 Thiết bị công nghệ
 Uniarch
 Kawasan
@@ -880,40 +872,38 @@ Cáp viễn thông
 Thẻ nhớ
 Nguồn
 Xem thêm
+-56%
+Thẻ nhớ JVJ 64GB chính hãng cho camera
+Đã bán
+0
+190.000 đ
+431.818 đ
+-56%
+Thẻ nhớ JVJ 32GB chính hãng cho camera
+Đã bán
+0
+140.000 đ
+318.182 đ
 -8%
 BỘ MỞ RỘNG CÁP QUANG HDMI KVM MT-VIKI MT-HK020
 Đã bán
 24
 5.600.000 đ
 6.100.000 đ
+-57%
 CHÂN ĐẾ LẮP CAMERA CO GIÃN THẲNG 30-60CM - SIÊU CHẮC CHẮN & LINH HOẠT!
 Đã bán
 13
-131.000 đ
--23%
+182.520 đ
+421.200 đ
 Bộ Lưu Điện Santak C10KS‑LCD
 Đã bán
 40
-53.678.000 đ
-69.781.400 đ
--23%
+Liên hệ
 Bộ lưu điện UPS Online SANTAK C6KS_LCD
 Đã bán
 20
-33.501.000 đ
-43.551.300 đ
--23%
-Bộ lưu điện UPS Santak C3KS_LCD
-Đã bán
-40
-16.386.000 đ
-21.301.800 đ
--23%
-Bộ Lưu Điện UPS Santak C2KS-LCD
-Đã bán
-30
-14.199.000 đ
-18.458.700 đ
+Liên hệ
 Hàng Thanh Lý
 Xem thêm
 Liên kết với chúng tôi
@@ -957,4 +947,4 @@ Copyright 2019 © Phuong Dung Telecom. All Rights Reserved.
 Số ĐKKD : 0315321631 do Sở KHĐT Tp.Hồ Chí Minh cấp.
 Đăng ký
 Đăng nhập
-Đăng ký một tài khoản để được sử dụng cho tất cả sản phẩm, dịch vụ của Phuong D
+Đăng ký một tài khoản để được sử dụng cho tất cả sản phẩm, dịch vụ của Phuong Dung Telecom. Bạn có thể dùng tài khoản của mình để mua hàng tại Phuong Dung Telecom, nhận ưu đãi, kích hoạt VIP tại tất cả ứng dụng do Phuong Dung Telecom phát hành. Được hưởng chính sách mua hàng tích lũy điểm thưởng, quản lý đơn hàng, tình trạng đơn hà

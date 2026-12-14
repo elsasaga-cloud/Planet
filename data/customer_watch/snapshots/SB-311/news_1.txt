@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-14T17:43:13Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -507,6 +507,21 @@ Napište nám!
 Všechny
 Do košíku
 Náhled
+Kód: R9120324
+447,60 Kč
+369,92 Kč bez DPH
+od 144,99 Kč
+Dostupný
+Do košíku
+Náhled
+Aktivní optický kabel HDMI (AOC) 20 m
+Kabel určený k připojení HD satelitních přijímačů, herních konzolí a počítačů k televizorům. Kabel přenáší jak obraz, tak zvuk.
+• Délka 20 m
+• Podpora standardu HDMI 2.0 – propustnost 18 Gb/s
+• Podpora 4K UHD, 3D, Deep Color, HDR 10,
+• Zpětný audio kanál
+• Ethernetový kanál
+• Vysoká flexibilita
 Kód: H1205
 784,70 Kč
 648,51 Kč bez DPH
@@ -514,6 +529,14 @@ od 144,99 Kč
 Dostupný
 Do košíku
 Náhled
+Aktivní optický kabel HDMI (AOC) 10 m
+Kabel určený k připojení HD satelitních přijímačů, herních konzolí a počítačů k televizorům. Kabel přenáší jak obraz, tak zvuk.
+• Délka 10 m
+• Podpora standardu HDMI 2.0 – přenosová rychlost 18 Gb/s
+• Podpora 4K UHD, 3D, Deep Color, HDR 10,
+• Zpětný audio kanál
+• Ethernetový kanál
+• Vysoká flexibilita
 Kód: H1105
 621,26 Kč
 513,44 Kč bez DPH
@@ -546,6 +569,7 @@ Kód: Q0786
 Předchozí nejnižší cena: 16005,28 Kč
 od 0,00 Kč
 Dostupný
+Do košíku
 Náhled
 Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
 6 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
@@ -566,7 +590,7 @@ Kód: Q0772
 11081,79 Kč
 Předchozí nejnižší cena: 11081,79 Kč
 od 0,00 Kč
-Dočasně nedostupné
+Dostupný
 Do košíku
 Náhled
 Dahua IPC-HDW2449TM-S-IL-0280B-S2 IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 30 m)
@@ -596,22 +620,3 @@ Dahua IPC-HFW2449S-S-IL-0280B-S2 tube-type IP camera (4 Mpix, 2.8 mm, 0.006 lx, 
 Kód: Q0758
 6304,11 Kč
 5210,01 Kč bez DPH
-10334,61 Kč
-Předchozí nejnižší cena: 10334,61 Kč
-od 0,00 Kč
-Dostupný
-Do košíku
-Náhled
-Dahua IPC-HDW2849TM-S-IL-0280B-S2 IP dome camera (8 Mpix, 2.8 mm, 0.008 lx, IR 30 m, white light 30 m)
-8 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
-• Rozlišení 8 MPix
-• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
-• Technologie Starlight – vysoká citlivost
-• Hybridní osvětlovač s inteligentním přepínáním
-• Vestavěný mikrofon
-• Full-color – barevný obraz při slabém osvětlení
-• Inteligentní detekce pohybu SMD Plus (Smart Motion Detection Plus)
-• Inteligentní perimetrická ochrana
-• Vodotěsné pouzdro (IP67)
-• Možnost nahrávání na kartu microSD
-• Napájení D

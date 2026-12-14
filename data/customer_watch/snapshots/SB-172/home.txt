@@ -1,4 +1,4 @@
-# SB-172 consteel-electronics.com · home · https://consteel-electronics.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-172 consteel-electronics.com · home · https://consteel-electronics.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Automatyka i elektronika przemysłowa - CONSTEEL Electronics
 Menu
 Twój koszyk
@@ -276,6 +276,54 @@ Podgląd
 Nowość
 2 lata gwarancji
 3-4 dni
+HD67R16-SCK – repeater CAN FD IP69K 5 Mbit/s, M12, MQTT i OPC UA
+HD67R16-SCK – przemysłowy repeater i izolator magistrali CAN FD ADFweb z obudową IP69K, złączami M12 oraz interfejsem IIoT obsługującym MQTT i OPC UA...
+1 785,96 zł
+Kup teraz! "> Kup teraz!
+Dodaj do listy życzeń
+Porównaj ten produkt
+Negocjuj cenę ">
+Negocjuj cenę
+Podgląd
+Nowość
+2 lata gwarancji
+3-4 dni
+HD67R16-SCB – repeater CAN FD IP67 5 Mbit/s, M12, MQTT i OPC UA
+HD67R16-SCB – przemysłowy repeater i izolator magistrali CAN FD ADFweb z obudową IP67, złączami M12 oraz interfejsem IIoT obsługującym MQTT i OPC UA. ..
+1 543,96 zł
+Kup teraz! "> Kup teraz!
+Dodaj do listy życzeń
+Porównaj ten produkt
+Negocjuj cenę ">
+Negocjuj cenę
+Podgląd
+Nowość
+2 lata gwarancji
+3-4 dni
+HD674-A055-E7V – repeater CAN FD 5 Mbit/s, 4 kV, SuperSeal 1.5, lakierowane PCB
+HD674-A055-E7V – przemysłowy repeater i izolator magistrali CAN FD ADFweb z potrójną izolacją galwaniczną 4 kV, złączami SuperSeal 1.5 i lakierowaną p..
+1 737,56 zł
+Kup teraz! "> Kup teraz!
+Dodaj do listy życzeń
+Porównaj ten produkt
+Negocjuj cenę ">
+Negocjuj cenę
+Podgląd
+Nowość
+2 lata gwarancji
+3-4 dni
+HD674-A055-E7R – repeater CAN FD 5 Mbit/s z izolacją 4 kV i złączami SuperSeal 1.5
+HD674-A055-E7R – przemysłowy repeater i izolator magistrali CAN FD ADFweb z potrójną izolacją galwaniczną 4 kV, złączami SuperSeal 1.5 i elektroniką z..
+2 221,56 zł
+Kup teraz! "> Kup teraz!
+Dodaj do listy życzeń
+Porównaj ten produkt
+Negocjuj cenę ">
+Negocjuj cenę
+Podgląd
+Nowość
+2 lata gwarancji
+3-4 dni
 HD674-A055-E4V – przemysłowy repeater CAN FD 5 Mbit/s z izolacją 4 kV
 HD674-A055-E4V – przemysłowy repeater i izolator magistrali CAN FD ADFweb z potrójną izolacją galwaniczną 4 kV, złączami Mini-Fit i lakierowaną płytką..
 1 640,76 zł
@@ -450,48 +498,4 @@ Podgląd
 Nowość
 5-7 dni
 UR75 – przemysłowy router 5G SA/NSA Dual SIM z Wi-Fi 6 i 5× Gigabit Ethernet
-UR75 – przemysłowy router 5G SA/NSA Dual SIM z Wi-Fi 6 i 5× Gigabit Ethernet.UR75 to wysokowydajny przemysłowy router komórkowy przeznaczony d..
-1 799,99 zł
-Kup teraz! "> Kup teraz!
-Dodaj do listy życzeń
-Porównaj ten produkt
-Negocjuj cenę ">
-Negocjuj cenę
-Podgląd
-Nowość
-5-7 dni
-UR35 – przemysłowy router 4G LTE Cat 4 Dual SIM z 5× Ethernet, RS232 i RS485
-UR35 – przemysłowy router 4G LTE Cat 4 Dual SIM z 5× Ethernet, RS232 i RS485.UR35 to przemysłowy router komórkowy przeznaczony do aplikacji M2..
-889,99 zł
-Kup teraz! "> Kup teraz!
-Dodaj do listy życzeń
-Porównaj ten produkt
-Negocjuj cenę ">
-Negocjuj cenę
-Podgląd
-Nowość
-5-7 dni
-UR32 – przemysłowy router 4G LTE Cat 4 Dual SIM z RS232, DI/DO i 2× Ethernet
-UR32 – przemysłowy router 4G LTE Cat 4 Dual SIM z RS232, DI/DO i 2× Ethernet.UR32 to przemysłowy router komórkowy przeznaczony do aplikacji M2..
-549,99 zł
-Kup teraz! "> Kup teraz!
-Dodaj do listy życzeń
-Porównaj ten produkt
-Negocjuj cenę ">
-Negocjuj cenę
-Podgląd
-Nowość
-5-7 dni
-UR32S – przemysłowy router 4G LTE Cat 4 z 2× Ethernet, Wi-Fi i VPN
-UR32S – przemysłowy router 4G LTE Cat 4 z 2× Ethernet, Wi-Fi i VPN.UR32S to przemysłowy router komórkowy przeznaczony do komunikacji w aplikac..
-379,98 zł
-Kup teraz! "> Kup teraz!
-Dodaj do listy życzeń
-Porównaj ten produkt
-Negocjuj cenę ">
-Negocjuj cenę
-Podgląd
-Nowość
-5-7 dni
-IRSC Plus – uniwersalny sterownik KNX IR do klimatyzacji split z obsługą scen Zennio
-IRSC Plus – uniwersalny sterownik KNX do klimatyzacji przez podczerwień IR.IRSC Plus firmy Zennio to uniwersalny ster
+UR75 – przemysłowy router

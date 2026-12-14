@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-14T17:43:13Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,46 +66,38 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-DELL PRO SLIM U5-235 / 16GB / 512SSD / W11P
-Dell Pro Slim on yrityskäyttöön suunniteltu kompakti mutta laajennettava pöytätietokone, joka...
-1 546,00 €
-MAPPI A4 8 CM PP PROTECT PLUS MUSTA HERLITZ
-Polypropeenimuovipäällyste sisä- ja ulkopinnassa
-Selän leveys...
-3,80 €
-Saatavilla 1 kpl
-Butterfly letkunkiristin 13-19 mm 10 kpl
-Tätä Delockin ruostumattomasta teräksestä valmistettua letkunkiristintä voidaan...
-5,50 €
-Saatavilla 2 kpl
-CoreParts 48Wh Acer 11.1V 4.4Ah akku
-Acer yhteensopiva akku. Takuu 1v. Aspire 3820, 4553, 4625, 4745, 4820, 5553, 5625, 5745, 7250, 7339, 7739, 7745, eMachines G443, G729...
-59,00 €
-Brother Rullatarra (12 mm), rullan pituus 30,5 m
-Rullatarra (12 mm), rullan pituus 30,5 m. Sopii yhteen tulostinmallien Brother QL-500A, QL-500BS, QL-550, QL-560, QL-570, QL-580N, QL-700, QL-710W, QL-720NW, QL-650TD, QL-1050, QL-1050N, QL-1060N...
-10,50 €
-HP 78A CE278A musta laserkasetti
-Kuvaus: HP 78A - CE278A - väriainekasetti - 1 x musta - 2 100 sivua malleihin LaserJet Pro M1536dnf, P1566, P1606DN, P1607dn, P1608dn, P1609dn...
-130,00 €
--10 %
-Varta CR2450 3V lithium nappiparisto 1 kpl
-CR2450 lithium nappiparisto. Kapasiteetti 560 mAh. 3 V.
-2,60 €
-norm.
+Nordic Gaming Asgard Thor V2 Intel CPU Ultra 5 245KF - 32GB DDR5 - RTX 5070 12GB - 1TB M.2 SSD - 750W PSU
+Thor-sarja – Asiakkaille, jotka...
+2 450,00 €
+CoreParts 32Wh, 4 Cell Li-ion 14.8V 2.2Ah Toshiba
+Yhteensopiva Toshiba Satellite L50D-B C55-B E45-B L50-B L50-C L50-C-1ZG L55-B OEM osanumero: PA5184U-1BRS, PA5185U-1BRS, PA5186U-1BRS, PA5195U-1BRS, C55, C55D, C55T, L55, L55D, L55T, P000602600, P000616120, P000697490, P000602630, P000602640, P000616140, P000616150...
+45,00 €
+Antennikaapeli 120 dB coaxial, CCS, 4 x suojaus valkoinen 500m
+Antennikaapeli 120 dB 4 x suojauksella 500m
+Puukelassa antennikaapeli 120...
+139,00 €
+Delock Keystone RJ45 liitin LSA Cat.6A työkaluton punainen 10kpl
+Näitä Delockin Keystone-moduuleja voidaan käyttää verkkokaapeleiden...
+37,00 €
+Dymo D1 Extra Strong 12mmx5,5m musta/valkoinen tarrateippi
+D1 durable labels stand up to everyday wear and tear, even in demanding evnironments. For general labeling or...
+23,00 €
+Delock Isolator RS-232 D-Sub 9 naaras - uros TXD, RXD, DTR, DSR, GND galvaaninen eristys 2,5 kV
+Tämä Delockin RS-232-eristin suojaa...
+32,00 €
+Ethernetkaapeli RJ45 Cat.6A UTP Ultra Slim, lyhyt liitin, pakkaukseton, musta 1,0 m
+Erittäin ohut Cat.6A tietoliikennekaapeli, jonka...
 2,90 €
-alennus
-10 %
-säästö
-0,30 €
-Saatavilla 33 kpl
-Kutistesukka annostelulaatikossa, kutistumissuhde 2:1, 15 m x 1,2 mm läpinäkyvä
-Tätä kaapelin kutistesukkaa käytetään kaapeleiden, sähköputkien...
-5,15 €
-Samsung ML-2550DA musta laserkasetti
-Yhteensopiva Samsung ML-2550, ML-2551 series, ML-2552W
-Loput poistohintaan...
-20,00 €
-Saatavilla 3 kpl
+Saatavilla 7 kpl
+27" Dell SE2725HG FHD IPS 200Hz 2xHDMI+DP
+Dell SE2725HG on 27 tuuman Full HD -näyttö, joka tarjoaa eloisat kuvat ja mukaansatempaavan...
+155,00 €
+AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
+Yhteensopiva AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
+Tulostimille:
+Canon i-SENSYS...
+39,90 €
+Saatavilla 0 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -161,10 +161,51 @@ Contacto Pre-registro WhatsApp Messenger Ventas Ayuda MCP - Agentes AI SYSCOM M�
 Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
-0
-Noticias 0 Especiales
-0
-Noticias 0 Especiales
 Productos
-Nuevos Demos Para Ti Caja Abierta Eventos Soporte
-Apps
+Iniciar Sesión
+0
+Iniciar Sesión
+Carrito
+0
+Productos
+Noticias
+Ver todas
+Yohana · 4m · Audio e Intercom
+La alarma se dispara. Y la voz sale por la bocina.
+El DS-QAZ1325G1T(C) es altavoz IP de 25 W con entrada de alarma: cuando el sensor cierra, reproduce el audio que le programaste. IP67 y metal para patio, estacionamiento o nave industrial. No necesita amplificador, solo 24 VCD y red.
+Escucha la trompeta que habla sola
+Fernando · 2d · Redes
+Se cayó la fibra. El POS siguió cobrando.
+El WI-LTE117-O V2 opera en modo Eth-First o 4G-First: si el enlace principal falla, conmuta solo a la red celular y regresa cuando vuelve el cable. OpenVPN server/client para entrar al sitio sin abrir puertos. Hasta 150 Mbps de descarga y administración desde la nube de WI-TEK.
+Mira cómo conmuta el WI-LTE117-O V2 1 1
+Cesar · 2d · Control de Acceso
+Tu lector Wiegand ya puede entrar a UniFi Access.
+El UA-Retrofit-Hub-2 de Ubiquiti se alimenta por DC y controla entrada y salida de hasta 2 puertas sin cambiar los lectores que ya están instalados: habla Wiegand y OSDP y se administra desde UniFi Access, así que la migración es de controlador, no de infraestructura.
+Conoce el hub que reusa tus lectores 3
+Jose · 2d · Alarmas e Intrusión
+Securithor suma un operador gratis en diciembre
+SYSCOM y MCDI abren diciembre con una promoción para centros de monitoreo: al comprar la licencia servidor STSV2 junto con una estación STW, la segunda estación STW va sin costo. Como STSV2 ya incluye una STW, la central queda con tres operadores simultáneos sobre la misma base de datos, con cuentas ilimitadas y un año de soporte MCDI. Vigencia del 1 al 31 de diciembre de 2026.
+Arma tu central con 3 operadores
+Fernando · 3d · Redes
+El switch quedó afuera. Y ahí sigue.
+El WI-IOTBOX02 (V3) es gabinete de acero SPCC de 680 x 480 x 315 mm con IP55, disipación térmica y rieles DIN: monta switch industrial, router 4G o AP de malla en poste, pared o piso. Cuatro placas laterales para equipos por fuera y microswitch en puerta para alarma.
+Conoce el gabinete que aguanta la intemperie
+Leopoldo · 3d · Audio e Intercom
+La pantalla táctil está al frente. La PC, en el rack del cuarto de equipo.
+El VE803 de ATEN lleva HDMI 1080p y USB por un solo Cat 5e hasta 40 m: la señal viaja por el cable que ya está en la pared. El USB es bidireccional, así que el táctil responde en la pantalla y el equipo se queda en el rack. 6.75 Gbps, HDCP, caja metálica y alimentación por USB, sin adaptador externo.
+Conoce el extensor que lleva el USB al táctil
+Yohana · 3d · Audio e Intercom
+20 W que aguantan la lluvia de diciembre.
+El kit DS-QAE0420G1-V/KIT de Hikvision llega con dos columnas de 20 W sobre línea de 100 V, 96 dB y rejilla de metal. Carcasa IP66 y soporte en L ajustable: se atornilla a la pared y aguanta lluvia, polvo y sol todo el año. Es pasiva, así que el amplificador DS-QAE o DS-QAZ que le conectes define la escala del proyecto.
+Conoce el kit de bocinas para exterior
+Yohana · 3d · Audio e Intercom
+Cuatro bocinas, un amplificador y cero configuración de red.
+El kit DS-QAE0KA60206-4 de Hikvision llega armado: amplificador Bluetooth con 4 altavoces de plafón de 6 W en 100 V, 96 dB y abrazadera de resorte que se instala sin obra. Música ambiental para la sucursal que no quiere un proyecto de audio, sino música el lunes.
+Conoce el kit de audio que llega armado 1
+Fernando · 4d · Redes
+Un inyector para todo el parque de radios del WISP.
+Cambiar de marca de antena ya no implica cambiar de inyector: el WI-POE62-24V entrega 24 V pasivo en pines 4,5(+) 7,8(-), el estándar de facto de Ubiquiti, Cambium, Mimosa y MikroTik. Entrada 9-32 Vcc, 24 W de salida, -20 a 70 °C.
+Conoce el inyector que sirve con todas tus antenas
+Leopoldo · 4d · Audio e Intercom
+Un SKU para todo el AV sobre IP. O cinco, si el proyecto lo pide.
+La familia KDS-17 de Kramer mueve 4K60 4:4:4 con códec visualmente sin pérdidas por cobre o fibra SFP: KDS-17EN codifica con Dante 2x2 y hub USB 3.0, KDS-17EN-SW2 suma switcher 2x1 y USB-C PD 60 W, KDS-17DEC decodifica, KDS-17-LITE hace encod

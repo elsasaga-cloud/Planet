@@ -1,4 +1,4 @@
-# SB-628 BRIGHTNET SERVICES SDN BHD · home · https://bright.net.my/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-628 BRIGHTNET SERVICES SDN BHD · home · https://bright.net.my/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 IT Hardware Supplier & System Integrator, KL | BrightNet
 Skip to content
 www.bright.net.my
@@ -230,11 +230,31 @@ RM 2,388 / unit
 Only 1 left
 Order on WhatsApp Order
 H3C S5130-28S-HPWR-EI Used (mint) 24-port Gigabit PoE+ switch, 4 x 10G SFP+, 370 W
+RM 1,699 / unit
+In stock
+Order on WhatsApp Order
+H3C S5130-52S-PWR-EI Used (mint) 48-port Gigabit PoE+ switch, 4 x 10G SFP+, 370 W
 RM 1,999 / unit
-3-week delivery
+In stock
 Order on WhatsApp Order
 H3C S5130-28S-EI Used (mint) 24-port Gigabit switch, 4 x 10G SFP+
-RM 1,599 / unit
-3-week delivery
+RM 999 / unit
+In stock
+Order on WhatsApp Order
+H3C S5130-52S-EI Used (mint) 48-port Gigabit switch, 4 x 10G SFP+
+RM 1,699 / unit
+In stock
+Order on WhatsApp Order
+Huawei S5735-L24T4S-A1 24-port Gigabit managed switch, 4 x GE SFP uplinks
+RM 3,000 / unit
+In stock
+Order on WhatsApp Order
+Huawei S5735-L24T4XE-A-V2 24-port Gigabit switch, 4 x 10G SFP+ uplinks, 2 stack ports
+RM 3,600 / unit
+In stock
+Order on WhatsApp Order
+Huawei S5735-L24P4XE-A-V2 24-port Gigabit PoE+ switch (400 W), 4 x 10G SFP+, 2 stack ports
+RM 4,900 / unit
+In stock
 Order on WhatsApp Order
 See all promotions No thanks

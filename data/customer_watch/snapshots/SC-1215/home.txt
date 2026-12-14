@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-14T17:43:13Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -12,42 +12,42 @@ Ar PVN
 Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
-Akcija!
-wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
-€ 118.80
-€ 102.00 + PVN
-⇄
-Jaunums
-(IAQM-THC2PV-G) MikroTik CLAIRÉ-Gray
-€ 84.00 + PVN
-⇄
-Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 376.80 + PVN
-⇄
 Karsts
 (CRS354-48G-4S+2Q+RM) Cloud Router Switch 354-48G-4S+2Q+RM with RouterOS L5 license
 € 493.35 + PVN
-⇄
-Jaunums
-(IAQM-THC2PV-W) MikroTik CLAIRÉ-White
-€ 84.00 + PVN
 ⇄
 Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
 ⇄
+Jaunums
+(IAQM-THC2PV-G) MikroTik CLAIRÉ-Gray
+€ 84.00 + PVN
+⇄
 Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 116.00 + PVN
+wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
+€ 118.80
+€ 102.00 + PVN
+⇄
+Jaunums
+(IAQM-THC2PV-W) MikroTik CLAIRÉ-White
+€ 84.00 + PVN
 ⇄
 Akcija!
 (FTC21) Fiber-to-Copper converter
 € 49.20
 € 49.20 + PVN
+⇄
+Akcija!
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 376.80 + PVN
+⇄
+Akcija!
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 116.00 + PVN
 ⇄
 ‹
 ›
@@ -1684,8 +1684,6 @@ Cena on-line :
 € 2203.50
 + PVN
 Noliktavā 2
-E2 Noliktavā 2
-Lūdzu zvaniet +371 67724000
 −
 +
 Akcija! (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
@@ -1717,6 +1715,14 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Akcija! (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+Akcija! (FTC21) Fiber-to-Copper converter
 ⇄
-RDS ir augstas veiktspējas, all-in-one uzglabāšanas, 100G tīklu un konteineru platforma, kas paredzēta uzņēmuma vidēm. Attēloti 20 U.2 NVMe atmiņas sloti un īpa
+IP55 Fiber-to-Copper pārveidotājs ar viedām pārvaldības iespējām jūsu šķiedras un Ethernet iestatījumiem.
+Akcija!
+Papildus informācija
+Mazumcena: € 49.20 + PVN
+Cena on-line :
+€ 49.20
++ PVN
+Noliktavā 38
+E2 Nolikt

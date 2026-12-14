@@ -1,2 +1,2 @@
-# SA-028 entasource.co.th · intel_news_th · https://news.google.com/rss/search?q=%22ENTA%20SOURCE%20Co%22&hl=th&gl=TH&ceid=TH:th · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-028 entasource.co.th · intel_news_th · https://news.google.com/rss/search?q=%22ENTA%20SOURCE%20Co%22&hl=th&gl=TH&ceid=TH:th · fetched 2026-12-14T17:43:13Z · HTTP 200
 

@@ -1,4 +1,5 @@
-# PC-011 Akçaba Communications（Akçaba Ltd.） · feed_auto · https://akcaba.com/feed/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# PC-011 Akçaba Communications（Akçaba Ltd.） · feed_auto · https://akcaba.com/feed/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+Mon, 14 Dec 2026 15:04:38 +0000	Raspberry Pi 4 / 400’e VitalPBX 4 Kurulumu (64-bit Debian 11)	https://akcaba.com/raspberry-pi-vitalpbx-4-kurulumu/
 Mon, 30 Nov 2026 09:50:17 +0000	Sizin için sektörden derlediğimiz haberlerle Kasım ayı bültenimiz sizlerle… Vol. 77	https://akcaba.com/sektorden-haberler-vol-77/
 Thu, 26 Nov 2026 14:38:17 +0000	ChatGPT veya Claude’u 3CX Santralinize Nasıl Bağlarsınız? (Güncelleme 10 Rehberi)	https://akcaba.com/chatgpt-3cx-baglantisi-update-10/
 Thu, 05 Nov 2026 14:18:15 +0000	Sizin için sektörden derlediğimiz haberlerle Ekim ayı bültenimiz sizlerle… Vol. 76	https://akcaba.com/sektorden-haberler-vol-76/
@@ -8,4 +9,3 @@ Tue, 04 Aug 2026 05:23:24 +0000	Sizin için sektörden derlediğimiz haberler…
 Mon, 29 Jun 2026 14:51:40 +0000	Sizin için sektörden derlediğimiz haberler…Vol. 72	https://akcaba.com/sizin-icin-sektorden-derledigimiz-haberler-vol-72/
 Fri, 05 Jun 2026 14:28:52 +0000	KKTC’de Hikvision CCTV Kameralar — Ev ve İşyerleri için Akıllı Güvenlik Çözümleri	https://akcaba.com/kktcde-hikvision-cctv-kameralar/
 Fri, 29 May 2026 09:52:50 +0000	Sizin için sektörden derlediğimiz haberler…Vol. 71	https://akcaba.com/sizin-icin-sektorden-derledigimiz-haberler-vol-71/
-Wed, 06 May 2026 11:23:46 +0000	3CX yükseltmeleri, yenilemeleri ve yeni lisanslarında %30’a varan indirim	https://akcaba.com/sinirli-sureli-3cx-kampanyasi/

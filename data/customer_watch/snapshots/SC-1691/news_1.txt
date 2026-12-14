@@ -1,4 +1,4 @@
-# SC-1691 alfacomp.net · news_1 · https://www.alfacomp.net/medidores-de-pressao · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1691 alfacomp.net · news_1 · https://www.alfacomp.net/medidores-de-pressao · fetched 2026-12-14T17:43:13Z · HTTP 200
 Medidores de Pressão para Instrumentação Industrial | Alfacomp
 Porto Alegre/RS e Campinas/SP · Atendimento em todo o Brasil · Seg a qui 8h às 18h, sex 8h às 17h
 (51) 3029-7161
@@ -58,8 +58,6 @@ Medidores de Pressão
 Pressostato eletrônico ajustável - EPT4000
 Saiba Mais
 Transmissor de pressão - TP20
-Saiba Mais
-ALFA-PNM02 - Conversor de Protocolo
 Saiba Mais
 Reputação 5 Estrelas em Automação Industrial
 Somos referência em automação e controle industrial no Brasil. Atuamos como consultoria de engenharia, fabricantes de soluções próprias e distribuidores exclusivos Haiwell, oferecendo CLPs, IHMs e sistemas completos de automação. Unimos experiência, inovação e proximidade para elevar a eficiência, a segurança e a competitividade das indústrias em todo o país.

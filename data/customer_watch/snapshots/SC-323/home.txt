@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -216,55 +216,54 @@ Loudplay
 Только до 30 декабря 2026 г компания Loudplay предоставляет возможность приобретения Loudplay VDI по цене протокола Loudplay. Акция приурочена к выходу нового продукта Loudplay VDI
 Распродажа складских остатков
 Все предложения
-Dell Precision 5570
+Dell Latitude 5450
 Dell
-15" FHD / i7-12800H / 32Gb / 1Tb / Nvidia A1000 / Ubuntu / RUS KB / vPro
-280 000 руб.
-143 750 руб.
+14" FHD / Ultra 5 135U / 8GB / 1TB / Ubuntu / Eng KB /
+110 000 руб.
+51 750 руб.
 HP PROBOOK 440 G10
 HP
 14" FHD / i7-1355U / 16GB / 512GB / DOS / RUS KB
 82 000 руб.
 46 000 руб.
-Dell Vostro 3500
+Dell Display 21.5" P2219HC
 Dell
-15" FHD / i3-1115G4 / 8GB / 256GB / Win10 (Win11 lic) / RUS KB
-40 000 руб.
-28 750 руб.
-Dell Display 21.5" E2216HV
+21.5" / 1920х1080 / LED / IPS / VGA / HDMI / DP / USB
+16 800 руб.
+8 625 руб.
+NVIDIA Quadro P6000
+24 GB / 1xDVI-D / 4xDisplayPort
+165 000 руб.
+115 000 руб.
+Premium Active Pen PN579X
 Dell
-21.5" / 1920х1080 / LED / TN / VGA
-11 550 руб.
-5 175 руб.
-Dell Display 21.5" E2221HN
-Dell
-21.5" / 1920х1080 / LED / TN / VGA / HDMI
-12 480 руб.
-5 750 руб.
+5 500 руб.
+2 500 руб.
 Performance Dock WD19DCS, 240W
 Dell
 2xUSB-C 3.1 Gen 2 / USB-A 3.1 Gen 1 / 2xDP / HDMI / USB-C / 2xUSB-A 3.1 Gen1 / RJ45
 77 895 руб.
 13 800 руб.
-WD19 Upgrade Module
-Дополнительный модуль для WD19DC, без адаптера питания
-4 000 руб.
-2 300 руб.
 Dell Legacy Adapter LD17
 Dell
 LPT parallel / RJ-45 / RS-232 / USB 2.0
 4 950 руб.
 2 250 руб.
-Dell Work-In Case 11,6"
-Dell
-Кейс для планшетов и ноутбуков Dell Inspiron, Dell Chromebook, Dell Latitude
-1 200 руб.
-1 000 руб.
 Dell Premier Slim 14"
 Dell
 Сумка-портфель для ноутбука
 2 200 руб.
 1 725 руб.
+Dell Targus Executive Topload 14"
+Dell
+Сумка-портфель для ноутбука
+4 650 руб.
+2 300 руб.
+Dell Pro Lite 16" Business Case
+Dell
+Сумка-портфель для ноутбука
+1 800 руб.
+1 500 руб.
 Категории
 Все категории
 Российские

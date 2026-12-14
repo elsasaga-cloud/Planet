@@ -1,4 +1,4 @@
-# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Wholesale Security Cameras & Installation | Worldstar
 Free shipping on retail (MSRP) orders over $150. Lifetime Support & Software Upgrades Dismiss
 Skip to content
@@ -85,9 +85,12 @@ Onvif Manager
 Network IP Search
 Check Open Port
 Check Open Port 2
-Online Support
 Dealer Estimate Guide
 Create and Download Custom Specs Sheets
+DNAKE App Tutorial
+DNAKE Property Manager Tutorial
+DNAKE Smart Pro App Tutorial
+DNAKE Property Manager Tutorial
 Contact Us
 Get a Quote
 Search …
@@ -114,6 +117,8 @@ Security Cameras Repairs
 Security Camera Installation
 Why Worldstar
 Support
+DNAKE Smart Pro App Tutorial
+DNAKE Property Manager Tutorial
 POE Switches
 Solar Panels
 Accesories
@@ -266,8 +271,4 @@ Advanced motion, human, and package detection alarms report to Guard Live App an
 Learn More
 IP SPeaker
 High-Performance IPS302015-S Network Speaker for Superior Audio Solutions
-Elevate your audio experience with the IPS302015-S Network Speaker, a versatile and robust solution designed for professional-grade sound in various environments. Engineered for reliability and performance, this IP speaker delivers crystal-clear audio, seamless network integration, and durable construction, making it ideal for commercial, industrial, and public address applications.
-Buy IP Speaker
-Deterrent 4k Turret Camera
-8MP Security Camera – Ultra HD Surveillance with Advanced Features
-Discover the IPC3K28SE-ADF28
+Elevate your audio experience with the IPS302015-S Network Speaker, a versatile and robust solution designed for professional-grade sound in various environments. Engineered for reliability and performance, this IP speaker delivers crystal-clear audio, seamless network integration, and durable construction, making it ideal for commercial, industrial, and public a

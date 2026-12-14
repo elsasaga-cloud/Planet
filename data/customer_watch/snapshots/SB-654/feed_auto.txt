@@ -1,4 +1,5 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-14T17:43:13Z · HTTP 200
+Mon, 14 Dec 2026 09:00:00 +0000	Edge Computing industrial: procesa los datos cerca de donde se generan	https://www.davantel.com/edge-computing-industrial-procesa-los-datos-cerca-de-donde-se-generan
 Sun, 13 Dec 2026 15:16:47 +0000	Sincronización horaria NTP/PTP en redes industriales: cuándo necesitas un servidor de tiempo	https://www.davantel.com/sincronizacion-horaria-ntpptp-en-redes-industriales-cuando-necesitas-un-servidor-de-tiempo
 Fri, 11 Dec 2026 09:00:00 +0000	Edge Computing frente a Cloud Computing en IoT: Por qué los gateways almacenan, filtran y reenvían datos	https://www.davantel.com/edge-computing-frente-a-cloud-computing-en-iot-por-que-los-gateways-almacenan-filtran-y-reenvian-datos
 Thu, 10 Dec 2026 09:00:00 +0000	¿Cómo monitorizar routers industriales con SNMP, Zabbix o PRTG?	https://www.davantel.com/como-monitorizar-routers-industriales-con-snmp-zabbix-o-prtg
@@ -55,5 +56,4 @@ Wed, 23 Sep 2026 08:00:00 +0000	¿Cuándo está realmente justificado usar 5G Re
 Mon, 21 Sep 2026 08:00:00 +0000	Router 5G vs Router 4G LTE: ¿Cuándo Vale la Pena la Actualización?	https://www.davantel.com/router-5g-vs-router-4g-lte-cuando-vale-la-pena-la-actualizacion
 Fri, 18 Sep 2026 08:00:00 +0000	Cuatro Formas en que la IA Generativa Ha Mejorado la Ciberseguridad para Siempre	https://www.davantel.com/cuatro-formas-en-que-la-ia-generativa-ha-mejorado-la-ciberseguridad-para-siempre
 Thu, 17 Sep 2026 09:30:15 +0000	Solución de alta precisión para la detección de daños destinada a flotas de alquiler y vehículos de reparto	https://www.davantel.com/presentamos-una-solucion-de-alta-precision-para-la-deteccion-de-danos-destinada-a-flotas-de-alquiler-de-vehiculos-y-de-reparto
-Wed, 16 Sep 2026 08:00:00 +0000	¿El kernel de tu equipo constituye un riesgo de seguridad?	https://www.davantel.com/el-kernel-de-tu-equipo-constituye-un-riesgo-de-seguridad
-Mon, 14 Sep 2026 08:00:00 +0000	Robustel
+Wed, 16 Sep 202

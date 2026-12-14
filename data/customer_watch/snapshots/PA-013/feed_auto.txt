@@ -1,5 +1,8 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
+14.12.2026 12:57:41	Lindy Hybrid MinDisplayPort Kabel - 10 m	https://www.leteng.no/lindy/38480/lindy-hybrid-mindisplayport-kabel-10-m-avtagbare-kontakter-dp1-dot-4-hd-sort
+14.12.2026 12:55:57	Lindy Hybrid MinDisplayPort Kabel - 20 m	https://www.leteng.no/lindy/38481/lindy-hybrid-mindisplayport-kabel-20-m-avtagbare-kontakter-dp1-dot-4-hd-sort
 11.12.2026 13:51:57	HighSecLabs Secure IP Matrix Management	https://www.leteng.no/highseclabs/mck11ec-m/highseclabs-secure-ip-matrix-management-10gbps
+11.12.2026 12:33:20	Smartkeeper Pro USB Låsbar Minnepenn	https://www.leteng.no/smartkeeper/csk-om30-265gb/smartkeeper-pro-usb-l%c3%a5sbar-minnepenn-link-on-3-256gb
 11.12.2026 10:45:45	Smartkeeper Essential Mini HDMI - Grå	https://www.leteng.no/smartkeeper/hmd04pk-gy/smartkeeper-essential-mini-hdmi-gr%c3%a5-hdmi-l%c3%a5s-4stk--plus--n%c3%b8kkel
 11.12.2026 10:38:51	Smartkeeper Essential DP - Grå	https://www.leteng.no/smartkeeper/dl04pkgy/smartkeeper-essential-dp-gr%c3%a5-dp-port-l%c3%a5s-4stk--plus--n%c3%b8kkel-basic
 10.12.2026 14:31:27	HSL Secure Audio Isolator	https://www.leteng.no/highseclabs/fa10am-4/hsl-secure-audio-isolator-audio-diode-analog-til-analog
@@ -96,6 +99,3 @@
 23.09.2026 10:38:40	Planet Industri EtherCAT Mediakonverter	https://www.leteng.no/planet-technology-corp-dot-/iecc-210r/planet-industri-ethercat-mediakonverter-fiber--gt--kobber-ip30-din-40-75c
 21.09.2026 12:36:28	Palmer Audio USB-C media DI box	https://www.leteng.no/palmer-audio-tools/pspree/palmer-audio-usb-c-media-di-box-usb-c--gt--balanced-xlr
 17.09.2026 11:09:52	Aten KVM Switch 4-Port DP USB3 8K	https://www.leteng.no/aten/cs1944dpa-at-g/aten-kvm-switch-4-port-dp-usb3-8k-displayport-usb3-audio-4xkabel
-17.09.2026 10:50:30	Aten KVM Switch 2-Port DP USB3 8K	https://www.leteng.no/aten/cs1942dpa-at-g/aten-kvm-switch-2-port-dp-usb3-8k-displayport-usb3-audio-4xkabel
-17.09.2026 10:39:28	Aten KVM Switch 4-Port DP USB3 8K	https://www.leteng.no/aten/cs1924atc-at-g/aten-kvm-switch-4-port-dp-usb3-8k-displayport-usb3-audio-4xkabel
-17.09.2026 09:22:09	UTP Patch Cat.6 - 1,5 m Gul	https://www.leteng.no/act/ib8851/utp-patch-cat-dot-6-1-5-m-gul-nettverkskabel-250mhz-24awg

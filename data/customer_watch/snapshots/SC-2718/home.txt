@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -387,6 +387,34 @@ Precio
 Añadir al carrito
 Nuevo
  Vista rápida
+RG-CS65-24SFP/8GT4XS-D
+Switch de agregación Capa 3 24 SFP y 4 SFP+ 10G Ruijie Cybrey
+Ruijie Cybrey
+Switch agregación gestionable capa 3
+24 puertos SFP 1G (8 combo RJ45)
+4 uplinks SFP+ de 1G/2,5G/10G
+Alimenta. modular y redundante N+1
+Cybrey Cloud, eWeb y CLI
+Precio
+4.536,46 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CS65-12XS4VS2QXS-D
+Switch de núcleo Capa 3 con 12 SFP+, 4 SFP28 y 2 QSFP+ 40G Ruijie Cybrey
+Ruijie Cybrey
+Switch de núcleo/agregación capa 3
+12x SFP+ (1/2,5/10G), 4x SFP28
+2 QSFP+ 40G y hasta 600 Gbps
+Alimen. y ventilación redundantes N+1
+Cybrey Cloud, eWeb y CLI
+Precio
+4.230,17 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-CS62-48GT4XS
 Switch gestionable Capa 3 48 puertos Gb 4 SFP+ 10G Ruijie Cybrey
 Ruijie Cybrey
@@ -453,34 +481,6 @@ Apilamiento VSU de hasta 8 equipos
 Cybrey Cloud, eWeb y CLI
 Precio
 2.159,97 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS61-24GT4MS
-Switch gestionable de 24 puertos Gigabit y 4 SFP 2,5G Ruijie Cybrey
-Ruijie Cybrey
-Switch de acceso gestionable de capa 3
-24 p. GE de datos y 4 uplinks SFP 2,5G
-Sin PoE: para puestos y cámaras
-Apilamiento VSU de hasta 8 equipos
-Cybrey Cloud, eWeb y CLI
-Precio
-823,98 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS61-24GT4MS-P
-Switch gestionable PoE+ 24 puertos Gigabit y 4 SFP 2,5G Ruijie Cybrey
-Ruijie Cybrey
-Switch de acceso gestionable capa 3
-24 puertos GE con PoE+ de 370 W
-4 uplinks SFP de 1G/2,5G
-Apilamiento VSU de hasta 8 equipos
-Cybrey Cloud, eWeb y CLI
-Precio
-1.453,74 €
 
 Añadir al carrito
 Nuevo

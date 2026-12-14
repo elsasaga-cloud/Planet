@@ -1,4 +1,4 @@
-# SC-1613 origo-networks.ru · news_1 · https://origo-networks.ru/new/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1613 origo-networks.ru · news_1 · https://origo-networks.ru/new/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Продукты
 Коммутаторы
 Трансиверы и кабели

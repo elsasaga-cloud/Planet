@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.3892zł)
+Prices in zł (1 € = 4.3729zł)
 €
-Kč (1 € = 24.4933Kč)
-$ (1 € = 1.095$)
+Kč (1 € = 24.498Kč)
+$ (1 € = 1.0874$)
 Country of collecting the order Austria
 Belgium
 Bułgaria

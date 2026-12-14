@@ -1,4 +1,4 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
 10.12.2026 09:26:40	Austin Hughes IPDU 16A, 400V 3-fas, Blå	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_b/austin-hughes-ipdu-16a-400v-3-fas-bl%c3%a5-24xcombo-c13-c19-iec60309-3m
 10.12.2026 09:23:01	Austin Hughes IPDU 16A, 400V 3-fas, Red	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_r/austin-hughes-ipdu-16a-400v-3-fas-red-24xcombo-c13-c19-iec60309-3m
 04.12.2026 10:31:13	Enoc Koblings kit F1 / F3 / S1 Hvit	https://www.alcadon.no/enoc/58281/enoc-koblings-kit-f1-f3-s1-hvit-pakker-med-2-stk-festes-i-tak
@@ -69,7 +69,7 @@
 18.09.2026 11:51:18	Mikrotik Cloud Router Switch CRS804 DDQ	https://www.alcadon.no/industri-switch/crs804-4ddq-hrm/mikrotik-cloud-router-switch-crs804-ddq-4-port-400gbe-qsfp56-dd-with-routeros-l6
 07.09.2026 12:09:07	AFL Fiber Optic Loss Test Kit SM/MM	https://www.alcadon.no/afl/smlp8-04-plus/afl-fiber-optic-loss-test-kit-sm-mm-sm-plus-mm-lyskilde-sm-plus-mm-effektmeter-sc-pc
 02.09.2026 23:13:55	Enoc Gulvskap Sort 19" IP 54 Glassdør	https://www.alcadon.no/enoc/57651/enoc-gulvskap-sort-19-ip-54-glassd%c3%b8r-b-800-x-d-1200-x-h-2000-mm
+24.08.2026 12:42:19	ECS kabel U/UTP C6A LSZH 305m kartong	https://www.alcadon.no/ecs/utp6a-xg-kart/ecs-kabel-u-utp-c6a-lszh-305m-kartong-reelinbox
 18.08.2026 19:20:25	Triax Multiswitch TdSCR 5x12 S	https://www.alcadon.no/triax/318196/triax-multiswitch-tdscr-5x12-s-bruk-mot-sky-q
 18.08.2026 09:34:44	AH IPDU Vertikal Switched+Monitored, Blå	https://www.alcadon.no/austin-hughes/v18l13-6l19-en-3t-4/ah-ipdu-vertikal-switched-plus-monitored-bl%c3%a5-18xc13-plus-6xc19-16a-230v-1-fas-iec60309-3m
-18.08.2026 09:32:31	AH IPDU Vertikal Switched+Monitored, Rød	https://www.alcadon.no/austin-hughes/v18l13-6l19-en-3t-3/ah-ipdu-vertikal-switched-plus-monitored-r%c3%b8d-18xc13-plus-6xc19-16a-230v-1-fas-iec60309-3m
-18.08.2026 09:28:44	AH IPDU Vertikal Switched+Monitored, Blå	https://www.alcadon.no/austin-hughes/vp18l13-6l19-en-3t-4/ah-ipdu-vertikal
+18.08.2026 09:32:31	AH IPDU Vertikal Switched+Monitored, Rød	https://www.alcadon.no/austin-hughes/v18l13-6l19-en-3t-3/ah-ipdu-vertikal-switched-plus-monitored-r%c3%b8d-18xc13-plus-6xc19-16a-230v-1-fas-

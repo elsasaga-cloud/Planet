@@ -1,4 +1,4 @@
-# SB-602 ANIL · news_1 · https://aniltelekom.com/tr/haberler · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-602 ANIL · news_1 · https://aniltelekom.com/tr/haberler · fetched 2026-12-14T17:43:13Z · HTTP 200
 Anıl Telekom Haberler - Anıl Telekom
 Yükleniyor
 İletişim
@@ -144,7 +144,7 @@ E-posta Adresi
 Cep Telefon Numarası (Doğrulama SMS'i gönderilecek)
 Adres
 Katılımcı Sayısı
-Lütfen TELEFON simgesini işaretleyiniz
+Lütfen ARABA simgesini işaretleyiniz
 IDS - İnsan Doğrulama Sistemi
 Talep Gönder
 SMS Doğrulama

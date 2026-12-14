@@ -1,19 +1,19 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 4990 › Monitoring IP
-Zobacz całą kategorię (4990) →
-Kamery IP 3117 Kamery IP zewnętrzne 2647
+▾ Monitoring IP 5013 › Monitoring IP
+Zobacz całą kategorię (5013) →
+Kamery IP 3140 Kamery IP zewnętrzne 2650
 Kamery IP PTZ 486
 Kamery samochodowe 70
-Kamery IP fisheye 44
+Kamery IP fisheye 46
 Kamery IP mini/ukryte 65
-Kamery IP wewnętrzne 725
-Kamery IP wandaloodporne 1024
+Kamery IP wewnętrzne 726
+Kamery IP wandaloodporne 1023
 Rejestratory NVR 1239 AI 236
 PoE: tak 271
 PoE: Bez PoE 933
@@ -87,8 +87,8 @@ Manipulatory / klawiatury 97 Manipulatory LCD 62
 Manipulatory LED 34
 Manipulatory dotykowe 33
 Polecane Kamery IP Zestawy gotowe
-Wideodomofony i kontrola dostępu 970 › Wideodomofony i kontrola dostępu
-Zobacz całą kategorię (970) →
+Wideodomofony i kontrola dostępu 972 › Wideodomofony i kontrola dostępu
+Zobacz całą kategorię (972) →
 Wideodomofony IP/Wi-Fi 161 Stacje bramowe 92
 Monitory wewnętrzne 56
 Zestawy wideodomofonowe IP 25
@@ -98,17 +98,17 @@ Stacje bramowe 2-żyłowe 17
 Elektrozaczepy / zwory 96 Zwory elektromagnetyczne 32
 Zamki elektryczne 22
 Akcesoria montażowe do zamków 37
-Kontrola dostępu 732 Kontrolery dostępu 331
+Kontrola dostępu 734 Kontrolery dostępu 331
 Czytniki kart / breloków 240
 Karty / breloki / identyfikatory 101
 Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2712 › Akcesoria
-Zobacz całą kategorię (2712) →
-Dyski do monitoringu 208 Dyski HDD CCTV 51
-Dyski HDD do NVR/DVR 117
+Akcesoria 2721 › Akcesoria
+Zobacz całą kategorię (2721) →
+Dyski do monitoringu 209 Dyski HDD CCTV 51
+Dyski HDD do NVR/DVR 118
 Dyski do NAS / archiwizacji 72
 Karty pamięci microSD 18
 Okablowanie 95 Patchcordy 3
@@ -118,19 +118,19 @@ Kable koncentryczne 27
 Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
-Akcesoria pozostałe 327 Zobacz wszystkie →
+Akcesoria pozostałe 330 Zobacz wszystkie →
 Zasilanie CCTV 386 Akumulatory 89
 Zasilacze impulsowe 113
 Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 995 Uchwyty montażowe 682
+Montaż (uchwyty / puszki / obudowy) 996 Uchwyty montażowe 683
 Puszki montażowe 208
 Adaptery montażowe 376
-Obudowy kamer 172
+Obudowy kamer 173
 Maszty / wysięgniki 42
-Szafy RACK 289 Szafy RACK wiszące 104
+Szafy RACK 290 Szafy RACK wiszące 104
 Szafy RACK stojące 158
 Półki / organizery / patch panele 107
 Złącza i drobnica 320 Wtyki RJ45 12
@@ -139,12 +139,12 @@ Złącza BNC 35
 Przejściówki 63
 Gniazda / rozgałęźniki 14
 Drobne akcesoria instalacyjne 249
-Monitory i podgląd 153 Monitory CCTV 89
+Monitory i podgląd 155 Monitory CCTV 89
 Uchwyty do monitorów 26
-Monitory CCTV 24/7 60
+Monitory CCTV 24/7 62
 Monitory HDMI/VGA 112
 Atrapy kamer 10 Zobacz wszystkie →
-Obiektywy 50 Zobacz wszystkie →
+Obiektywy 51 Zobacz wszystkie →
 Polecane Kamery IP Zestawy gotowe
 Marki › Marki
 Zobacz wszystkich producentów →
@@ -169,9 +169,9 @@ FLIR 4
 Fujinon 3
 G
 Genway 33
-GeoVision 567
+GeoVision 566
 H
-Hanwha Techwin 1081
+Hanwha Techwin 1118
 Hikvision 1890
 L
 LC Security 1565
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 4990 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 970 Akcesoria 2712 Marki
+Monitoring IP 5013 Zestawy monitoringu 198 Monitoring analogowy 965 Alarmy 623 Wideodomofony i kontrola dostępu 972 Akcesoria 2721 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,7 +311,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-4990 produktów
+5013 produktów
 → Zestawy monitoringu
 198 produktów
 → Monitoring analogowy
@@ -319,40 +319,40 @@ Monitoring IP
 → Alarmy
 623 produktów
 → Wideodomofony i kontrola dostępu
-970 produktów
+972 produktów
 → Akcesoria
-2712 produktów
+2721 produktów
 → Marki
 →
 Świeżo na półkach
 Nowości
 Wszystkie nowości →
-geovision · ID 68522
-GV-GBLF2802-2F ★ 0.0 · 0 opinii
+hanwha-techwin · ID 68674
+TID-A800 ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-571,13 zł netto
+7922,46 zł netto
 Do koszyka ♡
 Dodaj do porównania
-geovision · ID 67586
-GV-GBLF2802 ★ 0.0 · 0 opinii
+hanwha-techwin · ID 68673
+BRC-RCK-CLIENT-4MO ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-516,00 zł netto
+34 305,17 zł netto
 Do koszyka ♡
 Dodaj do porównania
-geovision · ID 67562
-GV-GBLF4802-2F ★ 0.0 · 0 opinii
+hanwha-techwin · ID 68669
+LS24HG320EUXEN ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-810,55 zł netto
+1215,38 zł netto
 Do koszyka ♡
 Dodaj do porównania
-geovision · ID 67522
-GV-TBL2706 ★ 0.0 · 0 opinii
+hanwha-techwin · ID 68670
+LS27HG320EUXEN ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-451,50 zł netto
+1309,91 zł netto
 Do koszyka ♡
 Dodaj do porównania
 ◆ Doradca CTR

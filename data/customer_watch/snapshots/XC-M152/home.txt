@@ -1,4 +1,4 @@
-# XC-M152 Power Motion Sales Inc. · home · https://www.powermotionsales.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# XC-M152 Power Motion Sales Inc. · home · https://www.powermotionsales.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Power Motion | Industrial Automation Solutions Provider
 Skip to content
 @ Email or Call Us at: (800) 844-7879
@@ -39,17 +39,17 @@ SYSTEMS GROUP »
 Full-Service Solutions Provider
 Your fast-acting resource and partner for every step of the process in an ever-changing industry.
 ROBOTICS »
-Machine Vision Systems
+PLC Controllers
 Click for More Details
-Inductive Couplers
+Servo Motors
 Click for More Details
-Collaborative Robots
+Linear Motors
 Click for More Details
-Safety Relays
+I/O Master Blocks
 Click for More Details
-Safety Door Switches
+Wireless Push Buttons
 Click for More Details
-Laser Distance Sensors
+Condition Monitoring Systems
 Click for More Details
 What’s New
 Filter:

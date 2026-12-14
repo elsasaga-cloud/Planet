@@ -1,4 +1,4 @@
-# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Eurocam Güvenlik | Güvenlik Kameraları, CCTV & IP Kamera İthalatçısı
 Ürün ara
 ×
@@ -215,6 +215,16 @@ TAVAN TİPİ
 ANFİ
 Tümünü gör →
 ★★★★★
+Team Elite 256GB V30 A1 100MB/s MicroSD Hafıza Kartı (TEAUSDX256GIV30A103)
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: 256 GB V30
+Marka: Eurocam
+★★★★★
 6TB TOSHIBA 5400RPM S300 SATA3 256MB 7/24 HDWT860UZSVA
 Bayilere Özel
 −
@@ -305,384 +315,374 @@ Bayilere Özel
 Stok Kodu: EC-SL-AOV-6800
 Marka: EUROCAM
 ★★★★★
-Hikvision DS-7716NI-K4 16 Kanal NVR Kayıt Cihazı
+Hikvision DS-A81016S Network Depolama Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7716NI-K4
+Stok Kodu: DS-A81016S
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7716NI-I4 16 Kanal NVR Kayıt Cihazı
+Hikvision DS-A82024D Network Depolama Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7716NI-I4
+Stok Kodu: DS-A82024D
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-8616NI-K8 16 Kanal NVR Kayıt Cihazı
+Hikvision DS-2CE56C0T-IRMF Dahili 720P Mini IR Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-8616NI-K8
+Stok Kodu: DS-2CE56C0T-IRMF
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE2204IW-DE3 2MP IP Mini PTZ Kamera
+Hikvision DS-2CE12DFT-F 2MP ColorVu Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE2204IW-DE3
+Stok Kodu: DS-2CE12DFT-F
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE4215IW-DE 2MP IP IR PTZ Kamera
+Hikvision DS-2CE16H0T-ITPF 5MP Analog HD IR Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE4215IW-DE
+Stok Kodu: DS-2CE16H0T-ITPF
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE4225IW-DE(S5) 2MP IP PTZ Speed Dome Kamera
+Hikvision ICS50 Mifare Kart
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE4225IW-DE
+Stok Kodu: ICS50
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE5225IW-AE 2MP IP PTZ Speed Dome Kamera
+Hikvision LAS60-57CN-RJ45 Tek Port POE Güç Kaynağı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE5225IW-AE
+Stok Kodu: LAS60-57CN-RJ45
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE7230IW-AE 2MP IP PTZ Speed Dome Kamera
+Hikvision DS-1258ZJ Dome Kamera Duvara Montaj Aparatı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE7230IW-AE
+Stok Kodu: DS-1258ZJ
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2DE7430IW-AE 4MP IP PTZ Speed Dome Kamera
+Hikvision DS-1618ZJ PTZ Kamera Duvar Tipi Montaj Ayağı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DE7430IW-AE
+Stok Kodu: DS-1618ZJ
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1200KI Network Kontrol Klavyesi Keyboard
+Hikvision DS-2DY9250IAX-A 2MP 50X Network Lazer Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1200KI
+Stok Kodu: DS-2DY9250IAX-A
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1100KI Network Kontrol Klavyesi Keyboard
+Hikvision DS-6701HFI/HWI & DS-6704HFI/HWI & DS-6708HFI/HWI & DS-6716HFI/HWI Encoder
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1100KI
+Stok Kodu: DS-6701HFI/HWI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1005KI USB Kontrol Klavyesi Keyboard
+Hikvision DS-6904UDI 4 Kanal Dekoder
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1005KI
+Stok Kodu: DS-6904UDI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1006KI USB Kontrol Klavyesi Keyboard
+Hikvision DS-6908UDI 8 Kanal Dekoder
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1006KI
+Stok Kodu: DS-6908UDI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1602ZJ PTZ Kamera Montaj Ayağı
+Hikvision DS-6916UDI 16 Kanal Dekoder
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1602ZJ
+Stok Kodu: DS-6916UDI
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2CE56D0T-IT3F 2MP HD-TVI IR Dome Kamera
+Hikvision iDS-2CD6810F/C Kişi Sayma Kamerası
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2CE56D0T-IT3F
+Stok Kodu: iDS-2CD6810F/C
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7204HGHI-F1 4 Kanal DVR Kayıt Cihazı
+Hikvision HS-USB-M220/16G 16GB USB 2.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7204HGHI-F1
+Stok Kodu: HS-USB-M22016G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7204HQHI-K1 4 Kanal DVR Kayıt Cihazı
+Hikvision HS-USB-M220/32G 32GB USB 2.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7204HQHI-K1
+Stok Kodu: HS-USB-M22032G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7204HUHI-K1 4 Kanal DVR Kayıt Cihazı
+Hikvision HS-USB-M200/64G 64GB USB 2.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7204HUHI-K1
+Stok Kodu: HS-USB-M20064G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7204HTHI-K1 4 Kanal DVR Kayıt Cihazı
+Hikvision HS-USB3-M20016G 16GB USB 3.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7204HTHI-K1
+Stok Kodu: HS-USB3-M200
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-7208HTHI-K2 8 Kanal DVR Kayıt Cihazı
+Hikvision HS-USB3-M20032G 32GB USB 3.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-7208HTHI-K2
+Stok Kodu: HS-USB3-M20032G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2AE4225TI-D 2MP HD-TVI Speed Dome Kamera
+Hikvision HS-USB-M200/16G 16GB USB 2.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2AE4225TI-D
+Stok Kodu: HS-USB-M20016G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2AE4223TI-D 2MP HD-TVI Speed Dome Kamera
+Hikvision HS-USB-M200/32G 32GB USB 2.0 Bellek
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2AE4223TI-D
+Stok Kodu: HS-USB-M20032G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2AE5223TI-A 2MP HD-TVI Speed Dome Kamera
+Hikvision HS-TF-C1/8G MicroSD Card 8GB
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2AE5223TI-A
+Stok Kodu: HS-TF-C18G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2AE7230TI-A 2MP HD-TVI Speed Dome Kamera
+Hikvision HS-TF-C1/64G MicroSD Card 64GB
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2AE7230TI-A
+Stok Kodu: HS-TF-C164G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-1LN6-UU Network Kablosu
+Hikvision HS-TF-C1/128G MicroSD Card 128GB
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1LN6-UU
+Stok Kodu: HS-TF-C1128G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-3E0109P-E 8 Port Poe Switch
+Hikvision HS-TF-C1/16G MicroSD Card 16GB
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-3E0109P-E
+Stok Kodu: HS-TF-C116G
 Marka: HIKVISION
 ★★★★★
-Hikvision BLAZER EXPRESS/16 16 Kanal NVR Kayıt Cihazı
+Hikvision HS-TF-C1/32G MicroSD Card 32GB
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: BLAZEREXPRESS16
+Stok Kodu: HS-TF-C132G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-9632NI-I8 32 Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-E100/256G 256GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-9632NI-I8
+Stok Kodu: HS-SSD-E100256G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-9664NI-I8 64Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-C100/120G 120GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-9664NI-I8
+Stok Kodu: HS-SSD-C100120G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-9664NI-I16 64 Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-C100/480G 480GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-9664NI-I16
+Stok Kodu: HS-SSD-C100480G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-96128NI-I16 128 Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-C100/240G 240GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-96128NI-I16
+Stok Kodu: HS-SSD-C100240G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-96128NI-I24 128 Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-E100/128G 128GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-96128NI-I24
+Stok Kodu: HS-SSD-E100128G
 Marka: HIKVISION
 ★★★★★
-Hikvision iDS-9632NXI-I8/16S 32 Kanal NVR Kayıt Cihazı
+Hikvision HS-SSD-E100/512G 512GB SSD
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: iDS-9632NXI-I8/16S
+Stok Kodu: HS-SSD-E100512G
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-M5504HNI/GW/WI 4 Kanal Mobil NVR Kayıt Cihazı
+Hikvision DS-2PT5326IZ-DE PanoVu IP PTZ Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-M5504HNI/GW/WI
+Stok Kodu: DS-2PT5326IZ-DE
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-M5504HNI/GLF/WI EU 4 Kanal Mobil NVR Kayıt Cihazı
+Hikvision DS-1LN6-UE-W CAT-6 Network Kablosu
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-M5504HNI/GLF/WI
+Stok Kodu: DS-1LN6-UE-W
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2XM6612FWD-I 1.3 MP IP Mobil Kamera
+Hikvision DS-2CD2043G2-I 4MP IP IR Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2XM6612FWD-I
+Stok Kodu: DS-2CD2043G2-I
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-2XM6622FWD-I 2MP IP Mobil Kamera
+Hikvision DS-PWA32-H Kablosuz Alarm Kontrol Paneli
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2XM6622FWD-I
-Marka: HIKVISION
-★★★★★
-Hikvision DS-2CD6510D-IO 1.3 MP IP Mobil Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-2CD6510D-IO
+Stok Kodu: DS-PWA32-H
 Marka: HIKVISION
 ★★★★★
 EC-3400-GS 4MP SESLİ DUAL LED IP DOME KAMERA
@@ -895,4 +895,24 @@ Bayilere Özel
 Stok Kodu: EC-IPC-8250
 Marka: Eurocam
 ★★★★★
-EC-6920 4 MP IP STARLİGHT HOR
+EC-6920 4 MP IP STARLİGHT HORN BULLET IP KAMERA
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EC-6920
+Marka: EUROCAM
+★★★★★
+5 MEGAPİKSEL IP FULL COLOR İÇ ORTAM SESLİ DOME KAMERA
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EC-6420
+Marka: Eurocam
+★★★★★
+EC-IPC-632

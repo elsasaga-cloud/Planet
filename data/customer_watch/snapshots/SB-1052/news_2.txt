@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-14T17:43:13Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -70,7 +70,7 @@ Cikkszám: PW-VI1000STL
 Ár:
 28.500 Ft + ÁFA
 (36.195 Ft)
-2 db raktáron
+1 db raktáron
 db
 Kosárba
 Részletek

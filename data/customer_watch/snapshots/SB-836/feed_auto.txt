@@ -1,4 +1,13 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
+14.12.2026 13.04.09	Panel 1,5U med 12 stk LC/UPC+12 stk OM1	https://www.fiberworks.no/fiberworks-as/sp-fp15-kit12lcu12lc/panel-1-5u-med-12-stk-lc-upc-plus-12-stk-om1-dx-adapter-fiberhaler-installasjonsett
+14.12.2026 12.51.42	Panel 1,5U med 24 stk OM1+24 stk LC/UPC	https://www.fiberworks.no/fiberworks-as/sp-fp15-kit24lc24lcu/panel-1-5u-med-24-stk-om1-plus-24-stk-lc-upc-dx-adapter-fiberhaler-installasjonsett
+14.12.2026 12.23.48	Panel 1,5U med 48 stk OM1 fiberhaler	https://www.fiberworks.no/fiberworks-as/sp-fp15-kit-lcp-48/panel-1-5u-med-48-stk-om1-fiberhaler-dx-adapter-fiberhaler-installasjonsett
+14.12.2026 11.52.42	SFP28, 25GBASE-LR, DDM, 10km, Non-China	https://www.fiberworks.no/fiberworks-as/sfp28-lr-ncn-me/sfp28-25gbase-lr-ddm-10km-non-china-1310nm-7db-sm-mellanox
+14.12.2026 11.52.42	SFP28, 25GBASE-LR, DDM, 10km, Non-China	https://www.fiberworks.no/fiberworks-as/sfp28-lr-ncn-c/sfp28-25gbase-lr-ddm-10km-non-china-1310nm-7db-sm-cisco
+14.12.2026 11.52.41	SFP28, 25GBASE-LR, DDM, 10km, Non-China	https://www.fiberworks.no/fiberworks-as/sfp28-lr-ncn-u/sfp28-25gbase-lr-ddm-10km-non-china-1310nm-7db-sm-fiberworks
+14.12.2026 11.52.40	SFP28, 25GBASE-LR, DDM, 10km, Non-China	https://www.fiberworks.no/fiberworks-as/sfp28-lr-ncn/sfp28-25gbase-lr-ddm-10km-non-china-1310nm-7db-sm
+14.12.2026 10.37.34	QSFP28, 100GBASE-SR4, 4x25.8 Gbps, 100m	https://www.fiberworks.no/fiberworks-as/qsfp28-sr4-pa/qsfp28-100gbase-sr4-4x25-dot-8-gbps-100m-850nm-2db-mm-mpo8-palo-alto
+14.12.2026 09.43.03	QSFP28 to SFP28 converter	https://www.fiberworks.no/fiberworks-as/trx-qsfp28-sfp28-taa/qsfp28-to-sfp28-converter-100g-to-25g
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 10 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-10/fout-mm-mpo-apc16f-16xlc-pc-b-10-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 7 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-07/fout-mm-mpo-apc16f-16xlc-pc-b-7-m-50-om4-bif-base-12-erika-fiolett-elite
 09.12.2026 14.29.31	Fout MM MPO/APC16(f)-16xLC/PC B 5 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-mfb16lp-05/fout-mm-mpo-apc16f-16xlc-pc-b-5-m-50-om4-bif-base-12-erika-fiolett-elite
@@ -52,13 +61,4 @@
 24.11.2026 20.19.37	Slim Launch Fiber G.652D SC/APC-SC/UPC	https://www.fiberworks.no/fibernet/tm-slf-sm-15-sca-scu/slim-launch-fiber-g-dot-652d-sc-apc-sc-upc-m%c3%a5lesnor-150-meter
 24.11.2026 20.17.41	Futura Launch Fiber G.652D SC/APC-SC/UPC	https://www.fiberworks.no/fibernet/tm-blf-sm-15-sca-scu/futura-launch-fiber-g-dot-652d-sc-apc-sc-upc-150-meter-armoured-fibers
 24.11.2026 14.19.14	Preterm SM G8 AXAI LC/UPC-LC/UPC, 20 m	https://www.fiberworks.no/fiberworks-as/pk-y08tx-lcu-lcu-020/preterm-sm-g8-axai-lc-upc-lc-upc-20-m-9-os2-g-dot-657-dot-a1-900%c2%b5m-tails-l1-8m-0-3m
-20.11.2026 10.45.54	Miller FOJST Fiberoptisk jakkesplitter	https://www.fiberworks.no/ripley-tools-miller/sp-rip-fojst-12/miller-fojst-fiberoptisk-jakkesplitter-for-mikrokabel-diameter-%c3%b8-1-dot-2-1-dot-8-3-3-dot-mm
-19.11.2026 23.05.32	Fiberworks 16+1 ch. DWDM Mux+Demux, Low	https://www.fiberworks.no/fiberworks-as/f-dmux-16-plus-2-2136-mlu/fiberworks-16-plus-1-ch-dot--dwdm-mux-plus-demux-low-itu-ch-dot--21-36-100-ghz-1310-upg--and--mon-dot-
-19.11.2026 16.40.35	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-5760/fiberworks-4-ch-dot--compact-dwdm-oadm-c57-c60-drop-and-continue-900-um
-19.11.2026 16.40.35	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-5356/fiberworks-4-ch-dot--compact-dwdm-oadm-c53-c56-drop-and-continue-900-um
-19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-4952/fiberworks-4-ch-dot--compact-dwdm-oadm-c49-c52-drop-and-continue-900-um
-19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-4548/fiberworks-4-ch-dot--compact-dwdm-oadm-c45-c48-drop-and-continue-900-um
-19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-4144/fiberworks-4-ch-dot--compact-dwdm-oadm-c41-c44-drop-and-continue-900-um
-19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-3740/fiberworks-4-ch-dot--compact-dwdm-oadm-c37-c40-drop-and-continue-900-um
-19.11.2026 16.40.34	Fiberworks 4 ch. Compact DWDM OADM	https://www.fiberworks.no/fiberworks-as/f-cdoadm-4dc-o9-3336/fiberworks-4-ch-dot--compact-dwdm-oadm-c33-c36-drop-and-continue-900-um
-19.11.2026 16.40
+20.11.2026 10.45.54	Miller FOJST Fiberoptisk jakkesplitter	https://www.fiberworks.no/ripley-tools-miller/sp-rip-fojst-12/miller-fojst-fiberoptisk-jakkesplitter-for-

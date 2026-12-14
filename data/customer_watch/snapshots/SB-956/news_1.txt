@@ -1,4 +1,4 @@
-# SB-956 psaproducts.com.au · news_1 · https://www.psaproducts.com.au/news/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-956 psaproducts.com.au · news_1 · https://www.psaproducts.com.au/news/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 News | PSA Products
 Skip to content
 About PSA
@@ -29,6 +29,10 @@ Stockists
 Smoke Alarm Installs & Upgrades
 Search for:
 Image Without Border
+Interconnected Smoke Alarms: Wired vs Wireless for QLD Homes
+Interconnected smoke alarms sound when one detects smoke. They connect via wire, radio signal [...]
+13
+Nov
 QLD Smoke Alarm Laws for Landlords
 Choosing Smoke Alarms for a QLD Rental Property The appropriate smoke alarm depends on the [...]
 26
@@ -58,10 +62,6 @@ Feb
 Get Ahead of 2027 Smoke Alarm Law Changes – Be the Go-To Electrician!
 24
 Feb
-How to Maintain and Clean Your Smoke Alarm?
-Smoke alarms are your first line of defence in protecting your home and loved ones [...]
-24
-Jan
 1
 2
 3

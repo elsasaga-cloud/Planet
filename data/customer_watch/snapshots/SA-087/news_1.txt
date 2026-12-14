@@ -1,4 +1,4 @@
-# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-087 norelcosafecam.com · news_1 · https://www.nsidistribution.com/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
 NSI | Blog
 English
 Français
@@ -37,7 +37,6 @@ View Cart
 Checkout
 All Categories
 Access Control
-Cable & Installation
 Controllers & Panels
 Credentials
 Cards
@@ -74,7 +73,6 @@ Wireless Door & Window Sensors
 Expansion Modules
 Environmental & Life Safety Sensors
 Keypads & User Interfaces
-PROTEX
 Motion Detectors
 Wired Motion & Intrusion Sensors
 Wireless Motion & Intrusion Sensors
@@ -115,6 +113,8 @@ Reader/Access Control Cable
 CCTV Security
 Accessories
 Hard Drives
+Brackets & Back Boxes
+Miscellaneous Accessories
 Analog HD Surveillance
 Analog HD Cameras (TVI/CVI/AHD/CVBS)
 Analog HD Recorders
@@ -150,8 +150,6 @@ UNV Professional NVRs
 UNV Hyrbid Solutions
 UNV Decoders
 UNV Encoders
-Brackets & Back Boxes
-Miscellaneous Accessories
 Intercom/SIP Doorphones
 OEM HIKVISION VIDEO INTERCOM
 SIP Doorphones
@@ -225,7 +223,6 @@ Arylic
 Avaya / Nortel
 BDCOM
 Bogen
-Brackets & Back Boxes
 CDVI
 Connex
 Cooper B-Line

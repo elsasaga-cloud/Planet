@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,39 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Indoor
-PLANET WDAP-C5100BE: access point Wi-Fi 7 ceiling-mount dual band 5100 Mbps
-Esegui l'accesso per visualizzare i prezzi
-+
 L2+
-PLANET IGS-10020PT: switch industriale managed PoE+ 8 porte + 2 SFP 2.5G
+Planet IGS-10020MT: Switch Gigabit Managed 8 Porte 10/100/1000Base-T + 2 Porte SFP Ip30 Slim
 Esegui l'accesso per visualizzare i prezzi
 +
-Network Management
-Wireless Ap Managed Switch Con 8-Porte 10/100/1000T 802.3At Poe + 2-Porte 10G Sfp+
+10 GB
+10G Sfp+ Fiber Transceiver (Single-Mode, 1550Nm, Ddm -40 A 75°C) -60Km
 Esegui l'accesso per visualizzare i prezzi
 +
-2,5 GB
-2.5G Sfp Transceiver (Single Mode, 1310Nm, Ddm, -40 A 75°C) – 20Km
+UPS Third Power / Third Power Plus
+Eurogroup Third Power 1500: UPS 1500 VA / 1350 W | THPMM150010T
 Esegui l'accesso per visualizzare i prezzi
 +
-KVM Switch
-Switch KVM LCD 17″ 16 Porte VGA | Controllo Centralizzato fino a 256 Computer
+Bretelle Multimodali Zip Duplex 62,5/125 OM1
+Bretella Fibra OM1 LC-SC 2m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Injector
-PLANET UPOE-2400G: injector hub PoE++ 24 porte 802.3bt 800 W
+Esaurito
+Fire Protect OM4
+4Net Cavo fibra Fire Protect OM4 36 fibre armato LSZH B2ca | CF50BA36LSM4
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro LED / Micro LCD
-Eurogroup Micro 650: UPS 650 VA / 360 W | MCRMM065010T
+Esaurito
+Armadi 600x600
+Armadio Rack a Pavimento 42U 600×600 Porta Grigliata Alta Densità Monoanta | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Panel 19"
-Pannello Permutazione 25 Porte Utp Per Isdn Cat.3 Con Porte Rj45 8P8C Krone Idc 19” 1U
+UPS Micro Multi
+Eurogroup Micro Multi 750: UPS 750 VA / 450 W | MCMMM075010T
+Esegui l'accesso per visualizzare i prezzi
++
+Esaurito
+Unmanaged
+Planet IGS-800T-PN: switch industriale PROFINET 8 porte Gigabit IP30
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

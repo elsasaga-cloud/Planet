@@ -1,175 +1,296 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 WiFi Routers
+WiFi & Home Networking
 Wired Routers & Gateways
 Core Routers
-Alarms & Security
-LTE Routers
-Firewalls
-WiFi Mesh Systems
-WiFi Range Extenders
-WiFi & Home Networking
-Dash Cameras & Displays
 Ceiling Access Points
 Routers & Firewalls
-Fibre Networking
+Firewalls
+Wireless Networking (ISP)
 Wall & In-Wall Access Points
 Outdoor Access Points
-Audio Visual
-Switching
-Power & UPS
-Wireless Networking (ISP)
-Installation Essentials
-IP Surveillance
-VoIP
 Structured Cabling
-Software
-Deals and Clearance Items
+LTE Routers
+Switching
+WiFi Mesh Systems
+Dash Cameras & Displays
+Fibre Networking
+WiFi Range Extenders
+IP Surveillance
+Alarms & Security
+Power & UPS
+VoIP
+Audio Visual
+Installation Essentials
 New Arrivals
+Deals and Clearance Items
+Software
 Search Login/Register
 0
 Login/Register
 Product category All categories
 WiFi Routers
+WiFi & Home Networking
 Wired Routers & Gateways
 Core Routers
-Alarms & Security
-LTE Routers
-Firewalls
-WiFi Mesh Systems
-WiFi Range Extenders
-WiFi & Home Networking
-Dash Cameras & Displays
 Ceiling Access Points
 Routers & Firewalls
-Fibre Networking
+Firewalls
+Wireless Networking (ISP)
 Wall & In-Wall Access Points
 Outdoor Access Points
-Audio Visual
-Switching
-Power & UPS
-Wireless Networking (ISP)
-Installation Essentials
-IP Surveillance
-VoIP
 Structured Cabling
-Software
-Deals and Clearance Items
+LTE Routers
+Switching
+WiFi Mesh Systems
+Dash Cameras & Displays
+Fibre Networking
+WiFi Range Extenders
+IP Surveillance
+Alarms & Security
+Power & UPS
+VoIP
+Audio Visual
+Installation Essentials
 New Arrivals
+Deals and Clearance Items
+Software
 Search
 Home
 Products
 WiFi & Home Networking
+Routers & Firewalls
 Wireless Networking (ISP)
 Structured Cabling
 Switching
+Fibre Networking
 IP Surveillance
 Alarms & Security
-Fibre Networking
 Power & UPS
 VoIP
 Audio Visual
 Installation Essentials
-Deals and more
-WiFi Routers Show All
-Ceiling Access Points Show All
-Wall & In-Wall Access Points Show All
-Outdoor Access Points Show All
-Wired Routers & Gateways Show All
-Core Routers Show All
-Firewalls Show All
-LTE Routers Show All
-WiFi Mesh Systems Show All
-WiFi Range Extenders Show All
-USB WiFi Adapters Show All
-Shop All Wifi & Home Networking
-Products
-Sector APs & Base Stations Show All
-CPE & Client Radios Show All
-Point-to-Point Links Show All
-Antennas Show All
-Antenna Accessories Show All
-LTE & 5G Show All
-Shop All Wireless Networking (ISP)
-Products
-Network Cable Show All
-Network Cabinets & Racks Show All
-Cabinet Accessories Show All
-Patch Panels Show All
-Patch Cords & Flyleads Show All
-Connectors & Boots Show All
-Keystones, Faceplates & Surface Boxes Show All
-Trunking & Cable Management Show All
-Shop All Structured Cabling
-Products
-Unmanaged Switches Show All
-Managed Switches Show All
-PoE Switches Show All
-Aggregation & Fibre Switches Show All
-PoE Extenders Show All
-Shop All Switching
-Products
-WiFi & 4G Cameras Show All
-PoE Cameras Show All
-Security Camera Kits Show All
-NVR & Home Hubs Show All
-Camera Brackets & Enclosures Show All
-Camera Accessories Show All
-Doorbells & Intercoms Show All
-Shop All IP Surveillance Products
-Hubs & Kits Show All
-Keypads & Buttons Show All
-Motion Detectors Show All
-Door, Glass Break & Fire Detectors Show All
-Sirens Show All
-Range Extenders Show All
-Relays, Modules & Accessories Show All
-Shop All Alarm
-Products
-SFP Modules Show All
-DAC & AOC Cables Show All
-OLTs Show All
-ONUs / ONTs Show All
-Fibre Media Converters Show All
-Drop Cables & Kits Show All
-Patch Cords & Pigtails Show All
-Splitters Show All
-Connectors & Couplers Show All
-Termination Boxes & Panels Show All
-Fibre Tools & Test Equipment Show All
-Shop All Fibre Networking Products
-UPS & Batteries Show All
-DC Cables & Connectors Show All
-Multi-Plugs Show All
-Extension & Power Cords Show All
-Power Supplies & Adaptors Show All
-PoE Injectors Show All
-PoE Splitters & Converters Show All
-Shop All Power & UPS Products
-Desk IP Phones Show All
-Cordless & DECT Phones Show All
-Doorbells & Intercoms Show All
-Shop All VoIP Products
-HDMI Cables Show All
-HDMI Fibre Cables Show All
-HDMI Extenders Show All
-HDMI Splitters & Switches Show All
-HDMI Adapters & Converters Show All
-Dash Cameras & Displays Show All
-Shop All Audio Visual Products
-Crimping & Termination Tools Show All
-Testers & Meters Show All
-Tool Kits & Hand Tools Show All
-Brackets Show All
-Masts & Poles Show All
-Fixings & Consumables Show All
-Shop All Installation Essentials Products
-Software Show All
-Deals and Clearance Items Show All
-New Arrivals Show All
-Shop All Products
+Deals & New Arrivals
+WiFi & Home Networking Shop all WiFi & Home Networking 107
+WiFi Routers 33
+Ceiling Access Points 21
+Wall & In-Wall Access Points 5
+Outdoor Access Points 12
+LTE Routers 13
+WiFi Mesh Systems 15
+WiFi Range Extenders 5
+USB WiFi Adapters 5
+Shop by brand
+Cudy
+WiFi Mesh Systems 12
+WiFi Routers 6
+LTE Routers 3
+MikroTik
+WiFi Routers 13
+LTE Products 6
+Access Points (cAP & wAP) 5
+Ruijie/Reyee
+Access Points (RAP Series) 14
+Home Routers (EW Series) 7
+Range Extenders & Mesh Units 1
+Ubiquiti
+UniFi Access Points 16
+Tenda
+WiFi Routers 4
+WiFi Mesh Systems 3
+LTE Routers 2
+Routers & Firewalls Shop all Routers & Firewalls 44
+Wired Routers & Gateways 32
+Core Routers 5
+Firewalls 7
+Shop by brand
+Ruijie/Reyee
+Gateway Routers (EG Series) 9
+Firewalls 7
+MikroTik
+Ethernet Routers 10
+Cloud Core Routers (CCR) 5
+Ubiquiti
+UniFi Gateways 9
+UISP Wired 3
+Cudy
+Wired Routers 1
+Wireless Networking (ISP) Shop all Wireless Networking (ISP) 97
+Sector APs & Base Stations 15
+CPE & Client Radios 26
+Point-to-Point Links 23
+Antennas 25
+Antenna Accessories 6
+LTE & 5G 10
+Shop by brand
+Ubiquiti
+UISP Wireless 14
+UISP Antennas 11
+UISP Wave 60GHz 7
+MikroTik
+5GHz Wireless (ISP) 11
+LTE Products 10
+60GHz Wireless (ISP) 4
+Ruijie/Reyee
+Wireless Bridges (AirMetro) 6
+Wireless Bridges (EST Series) 5
+Mimosa
+Antennas 5
+WiFi 6 (C6x / C6x LE / B6x) 3
+WiFi 5 (C5x / C5c) 1
+UltraLAN
+Antennas 5
+Structured Cabling Shop all Structured Cabling 135
+Network Cable 24
+Network Cabinets & Racks 32
+Cabinet Accessories 29
+Patch Panels 5
+Patch Cords & Flyleads 3
+Connectors & Boots 19
+Keystones, Faceplates & Surface Boxes 8
+Trunking & Cable Management 15
+Shop by brand
+UltraLAN
+Cabinets & Racks 37
+Structured Cabling Products 35
+Cabinet Accessories 30
+Switching Shop all Switching 129
+Unmanaged Switches 19
+Managed Switches 18
+PoE Switches 73
+Aggregation & Fibre Switches 13
+PoE Extenders 8
+Shop by brand
+Ruijie/Reyee
+Switches 35
+Ubiquiti
+UniFi Switches 24
+UltraLAN
+Switches 18
+PoE Extender Switches 3
+MikroTik
+Cloud Router Switches (CRS) 12
+Cloud Smart Switches (CSS) 8
+Cudy
+Switches 14
+Tenda
+Switches 7
+Fibre Networking Shop all Fibre Networking 149
+SFP Modules 33
+DAC & AOC Cables 10
+OLTs 6
+ONUs / ONTs 6
+Fibre Media Converters 3
+Drop Cables & Kits 17
+Patch Cords & Pigtails 33
+Splitters 12
+Connectors & Couplers 9
+Termination Boxes & Panels 5
+Fibre Tools & Test Equipment 16
+Shop by brand
+UltraLAN
+Fibre Products 98
+Consumables 4
+ONUs / ONTs 3
+Optcore
+SFP Modules 11
+Fiber Flyleads 7
+DACs 5
+Ubiquiti
+UISP Fibre 11
+Ruijie/Reyee
+e-Lighten Fibre 6
+IP Surveillance Shop all IP Surveillance 62
+WiFi & 4G Cameras 17 New
+PoE Cameras 22 New
+Security Camera Kits 2
+NVR & Home Hubs 5
+Camera Brackets & Enclosures 11
+Camera Accessories 1
+Doorbells & Intercoms 4 New
+Shop by brand
+Reolink
+PoE Cameras 20
+WiFi Cameras 18
+Accessories 13
+Ubiquiti
+UniFi Protect 5
+Fanvil
+Intercoms & Doorbells 1
+Alarms & Security Shop all Alarms & Security 40
+Hubs & Kits 5
+Keypads & Buttons 8 New
+Motion Detectors 11 New
+Door, Glass Break & Fire Detectors 6 New
+Sirens 3
+Range Extenders 3
+Relays, Modules & Accessories 4
+Power & UPS Shop all Power & UPS 75
+UPS & Batteries 10
+DC Cables & Connectors 8
+Multi-Plugs 11
+Extension & Power Cords 11
+Power Supplies & Adaptors 11
+PoE Injectors 19
+PoE Splitters & Converters 11
+Shop by brand
+UltraLAN
+Multi Plugs 10
+PoE Splitters 8
+Mini UPS Series (MUPS) 6
+Ubiquiti
+PoE injectors 6
+MikroTik
+Brackets & Accessories 5
+Mimosa
+Accessories 1
+VoIP Shop all VoIP 14
+Desk IP Phones 6
+Cordless & DECT Phones 5
+Doorbells & Intercoms 4 New
+Shop by brand
+Fanvil
+Wired IP Phones 6
+Wireless IP Phones 4
+Intercoms & Doorbells 1
+Audio Visual Shop all Audio Visual 34
+HDMI Cables 9
+HDMI Fibre Cables 5
+HDMI Extenders 8
+HDMI Splitters & Switches 4
+HDMI Adapters & Converters 5
+Dash Cameras & Displays 3
+Shop by brand
+DTECH
+HDMI Cables 7
+HDMI Extenders 6
+HDMI Fibre Cables 4
+Axxe
+Cables 3
+Dash Cameras 3
+Installation Essentials Shop all Installation Essentials 80
+Crimping & Termination Tools 13
+Testers & Meters 10
+Tool Kits & Hand Tools 14
+Brackets 30
+Masts & Poles 6
+Fixings & Consumables 7
+Shop by brand
+UltraLAN
+Tools & Tool Kits 27
+Brackets 10
+Consumables 3
+UF-Tools
+Screwdrivers & Tool Sets 7
+Ratchet Sets 3
+Miscellaneous Tools 2
+Deals & New Arrivals Shop all Deals & New Arrivals 41
+New Arrivals 12
+Deals and Clearance Items 25
+Software 4
 Brands
 AJAX
 Axxe
@@ -270,10 +391,10 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
+Ubiquiti UniFi Protect 6 products
 Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products
-Ubiquiti UniFi Protect 6 products
 Ubiquiti UniFi Access Points 16 products
 Ubiquiti UniFi Switches 25 products
 Ubiquiti UniFi Gateways 9 products
@@ -324,148 +445,96 @@ Shop All
 Home
 Products
 WiFi & Home Networking
+Routers & Firewalls
 Wireless Networking (ISP)
 Structured Cabling
 Switching
+Fibre Networking
 IP Surveillance
 Alarms & Security
-Fibre Networking
 Power & UPS
 VoIP
 Audio Visual
 Installation Essentials
-Deals and more
-WiFi Routers Show All
-Ceiling Access Points Show All
-Wall & In-Wall Access Points Show All
-Outdoor Access Points Show All
-Wired Routers & Gateways Show All
-Core Routers Show All
-Firewalls Show All
-LTE Routers Show All
-WiFi Mesh Systems Show All
-WiFi Range Extenders Show All
-USB WiFi Adapters Show All
-Shop All Wifi & Home Networking
-Products
-Sector APs & Base Stations Show All
-CPE & Client Radios Show All
-Point-to-Point Links Show All
-Antennas Show All
-Antenna Accessories Show All
-LTE & 5G Show All
-Shop All Wireless Networking (ISP)
-Products
-Network Cable Show All
-Network Cabinets & Racks Show All
-Cabinet Accessories Show All
-Patch Panels Show All
-Patch Cords & Flyleads Show All
-Connectors & Boots Show All
-Keystones, Faceplates & Surface Boxes Show All
-Trunking & Cable Management Show All
-Shop All Structured Cabling
-Products
-Unmanaged Switches Show All
-Managed Switches Show All
-PoE Switches Show All
-Aggregation & Fibre Switches Show All
-PoE Extenders Show All
-Shop All Switching
-Products
-WiFi & 4G Cameras Show All
-PoE Cameras Show All
-Security Camera Kits Show All
-NVR & Home Hubs Show All
-Camera Brackets & Enclosures Show All
-Camera Accessories Show All
-Doorbells & Intercoms Show All
-Shop All IP Surveillance Products
-Hubs & Kits Show All
-Keypads & Buttons Show All
-Motion Detectors Show All
-Door, Glass Break & Fire Detectors Show All
-Sirens Show All
-Range Extenders Show All
-Relays, Modules & Accessories Show All
-Shop All Alarm
-Products
-SFP Modules Show All
-DAC & AOC Cables Show All
-OLTs Show All
-ONUs / ONTs Show All
-Fibre Media Converters Show All
-Drop Cables & Kits Show All
-Patch Cords & Pigtails Show All
-Splitters Show All
-Connectors & Couplers Show All
-Termination Boxes & Panels Show All
-Fibre Tools & Test Equipment Show All
-Shop All Fibre Networking Products
-UPS & Batteries Show All
-DC Cables & Connectors Show All
-Multi-Plugs Show All
-Extension & Power Cords Show All
-Power Supplies & Adaptors Show All
-PoE Injectors Show All
-PoE Splitters & Converters Show All
-Shop All Power & UPS Products
-Desk IP Phones Show All
-Cordless & DECT Phones Show All
-Doorbells & Intercoms Show All
-Shop All VoIP Products
-HDMI Cables Show All
-HDMI Fibre Cables Show All
-HDMI Extenders Show All
-HDMI Splitters & Switches Show All
-HDMI Adapters & Converters Show All
-Dash Cameras & Displays Show All
-Shop All Audio Visual Products
-Crimping & Termination Tools Show All
-Testers & Meters Show All
-Tool Kits & Hand Tools Show All
-Brackets Show All
-Masts & Poles Show All
-Fixings & Consumables Show All
-Shop All Installation Essentials Products
-Software Show All
-Deals and Clearance Items Show All
-New Arrivals Show All
-Shop All Products
-Brands
-AJAX
-Axxe
+Deals & New Arrivals
+WiFi & Home Networking Shop all WiFi & Home Networking 107
+WiFi Routers 33
+Ceiling Access Points 21
+Wall & In-Wall Access Points 5
+Outdoor Access Points 12
+LTE Routers 13
+WiFi Mesh Systems 15
+WiFi Range Extenders 5
+USB WiFi Adapters 5
+Shop by brand
 Cudy
-DTECH
-Fanvil
-GOLF
+WiFi Mesh Systems 12
+WiFi Routers 6
+LTE Routers 3
 MikroTik
-Mimosa
-Optcore
-Reolink
-Reyee / Ruijie
-Tenda
+WiFi Routers 13
+LTE Products 6
+Access Points (cAP & wAP) 5
+Ruijie/Reyee
+Access Points (RAP Series) 14
+Home Routers (EW Series) 7
+Range Extenders & Mesh Units 1
 Ubiquiti
-UF-Tools
+UniFi Access Points 16
+Tenda
+WiFi Routers 4
+WiFi Mesh Systems 3
+LTE Routers 2
+Routers & Firewalls Shop all Routers & Firewalls 44
+Wired Routers & Gateways 32
+Core Routers 5
+Firewalls 7
+Shop by brand
+Ruijie/Reyee
+Gateway Routers (EG Series) 9
+Firewalls 7
+MikroTik
+Ethernet Routers 10
+Cloud Core Routers (CCR) 5
+Ubiquiti
+UniFi Gateways 9
+UISP Wired 3
+Cudy
+Wired Routers 1
+Wireless Networking (ISP) Shop all Wireless Networking (ISP) 97
+Sector APs & Base Stations 15
+CPE & Client Radios 26
+Point-to-Point Links 23
+Antennas 25
+Antenna Accessories 6
+LTE & 5G 10
+Shop by brand
+Ubiquiti
+UISP Wireless 14
+UISP Antennas 11
+UISP Wave 60GHz 7
+MikroTik
+5GHz Wireless (ISP) 11
+LTE Products 10
+60GHz Wireless (ISP) 4
+Ruijie/Reyee
+Wireless Bridges (AirMetro) 6
+Wireless Bridges (EST Series) 5
+Mimosa
+Antennas 5
+WiFi 6 (C6x / C6x LE / B6x) 3
+WiFi 5 (C5x / C5c) 1
 UltraLAN
-Yeelight
-Hubs & Kits 5 products
-Keypads & Buttons 8 products
-Motion Detectors 11 products
-Sirens 3 products
-Range Extenders 3 products
-Relays, Modules & Accessories 4 products
-Shop All AJAX Products
-Axxe Dash Cameras 3 products
-Axxe Cables 4 products
-Shop All Axxe Products
-Cudy Access Points 2 products
-Cudy WiFi Routers 6 products
-Cudy LTE Routers 3 products
-Cudy Wired Routers 1 products
-Cudy WiFi Mesh Systems 12 products
-Cudy WiFi Range Extenders 3 products
-Cudy USB Adapters 2 products
-Cudy Switches 14 products
-Shop All Cudy Products
-DTECH HDMI Extenders 6 pr
+Antennas 5
+Structured Cabling Shop all Structured Cabling 135
+Network Cable 24
+Network Cabinets & Racks 32
+Cabinet Accessories 29
+Patch Panels 5
+Patch Cords & Flyleads 3
+Connectors & Boots 19
+Keystones, Faceplates & Surface Boxes 8
+Trunking & Cable Management 15
+Shop by brand
+UltraLAN
+Cabinets & Ra

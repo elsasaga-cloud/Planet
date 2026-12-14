@@ -1,4 +1,4 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik Network Equipment | Baltic Networks
@@ -16,6 +16,7 @@ Consumables
 Enclosures
 Extend Protection Plan
 Extend Shipping Contract
+Fee
 Fee Placeholder
 Fiber
 Gigabit Copper
@@ -394,156 +395,160 @@ View All
 Shop
 Ubiquiti
 View All
-Ubiquiti UniFi Enterprise Campus 48 PoE Switch, 2150W [ECS-48-PoE]
+Ubiquiti airMAX LiteBeam Gen 2 5AC CPE US [LBE-5AC-Gen2-US]
 Original price
-$3,499.00
+$65.00
 -
 Original price
-$3,499.00
+$65.00
 Original price
-$3,499.00
+$65.00
 -
-$3,499.00
+$65.00
 Current price
-$3,499.00
+$65.00
 | /
-The Ubiquiti UniFi Enterprise Campus 48 PoE Switch [ECS-48-PoE] is an enterprise-grade, Layer 3 Etherlighting™ PoE switch with (16) 2.5 GbE PoE+++,...
+The Ubiquiti Networks LBE-5AC-Gen2 is a 802.11ac LiteBeam CPE. It uses 5GHz frequencies with a 23dBi, and utilizes the new UMobile app for easy set...
 View full details
-Ubiquiti UniFi Enterprise Audio/Video Fiber [EAV-Fiber]
+Ubiquiti UniFi Ethernet Surge Protector Gen 2 [ETH-SP-G2]
 Original price
-$2,999.00
+$12.50
 -
 Original price
-$2,999.00
+$12.50
 Original price
-$2,999.00
+$12.50
 -
-$2,999.00
+$12.50
 Current price
-$2,999.00
+$12.50
 | /
-The Ubiquiti UniFi Enterprise Audio/Video Fiber [EAV-Fiber] is an Enterprise Audio/Video switch with (20) 10G SFP+ and (2) 100G QSFP28 uplinks. Sup...
+The Ethernet Surge Protector [ETH-SP-G2] is an ESD protection for outdoor high-speed networks.
+Protects outdoor Ethernet devices
+(2) Passive, surge...
 View full details
-Ubiquiti UniFi Pro XG Aggregation [USW-Pro-XG-Aggregation]
+Ubiquiti airFiber 5XHD 5GHz PTP LTU - half link (US Version) [AF-5XHD-US]
 Original price
-$2,499.00
+$429.00
 -
 Original price
-$2,499.00
+$429.00
 Original price
-$2,499.00
+$429.00
 -
-$2,499.00
+$429.00
 Current price
-$2,499.00
+$429.00
 | /
-The Ubiquiti UniFi Pro XG Aggregation [USW-Pro-XG-Aggregation] is a professional-grade 32-port, Layer 3 Etherlighting™ switch for high-capacity 25G...
+The Ubiquiti airFiber 5XHD is a true 1Gbps+ spectrally efficient, noise resilient PTP technology specifically designed for WISP’s.Ubiquiti’s airFib...
 View full details
-Ubiquiti UniFi Enterprise Campus 24 PoE Switch, 1050W [ECS-24-PoE]
+Ubiquiti UISP Pro CAT5e 24 AWG Outdoor Cable (1000 ft) [UISP-Cable-Pro]
 Original price
-$2,499.00
+$135.00
 -
 Original price
-$2,499.00
+$135.00
 Original price
-$2,499.00
+$135.00
 -
-$2,499.00
+$135.00
 Current price
-$2,499.00
+$135.00
 | /
-The Ubiquiti UniFi Enterprise Campus 24 PoE Switch [ECS-24-PoE] is an enterprise-grade, Layer 3 Etherlighting™ PoE switch with (8) 2.5 GbE PoE+++, ...
+The UISP-Cable-Pro is a Category 5e cable with a highly insulating, weatherproof jacket that prevents damage from rain, snow, and other extreme cli...
 View full details
-Ubiquiti UISP Fiber OLT XGS [UISP-FIBER-OLT-XGS]
+Ubiquiti PowerBeam Gen 2 ISO 5 GHz ac bridge US [PBE-5AC-ISO-GEN2-US]
 Original price
-$2,499.00
+$135.00
 -
 Original price
-$2,499.00
+$135.00
 Original price
-$2,499.00
+$135.00
 -
-$2,499.00
+$135.00
 Current price
-$2,499.00
+$135.00
 | /
-The Ubiquiti UISP Fiber OLT XGS [UISP-FIBER-OLT-XGS] is an eight-port optical line terminal that can deliver 10 Gbps uplink/downlink speeds to over...
+The Ubiquiti PowerBeam 5AC Gen 2 [PBE-5AC-ISO-GEN2-US] supports up to 450+ Mbps real TCP/IP throughput and features improved surge protection. It h...
 View full details
-Ubiquiti UniFi E7 Audience Access Point US [E7-Audience-US]
+Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra]
 Original price
-$1,999.00
+$129.00
 -
 Original price
-$1,999.00
+$129.00
 Original price
-$1,999.00
+$129.00
 -
-$1,999.00
+$129.00
 Current price
-$1,999.00
+$129.00
 | /
-The Ubiquiti UniFi E7 Audience Access Point US [E7-Audience-US] is an enterprise-grade, indoor/outdoor access point designed for high-density envir...
+The Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra] is a powerful and compact multi-WAN UniFi Cloud Gateway with a full suite of advanced routing an...
 View full details
-Ubiquiti UniFi E7 Audience Indoor Access Point (US) [E7-Audience-Indoor-US]
+Ubiquiti airMAX LiteAP Access Point (US) [LAP-120-US]
 Original price
-$1,999.00
+$89.00
 -
 Original price
-$1,999.00
+$89.00
 Original price
-$1,999.00
+$89.00
 -
-$1,999.00
+$89.00
 Current price
-$1,999.00
+$89.00
 | /
-The Ubiquiti UniFi E7 Audience Indoor Access Point (US) [E7-Audience-Indoor-US] is an enterprise-grade access point designed for high-density envir...
+The LiteAP ac [LAP-120-US] is the latest evolution of a lightweight and compact, outdoor wireless broadband product from Ubiquiti Networks. It was ...
 View full details
-Ubiquiti UniFi Gateway Enterprise [UXG-Enterprise]
+Ubiquiti Window / Wall Mount for Nanostation [NS-WM]
 Original price
-$1,999.00
+$19.00
 -
 Original price
-$1,999.00
+$19.00
 Original price
-$1,999.00
+$19.00
 -
-$1,999.00
+$19.00
 Current price
-$1,999.00
+$19.00
 | /
-The Ubiquiti UniFi Gateway Enterprise [UXG-Enterprise]is a 25G independent gateway with multi-WAN load balancing, 12.5 Gbps IPS routing, and redund...
+The Ubiquiti [NS-WM] is a window/wall mount for NanoStationM airMAX devices.Compatibility: NSM2, NSM5The Ubiquiti NanoStation sold separately.
+Ubiquiti airMAX PowerBeam 5AC 500 Bridge (US) [PBE-5AC-500-US]
+Original price
+$159.00
+Original price
+$159.00
+-
+Original price
+$159.00
+Original price
+$159.00
+Current price
+$79.00
+-
+$79.00
+Current price
+$79.00
+| /
+The Ubiquiti airMAX PowerBeam 5AC 500 mm Bridge US [PBE-5AC-500-US] is a 5 GHz WiFi antenna with a 450+ Mbps Real TCP/IP throughput rate.Using airM...
 View full details
-Ubiquiti UFiber 8-Port GPON OLT w/ 2 SFP+ Ports [UF-OLT]
+Ubiquiti airMAX PowerBeam 5AC 620 Bridge US [PBE-5AC-620-US]
 Original price
-$1,799.00
+$219.00
 -
 Original price
-$1,799.00
+$219.00
 Original price
-$1,799.00
+$219.00
 -
-$1,799.00
+$219.00
 Current price
-$1,799.00
+$219.00
 | /
-Ubiquiti Networks UFiber OLT has (8) GPON ports and can support up to 1024 concurrent clients with 20km physical links. Two SFP+ ports provide 10G ...
-View full details
-Ubiquiti UniFi Enterprise 48 PoE Switch [USW-Enterprise-48-PoE]
-Original price
-$1,599.00
--
-Original price
-$1,599.00
-Original price
-$1,599.00
--
-$1,599.00
-Current price
-$1,599.00
-| /
-The Ubiquiti UniFi Enterprise 48 PoE Switch [USW-Enterprise-48-PoE] is a 48-port, Layer 3 switch with 2.5 GbE PoE+ output.
-320 Gb/s Switching Capa...
+The Ubiquiti airMAX PowerBeam 5AC 620 Bridge US [PBE-5AC-620-US] is a 5 GHz WiFi antenna with a 450+ Mbps Real TCP/IP throughput rate.Note. This pr...
 View full details
 Ubiquiti Picks
 Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra]
@@ -595,4 +600,13 @@ Ubiquiti UniFi U7 Lite Access Point US [U7-Lite-US]
 Original price
 $99.00
 -
-Or
+Original price
+$99.00
+Original price
+$99.00
+-
+$99.00
+Current price
+$99.00
+| /
+The Ubiquiti UniF

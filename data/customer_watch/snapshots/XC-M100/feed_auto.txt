@@ -1,4 +1,6 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-13T16:14:58Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
+14.12.2026 10:45:59	FLUKE-802EN, vibrasjonsteste, for APAC,	https://www.adeptor.no/fluke/fluke-802en/fluke-802en-vibrasjonsteste-for-apac--for-emea
+14.12.2026 10:13:36	Fluke USB Wifi Adatpter, RTL8188EUS	https://www.adeptor.no/fluke/usb-wifi-adapter/fluke-usb-wifi-adatpter-rtl8188eus-cf-wu810n
 11.12.2026 13:17:14	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0002/chalmit-driverassembly-3h-for-pr4b-prrb-02l-em
 11.12.2026 13:16:09	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0004/chalmit-driverassembly-3h-for-pr4b-prrb-05l-em
 11.12.2026 13:13:41	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0006/chalmit-driverassembly-3h-for-pr4b-prrb-07l-em
@@ -21,7 +23,6 @@
 03.12.2026 15:46:47	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2020-05/grs2000-ethernet-switch-grs2020-b0000-m0000-000-skkz9hhe2s99
 03.12.2026 12:45:43	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2030-24/grs2000-ethernet-switch-grs2030-b0000-m0000-a00-skkz9hge2s99
 01.12.2026 08:48:07	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2040-33/grs2000-ethernet-switch-grs2040-m0000-l0000-a00-skkz9hhe2s99
-30.11.2026 15:37:45	50% Off Selected Oscilloscopes & DMMs	https://www.adeptor.no/tektronix/blackfriday-kampanje/50pcnt-off-selected-oscilloscopes--and--dmms
 30.11.2026 10:49:09	Hirschmann BOBCAT 20xTX, 4xSFP	https://www.adeptor.no/hirschmann/brs30-2004oooos-07/hirschmann-bobcat-20xtx-4xsfp-brs30-2004oooo-stcy99hhsesxx-dot-x-dot-xx
 27.11.2026 10:27:31	Hirschmann BOBCAT 4xTX, 2xSFP	https://www.adeptor.no/hirschmann/brs20-0600z6z6-09/hirschmann-bobcat-4xtx-2xsfp-brs20-0600z6z6-stczu9hhsesxx-dot-x-dot-xx
 25.11.2026 11:16:32	Hawke 501/421 (B) 3/4" NPT Alt. Seal NP	https://www.adeptor.no/hawke-international/501-421-as3-4nnp/hawke-501-421-b-3-4-npt-alt-dot--seal-np-exde-9-dot-5-15-dot-4
@@ -89,5 +90,4 @@
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1680kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-56/elr-21000-dynamic-test-system-1680kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1440kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-48/elr-21000-dynamic-test-system-1440kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1200kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-40/elr-21000-dynamic-test-system-1200kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 960kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-32/elr-21000-dynamic-test-system-960kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 720kW	https://www.adeptor.no/regenerative-dc-last
+21.09.2026 13:50:38	ELR 21000 Dynamic Test System 960kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-32/elr-21000-dynamic-test-system-960kw

@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -195,20 +195,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
+51230
+Watchman WM-ND3200-4K: 32" LED Monitor, TFT, Steel Case, VESA 400 x 400mm
+POA
+More Info
 47873
 Wi-Tek WI-IOTBOX01 V3: O/D Cabinet 300x 400x 206.5mm, Fan, Tamper, IP65, IK10
 POA
 More Info
-47890
-Wi-Tek Replacement Key for the WI-IOTBOXMINI
+47985
+Wi-Tek WI-PS326GFH: 24x 1000Mbps PoE Ports + 2x 1000Mbps SFP, 250W
 POA
 More Info
-47891
-Wi-Tek Replacement Key for the WI-IOTBOX01/02/03 Range
-POA
-More Info
-57117
-Sebury STouch2 Keypad & Reader, Wiegand Output/ Input
+56961
+STP Surface Plastic Weatherproof Exit Button IP66 SPDT - GREY
 POA
 More Info
 Products

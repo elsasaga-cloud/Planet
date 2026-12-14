@@ -1,4 +1,4 @@
-# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 TV Signal, CCTV & Wi-Fi Products - Blake UK
 Free delivery available
 Google Reviews 4.9
@@ -598,14 +598,14 @@ View All
 Kits
 Perfectly Curated Bundles for You
 View All
-3ft x 1in Eaves Fix Kit-Alloy Single Bend Mast
-EAVESFIXKIT1
-Loft bracket installation kit
-Single bend pole
-Aluminium & complete with an end cap
-3ft pole
-£22.21 Inc VAT
-£18.51 Exc VAT
+9x9 Welded Wall Bracket Kit
+WALLFIXKIT2
+Kit for installing an aerial on a wall
+Wall bracket, pole, fixing kit, cable
+For larger aerials installations
+Suitable for TV & Wi-Fi aerials
+£35.08 Inc VAT
+£29.23 Exc VAT
 Add To Basket More Info
 Fibre Optical Tool Kit
 BFTL-KIT-1
@@ -616,48 +616,48 @@ Fault finding and testing
 £90.30 Inc VAT
 £75.25 Exc VAT
 Add To Basket More Info
-Wi-Fi Kit for Large Room or Hallway - Ceiling Mountable
-WIFIKIT-CEILING-1
+10m Black Cable With 7mm Black Cable Clips
+CABLEKIT-10M
 Perfect for residential DIY
 Pre-made kit
-Includes all necessary parts
-Comes with 100m and 3m CAT6 patch lead
-£289.14 Inc VAT
-£240.95 Exc VAT
+Cable and clips
+£20.35 Inc VAT
+£16.96 Exc VAT
 Add To Basket More Info
-Aerial Fixing Kit For Loft Mounting - Up To 2 TVs
-AERIALKIT-LOFT-2
+Aerial Fixing Kit For Wall Mounting - Up To 2 TVs
+AERIALKIT-WALL-2
 Perfect for residential DIY
 Full system for up to 2 TVs
 Pre-made kit
 Includes all necessary parts
 Comes with 3x 10m of RG6 cable
-£116.36 Inc VAT
-£96.97 Exc VAT
+£269.95 Inc VAT
+£224.96 Exc VAT
 Add To Basket More Info
-9x9 Welded Wall Bracket Kit
-WALLFIXKIT2
-Kit for installing an aerial on a wall
-Wall bracket, pole, fixing kit, cable
-For larger aerials installations
-Suitable for TV & Wi-Fi aerials
-£35.08 Inc VAT
-£29.23 Exc VAT
+Aerial Fixing Kit For Wall Mounting - Up To 4 TVs
+AERIALKIT-WALL-4
+Perfect for residential DIY
+Full system for up to 4 TVs
+Pre-made kit
+Includes all necessary parts
+Comes with 100m of RG6 cable
+£346.74 Inc VAT
+£288.95 Exc VAT
 Add To Basket More Info
 New
 View All
 New
 Explore Our Latest Innovations
 View All
-Blake QuikCab Castor Wheel Kit
-BLA-QUIKCAB-WHEELS
-Moves QuikCab cabinets with ease
-Simplifies installation and maintenance
-Repositions cabinets quickly without lifting
-Quick and easy to install
-Compatible with the Blake QuikCab range
-£12.84 Inc VAT
-£10.70 Exc VAT
+0.25m White Slimline CAT6 Patch Lead
+BLAUUTP-0025M-WHITE
+Efficient CAT6 networking
+Slim for tight spaces
+Gold-plated connectors
+Easy length identification
+Red ends for quick setup
+£1.72 Inc VAT
+£1.43 Exc VAT
 Add To Basket More Info
 Quick Fit White RJ45 CAT5e/6 Boot [Bag of 10]
 PRORJ45-BOOT-WHITE
@@ -668,4 +668,8 @@ Versatile Compatibility
 Enhanced Cable Management
 £1.51 Inc VAT
 £1.26 Exc VAT
-Add To Basket More In
+Add To Basket More Info
+IEC Male Euro Module
+BLA-MOD-IEC-MALE
+Euro Module IEC Male
+Industry‑Standard whit

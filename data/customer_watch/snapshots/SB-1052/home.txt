@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -139,6 +139,72 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
+8P8C Cat8.1 toolless mod. dugó DN-93838
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K2993838TD
+Ár:
+0 Ft + ÁFA
+(0 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP010C6APU
+Ár:
+1.160 Ft + ÁFA
+(1.473 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP030C6APU
+Ár:
+2.710 Ft + ÁFA
+(3.442 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP020C6APU
+Ár:
+1.920 Ft + ÁFA
+(2.438 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP050C6APU
+Ár:
+4.265 Ft + ÁFA
+(5.417 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP070C6APU
+Ár:
+6.110 Ft + ÁFA
+(7.760 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
 SFTP Cat6A patch kábel 10 m PUR DK-1644-A-PUR-100
 ÚJDONSÁG!
 Villámnézet
@@ -172,72 +238,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-8P8C Cat8.1 toolless mod. dugó DN-93838
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K2993838TD
-Ár:
-0 Ft + ÁFA
-(0 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP050C6APU
-Ár:
-4.265 Ft + ÁFA
-(5.417 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP030C6APU
-Ár:
-2.710 Ft + ÁFA
-(3.442 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP010C6APU
-Ár:
-1.160 Ft + ÁFA
-(1.473 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP020C6APU
-Ár:
-1.920 Ft + ÁFA
-(2.438 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP070C6APU
-Ár:
-6.110 Ft + ÁFA
-(7.760 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial Gigabit Media Converter SM SC, 1310nm, up to 20 km DN-652102-1
 ÚJDONSÁG!
 Villámnézet
@@ -257,6 +257,28 @@ Cikkszám: HDIG-DN-652103
 23.939 Ft + ÁFA
 (30.403 Ft)
 Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIGPWRSTD24048
+Ár:
+24.746 Ft + ÁFA
+(31.427 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Power Supply 48V DC DN-PWR12048
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-PWR1204
+Ár:
+17.032 Ft + ÁFA
+(21.631 Ft)
+1 db raktáron
 db
 Kosárba
 Részletek
@@ -337,35 +359,13 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
+Industrial 16+2 port Gigabit Switch DN-651138
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSTD24048
+Cikkszám: HDIG-DN-651138
 Ár:
-24.746 Ft + ÁFA
-(31.427 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC DN-PWR12048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-PWR1204
-Ár:
-17.032 Ft + ÁFA
-(21.631 Ft)
-1 db raktáron
-db
-Kosárba
-Részletek
-Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651107
-Ár:
-36.839 Ft + ÁFA
-(46.786 Ft)
+108.615 Ft + ÁFA
+(137.941 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -414,17 +414,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 4 port Gigabit PoE Switch DN-651135
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651135
-Ár:
-41.879 Ft + ÁFA
-(53.186 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Industrial 16+2-Port L2 Gigabit switch DN-651158
 ÚJDONSÁG!
 Villámnézet
@@ -443,6 +432,39 @@ Cikkszám: HDIG-DN-651159
 Ár:
 150.393 Ft + ÁFA
 (190.999 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 4+2 port Gigabit PoE switch DN-651149
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651149
+Ár:
+43.785 Ft + ÁFA
+(55.607 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651107
+Ár:
+36.839 Ft + ÁFA
+(46.786 Ft)
+Előrendelhető h
+db
+Kosárba
+Részletek
+Industrial 4 port Gigabit PoE Switch DN-651135
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651135
+Ár:
+41.879 Ft + ÁFA
+(53.186 Ft)
 Előrendelhető h
 db
 Kosárba
@@ -480,28 +502,6 @@ Előrendelhető h
 db
 Kosárba
 Részletek
-Industrial 16+2 port Gigabit Switch DN-651138
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651138
-Ár:
-108.615 Ft + ÁFA
-(137.941 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 4+2 port Gigabit PoE switch DN-651149
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651149
-Ár:
-43.785 Ft + ÁFA
-(55.607 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
 Tooltest - 4p,6p,8p fogó + teszter
 ÚJDONSÁG!
 Villámnézet
@@ -510,17 +510,6 @@ Cikkszám: HOBHTC-0022
 28.640 Ft + ÁFA
 (36.373 Ft)
 2 db raktáron
-db
-Kosárba
-Részletek
-8P8C Cat6a UTP toolless mod. dugó DN-93633
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K289543TD
-Ár:
-810 Ft + ÁFA
-(1.029 Ft)
-88 db raktáron
 db
 Kosárba
 Részletek
@@ -587,6 +576,17 @@ Cikkszám: HDIG-DN-97697
 4.380 Ft + ÁFA
 (5.563 Ft)
 Előrendelhető h
+db
+Kosárba
+Részletek
+8P8C Cat6a UTP toolless mod. dugó DN-93633
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K289543TD
+Ár:
+810 Ft + ÁFA
+(1.029 Ft)
+88 db raktáron
 db
 Kosárba
 Részletek

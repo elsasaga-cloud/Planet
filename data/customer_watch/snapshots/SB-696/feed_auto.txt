@@ -1,4 +1,5 @@
-# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+Mon, 14 Dec 2026 13:34:46 +0000	Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing	https://aironix.co.il/articles/vecow-hec-2000-a-technological-jewel-for-the-new-generation-of-defense-and-military-computing/
 Tue, 01 Dec 2026 08:28:31 +0000	Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation	https://aironix.co.il/articles/vecow-introduces-new-edge-ai-pcie-expansion-cards-for-machine-vision-autonomous-systems-industrial-automation/
 Thu, 26 Nov 2026 09:33:45 +0000	Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems	https://aironix.co.il/articles/physical-ai-robotics-the-future-of-industrial-computing-aironix-systems/
 Mon, 23 Nov 2026 08:36:33 +0000	CTC Union: Building Reliable Networks for Demanding Environments	https://aironix.co.il/articles/aironix-x-ctc-union-building-reliable-networks-for-demanding-environments/
@@ -8,4 +9,3 @@ Sun, 15 Nov 2026 07:57:28 +0000	NEW Winmate L156MT – 15.6″ Ultra-Rugged Lapt
 Thu, 12 Nov 2026 08:14:28 +0000	Embedded Computing: 8 Trends Shaping the Industry in 2026–2030	https://aironix.co.il/articles/embedded-computing-8-trends-shaping-the-industry-in-2026-2030/
 Wed, 11 Nov 2026 08:13:42 +0000	AIRONIX AT THE 2026 WINMATE VIP FORUM | SOLIDIFYING PARTNERSHIPS, SHAPING THE FUTURE	https://aironix.co.il/articles/aironix-at-the-2026-winmate-vip-forum-solidifying-partnerships-shaping-the-future/
 Tue, 10 Nov 2026 09:18:20 +0000	VECOW + AIRONIX – STRENGTHENING PARTNERSHIPS. SHAPING THE FUTURE.	https://aironix.co.il/articles/vecow-aironix-strengthening-partnerships-shaping-the-future/
-Sun, 08 Nov 2026 11:05:55 +0000	VECOW TGS-2000 – THE NEXT GENERATION OF EDGE AI IS HERE.	https://aironix.co.il/articles/vecow-tgs-2000-the-next-generation-of-edge-ai-is-here/

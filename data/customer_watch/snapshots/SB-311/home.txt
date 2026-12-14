@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -474,6 +474,18 @@ Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
 Akční cena Akční cena
+Kód: H1205
+Do košíku
+Náhled
+Aktivní optický kabel HDMI (AOC) 20 m
+784,70 Kč
+648,51 Kč bez DPH
+Kód: H1105
+Do košíku
+Náhled
+Aktivní optický kabel HDMI (AOC) 10 m
+621,26 Kč
+513,44 Kč bez DPH
 Kód: Q0635
 Do košíku
 Náhled
@@ -491,6 +503,7 @@ Předchozí nejnižší cena: 16005,28 Kč
 9763,22 Kč
 8068,78 Kč bez DPH
 Kód: Q0772
+Do košíku
 Náhled
 Dahua IPC-HFW2649S-S-IL-0280B-S2 IP camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 20 m)
 11081,79 Kč
@@ -522,23 +535,15 @@ Předchozí nejnižší cena: 13150,28 Kč
 8021,67 Kč
 6629,48 Kč bez DPH
 Kód: Q0717
+Do košíku
 Náhled
 Dahua IPC-HDW2649TM-S-IL-0280B-S2 IP dome camera (6 Mpix, 2.8 mm, 0.007 lx, IR 30 m, white light 30 m)
 11081,79 Kč
 Předchozí nejnižší cena: 11081,79 Kč
 6759,89 Kč
 5586,69 Kč bez DPH
-Kód: Q1265
-Do košíku
-Náhled
-Dahua IPC-HFW3649T1-AS-PV-0280B-PRO IP bullet camera (6 MP, 2.8 mm, 0.0002 lx, TiOC PRO, IR / white light up to 40 m, WizColor)
-17727,71 Kč
-Předchozí nejnižší cena: 17727,71 Kč
-11345,73 Kč
-9376,64 Kč bez DPH
 Zobrazit všechny
 Kód: E1015_500
-Do košíku
 Náhled
 Coaxial Cable (75 ohm): TRISET-113 1.13/4.8/6.8 [500m]
 9634,63 Kč
@@ -604,8 +609,8 @@ Předchozí nejnižší cena: 196,63 Kč
 156,00 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
-Nová metoda může zvýšit životnost perovskitových článků bez ztráty účinnosti.
-Vědci z Hongkongské univerzity vědy a technologie (HKUST) vyvinuli technologii spojování vrstev v perovskitových solárních článcích, která může vyřešit jeden z hlavních problémů této technologie, a to omezenou životnost. Toto řešení využívá speciální nanospojky, které posilují spojení mezi jednotlivými vrstvami článku. Díky tomu je konstrukce odolnější vůči mechanickému poškození, které je jednou z hlavních příčin degradace tohoto typu zařízení. Výsledky výzkumu byly publikovány v časopise Natu...
+Bude se televize vytvářet na míru?
+Společnost Google podala patentovou přihlášku týkající se koncepce vytváření individuálních video kanálů s využitím algoritmů umělé inteligence. Služba s názvem Google My Channel se na rozdíl od tradičních televizních a streamovacích platforem, kde si uživatel vybírá obsah z předem připravené knihovny, má umožnit generování obsahu přizpůsobeného konkrétnímu divákovi. Základem fungování bude kombinace mechanismů analýzy uživatelských preferencí, jazykových modelů a technologií generování obrazu ...
 Pokračovat ve čtení
-Integrace venkovní kamery s videovrátným Dahua – alternativní zdroj obrazu.
-Ve standardní konfiguraci videodomofonu Dahua se při příchozím hovoru z bránového panelu zobrazí obraz z kamery zabudované v tomto panelu. To však není vždy optimální řešení, zejména v případě nemovitostí, kde jsou nainstalovány další bezpečnostní kamery pokrývající vchod nebo příjezdovou cestu. Je dobré vědět, že systém Dahua umožňuje využít jiné 
+Devět kanálů RTV/SAT v jednom optickém vlákně.
+V hromadné instalaci RTV/SAT může jedna sada antén obsluhovat několik budov nebo schodišťových šachet. Na uvedeném schématu optický vysílač SIGNAL PRO TR-901 R69956 přenáší jedním monomodovým vláknem signály ze dvou satelitních pozic a signál televize a rozhlasu. Pasivní optický rozbočovač 1×4 A98864 rozděluje signál do čtyř větví. Na konci každé z nich přijímač REC-109 R69958 přehrává osm satelitních kanálů a jeden pozemní kanál pro potřeby místní kaskády

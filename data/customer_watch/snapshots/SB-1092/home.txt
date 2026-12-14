@@ -1,4 +1,4 @@
-# SB-1092 unifibre.it · home · https://www.unifibre.it/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-1092 unifibre.it · home · https://www.unifibre.it/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Unifibre e-commerce
 +39 02 3355501
 Accedi
@@ -357,7 +357,7 @@ TK-1324-3LCD5
 20,00 €
 Modulo SFP multimodale Mini Gbic SX. Attacco LC duplex, velocità di trasmissione 1 Gbps, lunghezza d'onda 850 nm, multimodale con capacità fino a 550 mt, compatibile MSA
 Aggiungi al carrello
-In Stock
+Su ordinazione
 OTDR
 Mini OTDR monomodale multifunzione
 980EXP-D28
@@ -405,4 +405,4 @@ Contatta il nostro ufficio commerciale per un preventivo su misura
 Un nuovo capitolo per la fibra ottica italiana.
 Due realtà storiche della fibra ottica in Italia si uniscono, facendo convergere competenze, esperienza e know-how costruiti in decenni di attività.
 Con l’acquisizione da parte di Optoplast del ramo d’azienda di Unifibre, nasce una collaborazione che rafforza e amplia le nostre capacità, unendo patrimoni di conoscenza complementari e creando nuove opportunità di sviluppo.
-Un’operazione che guarda al futuro se
+Un’operazione che guarda al fut

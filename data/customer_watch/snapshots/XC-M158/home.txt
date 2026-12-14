@@ -1,4 +1,4 @@
-# XC-M158 Santa Clara Systems, Inc. · home · https://www.santaclarasystems.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# XC-M158 Santa Clara Systems, Inc. · home · https://www.santaclarasystems.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 Industrial Controls Distributor - Santa Clara Systems
 Toggle Navigation
 1.888.450.0301
@@ -35,30 +35,30 @@ Santa Clara Systems, Inc. is a distributor of factory automation and industrial 
 As wholesale electrical consolidators, Santa Clara Systems maintains an inventory of new and obsolete parts utilized in all areas of the manufacturing and industrial sectors.
 In addition to the large inventory, Santa Clara Systems provides expert overnight, same-day and after-hours emergency shipping services to get key electrical components safely to you or your customer.
 See More
-FNQ-R-15
-Bussmann
-1756-BATA (BATTERY)
-Allen Bradley
-KCF2PZ
-Telemecanique
-855T-G24DN3
-Allen Bradley
-1756-BA2 (BATTERY)
-Allen Bradley
-440E-L13042
-Allen Bradley
-1769-BA (BATTERY)
-Allen Bradley
-855T-B10TL4
-Allen Bradley
-I1CH009
+I12H023
 Wenglor
+800F-PX01
+Allen Bradley
 855E-LL24A
 Allen Bradley
-LC1D09BD
-Telemecanique
-G2R-2-SND-DC24(S)
-Omron
+440N-G02023
+Allen Bradley
+800F-ALM
+Allen Bradley
+P1KE004
+Wenglor
+SEFG418
+Wenglor
+855T-B10DN3
+Allen Bradley
+KTK-R-30
+Bussmann
+802T-ATP
+Allen Bradley
+855T-G24DN3
+Allen Bradley
+800F-N3R
+Allen Bradley
 Customers we work with
 We Deliver!
 ✓ Late West Coast Shipping (5PM PST)

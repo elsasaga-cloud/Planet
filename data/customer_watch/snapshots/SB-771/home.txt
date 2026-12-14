@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-13T16:14:58Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Sensor exteriores PIR & MW cableado PET Waterproof 12m, LANTEK SEN.89
-$ 124 + IVA
-Contacto magnetico Slim inalambrico AX PRO, HIKVISION DS-PDMCS-EG2-WB(O-STD)
-$ 17 + IVA
+Sensor PIR y MW PET 25kg, 12m 110 grados 868 MHz, LANTEK SEN.81R
+$ 38 + IVA
+Sensor contacto piso cortina arrollable inalambrico 868 mhz, LANTEK SEN.212R
+$ 24 + IVA
 OTROS
 ENERGIA
 Search
@@ -205,22 +205,15 @@ Compare
 Quick view
 Add to wishlist
 CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 10mts Fibra Optica, LANTEK ...
-$ 37 + IVA
+Cable HDMI 4K Ultra HD 20 mts Fibra optica macho a...
+$ 39 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , GABINETES Y RACKS
-Soportes de montaje para Poste Gab.9U Exteriores K...
-$ 35 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ACCESORIOS CCTV
-Extension coax RG59 + Corriente 20m, 65ft, EPCOM D...
-$ 16 + IVA
+CONTROL DE ACCESO
+Soporte en GZ chapas magn?ticas con alarma sigue a...
+$ 28 + IVA
 Añadir al carrito
 Compare
 Quick view
@@ -232,9 +225,16 @@ Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-SEGURIDAD , CONTROL DE ACCESO
-Control de acceso y asistencia 1000 usuarios huell...
-$ 64 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
+$ 51 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 10mts Fibra Optica, LANTEK ...
+$ 37 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -267,27 +267,6 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-REDES , SWITCHES
-Switch L2 / 16 RJ45 x 1GE / 2 SPF x 2.5GE / Gestio...
-$ 119 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch L3 NeverDie/ 24 GE/ 4 x SFP+/ VSU, RIP, OSP...
-$ 437 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch 4+1 GE PoE 54W / Vlan, Loop prevention, Rem...
-$ 44 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
 SWITCHES
 Switch Acceso L2 / 24 GE / 4 SFP+, REYEE RG-NBS320...
 $ 365 + IVA
@@ -296,8 +275,29 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Fuente Redundante 740w para RG-S2910C 24 y 48 puer...
-$ 638 + IVA
+Switch Distribucion L2+ / 24 SFP en COMBO 8GE/ 4 x...
+$ 705 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch Agregacion 8 SFP / 2GE uplink, 6KV No admin...
+$ 89 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+SWITCHES
+Protector voltaje Gigabit PoE Surge Protector Leve...
+$ 20 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Inyector PoE pasivo, 24V, 12W, 0.5A, LANTEK RP023-...
+$ 10 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos
