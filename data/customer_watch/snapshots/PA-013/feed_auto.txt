@@ -1,4 +1,5 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-15T21:52:36Z · HTTP 200
+15.12.2026 14:56:27	Kramer Cable Retractor - HDMI 4K	https://www.leteng.no/kramer/t-rec-5-hdmi/kramer-cable-retractor-hdmi-4k-max-lengde-1-dot-7-m-35cm-tail
 14.12.2026 12:57:41	Lindy Hybrid MinDisplayPort Kabel - 10 m	https://www.leteng.no/lindy/38480/lindy-hybrid-mindisplayport-kabel-10-m-avtagbare-kontakter-dp1-dot-4-hd-sort
 14.12.2026 12:55:57	Lindy Hybrid MinDisplayPort Kabel - 20 m	https://www.leteng.no/lindy/38481/lindy-hybrid-mindisplayport-kabel-20-m-avtagbare-kontakter-dp1-dot-4-hd-sort
 11.12.2026 13:51:57	HighSecLabs Secure IP Matrix Management	https://www.leteng.no/highseclabs/mck11ec-m/highseclabs-secure-ip-matrix-management-10gbps
@@ -98,4 +99,3 @@
 24.09.2026 12:40:09	ZyPer XSE Rack Kit 6RU	https://www.leteng.no/kramer/z4krackxse/zyper-xse-rack-kit-6ru-plass-til-8-xse-enheter
 23.09.2026 10:38:40	Planet Industri EtherCAT Mediakonverter	https://www.leteng.no/planet-technology-corp-dot-/iecc-210r/planet-industri-ethercat-mediakonverter-fiber--gt--kobber-ip30-din-40-75c
 21.09.2026 12:36:28	Palmer Audio USB-C media DI box	https://www.leteng.no/palmer-audio-tools/pspree/palmer-audio-usb-c-media-di-box-usb-c--gt--balanced-xlr
-17.09.2026 11:09:52	Aten KVM Switch 4-Port DP USB3 8K	https://www.leteng.no/aten/cs1944dpa-at-g/aten-kvm-switch-4-port-dp-usb3-8k-displayport-usb3-audio-4xkabel

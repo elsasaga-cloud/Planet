@@ -1,4 +1,4 @@
-# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-418 atel.com.pl · home · https://www.atel.com.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 ﻿
 Atel Electronics - Import i dystrybucja
 Ta strona wykorzystuje pliki cookies w celu świadczenia usług, dostosowania serwisu do preferencji użytkowników oraz w celach statystycznych i reklamowych.
@@ -7,59 +7,59 @@ Kontynuując, przyjmujemy Twoją zgodę na wdrażanie plików cookies i ich zapi
 MENU
 dostarczamy nowoczesne technologie
 tel.: 77 455 60 76 | cust@atel.com.pl
-Poniedziałek, 14 grudnia
+Wtorek, 15 grudnia
 [ Zaloguj się ]
-Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"
-PATCHCORDY, miedziane i światłowodowe
-Ekonomiczne Kamery Termowizyjne
-Sieci Przemysłowe - ORing Industrial Networking
 VUTLAN - Monitoring parametrów środowiskowych Serwerowni
-Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
-SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
 Przewody koncentryczne H155, RG174, RG213, RG58, RG59, RG6
-Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
-Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
 Urządzenia zgodne z normą kolejową EN50155
 Kabel UTP i FTP, Skrętka, kat. 5e, 6, 6a, 7 - WAVE CABLES
-#03324
-6,30 PLN
-Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 2 m / Patchcordy światłowodowe
-#06096
-34,00 PLN
-Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 1,8 m / KVM
-#06093
-4 450,00 PLN
-Konsola KVM LCD Full HD, Wave KVM, 19", 1-portowy KVM HDMI, 1U, pojedyncza szyna / KVM
-#03144
-2 170,00 PLN
-Vutlan VT604G, Kontroler IP 19" 1U 4x230V; 2x analog; 2x wejścia bezpotencjałowe; 1x CAN / Monitoring Serwerowni
-2 520,00 PLN
-#03141
-Vutlan VT825GG, Kontroler IP 19" 1U; 8x analog; 16x wejść bezpotencjałowych; 1x CAN
-36,50 PLN
-#04133
-Patchcord SC/UPC-SC/UPC, MM, 50/125, dupleks, włókno OM3, 20 m
-69,70 PLN
-#03158
-Przyłącze 15m do czujników Vutlan 6P4C AWG24
-3 710,00 PLN
-#07034
-Edge-corE ECS4150-54T, Switch zarządzalny, 48x 10/100/1000 RJ-45, 6x 25G SFP28, 19"
-78,00 PLN
-#06098
-Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 5,0 m
-915,00 PLN
-#06659
-IDGPS-C1042GP+-BT, Switch niezarządzalny, 4x 100/1G/2.5G RJ-45 PoE + 2x1000/10G SFP+
+Listwy zasilające, 4-9 gniazd, do szaf rack 10 i 19"
+Sieci Przemysłowe - ORing Industrial Networking
+Patchcordy światłowodowe, pigtaile, adaptery, złącza, tłumiki - WAVE OPTICS
+Ekonomiczne Kamery Termowizyjne
+SFP, SFP+, SFP28, QSFP+, QSFP28, GBIC
+Konsole LCD KVM, Przełączniki KVM - kat.5, IP - WaveKVM
+PATCHCORDY, miedziane i światłowodowe
+Termometr bezdotykowy, bezdotykowy pomiar temperatury ciała
+#04982
+3,23 PLN
+Puszka natynkowa, 2x keystone z zapadkami / Puszki
+#03325
+6,65 PLN
+Patchcord SC/APC-SC/APC, SM, 9/125, simpleks, włókno G657A1, 3 m / Patchcordy światłowodowe
+#06100
+1 980,00 PLN
+Moduł IP do KVM (Wave KVM KI-4102 BOX) / KVM
+#04111
+33,20 PLN
+Patchcord LSH/APC-LC/UPC, SM, 9/125, dupleks, włókno G652D, 1 m / Patchcordy światłowodowe
+5 250,00 PLN
+#06094
+Konsola KVM LCD Full HD, Wave KVM, 19", 8-portowy KVM HDMI, 1U, pojedyncza szyna
+28,00 PLN
+#04124
+Patchcord LSH/APC-LSH/APC, SM, 9/125, simpleks, włókno G652D, 5 m
+26,70 PLN
+#04117
+Patchcord LSH/UPC-LSH/UPC, SM, 9/125, simpleks, włókno G652D, 1 m
+5 290,00 PLN
+#06092
+Konsola KVM LCD Full HD, Wave KVM, 17", 16-portowy KVM HDMI, 1U, pojedyncza szyna
+54,20 PLN
+#03151
+Przyłącze 5m do czujników Vutlan 6P4C AWG24
+45,00 PLN
+#06097
+Przyłącze KVM, Wave KVM, HDMI (HDMI + USB), 3,0 m
 więcej nowości »
-#09388
-2 500,00 PLN
-2 460,00 PLN
-TP-Link Archer BE800, Bezprzewodowy router trzypasmowy Tri-band BE19000, standard BE, 19000Mb/s, port 10G, MU-MIMO / 802.11bx (WiFi 7)
-#09414
-251,00 PLN
-246,00 PLN
-TP-Link Archer TXE75E, Trzypasmowa bezprzewodowa karta sieciowa PCI-Express AXE5400, standard AX, 5400Mbps, Wi-Fi 6E, Bluetooth 5.3 / 802.11ax (WiFi 6)
+#09405
+198,00 PLN
+195,00 PLN
+Bezprzewodowy router 3G/4G, standard N, 300Mb/s (TP-Link TL-MR105) / Standard N
+#09371
+2 180,00 PLN
+2 150,00 PLN
+TP-Link DECO BE65(2-Pack), Router Mesh Deco BE65 2-pack, BE9300 / 802.11bx (WiFi 7)
 #09523
 153,00 PLN
 151,00 PLN
@@ -68,28 +68,28 @@ Bezprzewodowy router 4G (TP-Link Mercusys MB110-4G) / Standard N
 690,00 PLN
 679,00 PLN
 Czterokanałowy sieciowy rejestrator wideo (TP-Link VIGI NVR1004H) / Smart home
-#09598
-2 190,00 PLN
-2 160,00 PLN
-TP-Link InSight S485PI, 8 Mpx Kamera sieciowa zewnętrzna typu turret / Smart home
-2 190,00 PLN 2 160,00 PLN
-#09598
-8 Mpx Kamera sieciowa zewnętrzna typu turret (TP-Link InSight S485PI)
-289,00 PLN 285,00 PLN
-#08531
-Switch inteligentny, 16x 10/100/1000 RJ-45, 11,6" z uchwytami na 19" (TP-Link TL-SG1016DE)
-209,00 PLN 206,00 PLN
-#09328
-Bezprzewodowa kamera obrotowa zewnętrzna Wi-Fi (TP-Link Tapo C510W)
-64,10 PLN 63,00 PLN
-#09335
-Smart Plug Wi-Fi (TP-Link Tapo P110M)
-229,00 PLN 225,00 PLN
-#09747
-Switch niezarządzalny, 8x 2,5G RJ-45, desktop (TP-Link Mercusys MS108GS-M2)
-1 110,00 PLN 1 090,00 PLN
-#09732
-5 Mpx Kamera sieciowa zewnętrzna typu bullet obiektyw 4mm (TP-Link InSight S355 4mm)
+#09388
+2 500,00 PLN
+2 460,00 PLN
+TP-Link Archer BE800, Bezprzewodowy router trzypasmowy Tri-band BE19000, standard BE, 19000Mb/s, port 10G, MU-MIMO / 802.11bx (WiFi 7)
+2 500,00 PLN 2 460,00 PLN
+#09388
+Bezprzewodowy router trzypasmowy Tri-band BE19000, standard BE, 19000Mb/s, port 10G, MU-MIMO (TP-Link Archer BE800)
+464,00 PLN 457,00 PLN
+#09685
+Bezprzewodowa zewnętrzna kamera Wi-Fi (TP-Link Tapo C460)
+109,00 PLN 107,00 PLN
+#09533
+Switch niezarządzalny, 10x 10/100 RJ-45, PoE+, desktop (TP-Link Mercusys MS110P)
+1 290,00 PLN 1 270,00 PLN
+#09602
+8 Mpx Kamera sieciowa zewnętrzna kopułkowa obiektyw 2.8mm (TP-Link InSight S285 2.8mm)
+468,00 PLN 460,00 PLN
+#09291
+4 Mpx Kamera sieciowa zewnętrzna obrotowa obiektyw 4mm (TP-Link VIGI C540 4mm)
+1 190,00 PLN 1 170,00 PLN
+#09573
+8-kanałowy sieciowy rejestrator wideo z Wi-Fi (TP-Link VIGI NVR1108H-W)
 więcej obniżek »
 Wyprzedaż produktów poserwisowych i poekspozycyjnych OUTLET
 Informujemy Państwa o wyprzedaży pełnosprawnych produktów poserwisowych i poekspozycyjnych. Teraz mogą Państwo nabyć, w wyjątkowo atrakcyjnej cenie , produkty nie odbiegające funkcjonalnością od ich nowych odpowiedników. Szczegółów na temat towarów poserwisowych udzielą Państwu pracownicy Działu Handlowego. więcej»
@@ -106,12 +106,12 @@ Patchcord światłowodowy, MM SC/UPC-SC/UPC, 50/125, dupleks, OM2 1m / Patchcord
 WAVE OPTICS
 Listwa zasilająca rack 19", 9 gniazd, z wyłącznikiem / Listwy zasilające
 Termometr bezdotykowy, do pomiaru temperatury ciała, HT11D / Pirometry
+Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
+Kabel koncentryczny, RG213, linka, czarny, 100m / Przewody koncentryczne
 Kabel UTP, Skrętka, kat5e, wewnętrzny, szary, drut miedziany 24AWG, rolka 305m / Skrętka
 WAVE CABLES
-Kabel koncentryczny, RG213, linka, czarny, 100m / Przewody koncentryczne
-Wtyk RJ-45, rj45, 8p8c, kat5e, na przewód okrągły, drut, UTP / Złącza modularne męskie, osłony
-Kabel światłowodowy jednomodowy, światłowód, 4x9/125, G652D, LSOH/LSZH / Kable światłowodowe
 Patchcord, UTP, kat.5e, 1,0m, szary / Patchcordy
+Kabel światłowodowy jednomodowy, światłowód, 4x9/125, G652D, LSOH/LSZH / Kable światłowodowe
 Moduł SFP/miniGBIC, 1Gb, LC SM, 20km, TX:1310nm / Moduły SFP, SFP28, QSFP, GBIC
 WAVE OPTICS
 O firmie
@@ -175,7 +175,7 @@ WAVE INDUSTRIAL
 WAVE KVM
 WAVE OPTICS
 TAGI:
-miernik uniwersalny , miernik elektryczny , LSOH , kabel utp , M12 , IEC 61850-3 , utp 5e , rejestrator temperatury , keystone , kabel koncentryczny , skrętka kat 6 , Smart Grid , LSZH , szafy serwerowe , kabel światłowodowy , miernik cęgowy , SFP+ , detektor przewodów , patch cord utp , patchcord 6a , switch M12 , IEC 62443-4-2 , oring switch , patchcord , kabel ftp , switch zarządzalny , PoE , przewód utp , multimetr , SFP28 , pigtail , PoE plus , UniFi , SFP , ZigBee , LoRa , szafy teleinformatyczne , zaciskarka do konektorów , switch przemysłowy , przełącznik kvm , slot SFP , switch poe , multimetry , 8p8c , anteny lte , szafa rack 19 , kabel utp kat 6 , szafa rack , EN50155 , utp lsoh , True RMS , zaciskarka bnc , keystone , switch , patch panel , przewód koncentryczny , skrętka utp , kamery termowizyjne , opaski kablowe , miernik jakości powietrza , szafa serwerowa , przewody koncentryczne , zaciskarka rj45 , lsa , kabel skrętka , utp kabel , kabel antenowy , FTTH , patchpanel , sfp wdm , pirometr , mierniki cęgowe
+kamery termowizyjne , miernik cęgowy , mierniki cęgowe , szafy teleinformatyczne , SFP28 , przewody koncentryczne , szafy serwerowe , utp kabel , kabel skrętka , szafa rack 19 , switch przemysłowy , SFP+ , LoRa , patchpanel , LSZH , IEC 62443-4-2 , szafa serwerowa , miernik jakości powietrza , kabel światłowodowy , pirometr , szafa rack , miernik uniwersalny , utp 5e , opaski kablowe , skrętka kat 6 , EN50155 , ZigBee , przełącznik kvm , switch zarządzalny , rejestrator temperatury , oring switch , switch , kabel utp kat 6 , IEC 61850-3 , pigtail , lsa , sfp wdm , utp lsoh , patchcord , zaciskarka bnc , zaciskarka do konektorów , FTTH , SFP , switch M12 , kabel utp , anteny lte , M12 , switch poe , patch panel , 8p8c , Smart Grid , miernik elektryczny , LSOH , kabel ftp , przewód utp , keystone , UniFi , zaciskarka rj45 , detektor przewodów , keystone , patchcord 6a , skrętka utp , slot SFP , PoE plus , kabel koncentryczny , True RMS , przewód koncentryczny , multimetr , PoE , multimetry , kabel antenowy , patch cord utp
 ©2026 Atel Electronics
 Zasady sprzedaży Reklamacje Ochrona środowiska Polityka dotycząca plików cookies Polityka prywatności
 Siedziba zgodnie z KRS: ATEL ELECTRONICS Spółka z ograniczoną odpowiedzialnością, ul. Oleska 121, 45-231 Opole; Kapitał zakładowy: 50.000,00; KRS 0001010225; Sąd Rejonowy w Opolu, VIII Wydział Gospodarczy Krajowego Rejestru Sądowego; REGON: 524050890; NIP: 7543356130

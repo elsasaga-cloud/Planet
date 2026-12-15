@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,39 +150,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-L2+
-Planet IGS-10020MT: Switch Gigabit Managed 8 Porte 10/100/1000Base-T + 2 Porte SFP Ip30 Slim
+Armadi Rack a parete
+Armadio rack 19″ IP55 a parete 16U 600×450 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-10 GB
-10G Sfp+ Fiber Transceiver (Single-Mode, 1550Nm, Ddm -40 A 75°C) -60Km
+Stabilizzatori OROY 4/175
+Stabilizzatore Di Tensione Elettromeccanico Trifase 45Kva ±20%
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Third Power / Third Power Plus
-Eurogroup Third Power 1500: UPS 1500 VA / 1350 W | THPMM150010T
+Passacavi, Pannelli ciechi, Barra di alimentazione
+4Net GD703503UXOF: supporto guida DIN rack 19″ open frame 3U RAL 7035
 Esegui l'accesso per visualizzare i prezzi
 +
-Bretelle Multimodali Zip Duplex 62,5/125 OM1
-Bretella Fibra OM1 LC-SC 2m | 4Net
+Indoor
+Planet WDAP-W3000AX: Access Point Wi-Fi 6 Dual Band 3000Mbps con MU-MIMO e WPA3
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
-Fire Protect OM4
-4Net Cavo fibra Fire Protect OM4 36 fibre armato LSZH B2ca | CF50BA36LSM4
+Connettori
+Connettore ottico prelappato LC monomodale | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
-Armadi 600x600
-Armadio Rack a Pavimento 42U 600×600 Porta Grigliata Alta Densità Monoanta | 4Net
+10/100
+Mini Gbic 100Mb Multimodale Industriale (Lc) Fino A 2Km 40° A 85°
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Multi
-Eurogroup Micro Multi 750: UPS 750 VA / 450 W | MCMMM075010T
+Patch Panel 19"
+Pannello Permutazione 48 Porte Utp Cat. 5E 19”
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
 Unmanaged
-Planet IGS-800T-PN: switch industriale PROFINET 8 porte Gigabit IP30
+Switch Poe 24 Porte 10/100/1000T + 2Porte 1000Sfp
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta
@@ -203,36 +200,36 @@ PLANET IGS-514PT: Switch PoE+ Industriale Compatto – Distribuito da 4Power
 [...]
 Ultime Novità
 +
-Cassetti Ottici
-Cassetto ottico estraibile MPO/MTP rack 19″ 1U per 4 moduli | 4Net
+Patch Cord Cat 6A
+Patch cord Cat 6A U/UTP 3 m LSZH verde | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-L2/ Web Smart
-4Net 4N-WSG24P2F: switch PoE Web Smart 24 porte Gigabit, 2 SFP, 300 W
+Patch Cord Cat 6A
+Patch cord Cat 6A U/UTP 2 m LSZH giallo | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 2000: UPS 2000 VA / 1200 W | MLPMM200010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH giallo | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 1500: UPS 1500 VA / 900 W | MLPMM150010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH verde | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 1200: UPS 1200 VA / 720 W | MLPMM120010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH rosso | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 1000: UPS 1000 VA / 600 W | MLPMM100010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH nero | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 850: UPS 850 VA / 480 W | MLPMM085010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH grigio | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-UPS Micro Pro LCD
-Eurogroup Micro Pro LCD 650: UPS 650 VA / 360 W | MLPMM065010T
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH blu | 4Net
 Esegui l'accesso per visualizzare i prezzi
 4Power è certificata ISO 9001, 14001 e 45001, a garanzia di qualità, sostenibilità ambientale e sicurezza sul lavoro.
 Contatti

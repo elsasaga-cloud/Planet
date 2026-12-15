@@ -1,4 +1,7 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-14T17:43:13Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-15T21:52:36Z · HTTP 200
+15.12.2026 08:44:01	Hirschmann BOBCAT 10xFE, 8xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-1000s2s2-03/hirschmann-bobcat-10xfe-8xtx-2xsc-brs20-1000s2s2-ttcwx9hhseaxx-dot-x-dot-xx
+15.12.2026 08:40:08	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600s2s2-06/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600s2s2-ttcwx9hhseaxx-dot-x-dot-xx
+15.12.2026 08:37:00	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2130-03/grs2000-ethernet-switch-grs2130-gf8f8-l0000-a00-skkv9hge2s99
 14.12.2026 10:45:59	FLUKE-802EN, vibrasjonsteste, for APAC,	https://www.adeptor.no/fluke/fluke-802en/fluke-802en-vibrasjonsteste-for-apac--for-emea
 14.12.2026 10:13:36	Fluke USB Wifi Adatpter, RTL8188EUS	https://www.adeptor.no/fluke/usb-wifi-adapter/fluke-usb-wifi-adatpter-rtl8188eus-cf-wu810n
 11.12.2026 13:17:14	Chalmit DriverAssembly 3H	https://www.adeptor.no/chalmit/spr4b-0002/chalmit-driverassembly-3h-for-pr4b-prrb-02l-em
@@ -88,6 +91,4 @@
 23.09.2026 09:53:11	Hawke Reducer (M) 1 1/4 NPT- (FM) M32 NP	https://www.adeptor.no/hawke-international/476-r-11-4n-32np/hawke-reducer-m-1-1-4-npt-fm-m32-np-exde-hawke-reducer-476
 21.09.2026 13:50:39	ELR 21000 Dynamic Test System 1920kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-64/elr-21000-dynamic-test-system-1920kw-high-speed-regenerative-load-solution
 21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1680kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-56/elr-21000-dynamic-test-system-1680kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1440kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-48/elr-21000-dynamic-test-system-1440kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 1200kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-40/elr-21000-dynamic-test-system-1200kw-high-speed-regenerative-load-solution
-21.09.2026 13:50:38	ELR 21000 Dynamic Test System 960kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-32/elr-21000-dynamic-test-system-960kw
+21.09.2026 13:50:38	ELR 21000 Dynamic T

@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_2 · https://www.fossfibreoptics.com/product-article-hawke · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_2 · https://www.fossfibreoptics.com/product-article-hawke · fetched 2026-12-15T21:52:36Z · HTTP 200
 Hawke - fiber Ex connectors
 Skip to main content
 To top
@@ -27,6 +27,7 @@ Data Cabinets
 Fiber Panels
 Fiber patch panels
 Modular panels
+Modular panels-FPM45
 Splitters installed in panels/modules
 xWDM installed in panels/modular
 Accessories for panels

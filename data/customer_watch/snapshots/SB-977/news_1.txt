@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -392,6 +392,10 @@ Automatizácia budov Iné
 Hardvér Prenosné počítače / notebooky
 Kontrola prístupu a riadiace jednotky T&A
 Interkomové a videotelefonní systémy Videotelefonní soupravy
+Kamerový systém Kamery IP kamery
+Napájení Stolní napájecí zdroje
+Kamerové systémy Kryty pro kamery
+Počítačové vybavení – notebooky
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -487,7 +491,7 @@ Dvoukanálové dálkové ovládání NICE ERA INTI2
 OPTICKÝ KABEL DAC 12J
 16,34 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-303 Kč
+305 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 59,28 Kč
 Signální svítilna SL9 3-fázový SCHELINGER
@@ -495,9 +499,6 @@ Signální svítilna SL9 3-fázový SCHELINGER
 Adata Flash disk UV250 32GB USB2.0 Metal
 199 Kč
 Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
-285,32 Kč
+286,41 Kč
 Blog
-Výpis článků
-Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
-9.12.2026
-Prasklá hadice pračky, n
+Vý

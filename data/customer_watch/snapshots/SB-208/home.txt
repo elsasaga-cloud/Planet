@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-15T21:52:36Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,38 +66,55 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Nordic Gaming Asgard Thor V2 Intel CPU Ultra 5 245KF - 32GB DDR5 - RTX 5070 12GB - 1TB M.2 SSD - 750W PSU
-Thor-sarja – Asiakkaille, jotka...
-2 450,00 €
-CoreParts 32Wh, 4 Cell Li-ion 14.8V 2.2Ah Toshiba
-Yhteensopiva Toshiba Satellite L50D-B C55-B E45-B L50-B L50-C L50-C-1ZG L55-B OEM osanumero: PA5184U-1BRS, PA5185U-1BRS, PA5186U-1BRS, PA5195U-1BRS, C55, C55D, C55T, L55, L55D, L55T, P000602600, P000616120, P000697490, P000602630, P000602640, P000616140, P000616150...
-45,00 €
-Antennikaapeli 120 dB coaxial, CCS, 4 x suojaus valkoinen 500m
-Antennikaapeli 120 dB 4 x suojauksella 500m
-Puukelassa antennikaapeli 120...
-139,00 €
-Delock Keystone RJ45 liitin LSA Cat.6A työkaluton punainen 10kpl
-Näitä Delockin Keystone-moduuleja voidaan käyttää verkkokaapeleiden...
-37,00 €
-Dymo D1 Extra Strong 12mmx5,5m musta/valkoinen tarrateippi
-D1 durable labels stand up to everyday wear and tear, even in demanding evnironments. For general labeling or...
-23,00 €
-Delock Isolator RS-232 D-Sub 9 naaras - uros TXD, RXD, DTR, DSR, GND galvaaninen eristys 2,5 kV
-Tämä Delockin RS-232-eristin suojaa...
-32,00 €
-Ethernetkaapeli RJ45 Cat.6A UTP Ultra Slim, lyhyt liitin, pakkaukseton, musta 1,0 m
-Erittäin ohut Cat.6A tietoliikennekaapeli, jonka...
-2,90 €
-Saatavilla 7 kpl
-27" Dell SE2725HG FHD IPS 200Hz 2xHDMI+DP
-Dell SE2725HG on 27 tuuman Full HD -näyttö, joka tarjoaa eloisat kuvat ja mukaansatempaavan...
-155,00 €
-AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
-Yhteensopiva AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
-Tulostimille:
-Canon i-SENSYS...
+Delock 7-port USB-C -hubi, 3 x 10 Gbps + 4 x pikalataus kytkimellä ja valaistuksella
+Tämä metallikotelolla varustettu jämäkkä Delockin...
+63,00 €
+USB 3.2 Gen 1 Type-A uros - riviliitinsovitin painopainikkeella
+Kuoripäiset johdot voidaan liittää tähän riviliitosovittimeen ilman...
+13,90 €
+-9 %
+Koroketaso tietokoneelle tai monitorille, lasinen, max. 20 kg, pituus 1m
+TV:lle, monitorille, tietokoneelle lasinen koroketaso
+Kantokyky: Max. 20...
 39,90 €
-Saatavilla 0 kpl
+norm.
+44,00 €
+alennus
+9 %
+säästö
+4,10 €
+Saatavilla 2 kpl
+LUENTOTAULULEHTIÖ 2 LEHT./PKT 63,5x77,5/20 POST-IT
+Taululehtiö, Post-it 559
+63x77cm, 1 pkt/2 lehtiötä
+Arkit...
+105,00 €
+Delock USB 10 Gbps 1xUSB-C + 1xUSB-C (DP Alt mode) PCIe x4 lisäkortti
+Tämä Delockin PCI Express -kortti laajentaa PC:tä kahdella...
+105,00 €
+-9 %
+Ulkokäyttöön ethernetkaapeli Cat6 U/UTP 40m
+Nämä kaapelit ovat ihanteellisia käytettäviksi ja asennettaviksi ulkona, esimerkiksi...
+25,40 €
+norm.
+27,90 €
+alennus
+9 %
+säästö
+2,50 €
+Saatavilla 27 kpl
+Coreparts Lenovo 20W 5V 4A (3.5*1.35) laturi
+Lenovo kannettavan tietokoneen tarvike virtalähde sopivaan hintaan
+Lenovo/IBM IdeaTab...
+40,00 €
+Saatavilla 1 kpl
+Kaiuttimen seinäkiinnike SONOS ERA 100- ja 300-kaiuttimille, max. 5 kg, musta
+Paranna kuuntelukokemustasi ja integroi Sonos...
+14,90 €
+TV seinäkiinnike, ultra ohut, 23-42" 25kg
+TV-seinäkiinnitys, kiinnitys, 23–42 , enintään 25 kg LogiLinkiltä
+Luo huoneeseen...
+10,00 €
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

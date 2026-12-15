@@ -1,4 +1,4 @@
-# SB-435 saucontech.com · home · https://www.saucontds.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-435 saucontech.com · home · https://www.saucontds.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Saucon Technologies
 TECHNOLOGIES
 Technologies
@@ -38,6 +38,9 @@ GET IN TOUCH
 It’s Time to Switch to Smarter Intelligence
 Switch from outdated systems to smarter AI-powered fleet visibility with Saucon VISION AI.
 Show Me More
+See Saucon VISION AI in Action
+Watch a 4-minute look at the power behind smarter fleet visibility.
+Watch the Video
 Operational Data in the Palm of your Hands
 Access critical data with the Saucon Mobile Portal. Anytime. Anywhere.
 Show Me More

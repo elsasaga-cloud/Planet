@@ -1,4 +1,4 @@
-# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-791 wachendorff-prozesstechnik.de · home · https://www.wachendorff-prozesstechnik.de/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Wachendorff Prozesstechnik GmbH & Co. KG : Industrie-Elektronik
 Wachendorff Unternehmen Wachendorff-Gruppe
 Unternehmenswerte: R O S E
@@ -112,7 +112,6 @@ FABS-8B - Intel Celeron J6412
 FABS-9B - 8th Gen. Intel Core i
 ACS - Box-PCs
 AVS - Box-PCs
-ARCHMI-8A - Intel Pentium N4200
 ARCHMI-8B - Intel Celeron J6412
 ARCHMI-S-8B - Intel Celeron J6412
 ARCHMI-S-8C - Intel N97 Quad Core

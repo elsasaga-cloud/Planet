@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -42,7 +42,7 @@ Nowości
 Promocje
 Urządzenia (2764)
 Wszystkie 2764
-Switche 1024
+Switche 1030
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
@@ -59,19 +59,19 @@ Telefony i bramki VoIP 22
 Akcesoria dedykowane 25
 Modemy LTE/5G 8
 Lokalizatory GPS 9
-Teltonika 125
+Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5135)
-Wszystkie 5135
+Światłowody (5142)
+Wszystkie 5142
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1030
-Patchcordy światłowodowe 1343
-Pigtaile światłowodowe 118
+Patchcordy światłowodowe 1347
+Pigtaile światłowodowe 119
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 386
 Adaptery światłowodowe 129
 Budowa sieci optotelekomunikacyjnej 369
 Spawarki światłowodowe i akcesoria 50
-Urządzenia diagnostyczne 161
+Urządzenia diagnostyczne 163
 Mediakonwertery 91
 Mufy światłowodowe 217
 Multipatchcordy 50
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2326)
-Wszystkie 2326
+Zasilanie (2327)
+Wszystkie 2327
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 586
+Zasilacze impulsowe 587
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,29 +278,29 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
-Patchcord SILVER LC/UPC-SC/UPC MM OM3 DUPLEX 10M 3.0mm LSZH
-35.65 zł netto
+MEAN WELL ELG-100-48A-3Y zasilacz LED 48 V 96 W 2 A
+152.55 zł netto
 Do koszyka
-Hikvision DS-2CD1H43G2-IZ(S) kamera IP wieżyczkowa 4 MP motozoom
-820.22 zł netto
+Hikvision DS-2CD1147G3H-LIU(F)(/SX) kamera IP kopułkowa 4 MP
+589 zł netto
 Do koszyka
-Kamera IP Hikvision DS-2CD1361G2-LIU 2.8mm PL 6 MP
-314.83 zł netto
+Hikvision DS-2CD1147G3-LIU(F)(/SX) kamera IP kopułkowa 4 MP
+485.12 zł netto
 Do koszyka
-Hikvision DS-2CD1323G2-LIUF/SL 2.8mm PL kamera IP 2 MP
-410.24 zł netto
+Patchcord światłowodowy SILVER LC/UPC SC/UPC OM5 Duplex 10 m
+66 zł netto
 Do koszyka
-Ubiquiti UniFi Access G2 Starter Kit UA-G2-SK zestaw kontroli dostępu
-1134.57 zł netto
+Patchcord światłowodowy SILVER LC/UPC-SC/UPC MM OM4 DUPLEX 10M 3.0 mm LSZH
+49.5 zł netto
 Do koszyka
-Lanberg LCU5-15CC-0305-BK kabel sieciowy U/UTP kat. 5e CCA 305 m czarny
-140.63 zł netto
+Hikvision DS-2CD1067G3-LIU(2.8mm) kamera IP tubowa 6 MP
+738.85 zł netto
 Do koszyka
-Lanberg LCU6-15CC-0305-BK kabel sieciowy U/UTP kat. 6 CCA 305 m czarny
-190.13 zł netto
+Patchcord światłowodowy SILVER LC/UPC-SC/UPC MM OM2 DUPLEX 10M 3.00mm LSZH
+42.75 zł netto
 Do koszyka
-Lanberg LCU6-15CC-0305-R kabel sieciowy U/UTP kat. 6 CCA 305 m czerwony
-190.13 zł netto
+Miernik mocy optycznej z testerem RJ45 i lokalizatorem VFL ULTIpulse OPM-UP280V
+225 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

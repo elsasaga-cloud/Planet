@@ -1,4 +1,4 @@
-# SB-715 netsys.com.tw · home · https://netsys.com.tw/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-715 netsys.com.tw · home · https://netsys.com.tw/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 National Enhance Technology Corp.
 Top
 National Enhance Technology Corp.
@@ -55,7 +55,7 @@ NM-2100G
 Welcome to Netsys
 As the world’s number one source for the fastest VDSL and G.fast Ethernet extenders, Netsys was created to bring you the finest quality broadband solutions. Offering the fastest speeds and longest distances, Netsys Ethernet extenders are the ultimate high-speed, long-range solutions for any application. Whether you’re looking for a new Ethernet extender, Ethernet over coax solution, VDSL solution, or a new G.fast solution, we have a wide selection of superior-quality products for your needs. If you’re not sure which Ethernet extender is best for your application, our expert staff is standing by to answer any questions you may have.
 The best solutions to meet your needs
-To bring full satisfaction to our customers, we will continue to strive to develop reliable, better performance, and environmental friendly products. Let us networking your world.
+To bring full satisfaction to our customers, we will continue to strive to develop reliable, better performance, and environmentally friendly products. Let us network your world.
 Long Reach LAN Extender solution
 Netsys Long Reach solution consists of VDSL2 LAN EXTENDER which allows  infrastructure to be deployed flexibly anywhere at long range. It is designed to extend Ethernet transmission over any existing twisted-pair cable or telephone wires for distances up to 3,000m (9,843ft) into any point to point applications.
 Read More
@@ -76,5 +76,5 @@ Follow Netsys
 Linkedin
 Facebook
 Update
-2026/10/19
+2026/12/15
 Copyright © 2021, National Enhance Technology Corp. , All rights reserved.

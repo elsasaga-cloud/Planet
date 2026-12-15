@@ -1,4 +1,4 @@
-# SB-861 bimel.com.tr · home · http://www.bimel.com.tr/tr · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-861 bimel.com.tr · home · http://www.bimel.com.tr/tr · fetched 2026-12-15T21:52:36Z · HTTP 200
 bimel :: Anasayfa
 Aten Distribitörü
 Aten ToptancısıBimel
@@ -119,11 +119,12 @@ IP30 Endüstriyel 1-Port RS232/RS422/RS485 Serial Device Sunucu (IP30 Industrial
 1 x 100FX SC, SM/30km
 -40~75 derece C
 Ürünü İncele
-Planet - PL-MGB-TLB10
-SFP-Port 1000BASE-BX (WDM, TX:1550nm) mini-GBIC module - 10km (-40~85 degrees C)
+Planet - PL-HLB-100-EU868
+802.11ah Halow Wi-Fi Bridge/Router(EU868 Sub-1G)
 Ürünü İncele
-Planet - PL-MGB-TLA10
-SFP-Port 1000BASE-BX (WDM, TX:1310nm) mini-GBIC module - 10km (-40~85 degrees C)
+Aten - ATEN-PG6308G
+30A/32A 8 Çıkışlı, 1U, Anahtarlamalı (Switched) Eco PDU
+30A/32A 8-Outlet 1U Switched eco PDU
 Ürünü İncele
 Ürünler
 Bilgisayar Yan Ürünleri

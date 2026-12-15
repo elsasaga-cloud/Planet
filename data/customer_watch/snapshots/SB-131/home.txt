@@ -1,4 +1,4 @@
-# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Desecure Technology | Kritik Tesis Güvenlik Teknolojileri
 İçeriğe geç Geç
 Çözümler AI Güvenlik Teknolojileri Kamerada insanı, aracı ve hayvanı ayıran analiz
@@ -27,7 +27,8 @@ Neden Desecure Saha deneyimi, 7/24 izleme ve kurulum sonrası destek
 Yaklaşımımız Keşiften rapora altı adım
 Basında Biz Yayın organlarında çıkan haber ve röportajlar
 İletişim
-Kaynaklar Blog Teknik yazılar ve saha rehberleri
+Kaynaklar Kataloglarımız Katalog ve sunumlar, sayfa sayfa
+Blog Teknik yazılar ve saha rehberleri
 Sıkça Sorulan Sorular Kaynaklı kısa cevaplar
 444 76 49 Teklif Al Menü Kapat Çözümler + Tüm çözümler ->
 AI Güvenlik Teknolojileri
@@ -57,13 +58,14 @@ Yaklaşımımız
 Basında Biz
 İletişim
 Kaynaklar + Kaynaklar ->
+Kataloglarımız
 Blog
 Sıkça Sorulan Sorular
 7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 RİSKLERİ OLUŞMADAN YÖNETİYORUZ
 ALARM İZLEME MERKEZİ · 7/24 İZLEME · VİDEO DOĞRULAMA
 Teklif Al Çözümleri İncele
-İçeriğe geç ↓ Desecure'u keşfet →
+İçeriğe geç ↓ Desecure'ü keşfet →
 RİSKLERİ OLUŞMADAN YÖNETİYORUZ
 ALARM İZLEME MERKEZİ · 7/24 İZLEME · VİDEO DOĞRULAMA
 Teklif Al Çözümleri İncele
@@ -148,15 +150,15 @@ Ekipman, sıcaklık ve ortam sensörlerini Alarm İzleme Merkezi'ne bağlar; bat
 Altyapısız sahalar için mobil birimler
 Mobil güvenlik sistemleri ->
 Elektrik ve internet altyapısı olmayan alanlar için taşınabilir güvenlik birimleri tasarlıyoruz. Şantiyede, enerji sahasında ve geçici operasyonlarda altyapı beklemeden çalışıyor, Alarm İzleme Merkezi'ne bağlanıyorlar.
-MİK , Mobil İzleme Kulesi
+MİK, Mobil İzleme Kulesi
 Orta ve büyük ölçekli işletmeler için elektriksiz ve internetsiz çalışan taşınabilir güvenlik kulesi.
-MAS , Mobil Alarm Standı
+MAS, Mobil Alarm Standı
 Elektrik veya internet gerektirmeden çalışan, sahada düzenli raporlama yapan alarm standı.
-MİA , Mobil İzleme Aracı
+MİA, Mobil İzleme Aracı
 Sahada hızlı hareket edebilen, altyapıdan bağımsız çalışan römork tabanlı izleme aracı.
-MİD , Mobil İzleme Direği
+MİD, Mobil İzleme Direği
 Küçük ve orta ölçekli projeler için teleskopik yapılı, hızlı kurulumlu izleme direği.
-MGK , Mobil Güvenlik Kulübesi
+MGK, Mobil Güvenlik Kulübesi
 Fiziksel güvenlik ile elektronik güvenlik teknolojilerini tek noktada toplayan, taşınabilir güvenlik kulübesi.
 7/24 İZLEME İÇİŞLERİ BAKANLIĞI RUHSATLI CANLI ANONS
 Alarm İzleme Merkezi
@@ -165,7 +167,7 @@ Alarm İzleme Merkezi, tesislerden gelen alarm, görüntü ve sensör olayların
 Alarm İzleme Merkezi
 TANITIM FİLMİ ·
 Desecure Technology tanıtım filmi
-Alarm İzleme Merkezi, çevre hattı, mobil sistemler ve saha ekipleri, Desecure'un kendi çekimlerinde.
+Alarm İzleme Merkezi, çevre hattı, mobil sistemler ve saha ekipleri, Desecure'ün kendi çekimlerinde.
 Desecure Technology tanıtım filmi
 ALARM İZLEME MERKEZİ SAHA MOBİL SİSTEMLER
 Sektörler
@@ -200,7 +202,7 @@ Görüntüler KVKK'ya uygun işlenir ve saklanır.
 -> KVKK UYUMU
 Teklif için önce tesisinizi yerinde inceliyoruz
 Teklif Al ->
-Çözümleri Keşfet ->
+Katalogları İncele ->
 Site haritası ve künye
 RİSKLERİ OLUŞMADAN YÖNETİYORUZ
 Desecure Teknoloji A.Ş.
@@ -229,6 +231,7 @@ Sektörler
 İletişim
 Teklif Al
 Kaynaklar ve Yasal
+Kataloglarımız
 Blog
 Sıkça Sorulan Sorular
 Kişisel Verilerin Korunması ve İşlenmesi Politikası

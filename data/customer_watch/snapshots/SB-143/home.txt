@@ -1,4 +1,4 @@
-# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Bulk Fiber Internet, TV and Phone for Florida Communities | Broadstar
 Skip to content
 Menu
@@ -178,6 +178,7 @@ Board Member
 Property Manager
 Owner or Developer
 Other
+Your Provider Current
 Number of Units *
 Property Location * --- Select Choice ---
 West Palm Beach area
@@ -191,7 +192,6 @@ Outside Florida
 Services of Interest Internet
 BroadStreamTV
 Phone
-Provider End Interest
 Current Provider and Contract End Date (if known)
 Anything else we should know?
 Request My Proposal

@@ -1,4 +1,4 @@
-# SB-173 inaxsys.com · home · https://inaxsys.com/en/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-173 inaxsys.com · home · https://inaxsys.com/en/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Best Security Systems Solution | Inaxsys Security Systems
 ICT × Inaxsys: Expanded partnership
 for Protege GX & WX in the USA and Canada.
@@ -214,7 +214,8 @@ Toll-Free Number : 1-888-648-6648
 FR
 Privacy Policy -
 Terms of Use -
-Returns and warranty policies
+Returns and warranty policies -
+Manage cookies
 © Inaxsys Security Systems Inc. 2024 - All Rights Reserved. SiteWeb developed by 3wDesign
 INTERRUPTION DE SERVICE – RÉPARATION D'URGENCE
 SERVICE INTERRUPTION – EMERGENCY REPAIR
@@ -237,6 +238,16 @@ ICT and Inaxsys partner to
 expand access to Protege GX and WX
 across the USA and Canada.
 Learn more
-We use cookies to improve your experience on our site. You may accept or decline non-essential cookies.
-Decline
-Accept
+We use cookies to make the site work and, with your consent, to improve your experience and measure how the site is used. You can choose which categories you accept. Privacy Policy
+Customize
+Reject all
+Accept all
+×
+Cookie preferences
+We use cookies to make the site work and, with your consent, to improve your experience and measure how the site is used. You can choose which categories you accept. Privacy Policy
+Necessary Required for the website to work
+Functional Improve user experience on the website
+Analytics Help us understand how the website is used
+Save my choices
+Reject all
+Accept all

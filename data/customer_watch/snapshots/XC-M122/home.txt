@@ -1,4 +1,4 @@
-# XC-M122 ATC AUTOMATION LIMITED · home · https://atcautomation.ie/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# XC-M122 ATC AUTOMATION LIMITED · home · https://atcautomation.ie/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Industrial Automation Solutions Ireland | ATC Automation
 ☰
 Machine Controls
@@ -62,8 +62,11 @@ Robotics
 ATC specify, supply, and support an innovative range of robotic solutions from our market-leading partners Epson, Omron and Oriental Motor to suit almost any application
 Discover More
 CONTACT
-ATC House, Broomhill Dr,
-Tallaght, Dublin 24, Ireland
+BEX Group,
+Nangor Road,
+Dublin 12,
+Ireland,
+D12 E7VP
 automationsales@atc.ie
 +353 1 4678303
 EXPERTISE

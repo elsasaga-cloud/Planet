@@ -1,4 +1,4 @@
-# SB-689 tiscontrol.com · home · https://www.tiscontrol.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-689 tiscontrol.com · home · https://www.tiscontrol.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Smart Home Automation | Hotel Automation System | TIS
 Products
 TIS Dehumidifier
@@ -168,6 +168,9 @@ Sirius Series
 Mars Series
 Current Sensor
 Water Level Sensor
+Venera Zigbee Hotel Series
+Zigbee Occupancy Sensor
+Zigbee ACM Switch
 Single Phase Off Grid
 Low Voltage Hybrid
 High Voltage Hybrid
@@ -371,6 +374,8 @@ Dion Curtain Switch
 Venera Zigbee Switch
 Dion Switch
 Dion Wall Remote
+Venera Zigbee Hotel Series
+Zigbee ACM Switch
 Controller
 Zigbee IR Emitter
 Zigbee Motor
@@ -389,6 +394,7 @@ Water Leak
 CO Sensor
 Key Fob
 Siren
+Zigbee Occupancy Sensor
 Lights
 RGBW Bulb
 Gateway

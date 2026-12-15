@@ -1,4 +1,4 @@
-# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-15T21:52:36Z · HTTP 200
 DUYURULAR
 ANA SAYFA
 KURUMSAL HAKKIMIZDA
@@ -62,26 +62,26 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR 7-8-9 Mart 2017 ISAF Exclusive’deyiz
-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
-2021 ISAF Fuarını Başarıyla Tamamladık
+BLOG DUYURULAR A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
 ISAF 2026 FUARINI BAŞARIYLA TAMAMLADIK!
 MILESIGHT 2018 ÖDÜLLERİ
-ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
+Yeni Mobil Uygulamamız Yayında!
 2020 ISAF Exclusive Ankara Güvenlik Fuarı
-Bültenimizin İlk Sayısı Yayınlandı
+7-8-9 Mart 2017 ISAF Exclusive’deyiz
 Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
-HABERLER PTS Hakkında Önemli Bilgiler
-Axxonsoft Video Gözetim ve Güvenlik Çözümleri
+Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
+HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
+HABERLER Solar Panel Destekli Wifi Kamera
 LoRaWAN ve IOT Teknolojileri
-Güvenlik Kameraları için Bulut Rehberi
-Ticari Araçlar İçin Yeni Düzenleme
 AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+Axxonsoft Video Gözetim ve Güvenlik Çözümleri
+PTS Hakkında Önemli Bilgiler
+Ticari Araçlar İçin Yeni Düzenleme
+Güvenlik Kameraları için Bulut Rehberi
 Güvenlik Kamera Sisteminiz Proaktif mi?
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Solar Panel Destekli Wifi Kamera
 Akıllı Video Gözetim Sistemleri IVMS
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI
@@ -186,37 +186,37 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR 7-8-9 Mart 2017 ISAF Exclusive’deyiz
-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
-2021 ISAF Fuarını Başarıyla Tamamladık
+BLOG DUYURULAR A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
 ISAF 2026 FUARINI BAŞARIYLA TAMAMLADIK!
 MILESIGHT 2018 ÖDÜLLERİ
-ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
+Yeni Mobil Uygulamamız Yayında!
 2020 ISAF Exclusive Ankara Güvenlik Fuarı
-Bültenimizin İlk Sayısı Yayınlandı
+7-8-9 Mart 2017 ISAF Exclusive’deyiz
 Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
-HABERLER PTS Hakkında Önemli Bilgiler
-Axxonsoft Video Gözetim ve Güvenlik Çözümleri
-LoRaWAN ve IOT Teknolojileri
-Güvenlik Kameraları için Bulut Rehberi
-Ticari Araçlar İçin Yeni Düzenleme
-AxxonSoft Video Gözetim ve Güvenlik Çözümleri
-Güvenlik Kamera Sisteminiz Proaktif mi?
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Solar Panel Destekli Wifi Kamera
-Akıllı Video Gözetim Sistemleri IVMS
-ÖNE ÇIKAN HABERLER
-MILESIGHT 2018 ÖDÜLLERİ
-11 Şubat '18
-Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!
-5 Kasım '25
-Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
-8 Ocak '24
+Teknik Destekte Yeni Dönem ile Tanışın: HAN BOT
 HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
-8 Ocak '18
+HABERLER Solar Panel Destekli Wifi Kamera
+LoRaWAN ve IOT Teknolojileri
+AxxonSoft Video Gözetim ve Güvenlik Çözümleri
+Axxonsoft Video Gözetim ve Güvenlik Çözümleri
+PTS Hakkında Önemli Bilgiler
+Ticari Araçlar İçin Yeni Düzenleme
+Güvenlik Kameraları için Bulut Rehberi
+Güvenlik Kamera Sisteminiz Proaktif mi?
+Akıllı Video Gözetim Sistemleri IVMS
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+ÖNE ÇIKAN HABERLER
+7-8-9 Mart 2017 ISAF Exclusive’deyiz
+15 Şubat '17
 ISAF 2018 Fuarını Başarıyla Tamamladık
 11 Ekim '18
+Tek Yetkili, Tam Güvence: Han Elektronik – Uniwiz Türkiye Tek Distribütörü!
+5 Kasım '25
+ISAF 2017'NİN ALTIN SPONSORUYUZ!
+11 Şubat '17
+Güvenlik Kamera Sisteminiz Proaktif mi?
+5 Temmuz '23
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI

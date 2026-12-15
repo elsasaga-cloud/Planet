@@ -1,6 +1,6 @@
-# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
-2026-12-14T17:52:19+00:00	https://www.digimax.it/it/sitemap.xml
-2026-12-14T17:52:19+00:00	https://www.digimax.it/en/sitemap.xml
+# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+2026-12-15T22:02:23+00:00	https://www.digimax.it/it/sitemap.xml
+2026-12-15T22:02:23+00:00	https://www.digimax.it/en/sitemap.xml
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/19D-24D15NNL
@@ -63,16 +63,16 @@
 2026-07-17T08:57:21+00:00	https://www.digimax.it/en/product/DU1P0-05S05F
 2025-12-09T15:56:49+00:00	https://www.digimax.it/it/product/DU1P0-05S05NF
 2025-12-09T15:56:49+00:00	https://www.digimax.it/en/product/DU1P0-05S05NF
-2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/DU1P0-12D12NF
-2025-05-05T10:31:19+00:00	https://www.digimax.it/en/product/DU1P0-12D12NF
+2026-12-10T15:06:36+00:00	https://www.digimax.it/it/product/DU1P0-12D12NF
+2026-12-10T15:06:36+00:00	https://www.digimax.it/en/product/DU1P0-12D12NF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/DU1P0-15S15NF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/DU1P0-15S15NF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/DU1P0-24D12NF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/DU1P0-24D12NF
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/DU1P0-24D15F
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/DU1P0-24D15F
-2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/DU1P0-24S05F
-2025-05-05T10:31:19+00:00	https://www.digimax.it/en/product/DU1P0-24S05F
+2026-12-09T14:41:02+00:00	https://www.digimax.it/it/product/DU1P0-24S05F
+2026-12-09T14:41:02+00:00	https://www.digimax.it/en/product/DU1P0-24S05F
 2026-04-01T15:26:44+00:00	https://www.digimax.it/it/product/FDC10-24D05F
 2026-04-01T15:26:44+00:00	https://www.digimax.it/en/product/FDC10-24D05F
 2025-05-05T10:31:19+00:00	https://www.digimax.it/it/product/FKC03-24D12F

@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 SensoGuard: Underground Seismic Perimeter Security
 Home
 Products
@@ -33,9 +33,11 @@ Remote Sites
 Pipeline Protection
 Prison Protection
 Solar Farm Protection
+Perimeter Intrusion Detection
 Blog
 Support
 Support Center
+Seismic Sensors FAQ
 Integration
 Site Design
 About
@@ -134,6 +136,7 @@ OutWatch
 SG-PPS
 Solutions
 All Use Cases
+Perimeter Intrusion Detection (PIDS)
 Border Protection
 Critical Infrastructure
 Residential Protection
@@ -143,6 +146,7 @@ Prison Protection
 Solar Farm Protection
 Support
 Support Center
+Seismic Sensors FAQ
 Integrations
 Site Design
 Company

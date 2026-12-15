@@ -1,4 +1,4 @@
-# SB-1026 epygi.com · home · https://www.epygi.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1026 epygi.com · home · https://www.epygi.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Epygi Home - Epygi
 Skip to content
 Support Portal
@@ -52,6 +52,8 @@ Business
 Communications.
 Your Way.
 Explore Cloud PBX
+Learn more! ecQX Cloud PBX
+40% OFF
 EVIA
 Epygi Virtual Intelligent Assistant
 Unlock the Special Offer
@@ -64,11 +66,6 @@ Reliable Telephony for
 - paging and alerts
 Assisted Living
 Learn more
-- Use your own SIP trunk
-- Enjoy competitive pricing
-Cloud IP PBX Solution
-ecQX
-Try it out today for free!
 Learn more QX Line of on-premise IP PBXs and Gateways.
 Epygi Home MJ 2026-11-13T07:-
 ecQX Cloud PBX

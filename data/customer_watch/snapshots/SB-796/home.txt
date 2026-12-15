@@ -1,4 +1,4 @@
-# SB-796 Destek Elektronik Tic. Ltd. · home · https://www.destekelektronik.com.tr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-796 Destek Elektronik Tic. Ltd. · home · https://www.destekelektronik.com.tr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Güvenlik Elektronik Sistemleri Distribütörü Teknik Destek
 Eğitim / Seminer
 Blog
@@ -31,7 +31,7 @@ Yazılım
 Q Serisi
 A Serisi
 X Serisi
-P Serisi
+T Serisi
 AHD Kamera
 AHD Kayıt Cihazı DVR
 VGA Serisi

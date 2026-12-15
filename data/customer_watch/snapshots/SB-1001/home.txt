@@ -1,4 +1,4 @@
-# SB-1001 altelix.com · home · https://altelix.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1001 altelix.com · home · https://altelix.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Altelix
 Toggle menu
 Welcome to Altelix!
@@ -90,7 +90,9 @@ DIN Rail Enclosures
 Pad Mount Enclosures
 NEMA Enclosures by Features
 All NEMA Enclosures by Features
+Clear Lid Enclosures
 Climate Controlled Air-Conditioned Enclosures
+Low Profile NEMA Enclosures
 120 VAC Powered Enclosures
 100-240 VAC Enclosures with Universal Power
 12VDC, 24VDC & 48VDC Enclosures
@@ -143,7 +145,6 @@ Screw-In Vent Plugs
 Utility & Battery Shelves
 Mounts for WiFi, LoRa and Streaming Devices
 VESA Mounting Brackets
-IR Repeater Kits
 Universal Equipment Mounting Kits
 Equipment Mounts
 Air Conditioned Enclosures

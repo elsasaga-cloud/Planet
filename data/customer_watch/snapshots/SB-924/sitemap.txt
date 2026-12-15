@@ -1,6 +1,14 @@
-# SB-924 Intracom Middle East FZ-LLC · sitemap · https://intracom-telecom.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-924 Intracom Middle East FZ-LLC · sitemap · https://intracom-telecom.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/bead-program/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/promo/campaign/bead2/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/fixed-wireless-access/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/gigabit-broadband/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/middle-mile/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/promo/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/ultralink-gx80/
+2026-11-24T15:25:25+02:00	https://www.intracom-telecom.com/tags/wibas-g5/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/broadband/
-2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/fixed-wireless-access/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/geolinks/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_nov_18/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_nov_18_el/
@@ -9,9 +17,7 @@
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/multi-gigabit-connectivity/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/network-automation/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/spectrum-as-a-service/
-2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/
 2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/unims/
-2026-11-18T14:02:59+02:00	https://www.intracom-telecom.com/tags/wibas-g5/
 2026-10-12T09:24:59+03:00	https://www.intracom-telecom.com/tags/building-connectivity/
 2026-10-12T09:24:59+03:00	https://www.intracom-telecom.com/tags/coaxial-connectivity/
 2026-10-12T09:24:59+03:00	https://www.intracom-telecom.com/tags/copper-switch-off/
@@ -36,7 +42,6 @@
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/promo/event/broadbandNation26/
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/tags/gigabit-fwa/
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/tags/microwave-backhaul/
-2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/promo/
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/tags/wireless-isps/
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/tags/wispapalooza-2026/
 2026-10-07T12:06:10+03:00	https://www.intracom-telecom.com/promo/event/wispapalooza26/
@@ -47,7 +52,6 @@
 2026-09-30T11:14:11+03:00	https://www.intracom-telecom.com/tags/5g-transport/
 2026-09-30T11:14:11+03:00	https://www.intracom-telecom.com/tags/all-outdoor-radios/
 2026-09-30T11:14:11+03:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_sept_30/
-2026-09-30T11:14:11+03:00	https://www.intracom-telecom.com/tags/ultralink-gx80/
 2026-09-30T11:14:11+03:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_sept_30_el/
 2026-09-30T09:00:00+03:00	https://www.intracom-telecom.com/tags/transmission/
 2026-09-30T09:00:00+03:00	https://www.intracom-telecom.com/tags/wireless/
@@ -159,7 +163,6 @@
 2026-02-09T11:32:05+03:00	https://www.intracom-telecom.com/tags/tag2/
 2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/tags/26-ghz/
 2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/tags/28-ghz/
-2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/tags/gigabit-broadband/
 2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/corporate/newsroom/articles/2026_02_03/
 2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/tags/mmwave-fwa/
 2026-02-03T00:00:00+03:00	https://www.intracom-telecom.com/tags/mu-mimo/
@@ -185,7 +188,4 @@
 2026-01-19T16:03:34+03:00	https://www.intracom-telecom.com/tags/critical-infrastructure-security/
 2026-01-19T16:03:34+03:00	https://www.intracom-telecom.com/tags/defense-and-security/
 2026-01-19T16:03:34+03:00	https://www.intracom-telecom.com/tags/digital-transformation/
-2026-01-19T16:03:34+03:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_jan_19/
-2026-01-19T16:03:34+03:00	https://www.intracom-telecom.com/corporate/newsroom/press/2026_jan_19_el/
-2026-01-01T00:00:00+03:00	https://www.intracom-telecom.com/tags/fiber-alternative/
-2026-01
+2026-01-19T16:03:34+03:00	https://www.intracom-tele

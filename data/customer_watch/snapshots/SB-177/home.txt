@@ -1,4 +1,4 @@
-# SB-177 sklep-ecsystem.pl · home · https://sklep-ecsystem.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-177 sklep-ecsystem.pl · home · https://sklep-ecsystem.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Sklep EC System | Monitoring CCTV, Alarmy, Domofony, Sieci LAN/WLAN, PPoŻ
 Indywidualne doradztwo: (12) 292 48 60 lub esklep@ecsystem.pl
 Kompleksowa wycena do 12 godzin
@@ -335,6 +335,8 @@ Kontrolery dostępu
 Osprzęt pomocniczy
 Oprogramowanie
 Systemy kontroli dostępu Hikvision
+Systemy kontroli dostępu i PSIM IFTER
+Oprogramowanie IFTER EQU ACC
 System kontroli wartowników Seven Guard
 Rejestratory Seven Guard
 Akcesoria do rejestratorów i plomb SEVEN GUARD
@@ -481,5 +483,4 @@ Blog i Poradniki Branżowe
 pomoc techniczna
 Dlaczego My?
 Ponad 25 lat doświadczenia
-Od 1994 roku budujemy pozycję lidera w branży, łącząc naszych klientów z technologiami zabezpieczeń.
-Szeroki asortym
+Od 1994 roku budujemy pozycję lidera w branży, łą

@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-12-14T18:00:12+00:00	PLC Nasıl Seçilir? Önce Hangi Üç Şeye Bakılır?	https://www.youtube.com/shorts/XjOkjqwnSp0
 2026-12-12T18:00:27+00:00	PLC Programı Nasıl Yedeklenir? Hangi Dosya Gerçek Yedektir?	https://www.youtube.com/shorts/X8NFwnqvrPY
 2026-12-10T18:00:21+00:00	PLC İle HMI Nasıl Bağlanır? Düğme Yansa da Motor Neden Çalışmaz?	https://www.youtube.com/shorts/eJlaVQ1X9Ro

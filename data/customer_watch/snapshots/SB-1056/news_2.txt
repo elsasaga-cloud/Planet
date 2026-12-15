@@ -1,4 +1,4 @@
-# SB-1056 mikrodev.com · news_2 · https://www.mikrodev.com/announcement/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1056 mikrodev.com · news_2 · https://www.mikrodev.com/announcement/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Announcement - Mikrodev
 Company
 About
@@ -35,6 +35,8 @@ Automatic Meter Reading (AMR) Solutions
 Power Management & Energy SCADA System
 Services
 Downloads
+Academy
+Step by Step PLC/RTU Programming with AeroDiagram
 Contact
 Search
 How To Buy

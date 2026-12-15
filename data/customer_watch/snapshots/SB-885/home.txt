@@ -1,4 +1,4 @@
-# SB-885 riverplus.com · home · https://riverplus.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-885 riverplus.com · home · https://riverplus.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Riverplus 20th - Leading in Digital and Industry 4.0 Solutions
 Skip to content
 Close
@@ -381,15 +381,15 @@ Teltonika RUT200 — Industrial 4G LTE Router | Cat 4 | VPN | Wi-Fi
 3,900.00 ฿ 3,900.00 ฿
 Add To Cart
 Sale Off
-TSW114 Industrial 5xGigabit Ethernet ports Integrated DIN rail bracket
-2,920.00 ฿ 1,630.00 ฿
+Teltonika TSW114 Unmanaged Industrial Switch – 5x Gigabit Ports, DIN Rail
+1,630.00 ฿
 Add To Cart
 Sale Off
 RUT901 LTE Cat 4 Router
 6,800.00 ฿ 5,900.00 ฿
 Add To Cart
 Sale Off
-TSW100 Industrial 5xGigabit Ethernet,PoE+ support Switch
+Teltonika TSW100 Unmanaged PoE+ Industrial Switch – 5x Gigabit (4x PoE+)
 2,450.00 ฿
 Add To Cart
 Sale Off
@@ -408,11 +408,11 @@ Teltonika RUT200 — Industrial 4G LTE Router | Cat 4 | VPN | Wi-Fi
 3,900.00 ฿ 3,900.00 ฿
 Add To Cart
 Sale Off
-TSW114 Industrial 5xGigabit Ethernet ports Integrated DIN rail bracket
-2,920.00 ฿ 1,630.00 ฿
+Teltonika TSW114 Unmanaged Industrial Switch – 5x Gigabit Ports, DIN Rail
+1,630.00 ฿
 Add To Cart
 Sale Off
-TSW100 Industrial 5xGigabit Ethernet,PoE+ support Switch
+Teltonika TSW100 Unmanaged PoE+ Industrial Switch – 5x Gigabit (4x PoE+)
 2,450.00 ฿
 Add To Cart
 Sale Off
@@ -442,4 +442,4 @@ Best seller Product
 ที่เราคัดสรรมารอให้คุณได้เป็นเจ้าของ
 View all Solution
 Sale Off
-Teltonika RUT200 — Industrial 4G 
+Teltonika RUT200 

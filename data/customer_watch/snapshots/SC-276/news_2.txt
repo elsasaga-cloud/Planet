@@ -1,4 +1,4 @@
-# SC-276 assmann.pl · news_2 · https://www.assmann.pl/en/case-study/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-276 assmann.pl · news_2 · https://www.assmann.pl/en/case-study/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Case study | ASSMANN
 Polska Deutschland
 Hrvatska

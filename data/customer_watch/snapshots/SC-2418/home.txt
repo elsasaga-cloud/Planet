@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -21,11 +21,11 @@ Back Omni Antennas (87) Directional Antennas (398) Sector Antennas (92) Antenna 
 Wireless
 Back Point-to-Point (227) Point-to-Multipoint (211)
 Wi-Fi
-Back Indoor Access Points (171) Outdoor Access Points (43) Wi-Fi Accessories (24)
+Back Indoor Access Points (172) Outdoor Access Points (43) Wi-Fi Accessories (24)
 Networking
-Back Switches (350) Routers & Gateways (166) SFP & Transceivers (123) Controllers (7) Remote Management (2) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
+Back Switches (350) Routers & Gateways (168) SFP & Transceivers (123) Controllers (7) Remote Management (3) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
 Cellular & LTE
-Back LTE/5G Routers & Gateways (213) Cellular Modems & Cards (21) Cellular Accessories (175)
+Back LTE/5G Routers & Gateways (214) Cellular Modems & Cards (21) Cellular Accessories (175)
 Power & PoE
 Back PoE Injectors & Midspans (310) Solar & Remote Power (147) Surge & Lightning Protection (435) Power Management (71)
 Cables & Connectors
@@ -39,7 +39,7 @@ Back Cameras (319) NVRs & Storage (98) Access Control (97) Surveillance Accessor
 Audio
 Back Speakers (34) Amplifiers & Controllers (4) Audio Accessories (16)
 Tools & Testers
-Back Cable Tools (59) Testing & Diagnostics (20) Spectrum Analyzers (74)
+Back Cable Tools (60) Testing & Diagnostics (20) Spectrum Analyzers (74)
 Accessories
 Back Licenses & Software (680) Warranties & Support Plans (359) Power Supplies & Adapters (135)
 Wireless

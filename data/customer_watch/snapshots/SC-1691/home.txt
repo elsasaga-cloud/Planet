@@ -1,12 +1,14 @@
-# SC-1691 alfacomp.net · home · https://www.alfacomp.net/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1691 alfacomp.net · home · https://www.alfacomp.net/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Automação Industrial, Telemetria e Engenharia de Aplicação | Alfacomp
 Porto Alegre/RS e Campinas/SP · Atendimento em todo o Brasil · Seg a qui 8h às 18h, sex 8h às 17h
 (51) 3029-7161
 alfacomp@alfacomp.ind.br
 Soluções
 Soluções de engenharia
-Insensibilizadores eletrônicos
+Insensibilizadores Eletrônicos
 Para integradores
+Catálogo Digital
+Monte seu Sistema
 Segmentos e aplicações
 Agroindústria e irrigação
 Saneamento
@@ -50,8 +52,12 @@ Suporte e downloads
 Loja virtual ↗
 Buscar no site
 Buscar
+Português
+English
+Español
+简体中文
+Google Tradutor
 Falar com um engenheiro
-alfacomp
 Automação, telemetria e engenharia de aplicação
 Comunicação e controle a distância: o ecossistema que mantém a sua operação disponível — e evoluindo.
 A Alfacomp projeta, fabrica e integra sistemas de automação, telemetria e comunicação industrial desde 1992, com engenharia de aplicação que ajuda a especificar antes da compra.
@@ -96,10 +102,9 @@ Ver aplicações →
 Automação industrial
 Máquinas e processos sob medida, projetados e programados com o cliente.
 Falar sobre um projeto →
-Também atendemos:
-mineração e ferro ,
-indústria da madeira e
-indústria do plástico .
+Também atendemos: Mineração e ferro ,
+Indústria da madeira e
+Indústria do plástico .
 Ver todos os segmentos →
 Como ajudamos a resolver
 A automação evolui por fases — e a gente avalia caso a caso
@@ -284,5 +289,4 @@ As IHMs Haiwell não têm limite de TAGs por software. O limite é a memória f�
 As IHMs Haiwell têm acesso remoto?
 Sim. Pelo Haiwell Cloud é possível acessar, monitorar e até programar os dispositivos remotamente via PC, tablet ou smartphone (iOS e Android).
 Com quais protocolos de comunicação a Alfacomp trabalha?
-Modbus RTU, Modbus TCP, MQTT, HTTP, OPC UA (servidor e cliente), Profinet e protocolos via rádio frequência (transparente).
-Quais variáveis de processo a instrume
+Modbus RTU, Modbus TCP, MQTT, HTTP, OPC UA (servidor e cliente), Profinet e protocolos vi

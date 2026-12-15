@@ -1,4 +1,4 @@
-# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Nhà phân phối sỉ & lẻ thiết bị công nghệ - Phương Dung Telecom
 Giới thiệu
 Tin tức
@@ -583,6 +583,27 @@ Nguồn
 Bộ test camera
 Hàng Thanh Lý
 CÔNG TY TNHH VIỄN THÔNG PHƯƠNG DUNG
+Khuyến mãi Bắt đầu sau
+04 : 45 : 29
+Giờ vàng -16/12/2026
+Sắp diễn ra
+Giờ vàng -16/12/2026
+Sắp diễn ra
+Giờ vàng -16/12/2026
+Sắp diễn ra
+Giờ vàng -16/12/2026
+Sắp diễn ra
+Tất cả
+-60%
+- 5 cổng Gigabit 10/100/1000M
+- Chuyển tiếp tốc độ dây không chặn, IEEE 802.3x
+- Unmanaged, cắm là chạy, không cần cấu hình
+- Không quạt, vỏ nhựa chống cháy, tiêu thụ điện thấp
+- Bảo hành 24 tháng
+ONV H3005S – Switch Mạng 5 Cổng 10/100/1000M, Gigabit, Unmanaged, Không Quạt, Vỏ Nhựa
+139.000 đ
+350.000 đ
+Số lượng còn lại 120
 Sản phẩm bán chạy
 Sản phẩm nổi bật
 Sản phẩm khuyến mãi
@@ -595,41 +616,41 @@ Dahua
 Uniarch
 Xem thêm
 -56%
-Camera Dahua DH-HAC-B1A51P-U-IL-A
+Camera IP Hikvision DS-2CD1321G2H-LIU 2MP PoE
 Đã bán
 0
-352.000 đ
-800.000 đ
+737.000 đ
+1.675.000 đ
 -56%
-Camera Dahua DH-HAC-HFW1249XP-A-PRO
+Camera WiFi Tapo C220 giám sát
 Đã bán
 0
-682.000 đ
-1.550.000 đ
+517.000 đ
+1.175.000 đ
 -56%
-Camera Hikvision DS-2CD1021G2H-LIU
+Đầu ghi Kbvision KX-A8124N2-VN
 Đã bán
 0
-748.000 đ
-1.700.000 đ
+511.500 đ
+1.162.500 đ
 -56%
-Camera Wifi 2MP Uniarch UHO-S1 + thẻ Imou 32GB
+Camera WiFi PT Dahua DH-P3AS-PV ngoài trời
 Đã bán
 0
-426.800 đ
-970.000 đ
--67%
-Camera IP Wifi 2MP UNIARCH T1L-2WT Kèm Thẻ Nhớ IMOU 64GB | Xem Từ Xa | Dễ Lắp Đặt
+803.000 đ
+1.825.000 đ
+-56%
+Camera IP Dahua DH-IPC-B1E29-A-IL-VN
 Đã bán
-186
-425.000 đ
-1.275.000 đ
--32%
-Camera IP Wifi 2MP UNIARCH UHO-S2E Kèm Thẻ Nhớ IMOU 64GB | Xem Từ Xa | Dễ Lắp Đặt
+0
+693.110 đ
+1.575.250 đ
+-54%
+Camera IP Dahua DH-IPC-HFW1230TL2-A có dây
 Đã bán
-361
-624.000 đ
-924.000 đ
+0
+657.800 đ
+1.425.000 đ
 Báo Cháy, Báo Trộm
 Hochiki
 Kawasan
@@ -735,6 +756,12 @@ Vantech
 Kawasan
 Xem thêm
 -56%
+Công tắc cảm biến Kawasan RS05B 5.8GHz tự bật đèn
+Đã bán
+0
+415.800 đ
+945.000 đ
+-56%
 Công tắc phao Kawasan KW-M15-5M dây 5m IP68
 Đã bán
 0
@@ -768,13 +795,6 @@ Sạc dự phòng Doraemon TieTie Magnetic
 578.280 đ
 751.764 đ
 1
--23%
-Cáp sạc đa năng VENTION TRK 3-in-1
-Đã bán
-50
-228.140 đ
-296.582 đ
-1
 Thiết Bị Mạng
 MASTER CABLE
 D-Link
@@ -782,6 +802,18 @@ Uniarch
 Totolink
 Tplink
 Xem thêm
+-60%
+Đầu chia LAN 1 ra 2 VR-RJ45-1IN2
+Đã bán
+0
+24.000 đ
+60.000 đ
+-60%
+Dây mạng Cat6 xám 2m CAT6-2M
+Đã bán
+0
+34.800 đ
+87.000 đ
 -56%
 Thiết bị mạng MC212CS-20 chính hãng
 Đã bán
@@ -806,20 +838,6 @@ Cáp điện thoại ngầm Saicom 10x2x0.5 cho mạng
 0
 38.016 đ
 86.400 đ
--8%
-10G SFP+ with active optic cable AOC-1M
-Đã bán
-20
-543.000 đ
-588.900 đ
-1
--23%
-SFP28 Bidi 10km (Industrial grade)YT-SFP28-BU-10I
-Đã bán
-30
-1.162.000 đ
-1.510.600 đ
-1
 Thiết bị công nghệ
 Uniarch
 Kawasan
@@ -872,6 +890,12 @@ Cáp viễn thông
 Thẻ nhớ
 Nguồn
 Xem thêm
+-57%
+Tủ switch 300x220x120 (30x22x12cm)
+Đã bán
+0
+294.840 đ
+680.400 đ
 -56%
 Thẻ nhớ JVJ 64GB chính hãng cho camera
 Đã bán
@@ -899,10 +923,6 @@ CHÂN ĐẾ LẮP CAMERA CO GIÃN THẲNG 30-60CM - SIÊU CHẮC CHẮN & LINH H
 Bộ Lưu Điện Santak C10KS‑LCD
 Đã bán
 40
-Liên hệ
-Bộ lưu điện UPS Online SANTAK C6KS_LCD
-Đã bán
-20
 Liên hệ
 Hàng Thanh Lý
 Xem thêm
@@ -944,7 +964,3 @@ Người Đại Diện Pháp Luật: Văn Đức Phương. GCNĐKDN số: 031532
 Số tài khoản ngân hàng: 3018817 - Ngân hàng TMCP Á Châu (ACB) - Chủ tài khoản: CÔNG TY TNHH VIỄN THÔNG PHƯƠNG DUNG
 Danh Sách Hãng Camera quan sát : Camera Vantech | Camera HIKVision | Camera Dahua | Camera KBVision | Camera USVISION | Afiri | Camera UNV | Camera Uniarch | Camera avtech | Camera ebitcam | Camera e zviz | Camera imou
 Copyright 2019 © Phuong Dung Telecom. All Rights Reserved.
-Số ĐKKD : 0315321631 do Sở KHĐT Tp.Hồ Chí Minh cấp.
-Đăng ký
-Đăng nhập
-Đăng ký một tài khoản để được sử dụng cho tất cả sản phẩm, dịch vụ của Phuong Dung Telecom. Bạn có thể dùng tài khoản của mình để mua hàng tại Phuong Dung Telecom, nhận ưu đãi, kích hoạt VIP tại tất cả ứng dụng do Phuong Dung Telecom phát hành. Được hưởng chính sách mua hàng tích lũy điểm thưởng, quản lý đơn hàng, tình trạng đơn hà

@@ -1,4 +1,4 @@
-# SB-759 futurereadysolutions.com · news_1 · https://futurereadysolutions.com/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-759 futurereadysolutions.com · news_1 · https://futurereadysolutions.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 Latest News & Insights - Future Ready Solutions
 SHOP
 New Products
@@ -111,7 +111,7 @@ Dec 06, 2026
 Consider a pool house 80 meters from the back door. The homeowners want to enjoy their favorite team there using the satellite receiver in the basement rack. The cable has to travel 25 meters from the rack to the conduit, 80 meters across the property, and another 15 meters to the TV. That puts the […]
 Read More
 MPO vs. MTP: What Is the Difference and Why Does It Matter?
-Category: Fiber , Networking , Cable
+Category: Cable , Networking , Fiber
 Dec 05, 2026
 This article originally appeared on our Cleerline partner site. Read the entire article on the Cleerline.com website. Future Ready Solutions distributes Cleerline’s entire product portfolio, including bulk fiber optic cable, connectors and connectivity solutions. > As fiber networks increase in density, multifiber cable assemblies are more important than ever. Data centers, enterprise networks, broadband infrastructure and other […]
 Read More

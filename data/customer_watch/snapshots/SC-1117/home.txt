@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -170,42 +170,47 @@ Carrito
 Productos
 Noticias
 Ver todas
-Yohana · 4m · Audio e Intercom
-La alarma se dispara. Y la voz sale por la bocina.
-El DS-QAZ1325G1T(C) es altavoz IP de 25 W con entrada de alarma: cuando el sensor cierra, reproduce el audio que le programaste. IP67 y metal para patio, estacionamiento o nave industrial. No necesita amplificador, solo 24 VCD y red.
-Escucha la trompeta que habla sola
-Fernando · 2d · Redes
-Se cayó la fibra. El POS siguió cobrando.
-El WI-LTE117-O V2 opera en modo Eth-First o 4G-First: si el enlace principal falla, conmuta solo a la red celular y regresa cuando vuelve el cable. OpenVPN server/client para entrar al sitio sin abrir puertos. Hasta 150 Mbps de descarga y administración desde la nube de WI-TEK.
-Mira cómo conmuta el WI-LTE117-O V2 1 1
-Cesar · 2d · Control de Acceso
-Tu lector Wiegand ya puede entrar a UniFi Access.
-El UA-Retrofit-Hub-2 de Ubiquiti se alimenta por DC y controla entrada y salida de hasta 2 puertas sin cambiar los lectores que ya están instalados: habla Wiegand y OSDP y se administra desde UniFi Access, así que la migración es de controlador, no de infraestructura.
-Conoce el hub que reusa tus lectores 3
-Jose · 2d · Alarmas e Intrusión
-Securithor suma un operador gratis en diciembre
-SYSCOM y MCDI abren diciembre con una promoción para centros de monitoreo: al comprar la licencia servidor STSV2 junto con una estación STW, la segunda estación STW va sin costo. Como STSV2 ya incluye una STW, la central queda con tres operadores simultáneos sobre la misma base de datos, con cuentas ilimitadas y un año de soporte MCDI. Vigencia del 1 al 31 de diciembre de 2026.
-Arma tu central con 3 operadores
-Fernando · 3d · Redes
-El switch quedó afuera. Y ahí sigue.
-El WI-IOTBOX02 (V3) es gabinete de acero SPCC de 680 x 480 x 315 mm con IP55, disipación térmica y rieles DIN: monta switch industrial, router 4G o AP de malla en poste, pared o piso. Cuatro placas laterales para equipos por fuera y microswitch en puerta para alarma.
-Conoce el gabinete que aguanta la intemperie
-Leopoldo · 3d · Audio e Intercom
-La pantalla táctil está al frente. La PC, en el rack del cuarto de equipo.
-El VE803 de ATEN lleva HDMI 1080p y USB por un solo Cat 5e hasta 40 m: la señal viaja por el cable que ya está en la pared. El USB es bidireccional, así que el táctil responde en la pantalla y el equipo se queda en el rack. 6.75 Gbps, HDCP, caja metálica y alimentación por USB, sin adaptador externo.
-Conoce el extensor que lleva el USB al táctil
-Yohana · 3d · Audio e Intercom
-20 W que aguantan la lluvia de diciembre.
-El kit DS-QAE0420G1-V/KIT de Hikvision llega con dos columnas de 20 W sobre línea de 100 V, 96 dB y rejilla de metal. Carcasa IP66 y soporte en L ajustable: se atornilla a la pared y aguanta lluvia, polvo y sol todo el año. Es pasiva, así que el amplificador DS-QAE o DS-QAZ que le conectes define la escala del proyecto.
-Conoce el kit de bocinas para exterior
-Yohana · 3d · Audio e Intercom
-Cuatro bocinas, un amplificador y cero configuración de red.
-El kit DS-QAE0KA60206-4 de Hikvision llega armado: amplificador Bluetooth con 4 altavoces de plafón de 6 W en 100 V, 96 dB y abrazadera de resorte que se instala sin obra. Música ambiental para la sucursal que no quiere un proyecto de audio, sino música el lunes.
-Conoce el kit de audio que llega armado 1
-Fernando · 4d · Redes
-Un inyector para todo el parque de radios del WISP.
-Cambiar de marca de antena ya no implica cambiar de inyector: el WI-POE62-24V entrega 24 V pasivo en pines 4,5(+) 7,8(-), el estándar de facto de Ubiquiti, Cambium, Mimosa y MikroTik. Entrada 9-32 Vcc, 24 W de salida, -20 a 70 °C.
-Conoce el inyector que sirve con todas tus antenas
-Leopoldo · 4d · Audio e Intercom
-Un SKU para todo el AV sobre IP. O cinco, si el proyecto lo pide.
-La familia KDS-17 de Kramer mueve 4K60 4:4:4 con códec visualmente sin pérdidas por cobre o fibra SFP: KDS-17EN codifica con Dante 2x2 y hub USB 3.0, KDS-17EN-SW2 suma switcher 2x1 y USB-C PD 60 W, KDS-17DEC decodifica, KDS-17-LITE hace encod
+Fernando · 1h · Fibra Óptica
+El roedor se topa con acero inoxidable, no con fibra.
+El cable drop redondo armado LP-FIG0-ARMD/1KM de LINKEDPRO lleva tubo de acero inoxidable integrado: se tiende en poste o en ducto sin funda extra. Fibra monomodo G.657.A2, 1 hilo, 3 mm, carrete de 1 km. Ya disponible en stock en las 11 sucursales.
+Conoce la fibra que aguanta roedores
+Jesús · 3h · Control de Acceso
+La puerta se abre. La sirena lo sabe.
+ENFORCER SECO-LARM cubre todo el recorrido de la puerta: chapa magnética E941SA600PQ de 600 lb (272 kg) con sensor de estado, cierra puertas SD-C101-SGQ grado 1 UL hasta 150 kg, botón de salida sin contacto SD-927-PKCNSQ, contacto magnético SM-216Q/GY, receptor RF SK-910RD4 de 4 canales, transmisor SK-919T4-GNQ y sirena estroboscópica SH816SSMQ/R de 115 dB IP65.
+Conoce la línea ENFORCER SECO-LARM
+Jesús · 3h · Control de Acceso
+Arma tu demo de control de acceso en dos puertas.
+El KITHIDVENTO/DEMO trae 2 lectores HID Vento20 con Bluetooth y OSDP, 10 tarjetas VENTO, controlador Hikvision DS-K2622X, gabinete y fuente 12 Vcd 8 A. Hasta 100,000 usuarios y administración en Hik-Connect Teams.
+Pide tu kit demo HID Vento20
+Yohana · 4h · Audio e Intercom
+Música en la tienda. Avisos en el almacén. Un solo amplificador.
+El DS-QAZ1A500G1-VB2 entrega 250 W en dos zonas de 100 V/70 V, con calendarización de eventos, biblioteca de audio y entrada de alarma. Programas el horario y él se encarga del resto del día.
+Conoce el amplificador de 2 zonas
+Fernando · 4h · Herramientas
+El instalador de fibra ya no carga el carrete a brazo.
+LINKEDPRO amplía su línea para tendido de fibra óptica: kit profesional de 28 piezas, bases con rodillos para carretes de 200, 300 y 500 kg, pértigas telescópicas de 3.8 y 7.8 m, soporte para bobina de 45 kg y fibra drop plana, figura 8 y armada antirroedor en carretes de 1 y 2 km. Los 12 modelos ya están en stock.
+Conoce las herramientas LINKEDPRO para fibra
+Fernando · 6h · Redes
+La primera visita es la instalación. La segunda te la cobras tú.
+El WI-IOTBOX01 (V3) encierra el switch industrial, el router 4G o el AP de malla en acero SPCC con IP55: lluvia, polvo, UV y corrosión afuera. Rieles DIN, montaje vertical u horizontal y microswitch en puerta para que la alarma avise si alguien la abre.
+Mira cuánto cuesta la segunda visita
+Axel · 6h · Audio e Intercom
+Ideas que se ven en grande.
+Salas de reuniones, aulas y salas ejecutivas donde la colaboración tiene que ser efectiva y eficaz. Cinco líneas de IdeaHub —Board 3 Base, Board 3 Pro, B3, S2 y S3— para elegir la pantalla interactiva que corresponde a cada escenario, de 65 a 86 pulgadas.
+Conoce las 5 líneas de IdeaHub
+Leopoldo · 6h · Cableado Estructurado
+El cobre ya no llega a 20 metros en 4K60 4:4:4. La fibra sí.
+El CLS-AOCH/60F-66 de Kramer es cable óptico híbrido (fibra OM3 + cobre) de 20 m (66 ft) con 18 Gbps, HDCP 2.2, HDR, ARC y CEC. Inmune a EMI/RFI y con solo 4.5 mm de diámetro para pasar por tubería sin sufrir.
+Conoce el CLS-AOCH/60F-66
+Rafael · 7h · Redes
+Veinticuatro cámaras. Un switch. Cero fuentes extra.
+El GWN7803P entrega 24 puertos Gigabit PoE+ con 360W de presupuesto y 4 uplinks SFP para fibra. Switching de 56 Gbps, administración L2+ con VLAN, DHCP snooping e IP-MAC binding, y gestión centralizada en GWN.Cloud sin costo.
+Conoce el GWN7803P
+Yohana · 23h · Audio e Intercom
+El jardín no necesita una bocina que se vea. Necesita una que se escuche.
+La DS-QAE0730G1-V/G de Hikvision es bocina de jardín análoga de 30 W sobre línea de 100 V: altavoz de 5", 90 dB de sensibilidad y 108 dB de SPL máximo, con respuesta de 50 Hz a 16 kHz. Acabado verde para integrarse al paisaje y 3.2 kg de peso.
+Conoce la bocina que se pierde en el jardín 2
+Videos
+Ver todos
+Conoce el WAGO Compact Controller 100 (751-9301) y descubre cómo aprovechar sus capacidades para impulsar tus soluciones de automatización industrial. Aprende a configurarlo paso a paso en nuestro artículo: https://conocimiento.syscom.mx/dashboar
+Ver produ

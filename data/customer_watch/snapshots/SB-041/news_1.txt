@@ -1,4 +1,4 @@
-# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 Security guides for fire and CCTV | Telcam
 0208 840 2111 Open 24 hours, 365 days a year
 Home
@@ -154,6 +154,22 @@ Sort by Newest first Newest first
 Oldest first
 Newest first
 Oldest first
+Security Gates & Automation
+When to Install Security Gates for Your Home or Business
+Security gates can provide an effective barrier against unauthorised access, protecting people, property and assets. Installing security gates can be a worthwhile investment for homeowners and businesses alike, but when is the right time to do so?
+Read More →
+Security Doors & Windows
+Fitting Security Doors for Enhanced Protection
+Learn how to install security doors to protect your home or business from potential threats. Our expert guide covers the key considerations and best practices for a secure installation.
+Read More →
+Security Bollards
+What are Security Bollards and How Do They Work?
+Security bollards are a type of physical barrier used to control vehicle access and protect driveways, premises and pedestrians. They can be fixed, telescopic or automatic and are an effective way to prevent unauthorised access to a property.
+Read More →
+PAT Testing
+Understanding PAT Testing Requirements for Your Business
+Portable appliance testing is a crucial aspect of maintaining a safe working environment. It involves checking electrical equipment to ensure it is safe to use and complies with UK regulations.
+Read More →
 Network Cabling
 Why Office Network Cabling Matters
 A reliable office network cabling system is essential for businesses to operate efficiently. It provides a fast and secure connection to the internet, allowing employees to communicate and share data effectively. In this article, we will explore the importance of office network cabling and how to choose the right system for your business.

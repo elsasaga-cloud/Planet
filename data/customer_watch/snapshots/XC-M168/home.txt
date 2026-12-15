@@ -1,4 +1,4 @@
-# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# XC-M168 Marshall Wolf Automation, Inc. · home · https://www.wolfautomation.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Industrial Controls Distributor | Marshall Wolf Automation
 Free Shipping For Online Orders Over $350* Learn More!
 About Us
@@ -376,19 +376,27 @@ SAM.gov Registered Federal Contractor
 Women's Business Enterprise
 New Products
 Learn More
+Saginaw
+SCE-RDU936B
+Door Replacement, Universal
+$280.78
+Add to Cart
+$280.78
+Add to Cart
+Delta Industrial Automation
+ECM-B3M-C20604RB1
+Non-Cancellable, No Returns, Replacement for ECMA-C20604RS
+AC Servo Motor, 400W, 220VAC, Low-Inertia, Oil Seal, No Brake, Keyway w/Tap, INC 17 Bit
+$464.00
+Add to Cart
+$464.00
+Add to Cart
 Mersen
 TR2R
-Tri-Onic® Ferrule Fuse, 2A, 250V AC/DC
-$14.62
+Tri-Onic® Ferrule Fuse, 2A, 250V AC/DC, Minimum Order of 10 (per Pack), Price per Piece
+$13.69
 Add to Cart
-$14.62
-Add to Cart
-Mersen
-OT1
-Cartridge Fuse, 1A, 250V AC/DC
-$9.66
-Add to Cart
-$9.66
+$13.69
 Add to Cart
 Bernstein
 608.1000.014
@@ -461,13 +469,6 @@ VFD, 20hp 30.5A VT / 15hp 24.5A CT, 460V, 3 Phase, Chassis Enclosure, Four Selec
 $1,506.60
 Add to Cart
 $1,506.60
-Add to Cart
-Weintek USA
-cMT3072XH3
-Advanced HMI (Optional WiFi w/ M02 Module Addition) 7"
-$723.45
-Add to Cart
-$723.45
 Add to Cart
 From the Blog View All Entries
 Posted by Theresa Hoffman on Nov 17th 2025

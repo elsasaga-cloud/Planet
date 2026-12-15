@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1052 lan.hu · news_1 · https://lan.hu/hirek_1/digitus-cat8-halozati-megoldasok-blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 DIGITUS CAT8 Kábelek és Keystone Modulok | CAT8.1, CAT8.2 | LAN.hu
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -114,7 +114,7 @@ Cikkszám: TA-PSFTP010C8
 Ár:
 3.400 Ft + ÁFA
 (4.318 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -124,7 +124,7 @@ Cikkszám: TA-PSFTP020C8
 Ár:
 4.300 Ft + ÁFA
 (5.461 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -134,7 +134,7 @@ Cikkszám: TA-PSFTP030C8
 Ár:
 5.180 Ft + ÁFA
 (6.579 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -144,7 +144,7 @@ Cikkszám: TA-PSFTP050C8
 Ár:
 6.970 Ft + ÁFA
 (8.852 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek

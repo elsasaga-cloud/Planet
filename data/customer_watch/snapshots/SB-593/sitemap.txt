@@ -1,4 +1,4 @@
-# SB-593 ibdglobal.com · sitemap · https://www.ibdglobal.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-593 ibdglobal.com · sitemap · https://www.ibdglobal.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-04-28	https://www.ibdglobal.com/alta-nuevo-cliente
 2024-10-30	https://www.ibdglobal.com/aviso-legal
 2026-11-30	https://www.ibdglobal.com/calculadora-de-sais
@@ -60,6 +60,7 @@
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-minidomo-5mp-93
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-minidomo-6mp-94
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-minidomo-4k-92
+	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-minidomo-12mp-1742
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-56
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-2mp-65
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-3mp-66
@@ -67,6 +68,7 @@
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-5mp-69
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-6mp-70
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-4k-68
+	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-bullet-12mp-1743
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-domos-ptz-pt-58
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-domos-ptz-pt-2mp-96
 	https://www.ibdglobal.com/shop/category/video-dahua-ip-camaras-domos-ptz-pt-3mp-97
@@ -170,6 +172,4 @@
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-camaras-domecam-1556
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-camaras-turretcam-1557
 	https://www.ibdglobal.com/shop/category/video-ajax-baseline-camaras-camaras-wifi-1558
-	https://www.ibdglobal.com/shop/category/video-ajax-baseline-grabadores-116
-	https://www.ibdglobal.com/shop/category/video-ajax-baseline-timbres-1559
-	https://www.ibdglobal.com/shop/c
+	https://www.ibdglo

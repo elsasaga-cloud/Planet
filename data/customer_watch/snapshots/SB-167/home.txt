@@ -1,4 +1,4 @@
-# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 ONSİS | Security systems supply, installation and integration
 Skip to content
 0312 435 67 53
@@ -17,6 +17,7 @@ Menu
 Search by model code or product name
 Search
 Products
+Fire detection
 Solutions
 Build a specification ( 0 )
 Knowledge base
@@ -52,8 +53,8 @@ All products
 Camera systems 349 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
 Recorders 131 products NVR 4–256 channels, DVR and XVR, video analytics
 Network and fibre 128 products PoE switches, managed switches, wireless bridges, SFP
-Fire detection 1 products Beam detectors
-Alarm systems Catalogue in preparation
+Fire detection 95 products Fire alarm panels, detectors, call points, sounders, extinguishing
+Alarm systems 48 products Intrusion alarm panels, detectors, sirens, communication modules
 Access control Catalogue in preparation
 Intercom systems 6 products IP intercom units, intercom PoE switches
 Audio and public address Catalogue in preparation
@@ -185,6 +186,7 @@ Camera systems
 Recorders
 Network and fibre
 Fire detection
+Alarm systems
 Intercom systems
 Tools
 Build a specification

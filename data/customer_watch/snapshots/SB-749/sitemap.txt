@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-09-23	https://www.ecin.ca/about-us
 2026-09-23	https://www.ecin.ca/ai-datacenter
 2026-11-03	https://www.ecin.ca/blog-400g-qsfpdd-to-100g-breakout-all-practical-options-explained
@@ -49,7 +49,7 @@
 2026-09-08	https://www.ecin.ca/demo
 2026-09-09	https://www.ecin.ca/faq
 2026-11-17	https://www.ecin.ca/fusion
-2026-11-18	https://www.ecin.ca/home
+2026-12-15	https://www.ecin.ca/home
 2026-09-08	https://www.ecin.ca/industries
 2026-11-16	https://www.ecin.ca/maestrofusion
 2026-10-06	https://www.ecin.ca/maestrovision
@@ -57,7 +57,7 @@
 2026-09-08	https://www.ecin.ca/mux-demux-pon
 2026-07-28	https://www.ecin.ca/network-cables
 2026-10-15	https://www.ecin.ca/network-taps
-2026-08-04	https://www.ecin.ca/network-transceivers
+2026-12-15	https://www.ecin.ca/network-transceivers
 2026-08-07	https://www.ecin.ca/noviflow
 2026-09-23	https://www.ecin.ca/open-connectivity
 2026-09-23	https://www.ecin.ca/open-smartswitch

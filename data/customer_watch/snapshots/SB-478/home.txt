@@ -1,4 +1,4 @@
-# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Eurocam Güvenlik | Güvenlik Kameraları, CCTV & IP Kamera İthalatçısı
 Ürün ara
 ×
@@ -80,7 +80,6 @@ CVI KAMERA
 NVR KAYIT CİHAZI
 DVR KAYIT CİHAZI
 ALARM
-NETWORK
 KABLO
 Kablosuz IP Kameralar
 IP Termal Kameralar
@@ -101,9 +100,6 @@ CVI KAMERA
 Dome Kamera
 Bullet Kamera
 ALARM
-Adresli Yangın Alarm Panelleri
-Adresli Yangın Alarm Dedektörleri
-Adresli Kırbaş Çağrı Butonları
 Konvansiyonel Yangın Alarm Panelleri
 Konvansiyonel Alarm Dedektörleri
 ACCESS KONTROL
@@ -215,6 +211,76 @@ TAVAN TİPİ
 ANFİ
 Tümünü gör →
 ★★★★★
+EL-SFP16-UP1000 16 PORT FİBER SFP SWITCH +2 GİGABİT UPLİNK
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EL-SFP16-UP1000
+Marka: EUROLINK
+★★★★★
+EL-SFP8-UP1000 8 PORT SFP SWITCH +2 GIGABIT UPLİNK
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EL-SFP8-UP1000
+Marka: EUROLINK
+★★★★★
+EUROLİNK 15MT VGA KABLO
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: VGA15
+Marka: EUROLINK
+★★★★★
+EUROLİNK 10MT VGA KABLO
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: VGA10
+Marka: EUROLINK
+★★★★★
+EUROLİNK 5MT VGA KABLO
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: VGA5
+Marka: EUROLINK
+★★★★★
+EUROLİNK 3MT VGA KABLO
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: VGA3
+Marka: EUROLINK
+★★★★★
+EUROLİNK 1,5MT VGA KABLO
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: VGA1,5
+Marka: EUROLINK
+★★★★★
 Team Elite 256GB V30 A1 100MB/s MicroSD Hafıza Kartı (TEAUSDX256GIV30A103)
 Bayilere Özel
 −
@@ -315,375 +381,305 @@ Bayilere Özel
 Stok Kodu: EC-SL-AOV-6800
 Marka: EUROCAM
 ★★★★★
-Hikvision DS-A81016S Network Depolama Cihazı
+Hikvision DS-7232HGHI-K2 32 Kanal DVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-A81016S
+Stok Kodu: DS-7232HGHI-K2
 Marka: HIKVISION
 ★★★★★
-Hikvision DS-A82024D Network Depolama Cihazı
+KTP03 Villa Tipi IP İnterkom Set
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-A82024D
-Marka: HIKVISION
+Stok Kodu: KTP03
+Marka: DAHUA
 ★★★★★
-Hikvision DS-2CE56C0T-IRMF Dahili 720P Mini IR Dome Kamera
+Dahua SD4D225DB-HNY 2MP IP PTZ Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2CE56C0T-IRMF
-Marka: HIKVISION
+Stok Kodu: SD4D225DB-HNY
+Marka: DAHUA
 ★★★★★
-Hikvision DS-2CE12DFT-F 2MP ColorVu Bullet Kamera
+Dahua P5AE-PV 5MP Sesli Wifi IP PT Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2CE12DFT-F
-Marka: HIKVISION
+Stok Kodu: P5AE-PV
+Marka: DAHUA
 ★★★★★
-Hikvision DS-2CE16H0T-ITPF 5MP Analog HD IR Bullet Kamera
+Dahua T2A-PV 2MP Sesli Wifi Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2CE16H0T-ITPF
-Marka: HIKVISION
+Stok Kodu: T2A-PV
+Marka: DAHUA
 ★★★★★
-Hikvision ICS50 Mifare Kart
+Dahua F2C-PV 2MP Sesli Wifi Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: ICS50
-Marka: HIKVISION
+Stok Kodu: F2C-PV
+Marka: DAHUA
 ★★★★★
-Hikvision LAS60-57CN-RJ45 Tek Port POE Güç Kaynağı
+Dahua HAC-B1A21-U-IL-A 2MP Sesli Analog HD Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: LAS60-57CN-RJ45
-Marka: HIKVISION
+Stok Kodu: HAC-B1A21-U-IL-A
+Marka: DAHUA
 ★★★★★
-Hikvision DS-1258ZJ Dome Kamera Duvara Montaj Aparatı
+Dahua HAC-B1A51-U-IL 5MP Analog HD Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1258ZJ
-Marka: HIKVISION
+Stok Kodu: HAC-B1A51-U-IL
+Marka: DAHUA
 ★★★★★
-Hikvision DS-1618ZJ PTZ Kamera Duvar Tipi Montaj Ayağı
+Dahua HAC-B1A51-U-IL-A 5MP Sesli Analog HD Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-1618ZJ
-Marka: HIKVISION
+Stok Kodu: HAC-B1A51-U-IL-A
+Marka: DAHUA
 ★★★★★
-Hikvision DS-2DY9250IAX-A 2MP 50X Network Lazer Kamera
+Dahua HAC-B1A21-U-IL 2MP Analog HD Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-2DY9250IAX-A
-Marka: HIKVISION
+Stok Kodu: HAC-B1A21-U-IL
+Marka: DAHUA
 ★★★★★
-Hikvision DS-6701HFI/HWI & DS-6704HFI/HWI & DS-6708HFI/HWI & DS-6716HFI/HWI Encoder
+Dahua HAC-B1A21-U-A 2MP Sesli Analog HD Bullet Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-6701HFI/HWI
-Marka: HIKVISION
+Stok Kodu: HAC-B1A21-U-A
+Marka: DAHUA
 ★★★★★
-Hikvision DS-6904UDI 4 Kanal Dekoder
+Dahua NVR4232-4KS3 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-6904UDI
-Marka: HIKVISION
+Stok Kodu: NVR4232-4KS3
+Marka: DAHUA
 ★★★★★
-Hikvision DS-6908UDI 8 Kanal Dekoder
+Dahua NVR2116HS-4KS3 16 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-6908UDI
-Marka: HIKVISION
+Stok Kodu: NVR2116HS-4KS3
+Marka: DAHUA
 ★★★★★
-Hikvision DS-6916UDI 16 Kanal Dekoder
+Dahua NVR2108HS-8P-4KS3 8 Kanal PoE NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: DS-6916UDI
-Marka: HIKVISION
+Stok Kodu: NVR2108HS-8P-4KS3
+Marka: DAHUA
 ★★★★★
-Hikvision iDS-2CD6810F/C Kişi Sayma Kamerası
+Dahua XVR5232AN-5M-I3 32 Kanal XVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: iDS-2CD6810F/C
-Marka: HIKVISION
+Stok Kodu: XVR5232AN-5M-I3
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB-M220/16G 16GB USB 2.0 Bellek
+Dahua XVR5216AN-I3 16 Kanal XVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB-M22016G
-Marka: HIKVISION
+Stok Kodu: XVR5216AN-I3
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB-M220/32G 32GB USB 2.0 Bellek
+Dahua XVR5116HS-I3 16 Kanal XVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB-M22032G
-Marka: HIKVISION
+Stok Kodu: XVR5116HS-I3
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB-M200/64G 64GB USB 2.0 Bellek
+Dahua NVR2108HS-4KS3 8 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB-M20064G
-Marka: HIKVISION
+Stok Kodu: NVR2108HS-4KS3
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB3-M20016G 16GB USB 3.0 Bellek
+Dahua XVR5232AN-I3 32 Kanal XVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB3-M200
-Marka: HIKVISION
+Stok Kodu: XVR5232AN-I3
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB3-M20032G 32GB USB 3.0 Bellek
+Dahua NVR608H-64-XI 64 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB3-M20032G
-Marka: HIKVISION
+Stok Kodu: NVR608H-64-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB-M200/16G 16GB USB 2.0 Bellek
+Dahua NVR608RH-64-XI 64 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB-M20016G
-Marka: HIKVISION
+Stok Kodu: NVR608RH-64-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-USB-M200/32G 32GB USB 2.0 Bellek
+Dahua NVR608H-32-XI 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-USB-M20032G
-Marka: HIKVISION
+Stok Kodu: NVR608H-32-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-TF-C1/8G MicroSD Card 8GB
+Dahua NVR616H-128-XI 128 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-TF-C18G
-Marka: HIKVISION
+Stok Kodu: NVR616H-128-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-TF-C1/64G MicroSD Card 64GB
+Dahua NVR5432-EI2 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-TF-C164G
-Marka: HIKVISION
+Stok Kodu: NVR5432-EI2
+Marka: DAHUA
 ★★★★★
-Hikvision HS-TF-C1/128G MicroSD Card 128GB
+Dahua NVR616DH-128-XI 128 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-TF-C1128G
-Marka: HIKVISION
+Stok Kodu: NVR616DH-128-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-TF-C1/16G MicroSD Card 16GB
+Dahua NVR608RH-32-XI 32 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-TF-C116G
-Marka: HIKVISION
+Stok Kodu: NVR608RH-32-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-TF-C1/32G MicroSD Card 32GB
+Dahua NVR608H-128-XI 128 Kanal NVR Kayıt Cihazı
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-TF-C132G
-Marka: HIKVISION
+Stok Kodu: NVR608H-128-XI
+Marka: DAHUA
 ★★★★★
-Hikvision HS-SSD-E100/256G 256GB SSD
+Dahua IPC-HDBW2541T-ZS 5MP IP Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-SSD-E100256G
-Marka: HIKVISION
+Stok Kodu: IPC-HDBW2541T-ZS
+Marka: DAHUA
 ★★★★★
-Hikvision HS-SSD-C100/120G 120GB SSD
+Dahua IPC-HDW2449T-S-IL 4MP Sesli IP Dome Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-SSD-C100120G
-Marka: HIKVISION
+Stok Kodu: IPC-HDW2449T-S-IL
+Marka: DAHUA
 ★★★★★
-Hikvision HS-SSD-C100/480G 480GB SSD
+Dahua IPC-EB5541-AS 5MP IP Sesli Fisheye Kamera
 Bayilere Özel
 −
 1
 +
 ♥
 İncele
-Stok Kodu: HS-SSD-C100480G
-Marka: HIKVISION
-★★★★★
-Hikvision HS-SSD-C100/240G 240GB SSD
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: HS-SSD-C100240G
-Marka: HIKVISION
-★★★★★
-Hikvision HS-SSD-E100/128G 128GB SSD
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: HS-SSD-E100128G
-Marka: HIKVISION
-★★★★★
-Hikvision HS-SSD-E100/512G 512GB SSD
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: HS-SSD-E100512G
-Marka: HIKVISION
-★★★★★
-Hikvision DS-2PT5326IZ-DE PanoVu IP PTZ Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-2PT5326IZ-DE
-Marka: HIKVISION
-★★★★★
-Hikvision DS-1LN6-UE-W CAT-6 Network Kablosu
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-1LN6-UE-W
-Marka: HIKVISION
-★★★★★
-Hikvision DS-2CD2043G2-I 4MP IP IR Bullet Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-2CD2043G2-I
-Marka: HIKVISION
-★★★★★
-Hikvision DS-PWA32-H Kablosuz Alarm Kontrol Paneli
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: DS-PWA32-H
-Marka: HIKVISION
+Stok Kodu: IPC-EB5541-AS
+Marka: DAHUA
 ★★★★★
 EC-3400-GS 4MP SESLİ DUAL LED IP DOME KAMERA
 Bayilere Özel
@@ -915,4 +911,25 @@ Bayilere Özel
 Stok Kodu: EC-6420
 Marka: Eurocam
 ★★★★★
-EC-IPC-632
+EC-IPC-6320 4 MP IP DUAL LED İÇ ORTAM HOPARLÖR + MİKROFON DOME KAMERA
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EC-IPC-6320
+Marka: EUROCAM
+★★★★★
+EC-IPC-8325 IP 2,8/12 MM MOTORİZE IP DOME KAMERA
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: EC-IPC-8325 MT
+Marka: EUROCAM
+★★★★★
+EC-WF-1000 3 MP WİFİ SESLİ DOME KAMERA
+Bayilere Özel

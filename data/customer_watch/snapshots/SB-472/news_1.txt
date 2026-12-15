@@ -1,4 +1,4 @@
-# SB-472 bma-networks.com · news_1 · https://www.dierck-group.com/news/fachwissen/netzwerkdesign-mit-extreme-fabric/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-472 bma-networks.com · news_1 · https://www.dierck-group.com/news/fachwissen/netzwerkdesign-mit-extreme-fabric/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Netzwerkdesign mit Extreme Fabric - dierckgroup
 dierckgroup
 Skip to masthead
@@ -42,8 +42,9 @@ Network Security Netzwerke intelligent absichern und segmentieren – mit Firewa
 Datacenter Security Zentrale Infrastrukturen zuverlässig schützen –  Firewalling, SIEM und SD-WAN sorgen für Sicherheit, Transparenz und Resilienz im Rechenzentrum. Seite ansehen
 Industrial Security OT Sicherheit für industrielle Steuer- und Produktionsnetze –  Firewalling, NAC und Netzwerksegmentierung schützen OT-Umgebungen vor Angriffen und Ausfällen. Seite ansehen
 Security Monitoring & Analytics Transparente Einblicke in Ihre Sicherheitslage – mit SIEM, XDR, NDR und Monitoring-Lösungen erkennen Sie Bedrohungen frühzeitig und reagieren automatisiert. Seite ansehen
-Datacenter Solutions Beratung und Umsetzung moderner Rechenzentrumskonzepte. Seite ansehen
 Datacenter Infrastructure Ganzheitliche Planung und Umsetzung von Strom, Klima, Netzwerk und RZ-Grundstruktur. Seite ansehen
+Peer to Peer Planung und Umsetzung von direkten Verbindungen zwischen Rechenzentren, die schnell, ausfallsicher und im Betrieb beherrschbar sind. Seite ansehen
+Blue Datacenter Blue Datacenter ist ein Ansatz für Rechenzentren, die mit Wasser statt nur mit Luft gekühlt werden und ihre Abwärme weiterverwenden. Seite ansehen
 Storage Management Effizientes Datenhandling, Speicherarchitekturen und Integration in IT-Umgebungen. Seite ansehen
 Cloud Datacenter Hybride und cloudbasierte Rechenzentrumsmodelle – optimierte Ressourcenverteilung, Peer-to-Peer-Strategien & Load Balancing. Seite ansehen
 Backup and Recovery Datensicherheit durch zuverlässige Backup-Strategien – Schutz vor Datenverlust, schnelle Wiederherstellung und Compliance-Erfüllung. Seite ansehen
@@ -126,4 +127,4 @@ Teilen Sie diesen Beitrag
 Teilen
 30. Sep. 2026
 Von der Fabric im Kern bis zur durchgängigen Architektur über alle Standorte. Welche Designvariante zu Ihrem Netz passt und wo die Grenzen liegen.
-Beim Netzwerkdesign mit Extreme Networks stellt sich früh die Frage, wie viel Fabric ein Netz wirklich braucht. Extreme Fabric basiert auf Shortest Path Bridging (SPB, IEEE 802.1aq) und ersetzt Spanning Tree, OSPF und PIM weitgehend durch eine einzige Steuerung
+Beim Netzwerkdesign mit Extre

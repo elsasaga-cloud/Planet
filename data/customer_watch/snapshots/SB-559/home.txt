@@ -1,4 +1,4 @@
-# SB-559 vipausa.com · home · https://vipausa.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-559 vipausa.com · home · https://vipausa.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 VIPA ControlsAmerica
 Skip to main content
 close
@@ -237,22 +237,18 @@ Lenze EPM-T910
 $12.21
 Quick view
 add to cart
+OBSOLETE | VIPA 953-0KX10 - MMC Card, Blank
+THIS ITEM IS OBSOLETE
+This item is obsolete and has been replaced by the VIPA 955-0000000.
+200V Multi Media Card
+Ordercode: VIPA
+Quick view
 VIPA
 VIPA 390-0AA00 - 300S / S7-300 Bus Connector
 Replacement bus connector for VIPA 300S and Siemens S7-300 systems. One is included with all new VIPA 300S I/O modules.
 Replacement For:
 Siemens 6ES7 390-0AA00-0AA0
 $6.76
-Quick view
-add to cart
-VIPA 953-0KX10 - MMC Card, Blank
-200V Multi Media Card
-Ordercode: VIPA 953-0KX10SAP-No.: 10110633
-512KB
-MMC for VIPA CPUs 11x, 21x, 24x, 31x and 51x
-MMC for 208-1DP01 and CC 03
-Downloads
-$174.00
 Quick view
 add to cart
 We want to be your go-to service for industrial spare parts

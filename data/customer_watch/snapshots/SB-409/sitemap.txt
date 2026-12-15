@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-12-09T16:22:46+00:00	https://www.xlrsecurity.com/
 2026-08-16T20:13:21+00:00	https://www.xlrsecurity.com/blog/
 2026-12-11T23:50:26+00:00	https://www.xlrsecurity.com/tutorials/
@@ -38,6 +38,12 @@
 2025-04-17T20:02:36+00:00	https://www.xlrsecurity.com/restaurants/
 2025-04-17T19:27:42+00:00	https://www.xlrsecurity.com/warehouses-factories/
 2023-02-01T22:26:43+00:00	https://www.xlrsecurity.com/access-control/
+2026-12-14T21:55:13+00:00	https://www.xlrsecurity.com/product/hdmi-5ft-4k/
+2026-12-14T19:19:03+00:00	https://www.xlrsecurity.com/product/xlr-rj45-5ep-100/
+2026-12-14T19:18:58+00:00	https://www.xlrsecurity.com/product/xlr-rj45-5e-100/
+2026-12-14T18:08:51+00:00	https://www.xlrsecurity.com/product/ipc3634sr3-adzk-g/
+2026-12-14T18:08:51+00:00	https://www.xlrsecurity.com/product/ipc3635sr3-adpz-f/
+2026-12-14T18:08:51+00:00	https://www.xlrsecurity.com/product/ipc3634sr4-adzk-h/
 2026-12-11T20:25:28+00:00	https://www.xlrsecurity.com/product/unv-kit-301-p4-4t4dl-2tb/
 2026-12-11T20:25:27+00:00	https://www.xlrsecurity.com/product/unv-2150c0b1/
 2026-12-11T20:25:27+00:00	https://www.xlrsecurity.com/product/nvr502-08b-p8/
@@ -139,10 +145,4 @@
 2026-11-30T22:03:04+00:00	https://www.xlrsecurity.com/product/ipc6824er-x42-w-vh2/
 2026-11-30T22:03:04+00:00	https://www.xlrsecurity.com/product/nvr508-64e-im/
 2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc2k28se-adf40kmc-wl-i0/
-2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc3524sr-adf28km-wp/
-2026-11-30T22:03:03+00:00	https://www.xlrsecurity.com/product/ipc2b14se-adzkmc-wp-i1/
-2026-11-30T22:03:02+00:00	https://www.xlrsecurity.com/product/ipc816sb-adf16kmc-i1/
-2026-11-30T22:03:02+00:00	https://www.xlrsecurity.com/product/ipc876se-adf20kmc-i1/
-2026-11-30T20:33:36+00:00	https://www.xlrsecurity.com/product/xlr-pwr-24vac/
-2026-11-30T20:33:35+00:00	https://www.xlrsecurity.com/product/nvr502-16b-p16-iq/
-2026-11-30T20:33:35+00:00
+2026-11-30T22:03:03+00:00	https://www.xlrsec

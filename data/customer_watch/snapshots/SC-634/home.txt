@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,6 +283,12 @@ Fiber Optics
 Security
 Telephones
 New Products
+10GXW53 Category 6A Cable 4 Pair F/UTP CMP (0.265”) Grey
+10GXW53 0081000 Grey
+$895.00
+10GXW53 Category 6A Cable 4 Pair F/UTP CMP (0.265”) Grey
+10GXW Category 6A Enhanced Premise Horizontal Cable (500MHz), 4 Pair, 23 AWG Solid Bare Copper Conductors, F/UTP - Foil Shielded,...
+Add to Cart
 Belden 6339Q8 Surveillance CATV RG-6 #18 Sol BC Quad Shield Flamarrest® Jkt Plenum
 6339Q8 8771000
 $695.00
@@ -330,12 +336,6 @@ Intellinet 752589 LC to LC UPC Duplex Multimode OM4 Fiber Patch Cable 3m Aqua
 $28.99
 $36.99
 Patch LC fiber ports together with this OM4 multimode duplex cord.LC to LC connectors, UPC polishMultimode, 50/125 µm, OM4DuplexBend-insensitive fiberOFNR riser-rated jacketUniboot connector with...
-Add to Cart
-Intellinet 760874 SC to SC UPC Duplex Single Mode Fiber Patch Cable 10m Yellow
-760874
-$15.99
-$19.99
-A 10 m (33 ft) duplex fiber patch cable for clean, low-loss connections between SC and SC equipment.SC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
 Add to Cart
 From our blog
 The Fiber Connector Cheat Sheet: LC, SC, ST, FC, MPO and MT-RJ Explained

@@ -1,11 +1,11 @@
-# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+Tue, 15 Dec 2026 16:51:54 +0000	Patch cord Cat 6A U/UTP 3 m LSZH verde | 4Net	https://www.4power.it/patch-cord-cat-6a-u-utp-3-m-lszh-verde-cp6auutp30v/
+Tue, 15 Dec 2026 16:51:16 +0000	Patch cord Cat 6A U/UTP 2 m LSZH giallo | 4Net	https://www.4power.it/patch-cord-cat-6a-u-utp-2-m-lszh-giallo-cp6auutp20y/
+Tue, 15 Dec 2026 16:50:59 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH giallo | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-giallo-cp06utp02y/
+Tue, 15 Dec 2026 16:50:18 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH verde | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-verde-cp06utp02v/
+Tue, 15 Dec 2026 16:50:01 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH rosso | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-rosso-cp06utp02r/
+Tue, 15 Dec 2026 16:49:09 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH nero | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-nero-cp06utp02n/
+Tue, 15 Dec 2026 16:48:51 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH grigio | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-grigio-cp06utp02g/
+Tue, 15 Dec 2026 16:48:33 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH blu | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-blu-cp06utp02b/
 Wed, 09 Dec 2026 14:02:32 +0000	Cassetto ottico estraibile MPO/MTP rack 19″ 1U per 4 moduli | 4Net	https://www.4power.it/cassetto-ottico-mpo-mtp-rack-19-1u-4-moduli/
 Mon, 12 Oct 2026 23:43:28 +0000	4Net 4N-WSG24P2F: switch PoE Web Smart 24 porte Gigabit, 2 SFP, 300 W	https://www.4power.it/4n-wsg24p2f-switch-web-smart-24p1000-poe-8023at-300w-2p1000-sfp/
-Sat, 26 Sep 2026 07:29:04 +0000	PLANET CB-QSFP100G-5M: cavo DAC QSFP28 100G da 5 m	https://www.4power.it/planet-cb-qsfp100g-5m-cavo-dac-100g/
-Sat, 26 Sep 2026 07:28:35 +0000	PLANET CB-QSFP100G-3M: cavo DAC QSFP28 100G da 3 m	https://www.4power.it/planet-cb-qsfp100g-3m-cavo-dac-100g/
-Fri, 25 Sep 2026 21:19:43 +0000	Eurogroup Micro Pro LCD 2000: UPS 2000 VA / 1200 W | MLPMM200010T	https://www.4power.it/eurogroup-micro-pro-lcd-2000-ups-2000va/
-Fri, 25 Sep 2026 21:19:41 +0000	Eurogroup Micro Pro LCD 1500: UPS 1500 VA / 900 W | MLPMM150010T	https://www.4power.it/eurogroup-micro-pro-lcd-1500-ups-1500va/
-Fri, 25 Sep 2026 21:19:40 +0000	Eurogroup Micro Pro LCD 1000: UPS 1000 VA / 600 W | MLPMM100010T	https://www.4power.it/eurogroup-micro-pro-lcd-1000-ups-1000va/
-Fri, 25 Sep 2026 21:19:40 +0000	Eurogroup Micro Pro LCD 1200: UPS 1200 VA / 720 W | MLPMM120010T	https://www.4power.it/eurogroup-micro-pro-lcd-1200-ups-1200va/
-Fri, 25 Sep 2026 21:19:39 +0000	Eurogroup Micro Pro LCD 850: UPS 850 VA / 480 W | MLPMM085010T	https://www.4power.it/eurogroup-micro-pro-lcd-850-ups-850va/
-Fri, 25 Sep 2026 21:19:38 +0000	Eurogroup Micro Pro LCD 650: UPS 650 VA / 360 W | MLPMM065010T	https://www.4power.it/eurogroup-micro-pro-lcd-650-ups-650va/

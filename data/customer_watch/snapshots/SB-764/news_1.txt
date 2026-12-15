@@ -1,4 +1,4 @@
-# SB-764 ifotec.com · news_1 · https://www.ifotec.com/actualites/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-764 ifotec.com · news_1 · https://www.ifotec.com/actualites/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 ﻿
 Actualités - IFOTEC
 FR
@@ -14,6 +14,9 @@ Développement sur mesure
 Produits
 Références
 Actualités
+Fêtes de fin d’année
+Nos dates de fermeture
+En savoir plus
 Partenariat technologique sur mesure
 Comment concevoir une solution ?
 En savoir plus
@@ -46,9 +49,6 @@ Solutions de sécurité sur fibre optique
 En savoir plus
 Solutions sur fibre optique sur mesure
 L’expertise OEM IFOTEC
-En savoir plus
-Switch 10G PoE++ 10 ports : INet10X++
-Puissant et compact
 En savoir plus
 Suivant
 Nous suivre

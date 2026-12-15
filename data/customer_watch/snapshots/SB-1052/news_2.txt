@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -90,7 +90,7 @@ Cikkszám: PW-VI2200RLE
 Ár:
 107.000 Ft + ÁFA
 (135.890 Ft)
-1 db raktáron
+Előrendelhető
 db
 Kosárba
 Részletek

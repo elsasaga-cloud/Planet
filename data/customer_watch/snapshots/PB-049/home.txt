@@ -1,4 +1,4 @@
-# PB-049 Intermédia – Informática, Lda · home · https://intermedia.pt/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# PB-049 Intermédia – Informática, Lda · home · https://intermedia.pt/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 InterMédia Informática - A maior gama de material informático, tabelas de preços de centenas de marcas e milhares de produtos. Compre na InterMédia.
 Página inicial
 Veja
@@ -6,7 +6,7 @@ centenas de tabelas de preços e marcas online, que pode escolher por
 categorias.
 Como as tabelas são alteradas diariamente será conveniente
 actualizá-las (Refresh) com frequência.
-293730 produtos em tabela, outros milhares por consulta.
+293797 produtos em tabela, outros milhares por consulta.
 ▼0-9
 10POS
 1Life
@@ -321,7 +321,6 @@ Eminent
 EMTEC
 Energenie
 Energizer
-Energy+
 Energy Sistem
 Enermax
 Engel Axil
@@ -364,7 +363,6 @@ Fanton
 Fanvil
 Fargo
 FEC
-Fedco Energy+
 Fellowes
 Ferguson
 Fibaro

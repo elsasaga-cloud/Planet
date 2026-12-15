@@ -1,4 +1,4 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-15T21:52:36Z · HTTP 200
 News
 Skip to content
 Shop Products
@@ -144,12 +144,14 @@ About our store
 Montavue is a Montana-based security company providing professional-grade surveillance systems, expert U.S. support, and reliable protection for homes and businesses, all backed by a 2-year warranty and 60-day returns .
 Links
 Security Blog
+Contact Us
+Terms of Service
 Return Policy
 Payment Policy
 Privacy Policy
-Contact Us
-Terms of Service
-Refund policy
+Refund Policy
+Warranty Policy
+Extended Warranty
 Business Security
 Newsletter
 Get the info on our latest sales, newest items, and promotions

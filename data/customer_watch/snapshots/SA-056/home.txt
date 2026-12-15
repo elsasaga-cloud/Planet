@@ -1,4 +1,4 @@
-# SA-056 B&S electronics · home · https://bselectronics.gr/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SA-056 B&S electronics · home · https://bselectronics.gr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Συστήματα Ασφαλείας Θεσσαλονίκη Σε Χονδρική | BS Electronics
 B&S Electronics
 Μενου
@@ -190,13 +190,13 @@ DOOR PROTECT / WH
 Καλάθι "> Καλάθι
 Επιθυμητό
 Σύγκριση
-UTP PATCH CORD 0.3m CAT6
-Καλώδιο δικτύου Cat.6, 0.3m.
+DC1561 “BROWN”
+Μαγνητική επαφή (NC). Αυτοκόλλητη, εξωτερικής τοποθέτησης.
 Καλάθι "> Καλάθι
 Επιθυμητό
 Σύγκριση
-DC1561 “BROWN”
-Μαγνητική επαφή (NC). Αυτοκόλλητη, εξωτερικής τοποθέτησης.
+UTP PATCH CORD 0.3m CAT6
+Καλώδιο δικτύου Cat.6, 0.3m.
 Καλάθι "> Καλάθι
 Επιθυμητό
 Σύγκριση

@@ -1,4 +1,4 @@
-# SB-715 netsys.com.tw · news_1 · https://netsys.com.tw/news.html · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-715 netsys.com.tw · news_1 · https://netsys.com.tw/news.html · fetched 2026-12-15T21:52:36Z · HTTP 200
 National Enhance Technology Corp.
 Top
 National Enhance Technology Corp.
@@ -58,7 +58,7 @@ Netsys News
 netsys news - 2026
 2026/06/11 New Products release: NM-2100G , 10G SFP+ Modules
 2026/01/13 Lunar New Year Holiday Notice : Holiday Period: Feb 14 (Sat) – Feb 22 (Sun), 2026, Business Resumes: Feb 23, 2026 (Mon). Wishing you a fruitful and prosperous Lunar New Year!
-2026/01/13 See you at Computex Taipei June 2-June5,2026 . Our booth number: No. J1433
+2026/01/13 See you at Computex Taipei June 2-June 5,2026 . Our booth number: No. J1433
 netsys news - 2025
 2025/01/24 New Products release: NHG-420M , NHG-200S
 2025/01/07 Lunar New Year holiday : 25 Jan, 2025(Saturday) --- 02 Feb, 2025 (Sunday) Back to work on 03 Feb, 2025 (Monday). Wishing you have a fruitful and prosperous Chinese New Year 2025 !

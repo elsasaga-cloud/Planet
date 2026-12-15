@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,37 +39,43 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-GIGABYTE AI TOP ATOM, Nvidia DGX Spark 128GB GB10 Grace, 4TB Gen5
-199 388 Kč bez DPH
-241 259 Kč s DPH
-Hikvision AX PRO Bezdrátový magnetický detektor
-MEAN WELL DDR-15G-24 Step-down měnič napětí DC/DC, 15W
-533 Kč bez DPH
-645 Kč s DPH
-Teltonika Security P64, Hybridní zabezpečovací ústředna, 64 zón
-1 663 Kč bez DPH
-2 012 Kč s DPH
-Victron BlueSolar 150/45 MPPT Solární regulátor
-4 846 Kč bez DPH
-5 864 Kč s DPH
-Hikvision IP dome hybrid kamera DS-2CD2723G2-LIZS2U(2.8-12mm), 2Mpx, 2.8-12mm, AcuSense
-Hikvision IP bullet kamera DS-2CD1067G3-LIU(4mm), 6Mpx, 4mm, ColorVu 3.0
-Hikvision IP bullet hybrid kamera DS-2CD2043G2-LI2U(2.8mm)(BLACK), 4Mpx, 2.8mm, AcuSense, Černá
-DEYE bateriové uložiště GE-F120-2H2 včetně 50K měniče, 122.8 kWh, HV
-824 300 Kč bez DPH
-997 403 Kč s DPH
-Teltonika RUTM50 Průmyslový 5G Wi-Fi Router, GPS, eSIM
-16 071 Kč bez DPH
-19 446 Kč s DPH
-MikroTik 1.25/2.5G SFP optický modul HS-55DLC80D, SM, 80km, 1550nm
-590 Kč bez DPH
-714 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 1m, 50 pack
-2 714 Kč bez DPH
-3 284 Kč s DPH
-DEYE Solární ponorné čerpadlo 3000W s regulátorem DY-B3600AC/DC
-8 444 Kč bez DPH
-10 217 Kč s DPH
+Teltonika RUTC40 Průmyslový 4G Wi-Fi 6 Router, GPS, eSIM
+11 411 Kč bez DPH
+13 807 Kč s DPH
+Hikvision IP dome kamera DS-2CD1147G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
+Teltonika TSW400 Průmyslový PoE switch bez managementu, 8x 2.5GbE, 8x PoE, 1x SFP+
+5 687 Kč bez DPH
+6 881 Kč s DPH
+Hikvision AX PRO DS-PWA64-KIT-WE, Kit bezdrátové ústředny pro 64 zón, PIR, magnetu a klíčenky
+TP-Link Sector Bridge 5 Omada Bezdrátová jednotka, 5 GHz
+4 137 Kč bez DPH
+5 006 Kč s DPH
+MEAN WELL HDR-60-15 Průmyslový zdroj na DIN lištu, 60W, 15V
+509 Kč bez DPH
+616 Kč s DPH
+Teltonika TSW213 Průmyslový switch s managementem, 8x GLAN, 2x SFP
+4 653 Kč bez DPH
+5 630 Kč s DPH
+TP-Link Tapo RVA106, Náhradní sada pro Tapo robotické vysavače
+894 Kč bez DPH
+1 082 Kč s DPH
+DEYE Solární ponorné čerpadlo 5500W s regulátorem DY-D13600AC/DC
+12 435 Kč bez DPH
+15 047 Kč s DPH
+TP-Link Archer BN800 Tri Band Wi-Fi 8 Router
+16 041 Kč bez DPH
+19 409 Kč s DPH
+SanDisk Extreme PRO Micro SDXC 256GB + SD adaptér
+1 984 Kč bez DPH
+2 401 Kč s DPH
+Hikvision IP panoramatická turret kamera DS-2CD2387G3P-LIS2UY/SL(180°), 8Mpx, 2.8mm, ColorVu 3.0
+MikroTik DIN-RAIL-MOUNT-KIT-W25-R1, Úchyt na DIN lištu pro CRS306-6S
+72 Kč bez DPH
+87 Kč s DPH
+Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 30m
+691 Kč bez DPH
+836 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T87G3-LIS2UY/SL(2.8mm)/BLACK, 8Mpx, 2.8mm, ColorVu 3.0, Černá
 Aktuality
 Vánoční otevírací doba
 Top novinka
@@ -101,6 +107,9 @@ zavřeno
 Pondělí
 zavřeno
 Od 5. 1. 2027 jsme vám opět k dispozici v běžné provozní době –. Přejeme vám krásné Vánoce a úspěšný nový rok!
+MikroTik RB6011: Legenda nové generace
+15.12.2026
+U MikroTiku letos Ježíšek naděloval o něco dříve. Mezi novinkami vyniká RB6011UiG+S+RM, nástupce populárního RB5011. Nabízí až dvojnásobný routovací výkon, 4jádrový procesor s frekvencí 2.2 GHz, 2 GB RAM, deset Ethernet portů (z toho čtyři 2.5Gb), 10G SFP+, dva M.2 NVMe SSD sloty a flexibilní možnosti napájení. To vše v kompaktním, pasivně chlazeném provedení pro 10" i 19" racky.
 Online školení Omada akademie 17.12.2026
 10.12.2026
 Ve čtvrtek 17. prosince 2026 proběhne poslední letošní online školení Omada akademie Lite. Od do se na Zoomu seznámíte s partnerským programem TP-Link, základy Wi-Fi a řešením Omada. Čeká vás také praktická ukázka konfigurace sítě v Omada kontroleru. Od do můžete v tréninkovém portálu absolvovat zkoušku OCNA Wireless. Na školení a zkoušku se přihlaste samostatně .
@@ -122,9 +131,6 @@ QoS v RouterOS není novinka. Queue Tree dává správcům sítí výrazně vět
 MikroTik vstupuje do světa IoT. Seznamte se s CLAIRÉ
 21.09.2026
 CLAIRÉ vidí to, co vaše smysly neodhalí. Sleduje CO2, prachové částice (PM2.5/PM10), VOC, teplotu i vlhkost a upozorní na zhoršení kvality vzduchu. Barevný 2" displej ukáže hodnoty okamžitě. Díky Matter over Thread zapadne do chytré domácnosti a s Home Assistantem umožní automatizovat větrání či upozornění.
-Kritická bezpečnostní aktualizace pro MikroTik RouterOS
-09.09.2026
-MikroTik vydal mimořádné bezpečnostní aktualizace RouterOS kvůli závažné zranitelnosti, která může ohrozit zařízení s management službami dostupnými z internetu, zejména SSH. Oprava je součástí verzí 7.24.2, 7.23.4, 6.49.21 a novějších. Správcům doporučujeme aktualizaci neodkládat a současně omezit přístup k administraci pouze z důvěryhodných sítí.
 Další aktuality
 Zastoupené značky
 Represented brands
@@ -157,7 +163,6 @@ IČ: 10964703
 DIČ: CZ10964703
 O společnosti O nás
 Kontakty
-Kariéra
 O nákupu Doprava a platba
 Reklamace a vrácení zboží
 Obchodní podmínky

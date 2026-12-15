@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -85,6 +85,15 @@ How to Capture License Plates with Uniview’s 8MP OwlView Plus
 Uniview's latest camera is their 8MP OwlView Plus. It performs well at night, but is it able to capture license…
 August 8, 2025
 Latest Products
+Accessories
+HDMI-5FT-4K
+Login for Pricing
+RJ45 Connector & Tools
+XLR-RJ45-5EP-100
+Login for Pricing
+RJ45 Connector & Tools
+XLR-RJ45-5E-100
+Login for Pricing
 Uniview Package Kit
 UNV-KIT-301-P4-4T4DL-2TB – Uniview 4 Camera Dual Light Kit
 Login for Pricing
@@ -111,15 +120,6 @@ IPC6628SR-X25E-VH2
 Login for Pricing
 IP Cameras
 IPC6622SR-X33-VD2
-Login for Pricing
-Door Operators , Swing Door Operators
-OA100-SM-LH-PULL
-Login for Pricing
-Door Operators , Swing Door Operators
-OA100-SM-RH-PULL
-Login for Pricing
-Door Operators , Swing Door Operators
-OA100-SM-LH-PUSH
 Login for Pricing
 Security Cameras & Video Recorders
 IP Cameras

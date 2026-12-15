@@ -1,4 +1,5 @@
-# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+Tue, 15 Dec 2026 14:36:29 +0000	Bridgemeter: normalização e orquestração inteligente para osmose reversa	https://abovenet.com.br/blog-geral/normalizacao-dados-osmose-reversa/
 Mon, 16 Nov 2026 13:30:46 +0000	BridgePTT: como a comunicação inteligente amplia a segurança das equipes de campo	https://abovenet.com.br/blog-geral/bridgeptt-homem-ao-chao-seguranca-equipes-de-campo/
 Fri, 21 Aug 2026 18:06:17 +0000	BridgePTT: a evolução da comunicação para operações críticas	https://abovenet.com.br/blog-geral/bridgeptt-a-evolucao-da-comunicacao-para-operacoes-criticas/
 Mon, 15 Jun 2026 13:56:13 +0000	Monitoramento de Vibração Industrial: antecipando falhas e aumentando a confiabilidade dos ativos	https://abovenet.com.br/blog-geral/manutencao-preditiva-monitoramento-vibracao-industrial/
@@ -8,4 +9,3 @@ Mon, 27 Apr 2026 13:58:16 +0000	Evitando paradas com conectividade proativa: o i
 Mon, 16 Mar 2026 16:42:36 +0000	Gestão de conexões celular remotas: inteligência que previne falhas	https://abovenet.com.br/blog-geral/bridgemanager-gestao-de-conexoes-celular-remotas/
 Mon, 02 Feb 2026 16:16:58 +0000	Infraestruturas críticas: o papel da automação na gestão de eventos ambientais adversos	https://abovenet.com.br/blog-geral/automacao-dinamica-infraestruturas-criticas/
 Wed, 10 Dec 2025 12:47:51 +0000	Automação Dinâmica: a nova arquitetura da indústria inteligente	https://abovenet.com.br/blog-geral/automacao-dinamica-a-nova-arquitetura-da-industria-inteligente/
-Thu, 30 Oct 2025 16:52:22 +0000	Inovação reconhecida: Above-Net recebe dois prêmios em 2025	https://abovenet.com.br/blog-geral/conquistas-que-refletem-a-essencia-da-above-net/

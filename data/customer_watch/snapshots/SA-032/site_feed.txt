@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-14T17:43:13Z · HTTP 200
-Mon, 14 Dec 2026 04:32:42 +0000	17″ IP KVM Console for Secure Remote Server Access | 1U Rackmount | STS Bangalore, India	https://sundartechno.com/2026/12/14/17-inch-ip-kvm-console/
-Sat, 12 Dec 2026 04:45:40 +0000	ANALOG & IP-BASED KVM CONSOLES – CENTRALIZED CONTROL OF MULTIPLE COMPUTERS	https://sundartechno.com/2026/12/12/sts-analog-kvm-consoles/
-Fri, 11 Dec 2026 12:59:22 +0000	10.1-Inch Fanless Industrial Panel PC with GPIO & Rich I/O Ports | Sundar Techno Solutions, Bangalore	https://sundartechno.com/2026/12/11/sts-10-1-inch-fanless-industrial-panel-pc-gpio/
-Fri, 11 Dec 2026 12:43:58 +0000	RUGGED WINDOWS TABLETS FOR CONTAINER TERMINAL GATE OPERATIONS	https://sundartechno.com/2026/12/11/rugged-windows-tablet-container-terminal/
-Fri, 11 Dec 2026 10:58:15 +0000	SUNDAR TECHNO SOLUTIONS – INDUSTRIAL ETHERNET SWITCH MANUFACTURER IN INDIA**	https://sundartechno.com/2026/12/11/industrial-ethernet-switches/
-Fri, 11 Dec 2026 10:04:58 +0000	STS 1U RACKMOUNT FIREWALL COMPUTER – BUILT IN INDIA, BUILT FOR CUSTOMISATION	https://sundartechno.com/2026/12/11/sts-1u-firewall-computer-6-lan/
-Fri, 11 Dec 2026 09:47:43 +0000	STS RACKMOUNT FIREWALLS FOR HIGHWAY TRAFFIC MANAGEMENT NETWORKS	https://sundartechno.com/2026/12/11/sts-rackmount-firewalls-for-highway-networks/
-Fri, 11 Dec 2026 09:39:12 +0000	LIQUID COOLED HPC 2U CHASSIS	https://sundartechno.com/2026/12/11/liquid-cooled-hpc-2u-chassis/
-Fri, 11 Dec 2026 09:03:11 +0000	STS 6 LAN IDUSTRIAL EMBEDDED COMPUTEER FOR MEDICAL ROBOTICS AND SURGICAL AUTOMATION	https://sundartechno.com/2026/12/11/sts-imb6li7-6-lan-idustrial-embedded-computer/
-Thu, 10 Dec 2026 04:28:17 +0000	SUPER CAPACITOR FOR INDUSTRIAL COMPUTER	https://sundartechno.com/2026/12/10/supercapacitor-for-industrial-computer/
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+Tue, 15 Dec 2026 13:05:25 +0000	MARINE ROV DVR WITH IP65 WATERPROOF 10-INCH DISPLAY | LIVE VIEW, RECORDING & PLAYBACK | STS	https://sundartechno.com/2026/12/15/ip65-marine-rov-dvr-display/
+Tue, 15 Dec 2026 12:17:07 +0000	UNIVERSAL CDN SERVER – POWERING FAST, RELIABLE & LOCAL CONTENT DELIVERY	https://sundartechno.com/2026/12/15/universal-cdn-server/
+Tue, 15 Dec 2026 11:28:06 +0000	MODBUS GATEWAY BETWEEN V3F DRIVES AND DCS – ENABLING SEAMLESS INDUSTRIAL COMMUNICATION	https://sundartechno.com/2026/12/15/v3f-modbus-gateway-dcs-sts-mg-sds/
+Tue, 15 Dec 2026 11:18:49 +0000	HIGH END CDN SERVER – BUILT FOR CONTENT DELIVERY AT SCALE	https://sundartechno.com/2026/12/15/high-end-cdn-server-sts-680h/
+Tue, 15 Dec 2026 10:16:34 +0000	17″ IP KVM Console for Secure Remote Server Access | 1U Rackmount | STS Bangalore, India	https://sundartechno.com/2026/12/15/17-inch-1u-rackmount-ip-kvm-console/
+Tue, 15 Dec 2026 06:57:59 +0000	Make in India 4U Rack Mount Industrial Computer – High Performance Computing Platform by Sundar Techno Solutions	https://sundartechno.com/2026/12/15/4u-rack-mount-ipc-made-in-india/
+Tue, 15 Dec 2026 06:39:48 +0000	ATEX Zone 1 Android Panel PC – Built for Hazardous Industrial Environments	https://sundartechno.com/2026/12/15/atex-zone-1-android-panel-pc-12-inch/
+Tue, 15 Dec 2026 06:23:19 +0000	10.1-Inch Rugged Tablet for GIS, Utility & Field Operations	https://sundartechno.com/2026/12/15/rugged-tablet-with-rtk-gis-applications/
+Tue, 15 Dec 2026 06:09:13 +0000	Digital Work Instruction & Operator Checklist System for Automotive Manufacturing | STS Industrial Panel PCs	https://sundartechno.com/2026/12/15/digital-work-instruction-operator-checklist-system/
+Tue, 15 Dec 2026 05:36:05 +0000	SINGLE PAIR ETHERNET (SPE) & SPoE – THE FUTURE OF INDUSTRIAL COMMUNICATION	https://sundartechno.com/2026/12/15/single-pair-ethernet-media-converter/

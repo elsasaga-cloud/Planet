@@ -1,4 +1,4 @@
-# SC-2834 Dipol · home · https://www.dipol.com.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-2834 Dipol · home · https://www.dipol.com.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Monitoring IP, LAN, WLAN, TV, SAT, Anteny, Przewody - DIPOL
 Dostosowujemy się do Ciebie
 Używamy ciasteczek , przez co nasz sklep działa niezawodnie oraz dostosowuje się do Ciebie. Ciasteczka umożliwiają dopasowanie treści i promocji do Twoich zainteresowań.
@@ -35,6 +35,8 @@ Oferty
 specjalne
 Nowości
 oferty
+Uwaga!
+Komunikat
 Nic nie znaleziono
 0
 OFERTA
@@ -728,6 +730,4 @@ Kable alarmowe, domofonowe
 Kable koncentryczne GSM
 Kable światłowodowe
 Kable elektryczne
-Biblioteka działu
-CPR
-TV-SAT
+Biblioteka 

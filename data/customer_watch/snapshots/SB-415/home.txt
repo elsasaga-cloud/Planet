@@ -1,4 +1,4 @@
-# SB-415 a2s.pl · home · https://www.a2s.pl/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-415 a2s.pl · home · https://www.a2s.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Automatyka Przemysłowa, Elektronika Przemysłowa, Komputery i Oprogramowanie Przemysłowe - Katalog Produktów
 Moje konto
 Oferty
@@ -47,6 +47,8 @@ Więcej produktów »
 Szczególnie polecamy
 NPEIO-4AO
 Protokół Modbus RTU, 4x AO, RS-485,
+ZigBee Sensor ZS-10
+Wielokanałowy czujnik ZigBee z zasilaniem...
 ZigBee Module ZM-10
 Moduł przekaźnikowy wejść / wyjść ZigBee: 2...
 NPEIO-4AI
@@ -55,8 +57,6 @@ ATC-1000
 Konwerter Ethernet TCP/IP na RS-232/422/485, CPU...
 iModCloudBOX R200
 Komputer typu RACK 1U z czterordzeniowym...
-ZigBee Sensor ZS-10
-Wielokanałowy czujnik ZigBee z zasilaniem...
 Więcej produktów »
 Nowe produkty
 Wiadomości

@@ -1,4 +1,4 @@
-# SB-265 Vdeotronic AG · home · https://videotronic.ch/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-265 Vdeotronic AG · home · https://videotronic.ch/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Videotronic | Videosicherheit & Zutrittskontrolle Schweiz
 Skip to Content
 Site Suche
@@ -42,12 +42,14 @@ Mobile Videoüberwachung
 Sicherheit an Tankstellen
 Sicherheit in Lagerhallen
 Sicherheit an Bus- und Bahnhöfen
+Videoüberwachung auf Baustellen
 Wissen & Aktuelles
 View All
 News
 Schulungen
 Newsletter
 Download
+Kundenmagazin VIEW
 Unternehmen
 View All
 Über uns
@@ -127,6 +129,7 @@ Mobile Videoüberwachung
 Sicherheit an Tankstellen
 Sicherheit in Lagerhallen
 Sicherheit an Bus- und Bahnhöfen
+Videoüberwachung auf Baustellen
 {
 $dispatch('unset-category-image');
 openSubmenuId = '827';
@@ -144,6 +147,7 @@ News
 Schulungen
 Newsletter
 Download
+Kundenmagazin VIEW
 {
 $dispatch('unset-category-image');
 openSubmenuId = '821';

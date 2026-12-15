@@ -1,4 +1,4 @@
-# SB-1002 amplicon.com · sitemap · https://www.amplicon.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1002 amplicon.com · sitemap · https://www.amplicon.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-11-18	https://www.amplicon.com/form/2027-planning/
 2026-10-22	https://www.amplicon.com/offers/keysight-hd304mso-3-upgrades/
 2026-10-15	https://www.amplicon.com/brands/keysight/waveform-function-generators/
@@ -45,7 +45,7 @@
 2024-08-14	https://www.amplicon.com/offers/impact-pi-100d-volume-discount-offer/
 2026-09-10	https://www.amplicon.com/product-range/embedded-computers/impact-pi-100d/
 2024-08-02	https://www.amplicon.com/offers/senses-panel-pcs-free-switch-offer/
-2026-09-10	https://www.amplicon.com/product-range/industrial-panel-pcs/senses-6000-8000-1200/
+2026-12-14	https://www.amplicon.com/product-range/industrial-panel-pcs/senses-6000-8000-1200/
 2024-04-05	https://www.amplicon.com/whitepapers/redundancy-whitepaper/
 2026-09-11	https://www.amplicon.com/brands/keysight/smart-bench-essentials/
 2024-03-27	https://www.amplicon.com/offers/keysight-basic-bench-instruments-10/

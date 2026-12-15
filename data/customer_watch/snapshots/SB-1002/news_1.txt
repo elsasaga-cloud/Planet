@@ -1,4 +1,4 @@
-# SB-1002 amplicon.com · news_1 · https://www.amplicon.com/about/news-events/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1002 amplicon.com · news_1 · https://www.amplicon.com/about/news-events/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 News & Events
 Call us +44 (0)1273 570220 Email us [email protected] Support [email protected]
 Sign in
@@ -133,6 +133,10 @@ Home
 About Us
 News & Events
 Amplicon Newsroom
+15th December 2026
+A very special Christmas arrival for Zac and his family
+Christmas has come a little early for our Sales Engineer, Zac, and his girlfriend, who have welcomed their first child, a beautiful baby girl named Mabel.
+Read news
 8th December 2026
 Amplicon Christmas opening hours and despatch dates
 With the Christmas break approaching, please take note of our festive opening hours and final despatch dates to help plan your orders and deliveries.
@@ -144,10 +148,6 @@ Read news
 12th November 2026
 Unlock greater testing capabilities with your new Keysight HD3 oscilloscope
 Amplicon is offering customers the opportunity to get even more from their investment in a new Keysight InfiniiVision HD3 Series oscilloscope with a limited-time offer.
-Read news
-10th November 2026
-Amplicon connects with aviation innovators at Venture Café London
-Amplicon joined engineers, entrepreneurs and industry professionals at Venture Café London on Thursday 5 November for ‘The Sky’s the Limit: The Future of Aviation’.
 Read news
 View more news
 Amplicon live chat service

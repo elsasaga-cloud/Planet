@@ -1,4 +1,4 @@
-# SB-1029 fibersystem.com · home · https://www.fibersystem.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1029 fibersystem.com · home · https://www.fibersystem.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Fibersystem AB, Data Diodes | Fibersystem
 Skip to content
 Search for:
@@ -48,7 +48,7 @@ View product
 Monitor 75" TEMPEST Level B
 The 75” TEMPEST Level B and RÖS U2 Display is a 4K UHD monitor with two HDMI inputs, designed for secure environments and ideal for use with Fibersystem’s video conferencing systems or as an external display for Fibersystem computers. Security features include RÖS U2, TEMPEST Level B (SDIP-27) certification, and a strict No-Radio design with no wireless or Bluetooth functionality. Despite its...
 View product
-Fiber Optical Switch 1×6 LC
+Fiber Optical Switch 1×6 LC V2
 The area of use of the Fiber Optic Switch is to be able to switch between 6 different channels (sources/destinations). For example, you can switch between different sources, networks (red/black), or different destinations such as an additional screen or projector. There is no electrical conversion in the switch, it is 100% optical. Fibersystems Fiber Optic Switches are built to meet the most...
 View product
 Advanced Security and Communication

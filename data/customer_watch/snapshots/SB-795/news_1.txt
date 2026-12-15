@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-15T21:52:36Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -41,12 +41,6 @@ United States |
 USD
 $
 Search
-France
-EUR
-€
-United States
-USD
-$
 Afghanistan
 AFN
 ؋
@@ -793,12 +787,6 @@ United States |
 USD
 $
 Search
-France
-EUR
-€
-United States
-USD
-$
 Afghanistan
 AFN
 ؋
@@ -1553,18 +1541,11 @@ VesselOS
 Yacht Logistics
 Guru XO
 Digitizing
-Your privacy choices
 Country/region
 United States |
 USD
 $
 Search
-France
-EUR
-€
-United States
-USD
-$
 Afghanistan
 AFN
 ؋
@@ -1580,4 +1561,25 @@ DZD
 Andorra
 EUR
 €
-A
+Angola
+USD
+$
+Anguilla
+XCD
+$
+Antigua & Barbuda
+XCD
+$
+Argentina
+USD
+$
+Armenia
+AMD
+դր.
+Aruba
+AWG
+ƒ
+Ascension Island
+SHP
+£
+Au

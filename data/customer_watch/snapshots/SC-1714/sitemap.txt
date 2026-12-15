@@ -1,4 +1,4 @@
-# SC-1714 omniray.ch · sitemap · https://www.omniray.ch:443/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1714 omniray.ch · sitemap · https://www.omniray.ch:443/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 	https://www.omniray.ch/omni-ray-ag
 	https://www.omniray.ch/produkte
 	https://www.omniray.ch/netzwerk-computing

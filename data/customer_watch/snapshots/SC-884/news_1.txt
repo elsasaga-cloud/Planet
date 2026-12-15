@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · news_1 · https://www.novicam.ru/news · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-884 novicam.ru · news_1 · https://www.novicam.ru/news · fetched 2026-12-15T21:52:36Z · HTTP 200
 Новости
 По товарам
 По новостям

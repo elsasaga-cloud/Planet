@@ -1,4 +1,4 @@
-# SC-1900 konectsoluciones.com · news_1 · https://www.konectsoluciones.com/event · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1900 konectsoluciones.com · news_1 · https://www.konectsoluciones.com/event · fetched 2026-12-15T21:52:36Z · HTTP 200
 Events | Tienda_Konect
 Ir al contenido
 0
@@ -33,7 +33,7 @@ Este mes
 Eventos pasados
 Todos los eventos
 dic
-18
+28
 Domina el Ecosistema Completo: Capacitación Técnica Ubiquiti Full Stack Professional (UFSP)
 Quito ,
 Ecuador

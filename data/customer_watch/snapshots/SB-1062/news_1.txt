@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,21 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1834 result(s)
+1838 result(s)
 Loading...
-1834 result(s)
+1838 result(s)
+Business Hacks
+How to prevent sensitive data leaks when connecting external apps, portals, and AI tools to your business system
+December 15, 2026
+Customer Reviews
+How Japan Travel Streamlined Project Management and Team Visibility Across 3 Businesses with Odoo
+December 14, 2026
+Success Stories
+Katium Design: How Odoo Supports the Growth of a Specialized Operation
+December 14, 2026
+Business Hacks
+ERP vs Multiple Business Apps: What's the Difference?
+December 14, 2026
 Security & Engineering
 The orjson vulnerabilities and their impact on your Odoo installation
 December 14, 2026
@@ -191,10 +203,10 @@ Odoo hosts first accountants’ dinner, opening a new path to clients for Kenyan
 December 14, 2026
 Odoo News
 Building the Future of Education in Sri Lanka:
-December 14, 2026
+December 13, 2026
 Business Hacks
 How to Migrate Data from Excel and Accounting Software to Odoo Safely Without Discrepancies
-December 11, 2026
+December 10, 2026
 Business Hacks
 How to Do Your Inventory with Barcodes in Odoo?
 December 10, 2026
@@ -204,24 +216,12 @@ December 10, 2026
 Business Hacks
 Connecting Sales, Inventory, and Accounting in Odoo: Data Flows and Reconciliation for Vietnamese Businesses
 December 9, 2026
-Business Hacks
-What Should You Look for When Comparing ERP Software?
-December 9, 2026
-Business Hacks
-What Can Odoo Payroll Do in Mexico?
-December 9, 2026
-Odoo News
-Odoo becomes the first Belgian decacorn
-December 9, 2026
-Business Hacks
-Smarter Year-End Workflows for Wholesale & Manufacturing
-December 7, 2026
 1
 2
 3
 4
 …
-153
+154
 About us
 Write a small text here to describe your blog or company.
 Tags

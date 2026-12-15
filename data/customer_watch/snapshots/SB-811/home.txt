@@ -1,4 +1,4 @@
-# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-811 esoft.fi · home · https://www.esoft.fi/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 eSoft – Verkkokauppa – eSoft – Verkkokauppa
 Siirry sisältöön
 eSoft - Verkkokauppa
@@ -19,20 +19,20 @@ Asiakaspalvelu
 Kirjaudu
 TUOTEKATEGORIAT
 ADSL/VDSL/G.shdsl ( 35 ) ADSL-päätelaitteet ( 3 )
-DSL/Telco tarvikkeet ( 9 )
+DSL/Telco tarvikkeet ( 10 )
 G.SHDSL-päätelaitteet ( 2 )
-VDSL-tuotteet ( 21 )
+VDSL-tuotteet ( 20 )
 Alennustuotteet ( 5 ) Esittely- ja poistotuotteet ( 5 )
 AV-tiedonsiirto ( 65 ) HDMI-jakajat ( 5 )
 HDMI-matriisikytkimet/kytkimet ( 6 )
 HDMI/VGA Extenderit ( 8 )
 HDMI/VGA-muuntimet ( 20 )
 HDMI/VGA/DP-kaapelit ( 26 )
-Ethernet-kytkimet ( 324 ) 10 Gigabit kytkimet ( 13 )
+Ethernet-kytkimet ( 322 ) 10 Gigabit kytkimet ( 13 )
 Kuitukytkimet ( 3 )
 Kytkimet hallittavat ( 18 )
 Kytkimet ilman hallintaa ( 17 )
-Kytkimet L3 ( 2 )
+Kytkimet L3 ( 1 )
 Modulariset kytkimet ( 14 )
 SFP-modulit (standardi) ( 36 )
 SFP-modulit 100BaseFX ( 16 )
@@ -40,27 +40,27 @@ SFP-modulit HP/Cisco/Aruba/Fortinet yhteensopivat ( 66 )
 SFP/SFP+ kaapelit ( 34 )
 SFP+ 10G-modulit ( 19 )
 Teollisuus Ethernet ( 71 )
-Verkkokortit ( 15 )
+Verkkokortit ( 14 )
 GPS/Navigointi/Seuranta ( 20 ) Ajoneuvo- ja henkilöseuranta ( 10 )
 Bluetooth GPS-vastaanottimet ( 4 )
 GPS-antennit ja -toistimet ( 2 )
 GPS-vastaanottimet ( 4 )
-GSM/2G/4G/5G/Mobiili ( 113 ) 2G/4G-mokkulat, RS-232 ( 6 )
+GSM/2G/4G/5G/Mobiili ( 110 ) 2G/4G-mokkulat, RS-232 ( 6 )
 2G/4G-mokkulat, USB ( 3 )
-2G/4G/5G-antennit ja -kaapelit ( 42 )
+2G/4G/5G-antennit ja -kaapelit ( 41 )
 2G/4G/5G-reitittimet ( 21 )
 2G/4G/GSM-vahvistimet/toistimet ( 1 )
 4G-kortit/modulit/adapterit ( 5 )
-GSM-puhelimet ja yhdyskäytävät ( 14 )
+GSM-puhelimet ja yhdyskäytävät ( 12 )
 LoRa-yhdyskäytävät ja -päätelaitteet ( 21 )
 HomePlug/HomePNA ( 8 ) HomePlug/Powerline ( 3 )
 HomePNA-laitteet ( 5 )
-Kaapelit CAT/Valokuitu ( 613 ) CAT-ulkokaapelit ja asennus ( 68 )
+Kaapelit CAT/Valokuitu ( 614 ) CAT-ulkokaapelit ja asennus ( 68 )
 CAT5E-kaapelit ( 71 )
 CAT6 suojatut kaapelit ( 44 )
 CAT6/6A -kaapelit ( 159 )
 MPO valokuitutuotteet ( 14 )
-Valokuitu häntäkuidut/asennus ( 60 )
+Valokuitu häntäkuidut/asennus ( 61 )
 Valokuitu ulkokaapelit ( 24 )
 Valokuitukaapelit (duplex/multimode) ( 67 )
 Valokuitukaapelit (duplex/singlemode) ( 90 )
@@ -79,11 +79,11 @@ KVM-kytkimet ja -kaapelit ( 15 )
 Minitietokoneet ( 17 )
 Modeemit ( 3 )
 NTP-kellot ja -serverit ( 31 )
-Power over Ethernet ( 217 ) Industrial PoE ( 103 )
+Power over Ethernet ( 216 ) Industrial PoE ( 103 )
 PoE over COAX/TP ( 6 )
 PoE-hubit ( 9 )
 PoE-injektorit ja splitterit ( 36 )
-PoE-kytkimet ( 63 )
+PoE-kytkimet ( 62 )
 Sarjaliikenne-tuotteet ( 47 ) Sarjaliikenne- ja rinnakkaiskortit ( 13 )
 Sarjaliikenne-tarvikkeet ( 20 )
 Sarjaporttipalvelimet ( 14 )
@@ -92,18 +92,18 @@ Seiko Precision Tulostimet ( 3 )
 Seiko SLP-tarratulostimet ( 4 )
 Tarratulostimien tarrat ( 40 )
 Tulostinpalvelimet ( 1 )
-Turvallisuus/kameravalvonta ( 350 ) Analoginen kameravalvonta ( 15 )
+Turvallisuus/kameravalvonta ( 357 ) Analoginen kameravalvonta ( 15 )
 Anturit/tarvikkeet hälyttimiin ( 102 )
 CCTV optiikat ( 7 )
 CCTV-kaapelointi ja virransyöttö ( 37 )
 GSM-valvontakamerat ( 8 )
 GSM/GPRS-dataloggerit ( 3 )
-GSM/WiFi-hälytinlaitteet ( 38 )
+GSM/WiFi-hälytinlaitteet ( 39 )
 IP-kameratallentimet ( 4 )
 IP-sisäkamerat ( 1 )
-IP-ulkokamerat ( 17 )
+IP-ulkokamerat ( 18 )
 Kamerakotelot ja -tarvikkeet ( 37 )
-Lukitus ja kulunvalvonta ( 54 )
+Lukitus ja kulunvalvonta ( 59 )
 Palomuurit ja VPN ( 4 )
 SDI HD-kamerat ja -tallentimet ( 3 )
 Teollisuus-automaatio ( 20 )
@@ -112,9 +112,9 @@ USB over IP ( 5 )
 USB RS-232 / Parallel ( 10 )
 USB-laturit ja -kaapelit ( 58 )
 Vedonlyönti ( 12 ) MonivetoWeb ( 12 )
-Verkkovirta ja automaatio ( 154 ) GSM-robotit ja -ohjauslaitteet ( 8 )
+Verkkovirta ja automaatio ( 151 ) GSM-robotit ja -ohjauslaitteet ( 6 )
 Kodin automaatio ( 17 )
-Shelly ( 36 )
+Shelly ( 35 )
 Verkkovirran hallinta ( 49 )
 Verkkovirtatarvikkeet ( 44 )
 Viivakoodi/RFID/Tiedonkeruu ( 66 ) Tiedonkeruupäätteet/laitteet ( 5 )
@@ -133,85 +133,85 @@ Industrial WiFi ( 1 )
 WiFi Mesh ( 5 )
 WiFi-verkot yrityskäyttöön ( 12 )
 WLAN-antennit ( 24 )
-WLAN-kaapelit ( 33 )
+WLAN-kaapelit ( 32 )
 WLAN-sovittimet ( 22 )
-WLAN-tukiasemat ( 4 )
+WLAN-tukiasemat ( 3 )
 WLAN-ulkotukiasemat ( 6 )
-Näytetään tulokset 1–24 / 1955
+Näytetään tulokset 1–24 / 1962
 Lajittelu, oletustapa
 Lajittelu: ostetuin ensin
 Järjestä uusimman mukaan
 Lajittelu: halvin ensin
 Lajittelu: kallein ensin
-107,90 € veroton hinta 85,98 €
-Foxun HDMI over Fiber (10G) kit
-Foxun SX-EF03 on HDMI over fiber -kitti, jonka mahdollistaa HDMI signaalin siirtämisen valokuitulinkin yli. Kitti sisältää sekä lähettävän (TX) sekä vastaanottavan (RX)pään yksiköt virtalähteineen ja tarvitsee toimiakseen 10G SFP+ -valokuitumoduulit. Te
+11,90 € veroton hinta 9,48 €
+CAT6A U/UTP Thin RJ45 7m GREY Patch Cable Latch Protection 30AWG, LSZH
+AVEC AVEC-6A30RUUTPZ on ohut ja notkea (U/UTP) CAT6A Ethernet-kytkentäkaapeli suojatuilla (n:o 715) RJ-45 liittimillä kaikkiin lähiverkon kytkentöihin. CAT6A-kaapeli soveltuu konesalien huippunopeisiin 10-GigabitEthernet-yhteyksiin, mutta pienemmän vaime
+102,90 € veroton hinta 81,99 €
+Ultra PoE to 4 port IEEE802.3af/at/bt 95W (PoE/Ethernet-Extender) Repeater 10/100/1000
+PLANET POE-E304 on High-Power PoE-toistin/kytkin 5x Gigabitin Ethernet-portilla. Laite ottaa käyttöjännitteensä Ultra PoE-tekniikalla ja pystyy jakamaan PoE-syöttöä neljälle portille. Tekniset tiedot: • 5-port 10/100/1000BASE-T Gigabit RJ45 interface – 1
+288,90 € veroton hinta 230,20 €
+ZYsecurity 32-ch AHD DVR 2x SATA HDMI/VGA 32x 1080N, 3G support, RS-485, P2P/xMEye
+ZYsecurity ZY-XVR8032NH on kehittynyt SATA- kiintolevypaikalla varustettu 32-kanavainen AHD/TVI/CVI/IPC-hybriditallennin. Hybriditallennin tukee AHD kameroiden lisäksi perinteisiä analogikameroita. Tallennin on helppokäyttöinen ja se on varustettu suomenki
+85,90 € veroton hinta 68,45 €
+24x 10/100BaseT Switch 19” Ethernet
+24-porttinen erittäin pienikokoinen (syvyys suunnassa) 10/100BaseT Fast Ethernet 19″-räkkiasennettava kytkin MDI/MDIX-porteilla. Tekniset tiedot: • 24x 10/100BASE-TX Fast Ethernet ports • Supports auto MDI/MDI-X function • Complies with IEEE 802.3, 10BAS
 30,90 € veroton hinta 24,62 €
-DTECH USB 3.0 Hub 4-port USB-A to USB-A 1.2m cable
-DTECH DT-3308 on tyylikäs alumiinikoteloitu 4-porttinen USB 3.0-hubi, joka kytketään tietokoneen USB A porttiin. DT-3308 mahdollistaa 4:n laitteen kytkemisen tietokoneeseen samanaikaisesti ja se toimii kaikentyyppisten laitteiden kanssa. Plug’n’Play asenn
-7,90 € veroton hinta 6,29 €
-CAT6 U/UTP RJ45 2m ORANGE Patch Cable, 24AWG LSZH
-Laadukas Cat 6 Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 6-kaapeli soveltuu nopeisiin Gigabit Ethernet-yhteyksiin, mutta pienemmän vaimennuksen myötä tuo lisävarmuutta myös hitaampiin yhteyksiin. RoHS-sertifioitu tuote on yksittäispakattu muo
-34,90 € veroton hinta 27,81 €
-LVSUN USB Charger 4-port, 24W/4.8A White
-LVSUN LS-4UHW on 4-porttinen pistorasiamallinen USB-laturi 24W virransyöttökapasiteetilla. Laitteen USB-portit toimivatitsenäisesti ja se pystyy lataamaan 4x älypuhelinta (1A) tai 2x Tablettia (2.4A) samanaikaisesti. Retailpakattu tuotesisältää keskusyksi
-37,90 € veroton hinta 30,20 €
-CAT6 F/UTP RJ45 30m GREY Patch Cable Bare Copper 26AWG Latch, LSZH
-AVEC S6SZ300 on laadukas foliosuojattu (F/UTP, FTP, STP) CAT6 Ethernet-kytkentäkaapeli suojatulla (n:o 715) liittimellä kaikkiin lähiverkon kytkentöihin. Suojattuja kaapeleita käytetään, kun halutaan estää sähkömagneettisten häiriöiden (EMI = electromagn
-119,90 € veroton hinta 95,54 €
-Sebury Aluminium IP65 Access Control/Reader 2 raw, RFID/PIN, 2500 users, Wiegand 26
-Sebury W1-C on kaksirivinen ilkivallan- ja säänkestävä kulunvalvontalaite. Se tukee PIN-koodia ja 125 kHz EM – korttia, sekä tarjoaa kolme valinnaista kulkutapaa. Wiegand 26 -tulon ja -lähdön ansiosta sitä voidaan käyttää sekä ohjaimena että orjalukijana.
-8,90 € veroton hinta 7,09 €
-SMA Male – SMA-RP Female adapter
-ARRONNA-ADA-SMA-SMARP on sovitinkappale, joka muuttaa SMA- liittimen SMA-RP liittimeksi. Liittimet: • SMA Male (Male pin) • SMA-RP Female (Male pin)
-143,90 € veroton hinta 114,66 €
-Procet Industrial UltraPoE Surge Protector 4x 10/100/1000BaseT, -40…+85C, DIN
-PROCET PT-PR04G-DIN on teollisuuskäyttöön suunniteltu nelikanavainen PoE Ethernet -ylijännitesuoja, joka suojaa jopa neljä erillistä verkkokaapelia samanaikaisesti. PT-PR04G-DIN tukee 10/100/1000Base-T Ethernet-yhteyksiä ja on yhteensopiva kaikkien yleis
-5,90 € veroton hinta 4,70 €
-Adapter Singlemode LC/UPC Simplex, Blue
-Datolink DTL-ADA- SMSXLU on Simplex-valokuitusovitin valokuitujen yhteen kytkemiseen. Sovittimia käytetään mm. asennusrasioissa sekä kaapelien yhdistämisessä/jatkamisessa.Sovitin on varustettu suojatulpilla. Tekniset tiedot: • Kuitutyyppi: Singlemode • Li
-17,90 € veroton hinta 14,26 €
-SC(APC)-SC(APC) SM 9/125 OS2 2m Duplex-kuitukaapeli LSZH
-DatoLink PCSASA2SM-02 on laadukas 2m yksimuoto valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Kaapelin kummatkin SC liitinpäät ovat APC-hiottuja (vihreät liittimet). Kytkentäkaapeli s
-4,90 € veroton hinta 3,90 €
-USB Cable USB-A to USB Micro-B 1.0m Black
-LVSUN LS-USB-A-MICRO on laadukas USB-välikaapeli USB A – Micro-B liittimillä. Kaapelin avulla matkapuhelimet ja tabletit saadaan tietoliikenneyhdistettyä tietokoneisiin tailatauslaitteisiin. Kaapelia voidaan käyttää myös matkapuhelimen sekä tablet-laittei
-14,90 € veroton hinta 11,87 €
-LC(UPC)-SC(APC) SM 9/125 OS2 0, 5m Duplex-kuitukaapeli LSZH
-DatoLink PCLUSA2SM-01 on laadukas 50cm yksimuoto duplex-valokuitulaitekaapeli kytkentätiloihin mediamuuntimien, reitittimien tai kytkimien kuituporttien välisiin yhteyksiin. Kaapelin LC liitinpää on UPC-hiottu ja SC liitinpää APC- hiottu (vihreät liittim
-2,90 € veroton hinta 2,31 €
-Adapter Multimode OM3 SC Simplex, Aqua
-Datolink DTL-ADA-OM3SXSU on Simplex-valokuitusovitin multimode (OM3) valokuitujen yhteen kytkemiseen. Sovittimia käytetään mm. asennusrasioissa sekä kaapelien yhdistämisessä/jatkamisessa. Sovitin on varustettu suojatulpilla. Tekniset tiedot: • Kuitutyypp
-43,00 € veroton hinta 34,26 €
-HDMI 1.4 switch 3×1, IR, 4k
-Playvision HDS-931 on HDMI 1.4 kytkin (3×1) kolmella sisääntulolla ja yhdellä lähtöliitännällä. Laite mahdollistaa minkä hyvänsä sisääntulon ohjaamisen lähtöliitäntään. Kytkimessä on 4k x 2k ja 3D tuki 12/16-bittisellä värisyvyydellä. 3Gbps väylänopeus pi
-38,90 € veroton hinta 31,00 €
-ZEBEX Z-310x Adjustable Stand White
-ZEBEX Z-3100-STAND on metallirunkoinen säädettävä pöytäteline (vaalea) ZEBEX Z-3000, Z-3001, Z-3100 ja Z-3101 viivakoodinlukijoille. Tuotepakkaus sisältää myös ruuvikiinnitystarvikkeet pöytäkiinnitystä varten.
-67,90 € veroton hinta 54,10 €
-HEYI 8x Relay module for HY-518C
-HEYI HY-301A on relelaajennusyksikkö HEYI HY-518C rikosilmoitinjärjestelmään kahdeksalla (8x) itsenäisesti ohjattavalla ulostulolla. HEYI HY-518C hälyttimeen voidaan asentaa max 2x HY-301A releyksikköä, jolla saavutetaan 16x ohjausreleiden kokonaismäärä.
-466,90 € veroton hinta 372,03 €
-Gainwise 4G/LTE Intercom 2x Relay 1x Input 3x dial numbers, 1150x numbers
-Gainwise SS2204-4G on säänkestävä rosterikoteloitu LTE/4G-tekniikalla toimiva ovipuhelin. Ovipuhelin on varustettu kahdella releohjauksella (esim. sähkölukko) sekä yhdellä sisääntulolla (esim. exit painike, liiketunnistin). Ovipuhelimen asetukset määrite
-171,90 € veroton hinta 136,97 €
-HDMI IP Extender kit 150m 1920x1080P IR, CAT5e/6
-DT-7058-IR on TCP/IP-lähiverkossa toimiva HDMI Extender- kitti, joka mahdollistaa FullHD tasoisen HDMI-kuvatiedon välittämisen lähiverkossa. Kitti sisältää lähetys- sekä vastaanottopään laitteet virtalhteineen sekä IR lähetys/vastaanottosovittimet. Järje
-24,90 € veroton hinta 19,84 €
-Modeemikaapeli 5m RS-232 DB9M-DB9F suora, sormiruuvit
-Suora RS-232 sarjakaapeli DB9 Male/Female liittimillä. Sopiiesim. modeemin kytkentäkaapeliksi tai hiiren jatkokaapeliksi. Korkealaatuinen kaapeli on varustettu sormimuttereilla ja valetuilla liittimillä. Tekniset tiedot: • Materiaali: PVC + Copper • Pitu
+Langaton 433M vastaanotin / releohjaus 10A
+KAM-136 on 433MHz langattomalla taajuudella toimiva vastaanotin releohjauksella. Vastaanottimeen voidaan parittaa 433MHz taajuudella toimivia antureita ja kauko- ohjaimia, joiden liipaisemana vastaanottimen relettä saadaanohjattua. Tekniset tiedot: • Inp
+199,90 € veroton hinta 159,28 €
+WLINK R200 LTE 150/50M router Cat 4 1xLAN+1xLAN/WAN, VPN
+WLINK R200LFx on monipuolinen, ammattikäyttöön ja kriittisiin olosuhteisiin suunniteltu Cat 4-tason LTE reititin. Tämä metallikoteloitu laajalämpötilareititin on varustettu 1x LAN- ja 1x LAN/WAN Ethernet-porteilla, joten se soveltuu myös yritysten tietoli
 39,90 € veroton hinta 31,79 €
 WLAN antenna N ext. cable 12m
 TPLINK-ANT24EC12N on laadukas ja vähähävikkinen 12m WiFi jatkokaapeli N-Male ja N-Female liittimillä. Tekniset tiedot: • Compliant with 802.11b/g/n • 12m low loss KMS-400 (LMR-400) cable • N Male to Female connector • Impedance: 50 Ohm • CE-hyväksytty
-24,90 € veroton hinta 19,84 €
-AOA Power Supply 5VDC @ 1A
-AOM-PSU-5VDC on varavirtalähde AOA mediamuuntimiin. Tekniset tiedot: – Jännite: 5VDC – Virta: 1.2A – CE-hyväksytty
+8,90 € veroton hinta 7,09 €
+VOXLINK Audio ext.cable 3.5mm 1m 3-pin male/female plugs
+VOXLINK HAVO0001510 on laadukas punotulla vaipalla varustettu 3.5mm jatkokaapeli audiolaitteille. Tuote on retail yksittäispakattu. Tekniset tiedot: • Liittimet: 3pin • Plugit: 3.5mm uros/naaras • Pituus: 1m • Väri: Valkoinen/hopea • CE-hyväksytty
+17,90 € veroton hinta 14,26 €
+SmartLink DVB-T2 learning remote controller
+SmartLink SL-DVB-T2-RC2 on opetettava kauko-ohjain SmartLinkSL-DVB-T2 tallentavaan HD-digiboksiin. Kauko- ohjaimessa on 4x painiketta, joita voidaan kouluttaa TV:n ohjaamiseen, jolloin yhdellä kauko- ohjaimella voidaan ohjata digiboksia sekä televisiota.
+116,00 € veroton hinta 92,43 €
+ZYsecurity AHD/TVI/CVI HDMI Video converter 720P/1080P
+ZySecurity AHD-HDMI on singnaalimuunnin, joka muuntaa analogisen HD-signaalin (AHD/TVI/CVI) HDMI- signaaliksi. Signaalimuunnin soveltuu hyvin ympäristöihin, joissa parempitarkkuuksisia analogisia HD-kameroita hyödynnetään monitorointi- tai studio-olosuhte
 10,90 € veroton hinta 8,69 €
-BIAODA virtakaapeli CEE 7/7-C13 1.8m Valkoinen 16A/250V
-BIAODA D03-C13-1.8M-W on maadoitettu laitekaapeli kulmashuko-pistokkeella laitteen ja seinärasian välille. Tuote on merkattu ja yksittäispakattu muovipussiin. Tekniset tiedot: • Liittimet: CEE 7/7 (kulma), IEC 60320 C13 (suora) • Pituus: 1.8m • Väri: Val
-25,95 € veroton hinta 20,68 €
-MonivetoWeb-lisenssi: 2 viikkoa
-Lisenssi toimitetaan ladattavana tiedostona josta löytyvät käyttäjätunnuksesi ja rekisteröintikoodi. Itse ohjelman voit ladata ilmaiseksi. Syötä tunnukset ohjelman Ohjeet-valikosta ”Rekisteröi MonivetoWeb”
-13,90 € veroton hinta 11,08 €
-3G/4G/5G pigtail cable SMA-MCX 20cm
-Arrona 20cm RF pigtail välikaapeli SMA ja MCX liittimillä. Sovittimen avulla 2G/3G/4G/5G-päätelaitteeseen saadaan kytkettyä ulkoinen mobiiliantenni SMA-liittimellä. • Kaapelityyppi: RG316 • Liittimet: SMA F
+BIAODA virtakaapeli C14-CEE 7/4 0.5m Musta 10A/250V
+BIAODA C14-D03ZB-0.5M on maadoitettu laitekaapeli shuko naaraspistokkeella. Kaapelin avulla UPS:iin voidaan liittää laite, jotka varustettu tavallisella shuko-pistokkeella. Tuote on merkattu ja yksittäispakattu muovipussiin. Tekniset tiedot: • Liittimet:
+179,90 € veroton hinta 143,35 €
+Long Reach Coax Extender POE PSE 1x 10/100TX -20…+70C
+PLANET on kehittänyt teknologian (Long Reach PoE), jonka avulla vanhat koaksiaalikaapelit voidaan hyödyntää IP- kameraverkkojen rakentamisessa. Tekniikan avulla vanhoissa kaapeleissa voidaan datan lisäksi siirtää IP-kameroiden tarvitsema PoE/PoE+ virransy
+5,90 € veroton hinta 4,70 €
+Adapter Multimode OM3 LC Duplex, Aqua
+Datolink DTL-ADA-OM3DXLU on Duplex-valokuitusovitin multimode (OM3) valokuitujen yhteen kytkemiseen. Sovittimia käytetään mm. asennusrasioissa sekä kaapelien yhdistämisessä/jatkamisessa. Sovitin on varustettu suojatulpilla. Tekniset tiedot: • Kuitutyyppi
+14,90 € veroton hinta 11,87 €
+AC Charger for x-mini EU TUPS – 5VDC
+Tuotekoodi:ROYALTEK-AC-EU : Valmistajan koodi:ZADAPT0832G : Tuotteen nimi:AC Charger for x-mini EU TUPS -> 5VDC : Tuoteryhmä:GPS-vastaanoittimet / seuranta : Valmistaja:Muut valmistajat : Takuuaika:12 kk :
+47,90 € veroton hinta 38,17 €
+Yealink Bluetooth USB Dongle for SIP-55A
+YEALINK-BT41 on USB-lähetin mm. langattomia Yealink Bluetooth-sankakuulokkeita tai IP-puhelimia varten. Yhteensopiva Yealink SIP- T27G/T29G/T46G/T48G/T41S/T42S/T46S/T48S/T53 kassa. Tekniset tiedot: • Bluetooth V4.1 specification • Enhanced Data Rata (ed
+53,90 € veroton hinta 42,95 €
+VBeT VT9600 Bluetooth Headset Dual
+VBeT VT9000BT on ammattikäyttöön soveltuva langaton Bluetooth 5.0 kuulokemikrofoni lataustelineellä. Kahdella kuulokkeella varustettu kirkasääninen VT9600BT tukee kahta yhtäaikaista laiteparitusta ja se soveltuu kaikkien matkapuhelimien, tablettien, pöytä
+89,90 € veroton hinta 71,63 €
+USB to 1x RS-232 Serial adapter, Industrial
+Connective Peripherals USB2-H-1001-M on teollisuustason metallikoteloitu USB-sarjaliikennesovitin yhdellä huippunopealla RS-232-sarjaportilla vaativiin toimintaympäristöihin. Laite toimii ilman ulkoista virtalähdettä, mutta siihen voidaan tarvittaessa kyt
+8,90 € veroton hinta 7,09 €
+CAT5E U/UTP RJ45 7m GREY Patch Cable 24AWG
+Laadukas Cat 5e Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 5e-kaapeli soveltuu nopeisiin Fast Ethernet- sekä Gigabit-verkkoihin. RoHS-sertifioitu tuote on yksittäispakattu muovipussiin tuotekoodi- ja tuotetyyppimerkinnöillä. Kaikkien Microdata
+4,90 € veroton hinta 3,90 €
+CAT5E U/UTP RJ45 1.5m GREEN Patch Cable 24AWG
+Laadukas Cat 5e Ethernet-kaapeli kaikkiin lähiverkon kytkentöihin. Cat 5e-kaapeli soveltuu nopeisiin Fast Ethernet- sekä Gigabit-verkkoihin. RoHS-sertifioitu tuote on yksittäispakattu muovipussiin tuotekoodi- ja tuotetyyppimerkinnöillä. Kaikkien Microdata
+14,90 € veroton hinta 11,87 €
+SimPal T4/T40/G4/G400 Lämpötilasensori
+Lämpötila-anturi (L-mallinen) SimPal T4/T40/G4/G400 sekä vanhaan TUTA S30 laitteeseen 3.5mm stereo plugi- kiinnityksellä.
+143,90 € veroton hinta 114,66 €
+Redundant PSU for MC-16x0MR 100-240VAC / 130W
+Lisävirtalähde (230VAC / 130W) PLANET MC-1600MR/MC-1610MR mediamuunninkehikkoon.
+7,90 € veroton hinta 6,29 €
+CAT6A U/UTP Thin RJ45 2m WHITE Patch Cable Latch Protection 30AWG, LSZH
+AVEC AVEC-6A30RUUTPZW on ohut ja notkea (U/UTP) valkoinen CAT6A Ethernet-kytkentäkaapeli suojatuilla (n:o 715) RJ-45 liittimillä kaikkiin lähiverkon kytkentöihin. CAT6A-kaapeli soveltuu konesalien huippunopeisiin 10-GigabitEthernet-yhteyksiin, mutta pien
+119,90 € veroton hinta 95,54 €
+ZYsecurity 4-ch AHD/TVI/CVI/IPC/CVBS XVR HDMI/VGA, Audio, RS485, P2P/xMEye
+ZYsecurity A1004LME on kehittynyt SATA- kiintolevypaikalla varustettu 4-kanavainen AHD/TVI/CVI/CVBS/IPC-hybriditallennin. Hybriditallennin tukee AHD kameroiden lisäksi perinteisiä analogi- sekä IP- kameroita. Tallennin on helppokäyttöinen ja se on varustet
+360,90 € veroton hinta 287,57 €
+HRUI 24×10/100/1000 (24xPoE+)+4xGE+2xSFP 270W 802.3af/at Managed Switch, L2 19”
+HRUI HR-AFGM-2444S-300 on hallittava 28-porttinen Gigabit PoE-kytkin, joka tarjoaa 2

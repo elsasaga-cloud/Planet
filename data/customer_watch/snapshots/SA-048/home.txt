@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 December 2026
@@ -272,6 +272,16 @@ Save:$340
 Sold: 0
 Available: 95
 SALE
+40%
+Quick View
+Wishlist
+Add to cart
+Linksys – EA7300-ME AC1750 Dual-Band MU-MIMO Gigabit WiFi Router
+⃁ 548.00
+Save:$219
+Sold: 0
+Available: 15
+SALE
 42%
 Quick View
 Wishlist
@@ -291,16 +301,6 @@ Linksys – Velop WHW0303 AC6600 Tri-Band Whole Home Mesh WiFi System – Pack o
 Save:$685
 Sold: 0
 Available: 1
-SALE
-40%
-Quick View
-Wishlist
-Add to cart
-Linksys – EA7300-ME AC1750 Dual-Band MU-MIMO Gigabit WiFi Router
-⃁ 548.00
-Save:$219
-Sold: 0
-Available: 15
 SALE
 56%
 Quick View
@@ -363,84 +363,85 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-Legrand Patch Cord 3MTR CAT6 UTP Blue
-⃁ 45.20
+Nexans Aginode – Lanmark UTP CAT6 Patch Cord, LSZH 1m Orange
+⃁ 31.50
 Copper
-RAMCRO – Security & Sound 4 Conductor 22 AWG BC LSZH Eca
+RAMCRO – Security & Sound 2 Conductor 16 AWG BC Shielded CMR
 Copper
-CABCOMM – Galvanized Steel Flexible Conduit ? 2″ (50mm) 15 Meter Roll
-⃁ 160.00
+CABCOMM – Liquid Tight Steel Flexible Conduit, 1-1/2″ (40mm) 15 Meter Roll
+⃁ 272.00
 Copper
-ExTell – CAT6 UTP 24AWG PVC Patch Cord
-⃁ 14.16
+ExTell – CAT 6, UTP 24AWG PVC Patch Cord
+⃁ 10.50
 Copper
-BUINE NETWORKS – Cat6A F/UTP Outdoor 23W 4 Pair, 305M PE, Black (Loose)
-⃁ 2.10
+BUINE NETWORKS – RJ45 Connector
 Copper
-COMMSCOPE – SYSTIMAX? GigaSPEED XL? 3071E Category 6 U/UTP Horizontal Cable, LSZH, 23 AWG, 4-Pair, 305 m
-⃁ 1,775.00
-Adaptors
-HANWHA VISION – SBP-122HM Hanging Mount Adaptor
-⃁ 44.00
+COMMSCOPE – SYSTIMAX 360? GigaSPEED X10D? PATCHMAX? GS6 Category 6A U/UTP Patch Panel, 24 port
+⃁ 3,600.00
+Copper
+Ramcro – Category 6 Cable- 4 Pair- U/UTP- PVC Indoor CPR Eca
+Cabinet Accessories
+CABCOMM 1U Solid 19″ Rack Blank Panel
 CCTV
-QNO-8010R
+QND-7010R
+⃁ 536.00
 CCTV
-VIVOTEK – CU9171-HF Pinhole Network Camera
-⃁ 836.00
+VIVOTEK – SD9394-EHL 8MP AI PTZ Camera
 CCTV
-VIVOTEK – AM-71F Indoor Conduit Box
-⃁ 60.00
+VIVOTEK – AM-71D Outdoor Conduit Box
+⃁ 90.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
 Cabinet Accessories
-LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
+Cisco – CP-PWR-CORD-UK UK Power Cord for Cisco IP Phones and Network Devices
+⃁ 12.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
-⃁ 105.00
+LEVITON – 41AB2-1F4 – Giga Max Cat 5e 110-Style Wall-Mount Wiring Block Kit
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM Casters For Floor rack (AS-CAS)
+CABCOMM Fixed Shelf for 1000mm Depth rack
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
-⃁ 128.00
+CABCOMM – Fan For Wall Mounted cabinet
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
-⃁ 675.00
+LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
+⃁ 360.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM 1U Solid 19″ Rack Blank Panel
+CABCOMM Fixed Shelf for 800mm Depth rack
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
-⃁ 160.00
+CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
+⃁ 100.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – 41A10-HCM – Cat 5e 110-Style Horizontal Cord Manager with Legs
+JUNIPER NETWORKS – Rack Mount Kit – 19″ PSU Tray Only
+⃁ 750.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM 2U Solid 19 inch Rack Blank Panel
+CABCOMM Sliding shelf For 1000mm
+⃁ 320.00
 Quick View
 Wishlist
 Add to cart
@@ -499,70 +500,55 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-VIVOTEK – CU9183-H Fisheye Network Camera
-⃁ 1,031.00
+QRN-820S
+⃁ 1,515.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-71G Outdoor Conduit Box
-⃁ 255.00
+VIVOTEK – AT-PSP-001 Surge Protector
+⃁ 180.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-312 (60mm)
-⃁ 277.50
+VIVOTEK – AM-52B Mounting Adapter (3/4″ NPT Female Connector)
+⃁ 127.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – IB9387-LPR-V2-W 5MP AI License Plate Recognition Bullet Network Camera with White LED
-⃁ 2,803.25
+VIVOTEK – AM-11H Pendant Mount Kit for SC9133-RTL
+⃁ 457.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-LND-6010R
-⃁ 387.50
-Quick View
-Wishlist
-Add to cart
-CCTV
-VIVOTEK – AT-SWH-000 Power Safety Kit
-⃁ 997.50
+CP PLUS 8MP Full HD Bullet Camera, 3.6mm Lens, 30Mtr.IR, Built-in Mic.
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – Data Communication, S220-48T4X, S220-48T4X, S220-48T4X
+Huawei – L2+ (static router), 24*10/100/1000BASE-T ports
+⃁ 2,557.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei S-SFP-GE-LH80-SM1550 1000BASE-ZX Single-Mode Fiber Optic Transceiver Module
+Huawei – S110-8T2ST Gigabit Ethernet Switch
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – AP271E Wi-Fi 7 Wall-Plate Access Point
+Huawei eKitEngine – S620-16X8YZ Switch
+⃁ 4,678.75
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S630-24X6Q 24-Port 10GE Managed Layer 3 Optical Switch
-Quick View
-Wishlist
-Add to cart
-Equipment’s
-Huawei – Data Communication, S310-48T4X, S310-48T4X, S310-48T4X
-Quick View
-Wishlist
-Add to cart
-Equipment’s
-Huawei – S310-24ST4X Gigabit Ethernet Switch
-⃁ 1,925.00
+Huawei – S110-24T2SR (24*10/100/1000BASE-T ports
+⃁ 517.00
 Quick View
 Wishlist
 Add to cart

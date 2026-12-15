@@ -1,4 +1,4 @@
-# SC-1450 nodexon.com · home · https://nodexon.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1450 nodexon.com · home · https://nodexon.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Nodexon - IOT Intergration, Cloud, Data Center Solution
 US & Canada Toll Free: +1 877 677 4040 | Contact Us | Login
 Solutions
@@ -159,6 +159,7 @@ WiFi-7
 Unlimited Power And Unlimited Possibilities
 Wait No More
 LEARN MORE
+Your browser does not support the video tag.
 Next-Generation
 Programmable fixed 25/100 GbE leaf switches
 Modular & Virtualized

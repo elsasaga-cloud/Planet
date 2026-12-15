@@ -1,4 +1,4 @@
-# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-758 fossfibreoptics.com · news_1 · https://www.fossfibreoptics.com/news · fetched 2026-12-15T21:52:36Z · HTTP 200
 News & Articles | Fiber Optic Insights, Product Updates & Company News | Foss
 Skip to main content
 To top
@@ -27,6 +27,7 @@ Data Cabinets
 Fiber Panels
 Fiber patch panels
 Modular panels
+Modular panels-FPM45
 Splitters installed in panels/modules
 xWDM installed in panels/modular
 Accessories for panels
@@ -211,5 +212,4 @@ On 18th March 2026, the DRONYX conference, focused on modern drone and anti-dron
 Read more
 Foss Fiber Optics Participates in India–Slovakia Defence Industry Hybrid Seminar
 Foss Fibre Optics took part in the India–Slovakia Defence Industry Hybrid Seminar held on March 11, 2026. The event brought together companies from both countries to present their technologies and explore opportunities for cooperation in the defence sector.
-Read more
-Training at 3M: 
+Read 

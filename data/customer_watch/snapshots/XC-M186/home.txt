@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-14T17:43:13Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-15T21:52:36Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1220,12 +1220,12 @@ Following the migration to SmartSD, the SECURimport website will continue operat
 Some brands and product references will remain available on the SECURimport website, which will operate as an Outlet.
 AI Perimeter Video Analytics: Detection Rules and Alarm Verification at the ARC
 Discover how Davantis DFUSION /3 detects real threats without replacing your cameras.
-SmartSD Spain expands IP intercom and access control portfolio with 2N
-SmartSD Spain has added 2N to its portfolio of manufacturers, expanding its range of IP intercom and access control solutions for installers and systems integrators.
 SmartSD Spain strengthens its portfolio with Hanwha Vision
 This addition strengthens our offering in video surveillance, artificial intelligence, cybersecurity and advanced video management.
 Orders during the Christmas period!
 On 23 and 24 December, we will be carrying out scheduled system maintenance.
+SmartSD Spain expands IP intercom and access control portfolio with 2N
+SmartSD Spain has added 2N to its portfolio of manufacturers, expanding its range of IP intercom and access control solutions for installers and systems integrators.
 New firmware for ANPR Lumo
 With the latest firmware for ANPR Lumo, Nedap takes another step forward in secure and reliable vehicle identification and access control.
 The Inim Fire App supports critical alarm notifications
@@ -1233,40 +1233,6 @@ With the updated Inim Fire App, alarm notifications will now also be delivered a
 Network Optix innovation in video management
 At Network Optix, video management goes beyond technology alone.
 SmartSD trainings
-Acre SPCevo
-14 December
-@ SmartSD Merchtem (BE)
-14 December
-@ SmartSD Saint-herblain (FR)
-14 January
-@ SmartSD Portet-sur-garonne (FR)
-20 January
-@ SmartSD Breda (NL)
-2 February
-@ SmartSD Lisses (FR)
-3 February
-@ SmartSD Merchtem (BE)
-9 March
-@ SmartSD Merchtem (BE)
-Hikvision HCSA-CCTV Certification Training
-15 December
-@ SmartSD Breda (NL)
-27 January
-@ SmartSD Merchtem (BE)
-Ajax Hands-On Training
-15 December
-@ SmartSD Merchtem (BE)
-2 February
-@ SmartSD Breda (NL)
-23 February
-@ SmartSD Lisses (FR)
-26 February
-@ SmartSD Merchtem (BE)
-11 March
-@ SmartSD Portet-sur-garonne (FR)
-Axis Webinars
-15 December
-@ Online
 Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 16 December
 @ SmartSD Breda (NL)
@@ -1275,6 +1241,8 @@ Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 Basic Networking Knowledge
 16 December
 @ SmartSD Merchtem (BE)
+8 January
+@ SmartSD Breda (NL)
 28 January
 @ SmartSD Merchtem (BE)
 Inim SmartLine
@@ -1291,6 +1259,8 @@ Dahua Basic Training & Hands-on
 2N CIP Certified Training
 12 January
 @ SmartSD Breda (NL)
+3 March
+@ SmartSD Breda (NL)
 Akuvox Intercom Basics
 13 January
 @ SmartSD Breda (NL)
@@ -1301,6 +1271,21 @@ Akuvox Intercom Basics
 1 February
 @ SmartSD Saint-herblain (FR)
 22 February
+@ SmartSD Merchtem (BE)
+Acre SPCevo
+14 December
+@ SmartSD Merchtem (BE)
+14 December
+@ SmartSD Saint-herblain (FR)
+14 January
+@ SmartSD Portet-sur-garonne (FR)
+20 January
+@ SmartSD Breda (NL)
+2 February
+@ SmartSD Lisses (FR)
+3 February
+@ SmartSD Merchtem (BE)
+9 March
 @ SmartSD Merchtem (BE)
 Stid Secard training
 19 January
@@ -1314,6 +1299,22 @@ Stid Secard training
 Milestone Professional Plus
 22 January
 @ SmartSD Breda (NL)
+Hikvision HCSA-CCTV Certification Training
+15 December
+@ SmartSD Breda (NL)
+27 January
+@ SmartSD Merchtem (BE)
+Ajax Hands-On Training
+15 December
+@ SmartSD Merchtem (BE)
+2 February
+@ SmartSD Breda (NL)
+23 February
+@ SmartSD Lisses (FR)
+26 February
+@ SmartSD Merchtem (BE)
+11 March
+@ SmartSD Portet-sur-garonne (FR)
 Welcome to SmartSD
 SmartSD is a distributor of camera security, access control, and intrusion and fire detection solutions.
 SmartSD employs more than 110 security professionals and represents more than 70 A-brands.

@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-15T21:52:36Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -115,11 +115,11 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-142 items
-MikroTik RMK10-009 10” mounting ears
-RMK10-009
-3.06 EUR excl. VAT
-3.70 EUR incl. VAT
+169 items
+Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-BK
+UACC-Cable-Patch-Cert-C6A-5M-BK
+20.60 EUR excl. VAT
+25.00 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -128,382 +128,499 @@ infocode: avail
 queu:
 shipmin:
 Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-W
+UACC-Cable-Patch-Cert-C6A-5M-W
+20.60 EUR excl. VAT
+25.00 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-BK
+UACC-Cable-Patch-Cert-C6A-8M-BK
+28.36 EUR excl. VAT
+34.39 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-W
+UACC-Cable-Patch-Cert-C6A-8M-W
+28.36 EUR excl. VAT
+34.39 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK
+UACC-Cable-Patch-Cert-C6A-2M-BK
+12.04 EUR excl. VAT
+14.64 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK-10
+UACC-Cable-Patch-Cert-C6A-2M-BK-10
+110.61 EUR excl. VAT
+133.91 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W
+UACC-Cable-Patch-Cert-C6A-2M-W
+12.04 EUR excl. VAT
+14.64 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W-10
+UACC-Cable-Patch-Cert-C6A-2M-W-10
+110.61 EUR excl. VAT
+133.91 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK
+UACC-Cable-Patch-Cert-C6A-3M-BK
+15.46 EUR excl. VAT
+18.78 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK-10
+UACC-Cable-Patch-Cert-C6A-3M-BK-10
+144.96 EUR excl. VAT
+175.47 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W
+UACC-Cable-Patch-Cert-C6A-3M-W
+15.46 EUR excl. VAT
+18.78 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W-10
+UACC-Cable-Patch-Cert-C6A-3M-W-10
+144.96 EUR excl. VAT
+175.47 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-W
+UACC-Cable-Patch-Cert-C6A-12M-W
+40.39 EUR excl. VAT
+48.94 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-BK
+UACC-Cable-Patch-Cert-C6A-15M-BK
+47.25 EUR excl. VAT
+57.25 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-W
+UACC-Cable-Patch-Cert-C6A-15M-W
+47.25 EUR excl. VAT
+57.25 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-BK
+UACC-Cable-Patch-Cert-C6A-1M-BK
+9.47 EUR excl. VAT
+11.53 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-BK-10
+UACC-Cable-Patch-Cert-C6A-1M-BK-10
+84.82 EUR excl. VAT
+102.70 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-W
+UACC-Cable-Patch-Cert-C6A-1M-W
+9.47 EUR excl. VAT
+11.53 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-W-10
+UACC-Cable-Patch-Cert-C6A-1M-W-10
+84.82 EUR excl. VAT
+102.70 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W
+UACC-Cable-Patch-Cert-C6A-0.15M-W
+6.85 EUR excl. VAT
+8.36 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W-10
+UACC-Cable-Patch-Cert-C6A-0.15M-W-10
+59.04 EUR excl. VAT
+71.51 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
+UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
+64.42 EUR excl. VAT
+78.02 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W
+UACC-Cable-Patch-Cert-C6A-0.3M-W
+7.71 EUR excl. VAT
+9.40 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W-10
+UACC-Cable-Patch-Cert-C6A-0.3M-W-10
+64.42 EUR excl. VAT
+78.02 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-BK
+UACC-Cable-Patch-Cert-C6A-12M-BK
+40.39 EUR excl. VAT
+48.94 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK
+UACC-Cable-Patch-Cert-C6A-0.15M-BK
+6.85 EUR excl. VAT
+8.36 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK-10
+UACC-Cable-Patch-Cert-C6A-0.15M-BK-10
+59.04 EUR excl. VAT
+71.51 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+Product description prepares.
+New product
+MikroTik RMK10-009 10” mounting ears
+RMK10-009
+3.10 EUR excl. VAT
+3.75 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin: 18.1.2027
+Expected 18.1.2027
 Product description prepares.
 New product
 MikroTik DIN-RAIL-MOUNT-KIT-W25-R1
 DIN-RAIL-MOUNT-KIT-W25-R1
-3.06 EUR excl. VAT
-3.70 EUR incl. VAT
+3.10 EUR excl. VAT
+3.75 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
 avail:0
 infocode: avail
 queu:
-shipmin:
-Not in stock
+shipmin: 18.1.2027
+Expected 18.1.2027
 Product description prepares.
 New product
 MikroTik Cloud Router Switch CRS306-6S
 CRS306-6S
-99.61 EUR excl. VAT
-120.60 EUR incl. VAT
+100.29 EUR excl. VAT
+121.42 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
 avail:0
 infocode: avail
 queu:
-shipmin:
-Not in stock
+shipmin: 26.2.2027
+Expected 26.2.2027
 Product description prepares.
 New product
-MikroTik RouterBOARD RB6011UiG+S+RM
-RB6011UiG+S+RM
-286.55 EUR excl. VAT
-346.80 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-Product description prepares.
-New product
-Teltonika TSW223, Gigabit PoE DIN switch
-TSW223AAAAA0
-335.42 EUR excl. VAT
-405.93 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW223 is an industrial L2+ switch with a switching capacity of 20Gbps, (2) SFP slots and (8) 1Gbps PoE ports (2x PoE++, 6x PoE+) delivering up to 90W/port (PoE++) and a total budget of
-New product
-Teltonika TSW213, Gigabit AC/DC DIN switch
-TSW213AAAAA0
-184.81 EUR excl. VAT
-223.69 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW213 is an industrial L2+ switch with a switching capacity of 20Gbps, (8) 1Gbps ports and (2) SFP slots, designed for DIN rail mounting. It supports redundant power via (2) 9-57VDC / 16-48VAC
-New product
-Teltonika TSW430, 2.5G AC/DC DIN switch, 10G uplink
-TSW430AAAAA0
-210.82 EUR excl. VAT
-255.16 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW430 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) 10Gbps RJ45 uplink and (8) 2.5Gbps ports, designed for DIN rail mounting. It supports redundant power via (2) 9
-New product
-Teltonika TSW400, 2.5G PoE DIN switch, SFP+ uplink
-TSW400AAAAA0
-225.88 EUR excl. VAT
-273.39 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW400 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) SFP+ uplink, (8) 2.5Gbps PoE+ ports delivering up to 30W/port and a total budget of up to 240W, designed for DI
-New product
-Teltonika TSW410, 2.5G AC/DC DIN switch, SFP+ uplink
-TSW410AAAAA0
-187.55 EUR excl. VAT
-227.01 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW410 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) SFP+ uplink and (8) 2.5Gbps ports, designed for DIN rail mounting. It supports redundant power via (2) 9-57VDC
-New product
-Teltonika TSW420, 2.5G PoE DIN switch, 10G uplink
-TSW420AAAAA0
-250.54 EUR excl. VAT
-303.23 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW420 is an industrial unmanaged switch with a switching capacity of 60Gbps, (1) 10Gbps RJ45 uplink, (8) 2.5Gbps PoE+ ports delivering up to 30W/port and a total budget of up to 240W, designed fo
-New product
-Teltonika TEG100, Industrial FXS ATA gateway
-TEG1000AAA00
-238.21 EUR excl. VAT
-288.31 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TEG100 is an industrial FXS ATA gateway designed to connect analog phones to VoIP and VoLTE. It features (1) FXS port, (1) 1Gbps port, (3) configurable I/Os and (1) relay output on a 6-pin termina
-New product
-Teltonika WANplex, RMS+Bonding license for 1 device, 10 years
-RMSMPB100000
-59.64 EUR excl. VAT
-72.16 EUR incl. VAT
-Add to cart
-stiqtyfree:9
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex RMS + Bonding license for 1 device for 10 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
-New product
-Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
-RMSMPB050000
-47.44 EUR excl. VAT
-57.40 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex RMS + Bonding license for 1 device for 5 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
-New product
-Teltonika WANplex, RMS+Bonding license for 1 device, 3 years
-RMSMPB030000
-35.23 EUR excl. VAT
-42.63 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex RMS + Bonding license for 1 device for 3 years. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
-New product
-Teltonika WANplex, RMS+Bonding license for 1 device, 1 year
-RMSMPB010000
-29.80 EUR excl. VAT
-36.06 EUR incl. VAT
-Add to cart
-stiqtyfree:9
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex RMS + Bonding license for 1 device for 1 year. The license includes the Teltonika RMS Management service for remote management and monitoring of network devices together with the WANplex Bonding service.
-New product
-Teltonika WANplex, Bonding-only license for 1 device, 10 years
-RMSBP1000000
-35.23 EUR excl. VAT
-42.63 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex Bonding-only license for 1 device for 10 years. The license is intended as an add-on and requires active RMS Management.
-New product
-Teltonika WANplex, Bonding-only license for 1 device, 5 years
-RMSBP0500000
-27.11 EUR excl. VAT
-32.80 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex Bonding-only license for 1 device for 5 years. The license is intended as an add-on and requires active RMS Management.
-New product
-Teltonika WANplex, Bonding-only license for 1 device, 3 years
-RMSBP0300000
-20.33 EUR excl. VAT
-24.60 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex Bonding-only license for 1 device for 3 years. The license is intended as an add-on and requires active RMS Management.
-New product
-Teltonika WANplex, Bonding-only license for 1 device, 1 year
-RMSBP0100000
-16.25 EUR excl. VAT
-19.66 EUR incl. VAT
-Add to cart
-stiqtyfree:10
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-Teltonika WANplex Bonding-only license for 1 device for 1 year. The license is intended as an add-on and requires active RMS Management.
-New product
-Ubiquiti U7 Mesh Wall
-U7-Mesh-Wall
-194.53 EUR excl. VAT
-235.45 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 20.1.2027
-Expected 20.1.2027
-Product description prepares.
-New product
-Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
-USW-Industrial-DIN-8
-268.59 EUR excl. VAT
-325.07 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 20.1.2027
-Expected 20.1.2027
-The Ubiquiti Industrial DIN 8 is an industrial UniFi switch with a switching capacity of 20Gbps, (8) 1Gbps ports, (2) SFP slots, a USB-C console port and support for 3-sided DIN rail mounting. It supports redundant
-New product
-Ubiquiti USW-Industrial-DIN-8-PoE, UniFi PoE DIN switch
-USW-Industrial-DIN-8-PoE
-316.68 EUR excl. VAT
-383.26 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 10.4.2027
-Expected 10.4.2027
-The Ubiquiti Industrial DIN 8 PoE is an industrial UniFi PoE switch with a switching capacity of 20Gbps, (8) 1Gbps PoE++ ports with up to 60W/port and a total budget of up to 480W, (2) SFP slots, a USB-C consol
-New product
-Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
-UACC-OM-SM-1G-S-I-2
-29.84 EUR excl. VAT
-36.25 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 20.1.2027
-Expected 20.1.2027
-The Ubiquiti UACC-OM-SM-1G-S-I-2 is a pair of single-mode WDM SFP modules with a data rate of 1Gbps, wavelengths of 1310/1550nm and a BiDi LC/UPC connector for transmission over a single optical fiber at distances of up to
-New product
-Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
-UACC-OM-MM-1G-D-I
-12.78 EUR excl. VAT
-15.54 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 20.1.2027
-Expected 20.1.2027
-The Ubiquiti UACC-OM-MM-1G-D-I is a multi-mode SFP module with a data rate of 1Gbps, a wavelength of 850nm and a duplex LC/UPC connector for links of up to 550m. It has a wide operating temperature range of -40 to
-New product
-Ubiquiti UACC-OM-SM-1G-D-I, SFP optical module, Single-Mode, 20km, 1G, 1310nm
-UACC-OM-SM-1G-D-I
-12.78 EUR excl. VAT
-15.54 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 20.1.2027
-Expected 20.1.2027
-The Ubiquiti UACC-OM-SM-1G-D-I is a single-mode SFP module with a data rate of 1Gbps, a wavelength of 1310nm and a duplex LC/UPC connector for links of up to 20km. It has a wide operating temperature range of -40 t
-New product
-MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
-XS+31LC40D
-154.07 EUR excl. VAT
-186.50 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The MikroTik XS+31LC40D is a single-mode SFP/SFP+/SFP28 module supporting data rates of 1/10/25Gbps, a wavelength of 1310nm and a duplex LC connector for links of up to 40km. The module has built-in digital diagnos
-New product
-MikroTik G1317-0600W, DC power supply for CRS320
-G1317-0600W
-164.32 EUR excl. VAT
-198.88 EUR incl. VAT
-Add to cart
-stiqtyfree:3
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-The MikroTik G1317-0600W is a power supply/module with an input voltage of 36-72V DC, an output power of up to 600W and support for hot swapping. The CRS320-8P-8B-4S+RM switch supports AC+AC / AC+DC / DC+DC PSU config
-New product
-MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
-LtAP-5HaxT2HaxD&EG120K-EA
-242.38 EUR excl. VAT
-293.35 EUR incl. VAT
-Add to cart
-stiqtyfree:13
-_17:
-avail:2
-infocode: stock
-queu:
-shipmin:
-In Stock
-The MikroTik LtAP LTE12 ax is a 4G router with (3) 1Gbps po
+169 items
+1 2 3 ... 6
+Show next 30
+About shopping General Terms and Conditions - businessman
+General Terms and Conditions - consumer
+Shipping and payment
+Claims and Returns
+How to reclaim
+Returning goods
+Documents to download
+GDPR permits
+Grants
+Contacts About Us
+Contact
+Products New products
+Recommended
+Special offer
+Sale out
+Unpacked and used
+Brands and manufacturers
+Download center
+CZK
+EUR
+USD
+0) $('#whisper-box').slideDown(0);" onblur="whisperClose(0);$('#frqsrchword-box').delay(0).slideUp(0);" value="" title="Search" placeholder="e.g. uap, switch, router"/>
+0
+Cart
+0
+is empty
+Login
+(Registration)
+0
+Compare
+Remove all
+Compare products
+Wireless WiFi Routers WiFi 4 , WiFi 5 , WiFi 6 / 6E , WiFi 7 , WiFi 8
+Access Points UniFi , Deco , Halo Mesh , Huawei eKit , CnPilot , EAP , Other
+Outdoor units AirMAX , AirMAX AC , LTU , MikroTik , Mimosa , Tachyon , Cambium , Other
+Antennas Antennas with TwistPort , TwistPort and other adapters , Sector antennas , Directional antennas , Omnidirectional antennas , Interference cover , Radom shields
+PtP Backhaul 900MHz , 2.4GHz , 3.5GHz , 4GHz , 5GHz , 6GHz , 10GHz , 11GHz , 24GHz , 60GHz
+MikroTik RouterBOARD , Mounting boxes , MiniPCI cards , SFP modules , DAC cables , Antennas , Holders , License , Network cards and adapters , Accessories
+PC Engines Alix MiniPCI cards , Mounting boxes , Other
+3G/LTE/5G Routers , USB modems , MiniPCI cards , Antennas
+WiFi and Bluetooth adapters USB , PCI Express
+Repeater/Range Extender
+MiniPCI cards MiniPCI , MiniPCI Express
+RF cables and accessories Pigtails for miniPCI , Pigtails 2.4 and 5GHz , Connectors , Couplers
+Accessories Mounting brackets , Mounting kits , Other accessories
+TV technology DVB-T2 antenas , TV accessories , Satellite Accessories
+LAN networks Switches UniFi Switches , Edge Switches , eKit Switches , PoE Switches , Reverse PoE Switches
+Routers and Firewalls
+ADSL and VDSL
+Controllers
+Powerline
+Network cards USB , PCI Express
+LAN cables Cat.5e , Cat.6 , Cat.6a , Cat.7
+Patch cables Cat.5e (Gray) , Cat.5e (Color) , Cat.6 (Gray) , Cat.6 (Color) , Cat.6a (Gray) , Cat.6a (Color)
+Connectors Cat.5e , Cat.6 , Cat.6a , Cat.7 , Protective caps , Telephone
+Couplers Classical , Inline coupler IDC
+Data outlets Modular Pluf , Surface mounted outlet , Flush mounting outlet , LAN outlet on DIN rail
+Keystone Cat.5e , Cat.6 , Cat.6a
+Surge Protectors
+USB Converters
+Optical networks GPON OLT units , ONU units , SFP , Splitters
+MiniFTTO Optical gateways , Active devices , Passive devices , Fiber optic cables
+SFP optical modules SFP , SFP+ , SFP28 , QSFP+ , QSFP28 , QSFP-DD , Copper
+DAC and AOC cables AOC cables , DAC cables
+Media converters 100Mbps , 1Gbps , With SFP slot , Accessories
+Fiber optic cables DROP , MDIC , , Air blown cables
+Optical Pigtails Single Mode , Multi Mode
+Patch cords Single Mode , Multi Mode , Outdoor
+Fiber adapters and couplers LC-LC , SC-SC , Single Mode , Multi Mode
+Splice protection 45mm , 60mm
+Fusion splicers and Testers
+Splicing Cassette
+FO patch panels Accessories
+Brackets and anchors
+Fiber outlets
+Optical connectors
+Connecting cable boxes
+Optical Cabinets
+Cleaning products
+Services
+Accessories
+Powering Active PoE PoE injectors , PoE panels , PoE extractors , PoE converters , PoE Extenders
+Pasive PoE PoE injectors , PoE panels , PoE extractors , PoE Extenders
+PoE switche
+Power adapters 5V ,

@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,32 +421,29 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
--50%
-LRI-PS6548 - Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 48V
-R$ 255,00
-R$ 127,50
+LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
+R$ 499,00
 R$
-123 , 68
+484 , 03
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-I-7520 - Conversor Bi-direcional RS-232 para RS-485 com Isolação 3000Vcc ICP DAS
-R$ 725,82
+Switch Industrial 8 Portas Gigabit Gerenciável L2+ e 4 Portas SFP com Alimentação Redundante LRI-SW-8G4S1C
+R$ 1.959,00
 R$
-704 , 05
+1.900 , 23
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-Fonte de Alimentação Chaveada Industrial para Trilho DIN de 120W, 48V - LRI-PS12048
-R$ 396,00
+MDR-60, Fonte CA/CC 60W, Compatível com Trilho DIN MeanWell
+R$ 205,66
 R$
-384 , 12
+199 , 49
 à vista
 com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
+Ver opções
 LRI-SWI-8G2SFPW - Switch Ethernet Industrial Web Gerenciável 8 Portas Gigabit + 2 Portas SFP
 R$ 958,20
 R$
@@ -456,41 +453,27 @@ com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
 Lançamentos
-Ethernet Módulo IO Digital TCW181B-CM
-R$ 1.543,64
+1-Wire Sensor de Corrente Isolado TSC201
+Sob consulta
+Saiba mais
+Pedir cotação
+Módulo Termopar de 2 Canais com Interface Modbus RTU TST320
+R$ 1.321,66
 R$
-1.497 , 33
+1.282 , 01
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-1-Wire Transmissor de Loop de Corrente TSA200
+Módulo de Controle de Relé Remoto TCW122B-RR
 Sob consulta
 Saiba mais
 Pedir cotação
-Sensor de Temperatura e Umidade IP54 TSH331
+Transdutor de Tensão CA/CC com Interface MODBUS RTU TSV300
 Sob consulta
 Saiba mais
 Pedir cotação
-Inversor CC/CA 600W Entrada 125Vcc Saída 127Vca 60Hz | LRI125-600-127-V3
-R$ 990,00
-R$
-960 , 30
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
 Depoimentos
-Nome: Manoel
-Avaliação: Positivo
-Depoimento: Atendimento/entrega rápida e eficiente
-Comentado em: 31/01/2024
-LRI Automação Industrial
-Atendimento/entrega rápida e eficiente
-Written by: Manoel
-LRI Automação Industrial
-1 / 1 stars
-1200
 Nome: Djalma Filho
 Avaliação: Positivo
 Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
@@ -501,6 +484,16 @@ Written by: Djalma Filho
 LRI Automação Industrial
 1 / 1 stars
 1255
+Nome: Manoel
+Avaliação: Positivo
+Depoimento: Atendimento/entrega rápida e eficiente
+Comentado em: 31/01/2024
+LRI Automação Industrial
+Atendimento/entrega rápida e eficiente
+Written by: Manoel
+LRI Automação Industrial
+1 / 1 stars
+1200
 [ Ver todos ]
 Cadastre-se em nossa newsletter
 e receba novidades via E-mail ou Telegram
@@ -547,5 +540,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 1.392 secs - 14-12-2026  - node: commerce-web5-tiny-lw - store
+Load time: 1.156 secs - 15-12-2026  - node: commerce-web2-tiny-lw - store
 ×

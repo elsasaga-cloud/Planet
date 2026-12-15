@@ -1,3 +1,4 @@
-# SC-838 koscomcable.com · home · https://koscomcable.com/ · fetched 2026-12-14T17:43:13Z · HTTP 402
-402 Please renew your subscription.
-402 Please renew your subscription
+# SC-838 koscomcable.com · home · https://koscomcable.com/ · fetched 2026-12-15T21:52:36Z · HTTP 403
+403
+Forbidden
+Request 3c674c30d63ab8c0ff1a181aedd6a5c3 with error: 403 - Forbidden

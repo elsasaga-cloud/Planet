@@ -1,8 +1,8 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik Network Equipment | Baltic Networks
-In-stock gear ready to ship • Free shipping on orders $150+
+In-stock gear ready to ship • Free ground shipping on MikroTik orders $150+
 Menu
 Search
 All categories
@@ -16,7 +16,6 @@ Consumables
 Enclosures
 Extend Protection Plan
 Extend Shipping Contract
-Fee
 Fee Placeholder
 Fiber
 Gigabit Copper
@@ -37,6 +36,7 @@ Switches
 Tools
 VOIP
 mws_fee_generated
+mws_fee_generated_clone
 All categories
 Cancel
 Login
@@ -410,6 +410,20 @@ $65.00
 | /
 The Ubiquiti Networks LBE-5AC-Gen2 is a 802.11ac LiteBeam CPE. It uses 5GHz frequencies with a 23dBi, and utilizes the new UMobile app for easy set...
 View full details
+Ubiquiti airMAX NanoBeam Gen 2 5AC CPE US [NBE-5AC-Gen2-US]
+Original price
+$99.00
+-
+Original price
+$99.00
+Original price
+$99.00
+-
+$99.00
+Current price
+$99.00
+| /
+The Ubiquiti Networks NBE-5AC-Gen2-US is a compact, UISP-ready, 5 GHz WiFi bridge with enhanced surge protection and an optimized radio and antenna.
 Ubiquiti UniFi Ethernet Surge Protector Gen 2 [ETH-SP-G2]
 Original price
 $12.50
@@ -456,21 +470,6 @@ Current price
 $135.00
 | /
 The UISP-Cable-Pro is a Category 5e cable with a highly insulating, weatherproof jacket that prevents damage from rain, snow, and other extreme cli...
-View full details
-Ubiquiti PowerBeam Gen 2 ISO 5 GHz ac bridge US [PBE-5AC-ISO-GEN2-US]
-Original price
-$135.00
--
-Original price
-$135.00
-Original price
-$135.00
--
-$135.00
-Current price
-$135.00
-| /
-The Ubiquiti PowerBeam 5AC Gen 2 [PBE-5AC-ISO-GEN2-US] supports up to 450+ Mbps real TCP/IP throughput and features improved surge protection. It h...
 View full details
 Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra]
 Original price
@@ -609,4 +608,4 @@ $99.00
 Current price
 $99.00
 | /
-The Ubiquiti UniF
+The Ubiquiti Uni

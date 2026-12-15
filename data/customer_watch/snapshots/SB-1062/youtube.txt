@@ -1,4 +1,9 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-15T21:52:36Z · HTTP 200
+2026-12-15T19:59:20+00:00	Odoo Market Analysis for the Midwest	https://www.youtube.com/watch?v=fZAzfcqTevU
+2026-12-15T17:42:06+00:00	Odoo Distribution : Une gestion tout en un	https://www.youtube.com/watch?v=460aAapkBas
+2026-12-15T07:45:44+00:00	Webinaire - Au-delà du « Like » - Des résultats concrets avec Odoo Social Marketing	https://www.youtube.com/watch?v=bjsqKxZIe28
+2026-12-14T18:48:03+00:00	Beyond the Books: Seamless QuickBooks to Odoo Migration	https://www.youtube.com/watch?v=wweIJddqdzw
+2026-12-14T17:46:44+00:00	Odoo Market Analysis for Texas	https://www.youtube.com/watch?v=vHlaWLxHVSA
 2026-12-13T22:28:37+00:00	Streamlining Your QLD Construction Business with Odoo	https://www.youtube.com/watch?v=4Ul2wg21DbU
 2026-12-11T12:30:38+00:00	La méthode Quickstart | Odoo Essentials	https://www.youtube.com/watch?v=szU7rQAIGn4
 2026-12-10T19:30:08+00:00	Analyse du marché Odoo pour Quebec	https://www.youtube.com/watch?v=9aTE_zPelDs
@@ -9,8 +14,3 @@
 2026-12-10T07:37:19+00:00	Odoo Insider Live Tech Q&A - Focus on OWL 3 with Armin	https://www.youtube.com/watch?v=I-FPjioR1kc
 2026-12-10T04:58:50+00:00	Mastering Real-Time Profitability with Odoo	https://www.youtube.com/watch?v=InEWB2SJLSk
 2026-12-09T21:14:31+00:00	Odoo Live Services	https://www.youtube.com/watch?v=rj7GGzXRaSs
-2026-12-09T18:01:18+00:00	Webinar - Best practices voor een succesvolle Odoo-implementatie met een partner	https://www.youtube.com/watch?v=k-Xmhgl52B0
-2026-12-09T16:15:32+00:00	Odoo Quick Tips - Service requests [Planning]	https://www.youtube.com/watch?v=AdNDT1BzNiI
-2026-12-09T14:00:07+00:00	How VanAir Used Odoo to Connect Their Operations and Scale Manufacturing	https://www.youtube.com/watch?v=cMvQVKqIC-0
-2026-12-09T12:58:19+00:00	Odoo Insider Tech Live Q&A : What's Slowing Down Your Odoo Code?	https://www.youtube.com/watch?v=CSqYfojjLHk
-2026-12-09T12:50:11+00:00	Odoo Insider - Live Q&A - First 2027 session with Antoine 🥳	https://www.youtube.com/watch?v=7z0mDEJSdpM

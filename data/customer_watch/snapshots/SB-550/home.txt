@@ -1,4 +1,4 @@
-# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 notebooks, PC components, harddrives and electronic at reichelt
 Please choose your location:
 Austria
@@ -216,7 +216,7 @@ Italiano
 Español
 X
 Country:
-United Kingdom
+United States
 Language:
 English
 Deutsch
@@ -271,7 +271,7 @@ Shopping Cart
 €0.00
 Shipping costs
 from
-€5.95
+€25.76
 Components
 Raspberry Pi Arduino
 Batteries, Power, Charger
@@ -298,12 +298,16 @@ Current edition
 Newsletter
 Subscribe now
 & benefit twice a week!
-949, 62
+99.99
+79. 99
 *
-2.449,00
-2.244,-
+2,249.-
 *
-24, 99
+7. 99
+*
+269.-
+*
+44. 99
 *
 Thema - Homeautomation Winter - 2026-12
 Indoor-Projekte
@@ -357,8 +361,8 @@ Mon - Thu:
 -
 Fri:
 -
-Tel.: 04422 955333
-Fax: 04422 955111
+Tel.: 011 49 4422 955333
+Fax: 011 49 4422 955111
 Email:
 info@reichelt.de
 Company address

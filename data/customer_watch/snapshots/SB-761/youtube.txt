@@ -1,4 +1,5 @@
-# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-12-15T21:52:36Z · HTTP 200
+2026-12-15T19:24:15+00:00	Security Camera Storage: How to Retain Months or Years of Video Footage [webinar]	https://www.youtube.com/watch?v=kyDqjrd0ugs
 2026-12-11T18:15:31+00:00	How AI Security Cameras Can Help Prevent Workplace Accidents	https://www.youtube.com/shorts/Kxawc3p1axk
 2026-11-28T16:30:08+00:00	How Far Can a PTZ Security Camera See? 40x Zoom Explained	https://www.youtube.com/shorts/LENrxA6aWp4
 2026-11-26T01:15:36+00:00	PTZ Auto Guard: Stop Your Camera From Facing the Wrong Way	https://www.youtube.com/shorts/h4KuZwapDO4
@@ -13,4 +14,3 @@
 2026-09-02T19:00:26+00:00	Avigilon Alta Video Reader: Access Control With Built-In Video	https://www.youtube.com/shorts/sRRfi0h-h6o
 2026-08-27T20:22:48+00:00	SCW Viewstation Mobile Webinar | AI Search, TraceSearch & More	https://www.youtube.com/watch?v=PAGj4KKVfTY
 2026-08-26T19:00:04+00:00	Why Choose Cloud-Based Access Control?	https://www.youtube.com/shorts/gTMPX0XN5E4
-2026-08-19T19:00:14+00:00	Cloud vs. On-Premise Access Control: What’s the Difference?	https://www.youtube.com/shorts/MQeUu-oaNvw

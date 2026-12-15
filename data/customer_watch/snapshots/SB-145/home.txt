@@ -1,4 +1,4 @@
-# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-15T21:52:36Z · HTTP 200
 Kritische Infrastrukturen - Germany
 Skip to content
 Weitere Infos +4921596937535
@@ -97,8 +97,8 @@ IoT und Sichere Kommunikation
 Transport und Logistik
 Kritische Infrastrukturen
 Events Toggle "Events" menu
-PMRExpo 2026
 E-world 2027
+AddSecure Workshop 2027
 Kontakt und Support Toggle "Kontakt und Support" menu
 Kontakt und Support
 Technischer Support
@@ -120,8 +120,8 @@ Login
 Kritische Infrastrukturen
 Mit einer fast 40jährigen Expertise von Übertragungstechniken in den kritischen Infrastrukturen in der DACH-Region sind wir der Ansprechpartner für Lösungen zur sicheren Daten-Kommunikation in den Bereichen Energieversorgung, Verkehr, Städte und Gemeinden, Industrie und Automation.
 Vertrieb kontaktieren
-AddSecure auf der PMRExpo vom 24. bis 26. November 2026 in Köln
-Sichere Kommunikation ist entscheidend, besonders dann, wenn es darauf ankommt. Vom 24. bis 26. November 2026 finden Sie AddSecure auf der PMRExpo in Köln. Besuchen Sie uns in Halle 08.1 am Stand F052 und erfahren Sie, wie unsere Lösungen Unternehmen und Organisationen bei sicherer Kommunikation, zuverlässiger Alarmierung und dem Schutz von Mitarbeitenden unterstützen.
+AddSecure auf der E-world vom 16. bis 18. Februar 2027 in Essen
+Die Energieversorgung von morgen braucht sichere und zuverlässige Kommunikation. Vom 16. bis 18. Februar 2027 finden Sie AddSecure auf der E-world energy & water in Essen. Besuchen Sie uns in Halle 6 am Stand H130 und erfahren Sie, wie unsere Lösungen für sichere IoT-Konnektivität und zuverlässige Datenkommunikation Energieversorger, Kommunen und Unternehmen bei der Gestaltung einer vernetzten und intelligenten Welt unterstützen.
 Mehr erfahren
 Unsere Lösungen für Ihre sichere Datenkommunikation​
 Sie suchen sichere Kommunikationslösungen für Ihr Unternehmen oder kritische Infrastrukturen, inklusive strukturiertem Management? Kontaktieren Sie uns – wir kümmern uns um Ihre individuelle Lösung.

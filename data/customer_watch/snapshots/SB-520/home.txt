@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Individuální přístup
 Rychlé dodání
@@ -75,18 +75,66 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-Ubiquiti UACC-Cable-Patch-2M-BL-24, UniFi patch kabel, 2m, modrý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, modrý. Balení 24 ks.
-2 195 Kč bez DPH
-2 656 Kč s DPH
+Ubiquiti UACC-Cable-Patch-0.4M-BL-50, UniFi patch kabel, 0.4m, modrý, 50-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, modrý. Balení 50 ks.
+2 319 Kč bez DPH
+2 806 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-Cudy MC220P Media konvertor s PoE, 1Gbps, 1x SFP
-Gigabitový optický media konvertor pro převod mezi RJ45 a SFP s podporou 10/100/1000 Mb/s a PoE 802.3af/at. Funkce LFP a FEF pro detekci výpadků spojení, LED indikace a výměna SFP modulu za provozu.
-529 Kč bez DPH
-640 Kč s DPH
+Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch kabel, 2m, bílý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, bílý.
+111 Kč bez DPH
+134 Kč s DPH
+Novinka
+Porovnat
+Není skladem
+Přidat do košíku
+SOLARFAM AST-H5 Sodium-Ion autobaterie 12V 45Ah Start-Stop
+Sodíko-iontová startovací autobaterie 12 V / 45 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 850 A, rozměry 242 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
+3 750 Kč bez DPH
+4 538 Kč s DPH
+Novinka
+Porovnat
+Není skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-2M-BK-24, UniFi patch kabel, 2m, černý, 24-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 2 m, černý. Balení 24 ks.
+2 208 Kč bez DPH
+2 672 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Wiking WK-PS219GF 16x PoE+ Switch, 180W
+PoE+ switch s 16 porty 10/100 Mb/s, 2 gigabitovými uplinky a SFP slotem pro IP kamery. PoE rozpočet 180 W, první port Hi-PoE až 60 W, ostatní 802.3af/at. Režim Extend podporuje dosah 250 m při 10 Mb/s.
+2 017 Kč bez DPH
+2 441 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-5M-BL, UniFi patch kabel, 5m, modrý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, modrý.
+162 Kč bez DPH
+196 Kč s DPH
+Novinka
+Porovnat
+Není skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-3M-BK-10, UniFi patch kabel, 3m, černý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 3 m, černý. Balení 10 ks.
+1 242 Kč bez DPH
+1 503 Kč s DPH
+Novinka
+Porovnat
+Není skladem
+Přidat do košíku
+SOLARFAM AST-H7 Sodium-Ion autobaterie 12V 60Ah Start-Stop
+Sodíko-iontová startovací autobaterie 12 V / 60 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 1050 A, rozměry 315 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
+4 688 Kč bez DPH
+5 672 Kč s DPH
 Novinka
 Porovnat
 Není skladem
@@ -99,58 +147,10 @@ Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-BL, UniFi patch kabel, 0.4m, modrý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, modrý.
-61 Kč bez DPH
-74 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch kabel, 0.2m, černý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, černý. Balení 10 ks.
-494 Kč bez DPH
-598 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
-Cudy LT500E Bezdrátový 4G LTE router, AC1200
-Dvoupásmový 4G LTE router s nano SIM slotem a rychlostí až 150/50 Mb/s pro stahování a odesílání. Wi-Fi 2,4 a 5 GHz dosahuje až 300 + 866 Mb/s. Má 3× LAN a 1× LAN/WAN 10/100 Mb/s a VPN klienta OpenVPN a WireGuard.
-755 Kč bez DPH
-914 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-BL-24, UniFi patch kabel, 0.2m, modrý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, modrý. Balení 24 ks.
-1 069 Kč bez DPH
-1 293 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.2M-W-10, UniFi patch kabel, 0.2m, bílý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý. Balení 10 ks.
-494 Kč bez DPH
-598 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
-Ubiquiti Gigabitový 2.5G PoE Injektor, 24V 0.5A 12W - 20 pack
-Balení 20 pasivních PoE injektorů s datovým rozhraním 2,5G a výstupem 24 V / 0,5 A (12 W) pro napájení kompatibilních síťových zařízení přes ethernetový kabel. Vstupní napájení 100–230 V AC a 20 napájecích kabelů.
-3 123 Kč bez DPH
-3 779 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-1M-BL-10, UniFi patch kabel, 1m, modrý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, modrý. Balení 10 ks.
-795 Kč bez DPH
-962 Kč s DPH
+EcoFlow RIVER 3 Plus Wireless nabíjecí stanice 1ECOR640PLUSW
+Přenosná nabíjecí stanice s LiFePO4 baterií 286 Wh, rozšířením až na 858 Wh a AC výstupem 230 V / 600 W s čistou sinusoidou. UPS s přepnutím do 10 ms, solární vstup až 220 W, USB-C 100 W a magnetická powerbanka 5000 mAh s Qi2.
+6 800 Kč bez DPH
+8 228 Kč s DPH
 Novinka
 Porovnat
 skladem

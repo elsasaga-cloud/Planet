@@ -1,4 +1,4 @@
-# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · sitemap · https://powerbizt.hu/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# PB-018 Power Biztonságtechnikai Kereskedelmi Kft. · sitemap · https://powerbizt.hu/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 	https://powerbizt.hu/termekek/2044
 	https://powerbizt.hu/termekek/2052f
 	https://powerbizt.hu/termekek/2052m
@@ -17,7 +17,6 @@
 	https://powerbizt.hu/termekek/csr-1575-blankolo-fogo
 	https://powerbizt.hu/termekek/cst-1900-blankolo-fogo
 	https://powerbizt.hu/termekek/fc-6s-optikai-szaltoro
-	https://powerbizt.hu/termekek/flex-adventi-naptar-2025
 	https://powerbizt.hu/termekek/gl-heat
 	https://powerbizt.hu/termekek/gl-pkey
 	https://powerbizt.hu/termekek/hr6-80
@@ -351,4 +350,6 @@
 	https://powerbizt.hu/termekek/asc4204c-d
 	https://powerbizt.hu/termekek/dh-awa6220
 	https://powerbizt.hu/termekek/dh-awa6220-o
-	https://powerbizt.hu/termekek/dh-awa
+	https://powerbizt.hu/termekek/dh-awa6220-w
+	https://powerbizt.hu/termekek/dh-awa6330-c
+	http

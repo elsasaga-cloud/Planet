@@ -1,5 +1,5 @@
-# SB-1133 netram.de · home · https://www.netram.de/ · fetched 2026-12-14T17:43:13Z · HTTP 200
-Glasfaser und Speicherlösungen I NETRAM
+# SB-1133 netram.de · home · https://www.netram.de/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+NETRAM I Glasfaser und Speicherlösungen
 Zum Hauptinhalt springen
 Zur Suche springen
 Zum Menü springen
@@ -115,12 +115,12 @@ Active Optical Cable
 Verband der Elektrotechnik Elektronik Informationstechnik e.V.
 NETRAM Transceiver, Module & Kabel nach Industriestandard MSA und JEDEC I Kompatibilität ist unser Geschäft!
 Professionelle Netzwerk- und Speicherlösungen für Ihr IT-System
-NETRAM ist Ihr unabhängiger Spezialist für Glasfaser-Netzwerkkomponenten und professionelle Memory Upgrades . Wir bieten kompatible SFP, SFP+, QSFP, QSFP28, QSFP-DD, Copper, CSFP Module sowie LWL-Komponenten und systemspezifische Arbeitsspeicher für professionelle IT- und Enterprise-Netzwerke.
-Unser Produktsortiment umfasst optische Transceiver und Netzwerkmodule für Glasfasernetzwerke sowie Lösungen für konvergente IT-Infrastrukturen. Mit NETFIBER bieten wir ein modulares Konzept für unterschiedliche Netzwerkstandards, Datenraten und Übertragungsentfernungen.
-Als unabhängiger Spezialist mit über 25 Jahren Erfahrung kennen wir die Anforderungen professioneller IT-Beschaffung. Wir unterstützen unsere Kunden bei der Auswahl geeigneter Glasfaser-Transceiver, Netzwerkmodule, Kabel und Memory Upgrades .
-Dabei steht die Kostenoptimierung bei der IT-Beschaffung ebenso im Fokus wie Qualität, Kompatibilität und zuverlässige Verfügbarkeit.
-Gerade bei optischen Transceivern ist nicht immer das schnellste Modul die beste Lösung. System, Netzwerkstandard, Faser, Wellenlänge und Übertragungsentfernung müssen zusammenpassen. Hier profitieren Kunden von unserer langjährigen Erfahrung. Je nach Ausführung unterstützen unsere Module 100 Mbit/s bis 400 Gbit/s und Übertragungsreichweiten über 120 km .
-Ergänzt wird das Angebot durch Direct-Attach-Kabel (DAC), Medienkonverter, Stacking-Kabel, LWL-Kabel und Installationszubehör . Unsere Transceiver und Module sind für den professionellen Einsatz konzipiert und hinsichtlich Kompatibilität und Funktion für unterschiedliche Systeme ausgelegt. Mit über 30.000 systemspezifischen Varianten können wir auch für Ihr anspruchsvolles IT-System passende Speicherlösungen anbieten. Dabei setzen wir bevorzugt auf Speichermodule renommierter Hersteller wie Smart Modular, Micron, Samsung und SK hynix und Komponenten der OEM Ausrüstung.
+Für eine leistungsstarke IT-Infrastruktur müssen alle Komponenten reibungslos ineinandergreifen: Während bei optischen Transceivern Systemumgebung, Netzwerkstandard, Fasertyp, Wellenlänge und Reichweite exakt zusammenpassen müssen, entscheidet ein optimal abgestimmter Arbeitsspeicher über die Stabilität, Verarbeitungsgeschwindigkeit und Ausfallsicherheit Ihrer Server- und Netzwerksysteme. Profitieren Sie von unserer technischen Expertise: Wir beraten Sie herstellerunabhängig und finden genau die Kombination aus Netzwerk- und Speicherlösungen, die Ihr Budget schont und Ihre Systeme nachhaltig performant hält.
+NETRAM ist Ihr unabhängiger B2B-Spezialist für Glasfaser-Netzwerkkomponenten und systemspezifische Memory Upgrades. Seit über 25 Jahren unterstützen wir Unternehmen, Systemhäuser und öffentliche Auftraggeber dabei, ihre IT-Beschaffung effizienter und wirtschaftlicher zu gestalten. Mit über 600.000 installierten Modulen bieten wir Ihnen geprüfte Qualität, maximale Systemkompatibilität und eine zuverlässige Verfügbarkeit für anspruchsvolle Enterprise-Netzwerke.
+Modulare Glasfaser-Technologie für jede Übertragungsrate
+Unser Sortiment umfasst optische Transceiver und Netzwerkmodule in den Bauformen SFP, SFP+, QSFP, QSFP28, QSFP-DD, Copper und CSFP sowie hochwertige LWL-Komponenten. Mit unserem modularen Konzept decken wir unterschiedlichste Netzwerkstandards, Datenraten von 100 Mbit/s bis 400 Gbit/s sowie Übertragungsreichweiten von über 120 km ab. Ergänzt wird unser Portfolio durch Direct-Attach-Kabel (DAC), Active Optical Cables (AOC), Medienkonverter, Stacking-Kabel, LWL-Patchkabel sowie professionelles Installations- und Messzubehör.
+Systemspezifische Speicher-Upgrades und persönliche Beratung
+Neben optischer Netzwerktechnik führen wir über 30.000 systemspezifische Arbeitsspeicher-Module für Server, Router und Switche. Dabei setzen wir auf erstklassige Komponenten renommierter Hersteller wie Smart Modular, Micron, Samsung und SK hynix der bewährten OEM-Ausrüstung.
 Über 600.000 installierte Module
 Schnell verfügbar
 Alle Industriestandards getestet

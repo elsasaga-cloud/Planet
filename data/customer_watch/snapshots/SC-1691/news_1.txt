@@ -1,12 +1,14 @@
-# SC-1691 alfacomp.net · news_1 · https://www.alfacomp.net/medidores-de-pressao · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1691 alfacomp.net · news_1 · https://www.alfacomp.net/medidores-de-pressao · fetched 2026-12-15T21:52:36Z · HTTP 200
 Medidores de Pressão para Instrumentação Industrial | Alfacomp
 Porto Alegre/RS e Campinas/SP · Atendimento em todo o Brasil · Seg a qui 8h às 18h, sex 8h às 17h
 (51) 3029-7161
 alfacomp@alfacomp.ind.br
 Soluções
 Soluções de engenharia
-Insensibilizadores eletrônicos
+Insensibilizadores Eletrônicos
 Para integradores
+Catálogo Digital
+Monte seu Sistema
 Segmentos e aplicações
 Agroindústria e irrigação
 Saneamento
@@ -50,6 +52,11 @@ Suporte e downloads
 Loja virtual ↗
 Buscar no site
 Buscar
+Português
+English
+Español
+简体中文
+Google Tradutor
 Falar com um engenheiro
 Alfacomp
 Medidores de Pressão

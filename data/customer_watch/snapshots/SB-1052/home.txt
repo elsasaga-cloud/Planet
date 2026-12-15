@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -51,17 +51,6 @@ Megrendelésre 1 héten belül
 db
 Kosárba
 Részletek
-Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K50VE-95450
-Ár:
-38.900 Ft + ÁFA
-(49.403 Ft)
-Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
 Vertikális villamos elosztó 1fázis , 32A 24xC13, 4xC19 DN-95451
 ÚJDONSÁG!
 Villámnézet
@@ -91,6 +80,17 @@ Cikkszám: K50VE-95453
 Ár:
 49.900 Ft + ÁFA
 (63.373 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95450
+Ár:
+38.900 Ft + ÁFA
+(49.403 Ft)
 Megrendelésre 2hét a beérkezése
 db
 Kosárba
@@ -146,7 +146,7 @@ Cikkszám: K2993838TD
 Ár:
 0 Ft + ÁFA
 (0 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -157,18 +157,7 @@ Cikkszám: TA-PFTP010C6APU
 Ár:
 1.160 Ft + ÁFA
 (1.473 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP030C6APU
-Ár:
-2.710 Ft + ÁFA
-(3.442 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -179,7 +168,18 @@ Cikkszám: TA-PFTP020C6APU
 Ár:
 1.920 Ft + ÁFA
 (2.438 Ft)
-Előrendelhető h
+Előrendelhető _
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP030C6APU
+Ár:
+2.710 Ft + ÁFA
+(3.442 Ft)
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -190,7 +190,7 @@ Cikkszám: TA-PFTP050C6APU
 Ár:
 4.265 Ft + ÁFA
 (5.417 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -201,7 +201,7 @@ Cikkszám: TA-PFTP070C6APU
 Ár:
 6.110 Ft + ÁFA
 (7.760 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -212,7 +212,7 @@ Cikkszám: TA-PFTP100C6APU
 Ár:
 8.095 Ft + ÁFA
 (10.281 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -223,7 +223,7 @@ Cikkszám: TA-PFTP150C6APU
 Ár:
 11.950 Ft + ÁFA
 (15.177 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -234,7 +234,7 @@ Cikkszám: TA-PFTP200C6APU
 Ár:
 15.900 Ft + ÁFA
 (20.193 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -245,7 +245,7 @@ Cikkszám: HDIG-DN-652102
 Ár:
 29.713 Ft + ÁFA
 (37.736 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -256,18 +256,7 @@ Cikkszám: HDIG-DN-652103
 Ár:
 23.939 Ft + ÁFA
 (30.403 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSTD24048
-Ár:
-24.746 Ft + ÁFA
-(31.427 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -289,7 +278,7 @@ Cikkszám: HDIG-DN-PWR2404
 Ár:
 28.547 Ft + ÁFA
 (36.255 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -300,7 +289,7 @@ Cikkszám: HDIGDNPWRSST125
 Ár:
 3.958 Ft + ÁFA
 (5.027 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -311,7 +300,7 @@ Cikkszám: HDIGPWRSST1512
 Ár:
 3.919 Ft + ÁFA
 (4.977 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -322,7 +311,7 @@ Cikkszám: HDIGPWRSST1524
 Ár:
 3.980 Ft + ÁFA
 (5.055 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -333,7 +322,7 @@ Cikkszám: HDIGPWRSST2412
 Ár:
 4.922 Ft + ÁFA
 (6.251 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -344,7 +333,7 @@ Cikkszám: HDIGPWRSST3624
 Ár:
 4.597 Ft + ÁFA
 (5.838 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -355,18 +344,18 @@ Cikkszám: HDIGPWRSTD12024
 Ár:
 14.178 Ft + ÁFA
 (18.006 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 16+2 port Gigabit Switch DN-651138
+Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651138
+Cikkszám: HDIGPWRSTD24048
 Ár:
-108.615 Ft + ÁFA
-(137.941 Ft)
-Előrendelhető h
+24.746 Ft + ÁFA
+(31.427 Ft)
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -377,7 +366,7 @@ Cikkszám: HDIG-DN-651150
 Ár:
 59.314 Ft + ÁFA
 (75.329 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -388,7 +377,7 @@ Cikkszám: HDIG-DN-651156
 Ár:
 85.484 Ft + ÁFA
 (108.565 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -399,7 +388,7 @@ Cikkszám: HDIG-DN-651157
 Ár:
 99.034 Ft + ÁFA
 (125.773 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -410,7 +399,7 @@ Cikkszám: HDIG-DN-651161
 Ár:
 161.135 Ft + ÁFA
 (204.641 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -421,7 +410,7 @@ Cikkszám: HDIG-DN-651158
 Ár:
 135.783 Ft + ÁFA
 (172.444 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -432,7 +421,7 @@ Cikkszám: HDIG-DN-651159
 Ár:
 150.393 Ft + ÁFA
 (190.999 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -443,7 +432,7 @@ Cikkszám: HDIG-DN-651149
 Ár:
 43.785 Ft + ÁFA
 (55.607 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -454,18 +443,7 @@ Cikkszám: HDIG-DN-651107
 Ár:
 36.839 Ft + ÁFA
 (46.786 Ft)
-Előrendelhető h
-db
-Kosárba
-Részletek
-Industrial 4 port Gigabit PoE Switch DN-651135
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651135
-Ár:
-41.879 Ft + ÁFA
-(53.186 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -476,7 +454,18 @@ Cikkszám: HDIG-DN-651108
 Ár:
 47.378 Ft + ÁFA
 (60.170 Ft)
-Előrendelhető h
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 4 port Gigabit PoE Switch DN-651135
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651135
+Ár:
+41.879 Ft + ÁFA
+(53.186 Ft)
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -487,7 +476,7 @@ Cikkszám: HDIG-DN-651126
 Ár:
 32.432 Ft + ÁFA
 (41.189 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -498,7 +487,18 @@ Cikkszám: HDIG-DN-651129
 Ár:
 80.982 Ft + ÁFA
 (102.847 Ft)
-Előrendelhető h
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 16+2 port Gigabit Switch DN-651138
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651138
+Ár:
+108.615 Ft + ÁFA
+(137.941 Ft)
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -520,7 +520,7 @@ Cikkszám: HDIG-DN-97692
 Ár:
 2.140 Ft + ÁFA
 (2.718 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -531,7 +531,7 @@ Cikkszám: HDIG-DN-97693
 Ár:
 2.140 Ft + ÁFA
 (2.718 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -542,7 +542,7 @@ Cikkszám: HDIG-DN-97694
 Ár:
 3.870 Ft + ÁFA
 (4.915 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -553,7 +553,7 @@ Cikkszám: HDIG-DN-97695
 Ár:
 3.870 Ft + ÁFA
 (4.915 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -564,7 +564,7 @@ Cikkszám: HDIG-DN-97696
 Ár:
 2.480 Ft + ÁFA
 (3.150 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -575,7 +575,7 @@ Cikkszám: HDIG-DN-97697
 Ár:
 4.380 Ft + ÁFA
 (5.563 Ft)
-Előrendelhető h
+Előrendelhető _
 db
 Kosárba
 Részletek

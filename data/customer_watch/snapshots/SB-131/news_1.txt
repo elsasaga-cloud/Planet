@@ -1,4 +1,4 @@
-# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog | Desecure Technology
 İçeriğe geç 7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 444 76 49
@@ -28,7 +28,8 @@ Neden Desecure Saha deneyimi, 7/24 izleme ve kurulum sonrası destek
 Yaklaşımımız Keşiften rapora altı adım
 Basında Biz Yayın organlarında çıkan haber ve röportajlar
 İletişim
-Kaynaklar Blog Teknik yazılar ve saha rehberleri
+Kaynaklar Kataloglarımız Katalog ve sunumlar, sayfa sayfa
+Blog Teknik yazılar ve saha rehberleri
 Sıkça Sorulan Sorular Kaynaklı kısa cevaplar
 444 76 49 Teklif Al Menü Kapat Çözümler + Tüm çözümler ->
 AI Güvenlik Teknolojileri
@@ -58,6 +59,7 @@ Yaklaşımımız
 Basında Biz
 İletişim
 Kaynaklar + Kaynaklar ->
+Kataloglarımız
 Blog
 Sıkça Sorulan Sorular
 7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
@@ -182,4 +184,4 @@ NVR (Network Video Recorder), IP kameralardan gelen görüntüyü ağ üzerinden
 -> Yazıyı oku
 Sektör ve çözüm · 31 Temmuz 2024
 Video analiz güvenlik sistemleri nasıl çalışır?
-Video analiz, kamera görüntüsünü yapay zeka destekli algoritmalarla anlık değerlendirir ve olağan dışı bir dur
+Video analiz, kamera görüntüsünü yapay zeka des

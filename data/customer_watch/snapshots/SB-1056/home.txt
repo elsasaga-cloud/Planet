@@ -1,4 +1,4 @@
-# SB-1056 mikrodev.com · home · https://www.mikrodev.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1056 mikrodev.com · home · https://www.mikrodev.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Mikrodev
 Company
 About
@@ -35,6 +35,8 @@ Automatic Meter Reading (AMR) Solutions
 Power Management & Energy SCADA System
 Services
 Downloads
+Academy
+Step by Step PLC/RTU Programming with AeroDiagram
 Contact
 Search
 How To Buy
@@ -290,6 +292,4 @@ To improve the services offered to you by increasing the functionality and perfo
 To improve the Website and to offer new features through the Website and to personalize the features offered according to your preferences;
 To ensure the legal and commercial security of the Website, you and the Authority, to prevent fraudulent transactions through the Site;
 To fulfill its legal and contractual obligations, especially those arising from the Law No. 5651 on the Regulation of Publications on the Internet and the Fight Against Crimes Committed Through These Publications and the Regulation on the Procedures and Principles for the Regulation of Publications on the Internet.
-3. TYPES OF COOKIES USED ON OUR WEBSITE
-3.1. Session Cookies
-Se
+3. TY

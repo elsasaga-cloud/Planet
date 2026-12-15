@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -74,10 +74,10 @@ VoIP
 Audio Visual
 Installation Essentials
 Deals & New Arrivals
-WiFi & Home Networking Shop all WiFi & Home Networking 107
+WiFi & Home Networking Shop all WiFi & Home Networking 109
 WiFi Routers 33
-Ceiling Access Points 21
-Wall & In-Wall Access Points 5
+Ceiling Access Points 22
+Wall & In-Wall Access Points 6
 Outdoor Access Points 12
 LTE Routers 13
 WiFi Mesh Systems 15
@@ -93,7 +93,7 @@ WiFi Routers 13
 LTE Products 6
 Access Points (cAP & wAP) 5
 Ruijie/Reyee
-Access Points (RAP Series) 14
+Access Points (RAP Series) 15
 Home Routers (EW Series) 7
 Range Extenders & Mesh Units 1
 Ubiquiti
@@ -118,12 +118,12 @@ UniFi Gateways 9
 UISP Wired 3
 Cudy
 Wired Routers 1
-Wireless Networking (ISP) Shop all Wireless Networking (ISP) 97
+Wireless Networking (ISP) Shop all Wireless Networking (ISP) 100
 Sector APs & Base Stations 15
-CPE & Client Radios 26
+CPE & Client Radios 28
 Point-to-Point Links 23
 Antennas 25
-Antenna Accessories 6
+Antenna Accessories 7
 LTE & 5G 10
 Shop by brand
 Ubiquiti
@@ -131,7 +131,7 @@ UISP Wireless 14
 UISP Antennas 11
 UISP Wave 60GHz 7
 MikroTik
-5GHz Wireless (ISP) 11
+5GHz Wireless (ISP) 12
 LTE Products 10
 60GHz Wireless (ISP) 4
 Ruijie/Reyee
@@ -143,20 +143,20 @@ WiFi 6 (C6x / C6x LE / B6x) 3
 WiFi 5 (C5x / C5c) 1
 UltraLAN
 Antennas 5
-Structured Cabling Shop all Structured Cabling 135
+Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
 Network Cabinets & Racks 32
-Cabinet Accessories 29
+Cabinet Accessories 32
 Patch Panels 5
 Patch Cords & Flyleads 3
 Connectors & Boots 19
 Keystones, Faceplates & Surface Boxes 8
-Trunking & Cable Management 15
+Trunking & Cable Management 17
 Shop by brand
 UltraLAN
-Cabinets & Racks 37
+Cabinets & Racks 39
 Structured Cabling Products 35
-Cabinet Accessories 30
+Cabinet Accessories 32
 Switching Shop all Switching 129
 Unmanaged Switches 19
 Managed Switches 18
@@ -178,7 +178,7 @@ Cudy
 Switches 14
 Tenda
 Switches 7
-Fibre Networking Shop all Fibre Networking 149
+Fibre Networking Shop all Fibre Networking 150
 SFP Modules 33
 DAC & AOC Cables 10
 OLTs 6
@@ -187,12 +187,12 @@ Fibre Media Converters 3
 Drop Cables & Kits 17
 Patch Cords & Pigtails 33
 Splitters 12
-Connectors & Couplers 9
+Connectors & Couplers 10
 Termination Boxes & Panels 5
 Fibre Tools & Test Equipment 16
 Shop by brand
 UltraLAN
-Fibre Products 98
+Fibre Products 99
 Consumables 4
 ONUs / ONTs 3
 Optcore
@@ -202,12 +202,14 @@ DACs 5
 Ubiquiti
 UISP Fibre 11
 Ruijie/Reyee
-e-Lighten Fibre 6
-IP Surveillance Shop all IP Surveillance 62
+e-Lighten Fibre 5
+Tenda
+xPON Fibre Products 1
+IP Surveillance Shop all IP Surveillance 63
 WiFi & 4G Cameras 17 New
 PoE Cameras 22 New
 Security Camera Kits 2
-NVR & Home Hubs 5
+NVR & Home Hubs 6 New
 Camera Brackets & Enclosures 11
 Camera Accessories 1
 Doorbells & Intercoms 4 New
@@ -217,7 +219,7 @@ PoE Cameras 20
 WiFi Cameras 18
 Accessories 13
 Ubiquiti
-UniFi Protect 5
+UniFi Protect 6
 Fanvil
 Intercoms & Doorbells 1
 Alarms & Security Shop all Alarms & Security 40
@@ -228,13 +230,13 @@ Door, Glass Break & Fire Detectors 6 New
 Sirens 3
 Range Extenders 3
 Relays, Modules & Accessories 4
-Power & UPS Shop all Power & UPS 75
+Power & UPS Shop all Power & UPS 81
 UPS & Batteries 10
 DC Cables & Connectors 8
 Multi-Plugs 11
-Extension & Power Cords 11
-Power Supplies & Adaptors 11
-PoE Injectors 19
+Extension & Power Cords 14
+Power Supplies & Adaptors 12
+PoE Injectors 21
 PoE Splitters & Converters 11
 Shop by brand
 UltraLAN
@@ -243,8 +245,9 @@ PoE Splitters 8
 Mini UPS Series (MUPS) 6
 Ubiquiti
 PoE injectors 6
+Accessories 1
 MikroTik
-Brackets & Accessories 5
+Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
@@ -256,37 +259,45 @@ Fanvil
 Wired IP Phones 6
 Wireless IP Phones 4
 Intercoms & Doorbells 1
-Audio Visual Shop all Audio Visual 34
+Audio Visual Shop all Audio Visual 49
 HDMI Cables 9
 HDMI Fibre Cables 5
 HDMI Extenders 8
 HDMI Splitters & Switches 4
-HDMI Adapters & Converters 5
+HDMI Adapters & Converters 6
 Dash Cameras & Displays 3
+USB & Charging 14
 Shop by brand
 DTECH
 HDMI Cables 7
 HDMI Extenders 6
 HDMI Fibre Cables 4
 Axxe
-Cables 3
+Cables 4
 Dash Cameras 3
-Installation Essentials Shop all Installation Essentials 80
+GOLF
+iPhone Cables 3
+Micro USB Cables 1
+Installation Essentials Shop all Installation Essentials 88
 Crimping & Termination Tools 13
 Testers & Meters 10
 Tool Kits & Hand Tools 14
-Brackets 30
+Brackets 37
 Masts & Poles 6
-Fixings & Consumables 7
+Fixings & Consumables 8
 Shop by brand
 UltraLAN
 Tools & Tool Kits 27
 Brackets 10
-Consumables 3
+Consumables 4
 UF-Tools
 Screwdrivers & Tool Sets 7
 Ratchet Sets 3
 Miscellaneous Tools 2
+MikroTik
+Brackets & Accessories 7
+Ruijie/Reyee
+Accessories 2
 Deals & New Arrivals Shop all Deals & New Arrivals 41
 New Arrivals 12
 Deals and Clearance Items 25
@@ -336,7 +347,7 @@ DTECH HDMI Convertors 3 products
 DTECH HDMI Switches 1 products
 DTECH USB Extenders 1 products
 DTECH USB Hubs 3 products
-DTECH USB Ethernet Adapters 1 products
+DTECH USB Ethernet Adapters 2 products
 Shop All DTECH Products
 Fanvil Wired IP Phones 6 products
 Fanvil Wireless IP Phones 4 products
@@ -391,10 +402,10 @@ Tenda xPON Fibre Products 1 products
 Tenda WiFi USB Adapters 2 products
 Tenda Switches 7 products
 Shop All Tenda Products
-Ubiquiti UniFi Protect 6 products
-Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi SuperLink 0 products
 Ubiquiti UniFi Integrations 0 products
+Ubiquiti UniFi Protect 6 products
+Ubiquiti UniFi Access 0 products
 Ubiquiti UniFi Access Points 16 products
 Ubiquiti UniFi Switches 25 products
 Ubiquiti UniFi Gateways 9 products
@@ -457,10 +468,10 @@ VoIP
 Audio Visual
 Installation Essentials
 Deals & New Arrivals
-WiFi & Home Networking Shop all WiFi & Home Networking 107
+WiFi & Home Networking Shop all WiFi & Home Networking 109
 WiFi Routers 33
-Ceiling Access Points 21
-Wall & In-Wall Access Points 5
+Ceiling Access Points 22
+Wall & In-Wall Access Points 6
 Outdoor Access Points 12
 LTE Routers 13
 WiFi Mesh Systems 15
@@ -476,7 +487,7 @@ WiFi Routers 13
 LTE Products 6
 Access Points (cAP & wAP) 5
 Ruijie/Reyee
-Access Points (RAP Series) 14
+Access Points (RAP Series) 15
 Home Routers (EW Series) 7
 Range Extenders & Mesh Units 1
 Ubiquiti
@@ -501,12 +512,12 @@ UniFi Gateways 9
 UISP Wired 3
 Cudy
 Wired Routers 1
-Wireless Networking (ISP) Shop all Wireless Networking (ISP) 97
+Wireless Networking (ISP) Shop all Wireless Networking (ISP) 100
 Sector APs & Base Stations 15
-CPE & Client Radios 26
+CPE & Client Radios 28
 Point-to-Point Links 23
 Antennas 25
-Antenna Accessories 6
+Antenna Accessories 7
 LTE & 5G 10
 Shop by brand
 Ubiquiti
@@ -514,7 +525,7 @@ UISP Wireless 14
 UISP Antennas 11
 UISP Wave 60GHz 7
 MikroTik
-5GHz Wireless (ISP) 11
+5GHz Wireless (ISP) 12
 LTE Products 10
 60GHz Wireless (ISP) 4
 Ruijie/Reyee
@@ -526,15 +537,8 @@ WiFi 6 (C6x / C6x LE / B6x) 3
 WiFi 5 (C5x / C5c) 1
 UltraLAN
 Antennas 5
-Structured Cabling Shop all Structured Cabling 135
+Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
 Network Cabinets & Racks 32
-Cabinet Accessories 29
-Patch Panels 5
-Patch Cords & Flyleads 3
-Connectors & Boots 19
-Keystones, Faceplates & Surface Boxes 8
-Trunking & Cable Management 15
-Shop by brand
-UltraLAN
-Cabinets & Ra
+Cabinet Accessories 32
+P

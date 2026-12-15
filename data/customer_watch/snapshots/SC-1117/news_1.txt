@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog | SYSCOM
 Blog Buscar artículos
 Todos
@@ -26,9 +26,9 @@ Blog SYSCOM
 NAS con IA embebida de UGREEN: el almacenamiento que procesa en tu propia red
 UGREEN trae a SYSCOM dos NAS de 6 bahías con IA local de fábrica: el iDX6011 y el iDX6011 Pro. Hasta 208 TB, doble 10GbE, doble Thunderbolt 4 y un modelo de lenguaje corriendo dentro del equipo, sin nube y sin suscripciones.
 CM
-Cecilia Martinez · hace 6 días
+Cecilia Martinez · hace 1 semana
 Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
-Zaira Romero · hace 6 días
+Zaira Romero · hace 1 semana
 Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
 Zaira Romero · hace 1 semana
 Almacenamiento Redes e IT

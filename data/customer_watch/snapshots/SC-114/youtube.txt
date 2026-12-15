@@ -1,4 +1,6 @@
-# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-15T21:52:36Z · HTTP 200
+2026-12-15T12:00:27+00:00	Telecom 2026 in Review: Hype, Reality and What's Next for 2027	https://www.youtube.com/watch?v=NWRKnzOfZHE
+2026-12-15T12:00:13+00:00	6G Won't Repeat 5G's Mistakes	https://www.youtube.com/shorts/mUhit0paq0g
 2026-11-18T19:00:17+00:00	What Happens When 50 Neighbours Plug In Their EVs?	https://www.youtube.com/shorts/v5ravoOjEgk
 2026-11-16T17:00:10+00:00	Fewer Truck Rolls, Faster Fixes	https://www.youtube.com/shorts/eNFNzNa-7w4
 2026-11-13T14:00:14+00:00	Comms Isn’t the Third Grid. It’s the First.	https://www.youtube.com/shorts/bSsrHjys8pk
@@ -12,5 +14,3 @@
 2026-09-02T15:00:40+00:00	Quantum Computing Could Change Cybersecurity Forever	https://www.youtube.com/shorts/NG0kiGwALsQ
 2026-09-02T15:00:12+00:00	What Does a Future-Ready Network Look Like?	https://www.youtube.com/shorts/EmpRMdQnIH8
 2026-09-02T15:00:11+00:00	How AI Can Cut Network Energy Costs	https://www.youtube.com/shorts/EB-DN5VP0vE
-2026-09-02T14:45:10+00:00	Building Networks Ready for the 6G Era	https://www.youtube.com/shorts/eXtGfdc65aI
-2026-09-02T14:45:00+00:00	AI is dominating the telecom conversation in 2026	https://www.youtube.com/shorts/dSQMTkcST4o

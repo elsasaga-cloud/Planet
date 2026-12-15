@@ -1,4 +1,4 @@
-# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Industrial Automation & Data Communication Distributor | eWorld
 Easy World Automation L.L.C
 Partners 0
@@ -33,7 +33,7 @@ TN-4000A/B Series 31
 TN-5500A Series 28
 TN-G4500 Series 4
 TN-G6500 Series 2
-TSN-G5000 Series 2
+TSN-G5000 Series 4
 EDS-728 Series 1
 Layer 3 Managed Switches 0
 ICS-G7800A Series 14
@@ -246,7 +246,7 @@ Unmanaged 37
 Routers 117
 Broadband DSL Routers 9
 Layer 3 Switches 55
-Wireless Routers 57
+Wireless Routers 58
 Accessories 124
 Cables and Antennas 49
 Cables and Antennas for GSM Modems 9
@@ -257,12 +257,12 @@ M12 Cables 9
 Product Configuration Cable 2
 EN50155 USB Configuration Backup Device 2
 Power Supplies 4
-SFP Transceivers 79
+SFP Transceivers 80
 Extenders 20
 Managed 14
 Point-to-Point 6
 Wireless 89
-Wireless Routers 57
+Wireless Routers 58
 WLAN 57
 BEIJER 0
 Cloud VPN gateway 4

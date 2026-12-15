@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog - SensoGuard Security Insights
 Home
 Products
@@ -33,9 +33,11 @@ Remote Sites
 Pipeline Protection
 Prison Protection
 Solar Farm Protection
+Perimeter Intrusion Detection
 Blog
 Support
 Support Center
+Seismic Sensors FAQ
 Integration
 Site Design
 About
@@ -43,6 +45,11 @@ Contact Us
 Blog
 Articles, case studies, use cases, and announcements on perimeter security, seismic detection, and critical infrastructure protection.
 All posts
+Articles
+DAS vs Seismic Sensors for Pipeline Protection: How to Choose
+Fiber optic DAS or buried seismic sensors for pipeline third-party interference? Compare cable cuts, repairs, phased rollout and cost by route length.
+December 13, 2026
+10 min read
 Announcements
 Meet Sensei: SensoGuard's AI Assistant Is Now Live
 Sensei, SensoGuard's AI assistant, is now live on every page of sensoguard.com. Ask about buried detection, find the right system, and get a proposal.
@@ -301,6 +308,7 @@ OutWatch
 SG-PPS
 Solutions
 All Use Cases
+Perimeter Intrusion Detection (PIDS)
 Border Protection
 Critical Infrastructure
 Residential Protection
@@ -310,6 +318,7 @@ Prison Protection
 Solar Farm Protection
 Support
 Support Center
+Seismic Sensors FAQ
 Integrations
 Site Design
 Company

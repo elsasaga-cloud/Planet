@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 	https://www.artsistem.com/
 	https://www.artsistem.com/hakkimizda
 	https://www.artsistem.com/oduller
@@ -90,6 +90,7 @@
 	https://www.artsistem.com/markalar/deep-cool
 	https://www.artsistem.com/markalar/dell
 	https://www.artsistem.com/markalar/dell/urunler
+	https://www.artsistem.com/markalar/digitus
 	https://www.artsistem.com/markalar/dji
 	https://www.artsistem.com/markalar/dji/urunler
 	https://www.artsistem.com/markalar/dlink
@@ -228,7 +229,6 @@
 	https://www.artsistem.com/markalar/yildirim
 	https://www.artsistem.com/markalar/zalman
 	https://www.artsistem.com/markalar/zebra
-	https://www.artsistem.com/markalar/zebra/urunler
 	https://www.artsistem.com/markalar/zkteco
 	https://www.artsistem.com/markalar/acer
 	https://www.artsistem.com/markalar/aero-cool
@@ -251,7 +251,6 @@
 	https://www.artsistem.com/markalar/crucial
 	https://www.artsistem.com/markalar/cyberoam
 	https://www.artsistem.com/markalar/dark
-	https://www.artsistem.com/markalar/digitus
 	https://www.artsistem.com/markalar/ecotronik
 	https://www.artsistem.com/markalar/enel
 	https://www.artsistem.com/markalar/foem
@@ -259,4 +258,5 @@
 	https://www.artsistem.com/markalar/fsp
 	https://www.artsistem.com/markalar/goodram
 	https://www.artsistem.com/markalar/haikon
-	https://www.artsistem.
+	https://www.artsistem.com/markalar/hi-level
+	https://www.artsistem.com/m

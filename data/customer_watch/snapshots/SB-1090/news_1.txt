@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1090 tramaweb.com.br · news_1 · https://www.tramaweb.com.br/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
 Blog da Trama | Um canal cheio de Comunicação e Conteúdo Blog da Trama | Um canal cheio de Comunicação e Conteúdo
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -74,6 +74,9 @@ Blog
 Últimas da Trama
 Pesquise no blog
 Todas as categorias
+Imprensa
+Internet
+Diversidade
 Economia
 Educação Corporativa
 Influenciadores Digitais
@@ -129,9 +132,6 @@ Clipping
 Comunicação
 Petróleo e Gás
 Design da Narrativa
-Imprensa
-Internet
-Diversidade
 Comunicação Corporativa Posicionamento ESG: como alinhar narrativa, práticas e reputação
 Entenda como a Comunicação Integrada e o Design da Narrativa® ajudam empresas a transformar compromissos ambientais, sociais e de governança em uma presença pública consistente e confiável.
 14 dezembro 2026 | Paloma Funduklian
@@ -169,7 +169,7 @@ Anteriores
 Próximos
 Receba o boletim diálogos
 Newsletter semanal com curadoria de conteúdo desenvolvida por nós. Uma visão integrada e de futuro da comunicação. Assine.
-Phone
+Email
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *
@@ -179,7 +179,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-Phone
+Company
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

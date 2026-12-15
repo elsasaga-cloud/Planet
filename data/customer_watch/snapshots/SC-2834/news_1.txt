@@ -1,4 +1,4 @@
-# SC-2834 Dipol · news_1 · https://www.dipol.com.pl/nowosci_oferty,items-news.htm · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SC-2834 Dipol · news_1 · https://www.dipol.com.pl/nowosci_oferty,items-news.htm · fetched 2026-12-15T21:52:36Z · HTTP 200
 Zakupy, Nowości oferty
 Dostosowujemy się do Ciebie
 Używamy ciasteczek , przez co nasz sklep działa niezawodnie oraz dostosowuje się do Ciebie. Ciasteczka umożliwiają dopasowanie treści i promocji do Twoich zainteresowań.
@@ -35,6 +35,8 @@ Oferty
 specjalne
 Nowości
 oferty
+Uwaga!
+Komunikat
 Nic nie znaleziono
 0
 OFERTA
@@ -734,6 +736,4 @@ TV-SAT
 CCTV
 LAN
 WLAN
-Swiatłowody
-TV-SAT
-SIG
+Swiat

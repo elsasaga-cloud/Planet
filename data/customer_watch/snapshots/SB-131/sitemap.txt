@@ -1,4 +1,4 @@
-# SB-131 DE secure · sitemap · https://desecuretechnology.com/sitemap.xml · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-131 DE secure · sitemap · https://desecuretechnology.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/cozumler/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/cozumler/ai-guvenlik-teknolojileri/
@@ -27,6 +27,7 @@
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/kurumsal/basinda-biz/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/kaynaklar/blog/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/kaynaklar/sss/
+2026-12-10T00:00:00.000Z	https://desecuretechnology.com/kataloglarimiz/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/iletisim/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/teklif-al/
 2026-12-10T00:00:00.000Z	https://desecuretechnology.com/kvkk/
