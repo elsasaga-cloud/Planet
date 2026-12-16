@@ -1,4 +1,4 @@
-# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Securame
 Contacte con nosotros
 Servicio al cliente
@@ -8,7 +8,8 @@ Contacto:
 De lunes a viernes:   /  a
 Sábados y domingos cerrado
 Tel: 933 90 88 29
-info@securame.com
+WhatsApp: +34 678 01 16 11
+contacto@securame.com
 C. Sepúlveda, 161. 0801 Barcelona
 Entregas:
 Consulte nuestro apartado de Métodos y costes de envío .
@@ -44,6 +45,8 @@ Bullet 8MP
 Domo PTZ
 Box
 Panorámicas
+Cámaras Uniview
+Cámaras Marca Blanca
 Extensores
 Cámaras IP
 Ajax
@@ -85,6 +88,7 @@ Hikvision Value
 Hikvision
 EZVIZ
 IMOU
+Uniview
 Safire Smart
 Grabadores 5en1
 Dahua
@@ -321,6 +325,8 @@ Bullet 8MP
 Domo PTZ
 Box
 Panorámicas
+Cámaras Uniview
+Cámaras Marca Blanca
 Extensores
 Cámaras IP
 Ajax
@@ -362,6 +368,7 @@ Hikvision Value
 Hikvision
 EZVIZ
 IMOU
+Uniview
 Safire Smart
 Grabadores 5en1
 Dahua
@@ -762,4 +769,4 @@ Propósito
 Caducidad
 PHP_SESSID
 www.securame.com
-La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar los datos de estado a través de una cookie temporal, que se conoce comúnmente como una cookie de sesión. Estas Cookies s
+La cookie dos. En el sitio web se utiliza para establecer una sesión de usuario y para pasar

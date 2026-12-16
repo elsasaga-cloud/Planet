@@ -1,4 +1,4 @@
-# SB-679 saratota.com · news_1 · https://www.saratota.com/News · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-679 saratota.com · news_1 · https://www.saratota.com/News · fetched 2026-12-16T13:36:31Z · HTTP 200
 News
 Menu
 Your Cart
@@ -144,7 +144,7 @@ Planet Technology Corp have launched the IVR-100 Industrial ..
 Read More
 10 Mar
 0
-1309
+1310
 New Planet UPOE-XG Series 10Gbps 802.3bt PoE++ Managed Injector Hubs now available
 Inject 10Gbps Speed and 95w Ultra Power into your NetworkAs the demand for high-bandwidth wireless standards and power-hungry IoT devices continues to accelerate, network administrators are facing a d..
 Read More

@@ -1,4 +1,4 @@
-# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Wholesale Security Cameras & Installation | Worldstar
 Free shipping on retail (MSRP) orders over $150. Lifetime Support & Software Upgrades Dismiss
 Skip to content
@@ -68,6 +68,8 @@ WIFI Point To Point
 Solar Panels
 Shop our products online
 Support
+DNAKE Support
+Support
 NVR Support
 Setup NVR Online
 Sign up on Guard Live
@@ -87,10 +89,15 @@ Check Open Port
 Check Open Port 2
 Dealer Estimate Guide
 Create and Download Custom Specs Sheets
+DNAKE Support
 DNAKE App Tutorial
 DNAKE Property Manager Tutorial
+DNAKE Installer App Tutorial
+DNAKE Installer App Features
 DNAKE Smart Pro App Tutorial
 DNAKE Property Manager Tutorial
+DNAKE Installer App Tutorial
+DNAKE Installer App Features
 Contact Us
 Get a Quote
 Search …
@@ -117,8 +124,11 @@ Security Cameras Repairs
 Security Camera Installation
 Why Worldstar
 Support
+DNAKE Support
 DNAKE Smart Pro App Tutorial
 DNAKE Property Manager Tutorial
+DNAKE Installer App Tutorial
+DNAKE Installer App Features
 POE Switches
 Solar Panels
 Accesories
@@ -271,4 +281,4 @@ Advanced motion, human, and package detection alarms report to Guard Live App an
 Learn More
 IP SPeaker
 High-Performance IPS302015-S Network Speaker for Superior Audio Solutions
-Elevate your audio experience with the IPS302015-S Network Speaker, a versatile and robust solution designed for professional-grade sound in various environments. Engineered for reliability and performance, this IP speaker delivers crystal-clear audio, seamless network integration, and durable construction, making it ideal for commercial, industrial, and public a
+Elevate your audio experience with the IPS302015-S Network Speaker, a versatile and robust solution designed for professional-grade sound in 

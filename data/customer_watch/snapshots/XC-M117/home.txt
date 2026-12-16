@@ -1,4 +1,4 @@
-# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Sphinx France, solutions M2M et IIoT
 Connexion
 ou
@@ -248,19 +248,17 @@ Extender KVM
 Je découvre
 Nos produits vedettes
 Repoussez les limites de l’Industrie 4.0 avec nos solutions IIoT de pointe.
-Moxa IKS-6726A/IKS-6728A - Switches Ethernet manageables
-Sierra Wireless AirLink LX60 - Routeurs commerciaux double Ethernet LTE ou LTE-M/NB IoT pour les parcs de vente au détail, de points de vente, d'IoT et commerciaux
-0,00 €*
-Moxa TN-5308 - Switch Ethernet M12 EN50155 8 ports
-Moxa NPort IA5000 – Serveurs de périphériques série à 1/2 ports
-$ Sierra Wireless - MP70 LTE-A PRO WiFi
-0,00 €*
-Semtech AirLink® Complete – Plateforme de gestion des équipements connectés
-0,00 €*
-Moxa EDS-2010-ML - Switch Gigabit non manageable 10 ports
-Moxa EDS-P510 Series 7 + 3G ports avec 4 ports PoE IEEE 802.3af - Switchs Ethernet manageable Gigabit
-Moxa MDS-G4020-4XGS - Switch Gigabit manageable
-Moxa TN-5308-LV-T - Switch non manageable 8 ports
+Moxa PT-7728 - Switch Ethernet manageable
+Moxa NPort 5430 – Serveur de port série à 4 ports
+Moxa NPort 5610-8-DT – Serveur de port série 8 ports
+Moxa NPort 5630-8 – Serveur de port série à 8 ports
+Moxa EDS-508A - Switch Ethernet manageable
+Moxa NPort 5650-8 – Serveur de port série 8 ports
+1 184,00 €*
+Moxa EDS-208 - Switch non manageable 8 ports
+Moxa NPort 5130 – Serveur de périphériques RS-422/485
+Moxa NPort 5250A – Serveur de port série 2 ports
+Moxa NPort 5110A - Convertisseur RS232 vers Ethernet
 Votre partenaire unique pour
 l'Internet Industriel des Objets
 Plus de 24 ans d'expérience
@@ -271,49 +269,41 @@ Headphones
 Shop now
 Nos best-sellers
 Découvrez notre sélection de produits les plus vendus.
-Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
-0,00 €*
 Semtech AirLink® XR60 - Routeur 5G industriel
 ADDERLink XDIP-POE - Extender KVM sur IP
-Moxa EDS-408A - Switch Ethernet manageable
 Moxa MGate MB3170 Passerelle Modbus Série vers Ethernet 1 port
 Icron Ranger 2301 - Extendeur USB 2.0
 370,00 €*
+Moxa EDS-408A - Switch Ethernet manageable
+Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
+0,00 €*
 Moxa EDS-316 - Switch industriel 16 ports
 Je découvre
-Icron Ranger 2301 - Extendeur USB 2.0
-370,00 €*
-Extension Icron pour un port USB 2.0 jusqu'à 100 m via câble CAT 5e/6/7- icron Ranger 2311
-286,00 €*
-Extension pour 2 ports USB 2.0 jusqu'à 100 m via CAT 5e/6/7- Icron Ranger 2312
-335,00 €*
-Extension pour 4 ports USB 2.0 jusqu'à 100 m CAT 5e/6/7 ou LAN - Icron Ranger 2304
-403,00 €*
-Extension pour 4 ports USB 3. 1 jusqu'à 200 mètres via une fibre optique - Icron Raven 3124
-1 398,00 €*
-Extension pour un port USB 3.0 jusqu'à 15 m - Icron Spectra 3001-15
-317,00 €*
-Extension pour un port USB 2.0 jusqu'à 100m via CAT 5e/6/7 ou LAN- Icron Ranger 2301GE
-412,00 €*
-Icron Raven 3104 - Extendeur USB 3.1 4 ports
-1 165,00 €*
 Icron Raven 3301 - Extendeur USB à 1 Port
 Icron Arbutus 63301 - Extender USB 1 port
-MACTRON GROUP WAM0700 - Panel PC tactile 7″
-0,00 €*
-Mactron WMP2157 - Panel PC médical 21,5"
-MACTRON GROUP WAM0702 - Panel PC Android 7"
-0,00 €*
-Mactron WMP1567 - Panel PC médical 15,6"
-MACTRON GROUP WAM0707 - Panel PC Windows 7"
-0,00 €*
-Mactron WAP1507 - Panel PC INOX 15"
-MACTRON GROUP WAM1160 - Panel PC Windows 11.6"
-0,00 €*
-Mactron WAP1010 - Panel PC INOX 10"
-MACTRON GROUP WAM1162 - Panel PC Android 11.6"
-0,00 €*
-Mactron WAP2157 - Panel PC INOX 21,5"
+Icron Raven 3104 - Extendeur USB 3.1 4 ports
+1 165,00 €*
+ADDERLink X-USB PRO - Extender KVM USB
+ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
+Icron Starling 3251C - Extendeur USB 3.2 Type-C
+774,00 €*
+Icron Raven 3104 Pro - Extendeur USB 3.2 4 ports
+1 802,00 €*
+ADDERLINK X-USB PRO MS - Extender KVM à double écran
+Icron Ranger 2304PoE - Extendeur USB 2.0 4 ports
+445,00 €*
+Icron Ranger 2324 - Extendeur USB 2.0 4 ports
+948,00 €*
+Premio SIO-W221R-J1900 21,5" 16:9 FHD Resistive Touch Panel PC en acier inoxydable avec processeur Intel® Celeron® J1900
+Advantech PPC-6191C 19" Configurable Intel®6th/7th Gen. Core™ - i Panel PC Châssis pour carte mère Mini-ITX sélectionnable
+Premio VIO-212C 12,1" XGA tactile capacitif Thin Frame Panel PC avec processeur Intel® Core™ i5/i3 ou Celeron®
+Advantech TPC-1771H 17" SXGA TFT LED Ordinateur à écran tactile Intel® Atom™ Dual-Core D525
+Premio VIO-110C-11 PC à écran tactile capacitif SVGA 10,4" avec processeur Intel® Core™ i5/i3 ou Celeron®, haut-parleurs 2 W
+Panel PC Advantech PPC-3150 15" sans ventilateur avec processeur Intel Atom Quad-Core
+Moxa EXPC-F2120W - Panel PC 12.1"
+Advantech PPC-4151W Panel PC à écran large sans ventilateur de 15,6" avec processeur Intel Core i5/i3 de 4e génération
+Advantech WebOP-3100T 10.1" WSVGA Cortex™ - Panneau de commande A8 avec large plage de températures de fonctionnement
+Moxa MPC-2120 Series Ordinateurs industriels sans ventilateur 12 pouces
 Je découvre
 Colonne 1
 Pionnier depuis plus de 25 ans , SPHINX France offre des solutions innovantes en cybersécurité OT , IA et IoT pour connecter et optimiser les ressources industrielles dans des secteurs clés comme l’énergie, le transport et l’industrie 4.0 .

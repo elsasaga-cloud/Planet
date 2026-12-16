@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,43 +39,36 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Teltonika RUTC40 Průmyslový 4G Wi-Fi 6 Router, GPS, eSIM
-11 411 Kč bez DPH
-13 807 Kč s DPH
-Hikvision IP dome kamera DS-2CD1147G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
-Teltonika TSW400 Průmyslový PoE switch bez managementu, 8x 2.5GbE, 8x PoE, 1x SFP+
-5 687 Kč bez DPH
-6 881 Kč s DPH
-Hikvision AX PRO DS-PWA64-KIT-WE, Kit bezdrátové ústředny pro 64 zón, PIR, magnetu a klíčenky
-TP-Link Sector Bridge 5 Omada Bezdrátová jednotka, 5 GHz
-4 137 Kč bez DPH
-5 006 Kč s DPH
-MEAN WELL HDR-60-15 Průmyslový zdroj na DIN lištu, 60W, 15V
-509 Kč bez DPH
-616 Kč s DPH
-Teltonika TSW213 Průmyslový switch s managementem, 8x GLAN, 2x SFP
-4 653 Kč bez DPH
-5 630 Kč s DPH
-TP-Link Tapo RVA106, Náhradní sada pro Tapo robotické vysavače
-894 Kč bez DPH
-1 082 Kč s DPH
-DEYE Solární ponorné čerpadlo 5500W s regulátorem DY-D13600AC/DC
-12 435 Kč bez DPH
-15 047 Kč s DPH
-TP-Link Archer BN800 Tri Band Wi-Fi 8 Router
-16 041 Kč bez DPH
-19 409 Kč s DPH
-SanDisk Extreme PRO Micro SDXC 256GB + SD adaptér
-1 984 Kč bez DPH
-2 401 Kč s DPH
-Hikvision IP panoramatická turret kamera DS-2CD2387G3P-LIS2UY/SL(180°), 8Mpx, 2.8mm, ColorVu 3.0
-MikroTik DIN-RAIL-MOUNT-KIT-W25-R1, Úchyt na DIN lištu pro CRS306-6S
-72 Kč bez DPH
-87 Kč s DPH
-Ubiquiti Venkovní singlemode simplex optický patch cord SC APC/SC APC, 30m
-691 Kč bez DPH
-836 Kč s DPH
-Hikvision IP bullet kamera DS-2CD2T87G3-LIS2UY/SL(2.8mm)/BLACK, 8Mpx, 2.8mm, ColorVu 3.0, Černá
+Hikvision IP mini dome hybrid kamera DS-2CD2583G2-LIS2U(2.8mm), 8Mpx, 2.8mm, AcuSense
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 0.5m, 50 pack
+2 531 Kč bez DPH
+3 063 Kč s DPH
+Ubiquiti UniFi patch kabel, 0,2m, Cat5e, modrý, 50 pack
+2 256 Kč bez DPH
+2 730 Kč s DPH
+Goodram Micro SDHC karta 32GB + SD adaptér
+206 Kč bez DPH
+250 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD23123G2-LI2UY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
+Ubiquiti UX7, UniFi Express 7, 2 pack
+10 162 Kč bez DPH
+12 296 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC UPC, 10m
+119 Kč bez DPH
+144 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(2.8mm), 8Mpx, 2.8mm, AcuSense
+Ubiquiti Univerzální natíratelná průchozí nástěnná deska, 2 pack
+356 Kč bez DPH
+431 Kč s DPH
+TP-Link Tapo RVA521, Omyvatelný HEPA filtr pro Tapo robotický vysavače
+284 Kč bez DPH
+344 Kč s DPH
+TP-Link Fusion G+ Omada gateway
+4 591 Kč bez DPH
+5 555 Kč s DPH
+DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
+16 114 Kč bez DPH
+19 498 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

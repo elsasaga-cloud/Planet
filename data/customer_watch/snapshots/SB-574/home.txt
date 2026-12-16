@@ -1,4 +1,4 @@
-# SB-574 lanberg.pl · home · https://lanberg.eu · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-574 lanberg.pl · home · https://lanberg.eu · fetched 2026-12-16T13:36:31Z · HTTP 200
 Active and passive network equipment | Lanberg
 Skip to content
 Active and passive network equipment, hanging and standing RACK cabinets, LAN cables, fiber optics - Lanberg
@@ -80,6 +80,8 @@ European Funds
 for the Modern Economy
 Learn more
 News
+From twisted-pair cable to fiber optics. Nine new products in Lanberg's lineup
+December 16, 2026
 Blog
 Lanberg Standards and Certifications in Practice
 November 30, 2026
@@ -89,9 +91,6 @@ November 27, 2026
 News
 Lanberg at ENERGETICS 2026 in Lublin
 November 18, 2026
-News
-Wi-Fi 6 Without Replacing Your Computer. Discover the New Lanberg NC-1800-WI Wireless Adapter
-November 16, 2026
 Check out more
 Rack cabinets
 In this category you will find a wide range of rack cabinets, which are essential for the safe storage and organization of network and server equipment. Hanging and standing cabinets to suit different space requirements, as well as battery racks, open racks and hanging frames.

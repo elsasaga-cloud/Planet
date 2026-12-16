@@ -1,4 +1,4 @@
-# XC-M125 Electrobit OÜ · news_1 · https://www.electrobit.ee/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M125 Electrobit OÜ · news_1 · https://www.electrobit.ee/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 Electrobit OÜ - Tööstusautomaatika tooted ja tarkus
 Kasutame küpsiseid
 Kasutame vajalikke küpsiseid veebilehe toimimiseks ning analüüsi- ja reklaamiküpsiseid, et mõista veebilehe kasutamist ja pakkuda asjakohasemat sisu. Oma valikut saad hiljem igal ajal muuta.
@@ -85,6 +85,7 @@ Outlet
 " > Signaaltornid ja kuplid
 " > Energiamõõtjad
 "> Kuppelsignaallambid
+"> MR-JET servoajamid
 "> Absoluutenkoodrid
 "> Inkrementaalenkoodrid
 "> Beijer operaatorpaneelid

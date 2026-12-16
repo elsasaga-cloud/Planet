@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,50 +291,49 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
+Wireless Instruments ISA5-14V
+84,87 zł z VAT
+210,71 zł
+69,00 zł netto
+szt
+Najniższa cena z 30 dni: 210,71 zł
+Wisnetworks WIS-ANS5820-90 MIMO Sector
+356,70 zł z VAT
+460,51 zł
+290,00 zł netto
+szt
+Najniższa cena z 30 dni: 460,51 zł
 WYPRZEDAŻ
-Teltonika TAP200 z zasilaczem 15W (TAP200000300)
+Tenda B6 Stacja bazowa 5 GHz
 244,77 zł z VAT
-380,93 zł
+372,00 zł
 199,00 zł netto
 szt
-Najniższa cena z 30 dni: 380,93 zł
+Najniższa cena z 30 dni: 372,00 zł
+ALFA Network AWPCI085S
+23,37 zł z VAT
+95,94 zł
+19,00 zł netto
+szt
+Najniższa cena z 30 dni: 95,94 zł
+Sektor Tornado Pro 18 SV
+129,15 zł z VAT
+221,40 zł
+105,00 zł netto
+szt
+Najniższa cena z 30 dni: 221,40 zł
 WYPRZEDAŻ
-Szafa wisząca Professional 19" 4U, 450mm, drzwi szklane, czarna
-344,40 zł z VAT
-399,75 zł
-280,00 zł netto
+Teltonika FMC125
+244,77 zł z VAT
+356,58 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 399,75 zł
-Wisnetworks WIS-L520AC Sector Base Station
-479,70 zł z VAT
-805,90 zł
-390,00 zł netto
-szt
-Najniższa cena z 30 dni: 805,90 zł
-WYPRZEDAŻ
-Pigtail MMCX - N/ż [short head] (20 cm)
-12,18 zł z VAT
-18,94 zł
-9,90 zł netto
-szt
-Najniższa cena z 30 dni: 18,94 zł
-TotoLink P100
-6,15 zł z VAT
-12,00 zł
-5,00 zł netto
-szt
-Najniższa cena z 30 dni: 12,00 zł
-Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
-153,75 zł z VAT
-184,32 zł
-125,00 zł netto
-szt
-Najniższa cena z 30 dni: 184,32 zł
+Najniższa cena z 30 dni: 356,58 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
-1 313,09 zł z VAT
-1 067,55 zł netto
+1 314,66 zł z VAT
+1 068,83 zł netto
 szt
 NOWOŚĆ
 Przedłużacz bębnowy Tracer ED15, 4 gniazda, IP44, 15m
@@ -368,23 +367,26 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 027,25 zł z VAT
-6 526,22 zł netto
+8 309,09 zł z VAT
+6 755,36 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
-16 585,64 zł z VAT
-13 484,26 zł netto
+16 605,74 zł z VAT
+13 500,60 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
-Koszty przesyłk
+Koszty przesyłki:
+DHL: od 13 PLN (netto)
+FedEx: od 14.90 PLN (netto)
+Paczkomat: od 14 PLN (netto)
+Poczta: zgodnie z cennikiem
+Zlokali

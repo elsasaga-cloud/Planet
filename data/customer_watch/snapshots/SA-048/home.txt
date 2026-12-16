@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 December 2026
@@ -272,6 +272,16 @@ Save:$340
 Sold: 0
 Available: 95
 SALE
+29%
+Quick View
+Wishlist
+Add to cart
+Linksys – Velop WHW0303 AC6600 Tri-Band Whole Home Mesh WiFi System – Pack of 3
+⃁ 2,374.00 Original price was: ⃁2,374.00. ⃁ 1,689.00 Current price is: ⃁1,689.00.
+Save:$685
+Sold: 0
+Available: 1
+SALE
 40%
 Quick View
 Wishlist
@@ -291,16 +301,6 @@ Linksys – LGS108P-UK 8-Port Business Gigabit PoE+ Desktop Switch
 Save:$205
 Sold: 0
 Available: 8
-SALE
-29%
-Quick View
-Wishlist
-Add to cart
-Linksys – Velop WHW0303 AC6600 Tri-Band Whole Home Mesh WiFi System – Pack of 3
-⃁ 2,374.00 Original price was: ⃁2,374.00. ⃁ 1,689.00 Current price is: ⃁1,689.00.
-Save:$685
-Sold: 0
-Available: 1
 SALE
 56%
 Quick View
@@ -363,85 +363,85 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-Nexans Aginode – Lanmark UTP CAT6 Patch Cord, LSZH 1m Orange
-⃁ 31.50
+COMMSCOPE Fiber Optic Cable,8-fiber,OM3, Rodent Resistant, Aqua
 Copper
-RAMCRO – Security & Sound 2 Conductor 16 AWG BC Shielded CMR
+RAMCRO – Security & Sound 2 Conductor 22 AWG BC LSZH Eca
 Copper
-CABCOMM – Liquid Tight Steel Flexible Conduit, 1-1/2″ (40mm) 15 Meter Roll
-⃁ 272.00
+VIVANCO – Cat 6 Unshielded 24-Port Patch Panel Unloaded
+⃁ 168.00
 Copper
-ExTell – CAT 6, UTP 24AWG PVC Patch Cord
-⃁ 10.50
+ExTell – CAT 6A, UTP 24AWG PVC Patch Cord 1m
 Copper
-BUINE NETWORKS – RJ45 Connector
+BUINE NETWORKS – Cat6 U/UTP 23AWG 4Pair, 305M, LSZH, Grey
 Copper
-COMMSCOPE – SYSTIMAX 360? GigaSPEED X10D? PATCHMAX? GS6 Category 6A U/UTP Patch Panel, 24 port
-⃁ 3,600.00
+COMMSCOPE – SYSTIMAX? GigaSPEED X10D? Category 6A U/UTP Horizontal Cable, 23 AWG, 4-Pair, 305 m (1000 ft)
+⃁ 2,490.99
 Copper
-Ramcro – Category 6 Cable- 4 Pair- U/UTP- PVC Indoor CPR Eca
+LEVITON QuickPort Shielded Patch Panel ? 24-Port, 1RU, Flat, Stainless Steel, Black.
+⃁ 900.00
+Adaptors
+HUAWEI eKitEngine – AC650-1KAP Wireless Access Controller Mainframe | 10× GE RJ45 Ports | 2× 10GE SFP+ Uplink Ports | AC/DC Adapter
 Cabinet Accessories
-CABCOMM 1U Solid 19″ Rack Blank Panel
+HPE – AP-503H-MNT2 Dual-gang Mount Kit
+⃁ 170.00
 CCTV
-QND-7010R
-⃁ 536.00
+VIVOTEK – CU9183-HF Fisheye Network Camera
+⃁ 1,031.00
 CCTV
-VIVOTEK – SD9394-EHL 8MP AI PTZ Camera
-CCTV
-VIVOTEK – AM-71D Outdoor Conduit Box
-⃁ 90.00
+VIVOTEK – AM-811 Standing Mount Bracket
+⃁ 165.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
 Cabinet Accessories
-Cisco – CP-PWR-CORD-UK UK Power Cord for Cisco IP Phones and Network Devices
-⃁ 12.00
+LEGRAND – 310954 Additional 1000W Charger for Daker DK UPS
+⃁ 1,400.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – 41AB2-1F4 – Giga Max Cat 5e 110-Style Wall-Mount Wiring Block Kit
+BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 100 Pieces
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM Fixed Shelf for 1000mm Depth rack
+LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM – Fan For Wall Mounted cabinet
+COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
+⃁ 105.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
-⃁ 360.00
+CABCOMM Casters For Floor rack (AS-CAS)
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM Fixed Shelf for 800mm Depth rack
+LEGRAND – 646520 Linkeo 19″ Management Panel – 1U, 2-Axis
+⃁ 128.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
-⃁ 100.00
+LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
+⃁ 675.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-JUNIPER NETWORKS – Rack Mount Kit – 19″ PSU Tray Only
-⃁ 750.00
+CABCOMM 1U Solid 19″ Rack Blank Panel
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM Sliding shelf For 1000mm
-⃁ 320.00
+Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
+⃁ 160.00
 Quick View
 Wishlist
 Add to cart
@@ -500,55 +500,66 @@ Wishlist
 Add to cart
 Top Selling Product
 CCTV
-QRN-820S
-⃁ 1,515.00
+LND-6070R
+⃁ 682.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AT-PSP-001 Surge Protector
-⃁ 180.00
+VIVOTEK – AT-SWH-002 Door Open/Close Detection Switch
+⃁ 105.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-52B Mounting Adapter (3/4″ NPT Female Connector)
-⃁ 127.50
+VIVOTEK – AM-612 Rack Mount Rails for NVR
+⃁ 255.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-11H Pendant Mount Kit for SC9133-RTL
-⃁ 457.50
+VIVOTEK – AM-21B L-shape Bracket
+⃁ 142.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-CP PLUS 8MP Full HD Bullet Camera, 3.6mm Lens, 30Mtr.IR, Built-in Mic.
+CP PLUS – CP-USC-TC51PL2C 5MP IR Bullet Camera with Built-in Microphone
+Quick View
+Wishlist
+Add to cart
+CCTV
+Buine Network – 4MP 4G Sim Card QHD Solar Outdoor Surveillance Camera
+⃁ 600.00 Original price was: ⃁600.00. ⃁ 250.00 Current price is: ⃁250.00.
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – L2+ (static router), 24*10/100/1000BASE-T ports
-⃁ 2,557.00
+Huawei – Optical Transceiver, eSFP, GE, Multi-mode Module (850nm,0.55km, LC)
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – S110-8T2ST Gigabit Ethernet Switch
+Huawei – S310-48T4S Gigabit Ethernet Switch
+⃁ 2,678.75
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S620-16X8YZ Switch
-⃁ 4,678.75
+Huawei eKit – USG6000E-S13 Next-Generation Firewall
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – S110-24T2SR (24*10/100/1000BASE-T ports
-⃁ 517.00
+Huawei eKitEngine – S220S-24P4JX PoE+ Access Switch Hardware
+⃁ 1,496.25
+Quick View
+Wishlist
+Add to cart
+Equipment’s
+Huawei – SFP+-10G-High Speed Cable-3m
+⃁ 300.00
 Quick View
 Wishlist
 Add to cart

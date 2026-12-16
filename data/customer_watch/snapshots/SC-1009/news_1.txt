@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -193,6 +193,10 @@ News
 Kart Yerine Telefon: PHERA ile Mobil Geçiş Kontrolü Nasıl Çalışır?
 PHERA geçiş kontrol sisteminde telefon, kart ve anahtarlık aynı okuyucuda çalışır. Web tabanlı yönetim, 2Crypt okuyucular ve proje tasarımında dikkat edilecek noktalar.
 Devamını Oku arrow_forward
+News
+Patlayıcı Ortamlarda Alev Algılama: Siemens FDF242-EX
+Patlayıcı ortamlarda alev algılama nasıl yapılır? Siemens FDF242-EX'in çalışma prensibi, Zone 0-1-2 kullanımı ve projede dikkat edilecek noktalar.
+Devamını Oku arrow_forward
 A member of
 VAG Group
 1990 yılından bu yana yangın algılama, CCTV, kartlı geçiş ve acil anons sistemlerinde uluslararası standartlarda güvenlik çözümleri sunan entegratör.
@@ -203,20 +207,4 @@ Acil Anons ve Seslendirme Sistemleri
 CCTV Kamera Sistemleri
 Kartlı Geçiş Sistemleri
 Gaz Algılama Sistemleri
-Entegrasyon Sistemleri
-Kurumsal
-Hakkımızda
-Misyon & Vizyon
-Sertifikalar
-İş Ortakları
-Kariyer
-İletişim
-phone_in_talk
-+90 (216) 327 62 80
-fax
-+90 (216) 327 62 83
-mail
-vag@varelalarm.com
-location_on
-E5 Karayolu Üstü Etap İş Merkezi
-A Blok Lavanta Soka
+Entegrasyon Sis

@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Armadi Rack a parete
-Armadio rack 19″ IP55 a parete 16U 600×450 | 4Net
+Cassetti Ottici
+Cassetto Ottico Estraibile Per Rack 19″ 1U 24 Porte St
 Esegui l'accesso per visualizzare i prezzi
 +
-Stabilizzatori OROY 4/175
-Stabilizzatore Di Tensione Elettromeccanico Trifase 45Kva ±20%
+Unmanaged
+5 Porte 10/100/1000Mbps Gigabit Ethernet Switch
 Esegui l'accesso per visualizzare i prezzi
 +
-Passacavi, Pannelli ciechi, Barra di alimentazione
-4Net GD703503UXOF: supporto guida DIN rack 19″ open frame 3U RAL 7035
+Power Black 1000/3000
+Eurogroup Power Black 3000: UPS 3000 VA / 2400 W | PWBMM300010T
 Esegui l'accesso per visualizzare i prezzi
 +
-Indoor
-Planet WDAP-W3000AX: Access Point Wi-Fi 6 Dual Band 3000Mbps con MU-MIMO e WPA3
+Unmanaged
+Planet FSD-604HP: Switch PoE 4 Porte + 2 Porte Fast Ethernet – Alimentazione PoE+ fino a 30W – FSD-604HP
+Esegui l'accesso per visualizzare i prezzi
++
+Categoria 5E
+Patch Cord Ftp Cat 5E 2,0M 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
 Connettori
 Connettore ottico prelappato LC monomodale | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-10/100
-Mini Gbic 100Mb Multimodale Industriale (Lc) Fino A 2Km 40° A 85°
+25 GB
+PLANET CB-DASFP25G-3M: cavo DAC SFP28 25G da 3 m
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Panel 19"
-Pannello Permutazione 48 Porte Utp Cat. 5E 19”
-Esegui l'accesso per visualizzare i prezzi
-+
-Unmanaged
-Switch Poe 24 Porte 10/100/1000T + 2Porte 1000Sfp
+Armadi 600x800
+Armadio Rack a Pavimento 37U 600×800 Porta Grigliata Alta Densità RAL 9004 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-16T13:36:31Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -118,8 +118,8 @@ Latest
 169 items
 Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-BK
 UACC-Cable-Patch-Cert-C6A-5M-BK
-20.60 EUR excl. VAT
-25.00 EUR incl. VAT
+20.62 EUR excl. VAT
+25.02 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -132,8 +132,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-W
 UACC-Cable-Patch-Cert-C6A-5M-W
-20.60 EUR excl. VAT
-25.00 EUR incl. VAT
+20.62 EUR excl. VAT
+25.02 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -146,8 +146,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-BK
 UACC-Cable-Patch-Cert-C6A-8M-BK
-28.36 EUR excl. VAT
-34.39 EUR incl. VAT
+28.38 EUR excl. VAT
+34.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -160,8 +160,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-W
 UACC-Cable-Patch-Cert-C6A-8M-W
-28.36 EUR excl. VAT
-34.39 EUR incl. VAT
+28.38 EUR excl. VAT
+34.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -174,8 +174,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK
 UACC-Cable-Patch-Cert-C6A-2M-BK
-12.04 EUR excl. VAT
-14.64 EUR incl. VAT
+12.05 EUR excl. VAT
+14.65 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -188,8 +188,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK-10
 UACC-Cable-Patch-Cert-C6A-2M-BK-10
-110.61 EUR excl. VAT
-133.91 EUR incl. VAT
+110.70 EUR excl. VAT
+134.02 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -202,8 +202,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W
 UACC-Cable-Patch-Cert-C6A-2M-W
-12.04 EUR excl. VAT
-14.64 EUR incl. VAT
+12.05 EUR excl. VAT
+14.65 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -216,8 +216,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W-10
 UACC-Cable-Patch-Cert-C6A-2M-W-10
-110.61 EUR excl. VAT
-133.91 EUR incl. VAT
+110.70 EUR excl. VAT
+134.02 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -230,8 +230,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK
 UACC-Cable-Patch-Cert-C6A-3M-BK
-15.46 EUR excl. VAT
-18.78 EUR incl. VAT
+15.48 EUR excl. VAT
+18.80 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -244,8 +244,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK-10
 UACC-Cable-Patch-Cert-C6A-3M-BK-10
-144.96 EUR excl. VAT
-175.47 EUR incl. VAT
+145.08 EUR excl. VAT
+175.62 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -258,8 +258,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W
 UACC-Cable-Patch-Cert-C6A-3M-W
-15.46 EUR excl. VAT
-18.78 EUR incl. VAT
+15.48 EUR excl. VAT
+18.80 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -272,8 +272,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W-10
 UACC-Cable-Patch-Cert-C6A-3M-W-10
-144.96 EUR excl. VAT
-175.47 EUR incl. VAT
+145.08 EUR excl. VAT
+175.62 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -286,8 +286,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-W
 UACC-Cable-Patch-Cert-C6A-12M-W
-40.39 EUR excl. VAT
-48.94 EUR incl. VAT
+40.42 EUR excl. VAT
+48.98 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -300,8 +300,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-BK
 UACC-Cable-Patch-Cert-C6A-15M-BK
-47.25 EUR excl. VAT
-57.25 EUR incl. VAT
+47.28 EUR excl. VAT
+57.28 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -314,8 +314,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-W
 UACC-Cable-Patch-Cert-C6A-15M-W
-47.25 EUR excl. VAT
-57.25 EUR incl. VAT
+47.28 EUR excl. VAT
+57.28 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -342,8 +342,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-BK-10
 UACC-Cable-Patch-Cert-C6A-1M-BK-10
-84.82 EUR excl. VAT
-102.70 EUR incl. VAT
+84.89 EUR excl. VAT
+102.79 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -370,8 +370,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-1M-W-10
 UACC-Cable-Patch-Cert-C6A-1M-W-10
-84.82 EUR excl. VAT
-102.70 EUR incl. VAT
+84.89 EUR excl. VAT
+102.79 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -384,8 +384,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W
 UACC-Cable-Patch-Cert-C6A-0.15M-W
-6.85 EUR excl. VAT
-8.36 EUR incl. VAT
+6.86 EUR excl. VAT
+8.37 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -398,8 +398,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W-10
 UACC-Cable-Patch-Cert-C6A-0.15M-W-10
-59.04 EUR excl. VAT
-71.51 EUR incl. VAT
+59.09 EUR excl. VAT
+71.57 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -412,8 +412,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
 UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
-64.42 EUR excl. VAT
-78.02 EUR incl. VAT
+64.48 EUR excl. VAT
+78.09 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -426,8 +426,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W
 UACC-Cable-Patch-Cert-C6A-0.3M-W
-7.71 EUR excl. VAT
-9.40 EUR incl. VAT
+7.72 EUR excl. VAT
+9.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -440,8 +440,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W-10
 UACC-Cable-Patch-Cert-C6A-0.3M-W-10
-64.42 EUR excl. VAT
-78.02 EUR incl. VAT
+64.48 EUR excl. VAT
+78.09 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -454,8 +454,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-BK
 UACC-Cable-Patch-Cert-C6A-12M-BK
-40.39 EUR excl. VAT
-48.94 EUR incl. VAT
+40.42 EUR excl. VAT
+48.98 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -468,8 +468,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK
 UACC-Cable-Patch-Cert-C6A-0.15M-BK
-6.85 EUR excl. VAT
-8.36 EUR incl. VAT
+6.86 EUR excl. VAT
+8.37 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -482,8 +482,8 @@ Product description prepares.
 New product
 Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK-10
 UACC-Cable-Patch-Cert-C6A-0.15M-BK-10
-59.04 EUR excl. VAT
-71.51 EUR incl. VAT
+59.09 EUR excl. VAT
+71.57 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -524,8 +524,8 @@ Product description prepares.
 New product
 MikroTik Cloud Router Switch CRS306-6S
 CRS306-6S
-100.29 EUR excl. VAT
-121.42 EUR incl. VAT
+100.37 EUR excl. VAT
+121.52 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:

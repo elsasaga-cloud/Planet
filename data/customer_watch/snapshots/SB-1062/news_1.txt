@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,12 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1838 result(s)
+1839 result(s)
 Loading...
-1838 result(s)
+1839 result(s)
+Customer Reviews
+The German Chamber of Commerce for Spain celebrates 12 years growing with Odoo
+December 15, 2026
 Business Hacks
 How to prevent sensitive data leaks when connecting external apps, portals, and AI tools to your business system
 December 15, 2026
@@ -213,9 +216,6 @@ December 10, 2026
 Customer Reviews
 RENUBOX and Odoo: building a single source of truth
 December 10, 2026
-Business Hacks
-Connecting Sales, Inventory, and Accounting in Odoo: Data Flows and Reconciliation for Vietnamese Businesses
-December 9, 2026
 1
 2
 3

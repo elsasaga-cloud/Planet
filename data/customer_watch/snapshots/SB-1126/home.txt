@@ -1,4 +1,4 @@
-# SB-1126 klinger.fi · home · https://klinger.fi/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1126 klinger.fi · home · https://klinger.fi/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Etusivu - KLINGER Finland
 Skip to content
 Lataukset
@@ -257,15 +257,15 @@ Tarjoamme kaikille toimittamillemme merkintälaitteille koko maan kattavan huolt
 Lue lisää
 Katso kaikki palvelut
 SISÄLLÖT JA UUTISET
+16.12.2026
+PFAS-sääntely ja tiivisteiden valinta: Mitä suunnittelijoiden ja kunnossapidon ammattilaisten tulee tietää?
+PFAS-sääntely muuttaa tiivistystekniikassa käytettävistä materiaaleista käytävää keskustelua. Lue, mitä suunnittelijoiden ja kunnossapidon ammattilaisten tulee huomioida tiivisteiden valinnassa, mukaan lukien PTFE:n käyttö, PFAS-vapaat vaihtoehdot ja FPA-vapaat…
 15.12.2026
 Ennakoiva kunnossapito alkaa elinkaariajattelusta
 Yhden puuttuvan tiivisteen vuoksi venyvä tuotantoseisokki voi tulla kalliiksi. Siksi myös pienillä komponenteilla on suuri merkitys teollisuuden käyttövarmuudelle. KLINGER Finlandin tavoitteena on olla asiakkaidensa pitkäaikainen…
 09.12.2026
 Kokonaisvaltaiset tuotemerkintäratkaisut tuovat huolettomuutta Delipapin tuotantoon
 Kotimainen perheyritys Delipap valmistaa hygieniatuotteita niin kotimaan markkinoille kuin vientiin. Nopeat tuotantolinjat, monipuoliset merkintätarpeet ja eri markkina-alueiden vaatimukset edellyttävät toimintavarmuutta ja joustavuutta. KLINGER Finlandin kokonaisvaltaiset…
-23.11.2026
-KLINGER Finlandin ja SUL yhteistyö lasten ja nuorten liikunnan hyväksi tuottaa tuloksia
-KLINGER Finlandin tukema Suomen Urheiluliiton (SUL) ja Yleisurheilurahaston hanke lasten ja nuorten liikunnan hyväksi on edennyt ensimmäisiin konkreettisiin tuloksiin. SUL on myöntänyt hankkeen ensimmäiset avustukset…
 Katso kaikki artikkelit
 Tutustu KLINGER Finlandin toimintaan yritysvideon avulla
 KLINGER Finland Oy on monipuolinen teknisen kaupan alan maahantuoja ja ratkaisutoimittaja. Yli 80 vuoden kokemuksella tarjoamme asiakkaillemme korkealaatuisia tuotteita, johtavaa asiantuntemusta ja joustavaa palvelua. Kuulumme kansainväliseen KLINGER-konserniin, mikä takaa laajan tuotevalikoiman ja globaalin tuen.

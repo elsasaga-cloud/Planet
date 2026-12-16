@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -63,9 +63,9 @@ Stokta · Yeni eklendi
 Öne Çıkan Marka Logitech
 627 ürün
 Logitech Ürünleri
-Son Haber AMD, AM5 için 7 Yeni Ryzen 8000 İşlemci Ekledi
-10 Aralık 2026
-Haberi Oku
+Son Duyuru Seagate'ten Türkiye Yılın İş Ortağı Ödülü
+16 Aralık 2026
+Duyuruyu Oku
 22 +
 Yıllık Deneyim
 131
@@ -78,6 +78,8 @@ Duyurular
 Bayilere Özel Duyurular
 Kampanyalar, yeni ürünler, etkinlikler — bayi ağımıza özel açıklamalar.
 Tüm Duyurular
+Duyuru 16 Ara 2026 Seagate'ten Türkiye Yılın İş Ortağı Ödülü
+Art Sistem, Seagate tarafından FY26 döneminde Türkiye'nin Yılın İş Ortağı seçildi.
 Duyuru 27 Eki 2026 Sektörde Fark Yaratan Başarımızla Ödüle Layık Görüldük
 Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ara Dağıtıcı' ödülüne layık görüldü. 50+ ürün çeşidiyle gurur verici başarı.
 Ürün Kategorileri
@@ -85,9 +87,9 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-895 ürün
+894 ürün
 Güvenlik Ürünleri
-920 ürün
+921 ürün
 Ağ Ürünleri
 779 ürün
 Baskı Çözümleri
@@ -105,16 +107,16 @@ Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
 Seagate
 2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
+Tiwox
+Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Lenovo
 Lenovo NB V15 83GW008BTX I5-13420H 16GB 512SSD O/B 15.6 DOS
 Leaderhub
 Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
-Leaderhub
-Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
-Asus
-Asus Geforce DUAL-RTX5060-O8G 8GB GDDR7 128BIT 1XHDMI 3XDP Ekran Kartı
 Dell
 Dell PC Essential BTO005B_QVT1260_U I5-14500 16GB 512SSD Ubuntu
+Xprinter
+Xprinter XP-470B 203DPI Direkt Termal USB Barkod Yazıcı (Ribonsuz Kullanim)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 13 markadan 30 ödül. Tedarik gücümüzün üçüncü taraf onayı.
@@ -205,6 +207,10 @@ Güncel
 Haberler ve Duyurular
 Ödüller, etkinlikler ve sektörden güncel haberler.
 Tüm Haberler
+Duyuru
+16 Aralık 2026
+Seagate'ten Türkiye Yılın İş Ortağı Ödülü
+Art Sistem, Seagate tarafından FY26 döneminde Türkiye'nin Yılın İş Ortağı seçildi.
 Marka Duyurusu
 10 Aralık 2026
 AMD, AM5 için 7 Yeni Ryzen 8000 İşlemci Ekledi
@@ -213,10 +219,6 @@ AMD, AM5 platformu için Ryzen 8000 serisine yedi yeni masaüstü işlemci ve bi
 9 Aralık 2026
 NVIDIA RTX Spark çipi mini PC'de laptop'u geçti
 ASUS ProArt GR1X ve MSI EdgeMesa N AI+, aynı RTX Spark N1X çipiyle laptoplardan daha serin ve hızlı çalışıyor.
-İnceleme
-8 Aralık 2026
-Dell Pro Precision GB10: 64GB mi 128GB mi?
-Dell Pro Precision GB10'un 64GB ve 128GB sürümleri test edildi: fark performansta değil, kapasite sınırında.
 5.000+ Bayinin Arasına Katılın
 Bayi başvurunuzu üç adımda tamamlayın — 48 saat içinde geri dönüş.
 Bayi Başvurusu Bayilik Evrakları

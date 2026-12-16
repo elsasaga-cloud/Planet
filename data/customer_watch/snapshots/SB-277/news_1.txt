@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,16 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+Grandstream GWN7823P: switch de capa 3 multigigabit con 720 W de PoE
+16 de diciembre de 2026
+Conoce
+24 puertos de 2,5 Gb/s, seis uplinks SFP+ de 10 Gb/s y 720 W de presupuesto PoE para redes empresariales que integran Wi‑Fi, cámaras, telefonía y AV sobre IP.
+Read More
+UniFi Protect 7.4 integra cámaras, sensores y alarmas de intrusión
+16 de diciembre de 2026
+Conoce
+UniFi Protect 7.4 añade perfiles de armado, pruebas de sensores desde el móvil e integración con centrales receptoras compatibles con SIA DC-09.
+Read More
 Grandstream GWN7674 Lite y GWN7674LR Lite: Wi-Fi 7 para interior y exterior
 10 de diciembre de 2026
 Conoce
@@ -62,16 +72,6 @@ Ya en stock: cámaras Ubiquiti G6 Edge Dome y G6 Edge Turret
 30 de noviembre de 2026
 Conoce
 Dos cámaras 4K para videovigilancia profesional ya disponibles en Instant Byte: G6 Edge Dome y G6 Edge Turret, con zoom óptico, visión nocturna IR y alimentación PoE+.
-Read More
-Grandstream adelanta sus soluciones para 2027: IA, comunicaciones, redes y seguridad
-24 de noviembre de 2026
-Webinar
-Resumen en español del avance 2027 de Grandstream: GRP Pro, GS AI, Wi-Fi 7, switches 100G y seguridad IP, con las respuestas técnicas del fabricante y sus plazos previstos
-Read More
-RouterOS 7.25: más control en bridge, VTI para IPsec y cliente SSH reforzado
-23 de noviembre de 2026
-Conoce
-MikroTik RouterOS 7.25 incorpora controles de seguridad en bridge, VTI para IPsec y verificación de huella en SSH. Repasamos las novedades en español y las precauciones antes de actualizar.
 Read More
 Paginación de entradas
 1
@@ -635,4 +635,8 @@ comunicaciones unificadas
 comunicado
 conectar gds con gswave
 conectividad
-con
+conectividad inalámbrica
+conector de fibra
+conexión
+conexión alta capacidad
+conexión eth

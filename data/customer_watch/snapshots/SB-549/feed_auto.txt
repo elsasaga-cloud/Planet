@@ -1,4 +1,4 @@
-# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 404
+# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 404
 PoEWit: Everyday lights that react.
 Skip to content Products
 Solutions
@@ -24,7 +24,7 @@ Adaptive Lighting Perimeter Security Parking Lot Security License Plate Capture 
 Resources Learn
 How It Works Compare Technology & Savings Glossary
 Build & Install
-Get Started Wiring & Power Integration Guides Data Sheets & Manuals API
+Get Started Wiring & Power Integration Guides & Drivers Data Sheets & Manuals API
 News
 Blog
 Trust
@@ -62,7 +62,7 @@ For Specifiers
 Resources
 How It Works
 Get Started
-Integration Guides
+Integration Guides & Drivers
 Data Sheets & Manuals
 API
 Blog

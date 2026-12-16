@@ -1,4 +1,4 @@
-# SB-434 s-connect.es · home · https://s-connect.es/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-434 s-connect.es · home · https://s-connect.es/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 S-Connect - Su socio para el IoT
 Iniciar sesión
 o
@@ -129,7 +129,7 @@ VPN industrial
 KVM
 KVM Switch
 Switch KVM 2 PC
-KVM extender
+KVM Extender
 Matrix KVM
 Out of Oand Management
 KVM sobre IP

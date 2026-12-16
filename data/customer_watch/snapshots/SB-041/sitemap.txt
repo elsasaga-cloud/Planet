@@ -1,4 +1,4 @@
-# SB-041 Telcam Fire&securoty Ltd · sitemap · https://telcam.co.uk/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · sitemap · https://telcam.co.uk/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 	https://telcam.co.uk/
 	https://telcam.co.uk/about-us/
 	https://telcam.co.uk/access-control/
@@ -17,12 +17,15 @@
 	https://telcam.co.uk/blog/reviewing-home-security-checklists/
 	https://telcam.co.uk/blog/what-are-security-bollards/
 	https://telcam.co.uk/blog/when-to-get-pat-testing-done/
+	https://telcam.co.uk/blog/when-to-install-cctv-cameras/
 	https://telcam.co.uk/blog/when-to-install-security-gates/
+	https://telcam.co.uk/blog/when-to-use-a-safe-at-home/
 	https://telcam.co.uk/blog/why-access-control-matters/
 	https://telcam.co.uk/blog/why-choose-the-right-fire-extinguisher/
 	https://telcam.co.uk/blog/why-mesh-wifi-for-offices/
 	https://telcam.co.uk/blog/why-office-network-cabling-matters/
 	https://telcam.co.uk/blog/why-structured-data-cabling-is-important-for-your-business/
+	https://telcam.co.uk/blog/why-vehicle-tracking-matters/
 	https://telcam.co.uk/blog/why-workplace-ev-charging/
 	https://telcam.co.uk/business-security/
 	https://telcam.co.uk/business-wifi-solutions/

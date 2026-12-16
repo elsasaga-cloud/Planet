@@ -1,4 +1,4 @@
-# SC-623 industrialnets.ru · news_1 · https://www.industrialnets.ru/index.php?route=information/news · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-623 industrialnets.ru · news_1 · https://www.industrialnets.ru/index.php?route=information/news · fetched 2026-12-16T13:36:31Z · HTTP 200
 Список новостей
 Компания «АКОМ — Автоматизация и КОМмуникации»
 США

@@ -1,4 +1,4 @@
-# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 BISMON | Communication Products - Fiber Optic, Industrial Switch, UTP Cable, OTDR Thailand
 [email protected]
 +662-563-5000
@@ -265,6 +265,7 @@ Material for Outside Plant 3
 - Ground Wire Grip
 - Glass Fiber Tape
 Cabinet Outdoor for Fiber Optic
+- Cross Cabinet Outdoor 96
 - Cross Cabinet Outdoor 144
 - Cross Cabinet Outdoor 288
 - Cross Cabinet Outdoor 576
@@ -459,6 +460,4 @@ Expandable ARM Industrial Mini Computer
 Open-Source Gateway Controller & ARM Embedded Industrial Compute
 CANBus to Fiber
 Data Center and Cloud Computing Switch
-Broadcom Series
-Marvell Series
-Surge P
+Broadcom Se

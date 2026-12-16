@@ -1,4 +1,4 @@
-# SB-1007 avnordic.se · home · https://avnordic.se/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1007 avnordic.se · home · https://avnordic.se/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 B2B-grossist för Kameraövervakning, Nätverk & Ljud | AV Nordic
 Hoppa till innehållet
 Endast för företag
@@ -103,6 +103,10 @@ Se fler varumärken →
 Kunskap, produktnyheter och guider
 Guider och tekniktips som svarar på det installatörer faktiskt undrar över: VMS, PoE, ljud, nätverk och porttelefoni.
 Se alla artiklar
+16 december 2026
+Nx Witness 6.1.4 släppt – säker streaming och stöd för Ubuntu 26.04
+Nx Witness 6.1.4.43821 är släppt med stöd för krypterad streaming (SRTP/RTSPS), Ubuntu 26.04 och macOS 27, AI Manager i paketet…
+Läs artikeln →
 11 december 2026
 Milesight är nu Verified Partner hos Milestone Systems
 Milesight har nu officiellt blivit Verified Partner i Milestone Technology Partner Program. Därmed har Milestone verifierat att Milesights kameror och...
@@ -114,10 +118,6 @@ Läs artikeln →
 16 oktober 2026
 Möt oss på SKYDD – Vi visar framtidens säkerhets- och tekniklösningar!
 Den 20–22 oktober är det äntligen dags för SKYDD på Stockholmsmässan i Älvsjö – Nordens största och viktigaste mötesplats för...
-Läs artikeln →
-26 maj 2026
-Framtidens övervakning är här: Milesight lanserar firmware 63.8.0.6 för Pro PG1 och Dual-Sensor-kameror
-Säkerhetsbranschen rör sig snabbare än någonsin, och gränsen mellan traditionell kameraövervakning och intelligent dataanalys blir allt suddigare. Milesight fortsätter att...
 Läs artikeln →
 Kom igång på tre steg
 1

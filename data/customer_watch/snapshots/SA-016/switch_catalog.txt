@@ -1,5 +1,5 @@
-# SA-016 БитБук / BitBook（下塔吉尔，自有品牌 PRIORAT 交换机 + 条码设备） · switch_catalog · https://bitbuk.ru/category/sistemy-videonablyudeniya/kommutatory/ · fetched 2026-12-15T21:52:36Z · HTTP 200
-Системы видеонаблюдения Коммутаторы купить в интернет-магазине Priorat по цене от 1 100 руб.
+# SA-016 БитБук / BitBook（下塔吉尔，自有品牌 PRIORAT 交换机 + 条码设备） · switch_catalog · https://bitbuk.ru/category/sistemy-videonablyudeniya/kommutatory/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+Системы видеонаблюдения Коммутаторы купить в интернет-магазине Priorat по цене от 4 290 руб.
 Нижний Тагил, ул. Юности, 47А, стр. 1 Пн—Пт —Вход / Регистрация
 Каталог
 Бит.Блог
@@ -157,24 +157,6 @@ circuit...
 Быстрый просмотр
 Сравнение
 В избранное
-Нет в наличии Артикул - GNT-P9206EA
-Коммутатор PoE GNT-P9206EA
-2*100Mbps Uplink ports + 4*100Mbps PoE port
-Ports(1-3)Support IEEE 802.3af/at protocol
-Ports(4)Support IEEE 802.3af/at/bt protocol
-Функция PoE Watchdog AI: Автоматическое обнаружение PoE устройств, автоматическая перезагрузка в случае сбоя.
-1 100 ₽
-В корзину
-Быстрый просмотр
-Сравнение
-В избранное
-Нет в наличии Артикул - M-PS4200-V2
-Коммутатор PoE MATRIX M-PS4200-V2
-2 490 ₽
-В корзину
-Быстрый просмотр
-Сравнение
-В избранное
 Нет в наличии Артикул - PRT-SF-1006P
 Коммутатор PoE PRIORAT PRT-SF-1006P
 4 290 ₽
@@ -208,33 +190,33 @@ Macroscop
 Сравнение
 Перейти к сравнению
 Лидеры продаж
-Коммутатор управляемый PRIORAT PRT-SG-1424M
-14 300 ₽
-Принтер этикеток Xprinter XP-470B (термо, 108мм, USB+COM+LAN, 203dpi, 152мм\с)
-11 100 ₽
 Коммутатор PoE PRIORAT PRT-SF-1226P
 24 900 ₽
-Сканер штриховых кодов БитБук SC-62AWU {2D, ручной, проводной, USB-HID+USB-VCOM}
-6 100 ₽
-Коммутатор PoE PRIORAT PRT-SG-1226P
-32 120 ₽
-Сетевой видеорегистратор Priorat PRT-NVR-16N2-12M-IQ PRO
-12 900 ₽
 IP камера купольная антивандальная Priorat PRT-DM80-F2.8-CA PRO
 21 120 ₽
+Сетевой видеорегистратор Priorat PRT-NVR-16N2-12M-IQ PRO
+12 900 ₽
+Сканер штриховых кодов БитБук SC-60AWU {2D, ручной, проводной, USB-HID+USB-VCOM}
+5 900 ₽
+Коммутатор управляемый PRIORAT PRT-SG-1424M
+14 300 ₽
+Коммутатор PoE PRIORAT PRT-SG-1226P
+32 120 ₽
+Сканер штриховых кодов БитБук SC-62AWU {2D, ручной, проводной, USB-HID+USB-VCOM}
+6 100 ₽
 Сканер штриховых кодов БитБук SC-72ABU {2D, ручной, беспроводной, USB (HID+VCOM)}
 10 200 ₽
 Рекомендуем
 Сетевой видеорегистратор Priorat PRT-NVR-16N2-12M-IQ PRO
 12 900 ₽
-Коммутатор управляемый PRIORAT PRT-SG-1424M
-14 300 ₽
+Сканер штриховых кодов Priorat XB-33AWU {2D, ручной, проводной, USB-HID+USB-VCOM}
+4 000 ₽
 Коммутатор PoE промышленный PRIORAT PRT-SG-1208PI
 14 600 ₽
-Сканер штриховых кодов Priorat XB-33AWU {2D, ручной, проводной, USB-HID+USB-VCOM}
-3 200 ₽
 Коммутатор PoE уличный PRIORAT PRT-SF-1110PO IP65
 9 400 ₽
+Коммутатор управляемый PRIORAT PRT-SG-1424M
+14 300 ₽
 Подбор по параметрам
 Цена, руб.
 Монтаж в стойку 19" RACKMOUNT

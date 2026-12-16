@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2695 everfocus.com · home · https://www.everfocus.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Everfocus | Edge AI Computers, Industrial PCs & AI Cameras
 PRODUCTS
 Products
@@ -258,7 +258,6 @@ Inquiry
 0
 Compare
 0
-Partner Log-in
 E-NEWS SUBSCRIBE
 Inquiry Cart
 total 0

@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · home · https://www.todotelecom.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2725 todotelecom.com · home · https://www.todotelecom.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Material de Telecomunicaciones: CCTV, WiFi, Redes... | Todo Telecom
 965 784 463
 Envío gratuito*
@@ -363,6 +363,7 @@ IVA no incl
 Sonorización
 SONORIZACIÓN
 ALTAVOCES SONORIZACIÓN
+CABLE
 -48%
 CLICKTRONIC
 Cable audio óptico digital de 0.5mts con conector Toslink/Toslink
@@ -745,6 +746,7 @@ Localizador GPS Teltonika FMC230 - 4G LTE Cat 1/2G, GNSS, Bluetooth, entradas co
 Sonorización
 SONORIZACIÓN
 ALTAVOCES SONORIZACIÓN
+CABLE
 Cable audio óptico digital de 0.5mts con conector Toslink/Toslink
 11,51 €
 22,13 €
@@ -794,5 +796,4 @@ HERRAJES
 MANDOS
 Central programable EKSELANS NOVUS PRO ICT - 5 entradas, 32 filtros ultraselectivos....
 404,16 €
-489,00 €
-Antena UH
+489,00

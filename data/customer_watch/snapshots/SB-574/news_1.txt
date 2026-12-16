@@ -1,4 +1,4 @@
-# SB-574 lanberg.pl · news_1 · https://lanberg.eu/news · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-574 lanberg.pl · news_1 · https://lanberg.eu/news · fetched 2026-12-16T13:36:31Z · HTTP 200
 Industry news, blog articles, tips | Lanberg
 Skip to content
 Partner Panel
@@ -62,9 +62,14 @@ Filter by
 News
 Guide
 Blog
-November 30, 2026
-Lanberg Standards and Certifications in Practice
-From rack cabinets and cabling to active devices—learn how technical standards affect the security, compatibility, and reliability of network infrastructure.
+News
+December 16, 2026
+From twisted-pair cable to fiber optics. Nine new products in Lanberg's lineup
+Five new LAN cables and four 19″ RACK fiber optic patch panels. Discover Lanberg’s latest products, which make it easier to build, expand, and organize your network infrastructure.
+News
+December 16, 2026
+From twisted-pair cable to fiber optics. Nine new products in Lanberg's lineup
+Five new LAN cables and four 19″ RACK fiber optic patch panels. Discover Lanberg’s latest products, which make it easier to build, expand, and organize your network infrastructure.
 Blog
 November 30, 2026
 Lanberg Standards and Certifications in Practice
@@ -101,10 +106,6 @@ News
 August 12, 2026
 Lanberg 10" Open Rack - Compact Design, High Functionality
 Compact, open 10-inch rack cabinets for home, office, and small network installations.
-News
-August 10, 2026
-10” IP55 Rack Cabinets for Demanding Installations
-Four sizes designed to meet various installation needs.
 « Previous
 1
 2

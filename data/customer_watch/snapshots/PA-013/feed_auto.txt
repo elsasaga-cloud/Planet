@@ -1,4 +1,8 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-15T21:52:36Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-16T13:36:31Z · HTTP 200
+16.12.2026 10:03:59	SFTP Patch Cat.6A TPE/ LSZH - 5,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-5/sftp-patch-cat-dot-6a-tpe-lszh-5-0-m-sort-10gbit-500mhz-lszh
+16.12.2026 10:01:26	SFTP Patch Cat.6A TPE/ LSZH - 2,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-2/sftp-patch-cat-dot-6a-tpe-lszh-2-0-m-sort-10gbit-500mhz-lszh
+16.12.2026 09:59:35	SFTP Patch Cat.6A TPE/ LSZH - 1,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-1/sftp-patch-cat-dot-6a-tpe-lszh-1-0-m-sort-10gbit-500mhz-lszh
+16.12.2026 09:33:55	ACT Power HUB 3x USB 3x Strøm 1.5 m	https://www.leteng.no/act/ac2425/act-power-hub-3x-usb-3x-str%c3%b8m-1-dot-5-m-2x-usb-c-1x-usb-a-hvit
 15.12.2026 14:56:27	Kramer Cable Retractor - HDMI 4K	https://www.leteng.no/kramer/t-rec-5-hdmi/kramer-cable-retractor-hdmi-4k-max-lengde-1-dot-7-m-35cm-tail
 14.12.2026 12:57:41	Lindy Hybrid MinDisplayPort Kabel - 10 m	https://www.leteng.no/lindy/38480/lindy-hybrid-mindisplayport-kabel-10-m-avtagbare-kontakter-dp1-dot-4-hd-sort
 14.12.2026 12:55:57	Lindy Hybrid MinDisplayPort Kabel - 20 m	https://www.leteng.no/lindy/38481/lindy-hybrid-mindisplayport-kabel-20-m-avtagbare-kontakter-dp1-dot-4-hd-sort
@@ -95,7 +99,3 @@
 25.09.2026 11:38:28	Palmer Passive Microphone Merge Box	https://www.leteng.no/palmer-audio-tools/ptauber/palmer-passive-microphone-merge-box-balanced-unbalanced
 25.09.2026 10:31:48	UTP Patch Cat.6A - 3 m Sort	https://www.leteng.no/act/da3903/utp-patch-cat-dot-6a-3-m-sort-nettverkskabel-slimline-1xrj45-90-ned
 25.09.2026 10:29:56	UTP Patch Cat.6A - 2 m Sort	https://www.leteng.no/act/da4902/utp-patch-cat-dot-6a-2-m-sort-nettverkskabel-slimline-1xrj45-90-opp
-25.09.2026 10:27:04	UTP Patch Cat.6A - 2 m Sort	https://www.leteng.no/act/da3902/utp-patch-cat-dot-6a-2-m-sort-nettverkskabel-slimline-1xrj45-90-ned
-24.09.2026 12:40:09	ZyPer XSE Rack Kit 6RU	https://www.leteng.no/kramer/z4krackxse/zyper-xse-rack-kit-6ru-plass-til-8-xse-enheter
-23.09.2026 10:38:40	Planet Industri EtherCAT Mediakonverter	https://www.leteng.no/planet-technology-corp-dot-/iecc-210r/planet-industri-ethercat-mediakonverter-fiber--gt--kobber-ip30-din-40-75c
-21.09.2026 12:36:28	Palmer Audio USB-C media DI box	https://www.leteng.no/palmer-audio-tools/pspree/palmer-audio-usb-c-media-di-box-usb-c--gt--balanced-xlr

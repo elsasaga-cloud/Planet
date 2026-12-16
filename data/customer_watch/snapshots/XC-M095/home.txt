@@ -1,9 +1,11 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-16T13:36:31Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
 Prodotti Partners Mercati Eventi e News Azienda
 Richiedi un preventivo
+Season’s Greetings
+I nostri uffici saranno chiusi dal 24 dicembre 2026 al 3 gennaio 2027
 Soluzioni Embedded per Edge Computing
 GOMA ELETTRONICA SPA è l'azienda leader di soluzioni edge computing avanzate per i mercati dell'aerospazio, della difesa navale e terrestre, dei trasporti e dell'industria.
 Esplora il catalogo Contattaci
@@ -125,7 +127,7 @@ Server e Workstation Rugged 88
 Computer Embedded 132
 Server, Workstation e PC Industriali 108
 Server e Workstation Rugged 88
-496 prodotti →
+498 prodotti →
 HMI e Panel PC
 Monitor industriali e rugged, panel PC, tastiere, consolle e cassetti KVM da rack.
 Monitor Industriali 197

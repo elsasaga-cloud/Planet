@@ -1,4 +1,4 @@
-# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Industrial Automation & Data Communication Distributor | eWorld
 Easy World Automation L.L.C
 Partners 0
@@ -45,7 +45,7 @@ PT-G7828 Series 7
 PWR (Power Modules) Series 0
 EDS-828 Series 3
 PoE Switches 2
-EDS-4000/G4000 Series 44
+EDS-4000A/4000B/G4000 Series 44
 EDS-G205A Series 0
 EDS-G512E Series 4
 EDS-P206A Series 0
@@ -232,13 +232,13 @@ Current Loop Converters 3
 Ethernet Media Converters 10
 Fiber Optic Modems 11
 Protocol Converters 1
-Serial Converters and Repeaters 10
+Serial Converters and Repeaters 11
 Modems 33
 Fiber Optic Modems 11
-ISDN Modems 3
+ISDN Modems 5
 Leased Line / PSTN Modems 6
 Multidrop Modems 9
-Short Haul Modems 3
+Short Haul Modems 4
 Ethernet Switches 238
 Managed 238
 POE 60
@@ -246,7 +246,7 @@ Unmanaged 37
 Routers 117
 Broadband DSL Routers 9
 Layer 3 Switches 55
-Wireless Routers 58
+Wireless Routers 59
 Accessories 124
 Cables and Antennas 49
 Cables and Antennas for GSM Modems 9
@@ -262,7 +262,7 @@ Extenders 20
 Managed 14
 Point-to-Point 6
 Wireless 89
-Wireless Routers 58
+Wireless Routers 59
 WLAN 57
 BEIJER 0
 Cloud VPN gateway 4
@@ -536,4 +536,4 @@ Q-Series 0
 DC/DC Converter 3
 DIN-rail Power Supplies for 1-phase Systems 22
 DIN-Rail Power Supplies for 3-phase Systems 9
-DeviceNet Power Supply 
+DeviceNet Power 

@@ -1,4 +1,4 @@
-# SB-801 aurcore.net · home · https://www.aurcore.net/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-801 aurcore.net · home · https://www.aurcore.net/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 AurCore Technology
 About Us
 Solutions
@@ -60,7 +60,7 @@ AurCore provides a zero-loss, high-radix networking foundation purpose-built for
 Data Center Networks
 AurCore provides a high-density, open networking foundation engineered for the demands of modern hyperscale and enterprise data centers. By delivering a scalable, high-bandwidth fabric, we eliminate connectivity bottlenecks and lower the total cost of ownership (TCO) for your digital infrastructure.
 Enterprise Networks
-AurCore delivers a secure, L3-intelligent foundation for modern campus environments. We provide seamless 1G, 2.5G, and 10G connectivity optimized for high-density IoT, Wi-Fi 7, and hybrid work.
+AurCore delivers a secure, L3-intelligent foundation for modern campus, healthcare, and government & enterprise environments. We provide seamless 1G, 2.5G, and 10G connectivity optimized for high-density IoT, Wi-Fi 7, and hybrid work.
 Industrial Networks
 AurCore delivers a rugged, deterministic networking foundation purpose-built for the transition to Industrial AI. We provide unbreakable 1G/10G connectivity from the factory floor to the control room, managed via our unified ACC Cloud or ACN On-Prem platforms.
 AurCore AES8001 400G Data Center Switch

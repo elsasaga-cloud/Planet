@@ -1,4 +1,4 @@
-# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Nhà phân phối sỉ & lẻ thiết bị công nghệ - Phương Dung Telecom
 Giới thiệu
 Tin tức
@@ -10,6 +10,7 @@ Kiểm tra đơn hàng
 Đăng ký
 Đăng nhập
 Tất cả các danh mục
+Phụ kiện ô tô
 Camera Quan Sát
 Báo Cháy, Báo Trộm
 Thiết bị kiểm soát
@@ -33,6 +34,7 @@ Hotline tư vấn
 0989865766
 Giờ làm việc:  - 17h30
 Danh mục sản phẩm
+Phụ kiện ô tô
 Camera Quan Sát
 TIANDY
 ĐẦU GHI TIANDY
@@ -41,6 +43,7 @@ Kbvision
 Camera Kbvision
 Đầu ghi Kbvision
 Hikvision
+CAMERA WIFI
 Camera Hikvision
 Đầu ghi Hikvision
 Dahua
@@ -62,6 +65,7 @@ Unv
 Camera Unv
 Đầu ghi Unv
 Hdparagon
+CAMERA WIFI
 Camera Hdparagon
 Đầu ghi Hdparagon
 TPLINK
@@ -162,6 +166,9 @@ Hội nghị truyền hình
 Máy định vị GPS
 Bộ đàm
 Thiết Bị Mạng
+Tường lửa
+Access Point
+Router
 MASTER CABLE
 ARUBA
 ZTE
@@ -219,6 +226,7 @@ Mua trả góp
 Trang chủ
 Giới thiệu
 Sản phẩm
+Phụ kiện ô tô
 Camera Quan Sát
 TIANDY
 ĐẦU GHI TIANDY
@@ -227,6 +235,7 @@ Kbvision
 Camera Kbvision
 Đầu ghi Kbvision
 Hikvision
+CAMERA WIFI
 Camera Hikvision
 Đầu ghi Hikvision
 Dahua
@@ -248,6 +257,7 @@ Unv
 Camera Unv
 Đầu ghi Unv
 Hdparagon
+CAMERA WIFI
 Camera Hdparagon
 Đầu ghi Hdparagon
 TPLINK
@@ -348,6 +358,9 @@ Hội nghị truyền hình
 Máy định vị GPS
 Bộ đàm
 Thiết Bị Mạng
+Tường lửa
+Access Point
+Router
 MASTER CABLE
 ARUBA
 ZTE
@@ -405,6 +418,7 @@ Tin tức
 Tuyển dụng
 Download
 Liên hệ
+Phụ kiện ô tô
 Camera Quan Sát
 TIANDY
 ĐẦU GHI TIANDY
@@ -413,6 +427,7 @@ Kbvision
 Camera Kbvision
 Đầu ghi Kbvision
 Hikvision
+CAMERA WIFI
 Camera Hikvision
 Đầu ghi Hikvision
 Dahua
@@ -434,6 +449,7 @@ Unv
 Camera Unv
 Đầu ghi Unv
 Hdparagon
+CAMERA WIFI
 Camera Hdparagon
 Đầu ghi Hdparagon
 TPLINK
@@ -534,6 +550,9 @@ Hội nghị truyền hình
 Máy định vị GPS
 Bộ đàm
 Thiết Bị Mạng
+Tường lửa
+Access Point
+Router
 MASTER CABLE
 ARUBA
 ZTE
@@ -582,28 +601,27 @@ Cáp đồng trục
 Nguồn
 Bộ test camera
 Hàng Thanh Lý
+Mã giảm giá
+Xem thêm
+Mã giảm giá
+50K
+Mã: 5BNKRK
+Lấy mã
+Đơn giá tối thiểu: 699K
+Hiệu lực đến 16/12/2026
+Mã giảm giá
+80K
+Mã: IEPHG
+Lấy mã
+Đơn giá tối thiểu: 1 Triệu 200 K
+Hiệu lực đến 16/12/2026
+Mã giảm giá
+70K
+Mã: Q9TSRX
+Lấy mã
+Đơn giá tối thiểu: 1 Triệu
+Hiệu lực đến 16/12/2026
 CÔNG TY TNHH VIỄN THÔNG PHƯƠNG DUNG
-Khuyến mãi Bắt đầu sau
-04 : 45 : 29
-Giờ vàng -16/12/2026
-Sắp diễn ra
-Giờ vàng -16/12/2026
-Sắp diễn ra
-Giờ vàng -16/12/2026
-Sắp diễn ra
-Giờ vàng -16/12/2026
-Sắp diễn ra
-Tất cả
--60%
-- 5 cổng Gigabit 10/100/1000M
-- Chuyển tiếp tốc độ dây không chặn, IEEE 802.3x
-- Unmanaged, cắm là chạy, không cần cấu hình
-- Không quạt, vỏ nhựa chống cháy, tiêu thụ điện thấp
-- Bảo hành 24 tháng
-ONV H3005S – Switch Mạng 5 Cổng 10/100/1000M, Gigabit, Unmanaged, Không Quạt, Vỏ Nhựa
-139.000 đ
-350.000 đ
-Số lượng còn lại 120
 Sản phẩm bán chạy
 Sản phẩm nổi bật
 Sản phẩm khuyến mãi
@@ -616,6 +634,30 @@ Dahua
 Uniarch
 Xem thêm
 -56%
+Camera IP bán cầu Hikvision DS-2CD1121G2H-LIU 2MP
+Đã bán
+0
+770.000 đ
+1.750.000 đ
+-56%
+Camera WiFi Hikvision DS-2CV1021G0-IDW1-NF 2MP
+Đã bán
+0
+715.000 đ
+1.625.000 đ
+-56%
+Camera WiFi HDParagon HDS-2021IRAW-D 2MP 4mm
+Đã bán
+0
+770.000 đ
+1.750.000 đ
+-56%
+Camera IP Dahua DH-IPC-HDW1230T2-A 2MP Mic
+Đã bán
+0
+638.000 đ
+1.450.000 đ
+-56%
 Camera IP Hikvision DS-2CD1321G2H-LIU 2MP PoE
 Đã bán
 0
@@ -627,30 +669,6 @@ Camera WiFi Tapo C220 giám sát
 0
 517.000 đ
 1.175.000 đ
--56%
-Đầu ghi Kbvision KX-A8124N2-VN
-Đã bán
-0
-511.500 đ
-1.162.500 đ
--56%
-Camera WiFi PT Dahua DH-P3AS-PV ngoài trời
-Đã bán
-0
-803.000 đ
-1.825.000 đ
--56%
-Camera IP Dahua DH-IPC-B1E29-A-IL-VN
-Đã bán
-0
-693.110 đ
-1.575.250 đ
--54%
-Camera IP Dahua DH-IPC-HFW1230TL2-A có dây
-Đã bán
-0
-657.800 đ
-1.425.000 đ
 Báo Cháy, Báo Trộm
 Hochiki
 Kawasan
@@ -802,6 +820,12 @@ Uniarch
 Totolink
 Tplink
 Xem thêm
+-56%
+Switch PoE TP-Link LS109P 8 cổng 63W camera
+Đã bán
+0
+577.500 đ
+1.312.500 đ
 -60%
 Đầu chia LAN 1 ra 2 VR-RJ45-1IN2
 Đã bán
@@ -832,12 +856,6 @@ Cáp điện thoại ngầm Saicom 20x2x0.5 cho mạng
 0
 64.152 đ
 145.800 đ
--56%
-Cáp điện thoại ngầm Saicom 10x2x0.5 cho mạng
-Đã bán
-0
-38.016 đ
-86.400 đ
 Thiết bị công nghệ
 Uniarch
 Kawasan
@@ -890,6 +908,12 @@ Cáp viễn thông
 Thẻ nhớ
 Nguồn
 Xem thêm
+-56%
+Nguồn PoE+ UniFi U-PoE+ 30W 48V Gigabit
+Đã bán
+0
+660.000 đ
+1.500.000 đ
 -57%
 Tủ switch 300x220x120 (30x22x12cm)
 Đã bán
@@ -920,10 +944,6 @@ CHÂN ĐẾ LẮP CAMERA CO GIÃN THẲNG 30-60CM - SIÊU CHẮC CHẮN & LINH H
 13
 182.520 đ
 421.200 đ
-Bộ Lưu Điện Santak C10KS‑LCD
-Đã bán
-40
-Liên hệ
 Hàng Thanh Lý
 Xem thêm
 Liên kết với chúng tôi
@@ -963,4 +983,4 @@ Website: https://www.phuongdung.com
 Người Đại Diện Pháp Luật: Văn Đức Phương. GCNĐKDN số: 0315321631. Ngày Cấp: 10/04/2024 Nơi Cấp: SKH&ĐT TPHCM.
 Số tài khoản ngân hàng: 3018817 - Ngân hàng TMCP Á Châu (ACB) - Chủ tài khoản: CÔNG TY TNHH VIỄN THÔNG PHƯƠNG DUNG
 Danh Sách Hãng Camera quan sát : Camera Vantech | Camera HIKVision | Camera Dahua | Camera KBVision | Camera USVISION | Afiri | Camera UNV | Camera Uniarch | Camera avtech | Camera ebitcam | Camera e zviz | Camera imou
-Copyright 2019 © Phuong Dung Telecom. All Rights Reserved.
+Cop

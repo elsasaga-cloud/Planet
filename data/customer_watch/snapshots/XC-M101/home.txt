@@ -1,4 +1,4 @@
-# XC-M101 Autic System AS · home · https://www.autic.no/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M101 Autic System AS · home · https://www.autic.no/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Automasjonsutstyr & programvare - Autic System AS
 Hopp rett til innholdet
 Logg Inn
@@ -61,7 +61,7 @@ NR500-S5G-A502533
 Marine
 Xedge15, X6425, DNV
 15,6″ Panel PC med 4xLAN, 2xDP, DNV typegodkjent
-9 på lager
+8 på lager
 XE715FAA0UW0001
 Kommende aktiviteter
 Se alle

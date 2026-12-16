@@ -1,4 +1,4 @@
-# SB-659 entpa.com.tr · home · https://entpa.com.tr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-659 entpa.com.tr · home · https://entpa.com.tr/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 ENTPA Elektronik
 select your language:
 ENTPA Elektronik
@@ -41,4 +41,4 @@ ENTPA bir ENTES kuruluşudur.
 © Entpa Elektronik 2013. Tüm hakları saklıdır.
 web tasarım: easyasnet
 v.r.3.3.7 (user ip:
-20.59.239.20)
+20.169.113.180)

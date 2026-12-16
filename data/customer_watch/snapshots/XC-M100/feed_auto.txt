@@ -1,4 +1,4 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-16T13:36:31Z · HTTP 200
 15.12.2026 08:44:01	Hirschmann BOBCAT 10xFE, 8xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-1000s2s2-03/hirschmann-bobcat-10xfe-8xtx-2xsc-brs20-1000s2s2-ttcwx9hhseaxx-dot-x-dot-xx
 15.12.2026 08:40:08	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600s2s2-06/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600s2s2-ttcwx9hhseaxx-dot-x-dot-xx
 15.12.2026 08:37:00	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2130-03/grs2000-ethernet-switch-grs2130-gf8f8-l0000-a00-skkv9hge2s99

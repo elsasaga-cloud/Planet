@@ -1,4 +1,4 @@
-# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-16T13:36:31Z · HTTP 200
 2026-12-15T06:00:39+00:00	Basamağı PLC Simulator ile test edin | AeroDiagram PLC 03	https://www.youtube.com/watch?v=l3rcodkm9II
 2026-12-12T14:00:45+00:00	Tag Table ve ilk Ladder basamağı | Adım Adım AeroDiagram 02	https://www.youtube.com/watch?v=MjcY6NNrxx0
 2026-12-10T14:15:44+00:00	Proje kurun, ilk POU bloğunu ekleyin | Adım Adım AeroDiagram 01	https://www.youtube.com/watch?v=MEC4VSN_8xA

@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-12-15T21:52:36Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · news_1 · https://www.absolon.cz/aktuality · fetched 2026-12-16T13:36:31Z · HTTP 200
 Aktuality | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -29,6 +29,11 @@ Kontakty
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
 Domů Aktuality
 Aktuality
+Kyberbezpečnost: Suprema BioStation 3 a BioEntry W3 mají certifikaci CE RED
+12/16/26
+Přinášíme přehled certifikace CE RED pro přístupové terminály Suprema BioStation 3 a BioEntry W3.
+➡️ Přečtěte si, jak společnosti Suprema nahlásit bezpečnostní zranitelnost nebo incident v rámci CRA.
+Celá zpráva
 Vánoční otevírací doba poboček ALARM ABSOLON 2026
 12/08/26
 Plánujete si před Vánoci vyzvednout objednávku nebo se u nás zastavit mezi svátky?
@@ -72,11 +77,6 @@ Celá zpráva
 Podzimní slevy Hikvision
 09/01/26
 Využijte zářijové promo na vybrané ústředny, kity a klávesnice Hikvision AX PRO a AX Hybrid PRO a pořiďte klíčové komponenty moderních zabezpečovacích systémů za zvýhodněné ceny od 2. 9. do 30. 9. 2026.
-➡️ Přečtěte si více informací o akci.
-Celá zpráva
-Velká letní akce na produkty Hikvision
-08/05/26
-Využijte jedinečné letní nabídky na vybrané produkty Hikvision. Od 5. 8. do 31. 8. 2026 získáte oblíbené IP kamery. Akce platí pouze do vyprodání zásob.
 ➡️ Přečtěte si více informací o akci.
 Celá zpráva
 Strana 1 2 3 ... 37

@@ -1,4 +1,4 @@
-# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-1689 abovenet.com.br · feed_auto · https://abovenet.com.br/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Tue, 15 Dec 2026 14:36:29 +0000	Bridgemeter: normalização e orquestração inteligente para osmose reversa	https://abovenet.com.br/blog-geral/normalizacao-dados-osmose-reversa/
 Mon, 16 Nov 2026 13:30:46 +0000	BridgePTT: como a comunicação inteligente amplia a segurança das equipes de campo	https://abovenet.com.br/blog-geral/bridgeptt-homem-ao-chao-seguranca-equipes-de-campo/
 Fri, 21 Aug 2026 18:06:17 +0000	BridgePTT: a evolução da comunicação para operações críticas	https://abovenet.com.br/blog-geral/bridgeptt-a-evolucao-da-comunicacao-para-operacoes-criticas/

@@ -1,4 +1,4 @@
-# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 PoEWit: Everyday lights that react.
 Skip to content Products
 Solutions
@@ -24,7 +24,7 @@ Adaptive Lighting Perimeter Security Parking Lot Security License Plate Capture 
 Resources Learn
 How It Works Compare Technology & Savings Glossary
 Build & Install
-Get Started Wiring & Power Integration Guides Data Sheets & Manuals API
+Get Started Wiring & Power Integration Guides & Drivers Data Sheets & Manuals API
 News
 Blog
 Trust
@@ -204,4 +204,4 @@ PoEWit Platform Groups, schedules and remote control in one app.
 Integrations Verkada, Rhombus, Eagle Eye, Control4 and more, plus alarm panels and sensors through the IP-1.
 PoEWit API Open to any account holder. Control any light from your own software.
 Indoor Lighting
-Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dimming, motion and daylight every day, and any of them c
+Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dimming, motion and daylight every day, and any

@@ -1,4 +1,4 @@
-# SC-2510 getfort.com · news_1 · https://getfort.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2510 getfort.com · news_1 · https://getfort.com/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 Aktualności | Getfort
 O marce
 Aktualności
@@ -55,10 +55,34 @@ Przydatne linki
 O marce
 Realizacje
 Gdzie kupić
-Polityka prywatności
+Polityka prywatności i cookies
 Kontakt
+Ustawienia cookies
 Masz pytania?
 Skontaktuj się z nami!
 kontakt@getfort.com
 Podziel się z nami swoją opinią!
 Napisz do nas na: kontakt@getfort.com
+Pliki cookies
+Strona używa plików cookies niezbędnych do działania i do ochrony formularza przed spamem. Inne, np. statystyczne, włączymy tylko za Twoją zgodą. Wybór możesz zmienić w każdej chwili w stopce strony („Ustawienia cookies”).
+Funkcjonalne
+Zawsze aktywne
+Przechowywanie lub dostęp do danych technicznych jest ściśle konieczny do uzasadnionego celu umożliwienia korzystania z konkretnej usługi wyraźnie żądanej przez subskrybenta lub użytkownika, lub wyłącznie w celu przeprowadzenia transmisji komunikatu przez sieć łączności elektronicznej.
+Preferencje
+Przechowywanie lub dostęp techniczny jest niezbędny do uzasadnionego celu przechowywania preferencji, o które nie prosi subskrybent lub użytkownik.
+Statystyka
+Przechowywanie techniczne lub dostęp, który jest używany wyłącznie do celów statystycznych.
+Przechowywanie techniczne lub dostęp, który jest używany wyłącznie do anonimowych celów statystycznych. Bez wezwania do sądu, dobrowolnego podporządkowania się dostawcy usług internetowych lub dodatkowych zapisów od strony trzeciej, informacje przechowywane lub pobierane wyłącznie w tym celu zwykle nie mogą być wykorzystywane do identyfikacji użytkownika.
+Marketing
+Przechowywanie lub dostęp techniczny jest wymagany do tworzenia profili użytkowników w celu wysyłania reklam lub śledzenia użytkownika na stronie internetowej lub na kilku stronach internetowych w podobnych celach marketingowych.
+Zarządzaj opcjami
+Zarządzaj serwisami
+Zarządzaj {vendor_count} dostawcami
+Przeczytaj więcej o tych celach
+Akceptuję
+Odrzucam
+Zobacz preferencje
+Zapisz preferencje
+Zobacz preferencje
+{title}
+Zarządzaj zgodą

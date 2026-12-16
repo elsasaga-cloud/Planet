@@ -1,4 +1,4 @@
-# SB-446 amatek.su · sitemap · https://amatek.su/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-446 amatek.su · sitemap · https://amatek.su/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 2026-12-16	https://amatek.su
 2026-12-16	https://amatek.su/catalog
 2026-12-16	https://amatek.su/productlist/new

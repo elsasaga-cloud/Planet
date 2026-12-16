@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -23,7 +23,7 @@ Back Point-to-Point (227) Point-to-Multipoint (211)
 Wi-Fi
 Back Indoor Access Points (172) Outdoor Access Points (43) Wi-Fi Accessories (24)
 Networking
-Back Switches (350) Routers & Gateways (168) SFP & Transceivers (123) Controllers (7) Remote Management (3) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
+Back Switches (350) Routers & Gateways (169) SFP & Transceivers (123) Controllers (7) Remote Management (3) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
 Cellular & LTE
 Back LTE/5G Routers & Gateways (214) Cellular Modems & Cards (21) Cellular Accessories (175)
 Power & PoE

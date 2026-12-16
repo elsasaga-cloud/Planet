@@ -1,4 +1,4 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 oeMarket.com
 Top
 My products
@@ -94,77 +94,76 @@ Single Mode Optical Fiber Patch Cord - G657 Fiber
 ITU.T G 657 fibers are co...
 Price: US$7.59
 Add to Cart Details
--8%
-Optical Fiber Polarization Controller
-This polarization controller has three adjustable paddles to indu...
-Price: US$195.00 US$179.00
+-7%
+1310nm DFB MQW Laser - High Power Analog Module
+This 1310 nm DFB laser is a specially designed laser module for h...
+Price: US$495.00 US$459.00
+Add to Cart Details
+-6%
+1625nm DFB Laser Diode - Coaxial Pigtailed
+1625nm wavelength has been increasingly becoming an important wav...
+Price: US$339.00 US$319.00
 Add to Cart Details
 -5%
 1x3 Triplexer WDM Couplers for FTTH
 1x3 triplexer WDM coupler is designed for the "triple-play&q...
 Price: US$124.90 US$119.00
 Add to Cart Details
--12%
-980nm Pump Laser Diode Protection Filter
-980nm pump laser diode protector is a specially designed band-sto...
-Price: US$169.00 US$149.00
+Pigtailed PIN Photodetector - 2GHz
+Price: US$22.99
 Add to Cart Details
-WDM Coupler 1480/1550nm - Fused Fiber
-Price: US$54.99
+Polarization Beam Combiner or Splitter - 1310/1480/1550/1064nm
+-9%
+Price: US$319.00 US$289.00
 Add to Cart Details
 PM DWDM Single Channel Filter
 -9%
 Price: US$340.00 US$310.00
 Add to Cart Details
-PM Tap Coupler and Power Monitor
--8%
-Price: US$389.00 US$359.00
-Add to Cart Details
 See all Popular
-Opto-Mechanical Optical Fiber Switch Module - 1xN
--18%
-Price: US$795.00 US$650.00
-Add to Cart Details
-Handheld Visual Fiber Fault Finder
--20%
-Price: US$235.00 US$189.00
-Add to Cart Details
 Polarization Maintaining Isolator - 1064nm
 -16%
 Price: US$309.00 US$259.00
 Add to Cart Details
+Optical Fiber Circulator - Polarization Insensitive
+-28%
+Price: US$179.00 US$129.00
+Add to Cart Details
+40-Channel 100GHz Athermal AWG Module
+-23%
+Price: US$1,680.00 US$1,290.00
+Add to Cart Details
 See all Specials
-Multimode Optical Fiber - 62.5/125 or 50/125
-Compared to single mode optical fiber, multimode optical fiber ha ...
-980nm Pump Laser Diode Protection Filter
--12%
-980nm laser diode is probably the most expensive component in an ...
-Opto-Mechanical Optical Fiber Switch Module - 1xN
--18%
-MEMS stands for Micro-Electro-Mechanical Systems.
-MEMS techno ...
-10Gb/s Surface-Mount PIN/TIA Detector
-10Gbps PIN-TIA has important role in today\'s ever growing fast o ...
+WDM Coupler 980/1550nm - Fused Fiber
+-6%
+Corning's HI 1060 Flex fiber was specially designed to make fused ...
+Silicon Photodiode - 650nm
+Silicon photodiode is made from a single crystal Si wafer. The ba ...
 Fiber Optical Mux Demux Module - DWDM 100GHz
 -9%
 DWDM stands for dense wavelength division multiplexing.
 WDM is ...
-Mini Broadband ASE Light Source
--14%
-ASE stands for amplified spontaneous emission. When a gain medium ...
-1310nm DFB MQW Laser - High Power Analog Module
--7%
-MQW stands for Multi-Quantum Well.
-Quantum well laser diode is ...
-Optical Fiber Bragg Gratings
--23%
-Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
-1310nm or 1550nm DFB Laser - Coaxial Pigtail
--20%
-\"DFB\" here means distributed feedback.
-DFB laser diode is an ...
-Silicon Photodiode - 650nm
-Silicon photodiode is made from a single crystal Si wafer. The ba ...
+980nm Pump Laser Diode Protection Filter
+-12%
+980nm laser diode is probably the most expensive component in an ...
+Erbium Doped Fiber Amplifier - Mini Module
+Erbium Doped Fiber Amplifier - EDFA
+Optical fiber amplifier is ...
+Optical Fiber Mirror - Faraday Rotator - Polarization Insensitive or PM
+-9%
+Faraday rotator is a device that exploits the magnetic optical ef ...
+ASE Light Source - C+L Bands
+This instrument is a solid-built and very robust bench top produc ...
+1x2/2x2 Single Mode Wideband Optical Couplers
+-18%
+Fused fiber couplers
+Fused fiber coupler is one of the lowest- ...
+1610nm Laser and 1550nm PIN Diode Assembly for PON
+1550nm PIN photodiode and 1610nm laser diode assembly is often us ...
+Opto-Mechanical Optical Fiber Switch Module - 1xN
+-18%
+MEMS stands for Micro-Electro-Mechanical Systems.
+MEMS techno ...
 See all Reviews
 Extra Discount
 Instant 5% off (orders>USD1000)

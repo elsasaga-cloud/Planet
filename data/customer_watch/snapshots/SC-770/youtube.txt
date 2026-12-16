@@ -1,4 +1,6 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-16T13:36:31Z · HTTP 200
+2026-12-16T10:43:16+00:00	Dlaczego LoRaWAN jest kluczowy dla EPBD? Relacja z LoRaWAN Day	https://www.youtube.com/shorts/6ubHGuGlxZs
+2026-12-16T09:00:11+00:00	Kondycjoner sygnałów Dataforth: czym jest i gdzie chroni sprzęt?	https://www.youtube.com/watch?v=b7KhVI9wTk0
 2026-12-15T09:19:12+00:00	Bramka Moxa MGate MB3000-G2: diagnostyka Modbus, cyberbezpieczeństwo i migracja	https://www.youtube.com/watch?v=mRDkKjGdhT4
 2026-12-09T12:10:26+00:00	Lokalne AI w przemyśle: relacja z Local AI Day 2026 w Elmark	https://www.youtube.com/watch?v=cgN7t-Eqcmc
 2026-12-08T11:43:40+00:00	Lokalne AI: wyciągasz kabel i pracujesz dalej	https://www.youtube.com/shorts/BLqaNbMYecs
@@ -12,5 +14,3 @@
 2026-11-26T11:02:33+00:00	Prąd rozruchowy zasilacza LED: skąd się bierze?	https://www.youtube.com/shorts/RfWk8ueWSLE
 2026-11-26T08:30:32+00:00	Jak zabezpieczyć sieć OT farmy fotowoltaicznej i magazynu energii?	https://www.youtube.com/watch?v=p-NlYYYEgkA
 2026-11-26T07:15:07+00:00	Serwo zamiast falownika: stabilne niskie obroty	https://www.youtube.com/shorts/-zcVjuMklvU
-2026-11-25T11:06:15+00:00	Tryb RealCOM w NPort 6000 G2: wirtualny port COM krok po kroku	https://www.youtube.com/watch?v=Vsq79BtyxtI
-2026-11-25T10:46:15+00:00	Serwery portów szeregowych: 3 luki bezpieczeństwa	https://www.youtube.com/shorts/ab1J0PxKcbg

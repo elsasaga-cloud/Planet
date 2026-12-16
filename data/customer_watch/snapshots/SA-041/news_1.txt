@@ -1,4 +1,4 @@
-# SA-041 lightoptics.pl · news_1 · https://fibermarkt.com/pl/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SA-041 lightoptics.pl · news_1 · https://fibermarkt.com/pl/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 administrator
 Sklep nie będzie działał poprawnie w przypadku wyłączenia obsługi plików cookies.
 Język Język:

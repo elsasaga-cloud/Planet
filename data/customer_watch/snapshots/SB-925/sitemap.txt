@@ -1,4 +1,4 @@
-# SB-925 MIRAE SIGNAL CO.,LTD · sitemap · http://miraesignal.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-925 MIRAE SIGNAL CO.,LTD · sitemap · http://miraesignal.com/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 	https://www.miraesignal.com/
 	https://www.miraesignal.com/company
 	https://www.miraesignal.com/company/history
@@ -19,18 +19,18 @@
 	https://www.miraesignal.com/cat/mas-switch
 	https://www.miraesignal.com/cat/power-supply
 	https://www.miraesignal.com/cat/network-switch
-	https://www.miraesignal.com/cat/optical
 	https://www.miraesignal.com/cat/media-converter
+	https://www.miraesignal.com/cat/wireless
 	https://www.miraesignal.com/cat/outdoor-ap
 	https://www.miraesignal.com/cat/mas-wireless
 	https://www.miraesignal.com/cat/optical-switch
+	https://www.miraesignal.com/cat/optical
 	https://www.miraesignal.com/cat/patch-cord
-	https://www.miraesignal.com/cat/wireless
 	https://www.miraesignal.com/cat/mas-optical
 	https://www.miraesignal.com/cat/datalink
-	https://www.miraesignal.com/cat/cctv-iot
 	https://www.miraesignal.com/cat/security-switch
 	https://www.miraesignal.com/cat/accessory
+	https://www.miraesignal.com/cat/cctv-iot
 	https://www.miraesignal.com/solution/public-cctv
 	https://www.miraesignal.com/solution/industrial
 	https://www.miraesignal.com/solution/transport
@@ -126,75 +126,73 @@
 2026-10-18	https://www.miraesignal.com/product/MC1000-SWL20B
 2026-10-18	https://www.miraesignal.com/product/MC1000-SWL40A
 2026-10-18	https://www.miraesignal.com/product/MC1000-SWL40B
-2026-10-18	https://www.miraesignal.com/product/SFP-100T01
-2026-10-18	https://www.miraesignal.com/product/SFP-LCM05
-2026-10-18	https://www.miraesignal.com/product/SFP-LCM2
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS20
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS40
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS80
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS100
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWA20
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWB20
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWA40
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWB40
-2026-10-18	https://www.miraesignal.com/product/SFP-LCM05HP
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS20HP
-2026-10-18	https://www.miraesignal.com/product/SFP-LCM2H
-2026-10-18	https://www.miraesignal.com/product/SFP-LCS20H
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWA20H
-2026-10-18	https://www.miraesignal.com/product/SFP-LCSWB20H
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GMM2C-SR03
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-LR20
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-ER40-1310
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-ER40
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-ZR80
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW10
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW20
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW40L
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW40H
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW80
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-DW40
-2026-10-18	https://www.miraesignal.com/product/SFP%2B10GSM2C-DW80
-2026-10-18	https://www.miraesignal.com/product/XFP-10GSM2C-SR05
-2026-10-18	https://www.miraesignal.com/product/XFP-10GSM2C-LR20
-2026-10-18	https://www.miraesignal.com/product/XFP-10GSM2C-ER40
-2026-10-18	https://www.miraesignal.com/product/XFP-10GSM2C-ZR80
-2026-10-18	https://www.miraesignal.com/product/SFP%2B-BIDI20
-2026-10-18	https://www.miraesignal.com/product/SFP%2B-BIDI40
-2026-10-18	https://www.miraesignal.com/product/SFP%2B-BIDI60
-2026-10-18	https://www.miraesignal.com/product/XFP-SM-BIDI20
-2026-10-18	https://www.miraesignal.com/product/XFP-SM-BIDI40
-2026-10-18	https://www.miraesignal.com/product/XFP-SM-BIDI60
-2026-10-18	https://www.miraesignal.com/product/SFP-25GMM-SR01
-2026-10-18	https://www.miraesignal.com/product/SFP-25GSM-SR10
-2026-10-18	https://www.miraesignal.com/product/QSFP-40GSM-SR03
-2026-10-18	https://www.miraesignal.com/product/QSFP-40GSM-LR10
-2026-10-18	https://www.miraesignal.com/product/QSFP-40GSM-ER30
-2026-10-18	https://www.miraesignal.com/product/LC-LC-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-LC-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/SC-SC-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/SC-SC-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/ST-ST-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/ST-ST-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-SC-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-SC-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-ST-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-ST-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/SC-ST-MM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/SC-ST-SM%203M%202C
-2026-10-18	https://www.miraesignal.com/product/LC-MM-JC
-2026-10-18	https://www.miraesignal.com/product/LC-SM-JC
-2026-10-18	https://www.miraesignal.com/product/SC-MM-JC
-2026-10-18	https://www.miraesignal.com/product/SC-SM-JC
-2026-10-18	https://www.miraesignal.com/product/ST-MM-JC
-2026-10-18	https://www.miraesignal.com/product/ST-SM-JC
+2026-12-16	https://www.miraesignal.com/product/SFP-100T01
+2026-12-16	https://www.miraesignal.com/product/SFP-LCM05
+2026-12-16	https://www.miraesignal.com/product/SFP-LCM2
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS20
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS40
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS80
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS100
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWA20
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWB20
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWA40
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWB40
+2026-12-16	https://www.miraesignal.com/product/SFP-LCM05HP
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS20HP
+2026-12-16	https://www.miraesignal.com/product/SFP-LCM2H
+2026-12-16	https://www.miraesignal.com/product/SFP-LCS20H
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWA20H
+2026-12-16	https://www.miraesignal.com/product/SFP-LCSWB20H
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GMM2C-SR03
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-LR20
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-ER40-1310
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-ER40
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-ZR80
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW10
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW20
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW40L
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW40H
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-CW80
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-DW40
+2026-12-16	https://www.miraesignal.com/product/SFP%2B10GSM2C-DW80
+2026-12-16	https://www.miraesignal.com/product/XFP-10GSM2C-SR05
+2026-12-16	https://www.miraesignal.com/product/XFP-10GSM2C-LR20
+2026-12-16	https://www.miraesignal.com/product/XFP-10GSM2C-ER40
+2026-12-16	https://www.miraesignal.com/product/XFP-10GSM2C-ZR80
+2026-12-16	https://www.miraesignal.com/product/SFP%2B-BIDI20
+2026-12-16	https://www.miraesignal.com/product/SFP%2B-BIDI40
+2026-12-16	https://www.miraesignal.com/product/SFP%2B-BIDI60
+2026-12-16	https://www.miraesignal.com/product/XFP-SM-BIDI20
+2026-12-16	https://www.miraesignal.com/product/XFP-SM-BIDI40
+2026-12-16	https://www.miraesignal.com/product/XFP-SM-BIDI60
+2026-12-16	https://www.miraesignal.com/product/SFP-25GMM-SR01
+2026-12-16	https://www.miraesignal.com/product/SFP-25GSM-SR10
+2026-12-16	https://www.miraesignal.com/product/QSFP-40GSM-SR03
+2026-12-16	https://www.miraesignal.com/product/QSFP-40GSM-LR10
+2026-12-16	https://www.miraesignal.com/product/QSFP-40GSM-ER30
+2026-12-16	https://www.miraesignal.com/product/LC-LC-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-LC-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/SC-SC-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/SC-SC-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/ST-ST-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/ST-ST-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-SC-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-SC-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-ST-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-ST-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/SC-ST-MM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/SC-ST-SM%203M%202C
+2026-12-16	https://www.miraesignal.com/product/LC-MM-JC
+2026-12-16	https://www.miraesignal.com/product/LC-SM-JC
+2026-12-16	https://www.miraesignal.com/product/SC-MM-JC
+2026-12-16	https://www.miraesignal.com/product/SC-SM-JC
+2026-12-16	https://www.miraesignal.com/product/ST-MM-JC
+2026-12-16	https://www.miraesignal.com/product/ST-SM-JC
 2026-10-18	https://www.miraesignal.com/product/M500AC
 2026-10-18	https://www.miraesignal.com/product/M500AC-15
 2026-10-18	https://www.miraesignal.com/product/M500AC-N
 2026-10-18	https://www.miraesignal.com/product/M500AC-90
 2026-10-18	https://www.miraesignal.com/product/M550AC
-2026-10-18	https://www.miraesignal.com/product/M700AC
-2026-10-18	https://www.miraesignal.com/product/M723AC
 2026-10-18	https://www.miraesignal.com/product/M550AN
 2026-10-18	https://www.miraesignal.com/product/MS2400D-90
 2026-10-18	https://www.miraesignal.com/product/MM500AC
@@ -208,4 +206,6 @@
 2026-10-18	https://www.miraesignal.com/product/SFP-MLCS20Q
 2026-10-18	https://www.miraesignal.com/product/SFP-MLCS20K
 2026-12-02	https://www.miraesignal.com/product/XDR-240E-48
-2026-12-02	https://www.miraesignal.com/pr
+2026-12-02	https://www.miraesignal.com/product/NDR-240-48
+2026-12-15	https://www.miraesignal.com/product/NK-SG2404M
+2026-12-02	https://www.miraesigna

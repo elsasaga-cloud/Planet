@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
-Tue, 15 Dec 2026 13:05:25 +0000	MARINE ROV DVR WITH IP65 WATERPROOF 10-INCH DISPLAY | LIVE VIEW, RECORDING & PLAYBACK | STS	https://sundartechno.com/2026/12/15/ip65-marine-rov-dvr-display/
-Tue, 15 Dec 2026 12:17:07 +0000	UNIVERSAL CDN SERVER – POWERING FAST, RELIABLE & LOCAL CONTENT DELIVERY	https://sundartechno.com/2026/12/15/universal-cdn-server/
-Tue, 15 Dec 2026 11:28:06 +0000	MODBUS GATEWAY BETWEEN V3F DRIVES AND DCS – ENABLING SEAMLESS INDUSTRIAL COMMUNICATION	https://sundartechno.com/2026/12/15/v3f-modbus-gateway-dcs-sts-mg-sds/
-Tue, 15 Dec 2026 11:18:49 +0000	HIGH END CDN SERVER – BUILT FOR CONTENT DELIVERY AT SCALE	https://sundartechno.com/2026/12/15/high-end-cdn-server-sts-680h/
-Tue, 15 Dec 2026 10:16:34 +0000	17″ IP KVM Console for Secure Remote Server Access | 1U Rackmount | STS Bangalore, India	https://sundartechno.com/2026/12/15/17-inch-1u-rackmount-ip-kvm-console/
-Tue, 15 Dec 2026 06:57:59 +0000	Make in India 4U Rack Mount Industrial Computer – High Performance Computing Platform by Sundar Techno Solutions	https://sundartechno.com/2026/12/15/4u-rack-mount-ipc-made-in-india/
-Tue, 15 Dec 2026 06:39:48 +0000	ATEX Zone 1 Android Panel PC – Built for Hazardous Industrial Environments	https://sundartechno.com/2026/12/15/atex-zone-1-android-panel-pc-12-inch/
-Tue, 15 Dec 2026 06:23:19 +0000	10.1-Inch Rugged Tablet for GIS, Utility & Field Operations	https://sundartechno.com/2026/12/15/rugged-tablet-with-rtk-gis-applications/
-Tue, 15 Dec 2026 06:09:13 +0000	Digital Work Instruction & Operator Checklist System for Automotive Manufacturing | STS Industrial Panel PCs	https://sundartechno.com/2026/12/15/digital-work-instruction-operator-checklist-system/
-Tue, 15 Dec 2026 05:36:05 +0000	SINGLE PAIR ETHERNET (SPE) & SPoE – THE FUTURE OF INDUSTRIAL COMMUNICATION	https://sundartechno.com/2026/12/15/single-pair-ethernet-media-converter/
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+Wed, 16 Dec 2026 10:52:18 +0000	IEC61850 CYBER SECURITY GATEWAY FOR DIGITAL SUBSTATIONS	https://sundartechno.com/2026/12/16/iec-61850-cyber-security-gateway-substation/
+Wed, 16 Dec 2026 10:14:45 +0000	ONE GATEWAY. ALL CONNECTIONS. ENDLESS POSSIBILITIES.	https://sundartechno.com/2026/12/16/industrial-box-pc-opc-software/
+Wed, 16 Dec 2026 10:05:20 +0000	MAKE IN INDIA INDUSTRIAL PANEL PCs POWERING AUTOMOBILE ASSEMBLY LINE AUTOMATION	https://sundartechno.com/2026/12/16/sts-industrial-panel-pc-smart-manufacturing/
+Wed, 16 Dec 2026 09:51:52 +0000	Next-Generation Railway Mobile NVR Platform – Designed for Connected, Safe & Intelligent Rail Operations	https://sundartechno.com/2026/12/16/railway-mobile-nvr-platform/
+Wed, 16 Dec 2026 09:40:38 +0000	Introducing the STS Edge AI Computer – Fully Fanless Industrial AI Platform	https://sundartechno.com/2026/12/16/fanless-edge-ai-computer/
+Wed, 16 Dec 2026 09:22:31 +0000	Panasonic TOUGHBOOK with Red Hat Enterprise Linux (RHEL) Rugged Computing for Defence, Industrial Automation & Mission-Critical Applications	https://sundartechno.com/2026/12/16/rhel-powered-panasonic-toughbooks/
+Wed, 16 Dec 2026 09:03:37 +0000	Reliable Aircraft Wheel & Brake Test Bench HMI with STS Industrial Panel PC	https://sundartechno.com/2026/12/16/aircraft-wheel-brake-test-bench-hmi/
+Wed, 16 Dec 2026 07:56:10 +0000	CONTROL WITH CONFIDENCE IN HAZARDOUS AREAS	https://sundartechno.com/2026/12/16/stainless-steel-ex-trackball-mouse/
+Wed, 16 Dec 2026 07:26:49 +0000	INDUSTRIAL PANEL PC WITH PCI / PCIe SLOT – EXPANDABLE PERFORMANCE FOR CRITICAL APPLICATIONS	https://sundartechno.com/2026/12/16/industrial-panel-pc-with-pcie-slot/
+Wed, 16 Dec 2026 07:11:09 +0000	STS PRIVATE AI SERVERS | From a fanless Box PC to a GPU rack server	https://sundartechno.com/2026/12/16/private-ai-servers/

@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-16T13:36:31Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1238,13 +1238,6 @@ Risco LightSYS+ Technical/Commercial Introduction & Expert Session
 @ SmartSD Breda (NL)
 6 January
 @ SmartSD Breda (NL)
-Basic Networking Knowledge
-16 December
-@ SmartSD Merchtem (BE)
-8 January
-@ SmartSD Breda (NL)
-28 January
-@ SmartSD Merchtem (BE)
 Inim SmartLine
 17 December
 @ SmartSD Merchtem (BE)
@@ -1256,6 +1249,13 @@ Dahua Basic Training & Hands-on
 @ SmartSD Breda (NL)
 4 February
 @ SmartSD Saint-herblain (FR)
+Basic Networking Knowledge
+16 December
+@ SmartSD Merchtem (BE)
+8 January
+@ SmartSD Breda (NL)
+28 January
+@ SmartSD Merchtem (BE)
 2N CIP Certified Training
 12 January
 @ SmartSD Breda (NL)
@@ -1273,10 +1273,6 @@ Akuvox Intercom Basics
 22 February
 @ SmartSD Merchtem (BE)
 Acre SPCevo
-14 December
-@ SmartSD Merchtem (BE)
-14 December
-@ SmartSD Saint-herblain (FR)
 14 January
 @ SmartSD Portet-sur-garonne (FR)
 20 January
@@ -1300,13 +1296,9 @@ Milestone Professional Plus
 22 January
 @ SmartSD Breda (NL)
 Hikvision HCSA-CCTV Certification Training
-15 December
-@ SmartSD Breda (NL)
 27 January
 @ SmartSD Merchtem (BE)
 Ajax Hands-On Training
-15 December
-@ SmartSD Merchtem (BE)
 2 February
 @ SmartSD Breda (NL)
 23 February

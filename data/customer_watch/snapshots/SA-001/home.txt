@@ -1,4 +1,4 @@
-# SA-001 Astel Digicom Electronics LLC（迪拜 Deira 卫星市场，线缆/光纤/FTTH 批发） · home · https://asteldigicom.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SA-001 Astel Digicom Electronics LLC（迪拜 Deira 卫星市场，线缆/光纤/FTTH 批发） · home · https://asteldigicom.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Astel Digicom I House of all kinds of cables and connectors
 The store will not work correctly when cookies are disabled.
 X
@@ -113,9 +113,9 @@ WORLDWIDE DELIVERY
 ONE STOP SHOP
 FREE TECHNICAL SUPPORT
 New Products
+Industrial Gigabit Non-PoE Media Converter Switch – 1xRJ45 + 1xSFP
 HOT
 ASTEL 19-Inch Fixed Rack Mount Fiber Optic Patch Panel – 12, 24 & 48 Ports
-Industrial Gigabit Non-PoE Media Converter Switch – 1xRJ45 + 1xSFP
 Deye 12kW Single-Phase Hybrid Solar Inverter
 Deye 80kW Three-Phase High-Voltage Hybrid Solar Inverter
 Deye Off Grid Single Phase LV 6.6 KW

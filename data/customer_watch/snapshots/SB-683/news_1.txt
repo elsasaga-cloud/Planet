@@ -1,4 +1,4 @@
-# SB-683 spectra.de · news_1 · https://spectra.de/news/industrie-pc-und-automation-news · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-683 spectra.de · news_1 · https://spectra.de/news/industrie-pc-und-automation-news · fetched 2026-12-16T13:36:31Z · HTTP 200
 Industrie-PC und Automation News von Spectra
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -65,6 +65,7 @@ Konfiguration
 Abwicklung
 Schulung
 Support
+Sofort lieferbar
 Anwendungsbereich
 Bildverarbeitung
 Digital Signage
@@ -235,4 +236,4 @@ Die neue Spectra Rack 6000 Serie wurde für Ingenieure, Systemintegratoren und I
 News zum Industrie-PC Markt und Spectra Internes
 › Spectra stellt die Weichen für die Zukunft
 18.09.2026
-Mit der britischen Captec
+Mit der 

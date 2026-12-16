@@ -1,4 +1,5 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-16T13:36:31Z · HTTP 200
+2026-12-16T10:07:23+00:00	Почему дешёвая камера не удешевляет видеонаблюдение?🤔	https://www.youtube.com/shorts/4_iOO-LcRe0
 2026-12-15T10:55:17+00:00	Автономный или сетевой терминал доступа | Что выбрать?🤔	https://www.youtube.com/shorts/7NQtgP2_KZs
 2026-12-14T12:10:15+00:00	🚨 Как камера определяет отсутствие каски и жилета?	https://www.youtube.com/shorts/kNjLMA3UqqU
 2026-12-11T10:24:37+00:00	GUF пользуется Hik-Connect? Вот что мы заметили🔥	https://www.youtube.com/shorts/I87I7QCDUdE
@@ -13,4 +14,3 @@
 2026-11-30T09:36:19+00:00	Обучение HCSA завершено! 🎓	https://www.youtube.com/shorts/w8LGbXh3cBU
 2026-11-27T09:30:07+00:00	Профессиональная деформация сотрудников АВАНТ-ТЕХНО😅	https://www.youtube.com/shorts/kyfFiY1Grls
 2026-11-26T09:06:16+00:00	Беспроводная 4G-камера: почему ей всё равно нужен провод?	https://www.youtube.com/shorts/Bz6kmNise8Q
-2026-11-25T09:23:15+00:00	Hikvision DS-KD8005-IME1/S — основа модульной домофониии | ЧТО УМЕЕТ?	https://www.youtube.com/shorts/_8zEAN16_5s

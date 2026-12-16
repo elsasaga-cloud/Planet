@@ -1,5 +1,6 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 Mon, 14 Dec 2026 06:14:42 GMT	[펌웨어] ipTIME IP카메라 5종 펌웨어 37.0.189	https://iptime.com/support/downloads/28054
+Thu, 10 Dec 2026 08:50:40 GMT	[ipTIME 카메라] 홈캠 QR코드가 손상되거나 분실됐을 때 재발급 방법	https://iptime.com/support/faq/28053
 Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20 배포	https://iptime.com/notices/28052
 Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20	https://iptime.com/support/downloads/28051
 Tue, 08 Dec 2026 02:00:50 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.18 배포	https://iptime.com/notices/28050
@@ -48,4 +49,3 @@ Mon, 23 Nov 2026 23:55:39 GMT	Wi-Fi 7과 전 포트 2.5G 구성 공유기, ipTIM
 Mon, 23 Nov 2026 23:53:42 GMT	2.5Gbps로 유선 네트워크를 더욱 빠르게…아이피타임 스위칭 허브 HG25005·HG25008	https://iptime.com/notices/28004
 Mon, 23 Nov 2026 23:52:20 GMT	와이파이7과 멀티기가비트 유선의 결합 ipTIME BE7200M과 BE7208M	https://iptime.com/notices/28003
 Mon, 23 Nov 2026 07:45:00 GMT	[ipTIME 카메라] 홈캠 "SD 카드에 이상이 있습니다" 오류와 용량 위조 microSD 카드 확인 방법 (H2testw)	https://iptime.com/support/faq/28002
-Fri, 20 Nov 2026 07:54:39 GMT	[ipTIME 컨트롤러] USB 허브 충전 포트에서 고속충전이 되지 않거나 끊길 때	https://iptime.com/support/faq/28001

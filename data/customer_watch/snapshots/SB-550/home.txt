@@ -1,4 +1,4 @@
-# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 notebooks, PC components, harddrives and electronic at reichelt
 Please choose your location:
 Austria
@@ -307,7 +307,7 @@ Subscribe now
 *
 269.-
 *
-44. 99
+59. 99
 *
 Thema - Homeautomation Winter - 2026-12
 Indoor-Projekte

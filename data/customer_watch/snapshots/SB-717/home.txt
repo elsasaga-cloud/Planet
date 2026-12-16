@@ -1,4 +1,4 @@
-# SB-717 skyware.com.hk · home · http://www.skyware.com.hk/en/index.php · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-717 skyware.com.hk · home · http://www.skyware.com.hk/en/index.php · fetched 2026-12-16T13:36:31Z · HTTP 200
 skyware - more than solution
 home •
 about •
@@ -21,6 +21,7 @@ HDBaseT Extender with Poster Receiver
 HDBaseT Splitter 1 to 2 with Poster Receiver
 HDBaseT Splitter 1 to 4 with Poster Receiver
 HDBaseT Splitter 1 to 8 with Poster Receiver
+HDBaseT Splitter 2 to 4 with Poster Receiver
 HDBaseT Splitter 2 to 8 with Poster Receiver
 HDMI to USB-C Converter
 HDMI Splitter 1 to 2

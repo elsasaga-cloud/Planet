@@ -1,4 +1,4 @@
-# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-247 jpg.lt · sitemap · https://jpg.lt/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 	https://jpg.lt/
 	https://jpg.lt/gps-sekliai-priedai/
 	https://jpg.lt/vaizdo-stebejimo-sistemos/
@@ -154,7 +154,6 @@
 	https://jpg.lt/dahua-hfw5442tas28
 	https://jpg.lt/dahua-ew5541-as
 	https://jpg.lt/ip-kamera-hdbw3841r-zs-8mp-ir-pasvietimas-iki-40m-2-7mm-13-5mm-113grad-31grad-smd-ivs-ai-ik10
-	https://jpg.lt/dahua-df1241-d3f4
 	https://jpg.lt/dahua-hfw71242hpz
 	https://jpg.lt/dahua-hdw5242tzemf
 	https://jpg.lt/dahua-hfw5242ezemf
@@ -230,4 +229,4 @@
 	https://jpg.lt/ip-kam-kupol-4mp-12-9-cmos-2-8mm-101grad-f1-6-20-25fps-irled-30m-wdr-ivs-ip67-ik10mic
 	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-2-8mm-4mp-full-color-irled-pasvietimas-iki-30m-2-8mm-111grad-smd-ivs
 	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-3-6mm-4mp-full-color-irled-pasvietimas-iki-30m-3-6mm-95grad-smd-ivs
-	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pr
+	https://jpg.lt/ip-kamera-hdw3449h-as-pv-pro-2-8mm-4mp-full-color-irled-pasvi

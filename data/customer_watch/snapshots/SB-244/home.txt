@@ -1,4 +1,4 @@
-# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-244 innowatt.it · home · https://www.innowatt.it/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Innowatt - Tecnologia innovativa al tuo servizio
 Vai direttamente ai contenuti
 Il tuo carrello è vuoto
@@ -169,19 +169,19 @@ Tutto il catalogo →
 Telecamere
 e video
 Telecamere IP e WiFi, videoregistratori, monitor
-784 articoli
+778 articoli
 Sicurezza
 e allarmi
 Antifurto Ajax, controllo accessi, videocitofoni
-620 articoli
+611 articoli
 Reti
 e smart home
 Switch PoE, WiFi, Shelly, Aqara, domotica
-337 articoli
+335 articoli
 Energia
 e accessori
 Fotovoltaico, alimentazione, materiale elettrico
-1256 articoli
+1239 articoli
 Kit già configurati
 Tutto in una scatola sola
 Tutti i kit →
@@ -223,11 +223,6 @@ BL-T500-AC-ADAPTER
 €194,35 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
-ANVIZ
-Terminal di Controllo Presenze ANVIZ - Schede EM e tast...
-€122,37 Disponibile
-Consegna in 48 ore
-Aggiungi al carrello
 AKUVOX
 Modulo relè di sicurezza - Dimensioni ridotte per allog...
 €80,62 Disponibile
@@ -236,6 +231,11 @@ Aggiungi al carrello
 SAFIRE
 Controllo Presenze - Impronte, scheda EM e tastiera - 1...
 €44,34 Disponibile
+Consegna in 48 ore
+Aggiungi al carrello
+AKUVOX
+Tettuccio per videocitofono - Specifica per Akuvox AK-R...
+€38,87 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 MARCA BLANCA
@@ -273,11 +273,6 @@ BL-T500-AC-ADAPTER
 €194,35 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
-ANVIZ
-Terminal di Controllo Presenze ANVIZ - Schede EM e tast...
-€122,37 Disponibile
-Consegna in 48 ore
-Aggiungi al carrello
 AKUVOX
 Modulo relè di sicurezza - Dimensioni ridotte per allog...
 €80,62 Disponibile
@@ -286,6 +281,11 @@ Aggiungi al carrello
 SAFIRE
 Controllo Presenze - Impronte, scheda EM e tastiera - 1...
 €44,34 Disponibile
+Consegna in 48 ore
+Aggiungi al carrello
+AKUVOX
+Tettuccio per videocitofono - Specifica per Akuvox AK-R...
+€38,87 Disponibile
 Consegna in 48 ore
 Aggiungi al carrello
 3% di sconto

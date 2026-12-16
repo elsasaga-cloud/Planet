@@ -1,4 +1,4 @@
-# SB-919 Bismon Co.,Ltd · sitemap · https://www.bismon.com/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-919 Bismon Co.,Ltd · sitemap · https://www.bismon.com/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 2026-12-16	https://www.bismon.com/
 2026-12-16	https://www.bismon.com/about-us.php
 2026-12-16	https://www.bismon.com/contact.php

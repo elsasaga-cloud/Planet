@@ -1,4 +1,4 @@
-# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Bulk Fiber Internet, TV and Phone for Florida Communities | Broadstar
 Skip to content
 Menu
@@ -168,6 +168,7 @@ Fort Myers
 Panama City
 Proposal Request
 Please enable JavaScript in your browser to complete this form.
+Name Units Provider
 Your Name * First
 Last
 Email *
@@ -178,7 +179,6 @@ Board Member
 Property Manager
 Owner or Developer
 Other
-Your Provider Current
 Number of Units *
 Property Location * --- Select Choice ---
 West Palm Beach area

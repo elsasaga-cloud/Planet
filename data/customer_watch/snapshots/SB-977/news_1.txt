@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -396,6 +396,10 @@ Kamerový systém Kamery IP kamery
 Napájení Stolní napájecí zdroje
 Kamerové systémy Kryty pro kamery
 Počítačové vybavení – notebooky
+Budovová automatizace Relé
+Budovová automatizace – detektory; budovová automatizace – magnetické detektory (kontaktrony)
+Ostatní zařízení pro automatizaci budov
+Napájení – AGM akumulátory
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -481,24 +485,17 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-273,28 Kč
+274,50 Kč
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 2 849 Kč
+Dvoukanálové dálkové ovládání NICE ERA INTI2
+328,88 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 249,38 Kč
-Dvoukanálové dálkové ovládání NICE ERA INTI2
-327,79 Kč
 OPTICKÝ KABEL DAC 12J
 16,34 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-305 Kč
+300 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
-59,28 Kč
-Signální svítilna SL9 3-fázový SCHELINGER
-133,01 Kč
-Adata Flash disk UV250 32GB USB2.0 Metal
-199 Kč
-Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
-286,41 Kč
-Blog
-Vý
+60,42 Kč
+Signáln

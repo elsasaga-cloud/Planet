@@ -1,18 +1,18 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5085 › Monitoring IP
-Zobacz całą kategorię (5085) →
-Kamery IP 3154 Kamery IP zewnętrzne 2651
-Kamery IP PTZ 486
+▾ Monitoring IP 5086 › Monitoring IP
+Zobacz całą kategorię (5086) →
+Kamery IP 3155 Kamery IP zewnętrzne 2651
+Kamery IP PTZ 487
 Kamery samochodowe 70
 Kamery IP fisheye 46
 Kamery IP mini/ukryte 65
-Kamery IP wewnętrzne 724
+Kamery IP wewnętrzne 725
 Kamery IP wandaloodporne 1022
 Rejestratory NVR 1234 AI 237
 PoE: tak 271
@@ -55,36 +55,36 @@ Ilość kanałów: 32-kanałowy 32
 Ilość kanałów: 4-kanałowy 89
 Ilość kanałów: 8-kanałowy 79
 Polecane Kamery IP Zestawy gotowe
-Alarmy 621 › Alarmy
-Zobacz całą kategorię (621) →
-Alarmy bezprzewodowe 101 Zestawy alarmowe bezprzewodowe 6
+Alarmy 590 › Alarmy
+Zobacz całą kategorię (590) →
+Alarmy bezprzewodowe 93 Zestawy alarmowe bezprzewodowe 6
 Centrale bezprzewodowe 13
-Czujki bezprzewodowe 56
-Sygnalizatory bezprzewodowe 7
+Czujki bezprzewodowe 48
+Sygnalizatory bezprzewodowe 6
 Piloty / breloki 29
-Centrale alarmowe 49 Centrale do domu 40
+Centrale alarmowe 44 Centrale do domu 35
 Centrale do firmy 24
-Czujki alarmowe 245 Czujki PIR 82
+Czujki alarmowe 236 Czujki PIR 77
 Czujki dualne 26
-Czujki dymu 18
-Czujki czadu 2
+Czujki dymu 17
+Czujki czadu 1
 Czujki zewnętrzne 35
 Czujki sufitowe 14
 Czujki PET 21
-Kontaktrony (otwarcia) 90
+Kontaktrony (otwarcia) 86
 Czujki gazu 5
 Czujki zalania 3
-Sygnalizatory 83 Sygnalizatory wewnętrzne 24
-Sygnalizatory zewnętrzne 57
-Sygnalizatory optyczno-akustyczne 61
-Sygnalizatory optyczne 2
+Sygnalizatory 61 Sygnalizatory wewnętrzne 15
+Sygnalizatory zewnętrzne 38
+Sygnalizatory optyczno-akustyczne 41
+Sygnalizatory optyczne 1
 Sygnalizatory akustyczne 6
 Moduły komunikacyjne 164 Moduły GSM/LTE 37
 Moduły Ethernet 34
 Moduły Wi-Fi 34
 Powiadamianie / monitoring alarmów 77
-Manipulatory / klawiatury 97 Manipulatory LCD 62
-Manipulatory LED 34
+Manipulatory / klawiatury 90 Manipulatory LCD 58
+Manipulatory LED 31
 Manipulatory dotykowe 33
 Polecane Kamery IP Zestawy gotowe
 Wideodomofony i kontrola dostępu 953 › Wideodomofony i kontrola dostępu
@@ -169,7 +169,7 @@ FLIR 4
 Fujinon 3
 G
 Genway 33
-GeoVision 768
+GeoVision 769
 H
 Hanwha Techwin 1208
 Hikvision 1888
@@ -187,7 +187,7 @@ QNAP 37
 R
 Roger 49
 S
-Satel 392
+Satel 361
 Sony 2
 T
 Tamron 6
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5085 Zestawy monitoringu 199 Monitoring analogowy 961 Alarmy 621 Wideodomofony i kontrola dostępu 953 Akcesoria 2770 Marki
+Monitoring IP 5086 Zestawy monitoringu 199 Monitoring analogowy 961 Alarmy 590 Wideodomofony i kontrola dostępu 953 Akcesoria 2770 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,13 +311,13 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5085 produktów
+5086 produktów
 → Zestawy monitoringu
 199 produktów
 → Monitoring analogowy
 961 produktów
 → Alarmy
-621 produktów
+590 produktów
 → Wideodomofony i kontrola dostępu
 953 produktów
 → Akcesoria

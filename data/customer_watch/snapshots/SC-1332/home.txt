@@ -1,16 +1,16 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 WiFi Routers
 WiFi & Home Networking
 Wired Routers & Gateways
-Core Routers
 Ceiling Access Points
 Routers & Firewalls
-Firewalls
+Core Routers
 Wireless Networking (ISP)
 Wall & In-Wall Access Points
+Firewalls
 Outdoor Access Points
 Structured Cabling
 LTE Routers
@@ -35,12 +35,12 @@ Product category All categories
 WiFi Routers
 WiFi & Home Networking
 Wired Routers & Gateways
-Core Routers
 Ceiling Access Points
 Routers & Firewalls
-Firewalls
+Core Routers
 Wireless Networking (ISP)
 Wall & In-Wall Access Points
+Firewalls
 Outdoor Access Points
 Structured Cabling
 LTE Routers
@@ -236,18 +236,18 @@ DC Cables & Connectors 8
 Multi-Plugs 11
 Extension & Power Cords 14
 Power Supplies & Adaptors 12
-PoE Injectors 21
+PoE Injectors 21 New
 PoE Splitters & Converters 11
 Shop by brand
 UltraLAN
 Multi Plugs 10
 PoE Splitters 8
 Mini UPS Series (MUPS) 6
+MikroTik
+Brackets & Accessories 7
 Ubiquiti
 PoE injectors 6
 Accessories 1
-MikroTik
-Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
@@ -392,7 +392,7 @@ Ruijie Reyee Switches 35 products
 Ruijie Reyee Firewalls 7 products
 Ruijie Reyee Wireless Bridges (EST Series) 5 products
 Ruijie Reyee Wireless Bridges (AirMetro) 6 products
-Ruijie Reyee e-Lighten Fibre 7 products
+Ruijie Reyee e-Lighten Fibre 6 products
 Ruijie Reyee Accessories 4 products
 Shop All Ruijie/Reyee Products
 Tenda WiFi Routers 4 products
@@ -540,5 +540,4 @@ Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
 Network Cabinets & Racks 32
-Cabinet Accessories 32
-P
+Cabinet Accessories 

@@ -1,4 +1,4 @@
-# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Solutions TV, WiFi et IPTV pour Hôtels et Établissements de Santé à Aix-en-Provence - Hotel Care
 Contact
 04 12 16 03 17
@@ -353,16 +353,14 @@ Jean-Luc R
 Avis clients
 Ils nous font confiance
 Dernières réalisations
-Room directory mobile par QR code : livret d'accueil digital sans application, multilingue et mis à jour en temps réel pour hôtels et campings à Paris, Lyon, Marseille, Bordeaux et en France
-Un QR code en chambre ou un lien envoyé avant l'arrivée suffit : vos clients ouvrent votre livret d'accueil digital sur leur smartphone, sans rien télécharger.
+Musique d'ambiance légale pour hôtel et restaurant : licence commerciale Soundtrack, SACEM et SPRE, sonorisation de l'Essentiel au Premium dans toute la France
+Un compte Spotify personnel n'autorise pas la diffusion dans un lieu public : découvrez comment diffuser une musique d'ambiance en règle dans votre hôtel.
 En savoir plus
-Télécommande TV personnalisée pour hôtel avec le logo et le nom de votre établissement
-Oui, vos télécommandes TV peuvent porter le logo de votre hôtel. Hotel-Care fournit des télécommandes marquées au nom et au logo de votre établissement, prêtes à l'emploi avec les téléviseurs mode hôtel de votre parc. Pourquoi personnaliser les télécommandes de vos chambres La télécommande est l'o...
+Sonorisation de salle de séminaire pour hôtel : micro sans fil, son de la TV, visioconférence et musique pilotés d'un seul bouton avec HC Musique dans toute la France
+Musique, son de la TV, visioconférence ou micro de l'orateur : un seul bouton suffit pour passer d'une source à l'autre dans votre salle de séminaire.
 En savoir plus
-Top Vente Hôtellerie
-Top vente santé
-Google TV mode hotel : Netflix, myCanal, Disney+ et radios dans chaque chambre, sans laisser un seul compte connecté
-En bref : la Google TV mode hôtel donne à vos clients leurs applis, et les déconnecte chaque jour à midi. Vos clients voyagent avec leurs abonnements. Le soir, ils veulent reprendre leur série là où ils l'ont laissée, regarder le match ou écouter leur radio, comme chez eux. Le cast depuis le télép...
+Room service digital depuis le smartphone : commande en chambre reliée à votre logiciel de caisse pour augmenter les ventes additionnelles des hôtels dans toute la France
+Vos clients commandent petit-déjeuner, boissons ou plats depuis leur smartphone : la commande arrive directement en cuisine et se facture sans ressaisie.
 En savoir plus
 Nos Références
 Besoin de renseignements ?
@@ -408,18 +406,18 @@ Nos secteurs d'activité
 Plan du site
 Nos activités
 Solutions multimédia pour établissements de santé
+Sonorisation de salle de séminaire pour hôtel : micro sans fil, son de la TV, visioconférence et musique pilotés d'un seul bouton avec HC Musique dans toute la France
+Room service digital depuis le smartphone : commande en chambre reliée à votre logiciel de caisse pour augmenter les ventes additionnelles des hôtels dans toute la France
+Room directory mobile par QR code : livret d'accueil digital sans application, multilingue et mis à jour en temps réel pour hôtels et campings dans toute la France
+Sonorisation multi-zones pour hôtel : une ambiance musicale et un volume par espace, pilotés depuis une tablette ou un téléphone avec l'application HC Musique dans toute la France
 Télécommande TV personnalisée pour hôtel avec le logo et le nom de votre établissement
 Google TV mode hotel : Netflix, myCanal, Disney+ et radios dans chaque chambre, sans laisser un seul compte connecté
-HC One, la plateforme unique pour piloter TV, WiFi, téléphonie et affichage de votre hôtel
-DPI et TV patient : quels logiciels équipent les hôpitaux et cliniques, et comment les relier à la télévision en chambre
-Fraude à la location TV en clinique et à l'hôpital : jusqu'à 15 900 € perdus par an
-Webcams des pistes sur les TV en chambre d'hôtel et affichage dynamique
 Intégration de solutions technologiques pour hôtellerie et établissements de santé : TV, WiFi, IPTV et téléphonie avec gestion clé en main
-Aix-en-Provence Bouches-du-Rhône
-Lyon Rhône
 Nice Côte d'Azur
-Montpellier Hérault
+Strasbourg Alsace
+Lyon Rhône
 Bordeaux Gironde
+Aix-en-Provence Bouches-du-Rhône
 Paris Ile-de-France
 Solutions TV, WiFi et affichage dynamique pour hôtels et établissements de santé
 HOTEL CARE est votre partenaire expert en conception, déploiement et maintenance de solutions technologiques sur mesure pour les secteurs de l'hôtellerie et de la santé. Nous proposons une gamme complète de services conçus pour améliorer l'expérience de vos clients et patients, tout en optimisant votre gestion opérationnelle. De l' installation de téléviseurs professionnels hospitality à la mise en place de réseaux WiFi haute densité avec portail captif , notre mission est de vous fournir des infrastructures fiables, sécurisées et performantes. Nos experts vous accompagnent dans l'intégration de systèmes IPTV avec menus interactifs , de solutions de casting sécurisées comme Chromecast, et de plateformes de streaming (Netflix, Canal+). Chaque projet est étudié pour répondre précisément à vos contraintes architecturales, qu'il s'agisse d'un câblage coaxial, Ethernet ou fibre optique.

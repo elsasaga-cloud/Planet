@@ -1,4 +1,6 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-16T13:36:31Z · HTTP 200
+2026-12-16T10:40:10+00:00	Webinaire - Gérez votre flotte de véhicules avec Odoo 20 🛻	https://www.youtube.com/watch?v=sBpXPPqtuSU
+2026-12-16T10:39:28+00:00	Odoo Deep Dive: KI	https://www.youtube.com/watch?v=KsKGWCBG1bI
 2026-12-15T19:59:20+00:00	Odoo Market Analysis for the Midwest	https://www.youtube.com/watch?v=fZAzfcqTevU
 2026-12-15T17:42:06+00:00	Odoo Distribution : Une gestion tout en un	https://www.youtube.com/watch?v=460aAapkBas
 2026-12-15T07:45:44+00:00	Webinaire - Au-delà du « Like » - Des résultats concrets avec Odoo Social Marketing	https://www.youtube.com/watch?v=bjsqKxZIe28
@@ -12,5 +14,3 @@
 2026-12-10T11:26:10+00:00	Webinar - Le novità di Odoo 20: Sito Web & E-Commerce	https://www.youtube.com/watch?v=npND6kGJcWA
 2026-12-10T10:42:29+00:00	Odoo Insider - Regular Live Q&A with Richard	https://www.youtube.com/watch?v=SPvMmMbWag0
 2026-12-10T07:37:19+00:00	Odoo Insider Live Tech Q&A - Focus on OWL 3 with Armin	https://www.youtube.com/watch?v=I-FPjioR1kc
-2026-12-10T04:58:50+00:00	Mastering Real-Time Profitability with Odoo	https://www.youtube.com/watch?v=InEWB2SJLSk
-2026-12-09T21:14:31+00:00	Odoo Live Services	https://www.youtube.com/watch?v=rj7GGzXRaSs

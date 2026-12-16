@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog de Todo Telecom: novedades del sector, eventos y cursos
 965 784 463
 Envío gratuito*
@@ -363,6 +363,7 @@ IVA no incl
 Sonorización
 SONORIZACIÓN
 ALTAVOCES SONORIZACIÓN
+CABLE
 -48%
 CLICKTRONIC
 Cable audio óptico digital de 0.5mts con conector Toslink/Toslink
@@ -745,6 +746,7 @@ Localizador GPS Teltonika FMC230 - 4G LTE Cat 1/2G, GNSS, Bluetooth, entradas co
 Sonorización
 SONORIZACIÓN
 ALTAVOCES SONORIZACIÓN
+CABLE
 Cable audio óptico digital de 0.5mts con conector Toslink/Toslink
 11,51 €
 22,13 €
@@ -795,4 +797,4 @@ MANDOS
 Central programable EKSELANS NOVUS PRO ICT - 5 entradas, 32 filtros ultraselectivos....
 404,16 €
 489,00 €
-Antena UHF LTE2 
+Ante

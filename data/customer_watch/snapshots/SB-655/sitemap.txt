@@ -1,2 +1,2 @@
-# SB-655 digisol.com · sitemap · https://www.digisol.com/sitemap_index.xml · fetched 2026-12-15T21:52:36Z · HTTP 500
-{"code":"wp_die","message":" Error establishing a database connection ","data":{"status":500},"additional_errors":[]}
+# SB-655 digisol.com · sitemap · https://www.digisol.com/sitemap_index.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
+

@@ -1,4 +1,4 @@
-# SB-956 psaproducts.com.au · feed_auto · https://www.psaproducts.com.au/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-956 psaproducts.com.au · feed_auto · https://www.psaproducts.com.au/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Fri, 13 Nov 2026 10:25:17 +0000	Interconnected Smoke Alarms: Wired vs Wireless for QLD Homes	https://www.psaproducts.com.au/interconnected-smoke-alarms-wired-vs-wireless-for-qld-homes/
 Wed, 26 Aug 2026 02:12:43 +0000	QLD Smoke Alarm Laws for Landlords	https://www.psaproducts.com.au/qld-smoke-alarm-laws-for-landlords/
 Sun, 26 Jul 2026 14:58:09 +0000	Queensland’s 2027 Smoke Alarm Deadline	https://www.psaproducts.com.au/queenslands-smoke-alarm-deadline-2027/

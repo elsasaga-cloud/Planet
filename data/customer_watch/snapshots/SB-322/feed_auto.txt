@@ -1,11 +1,35 @@
-# SB-322 Blackbear TechHive · feed_auto · https://blackbear-ics.com/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
-Fri, 13 Nov 2026 01:49:30 +0000	Remote Ingress in Industrial Cold-Chain Networks	https://blackbear-ics.com/remote-ingress-in-industrial-cold-chain-networks/
-Tue, 04 Aug 2026 05:28:16 +0000	Secure Cold Chain Operations with BlackBear Intelligent Gateway	https://blackbear-ics.com/secure-cold-chain-operations-with-blackbear-intelligent-gateway/
-Thu, 09 Jul 2026 02:58:23 +0000	Make work harder for testers and hackers	https://blackbear-ics.com/make-work-harder-for-testers-and-hackers/
-Fri, 26 Jun 2026 08:39:04 +0000	FPGA data diodes for hardware-based OT cybersecurity	https://blackbear-ics.com/fpga-data-diodes-for-hardware-based-ot-cybersecurity/
-Thu, 04 Jun 2026 01:29:55 +0000	Allowlist or Blocklist: How to Choose the Right Security Approach?	https://blackbear-ics.com/allowlist-or-blocklist-how-to-choose-the-right-security-approach/
-Mon, 11 May 2026 08:54:55 +0000	Reducing PLC Cyber Risks by Redefining Connectivity	https://blackbear-ics.com/reducing-plc-cyber-risks-by-redefining-connectivity/
-Mon, 13 Apr 2026 03:16:26 +0000	What the Iberian Blackout Teaches About OT Security	https://blackbear-ics.com/what-the-iberian-blackout-teaches-about-ot-security/
-Tue, 31 Mar 2026 04:07:05 +0000	Evolving FCC Direction Signals Stronger Cybersecurity Expectations	https://blackbear-ics.com/evolving-fcc-direction-signals-stronger-cybersecurity-expectations/
-Thu, 12 Mar 2026 05:59:01 +0000	Securing Traction SCADA: A Unidirectional Architecture	https://blackbear-ics.com/securing-traction-scada-a-unidirectional-architecture/
-Tue, 10 Mar 2026 03:19:19 +0000	Physical Layer Isolation in OT: When Security Becomes Architecture	https://blackbear-ics.com/physical-layer-isolation-in-ot-when-security-becomes-architecture/
+# SB-322 Blackbear TechHive · feed_auto · https://blackbear-ics.com/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+Fri, 13 Nov 2026 01:49:30 GMT	Remote Ingress in Industrial Cold-Chain Networks	https://blackbear-ics.com/remote-ingress-in-industrial-cold-chain-networks/
+Tue, 04 Aug 2026 05:28:16 GMT	Secure Cold Chain Operations with BlackBear Intelligent Gateway	https://blackbear-ics.com/secure-cold-chain-operations-with-blackbear-intelligent-gateway/
+Thu, 09 Jul 2026 02:58:23 GMT	Make work harder for testers and hackers	https://blackbear-ics.com/make-work-harder-for-testers-and-hackers/
+Fri, 26 Jun 2026 08:39:04 GMT	FPGA data diodes for hardware-based OT cybersecurity	https://blackbear-ics.com/fpga-data-diodes-for-hardware-based-ot-cybersecurity/
+Thu, 04 Jun 2026 01:29:55 GMT	Allowlist or Blocklist: How to Choose the Right Security Approach?	https://blackbear-ics.com/allowlist-or-blocklist-how-to-choose-the-right-security-approach/
+Mon, 11 May 2026 08:54:55 GMT	Reducing PLC Cyber Risks by Redefining Connectivity	https://blackbear-ics.com/reducing-plc-cyber-risks-by-redefining-connectivity/
+Mon, 13 Apr 2026 03:16:26 GMT	What the Iberian Blackout Teaches About OT Security	https://blackbear-ics.com/what-the-iberian-blackout-teaches-about-ot-security/
+Tue, 31 Mar 2026 04:07:05 GMT	Evolving FCC Direction Signals Stronger Cybersecurity Expectations	https://blackbear-ics.com/evolving-fcc-direction-signals-stronger-cybersecurity-expectations/
+Thu, 12 Mar 2026 05:59:01 GMT	Securing Traction SCADA: A Unidirectional Architecture	https://blackbear-ics.com/securing-traction-scada-a-unidirectional-architecture/
+Tue, 10 Mar 2026 03:19:19 GMT	Physical Layer Isolation in OT: When Security Becomes Architecture	https://blackbear-ics.com/physical-layer-isolation-in-ot-when-security-becomes-architecture/
+Thu, 12 Feb 2026 02:14:46 GMT	U.S. Cybersecurity Bills Signal Stronger Focus on Utility Infrastructure Protection	https://blackbear-ics.com/u-s-cybersecurity-bills-signal-stronger-focus-on-utility-infrastructure-protection/
+Tue, 27 Jan 2026 02:20:44 GMT	Internet-exposed ICS remain a prime cyber target	https://blackbear-ics.com/internet-exposed-ics-remain-a-prime-cyber-target/
+Tue, 06 Jan 2026 02:58:11 GMT	Why SBOMs Matter for Industrial and Critical Infrastructure Security	https://blackbear-ics.com/what-is-sbom-and-how-it-relates-to-cybersecurity/
+Tue, 23 Dec 2025 08:13:43 GMT	Growing and persistent threats from hacktivists targeting critical infrastructure	https://blackbear-ics.com/growing-and-persistent-threats-from-hacktivists-targeting-critical-infrastructure/
+Thu, 11 Dec 2025 01:47:24 GMT	Bridging the IT/OT gap for cyber resilience in critical infrastructure	https://blackbear-ics.com/bridging-the-it-ot-gap-for-cyber-resilience-in-critical-infrastructure/
+Tue, 30 Jan 2024 08:38:46 GMT	Securing sophisticated machines with high data transfer rates and complicated protocols	https://blackbear-ics.com/securing-sophisticated-machines-with-high-data-transfer-rates-and-complicated-protocols/
+Tue, 30 Jan 2024 08:38:46 GMT	A different bidirectional approach to data diode solutions	https://blackbear-ics.com/en-bidirectional-data-diode-solutions/
+Thu, 09 Nov 2023 09:58:27 GMT	Fortifying Offshore Operations: Cybersecurity for Oil and Gas Platforms	https://blackbear-ics.com/cybersecurity-for-oil-and-gas-platforms/
+Wed, 13 Sep 2023 07:19:02 GMT	Streamline NERC CIP compliance with BlackBear intelligent gateway	https://blackbear-ics.com/streamline-nerc-cip-compliance-with-blackbear-intelligent-gateway/
+Wed, 13 Sep 2023 07:12:25 GMT	Secure your smart grid PLCs	https://blackbear-ics.com/secure-your-smart-grid-plcs/
+Wed, 13 Sep 2023 07:11:08 GMT	Secure your OT with Data Diode and IDS	https://blackbear-ics.com/secure-your-ot-with-data-diode-and-ids/
+Wed, 13 Sep 2023 05:46:40 GMT	Robust and secured networking solutions for substations	https://blackbear-ics.com/robust-networking-solutions-for-substations/
+Sat, 02 Sep 2023 11:08:10 GMT	An In-depth Look at Hardware-based Cybersecurity	https://blackbear-ics.com/cybersecurity-hardware/
+Sat, 02 Sep 2023 10:52:24 GMT	Securing the Future: A Comprehensive Guide to OT Cybersecurity	https://blackbear-ics.com/comprehensive-guide-ot-cybersecurity/
+Sat, 02 Sep 2023 10:51:39 GMT	What is Critical Infrastructure Cybersecurity: Solutions & Examples	https://blackbear-ics.com/critical-infrastructure-cybersecurity/
+Fri, 25 Aug 2023 06:04:00 GMT	Unidirectional Gateway: Types, Benefits & Applications	https://blackbear-ics.com/unidirectional-gateways-network-security/
+Fri, 25 Aug 2023 06:02:00 GMT	What is Industrial Cybersecurity? A BlackBear Complete Guide	https://blackbear-ics.com/industrial-cybersecurity-guide/
+Fri, 25 Aug 2023 06:00:00 GMT	What are Data Diodes? How a Key Component in Modern Cybersecurity Works	https://blackbear-ics.com/what-is-a-data-diode/
+Fri, 16 Jul 2021 07:29:18 GMT	Secure configuration management	https://blackbear-ics.com/secure-configuration-management/
+Fri, 16 Jul 2021 07:23:10 GMT	Network Segmentation	https://blackbear-ics.com/network-segmentation/
+Fri, 16 Jul 2021 07:17:22 GMT	Firewalls vs. Data Diodes	https://blackbear-ics.com/firewalls-vs-data-diodes/
+Fri, 16 Jul 2021 07:05:16 GMT	An isolated OT is not a secure OT	https://blackbear-ics.com/an-isolated-ot-is-not-a-secure-ot/
+Tue, 22 Jun 2021 08:04:37 GMT	Hacker attempted to poison water supply of Florida city, officials say	https://blackbear-ics.com/hacker-attempted-to-poison-water-supply-of-florida-city-officials-say/
+Tue, 22 Jun 2021 00:02:02 GMT	Colonial Pipeline paid $4.4M to end cyberattack – ethical?	https://blackbear-ics.com/colonial-pipeline-paid-4-4m-to-end-cyberattack/

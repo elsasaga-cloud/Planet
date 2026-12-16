@@ -1,8 +1,7 @@
-# SB-1010 bayiden.com.tr · sitemap · https://www.bayiden.com.tr/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1010 bayiden.com.tr · sitemap · https://www.bayiden.com.tr/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 2026-12-16	https://www.bayiden.com.tr/
 2026-12-16	https://www.bayiden.com.tr/ac/sss
 2026-12-16	https://www.bayiden.com.tr/sinek-oldurucu-3w-siyah-asonic-s-23
-2026-12-16	https://www.bayiden.com.tr/botech-mini-scart-hdmi-uydu-alicisi
 2026-12-16	https://www.bayiden.com.tr/hightek-ht-2835-dc-220v-hortum-led-beyaz-5mt
 2026-12-16	https://www.bayiden.com.tr/powermaster-pm-28738-1200w-20a-dc-dc-boost-step-up-voltaj-yukseltici-modul
 2026-12-16	https://www.bayiden.com.tr/hightek-ht-3902-300w-pir-sensorlu-solar-sokak-duvar-lambasi
@@ -139,4 +138,5 @@
 2026-12-16	https://www.bayiden.com.tr/tca-740
 2026-12-16	https://www.bayiden.com.tr/upc-1026-c
 2026-12-16	https://www.bayiden.com.tr/lg-49lb620v-49-10-adet-tv-led-bar
-2026-12-16	https://www.bayi
+2026-12-16	https://www.bayiden.com.tr/sony-ye-4036-40-3-adet-tv-led-bar
+2026-12-16	https://www.bayide

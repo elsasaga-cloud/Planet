@@ -1,4 +1,4 @@
-# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 EMOS - drobné elektro pro vás | Nakupujte výhodně | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -24,7 +24,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(241)
+(240)
 Meteostanice a budíky
 (37)
 Váhy
@@ -81,7 +81,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(241)
+(240)
 Meteostanice a budíky
 (37)
 Váhy
@@ -131,7 +131,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(241)
+(240)
 Meteostanice a budíky
 (37)
 Váhy

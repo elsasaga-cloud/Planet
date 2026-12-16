@@ -1,4 +1,4 @@
-# XC-M151 Power/mation · news_1 · https://www.powermation.com/blog/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# XC-M151 Power/mation · news_1 · https://www.powermation.com/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Blog - Power/mation
 Home
 About Us Our Leadership Team
@@ -157,6 +157,10 @@ Blog
 Contact Us
 Blog
 Posted by Power/mation
+on December 16, 2026
+Complete Solutions for Remote Power Panels (RPPs) and Power Distribution Units (PDUs)
+Read more
+Posted by Power/mation
 on April 22, 2026
 How Modern PLC Automation is Changing ICS
 Read more
@@ -192,17 +196,13 @@ Posted by Power/mation
 on October 15, 2024
 Custom Fencing Solutions for Industrial Safety
 Read more
-Posted by Power/mation
-on September 25, 2024
-Artificial Intelligence & Industrial Automation
-Read more
 1
 2
 3
 Recent Posts
+Complete Solutions for Remote Power Panels (RPPs) and Power Distribution Units (PDUs)
 How Modern PLC Automation is Changing ICS
 2026 Macro Outlook for U.S. Manufacturing in Industrial Automation
-Driving Smarter Production with Festo Electric Automation
 Categories
 ABB
 Banner

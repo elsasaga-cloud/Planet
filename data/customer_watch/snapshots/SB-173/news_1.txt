@@ -1,4 +1,4 @@
-# SB-173 inaxsys.com · news_1 · https://inaxsys.com/en/about-us/press-center · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-173 inaxsys.com · news_1 · https://inaxsys.com/en/about-us/press-center · fetched 2026-12-16T13:36:31Z · HTTP 200
 Contact Marketing Team | Inaxsys Security Systems
 ICT × Inaxsys: Expanded partnership
 for Protege GX & WX in the USA and Canada.
@@ -202,9 +202,9 @@ Accept all
 ×
 Cookie preferences
 We use cookies to make the site work and, with your consent, to improve your experience and measure how the site is used. You can choose which categories you accept. Privacy Policy
-Necessary Required for the website to work
-Functional Improve user experience on the website
-Analytics Help us understand how the website is used
+Necessary Required for the website to work securely (session, remembering your choice).
+Functional Remember that a promotional offer was already shown to you, so it is not displayed on every visit.
+Analytics Visitor statistics (Google Analytics) to improve the website. Data is processed by Google, including in the United States.
 Save my choices
 Reject all
 Accept all

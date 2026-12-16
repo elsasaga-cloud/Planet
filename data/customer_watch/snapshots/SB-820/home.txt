@@ -1,4 +1,4 @@
-# SB-820 prismwifi.com · home · https://www.prismwifi.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-820 prismwifi.com · home · https://www.prismwifi.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Prism Wi-Fi｜Enterprise Wi-Fi
 Skip to content
 語系
@@ -210,15 +210,15 @@ READ MORE
 NEWS & EVENTS
 News
 Events
+Meet Prism at MWC 2027
+2026-12-16
 Meet Prism at WISPAPALOOZA 2026
 2026-08-26
 Meet Prism at NetworkX 2026
 2026-08-26
-Meet Prism at ATxSG 2026
-2026-04-15
+Meet Prism at MWC 2027
+2026-12-16
 Meet Prism at WISPAPALOOZA 2026
-2026-08-26
-Meet Prism at NetworkX 2026
 2026-08-26
 Meet Prism at DigiTECH ASEAN 2025, Thailand
 2025-11-28

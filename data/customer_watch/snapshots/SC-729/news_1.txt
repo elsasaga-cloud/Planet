@@ -1,4 +1,4 @@
-# SC-729 brownbear.ru · news_1 · https://brownbear.ru/news/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-729 brownbear.ru · news_1 · https://brownbear.ru/news/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Новости интернет-магазина Бурый медведь
 Пн-Пт: с до
 Сб, Вс: выходной

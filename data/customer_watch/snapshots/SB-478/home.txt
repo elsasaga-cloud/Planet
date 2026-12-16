@@ -1,4 +1,4 @@
-# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Eurocam Güvenlik | Güvenlik Kameraları, CCTV & IP Kamera İthalatçısı
 Ürün ara
 ×
@@ -176,12 +176,11 @@ Drone
 Araç Altı Görüntüleme UVSS
 Tümünü gör →
 RUJIE REYEE
-HIRSIZ ALARM SİSTEMLERİ
 YANGIN ALARM SİS.
-ELEKS & KONVANSİYONEL
-ELEKS & ADRESLİ
+ELEKS KONVANSİYONEL
+ELEKS ADRESLİ
+TEKNİM KONVANSİYONEL
 YANGIN KABLOLARI
-TEKNİM
 Tümünü gör →
 GEÇİŞ KONTROL SİSTEMLERİ
 PERSONEL TAKİP SİSTEMLERİ
@@ -210,6 +209,116 @@ DUVAR TİPİ
 TAVAN TİPİ
 ANFİ
 Tümünü gör →
+★★★★★
+TEKNİM TFA-0123 STANDART DEDEKTÖR TABANI
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFA-0123
+Marka: TEKNİM
+★★★★★
+TEKNİM TFD-4050 KONVANSİYONEL DUMAN+ISI KOMBİNE DEDEKTÖR (TABANSIZ)
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFD-4050
+Marka: TEKNİM
+★★★★★
+TEKNİM TFD-4040 KONVANSİYONEL ISI DEDEKTÖRÜ (TABANSIZ)
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFD-4040
+Marka: TEKNİM
+★★★★★
+TEKNİM TFD-4030 KONVANSİYONEL DUMAN DEDEKTÖRÜ (TABANSIZ)
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFD-4030
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-4408P 8 ZONE KONVANSİYONEL YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-4408
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-4404P 4 ZONE KONVANSİYONEL YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-4404P
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-3124 4 ZONE KONVANSİYONEL YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-3124
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-3122 2 ZONE KONVANSİYONEL YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-3122
+Marka: TEKNİM
+★★★★★
+Westa WM-605U 100W 2 Zone Mikser Amfi
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: WM-605U
+Marka: EUROSOND
+★★★★★
+Westa WM-560U Hat Trafolu USB - SD - Bluetooth Destekli Mini Mixer Amfi
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: WM-560U
+Marka: EUROSOND
+★★★★★
+HIKVISION DS-2CE10DF0T-LPFS 2MP SESLİ COLORVU TVI BULLET KAMERA
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: DS-2CE10DF0T-LPFS
+Marka: HİKVİSİON
 ★★★★★
 EL-SFP16-UP1000 16 PORT FİBER SFP SWITCH +2 GİGABİT UPLİNK
 Bayilere Özel
@@ -571,116 +680,6 @@ Bayilere Özel
 Stok Kodu: XVR5232AN-I3
 Marka: DAHUA
 ★★★★★
-Dahua NVR608H-64-XI 64 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR608H-64-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR608RH-64-XI 64 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR608RH-64-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR608H-32-XI 32 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR608H-32-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR616H-128-XI 128 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR616H-128-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR5432-EI2 32 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR5432-EI2
-Marka: DAHUA
-★★★★★
-Dahua NVR616DH-128-XI 128 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR616DH-128-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR608RH-32-XI 32 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR608RH-32-XI
-Marka: DAHUA
-★★★★★
-Dahua NVR608H-128-XI 128 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR608H-128-XI
-Marka: DAHUA
-★★★★★
-Dahua IPC-HDBW2541T-ZS 5MP IP Dome Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: IPC-HDBW2541T-ZS
-Marka: DAHUA
-★★★★★
-Dahua IPC-HDW2449T-S-IL 4MP Sesli IP Dome Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: IPC-HDW2449T-S-IL
-Marka: DAHUA
-★★★★★
-Dahua IPC-EB5541-AS 5MP IP Sesli Fisheye Kamera
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: IPC-EB5541-AS
-Marka: DAHUA
-★★★★★
 EC-3400-GS 4MP SESLİ DUAL LED IP DOME KAMERA
 Bayilere Özel
 −
@@ -931,5 +930,4 @@ Bayilere Özel
 Stok Kodu: EC-IPC-8325 MT
 Marka: EUROCAM
 ★★★★★
-EC-WF-1000 3 MP WİFİ SESLİ DOME KAMERA
-Bayilere Özel
+EC-WF-1000 3 MP WİF

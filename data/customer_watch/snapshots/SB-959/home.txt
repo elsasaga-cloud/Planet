@@ -1,4 +1,4 @@
-# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Security Cameras, Surveillance, IT and Access Control Superstore – Silarius
 Skip to content
 Cart
@@ -52,12 +52,12 @@ From $129.99
 View all drives
 2TB Silarius by Hitachi $129.99 Add to cart
 4TB Silarius by Hitachi $154.99 Add to cart
-8TB Silarius by Hitachi $364.99 Add to cart
-10TB Silarius by Hitachi $489.99 Add to cart
-12TB Silarius by Hitachi $599.99 Add to cart
-18TB Silarius by Hitachi $869.99 Add to cart
-22TB Silarius by Hitachi $1,059.99 Add to cart
-24TB Silarius by Hitachi $1,159.99 Add to cart
+8TB Silarius by Hitachi $334.99 Add to cart
+10TB Silarius by Hitachi $479.99 Add to cart
+12TB Silarius by Hitachi $549.99 Add to cart
+18TB Silarius by Hitachi $839.99 Add to cart
+22TB Silarius by Hitachi $939.99 Add to cart
+24TB Silarius by Hitachi $1,109.99 Add to cart
 Free Silarius Site Planner
 Design your security system in minutes. We pick every part.
 Find your address on the satellite map or upload a floor plan, drop your cameras where you want them, and the planner builds the complete system: cameras matched to each spot, a recorder with drives for the days you keep video, PoE switches, cable and door access. Live prices, one click to cart.
@@ -376,4 +376,4 @@ New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mo
 From the Silarius blog
 Guides and news on security cameras, Silarius Cloud and smart surveillance.
 All articles →
-Dec 15, 2026 ADAS and Driver Monitoring Explained: What AI Fleet Cameras Watch For ADAS watches the road; driver monitoring (DMS) watches the driver. Here is what each alert means, which cameras it needs, and how... Read more → Dec 14, 2026 Closed for the Holidays: How to Protect Your Business While It Sits Empty The week between Chri
+Dec 15, 2026 ADAS and Driver Monitoring Explained: What AI Fleet Cameras Watch For ADAS watches the road; driver monitoring (DMS) watches the driver. Here is what each alert means, which cameras it needs, and how... Read more → Dec 14, 2026 Closed for the Holidays: How to Protect Your Business While It Sits Empty The week between Christ

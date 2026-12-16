@@ -1,4 +1,4 @@
-# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 STORDIS - Network People · Open By Design
 Test SONiC Download GNS3 VM
 Test OcNOS® Download VM
@@ -203,6 +203,7 @@ Explore #Open2Support Services New
 #Open2Support Hardware
 #Open2Support Software
 #Open2Support Network Consultancy
+Academia & Research Program New
 Support
 Submit a Ticket
 Submit an RMA Request
@@ -396,4 +397,4 @@ Trust and compilance
 Networks we've built, results that speak for themselves
 Real deployments, real teams, real outcomes. See how operators across Europe run production networks on open technology.
 Customer stories
-Flow Swiss runs one of Switzerland’s leading public clouds — serving
+Flow Swiss runs one of Switzerland’s

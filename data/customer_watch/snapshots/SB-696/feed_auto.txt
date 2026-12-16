@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Mon, 14 Dec 2026 13:34:46 +0000	Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing	https://aironix.co.il/articles/vecow-hec-2000-a-technological-jewel-for-the-new-generation-of-defense-and-military-computing/
 Tue, 01 Dec 2026 08:28:31 +0000	Vecow Introduces New Edge AI PCIe Expansion Cards for Machine Vision, Autonomous Systems & Industrial Automation	https://aironix.co.il/articles/vecow-introduces-new-edge-ai-pcie-expansion-cards-for-machine-vision-autonomous-systems-industrial-automation/
 Thu, 26 Nov 2026 09:33:45 +0000	Physical AI & Robotics: The Future of Industrial Computing | Aironix Systems	https://aironix.co.il/articles/physical-ai-robotics-the-future-of-industrial-computing-aironix-systems/

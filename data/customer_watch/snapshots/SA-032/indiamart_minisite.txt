@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -48,9 +48,9 @@ MEDIA CONVERTER
 Rugged Tablet
 Protocol Converter
 Tough Book Panasonic
-INDUSTRIAL MONITOR
 Industrial Grade Ethernet Switch
 RACK MOUNT CHASSIS
+INDUSTRIAL MONITOR
 Embedded Industrial BOX PC
 Network Switch
 KVM Console
@@ -62,8 +62,8 @@ mini-ITX Industrial Grade Mother Board
 INDUSTRIAL Embedded Computer
 Industrial Keyboard
 Network Appliance Processor
-IOT GATEWAY
 RUGGED TABLET ANDROID
+IOT GATEWAY
 Modules
 INDUSTRIAL MOTHER BOARD
 ABB PRODUCTS

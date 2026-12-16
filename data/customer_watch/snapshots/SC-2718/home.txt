@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -387,7 +387,21 @@ Precio
 Añadir al carrito
 Nuevo
  Vista rápida
-40RGCS6324MG4XSUPD
+RG-CS65-24XS8VS2QXS-D
+Switch gestionable 24 SFP+ 10G, 8 SFP28 y 2 QSFP+ Ruijie Cybrey
+Ruijie Cybrey
+Switch de núcleo/agregación capa 3
+24x SFP+ (1/2,5/10G), 8x SFP28
+2 QSFP+ 40G y hasta 1040 Gbps
+Alimen. y ventilación redundantes N+1
+Cybrey Cloud, eWeb y CLI
+Precio
+7.155,54 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+RG-CS63-24MG4XS-UPD
 Switch gestionable 24 puertos 2,5G PoE++ y 4 SFP+ 10G Ruijie Cybrey
 Ruijie Cybrey
 Switch de acceso gestionable capa 3
@@ -416,7 +430,7 @@ Añadir al carrito
 Nuevo
  Vista rápida
 RG-CS65-12XS4VS2QXS-D
-Switch de núcleo Capa 3 con 12 SFP+, 4 SFP28 y 2 QSFP+ 40G Ruijie Cybrey
+Switch de núcleo Capa 3 12 SFP+, 4 SFP28 y 2 QSFP+ 40G Ruijie Cybrey
 Ruijie Cybrey
 Switch de núcleo/agregación capa 3
 12x SFP+ (1/2,5/10G), 4x SFP28
@@ -467,20 +481,6 @@ Enrutamiento capa 3 OSPF, RIP y VRRP
 Diseño silencioso sin ventilador 50 °C
 Precio
 1.194,85 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS62-24GT4XS-P
-Switch gestionable PoE+ 24 puertos Gigabit y 4 SFP+ 10G Ruijie Cybrey
-Ruijie Cybrey
-24 p. GE PoE + 4 SFP+ 370W totales
-Virtualización VSU hasta 8 miembros
-Prevención de bucles con RLDP y MSTP
-Autenti. 802.1X con RADIUS y RadSec
-Gestión Cybrey Cloud y local eWeb
-Precio
-1.909,60 €
 
 Añadir al carrito
 Nuevo

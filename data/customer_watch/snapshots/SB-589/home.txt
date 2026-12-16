@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,9 +111,21 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+HONEYWELL-429
+C083
+Honeywell Galaxy door cont...
+View price
 SALTO-024
 DCSLAH
 SALTO Danalock V3 Key Turn...
+View price
+VESTA-512
+RC-32-2W
+White VESTA two-way wirele...
+View price
+VESTA-513
+RC-32-2W
+Black VESTA 4-button two-w...
 View price
 IPC-T34-ZAS-PV-V2-NB
 4MP IP mini dome with moto...
@@ -126,17 +138,6 @@ IPC-T38L-ZAS-PV-V2-NB
 View price
 IPC-B34-ZAS-MC-PV-V2-NB
 4MP bullet IP camera with ...
-View price
-IPC-B38-A180-PV-V2-NB
-8MP 180° panoramic IP came...
-View price
-DAHUA-5540
-DH-IPC-HDBW3249FP-AS-IL-0210B
-Dahua WizSense 2MP IP mini...
-View price
-DAHUA-5559
-DH-IPC-HDBW3249FP-AS-IL-0280B-Black
-Dahua WizSense 2MP IP mini...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

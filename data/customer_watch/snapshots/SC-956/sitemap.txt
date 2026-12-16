@@ -1,4 +1,4 @@
-# SC-956 systerra.de · sitemap · https://www.systerra.de/sitemap.xml · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-956 systerra.de · sitemap · https://www.systerra.de/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
 2026-12-15	https://www.systerra.de/
 2026-12-15	https://www.systerra.de/Produkte.htm
 2026-12-15	https://www.systerra.de/Boards_Systeme.htm

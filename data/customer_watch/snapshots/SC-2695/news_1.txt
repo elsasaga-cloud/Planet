@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 News-Everfocus
 PRODUCTS
 Products
@@ -278,7 +278,6 @@ Inquiry
 0
 Compare
 0
-Partner Log-in
 E-NEWS SUBSCRIBE
 Inquiry Cart
 total 0

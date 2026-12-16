@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,9 +40,9 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2764)
-Wszystkie 2764
-Switche 1030
+Urządzenia (2765)
+Wszystkie 2765
+Switche 1031
 Access Pointy 188
 Routery WiFi 391
 Routery zaawansowane 109
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2327)
-Wszystkie 2327
+Zasilanie (2331)
+Wszystkie 2331
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 587
+Zasilacze impulsowe 591
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,6 +278,12 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
+TP-Link Omada ES206XPP-M2 przełącznik 5 portów 2,5G PoE++ i SFP+ 10G
+678.04 zł netto
+Do koszyka
+MEAN WELL ELG-100-48DA-3Y zasilacz LED 48 V 96 W DALI
+178.31 zł netto
+Do koszyka
 MEAN WELL ELG-100-48A-3Y zasilacz LED 48 V 96 W 2 A
 152.55 zł netto
 Do koszyka
@@ -295,12 +301,6 @@ Patchcord światłowodowy SILVER LC/UPC-SC/UPC MM OM4 DUPLEX 10M 3.0 mm LSZH
 Do koszyka
 Hikvision DS-2CD1067G3-LIU(2.8mm) kamera IP tubowa 6 MP
 738.85 zł netto
-Do koszyka
-Patchcord światłowodowy SILVER LC/UPC-SC/UPC MM OM2 DUPLEX 10M 3.00mm LSZH
-42.75 zł netto
-Do koszyka
-Miernik mocy optycznej z testerem RJ45 i lokalizatorem VFL ULTIpulse OPM-UP280V
-225 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

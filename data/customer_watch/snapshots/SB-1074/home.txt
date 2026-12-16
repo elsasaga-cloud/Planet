@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-16T13:36:31Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -159,6 +159,7 @@ Hik-Partner Pro
 Hik-Connect
 JVSG
 SERVICES
+Same-day delivery? Order by 3.00 pm
 Wait for a moment!
 We are checking your email address
 WhatsApp Sales
@@ -360,10 +361,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-Four Aces | Up to 20% off and free shipping
-FOUR ACES
-Up to 20% off and free shipping
-The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
+VIGI & OMADA | PROMOTIONS
+OMADA: SPEDIZIONE GRATUITA*
+* Su una selezione di prodotti e raggiungendo la spesa minima di 100€
+...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -398,9 +399,9 @@ Pieces
 *}
 IN PROMOTION
 -45%
-KIT VIGI C440I(4mm) - Video Surveillance Kit – 1 NVR + 4 Dome Cameras + 1 TB Hard Disk - Vigi
-Complete VIGI video surveillance kit 1 x IP NVR ( VIGI NVR1004H-4P ), 4x 4MP Dome cameras ( VIGI C440I(4mm) ) and 1x 1TB hard disk ( HD1000U )
-ONLY 10 PIECES!
+KIT VIGI C440I(4mm) - VIGI Video Surveillance Kit with 1 NVR, 4 Turret Cameras and 1 TB Hard Drive
+KIT VIGI C440I(4mm) - Complete VIGI surveillance kit with 1 IP NVR ( VIGI NVR1004H-4P ), 4 turret cameras with 4 MP resolution ( VIGI C440I(4mm) ) and 1 × 1 TB hard drive ( HD1000U ). VIGI
+ONLY 10 UNITS!
 VIEW PRICE
 €778.36
 -45%
@@ -415,7 +416,7 @@ Pieces
 VIEW PRICE
 €541.68
 
-IN STOCK: 15
+IN STOCK: 14
 Pieces
 *}
 ES210GMP - TP-Link Omada ES210GMP Switch with 10 Gigabit Ports with 8 PoE+ ports - Easy Managed
@@ -524,4 +525,4 @@ Postepay · Bank transfer · Cash on delivery
 Some text in the modal.
 Chiudi
 Aggiunta al Carrello
-This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. F
+This site uses cookies. By continuing to browse the site you are agreeing to our

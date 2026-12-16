@@ -1,4 +1,5 @@
-# SB-985 qnv.com · feed_auto · https://qnv.com/feed/ · fetched 2026-12-15T21:52:36Z · HTTP 200
+# SB-985 qnv.com · feed_auto · https://qnv.com/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+Wed, 16 Dec 2026 11:13:11 +0000	Más allá de las videollamadas: telemedicina clínica a pie de cama	https://qnv.com/2026/12/16/telemedicina-clinica-pie-cama/
 Mon, 07 Sep 2026 12:44:43 +0000	Superar los límites de rendimiento en la movilidad autónoma para acelerar el despliegue a gran escala	https://qnv.com/2026/09/07/superar-limites-movilidad-autonoma-despliegue-gran-escala/
 Tue, 26 May 2026 07:38:06 +0000	Cómo la inteligencia artificial está impulsando una nueva etapa en las telecomunicaciones	https://qnv.com/2026/05/26/como-la-inteligencia-artificial-esta-impulsando-una-nueva-etapa-en-las-telecomunicaciones/
 Tue, 15 Jul 2025 07:27:56 +0000	Creciendo de forma sostenible: QNV completa el Programa de Proveedores Sostenibles	https://qnv.com/2025/07/15/programa-proveedores-sostenibles/
@@ -8,4 +9,3 @@ Fri, 26 Jan 2024 09:26:13 +0000	Gateway IoT de diseño abierto Linux	https://qnv
 Wed, 12 Jul 2023 08:04:46 +0000	Pocket AI: GPU portátil Plug and Play para aumentar su potencial de IA	https://qnv.com/2023/07/12/pocket-ai-nuestra-nueva-gpu-portatil-para-aumentar-su-potencial-de-ia/
 Tue, 20 Jun 2023 09:22:10 +0000	Soluciones Adlink de GPU en QNV	https://qnv.com/2023/06/20/soluciones-adlink-de-gpu-en-qnv/
 Sun, 16 Apr 2023 07:39:21 +0000	Hoy es nuestro 29 aniversario	https://qnv.com/2023/04/16/qnv-cumple-29/
-Tue, 04 Apr 2023 07:35:40 +0000	Sistemas de visualización industrial ADLINK y PC de panel	https://qnv.com/2023/04/04/sistemas-de-visualizacion-industrial-adlink-y-pc-de-panel/
