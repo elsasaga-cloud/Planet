@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -400,6 +400,8 @@ Budovová automatizace Relé
 Budovová automatizace – detektory; budovová automatizace – magnetické detektory (kontaktrony)
 Ostatní zařízení pro automatizaci budov
 Napájení – AGM akumulátory
+Počítačové vybavení Pevné disky (HDD)
+Napájení Ostatní
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -496,6 +498,4 @@ OPTICKÝ KABEL DAC 12J
 16,34 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
 300 Kč
-Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
-60,42 Kč
-Signáln
+Baterie LR03 / A

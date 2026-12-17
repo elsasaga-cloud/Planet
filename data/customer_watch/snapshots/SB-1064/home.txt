@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-14T17:43:13Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -294,7 +294,7 @@ Ubiquiti UniFi 5G Max Outdoor — Мощный уличный 5G-модемОб�
 Модель: U7-Outdoor
 Точка доступа Ubiquiti UniFi U7 Outdoor (U7-Outdoor)
 Ubiquiti U7 Outdoor — Точка доступа Wi‑Fi 7 (UniFi)ОбзорU7 Outdoor — это мощная уличная точка доступа Wi‑Fi 7 от Ubiquiti Inc., созданная для развёрты..
-25700 руб.
+26100 руб.
 В корзину ">
 В корзину
 В закладки
@@ -332,7 +332,7 @@ MikroTik hEX S (RB760iGS) — компактный проводной маршр
 Модель: UNAS-4-W
 UniFi UNAS 4 White (UNAS-4-W)
 Ubiquiti UniFi Network Attached Storage 4 (UNAS-4-W, белый) — настольное 4-дисковое NAS с UniFi Drive, слотами M.2 NVMe и сетевым портом 2,5 GbEОбзорU..
-59400 руб.
+57200 руб.
 В корзину ">
 В корзину
 В закладки
@@ -363,7 +363,7 @@ Ubiquiti airFiber 60 XG (AF60-XG) — магистральный радиомо�
 Модель: U7-Pro-XG-B
 Точка доступа Ubiquiti UniFi U7 Pro XG Black (U7-Pro-XG-B)
 Ubiquiti UniFi U7-Pro-XG — Потолочная 6-потоковая точка доступа Wi‑Fi 7 (10/5/2.5/1 GbE)ОбзорU7‑Pro‑XG — это потолочная 6-потоковая точка доступа Wi‑F..
-31700 руб.
+29300 руб.
 В корзину ">
 В корзину
 В закладки
@@ -455,7 +455,7 @@ MikroTik DISC Lite5 (RBDisc-5nD) — уличная точка доступа/к
 Модель: U7-Pro
 Точка доступа Ubiquiti UniFi U7 Pro (U7-Pro)
 Ubiquiti UniFi U7 Pro (U7-Pro) — потолочная точка доступа Wi-Fi 7 с поддержкой 6 ГГц, 6 пространственных потоков и аплинком 2,5 GbEОбзорUbiquiti UniFi..
-21500 руб.
+21900 руб.
 В корзину ">
 В корзину
 В закладки
@@ -475,7 +475,7 @@ MikroTik ROSE Data Server (RDS2216-2XG-4S+4XS-2XQ)
 Бестселлер
 Радиомост Ubiquiti PowerBeam M2-400 (PBE-M2-400)
 Ubiquiti PowerBeam M2 400 (PBE-M2-400) — направленная антенна-радио 2.4 ГГц airMAX 18 dBi с рефлектором 400 мм для линков средней дальностиОбзорUbiqui..
-8800 руб.
+8600 руб.
 В корзину ">
 В корзину
 В закладки
@@ -500,7 +500,7 @@ Ubiquiti airMAX LiteBeam 5AC Gen2 (LBE-5AC-Gen2) — компактная нап
 Быстрый просмотр
 Коммутатор Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE)
 Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-коммутатор с 8 портами Gigabit и 4 портами PoE+ОбзорUbiquiti UniFi Switch Lite 8 Po..
-14500 руб.
+14600 руб.
 Купить сейчас ">
 Купить сейчас
 По запросу ">

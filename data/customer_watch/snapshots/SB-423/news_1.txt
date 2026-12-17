@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-423 es-france.com · news_1 · https://www.es-france.com/blog/category/1-actualites · fetched 2026-12-17T08:38:02Z · HTTP 200
 Toutes les actualités d'ES France : Nouveaux et focus produits
 Close
 Menu
@@ -321,14 +321,28 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+USRP B310 : radio SDR 400 MHz à 7,2 GHz
+Le NI Ettus USRP B310 associe 2 voies TX, 2 voies RX, jusqu’à 100 MHz de bande passante par voie et plusieurs formats...
+Analyse des huiles et lubrifiants – Maintenance prédictive
+Surveillez vos huiles industrielles avec YATEKS : viscosité, humidité, débris métalliques et comptage de particules,...
 Filtres CEM triphasés TDK : forte atténuation et encombrement réduit jusqu'à 200 A
 Les filtres CEM 4 lignes TDK B84244*121 : forte atténuation, format compact, 305/530 V AC et courants nominaux de 8 à...
-4G, 5G, Wi-Fi et GNSS : une seule antenne pour vos systèmes embarqués
-Simplifiez l'intégration RF de vos véhicules connectés avec la Coach II de PCTEL : antenne multibande 4G/5G MIMO,...
-APx500 v10.1 : tests Bluetooth LE Audio et Auracast
-Découvrez APx500 v10.1 d’Audio Precision : tests Auracast, configuration Bluetooth 5, compatibilité des appareils et...
 Actualités
-Il y a 1459 Actualités.
+Il y a 1461 Actualités.
+USRP B310 : radio SDR 400 MHz à 7,2 GHz
+Posté le: 16/12/26
+|
+Catégories:
+Actualités , NI
+Le NI Ettus USRP B310 associe 2 voies TX, 2 voies RX, jusqu’à 100 MHz de bande passante par voie et plusieurs formats pour laboratoire et intégration.
+Lire plus
+Analyse des huiles et lubrifiants – Maintenance prédictive
+Posté le: 16/12/26
+|
+Catégories:
+Actualités , BIO-TESTS & INDUSTRIES
+Surveillez vos huiles industrielles avec YATEKS : viscosité, humidité, débris métalliques et comptage de particules, en ligne ou sur le terrain.
+Lire plus
 Filtres CEM triphasés TDK : forte atténuation et encombrement réduit jusqu'à 200 A
 Posté le: 16/12/26
 |
@@ -385,25 +399,11 @@ Catégories:
 Actualités , BIO-TESTS & INDUSTRIES
 Découvrez les équipements NITHONS pour la préparation des coulis de ciment, les mesures rhéologiques, le retrait, l’expansion et les essais HPHT jusqu’à 315 °C et 275 MPa.
 Lire plus
-Protection contre les surtensions : parafoudres DC et diodes TVS à protection thermique intégrée
-Posté le: 04/12/26
-|
-Catégories:
-Actualités , COMPOSANTS & MODULES
-Protégez vos alimentations contre les surtensions transitoires avec les parafoudres SD10T jusqu'à 1 760 VDC et les diodes TVS à protection thermique TTVS10A.
-Lire plus
-Nouveau Keysight XR3 : oscilloscope rackable 1U, 14 bits et jusqu’à 1 GHz
-Posté le: 03/12/26
-|
-Catégories:
-Actualités , TESTS & MESURES
-Découvrez le Keysight XR3, oscilloscope rackable 1U, 14 bits, jusqu’à 1 GHz et plus de 100 voies synchronisables pour vos tests automatisés.
-Lire plus
 1
 2
 3
 ...
-146
+147
 E.S, distributeur à valeur ajoutée créé depuis 1963 et certifié ISO 9001 version 2015 , est spécialisé dans la distribution dans quatre grands domaines : composants, instrumentation, informatique et réseaux.
 127 rue de Buzenval - BP 26
 92380 Garches

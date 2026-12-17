@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,71 +8,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Ubiquiti UACC-Cable-Patch-3M-BL, UniFi patch cable, 3m, blue
-5.27 EUR excl. VAT
-Teltonika TEG100, Industrial FXS ATA gateway
-238.22 EUR excl. VAT
-Teltonika WANplex, Bonding-only license for 1 device, 5 years
-27.11 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-5M-BK, UniFi patch cable, 5m, black
+6.36 EUR excl. VAT
+Teltonika RUTC16, Industrial 4G Wi-Fi 6 router, eSIM
+520.39 EUR excl. VAT
+MikroTik IAQM-THC2V-G, CLAIRÉ Lite air quality monitor, grey
+62.23 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-15M-BL, UniFi patch cable, 15m, blue
+18.31 EUR excl. VAT
+Huawei S310-48S4X, Gigabit optical switch
+533.85 EUR excl. VAT
+Huawei S530-24T8J4XE, Gigabit switch
+652.94 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BK, UniFi patch cable, 0.4m, black
+2.37 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-12M-BK, UniFi patch cable, 12m, black
+15.62 EUR excl. VAT
+Ubiquiti UACC-AOC-QSFP28-5M, QSFP28 AOC cable, 5m
+148.69 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch cable, 2m, white
+4.32 EUR excl. VAT
 Ubiquiti UACC-Cable-Patch-0.4M-W, UniFi patch cable, 0.4m, white
 2.37 EUR excl. VAT
-Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
-268.64 EUR excl. VAT
+Teltonika WANplex, Bonding-only license for 1 device, 5 years
+27.12 EUR excl. VAT
+MikroTik L14G-2ax-BT5-HL9&EG800Q, KNOT Gateway HL9
+108.93 EUR excl. VAT
 MikroTik XS+31LC40D, SFP28 optical module, Single-Mode, 40km, 25G, 1310nm
-155.21 EUR excl. VAT
-Teltonika WANplex, Bonding-only license for 1 device, 1 year
-16.25 EUR excl. VAT
-Ubiquiti UACC-AOC-QSFP28-20M, QSFP28 AOC cable, 20m
-171.95 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BK-50, UniFi patch cable, 0.4m, black, 50-pack
-90.28 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-W-24, UniFi patch cable, 1m, white, 24-pack
-74.15 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-8M-BK, UniFi patch cable, 8m, black
-8.17 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-5M-W, UniFi patch cable, 5m, white
-6.33 EUR excl. VAT
-Huawei S530-24T8J4XE, Gigabit switch
-652.92 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-BL, UniFi patch cable, 2m, blue
-4.29 EUR excl. VAT
-Teltonika RUTC16, Industrial 4G Wi-Fi 6 router, eSIM
-520.21 EUR excl. VAT
-Teltonika PR328EUB, 1G passive PoE injector, 24V, 30W
-14.37 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-BL-10, UniFi patch cable, 2m, blue, 10-pack
-39.77 EUR excl. VAT
+155.63 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BK, UniFi patch cable, 3m, black
+5.26 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch cable, 0.2m, black, 10-pack
+19.41 EUR excl. VAT
+Ubiquiti UACC-Cable-USB-100W-1M-BK, USB-C cable with display, 1m
+21.53 EUR excl. VAT
 Show next news
-Masterlan fiber optic patch cord, LCupc/LCupc, Duplex, Singlemode 9/125, 2m
-4.08 EUR excl. VAT
-Masterlan comfort patch cable UTP, extra slim, Cat6, 1m, black
-1.33 EUR excl. VAT
-Ubiquiti U-POE - Gigabit PoE injector 48V/0.32A (15,4W) - white
-6.45 EUR excl. VAT
-Ubiquiti UniFi Etherlighting Patch Cable 0,15m, white
-3.43 EUR excl. VAT
-Masterlan coupling STP Cat.5e, 2 cutting field
-2.04 EUR excl. VAT
-Masterlan conector FTP RJ45, Cat.6, 8p8c, wire, golded, pleated
-0.27 EUR excl. VAT
-Ubiquiti LBE-5AC-Gen2 - LiteBeam 5AC Generation 2
-60.47 EUR excl. VAT
+Solarix konektor RJ45 CAT5E UTP 8p8c nestíněný neskládaný na drát KRJ45/5SLD
+0.30 EUR excl. VAT
+TP-Link EX141 AX1500 Dual-Band Wi-Fi 6 Router
+36.34 EUR excl. VAT
+Masterlan fiber optic pigtail, SCapc, Singlemode 9/125, 1.5m
+1.38 EUR excl. VAT
+Masterlan patch cable UTP, Cat5e, 1m, gray
+0.62 EUR excl. VAT
+Ubiquiti UACC-OM-SFP28-LR
+102.37 EUR excl. VAT
+Ubiquiti UniFi AP U7-Pro
+178.26 EUR excl. VAT
 Ubiquiti UniFi Etherlighting Patch Cable 2m, white
-6.00 EUR excl. VAT
-Masterlan conector FTP RJ45, Cat.5e, 8p8c, wire, golded, grounding pinhole
-0.22 EUR excl. VAT
-Masterlan comfort patch cable UTP, flat, Cat6, 0,25m, blue
-1.11 EUR excl. VAT
-Ubiquiti UniFi Switch USW-24
-219.60 EUR excl. VAT
-MikroTik RBGrooveA-52HPn
-56.92 EUR excl. VAT
-Ubiquiti UniFi switch USW-Ultra, power adapter not included
-99.51 EUR excl. VAT
-Masterlan coupling UTP Cat.5e, 2 cutting field
-1.69 EUR excl. VAT
-TP-Link Archer C6 V3.2 Wi-Fi Router
-32.05 EUR excl. VAT
+6.04 EUR excl. VAT
+RF elements TPA-PAF TwistPort adaptor for Rocket Prism 5AC, airFiber 5X, LTU-Rocket and Wave MLO5
+59.09 EUR excl. VAT
+MikroTik Passive Gigabit PoE adapter with LED
+4.16 EUR excl. VAT
+Teltonika TSW010, DIN switch, 9-30V DC
+25.33 EUR excl. VAT
+Masterlan fiber optic patch cord, LCupc-SCapc, Singlemode 9/125, simplex, 1m
+2.85 EUR excl. VAT
+Ubiquiti UniFi Switch USW-FLEX
+98.82 EUR excl. VAT
+Masterlan fiber optic patch cord, LCupc-LCupc, Singlemode 9/125, simplex, 1m
+2.28 EUR excl. VAT
+Masterlan fiber optic coupler SC-SC, APC, Singlemode, Simplex, without flange
+0.75 EUR excl. VAT
+Masterlan comfort patch cable UTP, extra slim, Cat6, 1m, grey
+1.33 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -119,10 +119,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-Tools for rent
-IoT, SMART
-Extension cords
-Mast brackets
+Lattice masts
+Pasive PoE
+Wall brackets
+Antennas with TwistPort
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -235,6 +235,4 @@ IP camera sets
 Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
 LCD monitor HDMI, Displayport cables
 Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
-Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapters
-PoE power
-Thermocamera Bullet , Dome and
+Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapter

@@ -1,4 +1,4 @@
-# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-461 EMOS · news_1 · https://www.emos.cz/blog · fetched 2026-12-17T08:38:02Z · HTTP 200
 Píšeme, radíme, inspirujeme a testujeme | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -18,7 +18,7 @@ Vyberte si kategorii
 Svítilny a čelovky
 (109)
 LED osvětlení
-(343)
+(342)
 Reflektory
 (104)
 Lampičky a drobné osvětlení
@@ -58,7 +58,7 @@ Novinky
 Multipacky
 (17)
 Chytrá domácnost EMOS GoSmart
-(124)
+(123)
 Jaro / léto
 (175)
 Hledat

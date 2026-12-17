@@ -1,4 +1,4 @@
-# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-145 digicomm.de · home · https://www.addsecure.de/kritische-infrastrukturen/?digicomm · fetched 2026-12-17T08:38:02Z · HTTP 200
 Kritische Infrastrukturen - Germany
 Skip to content
 Weitere Infos +4921596937535
@@ -98,7 +98,7 @@ Transport und Logistik
 Kritische Infrastrukturen
 Events Toggle "Events" menu
 E-world 2027
-AddSecure Workshop 2027
+AddSecure Workshops 2027
 Kontakt und Support Toggle "Kontakt und Support" menu
 Kontakt und Support
 Technischer Support

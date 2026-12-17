@@ -1,4 +1,4 @@
-# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-634 newtechindustries.com · home · https://www.newtechindustries.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Fiber Optic | Category 6 | Ships the Same Day | Florida Stock
 CLICK HERE to live text us for inventory questions or a quick quote
 ***** SOME PRODUCTS ARE NOW SUBJECT TO TARIFFS.*****
@@ -283,6 +283,12 @@ Fiber Optics
 Security
 Telephones
 New Products
+16/2 Security Cable Stranded Shielded CMR Riser Alarm Audio 500'
+312-942
+$135.00
+16/2 Security Cable Stranded Shielded CMR Riser Alarm Audio 500'
+CMR Shieleded Riser Rated 16 AWG 2 Conductor Security Alarm Cable is made with 7 stranded bare copper conductors. It is unshielded...
+Please call we may have an alternative to this item or stock arriving shortly
 10GXW53 Category 6A Cable 4 Pair F/UTP CMP (0.265”) Grey
 10GXW53 0081000 Grey
 $895.00
@@ -330,12 +336,6 @@ Intellinet 760430 LC to SC UPC Duplex Single Mode Fiber Patch Cable 1m Yellow
 $7.99
 $9.99
 A 1 m (3.3 ft) duplex fiber patch cable for clean, low-loss connections between LC and SC equipment.LC to SC connectors, UPC polishSingle Mode, 9/125 µmDuplexBend-insensitive fiber (G.657.A1)OFNR...
-Add to Cart
-Intellinet 752589 LC to LC UPC Duplex Multimode OM4 Fiber Patch Cable 3m Aqua
-752589
-$28.99
-$36.99
-Patch LC fiber ports together with this OM4 multimode duplex cord.LC to LC connectors, UPC polishMultimode, 50/125 µm, OM4DuplexBend-insensitive fiberOFNR riser-rated jacketUniboot connector with...
 Add to Cart
 From our blog
 The Fiber Connector Cheat Sheet: LC, SC, ST, FC, MPO and MT-RJ Explained

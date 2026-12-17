@@ -1,4 +1,6 @@
-# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-17T08:38:02Z · HTTP 200
+2026-12-16T09:43:30+00:00	Special Briefing by Minister of Commerce and Industries	https://www.youtube.com/watch?v=U1IWbzONWR0
+2026-12-16T18:57:39+00:00	India- EU: Exchange of MoUs and Press Statements	https://www.youtube.com/watch?v=ClOHUp6ISUI
 2026-12-16T10:13:23+00:00	Special Briefing by MEA on the visit of PM to USA	https://www.youtube.com/watch?v=f1ewDs-R4Gg
 2026-12-15T19:52:43+00:00	PM’s remarks: G20 Session 2- Energy Abundance	https://www.youtube.com/watch?v=ZAgvl4pgkHA
 2026-12-15T03:20:31+00:00	Special Briefing by Minister of Commerce and Industries	https://www.youtube.com/watch?v=6RZUMxpHscg
@@ -12,5 +14,3 @@
 2026-12-11T06:54:22+00:00	India- Czech Republic : Exchange of MoUs and Press Statements	https://www.youtube.com/watch?v=fo4adGrfhmA
 2026-12-09T23:25:23+00:00	EAM’s remarks : Second Aravalli Summit	https://www.youtube.com/watch?v=J_3c4lXzOoU
 2026-12-09T00:46:37+00:00	Bi-weekly Media Briefing by the Official Spokesperson (December 08, 2026)	https://www.youtube.com/watch?v=HEloixiw7Zc
-2026-12-09T00:37:30+00:00	Official Spokesperson on accusations made by Bangladesh.	https://www.youtube.com/shorts/7u0WKsp0oIg
-2026-12-09T00:36:43+00:00	Official Spokesperson on allegations made by Pakistan.	https://www.youtube.com/shorts/xhMQ99-60s8

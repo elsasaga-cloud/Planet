@@ -1,4 +1,4 @@
-# SB-1010 bayiden.com.tr · news_1 · https://www.bayiden.com.tr/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1010 bayiden.com.tr · news_1 · https://www.bayiden.com.tr/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 - Bayiden - Teknolojinin Bayisi
 Yapay Zeka ile Ara
 Sohbet ederek hızlı ve kolay ürün ara
@@ -210,4 +210,4 @@ Kablolama Araçları
 Jacklı Kablo Çeşitleri
 Bloglar
 Bayiden.com.tr Blog
-03.11.2026 · 4 dk okuma Kontrol ve Öl
+13.12.2026 · 4 dk okuma Oto Ses ve Gö

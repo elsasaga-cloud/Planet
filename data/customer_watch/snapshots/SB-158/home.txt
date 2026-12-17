@@ -1,4 +1,4 @@
-# SB-158 diatrend.com · home · https://diatrend.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-158 diatrend.com · home · https://diatrend.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 ダイヤトレンド株式会社
 製品情報
 ネットワークソリューション
@@ -27,7 +27,6 @@ FAQ
 デモ機貸出サービス
 製品の修理について
 用語集
-ユーザー登録
 製品のご購入
 お見積り・ご注文
 お支払い方法について

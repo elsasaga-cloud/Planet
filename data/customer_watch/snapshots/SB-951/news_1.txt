@@ -1,4 +1,4 @@
-# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-951 montavue.com · news_1 · https://montavue.com/blogs/news · fetched 2026-12-17T08:38:02Z · HTTP 200
 News
 Skip to content
 Shop Products
@@ -25,7 +25,7 @@ Custom Packages
 Find Installers
 Help Center
 Support Page
-Nexus User Guide
+Vantage User Guide
 Explore Our Blogs
 Compatibility Information
 2026 Vantage Catalog
@@ -61,7 +61,7 @@ Custom Packages
 Find Installers
 Help Center
 Support Page
-Nexus User Guide
+Vantage User Guide
 Explore Our Blogs
 Compatibility Information
 2026 Vantage Catalog

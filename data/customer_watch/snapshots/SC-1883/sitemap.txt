@@ -1,4 +1,4 @@
-# SC-1883 anfatech.com.vn · sitemap · https://anfatech.com.vn/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1883 anfatech.com.vn · sitemap · https://anfatech.com.vn/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
 2026-12-13T20:10:43+00:00	https://anfatech.com.vn/
 2026-12-13T20:10:41+00:00	https://anfatech.com.vn/anfa-group/
 2026-12-13T20:10:38+00:00	https://anfatech.com.vn/lien-he/

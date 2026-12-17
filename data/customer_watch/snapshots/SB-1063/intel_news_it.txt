@@ -1,7 +1,9 @@
-# SB-1063 pc-industriali.it · intel_news_it · https://news.google.com/rss/search?q=%22HARDWARE%20SOLUTIONS%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-16T13:36:31Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-1063 pc-industriali.it · intel_news_it · https://news.google.com/rss/search?q=%22HARDWARE%20SOLUTIONS%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-17T08:38:02Z · HTTP 200
+Fri, 20 Nov 2026 08:00:00 GMT	Quanex celebra l’inizio del suo centesimo anno a BAU 2027 - Guidafinestra	https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkpVOFV2bDFDM0oyU2ZieVRBakpuZUVJYWNUX01wV2VGTlBjSGFMb3NyUWQ4S0RfTGFCRWl4YmlWWHhnX1lneWdrNHFfU3ZLZ2s3UVAxRl9ka2Itc1A1STFqc19INkdxMFgxOWIyTXVQUXYyUlJnbDg5aFpXbVFfTFVMSGJqeGxlZkFHUlh2WQ?oc=5
+Wed, 21 Apr 2021 20:27:53 GMT	Prezzo dei titoli, notizie, quotazioni e cronologia di Solutions 30 SE (S30.PA) - Yahoo Finanza	https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYk5YTWRfcm80S05YLUVvZnpyVUthT1h3ZXpFMjRTaWQ5OGlyWkttTzZEMEc4RXY1Y3laeTVCLXBSYlVnUUhFWkpLWjJjdElkZmtueA?oc=5
+Tue, 16 Jun 2020 07:00:00 GMT	NZXT lancia il nuovo case H510 dedicato a Rainbow Six Siege - 4news.it	https://news.google.com/rss/articles/CBMigwFBVV95cUxONU01UE1Cek9PLTdJY3VhOTVZVGRPc3l2NUpCUGxVeFhYQTBsV1h4SER3SW4tS2pGdG1SUnlHZkVsZlBiemVyVzZuSlNpTHd6RUozX2E3dEZSZ1VCV3dZVUFpMkZYRDk3TVJLMUl2c05aekRMSTZfcU83eDlZcVFJVHNCSQ?oc=5
+Sat, 05 Aug 2017 21:14:03 GMT	Profilo della società Spectra Systems Corporation (SPSY.L) e relativi dati - Yahoo Finanza	https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IOGVUTGZ6bGdkNVh1SDY1ZWVSakNpZGROZjhGMWk0MmxoYlY5TWo5UkdkVFV6RE9kSEdXckUyb3FiaEo4UE00bG5EN3IyeXFQMXNxTUZFTXFySWlDTGl3?oc=5
+Fri, 29 Jan 2021 18:57:44 GMT	Profilo della società Verra Mobility Corporation (VRRM) e relativi dati - Yahoo Finanza	https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OdVE5aW40N2NSbHp6MklFS1FBSWQtR19oVXJHd053VjJCbm4zWUVmVFBFbFJhTVJWTDBBY2dFTU55LTFxd1hEMEFybXdseGZNMnNpblR1UWRjTTJC?oc=5
+Wed, 08 Apr 2026 07:00:00 GMT	Giovanni Manzoli e Stefano Gesa alla guida di Ufficio Super, la nuova agenzia creativa dedicata a brand, contenuti e design - iMille	https://news.google.com/rss/articles/CBMi7AFBVV95cUxPczdGNVRZNFdYNm5OSWY1UDJNdlJBejBscUZPY2F4eld6TXlES3dZUGkyMERuZlV5Vk9yTHVzcExfTkNZUGF6dnNYLUhTcVF2SnRYTWZOdndPczJ4QUVGbTlXSF9BeGdBQXUweUpuT2hlM29aSGJMZVFoTlA5bjJNWFRHUU9NSXZPdDlQZmROUUFQek9mbGsweGFzRjU0dnJ3bWpnSW9hNHY5ZnFXT01qX0JVQkkxM0xFRjJvSUppelcwR3lXdW45blp4MU0xVllFaGlTbF8zVTJWSk12NWE0ZnVGcEl4TUhEX2lwMg?oc=5
+Tue, 30 May 2017 18:20:18 GMT	Prezzo dei titoli, notizie, quotazioni e cronologia di Logitech International S.A. (LOGN.SW) - Yahoo Finanza	https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XcDhKbm5uVzFZNUxDSFdubHFVMkRKaUJ6dzNUVVZ1R3pLTTBXTDFfcnhqSlpzeFROTWZnZ0FuMlBwUUZUM3B3N2xDVzFsUDJPdVVRSzh3?oc=5
+Fri, 09 Feb 2018 07:44:52 GMT	Profilo della società Axon Enterprise, Inc. (AXON) e relativi dati - Yahoo Finanza	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWXFGdjhuSjA3ZThYUldSOHVfcTVsSHprOWIwUlVCYWtLUFpIUVEzMjRwT3E4ZHdTam1mSTI2dlhJeWNGdDNya3k2QlVDazVGa1dTUTBmWkx3aVdM?oc=5

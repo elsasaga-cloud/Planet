@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -219,6 +219,8 @@ Haberler
 Basında Karel
 İletişim
 EN
+Hata mesajı
+Warning : timezone_open(): Unknown or bad timezone (tr) in Drupal\Core\Datetime\DateFormatter->format() (line 110 of core/lib/Drupal/Core/Datetime/DateFormatter.php ).
 01
 Entegre Teknoloji Gücü
 İletişim Teknolojileri, Savunma Teknolojileri, Saha Operasyonları, Otomotiv Teknolojileri ve Elektronik Üretim olmak üzere 5 farklı teknoloji alanında faaliyet gösteriyoruz. İhtiyaç analizinden ürün tasarımı ve üretime, sistem entegrasyonundan saha kurulumuna, bakım ve teknik destekten ürün yaşam döngüsü yönetimine kadar uzanan uçtan uca entegre teknoloji çözümleri sunuyoruz.

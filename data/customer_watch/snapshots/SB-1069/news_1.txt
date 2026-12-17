@@ -1,4 +1,4 @@
-# SB-1069 reweb.it · news_1 · https://www.reweb.it/category/news/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1069 reweb.it · news_1 · https://www.reweb.it/category/news/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 News | REweb S.r.l.
 Salta al contenuto
 Via Ferruccio Ferrari 6, Reggio Emilia
@@ -32,7 +32,7 @@ La serie ADAM-200PN di Advantech è progettata con protezione IP67, resistenza a
 Leggi tutto »
 Eventi
 Corso tecnico su “Smart Out of Band Management”
-SOBM: fornire competenze pratiche e immediatamente applicabili nella gestione sicura e resiliente degli ambienti IT , anche in scenari di emergenza o indisponibilità della rete primaria .
+Corso tecnico su “Smart Out of Band Management” Il corso si svolgerà il 20 gennaio a Reggio Emila presso la
 Leggi tutto »
 Eventi
 Sicurezza: fiera milano 2025

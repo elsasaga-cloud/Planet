@@ -1,4 +1,4 @@
-# SC-1714 omniray.ch · home · https://www.omniray.ch:443/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1714 omniray.ch · home · https://www.omniray.ch:443/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Omni Ray AG | Ihr Automationspartner | E-Shop | Top Preise
 Schnelle Lieferung
 Kostenloser Versand ab 250 CHF
@@ -115,6 +115,14 @@ Ihr Partner für Automation und Lösungen seit 75 Jahren
 In der dynamischen Welt der Automatisierungstechnik sind Produkte, Anbieter und Anforderungen ständig im Wandel. Mit über 75 Jahren Erfahrung helfen wir Ihnen, den Überblick zu bewahren und die besten Lösungen für Ihre Projekte zu finden. Ob kleine SPS-Programmierungen, komplexe Applikationen oder die Planung von Netzwerken – Engineering ist unsere Leidenschaft, und wir stehen Ihnen bei jeder Herausforderung zur Seite.
 Unser E-Shop bietet Ihnen eine grosse Auswahl an Automatisierungsprodukten, übersichtlich strukturiert in sechs Sparten. Bestellen Sie schnell und einfach – ab einem Warenwert von CHF 250.– sogar portofrei.
 Omni Ray – Mehr als Produkte. Lösungen, die bewegen.
+Schöne Feiertage
+Ein ereignisreiches Jahr geht zu Ende. Das gesamte Omni Ray-Team bedankt sich herzlich für Ihr Vertrauen, die gute Zusammenarbeit und die vielen wertvollen Begegnungen im Jahr 2026.
+Wir wünschen Ihnen und Ihren Liebsten eine wunderschöne Weihnachtszeit, erholsame Festtage und einen guten Start in ein glückliches, gesundes und erfolgreiches neues Jahr.
+Betriebsferien
+Auch wir nutzen die Festtage, um eine kleine Auszeit zu nehmen und neue Energie für das kommende Jahr zu tanken.
+Unsere Firma bleibt vom 24. Dezember 2026 ab 12 Uhr bis zum 3. Januar 2027 geschlossen. Ab dem 4. Januar 2027 sind wir wieder wie gewohnt für Sie da.
+Wichtiger Hinweis für Webshop-Bestellungen
+Damit Ihre Bestellung noch rechtzeitig vor Weihnachten bei Ihnen eintrifft, empfehlen wir, diese bis spätestens 21. Dezember 2026 in unserem Webshop aufzugeben.
 Story
 Omni Ray wurde 1950 in Zürich gegründet und hat sich zu einem der bedeutendsten Handels- und Dienstleistungsunternehmen im Bereich der Industriellen Automation entwickelt.
 Über uns
@@ -442,50 +450,4 @@ Raumtemperaturregler
 Multisensormelder
 Wandbediengerät
 Serie 20venti
-Raumtemperaturregler
-Multisensormelder
-Signum
-Wandbediengerät
-Multisensormelder
-Hotel Lösungen
-Kartenleser
-Kartenhalter
-Kartenprogrammiergerät
-Software und Smart Card
-KNX - Steuerungstechnik
-Spannungsversorgungen
-Systemgeräte
-Dimmaktoren
-Gateway
-Universale Schnittstellen
-Eingang- Ausgangsmodul
-Temperatursteuerung
-Ausgänge und Aktoren
-Delégo
-Delégo Panel
-Delégo Software
-Delégo Server
-Sentio Mehrraum-Audiosystem
-Streamer - Verstärker
-Lautsprecher
-Modulor von laboratorioaudio
-Omni / Iride von laboratorioaudio
-SUB von laboratorioaudio
-Zubehör
-Sonstiges
-Busleitung und Klemme
-Ventile
-Zonenventile
-Zubehör
-Stellantriebe
-Ventilstellantriebe
-Thermischer Stellantrieb
-Elektromechanische Stellantriebe
-Zubehör Ventile
-Industrieautomation
-Antriebstechnik
-Frequenzumrichter
-Kostenoptimierte FR-CS-Serie
-Standardumrichter FR-D-Serie
-Kompaktumrichter FR-E-Serie
-Ene
+Raum

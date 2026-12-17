@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,36 +39,45 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Hikvision IP mini dome hybrid kamera DS-2CD2583G2-LIS2U(2.8mm), 8Mpx, 2.8mm, AcuSense
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 0.5m, 50 pack
-2 531 Kč bez DPH
-3 063 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, modrý, 50 pack
-2 256 Kč bez DPH
-2 730 Kč s DPH
-Goodram Micro SDHC karta 32GB + SD adaptér
-206 Kč bez DPH
-250 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD23123G2-LI2UY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
-Ubiquiti UX7, UniFi Express 7, 2 pack
-10 162 Kč bez DPH
-12 296 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC UPC, 10m
-119 Kč bez DPH
-144 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(2.8mm), 8Mpx, 2.8mm, AcuSense
-Ubiquiti Univerzální natíratelná průchozí nástěnná deska, 2 pack
-356 Kč bez DPH
-431 Kč s DPH
-TP-Link Tapo RVA521, Omyvatelný HEPA filtr pro Tapo robotický vysavače
-284 Kč bez DPH
-344 Kč s DPH
-TP-Link Fusion G+ Omada gateway
-4 591 Kč bez DPH
-5 555 Kč s DPH
-DEYE hybridní měnič 5 kW, 1 fázový, LV, 6.generace
-16 114 Kč bez DPH
-19 498 Kč s DPH
+Conexpro optický patch cord, LCupc/SCapc, Simplex, Singlemode 9/125, 5m
+88 Kč bez DPH
+106 Kč s DPH
+Hikvision IP dome kamera DS-2CD1147G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
+Teltonika TeltoCharge EVC Lite nabíjecí stanice, 11kW, 3 fáze, Type 2, 7,5m kabel
+6 057 Kč bez DPH
+7 329 Kč s DPH
+Cudy IR02, Průmyslový 4G LTE Wi-Fi Router, RS-232/RS-485 a I/O
+2 919 Kč bez DPH
+3 532 Kč s DPH
+DEYE měnič 20kW, 3 fázový, G05
+22 404 Kč bez DPH
+27 109 Kč s DPH
+Teltonika Security BP2VA, Bezdrátový vnitřní PIR detektor pohybu
+999 Kč bez DPH
+1 209 Kč s DPH
+Ubiquiti UniFi patch kabel, 1m, Cat5e, bílý, 24 pack
+2 009 Kč bez DPH
+2 431 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC UPC, 5m
+94 Kč bez DPH
+114 Kč s DPH
+SanDisk Micro SDXC Extreme PLUS 64GB + SD adaptér
+863 Kč bez DPH
+1 045 Kč s DPH
+MEAN WELL DDR-120B-12 Měnič napětí DC/DC, 120W
+1 738 Kč bez DPH
+2 103 Kč s DPH
+Teltonika TSW430 Průmyslový switch bez managementu, 8x 2.5GbE, 1x 10GbE
+5 314 Kč bez DPH
+6 430 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD1343G3-LIU(2.8mm), 4Mpx, 2.8mm
+Hikvision AX PRO Bezdrátový magnetický detektor
+Teltonika TeltoCharge Montážní stojan pro 4 elektronabíječky EVC2
+14 510 Kč bez DPH
+17 557 Kč s DPH
+MEAN WELL DDR-240B-48 Měnič napětí DC/DC, 240W
+2 616 Kč bez DPH
+3 165 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

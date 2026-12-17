@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-16T13:36:31Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-17T08:38:02Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -771,6 +771,7 @@ Electronic locking systems
 2N
 ASSA ABLOY
 Eden Innovations
+EZVIZ
 IZYX SYSTEMS
 Paxton
 Uhlmann & Zacher
@@ -1244,14 +1245,7 @@ Inim SmartLine
 Bandit Fog Generators
 18 December
 @ SmartSD Breda (NL)
-Dahua Basic Training & Hands-on
-5 January
-@ SmartSD Breda (NL)
-4 February
-@ SmartSD Saint-herblain (FR)
 Basic Networking Knowledge
-16 December
-@ SmartSD Merchtem (BE)
 8 January
 @ SmartSD Breda (NL)
 28 January
@@ -1307,6 +1301,9 @@ Ajax Hands-On Training
 @ SmartSD Merchtem (BE)
 11 March
 @ SmartSD Portet-sur-garonne (FR)
+Dahua Basic Training & Hands-on
+4 February
+@ SmartSD Saint-herblain (FR)
 Welcome to SmartSD
 SmartSD is a distributor of camera security, access control, and intrusion and fire detection solutions.
 SmartSD employs more than 110 security professionals and represents more than 70 A-brands.

@@ -1,8 +1,8 @@
-# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-17T08:38:02Z · HTTP 200
 COMMANDO Networks – Telegram
 COMMANDO Networks
 @commandonetworks
-309 subscribers
+310 subscribers
 1.11K photos
 23 videos
 17 files
@@ -15,7 +15,7 @@ Apps
 Platform
 Join
 COMMANDO Networks
-309 subscribers
+310 subscribers
 COMMANDO Networks
 COMMANDO AIRY WIRELESS 🛜
 Powerful. Stable. Longer Wireless Transmission.
@@ -40,7 +40,7 @@ AIRY-WB900-8K
 https://www.commandonetworks.com/catalog/wireless_wireless-bridge
 Please open Telegram to view this post
 VIEW IN TELEGRAM
-64 views
+65 views
 COMMANDO Networks
 AIRY-AP1200
 COMMANDO AirY 1200Mbps, 802.11ac Wave 2 MU-MIMO, Access Point
@@ -120,7 +120,7 @@ HIGHLIGHTS:
 • 2 × High-Gain 5dBi External Dual-Band Antennas
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-APO1200
-31 views
+32 views
 COMMANDO Networks
 AIRY-APO3000AX
 COMMANDO AirY 3000Mbps, Gigabit 802.11ax, 360° WiFi 6 Outdoor Access Point
@@ -184,7 +184,7 @@ HIGHLIGHTS:
 • 12V Passive PoE and 12V DC Dual Power Input
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB300-1K
-29 views
+30 views
 COMMANDO Networks
 AIRY-WB900-3K
 COMMANDO AirY 900Mbps, 5.8GHz, 12dBi, 802.11ac Wave 2, P2P/P2MP, 3KM Wireless Bridge
@@ -200,7 +200,7 @@ HIGHLIGHTS:
 • 12~48V Passive PoE and 12V DC Dual Power Input
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900-3K
-38 views
+39 views
 COMMANDO Networks
 AIRY-WB900-5K
 COMMANDO AirY 900Mbps, 5.8GHz, 15dBi, 802.11ac Wave 2, P2P/P2MP, 5KM Wireless Bridge
@@ -216,7 +216,7 @@ HIGHLIGHTS:
 • 12~48V Passive PoE and 12V DC Dual Power Input
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900-5K
-55 views
+56 views
 COMMANDO Networks
 AIRY-WB900P-5K
 COMMANDO AirY 900Mbps, 5.8GHz, 14dBi, 802.11ac Wave 2, P2P/P2MP, PoE, Disp, 5KM Wireless Bridge
@@ -232,7 +232,7 @@ HIGHLIGHTS:
 • IPv4/IPv6, LLDP, Cloud Management, and Remote Management (HTTP, Telnet, SSH, SNMP)
 • IP67-Rated Outdoor Design with TVS, ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900P-5K
-71 views
+72 views
 COMMANDO Networks
 AIRY-WB900-8K
 COMMANDO AirY 900Mbps, 5.8GHz, 18dBi, 802.11ac Wave 2, P2P/P2MP, 8KM Wireless Bridge
@@ -248,7 +248,7 @@ HIGHLIGHTS:
 • Intelligent Channel Analysis with Automatic Optimal Channel Selection
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900-8K
-94 views
+95 views
 COMMANDO Networks
 COMMANDO IS TEC/MTCTE CERTIFIED! 🏆
 COMMANDO is TEC/MTCTE Certified — _ Compliant with Indian Telecom Regulatory Requirements _ — headquartered in Mumbai, INDIA and distribution centers in multiple countries.
@@ -259,7 +259,7 @@ CATALOG:
 https://commandonetworks.com/catalog
 BECOME CHANNEL PARTNER:
 https://www.commandonetworks.com/partners/partner_program
-81 views
+82 views
 COMMANDO Networks
 10G POE SWITCHES 🏁
 Deliver high-performance networking solutions at competitive prices, improve project margins and win more customer opportunities with COMMANDO.
@@ -276,7 +276,7 @@ Partner Locator:
 https://www.commandonetworks.com/partners/partner_locator
 Catalog:
 https://www.commandonetworks.com/catalog
-81 views
+82 views
 COMMANDO Networks
 ENTERPRISE SWITCHES 🏁
 _COMMANDO Core/Backbone Fiber Routing Switches w/ 10G 40G & 100G — for high performance heavy duty networking._

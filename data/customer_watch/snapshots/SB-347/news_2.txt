@@ -1,4 +1,4 @@
-# SB-347 avcomm.us · news_2 · https://www.avcomm.us/case-studies-1 · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-347 avcomm.us · news_2 · https://www.avcomm.us/case-studies-1 · fetched 2026-12-17T08:38:02Z · HTTP 200
 Case Studies | AVCOMM Technologies Inc--Industrial IT Expert
 ×
 Products
@@ -59,6 +59,8 @@ Solutions
 Comparison
 From SyncE to TSN: How Industrial Networks Achieve Time Synchronization
 Whitepaper
+Restoring Reliable Access to a Multi-Homed Siemens S7-1500 PLC
+Dec 16, 2026
 Building a Reliable Industrial Network Inside the Control Cabinet
 Aug 10, 2026
 Smart Pipeline Leak Monitoring Solution for Nuclear Power Infrastructure
@@ -81,8 +83,6 @@ AVCOMM’s Effective PH Monitoring for Food and Beverage
 Jul 27, 2023
 AVCOMM’s Effective Approach to PH Sensor Implementation
 Jul 24, 2023
-AVCOMM's Innovative Manhole Cover Sensor
-Jul 12, 2023
 Prev
 1
 2

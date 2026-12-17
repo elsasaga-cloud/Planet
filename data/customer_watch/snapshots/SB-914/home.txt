@@ -1,4 +1,4 @@
-# SB-914 mro-tek.com · home · https://www.mro-tek.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-914 mro-tek.com · home · https://www.mro-tek.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 MRO‑TEK — Integrating Next Generation Networks
 Skip to main content
 +91 9821558696
@@ -119,6 +119,9 @@ Projects
 Certifications
 Careers we are hiring
 Enquiry
+Upcoming Event
+34th Convergence India Expo 2027
+23–25 Mar 2027 Bharat Mandapam, New Delhi Booth C5-65
 Network Products Built in India for India
 One of India's Pioneering Networking OEMs — Est. 1984
 Enterprise routers, switches, firewalls, and SD-WAN — Made in India.

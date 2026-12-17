@@ -1,2 +1,5 @@
-# XC-C0155 Sapphire Trading & Marketing Ltd · feed_auto · https://sapphire.co.ke/feed/ · fetched 2026-12-16T13:36:31Z · HTTP 200
-Thu, 03 Mar 2022 11:51:34 +0000	Hello world!	https://sapphire.co.ke/hello-world/
+# XC-C0155 Sapphire Trading & Marketing Ltd · feed_auto · https://sapphire.co.ke/feed/ · fetched 2026-12-17T08:38:02Z · HTTP 503
+503 Service Unavailable
+503
+Service Unavailable
+The server is temporarily busy, try again later!

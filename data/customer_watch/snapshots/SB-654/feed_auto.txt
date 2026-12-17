@@ -1,4 +1,4 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-17T08:38:02Z · HTTP 200
 Wed, 16 Dec 2026 09:00:53 +0000	La mejor arquitectura VPN para routers 5G industriales: ¿IPsec, OpenVPN o WireGuard?	https://www.davantel.com/la-mejor-arquitectura-vpn-para-routers-5g-industriales-ipsec-openvpn-o-wireguard
 Tue, 15 Dec 2026 09:00:00 +0000	De Modbus a MQTT con un router Teltonika: tutorial para enviar datos de contadores y sensores	https://www.davantel.com/lectura-de-datos-modbus-y-subida-a-la-nube-con-mqtt
 Mon, 14 Dec 2026 09:00:00 +0000	Edge Computing industrial: procesa los datos cerca de donde se generan	https://www.davantel.com/edge-computing-industrial-procesa-los-datos-cerca-de-donde-se-generan

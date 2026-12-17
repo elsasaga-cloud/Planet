@@ -1,4 +1,4 @@
-# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-550 reichelt.com · home · https://www.reichelt.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 notebooks, PC components, harddrives and electronic at reichelt
 Please choose your location:
 Austria
@@ -216,7 +216,7 @@ Italiano
 Español
 X
 Country:
-United States
+Australia
 Language:
 English
 Deutsch
@@ -268,10 +268,10 @@ Index of manufacturers
 Direct order
 0
 Shopping Cart
-€0.00
+EUR 0.00
 Shipping costs
 from
-€25.76
+EUR 25.76
 Components
 Raspberry Pi Arduino
 Batteries, Power, Charger
@@ -350,7 +350,7 @@ Read now ►
 INTUSONIC – Audio technology for quick and flexible installations
 Read now ►
 To the top
-* All prices in €
+* All prices in EUR
 incl. VAT
 shipping costs will apply for all shopping cart items
 safe payments
@@ -361,8 +361,8 @@ Mon - Thu:
 -
 Fri:
 -
-Tel.: 011 49 4422 955333
-Fax: 011 49 4422 955111
+Tel.: 0011 49 4422 955333
+Fax: 0011 49 4422 955111
 Email:
 info@reichelt.de
 Company address

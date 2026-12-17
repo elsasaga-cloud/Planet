@@ -1,4 +1,4 @@
-# SB-679 saratota.com · news_1 · https://www.saratota.com/News · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-679 saratota.com · news_1 · https://www.saratota.com/News · fetched 2026-12-17T08:38:02Z · HTTP 200
 News
 Menu
 Your Cart
@@ -112,7 +112,7 @@ RSS Feed
 16 Jan
 admin_saratota
 860
-8276
+8278
 Planet POE-173S 802.3bt PoE++ Splitter 12v 19v 24v
 Quick and Easy Gigabit 802.3bt PoE++ Network Deployment
 The Planet POE-173S is a 10/100/1000Mbps 802.3bt Power over Ethernet splitter, which delivers the Ethernet digital data and PoE power from an..

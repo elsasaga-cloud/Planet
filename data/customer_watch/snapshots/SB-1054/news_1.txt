@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 News
 Contact Us
 +44 1438 909168
@@ -86,6 +86,11 @@ Video Intercom Training
 Home > News
 Next Page
 News
+SPROs New 12MP Turret: Sharper Detail and Nearly 100m Detection Range
+16 December 2026
+SPRO has released a standalone, all-metal IP67-rated 12MP turret CCTV camera engineered for commercial and high-end domestic installations that require high detail without upgrading to bulky PTZ or multi-sensor units. Equipped with a 4000 × 3000 sensor, Colour Night 2.0, AI Pro human/vehicle detection, and 256GB onboard storage, it significantly outperforms standard 4MP models like the SPRO 4MP AD LITE at long distances. Side-by-side testing demonstrates that the 12MP turret delivers nearly 100m of DORI detection range—a 35m increase over the 4MP model—allowing installers to capture readable number plates and clear detail across deep yards or gates from a single camera position.
+Posted in News
+Read more...
 Do UK CCTV Installers Actually Need NDAA-Compliant Cameras?
 3 December 2026
 NDAA compliance is a US federal procurement rulenot a UK law. Find out when you actually need to specify NDAA-compliant cameras, how to avoid unnecessary 2040% hardware markups, and what genuinely keeps a commercial CCTV network secure.
@@ -132,13 +137,8 @@ Pre-Configuration Services for Installers | Luxrite Ltd
 Save installation time with Luxrite's pre-configuration service for Door Entry, Ruijie Reyee and Dahua AirShield systems. Install faster, work smarter. Every installer knows that time is money. The faster you complete an installation without compromising quality, the sooner you can move on to the next job. That's exactly why Luxrite offers a professional Pre-Configuration Service for selected product ranges, helping you reduce installation time while delivering a seamless experience for your customers.
 Posted in News
 Read more...
-How to Fix a Frozen IP Camera Remotely in 60 Seconds with Ruijie Reyee PoE Switches
-19 June 2026 | Admin
-Unbillable service calls for frozen IP cameras are a massive margin drain for security integrators. Ruijie Reyee Cloud-Managed PoE Switches eliminate routine truck rolls with a game-changing Remote Individual PoE Port Reboot feature. Via a lifetime-free cloud app, technicians can power-cycle a single malfunctioning camera in 60 seconds without interrupting the rest of the customer's network or NVR recording.
-Posted in News
-Read more...
 Next Page
-Page 1 of 5 (41 Posts)
+Page 1 of 5 (42 Posts)
 News Archives
 All Results
 December 2026
@@ -173,6 +173,8 @@ March 2022
 January 2022
 December 2021
 Recent Posts
+16/12/2026
+SPROs New 12MP Turret: Sharper Detail and Nearly 100m Detection Range
 03/12/2026
 Do UK CCTV Installers Actually Need NDAA-Compliant Cameras?
 25/11/2026
@@ -200,8 +202,6 @@ The Future of Signaling: Why the Texecom SmartCom Pro is a Game-Changer for UK I
 25/02/2026
 SPRO 2-Wire 2MP Intercom Kit: The Professional Choice for Seamless Retrofits Reliable, Scalable, and Designed for Simple Installation.
 Ajax EN54 Fire Hub Jeweller: A Smarter, Wireless Fire Alarm Control Panel for Modern Installations
-30/01/2026
-SPRO 4MP Wi-Fi 6 Video Doorbell Kit: The Installers Choice for Smarter Front Door Security
 Home
 About us
 Request a Trade Account

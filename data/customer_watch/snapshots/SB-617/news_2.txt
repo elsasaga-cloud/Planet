@@ -1,7 +1,7 @@
-# SB-617 ipc2u.com · news_2 · https://ipc2u.com/articles/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-617 ipc2u.com · news_2 · https://ipc2u.com/articles/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Knowledge Base
 sales@ipc2u.com
-+886 (2) 2930 1196
++49 511 807 259-0
 Industrial Automation Systems
 Solution
 Custom Design
@@ -17,7 +17,7 @@ News
 Knowledge Base
 About us
 sales@ipc2u.com
-+886 (2) 2930 1196
++49 511 807 259-0
 Home
 Knowledge Base
 +49 (0) 511 807 259-0

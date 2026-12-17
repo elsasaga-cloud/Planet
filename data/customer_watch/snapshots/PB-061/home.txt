@@ -1,25 +1,25 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5086 › Monitoring IP
-Zobacz całą kategorię (5086) →
-Kamery IP 3155 Kamery IP zewnętrzne 2651
-Kamery IP PTZ 487
+▾ Monitoring IP 5069 › Monitoring IP
+Zobacz całą kategorię (5069) →
+Kamery IP 3153 Kamery IP zewnętrzne 2649
+Kamery IP PTZ 486
 Kamery samochodowe 70
 Kamery IP fisheye 46
 Kamery IP mini/ukryte 65
 Kamery IP wewnętrzne 725
 Kamery IP wandaloodporne 1022
-Rejestratory NVR 1234 AI 237
-PoE: tak 271
-PoE: Bez PoE 929
-Kanały: 4 109
-Kanały: 8 156
-Kanały: 16 202
+Rejestratory NVR 1219 AI 233
+PoE: tak 264
+PoE: Bez PoE 921
+Kanały: 4 107
+Kanały: 8 150
+Kanały: 16 195
 Switche PoE / Sieć 432 Typ: zarządzalny 144
 Typ: niezarządzalny 141
 Typ: przemysłowe 77
@@ -87,10 +87,10 @@ Manipulatory / klawiatury 90 Manipulatory LCD 58
 Manipulatory LED 31
 Manipulatory dotykowe 33
 Polecane Kamery IP Zestawy gotowe
-Wideodomofony i kontrola dostępu 953 › Wideodomofony i kontrola dostępu
-Zobacz całą kategorię (953) →
-Wideodomofony IP/Wi-Fi 162 Stacje bramowe 93
-Monitory wewnętrzne 56
+Wideodomofony i kontrola dostępu 952 › Wideodomofony i kontrola dostępu
+Zobacz całą kategorię (952) →
+Wideodomofony IP/Wi-Fi 161 Stacje bramowe 93
+Monitory wewnętrzne 55
 Zestawy wideodomofonowe IP 25
 Wideodomofony 2-żyłowe 46 Zestawy 2-żyłowe 23
 Monitory 2-żyłowe 26
@@ -105,8 +105,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2770 › Akcesoria
-Zobacz całą kategorię (2770) →
+Akcesoria 2769 › Akcesoria
+Zobacz całą kategorię (2769) →
 Dyski do monitoringu 211 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 120
 Dyski do NAS / archiwizacji 72
@@ -125,9 +125,9 @@ Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 1012 Uchwyty montażowe 691
+Montaż (uchwyty / puszki / obudowy) 1011 Uchwyty montażowe 690
 Puszki montażowe 215
-Adaptery montażowe 376
+Adaptery montażowe 375
 Obudowy kamer 173
 Maszty / wysięgniki 43
 Szafy RACK 290 Szafy RACK wiszące 104
@@ -161,7 +161,7 @@ Camsat 68
 Cisco 1
 Computar 3
 D
-Dahua 1841
+Dahua 1822
 E
 Edimax 23
 F
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5086 Zestawy monitoringu 199 Monitoring analogowy 961 Alarmy 590 Wideodomofony i kontrola dostępu 953 Akcesoria 2770 Marki
+Monitoring IP 5069 Zestawy monitoringu 199 Monitoring analogowy 961 Alarmy 590 Wideodomofony i kontrola dostępu 952 Akcesoria 2769 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -311,7 +311,7 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5086 produktów
+5069 produktów
 → Zestawy monitoringu
 199 produktów
 → Monitoring analogowy
@@ -319,9 +319,9 @@ Monitoring IP
 → Alarmy
 590 produktów
 → Wideodomofony i kontrola dostępu
-953 produktów
+952 produktów
 → Akcesoria
-2770 produktów
+2769 produktów
 → Marki
 →
 Świeżo na półkach

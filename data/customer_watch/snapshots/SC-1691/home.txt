@@ -1,4 +1,4 @@
-# SC-1691 alfacomp.net · home · https://www.alfacomp.net/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1691 alfacomp.net · home · https://www.alfacomp.net/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Automação Industrial, Telemetria e Engenharia de Aplicação | Alfacomp
 Porto Alegre/RS e Campinas/SP · Atendimento em todo o Brasil · Seg a qui 8h às 18h, sex 8h às 17h
 (51) 3029-7161
@@ -205,9 +205,6 @@ Conversor de protocolo
 Conversor serial RS232 para RS485 CS485-V
 Cotar este item
 Gateway serial
-Gateway Serial Ethernet MPORT3101R
-Cotar este item
-Gateway serial
 Servidor Serial e Gateway Modbus
 Cotar este item
 PC Industrial
@@ -289,4 +286,5 @@ As IHMs Haiwell não têm limite de TAGs por software. O limite é a memória f�
 As IHMs Haiwell têm acesso remoto?
 Sim. Pelo Haiwell Cloud é possível acessar, monitorar e até programar os dispositivos remotamente via PC, tablet ou smartphone (iOS e Android).
 Com quais protocolos de comunicação a Alfacomp trabalha?
-Modbus RTU, Modbus TCP, MQTT, HTTP, OPC UA (servidor e cliente), Profinet e protocolos vi
+Modbus RTU, Modbus TCP, MQTT, HTTP, OPC UA (servidor e cliente), Profinet e protocolos via rádio frequência (transparente).
+Quais variáveis de processo a i

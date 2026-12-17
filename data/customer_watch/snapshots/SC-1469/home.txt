@@ -1,4 +1,4 @@
-# SC-1469 Defense MICE Institude · home · https://kdmi.kr/ · fetched 2026-12-12T17:02:39Z · HTTP 200
+# SC-1469 Defense MICE Institude · home · https://kdmi.kr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 (사)한국국방MICE연구원
 ABOUT DMI
 인사말
@@ -19,6 +19,7 @@ AEROSPACE
 PORTFOLIO
 InLEX
 DUPEX
+GDIF
 KMROcon
 Aerospace
 무인자율시스템
@@ -58,6 +59,7 @@ AEROSPACE
 PORTFOLIO
 InLEX
 DUPEX
+GDIF
 KMROcon
 Aerospace
 무인자율시스템

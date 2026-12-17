@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -61,11 +61,11 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5142)
-Wszystkie 5142
+Światłowody (5145)
+Wszystkie 5145
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1030
-Patchcordy światłowodowe 1347
+Patchcordy światłowodowe 1350
 Pigtaile światłowodowe 119
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 386
 Adaptery światłowodowe 129
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2331)
-Wszystkie 2331
+Zasilanie (2338)
+Wszystkie 2338
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 591
+Zasilacze impulsowe 598
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -278,6 +278,21 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
+MEAN WELL ELG-150-54A zasilacz LED 54 V 151,2 W
+146.69 zł netto
+Do koszyka
+MEAN WELL ELG-150-48DA-3Y zasilacz LED 48 V 150,2 W DALI
+191.19 zł netto
+Do koszyka
+Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 2M 3.0mm LSZH
+18.7 zł netto
+Do koszyka
+Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 1M 3.0mm TURQUOISE LSZH
+17 zł netto
+Do koszyka
+MEAN WELL ELG-150-24DA-3Y zasilacz LED 24 V 150 W DALI
+191.19 zł netto
+Do koszyka
 TP-Link Omada ES206XPP-M2 przełącznik 5 portów 2,5G PoE++ i SFP+ 10G
 678.04 zł netto
 Do koszyka
@@ -286,21 +301,6 @@ MEAN WELL ELG-100-48DA-3Y zasilacz LED 48 V 96 W DALI
 Do koszyka
 MEAN WELL ELG-100-48A-3Y zasilacz LED 48 V 96 W 2 A
 152.55 zł netto
-Do koszyka
-Hikvision DS-2CD1147G3H-LIU(F)(/SX) kamera IP kopułkowa 4 MP
-589 zł netto
-Do koszyka
-Hikvision DS-2CD1147G3-LIU(F)(/SX) kamera IP kopułkowa 4 MP
-485.12 zł netto
-Do koszyka
-Patchcord światłowodowy SILVER LC/UPC SC/UPC OM5 Duplex 10 m
-66 zł netto
-Do koszyka
-Patchcord światłowodowy SILVER LC/UPC-SC/UPC MM OM4 DUPLEX 10M 3.0 mm LSZH
-49.5 zł netto
-Do koszyka
-Hikvision DS-2CD1067G3-LIU(2.8mm) kamera IP tubowa 6 MP
-738.85 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

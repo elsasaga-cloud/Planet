@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,92 +546,121 @@ See all
 
 -35%
 New
-Fenwall 28021-5-725 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28021-5-600 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28021-5-500 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28021-5-360 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28021-5-210 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28020-3-450 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28020-3-360 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28020-3-325 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28020-3-275 FENWALL
-€641.29
-€986.60
-Detectors
-More information
--35%
-New
-Fenwall 28020-3-225 FENWALL
-€641.29
-€986.60
-Detectors
-More information
-Featured products
-See all
-
-
--35%
-Paradox DG85 Outdoor High-Security Digital Motion Detector…
-€54.93
-€84.51
-Detectors
+Hikvision DS-KC9570-WTE1/S HikVision Android 14 Video Intercom Tablet: 10,1-inch IPS touch display, Real Talk Anytime,…
+€700.35
+€1,077.47
+Monitors
 
 
 
 
 
 Add to cart
-Auta 751851 NEOS MAX MONITOR - COAX
-€147.02
-Displays
+-35%
+New
+Vsol VSOL-V8601C-P - Funcionamiento pasivo sin consumo de energía, Filtro…
+€13.02
+€20.04
+CCTV IP
+More information
+-35%
+New
+UPS-UDC-BC72T-BATTERY-PACK - Armario de12x baterías (no instaladas) para SAIs,…
+€425.10
+€654.01
+Batteries
+More information
+-35%
+New
+UPS-UDC-BC72RT-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
+€434.15
+€667.92
+Batteries
+More information
+-35%
+New
+UPS-UDC-BC48T-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
+€307.52
+€473.11
+Batteries
+More information
+-35%
+New
+UPS-UDC-BC48RT-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
+€325.61
+€500.94
+Batteries
+More information
+-35%
+New
+UPS-UDC-BC24T-BATTERY-PACK - Armario de 4x baterías (no instaladas) para SAIs,…
+€189.94
+€292.22
+Batteries
+More information
+-35%
+New
+UPS-MP-RT-6K-ES - SAI Online rack/torre 4U, Potencia 6000VA/6000W, 5x…
+€1,338.62
+€2,059.42
+UPS
+More information
+-35%
+New
+UPS-MP-RT-6K-EH - SAI Online rack/torre 2U, Potencia 6000VA/10000W, 5x…
+€994.92
+€1,530.65
+UPS
+More information
+-35%
+New
+UPS-MP-RT-10K-ES - SAI Online rack/torre 4U, Potencia 10000VA/10000W, 5x…
+€1,628.06
+€2,504.70
+UPS
+More information
+Featured products
+See all
+
+
+-35%
+Hikvision DS-PDP15P-EG2-WE PIR detector via radio of the AX PRO…
+€45.91
+€70.63
+Intrusion /Alarms
+
+
+
+
+
+Add to cart
+-35%
+Pyronix Hikvision KX15DTAM Pyronix dual technology detector with…
+€47.10
+€72.47
+Barriers
+
+
+
+
+
+Add to cart
+-35%
+Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
+€41.15
+€63.31
+Magellan
+
+
+
+
+
+Add to cart
+-35%
+X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
+€104.92
+€161.41
+Fire
 
 
 
@@ -660,11 +689,27 @@ Access Controls
 
 
 Add to cart
--35%
-Network Optix NX-PROFESSIONAL - Network Optix, NX-Professional, License to record 1 IP…
-€116.13
-€178.67
-IP solutions
+Comelit CR7721 HANDS-FREE CHRONOS MONITOR 4.3. 2 WIRE
+€148.50
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+Golmar Spare T-540 PLUS SE phone
+€39.49
+Spare parts
+
+
+
+
+
+Add to cart
+Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
+€179.95
+Satellite
 
 
 
@@ -672,52 +717,10 @@ IP solutions
 
 Add to cart
 -35%
-Risco RP432EWV800A Wireless video expander module for ProSYS…
-€83.30
-€128.15
-Risco
-
-
-
-
-
-Add to cart
--35%
-Visonic LTE 868 VISONIC. LTE 868 cellular communication module.
-€200.18
-€307.97
-Intrusion /Alarms
-
-
-
-
-
-Add to cart
-Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
-€195.29
-Accessories plates
-
-
-
-
-
-Add to cart
--35%
-Jade Bird JBE-BOX-2102 - Protection box for Jade Bird push button, Transparent…
-€36.79
-€56.60
-Fire
-
-
-
-
-
-Add to cart
--35%
-Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
-€153.76
-€236.56
-Terminals
+Vicohome CQ1 - IP camera 3Mpx VicoHome Wifi battery powered, PT…
+€70.30
+€108.15
+Consumer IP Cameras
 
 
 
@@ -854,23 +857,4 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
-(Check all)
-(Uncheck all)
-Name
-Provider
-What it does
-Expiry
-Allow
-Name
-Provider
-What it does
-Expiry
-Allow
-Language Selector
-PrestaShop
-Cookie we use to offer you the possibility to switch the language of our contents. If cookie is disabled you'll see the site in the original language.
-30 days
-Allow
-Marketing
-Marketing cookies are used to track visitors across websites. The intention is to display ads that are relevan
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred lan

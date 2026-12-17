@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -511,8 +511,8 @@ NETIKS d.o.o. Bregalnička 9a
 11000 Beograd
 Kursna lista
 EUR = 119
-USD = 111
-odnos USD/EUR 0.933
+USD = 112
+odnos USD/EUR 0.941
 Dinar
 Euro
 US Dollar

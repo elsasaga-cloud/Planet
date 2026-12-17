@@ -1,4 +1,4 @@
-# SB-084 AD-NET TECHNOLOGY CO., LTD. · youtube · https://www.youtube.com/user/sellerofsmiles · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-084 AD-NET TECHNOLOGY CO., LTD. · youtube · https://www.youtube.com/user/sellerofsmiles · fetched 2026-12-17T08:38:02Z · HTTP 200
 2026-12-13T08:51:27+00:00	Gigabit Port Ethernet over 2-Wire Extender Set, Coax or Phone Line up to 1000 m – Setup | ADnet	https://www.youtube.com/watch?v=s7J1mcY1TF0
 2026-11-26T08:28:05+00:00	Gigabit Fiber Switch, 4 RJ45 + 2 SFP Slots: Setup, Link Test & LED Guide | ADnet AN-UM-SMC-24-AS	https://www.youtube.com/watch?v=XIRVnUJ8icA
 2026-10-14T06:08:06+00:00	2.5G/1G PoE++ Injector 90W 802.3bt, DIN Rail/Wall Mount, Live PoE Load Indicator | Real Camera Test	https://www.youtube.com/watch?v=ZV2IKHlI-X8

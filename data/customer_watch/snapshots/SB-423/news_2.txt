@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-17T08:38:02Z · HTTP 200
 Ressources d'ES France : Livres Blancs, Notes d'application, Etudes de cas, Catalogues
 Close
 Menu
@@ -321,12 +321,12 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+USRP B310 : radio SDR 400 MHz à 7,2 GHz
+Le NI Ettus USRP B310 associe 2 voies TX, 2 voies RX, jusqu’à 100 MHz de bande passante par voie et plusieurs formats...
+Analyse des huiles et lubrifiants – Maintenance prédictive
+Surveillez vos huiles industrielles avec YATEKS : viscosité, humidité, débris métalliques et comptage de particules,...
 Filtres CEM triphasés TDK : forte atténuation et encombrement réduit jusqu'à 200 A
 Les filtres CEM 4 lignes TDK B84244*121 : forte atténuation, format compact, 305/530 V AC et courants nominaux de 8 à...
-4G, 5G, Wi-Fi et GNSS : une seule antenne pour vos systèmes embarqués
-Simplifiez l'intégration RF de vos véhicules connectés avec la Coach II de PCTEL : antenne multibande 4G/5G MIMO,...
-APx500 v10.1 : tests Bluetooth LE Audio et Auracast
-Découvrez APx500 v10.1 d’Audio Precision : tests Auracast, configuration Bluetooth 5, compatibilité des appareils et...
 Ressources
 Il y a 413 Actualités.
 Essais hydrodynamiques : acquisition de données et mesure de déformation avec imc

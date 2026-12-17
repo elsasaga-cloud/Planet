@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -37,7 +37,7 @@ Otevřeno do
 Blansko
 Otevřeno do
 Bystřice nad Pernštejnem
-Zavíráme za 35 minut
+Otevřeno do
 Čáslav
 Otevřeno do
 Česká Třebová
@@ -48,13 +48,13 @@ Hustopeče
 Otevřeno do
 18. 12. od 11.00 hod INVENTURA
 Chotěboř
-Zavíráme za 20 minut
+Otevřeno do
 Jevíčko
 Otevřeno do
 Kladno
 Otevřeno do
 Kroměříž
-Zavíráme za 35 minut
+Otevřeno do
 Liberec
 Otevřeno do
 Pardubice
@@ -68,17 +68,17 @@ Otevřeno do
 Prostějov
 Otevřeno do
 Rychnov nad Kněžnou
-Zavíráme za 5 minut
+Otevřeno do
 Sokolov
-Zavíráme za 35 minut
+Otevřeno do
 Svitavy
-Zavíráme za 35 minut
+Otevřeno do
 Šenov u Nového Jičína
-Zavíráme za 35 minut
+Otevřeno do
 Tišnov
-Zavíráme za 35 minut
+Otevřeno do
 Trutnov
-Zavíráme za 35 minut
+Otevřeno do
 Třebíč
 Otevřeno do
 Uherské Hradiště
@@ -86,13 +86,13 @@ Otevřeno do
 Uherské Hradiště - Jaktáře
 Otevřeno do
 Velké Meziříčí
-Zavíráme za 35 minut
+Otevřeno do
 Vysoké Mýto
-Zavíráme za 5 minut
+Otevřeno do
 Zábřeh
 Otevřeno do
 Zastávka u Brna
-Zavíráme za 35 minut
+Otevřeno do
 Zlín
 Otevřeno do
 Žďár nad Sázavou
@@ -581,4 +581,10 @@ Teplem smrštitelné trubice
 Izolační trubičky
 Kabelové dutinky
 Kabelové kolíky
-Kabelové konektor
+Kabelové konektory a fastony
+Kabely USB, audio a video
+Kabely CINCH
+Kabely JACK
+Kabely SCART
+Kabely USB
+Kabely a redukce HD

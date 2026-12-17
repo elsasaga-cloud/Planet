@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-2695 everfocus.com · news_1 · https://www.everfocus.com/news/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 News-Everfocus
 PRODUCTS
 Products
@@ -133,10 +133,10 @@ EverFocus Sarea AEGIS Memory Optimization
 Events
 EverFocus Drives Robotics Innovation at ROBOT READY 2026
 EverFocus Electronics participated in ROBOT READY 2026, held on November 12 at Courtyard by Marriott Taipei Downtown, joining 23 other strategic industry partners to advance robotics innovation, technology integration, and the development of Taiwan's intelligent robotics ecosystem.
-2026.11.02
+2026.11.16
 Awards
-EverFocus Wins Five 2027 Taiwan Excellence Awards for Edge AI Innovation
-Recognized solutions span intelligent video monitoring, edge AI cameras, robotics, and manufacturing quality inspection
+EverFocus Wins Five 2027 Taiwan Excellence Awards
+EverFocus wins five 2027 Taiwan Excellence Awards for edge AI innovation, including Sarea AEGIS AI video, SQA-8B2/8D2 AI cameras, EAR-100T and QXe-900.
 2026.10.29
 News
 EverFocus Partners with SiMa.ai to Expand Physical AI Portfolio for Drones and Autonomous Systems

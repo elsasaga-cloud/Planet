@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCMpySI8O84FARv_bSq4VuHg · fetched 2026-12-16T13:36:31Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCMpySI8O84FARv_bSq4VuHg · fetched 2026-12-17T08:38:02Z · HTTP 200
 2026-12-15T10:00:10+00:00	Jak přenést obraz z IP kamery tam, kam nelze natáhnout síťový kabel?	https://www.youtube.com/shorts/7b2c2DZLtLc
 2026-12-10T09:00:17+00:00	Klávesnice Hikvision DS-PK670W/White	https://www.youtube.com/shorts/amsZqEeAa3A
 2026-11-04T11:48:26+00:00	Hikvision AX HYBRID PRO G2 | hybridní zabezpečovací systém pro profesionály	https://www.youtube.com/watch?v=2TdZTGWb5m8

@@ -1,4 +1,4 @@
-# SB-435 saucontech.com · home · https://www.saucontds.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-435 saucontech.com · home · https://www.saucontds.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Saucon Technologies
 TECHNOLOGIES
 Technologies
@@ -23,7 +23,6 @@ Remote Service Tool
 Tire Pressure Monitoring
 Remote Regeneration
 Data Systems Integration
-Tire Pressure Monitoring
 Fueling Automation
 Smart Filtering
 Modbus Gateway

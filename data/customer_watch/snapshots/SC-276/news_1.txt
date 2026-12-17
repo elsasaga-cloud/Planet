@@ -1,4 +1,4 @@
-# SC-276 assmann.pl · news_1 · https://www.assmann.pl/en/newsroom/news/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-276 assmann.pl · news_1 · https://www.assmann.pl/en/newsroom/news/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Newsroom | ASSMANN
 Polska Deutschland
 Hrvatska

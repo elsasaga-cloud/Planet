@@ -1,6 +1,5 @@
-# SC-2598 digital-watchdog.com · home · https://digital-watchdog.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
-Digital Watchdog l Welcome
-Welcome
+# SC-2598 digital-watchdog.com · home · https://digital-watchdog.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+Digital Watchdog | NDAA-Compliant IP Cameras, VMS & Recorders
 Products
 DW Ai
 IP Products
@@ -510,6 +509,4 @@ Software
 Mobile Apps
 View Catalog
 News & Events
-Events Calendar
-Press Releases
-Bl
+Events

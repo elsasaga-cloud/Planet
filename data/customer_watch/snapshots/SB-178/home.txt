@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -24,15 +24,15 @@ Serwis
 Kontakt
 Kategorie
 Access Pointy (660)
-Akcesoria (444)
+Akcesoria (445)
 Akcesoria GSM/LTE (388)
 Anteny (386)
-Automatyka i Przemysł (455)
+Automatyka i Przemysł (456)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
 Karty sieciowe (85)
-Komputery (152)
+Komputery (153)
 Kontrolery sieciowe (31)
 Media konwertery (76)
 Monitoring (319)
@@ -46,7 +46,7 @@ Switche (688)
 Szafy rack 10/19 cali (508)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
-Zasilanie (839)
+Zasilanie (838)
 Zdrowie (10)
 Złącza (248)
 MikroTik (409)
@@ -98,7 +98,7 @@ Draka (6)
 Edimax (2)
 Elboxrf (2)
 Elektrokabel (15)
-Eltek (2)
+Eltek (3)
 Encore (1)
 EnGenius (3)
 Esperanza (1)
@@ -291,54 +291,56 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Wireless Instruments ISA5-14V
-84,87 zł z VAT
-210,71 zł
-69,00 zł netto
-szt
-Najniższa cena z 30 dni: 210,71 zł
-Wisnetworks WIS-ANS5820-90 MIMO Sector
-356,70 zł z VAT
-460,51 zł
-290,00 zł netto
-szt
-Najniższa cena z 30 dni: 460,51 zł
 WYPRZEDAŻ
-Tenda B6 Stacja bazowa 5 GHz
-244,77 zł z VAT
-372,00 zł
-199,00 zł netto
+Przetwornica 24V-48V 200W 4.2A, SD-200B-48
+246,00 zł z VAT
+335,79 zł
+200,00 zł netto
 szt
-Najniższa cena z 30 dni: 372,00 zł
-ALFA Network AWPCI085S
-23,37 zł z VAT
-95,94 zł
-19,00 zł netto
+Najniższa cena z 30 dni: 335,79 zł
+Drzwiczki rewizyjne, 400x300
+60,27 zł z VAT
+70,11 zł
+49,00 zł netto
 szt
-Najniższa cena z 30 dni: 95,94 zł
-Sektor Tornado Pro 18 SV
-129,15 zł z VAT
-221,40 zł
-105,00 zł netto
+Najniższa cena z 30 dni: 70,11 zł
+NOWOŚĆ
+Teltonika ATRM50 router 5G
+2 890,50 zł z VAT
+3 969,53 zł
+2 350,00 zł netto
 szt
-Najniższa cena z 30 dni: 221,40 zł
+Najniższa cena z 30 dni: 3 969,53 zł
+Wavearena ANT57-SA90-17
+184,50 zł z VAT
+222,63 zł
+150,00 zł netto
+szt
+Najniższa cena z 30 dni: 222,63 zł
 WYPRZEDAŻ
-Teltonika FMC125
-244,77 zł z VAT
-356,58 zł
-199,00 zł netto
+MikroTik RB5009UPr+S+OUT
+1 105,77 zł z VAT
+1 265,49 zł
+899,00 zł netto
 szt
-Najniższa cena z 30 dni: 356,58 zł
+Najniższa cena z 30 dni: 1 265,49 zł
+WYPRZEDAŻ
+MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
+564,57 zł z VAT
+629,98 zł
+459,00 zł netto
+szt
+Najniższa cena z 30 dni: 629,98 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
-1 314,66 zł z VAT
-1 068,83 zł netto
+1 316,25 zł z VAT
+1 070,12 zł netto
 szt
 NOWOŚĆ
-Przedłużacz bębnowy Tracer ED15, 4 gniazda, IP44, 15m
-150,00 zł z VAT
-121,95 zł netto
+Przedłużacz bębnowy Tracer ED25, 4 gniazda, IP44, 25m
+197,00 zł z VAT
+160,16 zł netto
 szt
 NOWOŚĆ
 QuickFlex Cage Installer do szybkiego montażu koszyczków w szafach Rack (QFCI-1)
@@ -356,9 +358,9 @@ TP-Link EAP775-Wall
 938,90 zł netto
 szt
 NOWOŚĆ
-TP-Link Fusion 2.5G PoE
-1 733,07 zł z VAT
-1 409,00 zł netto
+TP-Link Fusion 2.5G
+1 130,37 zł z VAT
+919,00 zł netto
 szt
 NOWOŚĆ
 TP-Link SX3832
@@ -367,26 +369,25 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 309,09 zł z VAT
-6 755,36 zł netto
+8 573,53 zł z VAT
+6 970,35 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
-16 605,74 zł z VAT
-13 500,60 zł netto
+16 625,85 zł z VAT
+13 516,95 zł netto
 szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Tenda CP6 obrotowa kamera do monitoringu domowego
-79,40 zł z VAT
-64,55 zł netto
+Cudy BU530
+14,76 zł z VAT
+16,87 zł
+12,00 zł netto
 more
+Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
-FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (netto)
-Poczta: zgodnie z cennikiem
-Zlokali
+FedEx: o

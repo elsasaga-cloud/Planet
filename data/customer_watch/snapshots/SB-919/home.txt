@@ -1,4 +1,4 @@
-# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 BISMON | Communication Products - Fiber Optic, Industrial Switch, UTP Cable, OTDR Thailand
 [email protected]
 +662-563-5000
@@ -13,6 +13,7 @@ Messenger
 ( 0 )
 Fiber Optic
 Commscope
+ODF
 Rack & Cabinet
 Switch
 CCTV & Video
@@ -25,6 +26,8 @@ PRODUCT ▾
 Fiber Optic
 ›
 Commscope
+›
+ODF
 ›
 Rack & Cabinet
 ›
@@ -49,6 +52,7 @@ ABOUT US
 CONTACT US
 Fiber Optic Cables & Tools
 Commscope / AMP-Netconnect
+ODF & Fiber Termination
 Rack & Cabinet
 Ethernet & Network Switch
 CCTV & Video
@@ -199,6 +203,16 @@ Accessories (Commscope)
 - Crimp Commscope
 - Face Plate Commscope
 - Cable Management Commscope
+ODF & Fiber Termination ดูสินค้าทั้งหมด →
+ODF Cabinet (Floor Standing)
+720 Core High Density ODF Cabinet
+576 Core High Density ODF Cabinet
+ODF Wall Mount / Termination Box
+360 Core High Density ODF Wall Mount Box
+288 Core High Density ODF Wall Mount Box
+Fiber Tray & Splice Tray
+Fiber tray 12-24 Core
+ODF Rack mount 19inch for HD Cabinet
 Rack & Cabinet ดูสินค้าทั้งหมด →
 Rack Mount for FTTx
 - Rack Mount for FTTx (Fixed)
@@ -449,15 +463,4 @@ Optical Transceivers
 - 100G QSFP28 AOC
 - 25G SFP28
 - Copper-T RJ45 transceiver
-Ethernet Extender IP 2-Wire converter
-- Ethernet Extender (Single-Channel)
-- Ethernet Extender (Multi-Channel)
-Serial device converter
-Serial to Fiber Converter
-Serial to Ethernet Device Server
-CANbus to Ethernet Gateway
-Expandable ARM Industrial Mini Computer
-Open-Source Gateway Controller & ARM Embedded Industrial Compute
-CANBus to Fiber
-Data Center and Cloud Computing Switch
-Broadcom Se
+Ethernet Extender IP

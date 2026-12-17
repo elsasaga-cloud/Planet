@@ -1,4 +1,4 @@
-# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SA-048 ekhalas.com · home · https://www.ekhalas.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Best online Shopping in Saudi Arabia, Riyadh KSA
 Archives
 December 2026
@@ -363,62 +363,67 @@ Accessories
 COMMSCOPE – Faceplate Kit, universal, two ports, British Standard style, shuttered, white
 ⃁ 20.25
 Copper
-COMMSCOPE Fiber Optic Cable,8-fiber,OM3, Rodent Resistant, Aqua
+CABCOMM – CAT6A U/UTP 23AWG 4 Pair Outdoor LSZH Cable ? 305M, Black
+⃁ 1,224.00
 Copper
-RAMCRO – Security & Sound 2 Conductor 22 AWG BC LSZH Eca
+HUBBELL – Category 6 Shielded Patch Cord, Gray, 10ft (3m)
 Copper
-VIVANCO – Cat 6 Unshielded 24-Port Patch Panel Unloaded
-⃁ 168.00
+COMMSCOPE – NETCONNECT? Cat 6 U/UTP RJ45 Patch Cord, LSZH, WHITE, 2M
 Copper
-ExTell – CAT 6A, UTP 24AWG PVC Patch Cord 1m
-Copper
-BUINE NETWORKS – Cat6 U/UTP 23AWG 4Pair, 305M, LSZH, Grey
-Copper
-COMMSCOPE – SYSTIMAX? GigaSPEED X10D? Category 6A U/UTP Horizontal Cable, 23 AWG, 4-Pair, 305 m (1000 ft)
-⃁ 2,490.99
-Copper
-LEVITON QuickPort Shielded Patch Panel ? 24-Port, 1RU, Flat, Stainless Steel, Black.
-⃁ 900.00
+LEVITON – Cat 6A F/FTP Cable ? 23 AWG, LSZH Jacket, EuroClass Eca, Violet, 500m Reel
+⃁ 4,140.00
 Adaptors
-HUAWEI eKitEngine – AC650-1KAP Wireless Access Controller Mainframe | 10× GE RJ45 Ports | 2× 10GE SFP+ Uplink Ports | AC/DC Adapter
+TP-Link – AV200 Mini Multi-Streaming Powerline Adapter
+⃁ 73.00
 Cabinet Accessories
-HPE – AP-503H-MNT2 Dual-gang Mount Kit
-⃁ 170.00
+Cisco – CP-PWR-CORD-UK UK Power Cord for Cisco IP Phones and Network Devices
+⃁ 12.00
 CCTV
-VIVOTEK – CU9183-HF Fisheye Network Camera
-⃁ 1,031.00
+XRN-810S
+⃁ 3,720.00
 CCTV
-VIVOTEK – AM-811 Standing Mount Bracket
-⃁ 165.00
+VIVOTEK – AT-CAS-001 Complete Surveillance-Cabinet Solution
+⃁ 1,072.50
+CCTV
+VIVOTEK – AM-52A Mounting Adapter for Speed Dome
+⃁ 195.00
 Shop and SAVE BIG
 on hottest camera
 SAVE
 $80.000
 Top 20
 Cabinet Accessories
-LEGRAND – 310954 Additional 1000W Charger for Daker DK UPS
-⃁ 1,400.00
+LEVITON – 492RU-HFO VERSI-DUCT® Horizontal Cable Manager – 2RU, 3″ × 3″, Front Only, Black
+⃁ 360.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-BUINE NETWORKS – M3 Stainless Steel Cage Nut Set – 100 Pieces
+CABCOMM Fixed Shelf for 800mm Depth rack
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEGRAND – 33246 1U 19-Inch Rack Mount Front Plate for Patch Panels
+CABCOMM – 19″ Fixed Shelf, 600mm Depth, Perforated Steel Design
+⃁ 100.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-COMMSCOPE – 1U Patchcord Management (HCM-19-SS-1U)
-⃁ 105.00
+JUNIPER NETWORKS – Rack Mount Kit – 19″ PSU Tray Only
+⃁ 750.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM Casters For Floor rack (AS-CAS)
+CABCOMM Sliding shelf For 1000mm
+⃁ 320.00
+Quick View
+Wishlist
+Add to cart
+Cabinet Accessories
+CABCOMM – 19″ Fixed Shelf, 450mm Depth, Perforated Steel Design
+⃁ 66.00
 Quick View
 Wishlist
 Add to cart
@@ -429,19 +434,14 @@ Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-LEVITON – OPT-X™ 500i SDX 1RU Flush-Mount Fiber Distribution & Splice Enclosure
-⃁ 675.00
+CABCOMM Sliding shelf For 800mm Rack
+⃁ 220.00
 Quick View
 Wishlist
 Add to cart
 Cabinet Accessories
-CABCOMM 1U Solid 19″ Rack Blank Panel
-Quick View
-Wishlist
-Add to cart
-Cabinet Accessories
-Cisco – RCKMNT-19-CMPCT 19-Inch Compact Rack Mount Kit
-⃁ 160.00
+NORDEN – Single Fan 220V
+⃁ 42.00
 Quick View
 Wishlist
 Add to cart
@@ -486,80 +486,86 @@ CISCO – SF220-24 Smart Switch – 24-Port 10/100 Fast Ethernet Managed Switch
 Quick View
 Wishlist
 Add to cart
-Equipment’s
-JUNIPER NETWORKS – Services Gateway Firewall Security Appliance
-⃁ 15,000.00
-Quick View
-Wishlist
-Add to cart
 Power Solutions
 JUNIPER NETWORKS – JPSU-400W-AC Power Supply – 400W AC Output
 ⃁ 3,000.00
 Quick View
 Wishlist
 Add to cart
+Equipment’s
+JUNIPER NETWORKS – Services Gateway Firewall Security Appliance
+⃁ 15,000.00
+Quick View
+Wishlist
+Add to cart
 Top Selling Product
 CCTV
-LND-6070R
-⃁ 682.50
+VIVOTEK – FD9367-EHTV-v2 Fixed Dome Network Camera
+⃁ 2,287.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AT-SWH-002 Door Open/Close Detection Switch
-⃁ 105.00
+VIVOTEK – MS9390-EHV-V2 8MP Multi-sensor Panoramic AI Camera
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-612 Rack Mount Rails for NVR
-⃁ 255.00
+VIVOTEK – AM-51D Adapting Plate for 4″ Electrical Octagon Box
+⃁ 165.00
 Quick View
 Wishlist
 Add to cart
 CCTV
-VIVOTEK – AM-21B L-shape Bracket
-⃁ 142.50
+VIVOTEK – AM-107 Recessed Kit for Speed Dome
+⃁ 667.50
 Quick View
 Wishlist
 Add to cart
 CCTV
-CP PLUS – CP-USC-TC51PL2C 5MP IR Bullet Camera with Built-in Microphone
+QND-6072R
 Quick View
 Wishlist
 Add to cart
 CCTV
-Buine Network – 4MP 4G Sim Card QHD Solar Outdoor Surveillance Camera
-⃁ 600.00 Original price was: ⃁600.00. ⃁ 250.00 Current price is: ⃁250.00.
+VIVOTEK – SD9368-EHL 2MP AI PTZ Camera
+⃁ 8,561.00
 Quick View
 Wishlist
 Add to cart
 On-Sale Product
 Equipment’s
-Huawei – Optical Transceiver, eSFP, GE, Multi-mode Module (850nm,0.55km, LC)
+Huawei – 10*GE ports, 2*10GE SFP+ ports
+⃁ 1,750.00
+Quick View
+Wishlist
+Add to cart
+Accessories
+Huawei – WLA220W01 kA Surge Protector
+⃁ 167.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – S310-48T4S Gigabit Ethernet Switch
-⃁ 2,678.75
+Huawei – AC6508 Wireless Access Controller
+⃁ 5,125.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKit – USG6000E-S13 Next-Generation Firewall
+Huawei eKitEngine – AR580Pro Enterprise Router (AR580-11ST1X)
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei eKitEngine – S220S-24P4JX PoE+ Access Switch Hardware
-⃁ 1,496.25
+HUAWEI – 2*GE WAN 8*GE LAN up to 250 users
+⃁ 808.00
 Quick View
 Wishlist
 Add to cart
 Equipment’s
-Huawei – SFP+-10G-High Speed Cable-3m
-⃁ 300.00
+Huawei – AR303 Router
+⃁ 706.00 Original price was: ⃁706.00. ⃁ 473.90 Current price is: ⃁473.90.
 Quick View
 Wishlist
 Add to cart

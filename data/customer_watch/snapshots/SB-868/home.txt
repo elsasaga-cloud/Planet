@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Fiberden
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
@@ -94,289 +94,289 @@ FTTx projeleriniz için ihtiyacınız olan her şey
 GPON OLT GPON ONT/ONU PLC Splitter Fiber Optik Kablolar Fast Konnektörler Patchcord ve Pigtail Dağıtım Kutuları Fiber Switch Ölçüm ve Test Cihazları Sonlandırma Ekipmanları
 Kampanyalı ürünler
 OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 73.933,75 ₺
-KDV hariç · KDV dahil 88.720,50 ₺
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 74.287,50 ₺
+KDV hariç · KDV dahil 89.145,00 ₺
 Son 7 adet
 − +
 Sepete ekle
 KTSU-0003
-PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
-KDV hariç · KDV dahil 286,54 ₺
+PLC Splitter Kaset Tipi-1/8-SC/UPC 239,93 ₺
+KDV hariç · KDV dahil 287,91 ₺
 1000+ stokta
 − +
 Sepete ekle
 ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.657,50 ₺
-KDV hariç · KDV dahil 4.389,00 ₺
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.675,00 ₺
+KDV hariç · KDV dahil 4.410,00 ₺
 Son 5 adet
 − +
 Sepete ekle
 ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.291,75 ₺
-KDV hariç · KDV dahil 3.950,10 ₺
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.307,50 ₺
+KDV hariç · KDV dahil 3.969,00 ₺
 10+ stokta
 − +
 Sepete ekle
 T31
-GPON SFP C++++ Çıkış Gücü 9dB 1.776,50 ₺
-KDV hariç · KDV dahil 2.131,80 ₺
+GPON SFP C++++ Çıkış Gücü 9dB 1.785,00 ₺
+KDV hariç · KDV dahil 2.142,00 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSU-0004
-PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
-KDV hariç · KDV dahil 537,34 ₺
+PLC Splitter Kaset Tipi-1/16-SC/UPC 449,93 ₺
+KDV hariç · KDV dahil 539,91 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSU-0005
-PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSA-0002
-PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
-KDV hariç · KDV dahil 246,41 ₺
+PLC Splitter Kaset Tipi-1/4-SC/APC 206,33 ₺
+KDV hariç · KDV dahil 247,59 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0001
-PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
-KDV hariç · KDV dahil 205,66 ₺
+PLC Splitter Kaset Tipi-1/2-SC/APC 172,20 ₺
+KDV hariç · KDV dahil 206,64 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSA-0003
-PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
-KDV hariç · KDV dahil 295,94 ₺
+PLC Splitter Kaset Tipi-1/8-SC/APC 247,80 ₺
+KDV hariç · KDV dahil 297,36 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0004
-PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
-KDV hariç · KDV dahil 505,99 ₺
+PLC Splitter Kaset Tipi-1/16-SC/APC 423,68 ₺
+KDV hariç · KDV dahil 508,41 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0005
-PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle
 PLC Splitter
 KTSA-0001
-PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
-KDV hariç · KDV dahil 205,66 ₺
+PLC Splitter Kaset Tipi-1/2-SC/APC 172,20 ₺
+KDV hariç · KDV dahil 206,64 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSA-0002
-PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
-KDV hariç · KDV dahil 246,41 ₺
+PLC Splitter Kaset Tipi-1/4-SC/APC 206,33 ₺
+KDV hariç · KDV dahil 247,59 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0003
-PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
-KDV hariç · KDV dahil 295,94 ₺
+PLC Splitter Kaset Tipi-1/8-SC/APC 247,80 ₺
+KDV hariç · KDV dahil 297,36 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0004
-PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
-KDV hariç · KDV dahil 505,99 ₺
+PLC Splitter Kaset Tipi-1/16-SC/APC 423,68 ₺
+KDV hariç · KDV dahil 508,41 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0005
-PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSU-0003
-PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
-KDV hariç · KDV dahil 286,54 ₺
+PLC Splitter Kaset Tipi-1/8-SC/UPC 239,93 ₺
+KDV hariç · KDV dahil 287,91 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSU-0004
-PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
-KDV hariç · KDV dahil 537,34 ₺
+PLC Splitter Kaset Tipi-1/16-SC/UPC 449,93 ₺
+KDV hariç · KDV dahil 539,91 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSU-0005
-PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle
 FBRDN 2026
-FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC 403,37 ₺
-KDV hariç · KDV dahil 484,04 ₺
+FİBERDEN KASET TİPİ 2 * 1/4 SPLİTTER APC 405,30 ₺
+KDV hariç · KDV dahil 486,36 ₺
 100+ stokta
 − +
 Sepete ekle
 KSTCOA-0004
-KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL) 235,65 ₺
-KDV hariç · KDV dahil 282,78 ₺
+KASET TİPİ CO SPLİTTER 1/4 APC (YEŞİL) 236,77 ₺
+KDV hariç · KDV dahil 284,13 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSU-0001
-PLC Splitter Kaset Tipi-1/2-SC/UPC 209,00 ₺
-KDV hariç · KDV dahil 250,80 ₺
+PLC Splitter Kaset Tipi-1/2-SC/UPC 210,00 ₺
+KDV hariç · KDV dahil 252,00 ₺
 Stokta yok
 İncele
 KTSU-0002
-PLC Splitter Kaset Tipi-1/4-SC/UPC 193,85 ₺
-KDV hariç · KDV dahil 232,62 ₺
+PLC Splitter Kaset Tipi-1/4-SC/UPC 194,78 ₺
+KDV hariç · KDV dahil 233,73 ₺
 Stokta yok
 İncele
 Kablo ve konnektörler
 ATK-GRİ-0003
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ 4.105,28 ₺
-KDV hariç · KDV dahil 4.926,34 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ 4.124,92 ₺
+KDV hariç · KDV dahil 4.949,91 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-A2-GRİ-0010
-Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre 15.301,94 ₺
-KDV hariç · KDV dahil 18.362,32 ₺
+Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre 15.375,15 ₺
+KDV hariç · KDV dahil 18.450,18 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-A2-SYH-0010
-Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre 7.688,07 ₺
-KDV hariç · KDV dahil 9.225,68 ₺
+Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre 7.724,85 ₺
+KDV hariç · KDV dahil 9.269,82 ₺
 10+ stokta
 − +
 Sepete ekle
 T141
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT 5.672,26 ₺
-KDV hariç · KDV dahil 6.806,71 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT 5.699,40 ₺
+KDV hariç · KDV dahil 6.839,28 ₺
 100+ stokta
 − +
 Sepete ekle
 ADSS-0004
-Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre 52.250,00 ₺
-KDV hariç · KDV dahil 62.700,00 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre 52.500,00 ₺
+KDV hariç · KDV dahil 63.000,00 ₺
 Son 8 adet
 − +
 Sepete ekle
 ATK-0003
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT 8.957,22 ₺
-KDV hariç · KDV dahil 10.748,66 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT 9.000,08 ₺
+KDV hariç · KDV dahil 10.800,09 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-0001
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT 4.105,28 ₺
-KDV hariç · KDV dahil 4.926,34 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT 4.124,92 ₺
+KDV hariç · KDV dahil 4.949,91 ₺
 10+ stokta
 − +
 Sepete ekle
 T57
-Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 4.404,15 ₺
-KDV hariç · KDV dahil 5.284,98 ₺
+Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 4.425,23 ₺
+KDV hariç · KDV dahil 5.310,27 ₺
 Stokta
 Seçenek seç
 ATK-0005
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 12 CORE (TÜPLÜ) 1000 MT 26.498,07 ₺
-KDV hariç · KDV dahil 31.797,68 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 12 CORE (TÜPLÜ) 1000 MT 26.624,85 ₺
+KDV hariç · KDV dahil 31.949,82 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-0006
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 34.335,57 ₺
-KDV hariç · KDV dahil 41.202,68 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 34.499,85 ₺
+KDV hariç · KDV dahil 41.399,82 ₺
 Stokta
 Seçenek seç
 ADSS-0005
-Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 74.642,78 ₺
-KDV hariç · KDV dahil 89.571,34 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 74.999,93 ₺
+KDV hariç · KDV dahil 89.999,91 ₺
 Stokta yok
 İncele
 ADSS-0003
-Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre 44.783,48 ₺
-KDV hariç · KDV dahil 53.740,17 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre 44.997,75 ₺
+KDV hariç · KDV dahil 53.997,30 ₺
 Stokta yok
 İncele
 Çok Satanlar
 Size Özel
 Yeni Ürünler
 OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 73.933,75 ₺
-KDV hariç · KDV dahil 88.720,50 ₺
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 74.287,50 ₺
+KDV hariç · KDV dahil 89.145,00 ₺
 Son 7 adet
 − +
 Sepete ekle
 KTSU-0003
-PLC Splitter Kaset Tipi-1/8-SC/UPC 238,78 ₺
-KDV hariç · KDV dahil 286,54 ₺
+PLC Splitter Kaset Tipi-1/8-SC/UPC 239,93 ₺
+KDV hariç · KDV dahil 287,91 ₺
 1000+ stokta
 − +
 Sepete ekle
 ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.657,50 ₺
-KDV hariç · KDV dahil 4.389,00 ₺
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.675,00 ₺
+KDV hariç · KDV dahil 4.410,00 ₺
 Son 5 adet
 − +
 Sepete ekle
 ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.291,75 ₺
-KDV hariç · KDV dahil 3.950,10 ₺
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.307,50 ₺
+KDV hariç · KDV dahil 3.969,00 ₺
 10+ stokta
 − +
 Sepete ekle
 T31
-GPON SFP C++++ Çıkış Gücü 9dB 1.776,50 ₺
-KDV hariç · KDV dahil 2.131,80 ₺
+GPON SFP C++++ Çıkış Gücü 9dB 1.785,00 ₺
+KDV hariç · KDV dahil 2.142,00 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSU-0004
-PLC Splitter Kaset Tipi-1/16-SC/UPC 447,78 ₺
-KDV hariç · KDV dahil 537,34 ₺
+PLC Splitter Kaset Tipi-1/16-SC/UPC 449,93 ₺
+KDV hariç · KDV dahil 539,91 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSU-0005
-PLC Splitter Kaset Tipi-1/32-SC/UPC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/UPC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle
 KTSA-0002
-PLC Splitter Kaset Tipi-1/4-SC/APC 205,34 ₺
-KDV hariç · KDV dahil 246,41 ₺
+PLC Splitter Kaset Tipi-1/4-SC/APC 206,33 ₺
+KDV hariç · KDV dahil 247,59 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0001
-PLC Splitter Kaset Tipi-1/2-SC/APC 171,38 ₺
-KDV hariç · KDV dahil 205,66 ₺
+PLC Splitter Kaset Tipi-1/2-SC/APC 172,20 ₺
+KDV hariç · KDV dahil 206,64 ₺
 100+ stokta
 − +
 Sepete ekle
 KTSA-0003
-PLC Splitter Kaset Tipi-1/8-SC/APC 246,62 ₺
-KDV hariç · KDV dahil 295,94 ₺
+PLC Splitter Kaset Tipi-1/8-SC/APC 247,80 ₺
+KDV hariç · KDV dahil 297,36 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0004
-PLC Splitter Kaset Tipi-1/16-SC/APC 421,66 ₺
-KDV hariç · KDV dahil 505,99 ₺
+PLC Splitter Kaset Tipi-1/16-SC/APC 423,68 ₺
+KDV hariç · KDV dahil 508,41 ₺
 1000+ stokta
 − +
 Sepete ekle
 KTSA-0005
-PLC Splitter Kaset Tipi-1/32-SC/APC 1.119,72 ₺
-KDV hariç · KDV dahil 1.343,66 ₺
+PLC Splitter Kaset Tipi-1/32-SC/APC 1.125,08 ₺
+KDV hariç · KDV dahil 1.350,09 ₺
 10+ stokta
 − +
 Sepete ekle

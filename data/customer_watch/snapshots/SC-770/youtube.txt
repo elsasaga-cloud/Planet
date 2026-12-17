@@ -1,4 +1,6 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-17T08:38:02Z · HTTP 200
+2026-12-17T09:00:16+00:00	Analizator energii Janitza na farmie fotowoltaicznej: klasa, MID i komunikacja	https://www.youtube.com/watch?v=7Y0A346n3lI
+2026-12-17T07:15:28+00:00	Wesołych Świąt!	https://www.youtube.com/shorts/519OWJ8dFiE
 2026-12-16T10:43:16+00:00	Dlaczego LoRaWAN jest kluczowy dla EPBD? Relacja z LoRaWAN Day	https://www.youtube.com/shorts/6ubHGuGlxZs
 2026-12-16T09:00:11+00:00	Kondycjoner sygnałów Dataforth: czym jest i gdzie chroni sprzęt?	https://www.youtube.com/watch?v=b7KhVI9wTk0
 2026-12-15T09:19:12+00:00	Bramka Moxa MGate MB3000-G2: diagnostyka Modbus, cyberbezpieczeństwo i migracja	https://www.youtube.com/watch?v=mRDkKjGdhT4
@@ -12,5 +14,3 @@
 2026-11-28T07:30:36+00:00	Serwonapęd z tabelą pozycji: bez motion control	https://www.youtube.com/shorts/tl8EBMcBGJ8
 2026-11-27T07:30:39+00:00	Uruchomienie serwonapędu w kilka minut bez PC	https://www.youtube.com/shorts/w_lwkxtgOP4
 2026-11-26T11:02:33+00:00	Prąd rozruchowy zasilacza LED: skąd się bierze?	https://www.youtube.com/shorts/RfWk8ueWSLE
-2026-11-26T08:30:32+00:00	Jak zabezpieczyć sieć OT farmy fotowoltaicznej i magazynu energii?	https://www.youtube.com/watch?v=p-NlYYYEgkA
-2026-11-26T07:15:07+00:00	Serwo zamiast falownika: stabilne niskie obroty	https://www.youtube.com/shorts/-zcVjuMklvU

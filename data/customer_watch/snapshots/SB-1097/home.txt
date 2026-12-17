@@ -1,4 +1,4 @@
-# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1097 yatun.cz · home · https://www.yatun.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Domů | Yatun.cz
 CZK
 EUR
@@ -14,21 +14,25 @@ Novinka
 Y008317
 C4-T5IW8-WH
 Control4 8" dotykový panel řady T5 do zdi, bílý
+Upozorňujeme, že Minimální podporovaný OS je Control4 X4.2
 Detail
 Novinka
 Y008318
 C4-T5IW8-MB
 Control4 8" dotykový panel řady T5 do zdi, černý
+Upozorňujeme, že Minimální podporovaný OS je Control4 X4.2
 Detail
 Novinka
 Y008319
 C4-T5IW11-WH
 Control4 11" dotykový panel řady T5 do zdi, bílý
+Upozorňujeme, že Minimální podporovaný OS je Control4 X4.2
 Detail
 Novinka
 Y008320
 C4-T5IW11-MB
 Control4 11" dotykový panel řady T5 do zdi, černý
+Upozorňujeme, že Minimální podporovaný OS je Control4 X4.2
 Detail
 Novinka
 Y009558

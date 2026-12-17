@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -98,6 +98,9 @@ USB
 {#item} {#html}
 {#item_lazy} {#html}
 베스트 상품 이달의 인기상품을 확인해보세요!
+컴퓨터 코드 선정리 매직케이블 헤리컬밴드 강아지 고양이 전기 줄 보호 커버
+상품요약정보 : 소(1.5M/15mm), 중(1.5M/20mm), 대(2.5M/25mm)
+판매가 : 1,390원
 CAT7 S-FTP 10G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
 상품요약정보 : 0.5M, 1M, 2M, 3M, 5M, 10M, 15M, 20M, 25M, 30M, 50M, 75M
 판매가 : 1,780원
@@ -107,9 +110,6 @@ BNC 동축케이블 CCTV 수수 연결
 CAT6 UTP 1G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 모뎀선
 상품요약정보 : 1M, 2M, 3M, 5M, 10M, 15M, 20M, 30M
 판매가 : 680원
-넥시 USB 3.1 C타입 to HDMI MHL 케이블
-상품요약정보 : 1.8M, 3M
-판매가 : 10,700원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

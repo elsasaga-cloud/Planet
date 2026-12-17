@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Cassetti Ottici
-Cassetto Ottico Estraibile Per Rack 19″ 1U 24 Porte St
+Moduli Switch Modulari
+Planet CS6-S48S: Modulo switch 48 porte SFP 100/1000BASE-X per chassis CS-6306R
 Esegui l'accesso per visualizzare i prezzi
 +
-Unmanaged
-5 Porte 10/100/1000Mbps Gigabit Ethernet Switch
+Loose Armato Metallico MDPE OM2
+Cavo fibra ottica 6 fibre multimodale OM2 armato da esterno, guaina PE | 4Net CF50A06PEM2
 Esegui l'accesso per visualizzare i prezzi
 +
-Power Black 1000/3000
-Eurogroup Power Black 3000: UPS 3000 VA / 2400 W | PWBMM300010T
+L2/ Web Smart
+Planet GS-4210-16P2S: Switch Gigabit Ethernet PoE L2 16-Porte 10/100/1000-T
 Esegui l'accesso per visualizzare i prezzi
 +
-Unmanaged
-Planet FSD-604HP: Switch PoE 4 Porte + 2 Porte Fast Ethernet – Alimentazione PoE+ fino a 30W – FSD-604HP
+Adattatori per inserti RJ45
+Adattattore Per Frutto Serie Ave Blanc 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Categoria 5E
-Patch Cord Ftp Cat 5E 2,0M 4Net
+Patch Cord Cat 6
+Patch cord Cat 6 U/UTP 20 cm LSZH rosso | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Connettori
-Connettore ottico prelappato LC monomodale | 4Net
+Moduli Alimentazione Switch
+Alimentatore 65W 100-240Vac A 56Vdc
 Esegui l'accesso per visualizzare i prezzi
 +
-25 GB
-PLANET CB-DASFP25G-3M: cavo DAC SFP28 25G da 3 m
+Splitter
+PLANET IPOE-173S v2: splitter industriale PoE++ 12/19/24V 70W
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 600x800
-Armadio Rack a Pavimento 37U 600×800 Porta Grigliata Alta Densità RAL 9004 | 4Net
+Loose Dielettrico LSZH OM4
+Cavo fibra ottica 8 fibre multimodale OM4 loose LSZH Eca antiroditore | 4Net CF50L08LSM4
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

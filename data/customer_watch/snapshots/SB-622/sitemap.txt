@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-16	https://market-telecom.kz/blog
+2026-12-17	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -92,7 +92,7 @@
 2026-06-10	https://market-telecom.kz/blog/ai-analitic-video
 2026-12-10	https://market-telecom.kz/blog/lag-network
 2026-06-01	https://market-telecom.kz/news/kaspersky
-2026-05-27	https://market-telecom.kz/blog/internet-na-transporte
+2026-12-17	https://market-telecom.kz/blog/internet-na-transporte
 2026-05-22	https://market-telecom.kz/news/fanvil-avantage
 2026-12-12	https://market-telecom.kz/blog/rabota-podavitelya
 2026-11-20	https://market-telecom.kz/blog/em-zamok
@@ -102,7 +102,7 @@
 2026-04-23	https://market-telecom.kz/blog/avtonomiya
 2026-04-13	https://market-telecom.kz/works/local-wifi-kvartira
 2026-12-12	https://market-telecom.kz/blog/akkumulyatory-svc
-2026-11-09	https://market-telecom.kz/blog/wifi-ethernet
+2026-12-17	https://market-telecom.kz/blog/wifi-ethernet
 2026-12-02	https://market-telecom.kz/blog/what-passivepoe
 2026-06-23	https://market-telecom.kz/blog/ofice-2026
 2026-09-01	https://market-telecom.kz/blog/zh-vorota-parking
@@ -182,7 +182,6 @@
 2025-10-03	https://market-telecom.kz/blog/buy-ssd
 2025-11-27	https://market-telecom.kz/blog/racii-building
 2026-12-10	https://market-telecom.kz/blog/switch-100-1000
-2025-10-04	https://market-telecom.kz/blog/ups-case
 2026-12-12	https://market-telecom.kz/blog/rabota-ups
 2025-09-09	https://market-telecom.kz/blog/softwareucm
 2025-11-20	https://market-telecom.kz/blog/4k-switch-poe
@@ -213,4 +212,5 @@
 2025-09-09	https://market-telecom.kz/blog/video-dom
 2025-09-03	https://market-telecom.kz/blog/vybor-proektora
 2025-10-24	https://market-telecom.kz/news/wizcolor-dahua
-2024-10-18	https://market-telecom.kz/news/tp-link-oma
+2024-10-18	https://market-telecom.kz/news/tp-link-omadacloud
+2026-10-19	https://market-telecom.kz/blog/w

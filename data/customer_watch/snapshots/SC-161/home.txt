@@ -1,4 +1,4 @@
-# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 2direct
 UNTERNEHMEN
 DE | EN
@@ -278,6 +278,7 @@ Sonstige
 PC Halterungen
 Verpackungstechnik
 Whiteboards
+Pegboards
 Fahrradzubehör
 Zur Kategorie Ergonomie
 Sitz-/ Steharbeitsplätze
@@ -290,7 +291,6 @@ Handballenauflagen
 Mäuse
 Whiteboards
 Aufbewahrung
-Pegboards
 Bodenschutzmatten
 Orthopädische Sitzkissen
 Zur Kategorie E-Mobilität

@@ -1,4 +1,4 @@
-# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-17T08:38:02Z · HTTP 200
 2026-12-15T14:28:17+00:00	Обзор на видеотерминал со встроенным интерактивным экраном Yealink PVB750	https://www.youtube.com/watch?v=ICvuC2bvPx0
 2026-12-14T11:59:38+00:00	Новые возможности ПО T-Mate: Navigator и Connect Launcher	https://www.youtube.com/watch?v=wWKr29dSTI0
 2026-11-30T14:10:03+00:00	Автоматизация документооборота в Битрикс24	https://www.youtube.com/watch?v=zFVEP74xkRg

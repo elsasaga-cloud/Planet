@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -51,6 +51,28 @@ Megrendelésre 1 héten belül
 db
 Kosárba
 Részletek
+Vertikális villamos elosztó 3fázis , 16A 24xC13, 3xC19 DN-95452
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95452
+Ár:
+49.300 Ft + ÁFA
+(62.611 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
+Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: K50VE-95453
+Ár:
+49.900 Ft + ÁFA
+(63.373 Ft)
+Megrendelésre 2hét a beérkezése
+db
+Kosárba
+Részletek
 Vertikális villamos elosztó 1fázis , 16A 24xC13, 3xC19 DN-95450
 ÚJDONSÁG!
 Villámnézet
@@ -73,24 +95,13 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
-Vertikális villamos elosztó 3fázis , 16A 24xC13, 3xC19 DN-95452
+IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: K50VE-95452
+Cikkszám: TOD-DN-304020
 Ár:
-49.300 Ft + ÁFA
-(62.611 Ft)
-Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
-Vertikális villamos elosztó 1fázis , 32A 24xC13, 2xC19, 4xSchuko DN-95453
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: K50VE-95453
-Ár:
-49.900 Ft + ÁFA
-(63.373 Ft)
+23.709 Ft + ÁFA
+(30.110 Ft)
 Megrendelésre 2hét a beérkezése
 db
 Kosárba
@@ -128,17 +139,6 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
-IP66 kültéri ipari kapcsolószekrény 300x400x200 mm DN-304020
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TOD-DN-304020
-Ár:
-23.709 Ft + ÁFA
-(30.110 Ft)
-Megrendelésre 2hét a beérkezése
-db
-Kosárba
-Részletek
 8P8C Cat8.1 toolless mod. dugó DN-93838
 ÚJDONSÁG!
 Villámnézet
@@ -161,6 +161,17 @@ Előrendelhető _
 db
 Kosárba
 Részletek
+SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP050C6APU
+Ár:
+4.265 Ft + ÁFA
+(5.417 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
 SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
 ÚJDONSÁG!
 Villámnézet
@@ -179,17 +190,6 @@ Cikkszám: TA-PFTP020C6APU
 Ár:
 1.920 Ft + ÁFA
 (2.438 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP050C6APU
-Ár:
-4.265 Ft + ÁFA
-(5.417 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -238,17 +238,6 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial Gigabit Media Converter SM SC, 1310nm, up to 20 km DN-652102-1
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-652102
-Ár:
-29.713 Ft + ÁFA
-(37.736 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
 Industrial Gigabit Media Converter SFP DN-652103-1
 ÚJDONSÁG!
 Villámnézet
@@ -260,46 +249,13 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
+Industrial Gigabit Media Converter SM SC, 1310nm, up to 20 km DN-652102-1
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIGPWRSST2412
+Cikkszám: HDIG-DN-652102
 Ár:
-4.922 Ft + ÁFA
-(6.251 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSST3624
-Ár:
-4.597 Ft + ÁFA
-(5.838 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSTD12024
-Ár:
-14.178 Ft + ÁFA
-(18.006 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIGPWRSTD24048
-Ár:
-24.746 Ft + ÁFA
-(31.427 Ft)
+29.713 Ft + ÁFA
+(37.736 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -359,57 +315,46 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8+2-Port Gigabit Switch DN-651150
+Step Power Supply 12V DC, 2A, 24W DN-PWR-SST-2412
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651150
+Cikkszám: HDIGPWRSST2412
 Ár:
-59.314 Ft + ÁFA
-(75.329 Ft)
+4.922 Ft + ÁFA
+(6.251 Ft)
 Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
+Step Power Supply 24V DC, 1,5A, 36W DN-PWR-SST-3624
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651156
+Cikkszám: HDIGPWRSST3624
 Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
+4.597 Ft + ÁFA
+(5.838 Ft)
 Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
+Industrial Power Supply 24V DC, 120W DN-PWR-STD-12024
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651157
+Cikkszám: HDIGPWRSTD12024
 Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
+14.178 Ft + ÁFA
+(18.006 Ft)
 Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 4 port Gigabit PoE Switch DN-651135
+Industrial Power Supply 48V DC, 240W DN-PWR-STD-24048
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651135
+Cikkszám: HDIGPWRSTD24048
 Ár:
-41.879 Ft + ÁFA
-(53.186 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651158
-Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
+24.746 Ft + ÁFA
+(31.427 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -421,6 +366,17 @@ Cikkszám: HDIG-DN-651159
 Ár:
 150.393 Ft + ÁFA
 (190.999 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8-port Gigabit Switch DN-651108
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651108
+Ár:
+47.378 Ft + ÁFA
+(60.170 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -469,17 +425,6 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651161
-Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
 Industrial Gigabit Ethernet Switch 5-por Digitus / DN-651107
 ÚJDONSÁG!
 Villámnézet
@@ -491,13 +436,68 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8-port Gigabit Switch DN-651108
+Industrial 8+2-Port Gigabit Switch DN-651150
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651108
+Cikkszám: HDIG-DN-651150
 Ár:
-47.378 Ft + ÁFA
-(60.170 Ft)
+59.314 Ft + ÁFA
+(75.329 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651156
+Ár:
+85.484 Ft + ÁFA
+(108.565 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651157
+Ár:
+99.034 Ft + ÁFA
+(125.773 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651161
+Ár:
+161.135 Ft + ÁFA
+(204.641 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 4 port Gigabit PoE Switch DN-651135
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651135
+Ár:
+41.879 Ft + ÁFA
+(53.186 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit switch DN-651158
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651158
+Ár:
+135.783 Ft + ÁFA
+(172.444 Ft)
 Előrendelhető _
 db
 Kosárba

@@ -1,7 +1,7 @@
-# SB-617 ipc2u.com · home · https://ipc2u.com/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-617 ipc2u.com · home · https://ipc2u.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 IPC2U Worldwide | Professional solutions for Industrial Automation
 sales@ipc2u.com
-+886 (2) 2930 1196
++49 511 807 259-0
 Industrial Automation Systems
 Solution
 Custom Design
@@ -17,7 +17,7 @@ News
 Knowledge Base
 About us
 sales@ipc2u.com
-+886 (2) 2930 1196
++49 511 807 259-0
 IPC2U — Industrial Computing with Character
 Industrial Personal Computer 2U GmbH is an international supplier and system integrator of industrial computing solutions with more than 25 years of experience. Operating across Europe and the EMEA region, we support customers with manufacturer-independent consulting, fast response times and technically validated systems.
 We design and supply industrial PCs , embedded PCs, panel PCs , industrial edge servers, workstations , 19 inch Rackmount Computer and industrial networking solutions – from high-quality standard products to fully customized platforms. Our services cover the entire project lifecycle, from professional consulting and platform selection to system assembly, OS pre-installation, testing and documentation.

@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-17T08:38:02Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -13,13 +13,9 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 100.00 + PVN
-⇄
-Karsts
-(CCR2004-16G-2S+) Cloud Core Router 2004-16G-2S+ with RouterOS L6 license
-€ 373.75 + PVN
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 299.00 + PVN
 ⇄
 Jaunums
 (EC25-EU&SXTsq) MikroTik SXTsq Embedded LTE4
@@ -30,19 +26,23 @@ wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
 € 118.80
 € 102.00 + PVN
 ⇄
+Karsts
+(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+€ 218.90 + PVN
+⇄
 Jaunums
 (D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
 € 119.90 + PVN
 ⇄
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 299.00 + PVN
-⇄
-Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 € 1555.74
 € 1359.00 + PVN
+⇄
+Akcija!
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 100.00 + PVN
 ⇄
 Akcija!
 (FTC21) Fiber-to-Copper converter
@@ -57,7 +57,7 @@ Katalogs 2
 Ražotājs
 Vērtības 15
 MikroTik
-271
+270
 Ubiquiti
 1
 TP-Link
@@ -135,7 +135,7 @@ Komplekts
 Poe inžektors
 5
 60 GHz bezvadu iekārta
-7
+6
 Optiskais savienojums
 21
 Video ierakstītājs
@@ -155,7 +155,7 @@ Optikas formāta adapters
 Pieslēgvietas 15
 Ethernet portu skaits
 1
-58
+57
 2
 25
 3
@@ -185,7 +185,7 @@ Ethernet ātrums
 100 Mb/s
 40
 1 Gb/s
-130
+129
 2,5 Gb/s
 19
 5 Gb/s
@@ -278,7 +278,7 @@ PoE-out porti
 1
 1 Gb/s RJ45 porti
 1
-42
+41
 2
 10
 3
@@ -323,7 +323,7 @@ Kombinēto portu skaits
 Barošana 17
 PoE-in
 Jā
-140
+139
 PoE-out
 Jā
 58
@@ -333,9 +333,9 @@ PoE-in standarts
 Passive PoE
 56
 802.3af
-74
+73
 802.3at
-60
+59
 802.3bt
 5
 PoE-out standarts
@@ -353,7 +353,7 @@ DC
 AC
 34
 PoE
-140
+139
 USB
 11
 Terminālis
@@ -395,7 +395,7 @@ Min. PoE-in spriegums
 11 V
 8
 12 V
-31
+30
 17 V
 1
 18 V
@@ -422,7 +422,7 @@ Maks. PoE-in spriegums
 56 V
 4
 57 V
-60
+59
 60 V
 2
 Min. DC ieejas spriegums
@@ -467,7 +467,7 @@ Maks. patēriņš
 4 W
 3
 5 W
-13
+12
 6 W
 5
 7 W
@@ -969,7 +969,7 @@ IP20
 IP54
 29
 IP55
-9
+8
 IP66
 12
 IP67
@@ -982,7 +982,7 @@ ip69k
 1
 Arhitektūra
 ARM 32 bit
-54
+53
 ARM 64 bit
 32
 MIPSBE
@@ -996,7 +996,7 @@ Vērtības 34
 IPQ-5018
 2
 IPQ-4019
-14
+13
 IPQ-4018
 5
 IPQ-5010
@@ -1067,7 +1067,7 @@ Procesora kodoli
 2
 38
 4
-44
+43
 16
 3
 RAM
@@ -1078,7 +1078,7 @@ RAM
 128 MB
 26
 256 MB
-37
+36
 512 MB
 16
 1 GB
@@ -1094,7 +1094,7 @@ RAM
 Iebūvētā krātuve
 Vērtības 14
 16 MB
-59
+58
 32 MB
 14
 64 MB
@@ -1123,7 +1123,7 @@ Vērtības 14
 1
 Krātuves tips
 FLASH
-91
+90
 NAND
 64
 Operētājsistēma
@@ -1134,10 +1134,10 @@ SwOS
 SwOS Lite
 1
 RouterOS (versija nav norādīta)
-69
+68
 RouterOS licence
 3
-19
+18
 4
 70
 5
@@ -1175,7 +1175,7 @@ DIN sliede
 1
 Dzesēšana
 Pasīva
-129
+128
 Aktīva
 25
 Papildu iespējas
@@ -1287,7 +1287,7 @@ Min. darba temperatūra
 0 °C
 17
 -40 °C
-138
+137
 -30 °C
 13
 -20 °C
@@ -1310,7 +1310,7 @@ Maks. darba temperatūra
 65 °C
 4
 70 °C
-135
+134
 75 °C
 1
 80 °C
@@ -1686,16 +1686,18 @@ Cena on-line :
 Noliktavā 2
 −
 +
-Akcija! (FTC11XG) Smart Fiber-to-Copper Converter (EU)
+Akcija! (FTC21) Fiber-to-Copper converter
 ⇄
-IP55 Fiber-to-Copper pārveidotājs pārveidot jūsu 10 Gigabit SFP+ šķiedru savienojumus RJ45 10 Gigabit Ethernet. Tā darbojas pilnu versiju SwOS Lite un ir savs komutācijas mikroshēma!
+IP55 Fiber-to-Copper pārveidotājs ar viedām pārvaldības iespējām jūsu šķiedras un Ethernet iestatījumiem.
 Akcija!
 Papildus informācija
-Mazumcena: € 116.00 + PVN
+Mazumcena: € 49.20 + PVN
 Cena on-line :
-€ 100.00
+€ 42.20
 + PVN
-Noliktavā 40
+Noliktavā 38
+E2 Noliktavā 20
+Lūdzu zvaniet +371 67724000
 −
 +
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
@@ -1713,21 +1715,19 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Akcija! (FTC21) Fiber-to-Copper converter
+Akcija! (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 ⇄
-IP55 Fiber-to-Copper pārveidotājs ar viedām pārvaldības iespējām jūsu šķiedras un Ethernet iestatījumiem.
+RDS ir augstas veiktspējas, all-in-one uzglabāšanas, 100G tīklu un konteineru platforma, kas paredzēta uzņēmuma vidēm. Attēloti 20 U.2 NVMe atmiņas sloti un īpašu RouterOS Edition for Storage & Compute (ROSE).
 Akcija!
 Papildus informācija
-Mazumcena: € 49.20 + PVN
+Mazumcena: € 1555.74 + PVN
 Cena on-line :
-€ 42.20
+€ 1359.00
 + PVN
-Noliktavā 38
-E2 Noliktavā 20
-Lūdzu zvaniet +371 67724000
+Noliktavā 1
 −
 +
 (RBD53iG-5HacD2HnD) MikroTik RouterBoard hAP ac³
 ⇄
 Bezvadu divjoslu maršrutētājs ar 5 Gigabit Ethernet portiem un ārējām augstas pastiprinājuma antenām lielākam pārklājumam.
-Aizmirstiet par nebeidzamu 
+Aizmirstie

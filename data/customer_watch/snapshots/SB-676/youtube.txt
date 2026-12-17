@@ -1,4 +1,5 @@
-# SB-676 pctedarik.com · youtube · https://www.youtube.com/@pctedarik · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-676 pctedarik.com · youtube · https://www.youtube.com/@pctedarik · fetched 2026-12-17T08:38:02Z · HTTP 200
+2026-12-17T08:09:49+00:00	17 Aralık 2026	https://www.youtube.com/shorts/KwtFWvr6Vns
 2026-12-16T13:39:05+00:00	Dahua Macaristan Showroom & PcTedarik	https://www.youtube.com/watch?v=HjMriWMaBMY
 2026-12-15T17:48:54+00:00	Bir Tanışma Hikâyesi 😄	https://www.youtube.com/shorts/sZjA5vgLjPs
 2026-12-15T11:02:16+00:00	Tuna Nehri’nin Sessiz Tanıkları 🇭🇺	https://www.youtube.com/shorts/PKMh_e1x5Lo
@@ -13,4 +14,3 @@
 2026-12-08T14:04:25+00:00	Sıyrılan Vida Nasıl Çıkarılır?	https://www.youtube.com/shorts/EeBpYk45oPU
 2026-12-07T18:45:55+00:00	DAHUA P2.5 OUTDOOR LED POSTER 96×192 CM – 3.000$	https://www.youtube.com/shorts/6wRQCSvR02o
 2026-12-07T13:49:26+00:00	Asma Kilit Yağmurdan Nasıl Korunur?	https://www.youtube.com/shorts/01QeFWwjAEU
-2026-12-06T13:04:48+00:00	Dahua Kamera ve Kayıt Cihazları | PC Tedarik	https://www.youtube.com/shorts/vggHETQjFpc

@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -419,8 +419,8 @@ VIEW PRICE
 IN STOCK: 14
 Pieces
 *}
-ES210GMP - TP-Link Omada ES210GMP Switch with 10 Gigabit Ports with 8 PoE+ ports - Easy Managed
-The TP-Link Omada ES210GMP is a smart managed Layer 2 PoE+ switch , ideal for business and professional networks. Equipped with 8 Gigabit PoE+ ports and 2 Gigabit SFP slots , it offers a PoE budget of up to 120W , perfect for powering access points, IP cameras and VoIP phones . Integrated with Omada SDN , it supports cloud management via web and Omada app for intuitive and secure remote control.
+ES210GMP - TP-Link Omada ES210GMP Easy Managed 10-Port Gigabit Switch with 8 PoE+ Ports
+ES210GMP - The TP-Link Omada switch is a smart-managed Layer 2 PoE+ switch for businesses and professional networks. It has 8 Gigabit RJ45 PoE+ ports , 1 Gigabit RJ45 port and 1 Gigabit SFP/RJ45 combo port . Total PoE budget: 123 W, up to 30 W per port for access points, IP cameras and VoIP phones . With Omada SDN integration, it supports cloud management via the web and the Omada app for intuitive, secure remote control. OMADA
 VIEW PRICE
 €150.98
 
@@ -457,7 +457,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 51
+IN STOCK: 49
 Pieces
 *}
 IN PROMOTION
@@ -479,10 +479,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-Four Aces | Up to 20% off and free shipping
-FOUR ACES
-Up to 20% off and free shipping
-The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
+HYUNDAI SPECIAL: SUPER DISCOUNTS AND FREE SHIPPING
+-65%
+HYU-657
+HYU-657 Hyundai PRO HDTVI series outdoor dome CCTV camera. CMOS sensor, 2 MP (2-megapixel) resolution a...
 FIND AN INSTALLER
 Looking for an installer
 near you?

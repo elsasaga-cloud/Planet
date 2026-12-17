@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SB-977 eltrox.cz · home · https://www.eltrox.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Eltrox.cz | Zabezpečovací systémy a chytrá domácnost
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -400,6 +400,8 @@ Budovová automatizace Relé
 Budovová automatizace – detektory; budovová automatizace – magnetické detektory (kontaktrony)
 Ostatní zařízení pro automatizaci budov
 Napájení – AGM akumulátory
+Počítačové vybavení Pevné disky (HDD)
+Napájení Ostatní
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -424,30 +426,30 @@ Tip
 Měnič napětí Volt Polska SINUSPRO-1500E 12V 1050/1500W
 Skladem
 (12 ks)
-4 645,80 Kč bez DPH
-5 621,42 Kč
+4 644 Kč bez DPH
+5 619,24 Kč
 Do košíku
 Kód: 9118
 Tip
 Měnič napětí Volt Polska SINUSPRO-1000W 12V 700/1000W
 Skladem
 (6 ks)
-2 765,70 Kč bez DPH
-3 346,50 Kč
+2 764,80 Kč bez DPH
+3 345,41 Kč
 Do košíku
 Kód: 7872
 Akce
 Videointerkomová sada PHILIPS WelcomeEye Touch 531101
 Vyprodáno
-6 399 Kč bez DPH
-7 742,79 Kč
+6 396,30 Kč bez DPH
+7 739,52 Kč
 Do košíku
 Kód: 27271
 Měnič napětí Volt Polska SINUSPRO-2500W 24V 1800/2500W
 Skladem
 (7 ks)
-4 760,02 Kč bez DPH
-5 759,62 Kč
+4 758 Kč bez DPH
+5 757,18 Kč
 Do košíku
 Kód: 8807
 Tip
@@ -476,16 +478,16 @@ Kód: 7871
 GETFORT 4U 600X450 19" nástěnný rozvaděč
 Skladem
 (>50 ks)
-1 570,08 Kč bez DPH
-1 899,80 Kč
+1 569,26 Kč bez DPH
+1 898,80 Kč
 Do košíku
 Kód: 16089
 Doporučujeme
 Baterie Volt Polska GEL VPRO Solar 12V 110Ah
 Průměrné hodnocení produktu je 5,0 z 5 hvězdiček.
 Vyprodáno
-2 884,64 Kč bez DPH
-3 490,42 Kč
+2 883,64 Kč bez DPH
+3 489,20 Kč
 Do košíku
 Kód: 29602
 Tip
@@ -494,7 +496,4 @@ Vyprodáno
 2 354,55 Kč bez DPH
 2 849 Kč
 Do košíku
-Kód: 7871
-Tip
-Baterie VOLT POLSKA AGM OPTI 12V 100Ah
-V
+Kó

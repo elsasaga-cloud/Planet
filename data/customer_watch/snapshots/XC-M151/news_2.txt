@@ -1,4 +1,4 @@
-# XC-M151 Power/mation · news_2 · https://www.powermation.com/training-and-events/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# XC-M151 Power/mation · news_2 · https://www.powermation.com/training-and-events/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Upcoming Automation Training Seminars & Events | Power/mation
 Home
 About Us Our Leadership Team
@@ -161,7 +161,7 @@ Power/mation offers a range of customized seminars and training sessions annuall
 Our “Lunch and Learns” are part of an ongoing commitment to professional growth intended to be held at your facility. We cater lunch, and the seminars range from 1 to 2 hours in length. Participants build upon their knowledge, acquire new skills, and stay up to date with the latest industry trends.
 Learn more
 If your company is within our sales territories, contact us at [email protected] and we can discuss a custom training plan with your team. Power/mation offers Ethernet, Horner Controller, and GE Proficy Training as part of our standard class offering.
-For over 60 years, Power/mation has been providing and building solutions to creatively solve our customers' industrial automation challenges.
+For over 65 years, Power/mation has been providing and building solutions to creatively solve our customers' industrial automation challenges.
 Find Locations
 Stay Updated
 Company

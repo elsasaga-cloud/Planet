@@ -1,4 +1,4 @@
-# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-783 expressalarm.cz · home · https://www.expressalarm.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Express Alarm
 Oblíbené
 0 Kč
@@ -17,7 +17,6 @@ Nové produkty
 Akční produkty
 Výprodej
 Bazar
-SmartTry - TalkVu
 CCTV
 Kamery IP - Hikvision
 Řada Standard
@@ -833,4 +832,6 @@ Patch kabely
 Cat 5e
 Cat 6
 Příslušenství
-Boxy / Zdroje / Akumuláto
+Boxy / Zdroje / Akumulátory
+Akumulátory
+Bat

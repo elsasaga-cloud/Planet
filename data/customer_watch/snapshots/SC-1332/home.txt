@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-17T08:38:02Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -146,7 +146,7 @@ Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
 Network Cabinets & Racks 32
-Cabinet Accessories 32
+Cabinet Accessories 32 New
 Patch Panels 5
 Patch Cords & Flyleads 3
 Connectors & Boots 19
@@ -298,9 +298,9 @@ MikroTik
 Brackets & Accessories 7
 Ruijie/Reyee
 Accessories 2
-Deals & New Arrivals Shop all Deals & New Arrivals 41
+Deals & New Arrivals Shop all Deals & New Arrivals 42
 New Arrivals 12
-Deals and Clearance Items 25
+Deals and Clearance Items 26
 Software 4
 Brands
 AJAX
@@ -540,4 +540,4 @@ Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
 Network Cabinets & Racks 32
-Cabinet Accessories 
+Cabinet Accessor

@@ -1,4 +1,10 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-16T13:36:31Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22 배포	https://iptime.com/notices/28060
+Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22	https://iptime.com/support/downloads/28059
+Thu, 17 Dec 2026 00:42:22 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.20 배포	https://iptime.com/notices/28058
+Thu, 17 Dec 2026 00:42:22 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.20	https://iptime.com/support/downloads/28057
+Thu, 17 Dec 2026 00:21:36 GMT	[펌웨어] ipTIME 유무선 공유기 펌웨어 16.01.8 배포	https://iptime.com/notices/28056
+Thu, 17 Dec 2026 00:21:36 GMT	[펌웨어] ipTIME 공유기 펌웨어 16.01.8	https://iptime.com/support/downloads/28055
 Mon, 14 Dec 2026 06:14:42 GMT	[펌웨어] ipTIME IP카메라 5종 펌웨어 37.0.189	https://iptime.com/support/downloads/28054
 Thu, 10 Dec 2026 08:50:40 GMT	[ipTIME 카메라] 홈캠 QR코드가 손상되거나 분실됐을 때 재발급 방법	https://iptime.com/support/faq/28053
 Wed, 09 Dec 2026 00:24:31 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.20 배포	https://iptime.com/notices/28052
@@ -43,9 +49,3 @@ Tue, 24 Nov 2026 01:38:01 GMT	ipTIME C300E 공식몰 특가 이벤트!	https://i
 Tue, 24 Nov 2026 00:59:39 GMT	[IP 카메라] C300E 사용설명서	https://iptime.com/support/downloads/28011
 Tue, 24 Nov 2026 00:05:24 GMT	실속형 Wi-Fi 5 AC1300 USB 랜카드 ‘ipTIME A3000UA5’ 출시	https://iptime.com/notices/28009
 Tue, 24 Nov 2026 00:01:43 GMT	Wi-Fi 7 공유기의 새 기준, 아이피타임 BE5100plus	https://iptime.com/notices/28008
-Tue, 24 Nov 2026 00:00:13 GMT	무선 성능부터 활용도까지 업그레이드 ipTIME BE5100plus	https://iptime.com/notices/28007
-Mon, 23 Nov 2026 23:58:28 GMT	이에프엠네트웍스, 플랫 디자인 Wi-Fi 7 공유기 '아이피타임 BE5100plus' 출시	https://iptime.com/notices/28006
-Mon, 23 Nov 2026 23:55:39 GMT	Wi-Fi 7과 전 포트 2.5G 구성 공유기, ipTIME BE7200M [연중기획-IT트렌드 캐처]	https://iptime.com/notices/28005
-Mon, 23 Nov 2026 23:53:42 GMT	2.5Gbps로 유선 네트워크를 더욱 빠르게…아이피타임 스위칭 허브 HG25005·HG25008	https://iptime.com/notices/28004
-Mon, 23 Nov 2026 23:52:20 GMT	와이파이7과 멀티기가비트 유선의 결합 ipTIME BE7200M과 BE7208M	https://iptime.com/notices/28003
-Mon, 23 Nov 2026 07:45:00 GMT	[ipTIME 카메라] 홈캠 "SD 카드에 이상이 있습니다" 오류와 용량 위조 microSD 카드 확인 방법 (H2testw)	https://iptime.com/support/faq/28002

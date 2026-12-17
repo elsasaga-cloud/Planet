@@ -1,4 +1,6 @@
-# XC-M164 TMMI, LLC（TMMI powered by GrayMatter） · youtube · https://www.youtube.com/@TmmiTV · fetched 2026-12-16T13:36:31Z · HTTP 200
+# XC-M164 TMMI, LLC（TMMI powered by GrayMatter） · youtube · https://www.youtube.com/@TmmiTV · fetched 2026-12-17T08:38:02Z · HTTP 200
+2026-12-17T08:53:56+00:00	We Couldn't Finish Our Interviews – Work Happened. #sicksensorintelligence	https://www.youtube.com/shorts/kfnC0CSzBOw
+2026-12-17T08:51:52+00:00	We Tried To Film Responsibility. This Is What Happened.	https://www.youtube.com/watch?v=r-3iDqmyekQ
 2026-11-23T12:00:38+00:00	Vision Skill Zone: Your Path to Vision Expertise	https://www.youtube.com/watch?v=-kkU6H2PiQ4
 2026-11-10T13:00:36+00:00	Want to detect open packages before they leave production?	https://www.youtube.com/shorts/LvCWpLhtiy8
 2026-11-03T13:00:18+00:00	How can machine vision find missing packages?	https://www.youtube.com/shorts/oFex31LWwuI
@@ -12,5 +14,3 @@
 2026-10-18T18:03:25+00:00	Tutorial Flexi Mobile / Flexi Net: How to configure the CAN listen mode	https://www.youtube.com/watch?v=XlhSzjpqh9E
 2026-10-18T18:03:25+00:00	Tutorial Flexi Mobile / Flexi Net: How does the "Motion" data type for safe motion monitoring work?	https://www.youtube.com/watch?v=z0Md4aGiTuI
 2026-10-16T09:59:15+00:00	Tutorial Flexi Mobile / Flexi Net: Differential Drive Kinematics function block	https://www.youtube.com/watch?v=L0HcWvfr7eM
-2026-10-13T12:00:14+00:00	How to setup the SEC200 for code reading	https://www.youtube.com/watch?v=OrH5_JUofZQ
-2026-10-08T11:00:25+00:00	Why Make 1D And 2D Code Reading Complicated? #sicksensorintelligence	https://www.youtube.com/shorts/CgQLDJuzJAw

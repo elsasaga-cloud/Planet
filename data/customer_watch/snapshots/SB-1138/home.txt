@@ -1,2 +1,111 @@
-# SB-1138 devray.in · home · https://devray.in/ · fetched 2026-12-16T13:36:31Z · HTTP 200
-DevRay | Next-Gen Firewall, SD-WAN, Routers and Switches
+# SB-1138 devray.in · home · https://devray.in/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+DevRay | Enterprise Networking & Intelligent Cybersecurity Skip to content Enterprise networking & cybersecurity sales@devray.in | +91 81788 03636
+Menu Products All products DevGate AI-NGFW Enterprise Routers & VPN Enterprise SD-WAN Industrial Ethernet Switches Fiber Media Converters Enterprise Network Switches Data Center Switches
+Solutions All solutions Enterprise Network Security Secure WAN Connectivity Industrial & OT Networking Data Center Networking Critical Infrastructure Security
+Industries All industries Banking & Financial Services Government & Defence Railways & Transportation Power & Utilities Manufacturing & Industrial Smart Cities & Surveillance Telecommunications Data Centers
+Resources Knowledge center Product datasheets Firewall comparison Firewall selection
+Support Partners Company Contact sales Contact sales
+ENTERPRISE NETWORKING · INTELLIGENT CYBERSECURITY Secure connectivity.
+Intelligent security.
+Enterprise networking and intelligent cybersecurity for distributed businesses, industrial environments and critical infrastructure.
+Explore products Talk to an expert
+Discover DevGate AI-NGFW ↗
+DEVGATE · NETWORK SECURITY
+6 DevGate firewall models
+44 Data ports · FW1500
+100 GbE Optical interfaces · selected models
+7 Networking & security product families
+PRODUCTS Explore our technology portfolio
+Find the right hardware and networking solution for your architecture.
+Intelligent cybersecurity DevGate AI-NGFW
+A unified firewall portfolio for branch offices, enterprise networks and critical infrastructure, combining network security, secure WAN connectivity and AI-assisted operations.
+Explore solutions →
+Secure enterprise connectivity Enterprise Routers & VPN
+Enterprise WAN routing and secure VPN connectivity, including high-density dynamic mesh VPN architecture for large multi-location networks.
+Explore solutions →
+Software-defined WAN Enterprise SD-WAN
+Connect headquarters, branches, data centers and cloud applications with centralized management, dynamic path selection and zero-touch provisioning.
+Explore solutions →
+Industrial & OT networking Industrial Ethernet Switches
+DR6000 industrial managed PoE+ switches for field cabinets, surveillance, manufacturing and utility networks, with Gigabit copper and optical uplinks up to 10G on selected models.
+Explore solutions →
+Copper-to-fiber connectivity Fiber Media Converters
+Compact media conversion for Ethernet copper-to-fiber links. The DR2360MC02 datasheet lists dual copper and dual-rate SFP interfaces.
+Explore solutions →
+Enterprise & campus networking Enterprise Network Switches
+DR2900-P L3-lite PoE+, DR3900 Layer 3 aggregation and DR6000 managed access switching for business, campus and metro networks.
+Explore solutions →
+Data center fabrics Data Center Switches
+DR5800-E, DR5800-S, DR5828 and DR5864HB top-of-rack and aggregation switches offer 10G, 25G and 100G optical configurations, VXLAN, EVPN and M-LAG. Datasheet switching fabric capacity reaches 6.4 Tbps on listed models.
+Explore solutions →
+DEVGATE AI-NGFW Beyond firewall security.
+Intelligent operations.
+AI-assisted firewall audits, configuration analysis and security risk assessments help network teams review policies and streamline everyday operations.
+Explore AI capabilities
+01 AI firewall audit
+Review firewall rules and configuration for excessive access, insecure settings and potential policy gaps.
+↗ 02 Intelligent configuration
+Recommend configuration improvements and identify potentially unsafe settings.
+↗ 03 Compliance checks
+Assess firewall configuration against defined security policies and compliance requirements.
+↗ 04 AI security assistant — AI Firewall Engineer
+Assist administrators with firewall policy analysis, configuration, troubleshooting and security investigation.
+↗ 05 AI firewall policy optimization
+Identify duplicate, overlapping, shadowed or unused rules and recommend policy improvements.
+↗ 06 AI security risk assessment
+Analyze firewall configuration and relevant events to surface potential security risks and prioritize remediation.
+↗ 07 Operations automation
+Streamline repetitive administrative tasks, reporting and policy-controlled workflows.
+↗
+INDUSTRIES Networks for demanding environments
+Explore architectures for enterprise and critical infrastructure.
+Banking & Financial Services
+Protect branch connectivity, secure internet access and separate business-critical systems.
+Learn more →
+Government & Defence
+Plan segmented networks, controlled access and secure site connectivity with technical and procurement requirements validated for each deployment.
+Learn more →
+Railways & Transportation
+Design resilient field and station connectivity, optical backbone links and segmented operational networks. Confirm railway-specific environmental approvals.
+Learn more →
+Power & Utilities
+Support field communications and substation networking with model-specific environmental selection, redundancy and IT/OT segmentation.
+Learn more →
+Manufacturing & Industrial
+Connect factory networks and field devices while separating operational and enterprise traffic. Validate availability and environmental needs.
+Learn more →
+Smart Cities & Surveillance
+Plan PoE camera access, fiber uplinks, secure gateways and resilient network aggregation around site requirements.
+Learn more →
+Telecommunications
+WAN edge routing, VPN connectivity, network aggregation and secure service delivery.
+Learn more →
+Data Centers
+Plan resilient core connectivity, network aggregation and perimeter firewalls; size for traffic and availability needs.
+Learn more →
+KNOWLEDGE CENTER Design with confidence.
+Technical guidance, datasheets and tools for informed infrastructure decisions.
+Browse all resources
+What is a next-generation firewall?
+A next-generation firewall combines network policy enforcement with additional inspection and security services.
+Learn more →
+How to size an enterprise firewall
+Start with peak bidirectional traffic, not only the internet circuit speed.
+Learn more →
+Firewall rule audit and policy optimization
+A good firewall audit starts with a current configuration and the intended access policy.
+Learn more →
+Plan your next network with DevRay.
+Discuss sizing, deployment requirements and product selection with our technical sales team.
+Talk to an expert
+DevRay IT Solutions Private Limited
+Enterprise networking and intelligent cybersecurity.
+sales@devray.in
++91 81788 03636
+Products
+DevGate AI-NGFW Enterprise Routers & VPN Enterprise SD-WAN Industrial Ethernet Switches Fiber Media Converters Enterprise Network Switches Data Center Switches
+Explore
+Solutions Industries Knowledge center Datasheets Technical support Become a partner
+Company
+About DevRay Quality & certifications Contact us Privacy notice Welcoming partners across India, Africa, the Middle East, Europe, Sri Lanka and Malaysia.
+© 2026 DevRay IT Solutions Private Limited. Born to Shine...
