@@ -1,4 +1,4 @@
-# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-205 barox.de · home · https://www.barox.ch/en-us/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Switches for Video | barox.ch
 Support
 Contact
@@ -72,6 +72,10 @@ With personal advice and practical training, you can make optimal use of barox s
 NEWS
 Always Well Informed
 Welcome to our news section! Here you will find current news from our industry, news from our range of services and interesting news about our company. This way you are always well informed.
+Products | 17.12.2026
+xNMS 1.1 is here – now with integrated backup and firmware management
+The newly released version 1.1 adds important features to the xNMS network management software, making it even easier to operate and manage network infrastructures.
+LEARN MORE
 The company | 30.11.2026
 Our Office Hours During the Holidays
 As the Christmas season approaches, an eventful year is drawing to a close for us. We will therefore take a short break over the holidays to recharge for the new year.
@@ -79,10 +83,6 @@ LEARN MORE
 Products | 06.11.2026
 Watch the Recording: DW Spectrum and barox Integration demonstrated in Digital Watchdog’s “Works With” Webinar
 Missed the Digital Watchdog’s "Works With" Webinar live webinar? Watch the recording and discover how the new integration between DW Spectrum and barox brings network visibility, diagnostics and control directly into the video management environment.
-LEARN MORE
-The company | 04.11.2026
-Due to our relocation, our operations will be partially restricted from December 4 to 7
-Our new headquarters marks an important milestone in barox's continued success. Please note that our availability is limited due to the relocation.
 LEARN MORE
 All news
 SOLUTIONS

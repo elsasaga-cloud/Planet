@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Technopc
 Destek
 Teknik Destek Talep Formu
@@ -68,6 +68,25 @@ Saha & Satış Sektörü
 Akıllı Şehir
 Kargo & Lojistik
 Ar-Ge Tasarım Merkezi
+NVIDIA DGX B300
+Her Ölçekte Yapay Zeka
+Tek Bir
+Çözümde
+Detaylı Bilgi
+NVIDIA DGX Spark
+Yapay
+Zekanın
+Kompakt
+Hali
+Detaylı Bilgi
+Technopc Notebook Magna Air 14N550
+Minimum
+Ağırlık Maksimum Özgürlük
+Detaylı Bilgi
+Technopc Mini PC M736
+Boyutundan Büyük
+Teknoloji
+Detaylı Bilgi
 NVIDIA Profesyonel Ekran Kartları
 Tasarlayın
 İşleyin
@@ -82,17 +101,14 @@ Technopc Notebook TB154 15.6
 Çalışmanın Yerini Seçin
 Technopc All In One M24-L250B
 İşinize Yeni Perspektif
-Technopc All in One Luna H610 23.8
-Düşüncelere Pencere Açın
-Technopc Panel PC PP15C3
-Kontrolü Ekrana Taşıyın
-Detaylı Bilgi
+NVIDIA DGX B300
+NVIDIA DGX Spark
+Technopc Notebook Magna Air 14N550
+Technopc Mini PC M736
 NVIDIA Profesyonel Ekran Kartları
 Technopc Signtech 12NS 11.97
 Technopc Notebook TB154 15.6
 Technopc All In One M24-L250B
-Technopc All in One Luna H610 23.8
-Technopc Panel PC PP15C3
 Technopc
 Hakkımızda
 Geleceği Şekillendiren Misyonumuz
@@ -396,9 +412,4 @@ Ferhatpaşa Mah. 53. Sk. Technopc Plaza No:41, 34764 Ataşehir/İstanbul
 Ankara Bölge Müdürlüğü
 +90 549 737 11 70
 [email protected]
-Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 06510 Çankaya/Ankara
-Özbekistan
-+99 877 707 22 20
-[email protected]
-29/2 Niyazbek Road ,Yunusabod, Tashkent, Uzbekistan
-Kurumsal 
+Mustafa Kemal Mah. 

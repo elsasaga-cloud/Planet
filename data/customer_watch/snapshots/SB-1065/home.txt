@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -337,8 +337,6 @@ YouTube
 Tik Tok
 Instagram
 RSS
-Trwa Sesja Rady Miasta Poznania!
-Zobacz transmisję online z Sali Sesyjnej Urzędu Miasta
 Informacja o przetwarzaniu danych
 Nasz serwis używa plików cookies. Wykorzystujemy je w celu świadczenia usług na najwyższym poziomie, w sposób dopasowany
 do indywidualnych potrzeb Użytkowników. Dzięki temu możliwe jest także korzystanie z narzędzi analitycznych oraz
@@ -395,9 +393,9 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-czwartek, 17 grudnia 2026
-1 o C
-MOŻLIWA MGŁA
+piątek, 18 grudnia 2026
+4 o C
+POCHMURNIE
 jakość powietrza:
 DOBRA
 Pogoda
@@ -406,11 +404,13 @@ Instagram
 Tiktok
 RSS
 VP
-Księga kondolencyjna ku pamięci bohaterki Poznańskiego Czerwca '56
-W poniedziałek, 14 grudnia, w wieku 91 lat zmarła Aleksandra Banasiak - pielęgniarka, która z narażeniem własnego życia ratowała rannych uczestników...
-16.12.2026
-10 urodziny Centrum Inicjatyw Rodzinnych
-Poznańskie Centrum Świadczeń ‑ Centrum Inicjatyw Rodzinnych zostało otwarte 10 lat temu - 19 grudnia 2016 roku. Od tego czasu wspiera rodziny,...
-16.12.2026
-Zaśpiewają "Cichą noc" w różnych językach
-"Cicha noc" to znana na całym świecie kolęda, kt
+Weekend w Poznaniu
+Ostatni weekend przed świętami będzie w Poznaniu pełen wydarzeń. Warto zajrzeć do muzeów, by posłuchać gregoriańskich śpiewów i poznać tajniki...
+18.12.2026
+Oto najpiękniejsze dekoracje świąteczne - mapa wskaże drogę
+Kilka dni temu rozstrzygnięto miejski konkurs na najpiękniejsze dekoracje bożonarodzeniowe. Zwycięzcy otrzymali już nagrody - ale zgłoszonych lokali...
+18.12.2026
+Świąteczny prezentownik Poznania
+Świąteczne prezenty nie muszą ograniczać się do tradycyjnych upominków. Poznańskie instytucje kultury oferują vouchery, karty podarunkowe i oryginalne...
+17.12.2026
+Budżet Poznan

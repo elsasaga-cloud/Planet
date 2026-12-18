@@ -1,4 +1,10 @@
-# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-18T08:30:24Z · HTTP 200
+2026-12-17T16:32:45+00:00	Data Center Resource Utilization: Practical Tactics | Intel	https://www.youtube.com/watch?v=04IPFBdVpD4
+2026-12-17T16:32:39+00:00	Cloud vs On Prem Workload Management | Intel	https://www.youtube.com/watch?v=9SRUg_GBeEU
+2026-12-17T16:32:39+00:00	AI Workload Orchestration Options Explained | Intel	https://www.youtube.com/watch?v=JXmafURHsgE
+2026-12-17T16:32:39+00:00	Top Workload Orchestration Tools Compared | Intel	https://www.youtube.com/watch?v=Rqf29cF1wqE
+2026-12-17T16:32:39+00:00	Kubernetes vs. Nomad for Datacenter Orchestration | Intel	https://www.youtube.com/watch?v=WzDbZwQF5Jo
+2026-12-17T16:32:39+00:00	What Database Handles Really High Data Volumes Well? | Intel	https://www.youtube.com/watch?v=uCfKQpO71FE
 2026-12-09T17:15:37+00:00	Simulators, cold tires and limits of data with Oscar Piastri | McLaren Mastercard F1 Team x Intel​	https://www.youtube.com/watch?v=c6JWb2-9ks4
 2026-12-09T14:00:36+00:00	What Is a Qubit and How Does It Work? | Intel	https://www.youtube.com/watch?v=-zpF7JfSb1s
 2026-12-09T14:00:13+00:00	What Is a Qubit and How Does It Work? | Intel	https://www.youtube.com/shorts/FAJcz4HGTSg
@@ -8,9 +14,3 @@
 2026-11-13T19:49:32+00:00	McLaren Mastercard F1 Team's Oscar Piastri on Using Simulators to Calidate Upgrades | Intel	https://www.youtube.com/shorts/b_27txmMlEo
 2026-11-09T15:00:24+00:00	Spot fake video and audio in real time | Intel	https://www.youtube.com/shorts/NjfkgG1oSmQ
 2026-11-06T15:00:17+00:00	The technology behind McLaren performance with Oscar Piastri | McLaren Mastercard F1 Team x Intel	https://www.youtube.com/watch?v=HVg1rNAV99w
-2026-11-06T15:00:15+00:00	The Part of Formula 1 You Don't See | Oscar Piastri	https://www.youtube.com/shorts/v1J2MP5SsLk
-2026-11-05T22:18:37+00:00	Scaling real-time edge AI: University of Alabama crowd analytics on Intel® Xeon® | Intel	https://www.youtube.com/shorts/XHce8skvLjI
-2026-11-05T22:17:12+00:00	Scaling real-time edge AI: University of Alabama crowd analytics on Intel® Xeon® | Intel	https://www.youtube.com/watch?v=zOIjYUResr0
-2026-11-05T18:00:35+00:00	AI Assisted Product Security at Intel | Chips & Salsa | Intel	https://www.youtube.com/watch?v=TcIjhubuE-A
-2026-11-04T15:00:36+00:00	How to make original art and designs fast | Intel	https://www.youtube.com/shorts/I_eZjxqDlBE
-2026-10-27T16:27:34+00:00	Make Every Token Count. The New Economics of AI. | Intel	https://www.youtube.com/watch?v=O5al_yf28Bc

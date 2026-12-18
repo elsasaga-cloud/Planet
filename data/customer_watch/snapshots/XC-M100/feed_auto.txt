@@ -1,4 +1,6 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-17T08:38:02Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-18T08:30:24Z · HTTP 200
+17.12.2026 11:58:01	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-12/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhseaxx-dot-x
+17.12.2026 11:55:54	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-11/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhsesxx-dot-x
 17.12.2026 09:07:28	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2130-05/grs2000-ethernet-switch-grs2130-gf8f8-f0000-a00-skkv9hge2a99
 17.12.2026 09:06:04	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2130-04/grs2000-ethernet-switch-grs2130-gf8f8-f0000-a00-skkv9hge2s99
 15.12.2026 08:44:01	Hirschmann BOBCAT 10xFE, 8xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-1000s2s2-03/hirschmann-bobcat-10xfe-8xtx-2xsc-brs20-1000s2s2-ttcwx9hhseaxx-dot-x-dot-xx
@@ -89,6 +91,4 @@
 28.09.2026 13:23:01	Seek Truck charger for FIREPRO 300	https://www.adeptor.no/fire-max/fc-aaa/seek-truck-charger-for-firepro-300-truck-charger-for-1-pcs-dot--firepro300
 28.09.2026 08:19:04	Fluke 075-CLKT-GBL	https://www.adeptor.no/fluke/flk-075-clkt-gbl/fluke-075-clkt-gbl-75-mm-ir-vindu-for-c-omr%c3%a5de-kwik-twist
 23.09.2026 14:59:13	microSync XS, GPS, HQ oscillator	https://www.adeptor.no/meinberg/xs201hq-dc/microsync-xs-gps-hq-oscillator-8-node-ptp-license-with-display
-23.09.2026 11:14:22	Meinberg IMS GPS/Galileo GNSS Receiver	https://www.adeptor.no/meinberg/ims-clk-gns183-uc-hq/meinberg-ims-gps-galileo-gnss-receiver-hq-oscillator
-23.09.2026 09:53:11	Hawke Reducer (M) 1 1/4 NPT- (FM) M32 NP	https://www.adeptor.no/hawke-international/476-r-11-4n-32np/hawke-reducer-m-1-1-4-npt-fm-m32-np-exde-hawke-reducer-476
-21.09.2026 13:50:39	ELR 21000 Dynamic Test System 1920kW	https://www.adeptor.no/regenerative-dc-laster/ea-elr-21000-dts-64/elr-21000-dy
+23.09.2026 11:14:22	Meinberg IMS GPS/Galileo GNSS Receiver	https://www.adeptor.no/meinberg/ims-clk-gns183-uc-hq/meinberg-ims-gps-gal

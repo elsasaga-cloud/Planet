@@ -1,4 +1,7 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-18T08:30:24Z · HTTP 200
+17.12.2026 15.28.12	SFP+, 10G Ethernet, DDM, 10km	https://www.fiberworks.no/fiberworks-as/sfp-10ge-lr-ad/sfp-plus--10g-ethernet-ddm-10km-1310nm-9db-sm-adtran
+17.12.2026 15.27.43	SFP+, 10G Ethernet, DDM, 40km	https://www.fiberworks.no/fiberworks-as/sfp-10ge-er-ad/sfp-plus--10g-ethernet-ddm-40km-1550nm-15db-sm-adtran
+17.12.2026 15.26.43	SFP+, 10G Ethernet, DDM, 80km	https://www.fiberworks.no/fiberworks-as/sfp-10ge-zr-ad/sfp-plus--10g-ethernet-ddm-80km-1550nm-25db-sm-adtran
 17.12.2026 08.34.06	Grunnkurs fiberoptikk for montører, 2 dg	https://www.fiberworks.no/fiberworks-as/tek-montkurs-feb27/grunnkurs-fiberoptikk-for-mont%c3%b8rer-2-dg-9-dot--10-dot--februar2027-i-oslo
 15.12.2026 13.34.39	SFP28 Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/sfp28-dac-3m-sph/sfp28-copper-twinax-cable-dac-passive-3-meter-special-with-hp
 15.12.2026 11.53.08	Trunk SM 2xMPO12/APC(f)/(f) Pol B 30 m	https://www.fiberworks.no/fiberworks-as/p-a1-m4y-2m1fbm1f-30/trunk-sm-2xmpo12-apcf-f-pol-b-30-m-9-os2-g-dot-657-dot-a1-2x-base-12-gul-elite
@@ -59,6 +62,4 @@
 25.11.2026 15.51.31	QSFP28 100G Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/qsfp28-dac-3m-ng/qsfp28-100g-copper-twinax-cable-dac-passive-100gbase-cr4-3-m-netgear
 25.11.2026 15.50.55	QSFP28 100G Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/qsfp28-dac-2m-ng/qsfp28-100g-copper-twinax-cable-dac-passive-100gbase-cr4-2-m-netgear
 25.11.2026 15.50.16	QSFP28 100G Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/qsfp28-dac-1m-ng/qsfp28-100g-copper-twinax-cable-dac-passive-100gbase-cr4-1-m-netgear
-25.11.2026 15.49.44	QSFP28 100G Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/qsfp28-dac-0-dot-5m-ng/qsfp28-100g-copper-twinax-cable-dac-passive-100gbase-cr4-0-dot-5m-netgear
-25.11.2026 09.46.21	Preterm SM G4 AXAI ST/UPC-ST/UPC, 50 m	https://www.fiberworks.no/fiberworks-as/pk-y04tb-stu-stu-050/preterm-sm-g4-axai-st-upc-st-upc-50-m-9-os2-g-dot-657-dot-a1-900%c2%b5m-tails-l1-8-1-8-m
-24.11.2026 20.19.37	Slim Launch Fiber G.652D SC/APC-SC/UPC	https://www.fiberworks.no/fibernet/tm-slf-sm-15-sca-scu/slim-launch-fiber-g-dot-652d-sc-apc-sc-upc-m%c3%a5lesnor-1
+25.11.2026 15.49.44	QSFP28 100G Copper Twinax cable (DAC)	https://www.fiberworks.no/fiberworks-as/qsf

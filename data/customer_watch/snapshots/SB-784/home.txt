@@ -1,4 +1,4 @@
-# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 BCS - telewizja przemysłowa, cctv, monitoring, kamery przemysłowe
 x
 Ładowanie ...
@@ -18,7 +18,6 @@ Polityka prywatności
 Kody rabatowe
 Zakupy Dostawa
 Serwis i reklamacje
-Zwrot
 Twoje konto Zaloguj się do swojego konta
 Zaloguj się Nie masz jeszcze konta?
 Zarejestruj się
@@ -135,9 +134,9 @@ Western Digital (8)
 KONFIGURATOR
 Konfigurator zestawów monitoringu Oferta w 5 min Skomponuj zestaw dostosowany do Twoich potrzeb. Zyskasz darmowe wsparcie techniczne i atrakcyjny rabat na całe zamówienie.
 OK
-WYPRZEDAŻ (25)
+WYPRZEDAŻ (33)
 NOWOŚCI (7)
-PROMOCJE (91)
+PROMOCJE (90)
 Informacje
 Oprogramowanie
 Cenniki
@@ -152,6 +151,7 @@ Polecane
 Nowości
 Promocje
 Wyprzedaż
+BCS-P-DIP44VSR4-AI(2) kamera kopułowa IP 4Mpx motozoom IR 40m ...
 BCS-P-EIP15FSR3-Ai(2) kamera kopułowa IP 5Mpx SMD SkyLight NDAA ...
 Do koszyka
 638,00 zł
@@ -167,7 +167,6 @@ Do koszyka
 2 035,00 zł
 BCS-L-KKD-J413D(4) kontroler kontroli dostępu RS-485 Wiegand ...
 BCS-P-EIP44VSR4-Ai(2) kamera kopułowa IP 4Mpx motozoom mikrofon ...
-BCS-P-DIP44VSR4-AI(2) kamera kopułowa IP 4Mpx motozoom IR 40m ...
 pokaż więcej
 BCS-B-SP04G02G BCS switch PoE 6 portowy (4x PoE, 2x Uplink)
 293,00 zł
@@ -185,10 +184,6 @@ BCS-PAN-P1-N BCS Line moduł z jednym przyciskiem wywołującym
 264,00 zł
 Do koszyka
 185,12 zł
-BCS-PN14 BCS Line aluminiowa obudowa z daszkiem natynkowa
-200,00 zł
-Do koszyka
-140,34 zł
 BCS-B-SP2402G-1SFP BCS Basic switch PoE 24 portowy
 1 130,00 zł
 Do koszyka
@@ -201,28 +196,36 @@ BCS-B-SP1602G-1SFP BCS Basic 16 portowy switch PoE 16xRJ45 2x ...
 879,00 zł
 Do koszyka
 659,59 zł
+BCS-L-NVR1601-4KE(2) BCS Line rejestrator jednodyskowy 16 kanałowy ...
+1 894,00 zł
+Do koszyka
+1 325,94 zł
 pokaż więcej
-BCS-P-NVR0801-4KE-III BCS Point sieciowy rejestrator 8 kanałowy ...
+BCS-B-SP1602G-1SFP BCS Basic 16 portowy switch PoE 16xRJ45 2x ...
+879,00 zł
 Do koszyka
-547,00 zł
-BCS-L-EIP18FCR3L3-AI1 BCS Line kamera kopułowa IP NightColor ...
+659,59 zł
+BCS-L-EIP14FSR3-AI1 BCS Line kamera kopułowa IP 4Mpx IR 30M
 Do koszyka
-1 924,95 zł
-BCS-P-EIP25FSR3-AI2 BCS Point kamera inteligentna 5Mpx IR 30M ...
+1 216,00 zł
+BCS-P-TIP25FSR4-AI2-G BCS Point kamera tubowa IP 5Mpx IR 40M ...
 Zobacz warianty
-BCS-L-TIP46VCR6L6-Ai1 BCS Line kamera tubowa 6Mpx LED 60M NightColo...
-Zobacz warianty
-BCS-P-NVR0401-4K(3) BCS Point rejestrator 4 kanałowy IP 8mpx
+BCS-MON7400W-S BCS Line wideomonitor głośnomówiący 7"
 Do koszyka
-822,00 zł
+1 519,00 zł
+BCS-B-TIP45VSR5(2.0) BCS Basic kamera tubowa IP 5Mpx IR 50M WDR ...
+638,00 zł
+Do koszyka
+478,78 zł
+BCS-IP8/E-S System zasilania do 9 kamer IP ze switchem PoE w ...
+1 199,00 zł
+Do koszyka
+699,00 zł
+BCS-P-NVR0801-4KE-8P-III BCS Point sieciowy rejestrator 8 kanałowy ...
+Do koszyka
+1 081,00 zł
 BCS-L-TIP14FCL5-Ai1 BCS Line kamera tubowa IP NightColor 4Mpx ...
 Zobacz warianty
-BCS-IP4/Z/E-S System zasilania do 5 kamer IP ze switchem PoE ...
-Do koszyka
-847,00 zł
-BCS-IP5/E-S-II BCS switch PoE do 5 kamer IP w obudowie IP55
-Do koszyka
-521,00 zł
 BCS-L-EIP14FSR3L3-AI BCS Line kamera kopułowa IP 4Mpx LED 30M ...
 904,00 zł
 Do koszyka
@@ -237,12 +240,12 @@ Do koszyka
 269,00 zł
 BCS-P-TIP25FSR4L4-Ai2(2) BCS Point kamera tubowa IP 5Mpx IR 40M ...
 Zobacz warianty
-BCS-P-TIP24FSR4-AI2 BCS Point kamera tubowa IP 4Mpx IR 40M WDR...
-Zobacz warianty
 BCS-L-TIP18FCR3L3-AI1 BCS Line kamera tubowa IP NightColor 8Mpx ...
 1 924,00 zł
 Do koszyka
 635,00 zł
+BCS-P-TIP24FSR4-AI2 BCS Point kamera tubowa IP 4Mpx IR 40M WDR...
+Zobacz warianty
 BCS-L-EIP402FIR3-LED-Ai1 BCS Line kamera kopułowa IP NightColor ...
 1 511,00 zł
 Do koszyka
@@ -273,7 +276,6 @@ PON. - PT.  -
 S. Sulimy 1/228, 82-300 Elbląg
 Zakupy
 Dostawa
-Zwrot
 Serwis i reklamacje
 Gwarancja
 Program lojalnościowy

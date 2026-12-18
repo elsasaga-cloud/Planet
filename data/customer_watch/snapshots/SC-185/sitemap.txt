@@ -1,4 +1,4 @@
-# SC-185 dasannetworks.com · sitemap · https://dasannetworks.com/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-185 dasannetworks.com · sitemap · https://dasannetworks.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 	https://www.dasannetworks.com/
 	https://www.dasannetworks.com/en/
 	https://www.dasannetworks.com/sub/sub01_01.php

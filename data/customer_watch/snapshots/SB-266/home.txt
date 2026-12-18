@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,45 +39,44 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Conexpro optický patch cord, LCupc/SCapc, Simplex, Singlemode 9/125, 5m
-88 Kč bez DPH
-106 Kč s DPH
-Hikvision IP dome kamera DS-2CD1147G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
-Teltonika TeltoCharge EVC Lite nabíjecí stanice, 11kW, 3 fáze, Type 2, 7,5m kabel
-6 057 Kč bez DPH
-7 329 Kč s DPH
-Cudy IR02, Průmyslový 4G LTE Wi-Fi Router, RS-232/RS-485 a I/O
-2 919 Kč bez DPH
-3 532 Kč s DPH
-DEYE měnič 20kW, 3 fázový, G05
-22 404 Kč bez DPH
-27 109 Kč s DPH
-Teltonika Security BP2VA, Bezdrátový vnitřní PIR detektor pohybu
-999 Kč bez DPH
-1 209 Kč s DPH
-Ubiquiti UniFi patch kabel, 1m, Cat5e, bílý, 24 pack
-2 009 Kč bez DPH
-2 431 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC UPC, 5m
-94 Kč bez DPH
-114 Kč s DPH
-SanDisk Micro SDXC Extreme PLUS 64GB + SD adaptér
-863 Kč bez DPH
-1 045 Kč s DPH
-MEAN WELL DDR-120B-12 Měnič napětí DC/DC, 120W
-1 738 Kč bez DPH
-2 103 Kč s DPH
-Teltonika TSW430 Průmyslový switch bez managementu, 8x 2.5GbE, 1x 10GbE
-5 314 Kč bez DPH
-6 430 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD1343G3-LIU(2.8mm), 4Mpx, 2.8mm
-Hikvision AX PRO Bezdrátový magnetický detektor
-Teltonika TeltoCharge Montážní stojan pro 4 elektronabíječky EVC2
-14 510 Kč bez DPH
-17 557 Kč s DPH
-MEAN WELL DDR-240B-48 Měnič napětí DC/DC, 240W
-2 616 Kč bez DPH
-3 165 Kč s DPH
+Triton zámek s klikou pro stojanové rozvaděče, X2
+758 Kč bez DPH
+917 Kč s DPH
+Hikvision IP dome kamera DS-2CD1127G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
+MEAN WELL RSD-60G-12 Měnič napětí DC/DC, 60W
+967 Kč bez DPH
+1 170 Kč s DPH
+Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 50 pack
+4 293 Kč bez DPH
+5 195 Kč s DPH
+ASUS Ascent GX10, Nvidia DGX Spark 128GB GB10 Grace, 1TB Gen4
+176 178 Kč bez DPH
+213 175 Kč s DPH
+Ubiquiti UniFi patch kabel, 0,4m, Cat5e, modrý
+64 Kč bez DPH
+78 Kč s DPH
+MEAN WELL DDR-15G-5 Step-down měnič napětí DC/DC, 15W
+426 Kč bez DPH
+515 Kč s DPH
+Ubiquiti UniFi Access Reader Fingerprint G3, černý
+4 156 Kč bez DPH
+5 029 Kč s DPH
+Dahua LM24-C201P - LED monitor, 24"
+1 660 Kč bez DPH
+2 009 Kč s DPH
+MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, bílá
+1 667 Kč bez DPH
+2 017 Kč s DPH
+Teltonika Security KM24G, Klávesnice s LCD a senzorem tepla
+1 663 Kč bez DPH
+2 012 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(2.8mm)(BLACK), 8Mpx, 2.8mm, AcuSense, Černá
+Samsung 9100 PRO NVMe SSD, M.2, 2TB
+11 271 Kč bez DPH
+13 638 Kč s DPH
+Teltonika Security BK4VA, Bezdrátový mangetický detektor otevření dveří
+731 Kč bez DPH
+885 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka
@@ -112,9 +111,6 @@ Od 5. 1. 2027 jsme vám opět k dispozici v běžné provozní době –. Přeje
 MikroTik RB6011: Legenda nové generace
 15.12.2026
 U MikroTiku letos Ježíšek naděloval o něco dříve. Mezi novinkami vyniká RB6011UiG+S+RM, nástupce populárního RB5011. Nabízí až dvojnásobný routovací výkon, 4jádrový procesor s frekvencí 2.2 GHz, 2 GB RAM, deset Ethernet portů (z toho čtyři 2.5Gb), 10G SFP+, dva M.2 NVMe SSD sloty a flexibilní možnosti napájení. To vše v kompaktním, pasivně chlazeném provedení pro 10" i 19" racky.
-Online školení Omada akademie 17.12.2026
-10.12.2026
-Ve čtvrtek 17. prosince 2026 proběhne poslední letošní online školení Omada akademie Lite. Od do se na Zoomu seznámíte s partnerským programem TP-Link, základy Wi-Fi a řešením Omada. Čeká vás také praktická ukázka konfigurace sítě v Omada kontroleru. Od do můžete v tréninkovém portálu absolvovat zkoušku OCNA Wireless. Na školení a zkoušku se přihlaste samostatně .
 Teltonika WANplex: Spojte více internetových linek do jedné
 30.11.2026
 Zvyšte rychlost, stabilitu a dostupnost internetového připojení s technologií Teltonika WANplex. Řešení kombinuje mobilní, optické i další WAN linky do jednoho logického spojení a využívá jejich společnou kapacitu. Okamžitý failover zajišťuje kontinuitu provozu i při výpadku některé z linek. Díky bonding serveru a centrální správě přes RMS je vhodné pro podnikové sítě, dopravu i kritické aplikace vyžadující nepřetržitou konektivitu.
@@ -133,6 +129,9 @@ QoS v RouterOS není novinka. Queue Tree dává správcům sítí výrazně vět
 MikroTik vstupuje do světa IoT. Seznamte se s CLAIRÉ
 21.09.2026
 CLAIRÉ vidí to, co vaše smysly neodhalí. Sleduje CO2, prachové částice (PM2.5/PM10), VOC, teplotu i vlhkost a upozorní na zhoršení kvality vzduchu. Barevný 2" displej ukáže hodnoty okamžitě. Díky Matter over Thread zapadne do chytré domácnosti a s Home Assistantem umožní automatizovat větrání či upozornění.
+Kritická bezpečnostní aktualizace pro MikroTik RouterOS
+09.09.2026
+MikroTik vydal mimořádné bezpečnostní aktualizace RouterOS kvůli závažné zranitelnosti, která může ohrozit zařízení s management službami dostupnými z internetu, zejména SSH. Oprava je součástí verzí 7.24.2, 7.23.4, 6.49.21 a novějších. Správcům doporučujeme aktualizaci neodkládat a současně omezit přístup k administraci pouze z důvěryhodných sítí.
 Další aktuality
 Zastoupené značky
 Represented brands

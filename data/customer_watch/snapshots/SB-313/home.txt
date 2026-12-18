@@ -1,6 +1,6 @@
-# SB-313 intellcom.net · home · https://intellcom.net/ · fetched 2026-12-17T08:38:02Z · HTTP 403
+# SB-313 intellcom.net · home · https://intellcom.net/ · fetched 2026-12-18T08:30:24Z · HTTP 403
 Intellcom Group - 403
 წვდომა შეზღუდულია
 საიტი ხელმისაწვდომია მხოლოდ საქართველოს ტერიტორიიდან.
 Access to this website is available only from Georgia.
-IP: 172.193.11.99
+IP: 3.42.157.30

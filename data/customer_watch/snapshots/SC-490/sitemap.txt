@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
 2023-06-28	https://www.hattelandtechnology.com/news/visions-issue-1-2011
 2026-01-22	https://www.hattelandtechnology.com/resources/library
@@ -10,7 +10,6 @@
 2026-11-10	https://www.hattelandtechnology.com/view_product/hd-24t21-mmd_monitor_226
 2026-11-16	https://www.hattelandtechnology.com/view_product/hd-12brd-sx1_accessory_6
 2023-06-28	https://www.hattelandtechnology.com/news/everything-has-gone-green
-2025-07-08	https://www.hattelandtechnology.com/service-partners
 2023-06-29	https://www.hattelandtechnology.com/news/new-23.1-inch-maritime-multi-display
 2026-11-17	https://www.hattelandtechnology.com/view_product/ht-sdr-480-48_accessory_452
 2023-07-27	https://www.hattelandtechnology.com/news/hattelandtechnology-receives-supplier-excellence-award
@@ -30,7 +29,6 @@
 2023-06-29	https://www.hattelandtechnology.com/news/website-design-datasheets-manuals-and-overall-information-revised
 2026-11-17	https://www.hattelandtechnology.com/view_product/ld-001_accessory_491
 2026-09-08	https://www.hattelandtechnology.com/offices/americas
-2026-12-09	https://www.hattelandtechnology.com/about/team
 2026-03-11	https://www.hattelandtechnology.com/events-blog/swe-milestone-certified-installation-engineer-xcie-3-dagars-kurs-2026
 2026-03-18	https://www.hattelandtechnology.com/events-blog/swe-milestone-xprotect-xcit-2026
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020589_accessory_500
@@ -108,7 +106,6 @@
 2025-09-03	https://www.hattelandtechnology.com/products/obsolete-marine-computers
 2023-06-28	https://www.hattelandtechnology.com/news/21-inch-industrial-crt-monitor-obsolete
 2023-06-28	https://www.hattelandtechnology.com/news/the-winner-of-the-2009-yacht-competition
-2026-12-15	https://www.hattelandtechnology.com/contact
 2024-10-30	https://www.hattelandtechnology.com/blog/camera-as-a-sensor-for-smart-building
 2026-03-17	https://www.hattelandtechnology.com/in-house-technologies/ecdis_color_calibration
 2026-10-21	https://www.hattelandtechnology.com/view_product/hd-12t21-mmd_monitor_202
@@ -131,4 +128,6 @@
 2023-06-26	https://www.hattelandtechnology.com/news/new-products-150-190-inch
 2023-06-28	https://www.hattelandtechnology.com/news/visions-sea-air-space-edition-hard-copy-2011
 2023-06-29	https://www.hattelandtechnology.com/news/visions-issue-4-2009
-2026-11-10	https://www.hattelandtechnology.com/view_product/hd-24t27-m
+2026-11-10	https://www.hattelandtechnology.com/view_product/hd-24t27-mmd_monitor_564
+2026-11-12	https://www.hattelandtechnology.com/view_product/hta2020002-ad1033_factory-option_517
+2023-06-29	https://www.hattelandtechnology.com/news/visions-idex-

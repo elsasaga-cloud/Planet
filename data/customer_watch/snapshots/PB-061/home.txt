@@ -1,75 +1,75 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5069 › Monitoring IP
-Zobacz całą kategorię (5069) →
-Kamery IP 3153 Kamery IP zewnętrzne 2649
+▾ Monitoring IP 5107 › Monitoring IP
+Zobacz całą kategorię (5107) →
+Kamery IP 3188 Kamery IP zewnętrzne 2649
 Kamery IP PTZ 486
 Kamery samochodowe 70
 Kamery IP fisheye 46
-Kamery IP mini/ukryte 65
-Kamery IP wewnętrzne 725
-Kamery IP wandaloodporne 1022
-Rejestratory NVR 1219 AI 233
+Kamery IP mini/ukryte 93
+Kamery IP wewnętrzne 741
+Kamery IP wandaloodporne 1034
+Rejestratory NVR 1216 AI 233
 PoE: tak 264
-PoE: Bez PoE 921
+PoE: Bez PoE 917
 Kanały: 4 107
 Kanały: 8 150
 Kanały: 16 195
-Switche PoE / Sieć 432 Typ: zarządzalny 144
+Switche PoE / Sieć 434 Typ: zarządzalny 145
 Typ: niezarządzalny 141
 Typ: przemysłowe 77
 Prędkość: Fast Ethernet 96
-Prędkość: Gigabit 220
+Prędkość: Gigabit 221
 Porty: 4 44
-Oprogramowanie IP 748 Dahua software 30
-BOSCH software 576
+Oprogramowanie IP 750 Dahua software 30
+BOSCH software 578
 Hanwha Vision software 17
 Mirasys software 37
 Polecane Kamery IP Zestawy gotowe
-Zestawy monitoringu 199 › Zestawy monitoringu
-Zobacz całą kategorię (199) →
-Zestawy monitoringu IP 130 Ilość kamer: 4 35
+Zestawy monitoringu 201 › Zestawy monitoringu
+Zobacz całą kategorię (201) →
+Zestawy monitoringu IP 132 Ilość kamer: 4 37
 Ilość kamer: 8 24
 Ilość kamer: 16 20
 Rozdzielczość: 2MP 31
 Rozdzielczość: 5MP 16
-Zastosowanie: zewnętrzne 86
+Zastosowanie: zewnętrzne 88
 Zestawy monitoringu Wi-Fi 3 Zobacz wszystkie →
 Zestawy monitoringu analogowego 66 Standard: AHD 32
 Ilość kamer: 4 22
 Ilość kamer: 8 24
 Polecane Kamery IP Zestawy gotowe
-Monitoring analogowy 961 › Monitoring analogowy
-Zobacz całą kategorię (961) →
-Kamery analogowe (4w1 / AHD / TVI / CVI) 650 Kamery analogowe zewnętrzne 596
+Monitoring analogowy 901 › Monitoring analogowy
+Zobacz całą kategorię (901) →
+Kamery analogowe (4w1 / AHD / TVI / CVI) 649 Kamery analogowe zewnętrzne 595
 Kamery analogowe wewnętrzne 79
 Kamery analogowe PTZ 47
-Rejestratory DVR/XVR 359 Hybryda: analog+IP 184
-Ilość kanałów: 16-kanałowy 106
-Ilość kanałów: 32-kanałowy 32
+Rejestratory DVR/XVR 300 Hybryda: analog+IP 177
+Ilość kanałów: 16-kanałowy 105
+Ilość kanałów: 32-kanałowy 28
 Ilość kanałów: 4-kanałowy 89
 Ilość kanałów: 8-kanałowy 79
 Polecane Kamery IP Zestawy gotowe
-Alarmy 590 › Alarmy
-Zobacz całą kategorię (590) →
-Alarmy bezprzewodowe 93 Zestawy alarmowe bezprzewodowe 6
-Centrale bezprzewodowe 13
-Czujki bezprzewodowe 48
+Alarmy 608 › Alarmy
+Zobacz całą kategorię (608) →
+Alarmy bezprzewodowe 95 Zestawy alarmowe bezprzewodowe 6
+Centrale bezprzewodowe 12
+Czujki bezprzewodowe 50
 Sygnalizatory bezprzewodowe 6
 Piloty / breloki 29
-Centrale alarmowe 44 Centrale do domu 35
+Centrale alarmowe 47 Centrale do domu 35
 Centrale do firmy 24
-Czujki alarmowe 236 Czujki PIR 77
-Czujki dualne 26
+Czujki alarmowe 247 Czujki PIR 80
+Czujki dualne 31
 Czujki dymu 17
 Czujki czadu 1
 Czujki zewnętrzne 35
-Czujki sufitowe 14
+Czujki sufitowe 22
 Czujki PET 21
 Kontaktrony (otwarcia) 86
 Czujki gazu 5
@@ -79,13 +79,13 @@ Sygnalizatory zewnętrzne 38
 Sygnalizatory optyczno-akustyczne 41
 Sygnalizatory optyczne 1
 Sygnalizatory akustyczne 6
-Moduły komunikacyjne 164 Moduły GSM/LTE 37
+Moduły komunikacyjne 165 Moduły GSM/LTE 36
 Moduły Ethernet 34
 Moduły Wi-Fi 34
-Powiadamianie / monitoring alarmów 77
-Manipulatory / klawiatury 90 Manipulatory LCD 58
+Powiadamianie / monitoring alarmów 79
+Manipulatory / klawiatury 91 Manipulatory LCD 58
 Manipulatory LED 31
-Manipulatory dotykowe 33
+Manipulatory dotykowe 34
 Polecane Kamery IP Zestawy gotowe
 Wideodomofony i kontrola dostępu 952 › Wideodomofony i kontrola dostępu
 Zobacz całą kategorię (952) →
@@ -105,34 +105,34 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2769 › Akcesoria
-Zobacz całą kategorię (2769) →
+Akcesoria 2793 › Akcesoria
+Zobacz całą kategorię (2793) →
 Dyski do monitoringu 211 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 120
 Dyski do NAS / archiwizacji 72
 Karty pamięci microSD 18
-Okablowanie 95 Patchcordy 3
-Skrętka UTP 19
+Okablowanie 96 Patchcordy 3
+Skrętka UTP 20
 Skrętka FTP 13
 Kable koncentryczne 27
 Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
-Akcesoria pozostałe 351 Zobacz wszystkie →
+Akcesoria pozostałe 374 Zobacz wszystkie →
 Zasilanie CCTV 386 Akumulatory 89
 Zasilacze impulsowe 113
 Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 1011 Uchwyty montażowe 690
-Puszki montażowe 215
-Adaptery montażowe 375
+Montaż (uchwyty / puszki / obudowy) 1011 Uchwyty montażowe 691
+Puszki montażowe 214
+Adaptery montażowe 374
 Obudowy kamer 173
 Maszty / wysięgniki 43
-Szafy RACK 290 Szafy RACK wiszące 104
-Szafy RACK stojące 158
-Półki / organizery / patch panele 107
+Szafy RACK 289 Szafy RACK wiszące 103
+Szafy RACK stojące 157
+Półki / organizery / patch panele 106
 Złącza i drobnica 320 Wtyki RJ45 12
 Wtyki DC 6
 Złącza BNC 35
@@ -144,7 +144,7 @@ Uchwyty do monitorów 26
 Monitory CCTV 24/7 62
 Monitory HDMI/VGA 112
 Atrapy kamer 10 Zobacz wszystkie →
-Obiektywy 57 Zobacz wszystkie →
+Obiektywy 58 Zobacz wszystkie →
 Polecane Kamery IP Zestawy gotowe
 Marki › Marki
 Zobacz wszystkich producentów →
@@ -155,7 +155,7 @@ Axis 102
 Axon 78
 B
 BCS 35
-Bosch 1650
+Bosch 1699
 C
 Camsat 68
 Cisco 1
@@ -171,10 +171,10 @@ G
 Genway 33
 GeoVision 769
 H
-Hanwha Techwin 1208
-Hikvision 1888
+Hanwha Techwin 1207
+Hikvision 1890
 L
-LC Security 1565
+LC Security 1566
 M
 Mirasys 56
 P
@@ -187,7 +187,7 @@ QNAP 37
 R
 Roger 49
 S
-Satel 361
+Satel 391
 Sony 2
 T
 Tamron 6
@@ -202,7 +202,7 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5069 Zestawy monitoringu 199 Monitoring analogowy 961 Alarmy 590 Wideodomofony i kontrola dostępu 952 Akcesoria 2769 Marki
+Monitoring IP 5107 Zestawy monitoringu 201 Monitoring analogowy 901 Alarmy 608 Wideodomofony i kontrola dostępu 952 Akcesoria 2793 Marki
 ◆ Promocja tygodnia
 LC-CUBE PTZ
 -35%
@@ -246,7 +246,9 @@ Axis · ID 44991
 Termowizyjna kamera ip AXIS Q1942-E ★ 5.0 · 1 opinii
 Dostępny
 Wysyłka 24h
-35 149,00 zł 19 331,95 zł netto
+35 149,00 zł 19 331,95 zł
+netto
+23 778,30 zł brutto
 Do koszyka ♡
 Dodaj do porównania
 Taniej -3525 zł Bestseller Rekomendowany
@@ -254,7 +256,9 @@ Dahua · ID 45006
 IPC-HFW7442H-Z4-FR Kamera Dahua ★ 4.8 · 0 opinii
 Dostępny
 Wysyłka 24h
-8189,00 zł 5322,89 zł netto
+8189,00 zł 5322,89 zł
+netto
+6547,15 zł brutto
 Do koszyka ♡
 Dodaj do porównania
 Taniej -847 zł Bestseller Rekomendowany
@@ -262,7 +266,9 @@ Hikvision · ID 56469
 Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★ 4.5 · 2 opinii
 Dostępny
 Wysyłka 24h
-1350,00 zł 661,50 zł netto
+1350,00 zł 661,50 zł
+netto
+813,65 zł brutto
 Do koszyka ♡
 Dodaj do porównania
 Taniej -7485 zł Bestseller Rekomendowany
@@ -270,7 +276,9 @@ Hikvision · ID 61345
 DS-9632NI-M8 rejestrator NVR 32ch Hikvision ★ 4.6 · 5 opinii
 Dostępny
 Wysyłka 24h
-11 932,00 zł 5846,68 zł netto
+11 932,00 zł 5846,68 zł
+netto
+7191,42 zł brutto
 Do koszyka ♡
 Dodaj do porównania
 Wyprzedaż Promocje i obniżki
@@ -281,7 +289,10 @@ lc-security · ID 10694
 LC-2400-NVR POE 1HDD ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-272,00 zł 217,60 zł netto
+272,00 zł 217,60 zł
+netto
+267,65 zł brutto
+Najniższa cena z 30 dni przed obniżką: 272,00 zł netto (334,56 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
 Taniej -489 zł Bestseller
@@ -289,7 +300,10 @@ hikvision · ID 28400
 hikvision-DS-2CD2T63G2-2LI(4mm) ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-1136,00 zł 738,41 zł netto
+1136,00 zł 738,41 zł
+netto
+908,25 zł brutto
+Najniższa cena z 30 dni przed obniżką: 1136,00 zł netto (1397,28 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
 Taniej -19 455 zł Bestseller Rekomendowany
@@ -297,7 +311,10 @@ axis · ID 44991
 Termowizyjna kamera ip AXIS Q1942-E ★ 5.0 · 1 opinii
 Dostępny
 Wysyłka 24h
-35 149,00 zł 19 331,95 zł netto
+35 149,00 zł 19 331,95 zł
+netto
+23 778,30 zł brutto
+Najniższa cena z 30 dni przed obniżką: 35 149,00 zł netto (43 233,27 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
 Taniej -847 zł Bestseller Rekomendowany
@@ -305,54 +322,65 @@ hikvision · ID 56469
 Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★ 4.5 · 2 opinii
 Dostępny
 Wysyłka 24h
-1350,00 zł 661,50 zł netto
+1350,00 zł 661,50 zł
+netto
+813,65 zł brutto
+Najniższa cena z 30 dni przed obniżką: 1350,00 zł netto (1660,50 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5069 produktów
+5107 produktów
 → Zestawy monitoringu
-199 produktów
+201 produktów
 → Monitoring analogowy
-961 produktów
+901 produktów
 → Alarmy
-590 produktów
+608 produktów
 → Wideodomofony i kontrola dostępu
 952 produktów
 → Akcesoria
-2769 produktów
+2793 produktów
 → Marki
 →
 Świeżo na półkach
 Nowości
 Wszystkie nowości →
-hanwha-techwin · ID 68674
-TID-A800 ★ 0.0 · 0 opinii
+satel · ID 68840
+STAM-2 SIA ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-7922,46 zł netto
+4665,00 zł
+netto
+5737,95 zł brutto
 Do koszyka ♡
 Dodaj do porównania
-hanwha-techwin · ID 68673
-BRC-RCK-CLIENT-4MO ★ 0.0 · 0 opinii
+satel · ID 68841
+STAM-2 SIA-R ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-34 305,17 zł netto
+1807,00 zł
+netto
+2222,61 zł brutto
 Do koszyka ♡
 Dodaj do porównania
-hanwha-techwin · ID 68669
-LS24HG320EUXEN ★ 0.0 · 0 opinii
+satel · ID 68838
+HOOD C DG ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-1215,38 zł netto
+31,00 zł
+netto
+38,13 zł brutto
 Do koszyka ♡
 Dodaj do porównania
-hanwha-techwin · ID 68670
-LS27HG320EUXEN ★ 0.0 · 0 opinii
+satel · ID 68839
+OPC-3 DG (6 sztuk) ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-1309,91 zł netto
+280,00 zł
+netto
+344,40 zł brutto
 Do koszyka ♡
 Dodaj do porównania
 ◆ Doradca CTR
@@ -417,12 +445,24 @@ Reklamacje i zwroty → Czy zajmujecie się też montażem monitoringu? Tak. Opr
 Instalacje monitoringu →
 Od 2003 r. wyposażamy instalatorów, firmy i klientów indywidualnych w sprawdzony sprzęt CCTV wiodących marek.
 Sklep
-Kamery IP
-Rejestratory
-Zestawy monitoringu
-Alarmy
-Kontrola dostępu
+Promocje
+Nowości
+Bestsellery
+Wszystkie marki
+Cenniki producentów
+Konfigurator monitoringu
 Akcesoria
+Popularne
+Kamery IP
+Kamery IP zewnętrzne
+Kamery obrotowe PTZ
+Rejestratory NVR
+Zestawy monitoringu IP
+Switche PoE
+Dyski do monitoringu
+Alarmy bezprzewodowe
+Wideodomofony IP
+Kontrola dostępu
 Pomoc
 Kontakt
 Reklamacje i zwroty

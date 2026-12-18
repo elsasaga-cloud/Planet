@@ -1,4 +1,4 @@
-# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-478 eurocamguvenlik.com.tr · home · https://eurocamguvenlik.com.tr/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Eurocam Güvenlik | Güvenlik Kameraları, CCTV & IP Kamera İthalatçısı
 Ürün ara
 ×
@@ -209,6 +209,46 @@ DUVAR TİPİ
 TAVAN TİPİ
 ANFİ
 Tümünü gör →
+★★★★★
+TEKNİM TFD-2360 ADRESLİ SABİT ISI DEDEKTÖRÜ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFD-2360
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-2212 2 LOOP ADRESLİ YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-2212
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-2214 4 LOOP ADRESLİ YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-2214
+Marka: TEKNİM
+★★★★★
+TEKNİM TFP-2221 1 LOOP ADRESLİ YANGIN PANELİ
+Bayilere Özel
+−
+1
++
+♥
+İncele
+Stok Kodu: TFP-2221
+Marka: TEKNİM
 ★★★★★
 TEKNİM TFS-3192R KONVANSİYONEL FLAŞÖRLÜ SİREN
 Bayilere Özel
@@ -640,46 +680,6 @@ Bayilere Özel
 Stok Kodu: NVR2108HS-8P-4KS3
 Marka: DAHUA
 ★★★★★
-Dahua XVR5232AN-5M-I3 32 Kanal XVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: XVR5232AN-5M-I3
-Marka: DAHUA
-★★★★★
-Dahua XVR5216AN-I3 16 Kanal XVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: XVR5216AN-I3
-Marka: DAHUA
-★★★★★
-Dahua XVR5116HS-I3 16 Kanal XVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: XVR5116HS-I3
-Marka: DAHUA
-★★★★★
-Dahua NVR2108HS-4KS3 8 Kanal NVR Kayıt Cihazı
-Bayilere Özel
-−
-1
-+
-♥
-İncele
-Stok Kodu: NVR2108HS-4KS3
-Marka: DAHUA
-★★★★★
 EC-3400-GS 4MP SESLİ DUAL LED IP DOME KAMERA
 Bayilere Özel
 −
@@ -930,4 +930,5 @@ Bayilere Özel
 Stok Kodu: EC-IPC-8325 MT
 Marka: EUROCAM
 ★★★★★
-EC-WF-1000 3 MP WİFİ
+EC-WF-1000 3 MP WİFİ SESLİ DOME KAMERA
+Bay

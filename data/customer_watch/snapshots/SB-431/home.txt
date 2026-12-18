@@ -1,4 +1,4 @@
-# SB-431 protekna.com · home · https://www.protekna.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-431 protekna.com · home · https://www.protekna.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Protekna - Prodotti e tecnologie per l'automazione
 ita
 eng
@@ -320,15 +320,15 @@ BATTERIE
 CONNETTORI CABLATI
 Prodotti in offerta
 Offerta
-81.000.6180.0
-WIELAND
-P3 24-20 A ALIMENTATORE TRIFASE 340/575 VAC 20A TEMP. DI LAVORO DA -30°C a+71°C CON DER. A 60°C
+DRF-24V960W3GBA
+DELTA ELECTRONICS
+Power supply FORCE GT Series 24Vcc 40 Amp 3 x 320-575Vac (3-Phase) or 2 x 340-575Vac (2-Phase) Temperature...
 Prezzo
-€ 610,50
-€ 90,00
+€ 391,00
+€ 180,00
 Oltre 5 pezzi:
-€ 592,20
-€ 80,00
+€ 377,20
+€ 170,00
 Offerta
 EDS-2008-ELP
 MOXA
@@ -349,25 +349,15 @@ Prezzo
 Oltre 5 pezzi:
 € 162,20
 Offerta
-NPort W2150A-EU
-dism
-1-port wireless device server, 3-in-1, 802.11a/b/g/n WLAN EU band, 12 to 48 VDC, 0 to 55°C operating temper...
+81.000.6180.0
+WIELAND
+P3 24-20 A ALIMENTATORE TRIFASE 340/575 VAC 20A TEMP. DI LAVORO DA -30°C a+71°C CON DER. A 60°C
 Prezzo
-€ 367,70
-€ 280,00
+€ 610,50
+€ 90,00
 Oltre 5 pezzi:
-€ 354,10
-€ 280,00
-Offerta
-DRF-24V960W3GBA
-DELTA ELECTRONICS
-Power supply FORCE GT Series 24Vcc 40 Amp 3 x 320-575Vac (3-Phase) or 2 x 340-575Vac (2-Phase) Temperature...
-Prezzo
-€ 391,00
-€ 180,00
-Oltre 5 pezzi:
-€ 377,20
-€ 170,00
+€ 592,20
+€ 80,00
 Offerta
 VFD037EL43A
 DELTA ELECTRONICS
@@ -378,6 +368,16 @@ Prezzo
 Oltre 5 pezzi:
 € 301,20
 € 175,00
+Offerta
+NPort W2150A-EU
+dism
+1-port wireless device server, 3-in-1, 802.11a/b/g/n WLAN EU band, 12 to 48 VDC, 0 to 55°C operating temper...
+Prezzo
+€ 367,70
+€ 280,00
+Oltre 5 pezzi:
+€ 354,10
+€ 280,00
 I nostri marchi
 Saremo chiusi per ferie natalizie dal 23 al 6 gennaio 2027 compresi, riprenderemo le normali attività il 7 dicembre 2027.
 Dear Sir / Madam, We will be closed for Christmas holidays from December 23 to January 6, 2027, and will resume normal activities on December 7, 2027.

@@ -1,4 +1,4 @@
-# PB-049 Intermédia – Informática, Lda · home · https://intermedia.pt/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# PB-049 Intermédia – Informática, Lda · home · https://intermedia.pt/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 InterMédia Informática - A maior gama de material informático, tabelas de preços de centenas de marcas e milhares de produtos. Compre na InterMédia.
 Página inicial
 Veja
@@ -6,7 +6,7 @@ centenas de tabelas de preços e marcas online, que pode escolher por
 categorias.
 Como as tabelas são alteradas diariamente será conveniente
 actualizá-las (Refresh) com frequência.
-292268 produtos em tabela, outros milhares por consulta.
+292588 produtos em tabela, outros milhares por consulta.
 ▼0-9
 10POS
 1Life
@@ -830,6 +830,7 @@ Philips (consumíveis)
 Philips (monitores)
 Philips (multimédia)
 Philips (projetores)
+Phoenix
 Pinnacle
 Pioneer
 Planet

@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -12,79 +12,54 @@ SYSCOM
 Lo más vendido Nuevos Demos Noticias Especiales Eventos Blog Caja Abierta Soporte
 Noticias
 Ver todas
-Jorge · 11h · Radios
+Daniel · 11h · Audio e Intercom
+El botón de la cama llega a la estación de enfermería en un segundo.
+El NX1021 de Ibernex es terminal IP de habitación con pantalla táctil de 7 pulgadas operable con guantes de látex, lector RFID 125 kHz, audio VoIP SIP y PoE 802.3af por un solo cable. Bus RS485 para dos pulsadores de cama y carcasa antibacteriana.
+Así se conecta la cama con enfermería en un hospital
+Leopoldo · 16h · Audio e Intercom
+La laptop llega a la mesa y necesita tres cables. O uno.
+El CA-U32/FF-15 de Kramer es un cable activo USB-C a USB-C USB 3.2 Gen-2 de 4.6 m (15 ft): 10 Gbps, video 4K@60, Ethernet de 1 Gbps y hasta 100 W de carga. Conectores con K-Lock para que no se suelten y blindaje S/FTP.
+Conoce el cable que reemplaza tres 1
+Fernando · 16h · Redes
+El equipo no falló. Se mojó.
+Un switch industrial a la intemperie sin gabinete es una garantía que se pierde en la primera lluvia. El WI-IOTBOX01 (V3) lo encierra en acero SPCC con IP55, disipación de calor y malla anti-insectos: 180 x 340 x 160 mm, rieles DIN y montaje en poste, pared o piso. Microswitch en puerta para alarma.
+Conoce el gabinete que salva la garantía
+Rafael · 17h · Telefonía IP
+La llamada se entiende aunque la oficina no ayude.
+El GRP2602P es teléfono IP de 2 líneas y 4 cuentas SIP con Noise Shield, que filtra el ruido del entorno, y conferencia de hasta 5 participantes. PoE para un solo cable, codec Opus, arranque seguro y aprovisionamiento cero-touch desde GDMS.
+Conoce el GRP2602P
+Jorge · 1d · Radios
 ¿Tu empresa necesita comunicación instantánea, GPS y control en campo?
 TASSTA + radios PoC TELOX y RugGear: habla con un botón y ubica a tu equipo en tiempo real sobre LTE.
 Solicita tu cuenta demo gratis: soportetassta@syscom.mx (nombre, cliente y correo).
 Conoce los productos TASSTA 3
-Yohana · 14h · Audio e Intercom
+Yohana · 1d · Audio e Intercom
 El área de pesas y el salón de pilates no tienen por qué escuchar lo mismo.
 Los amplificadores de red Hikvision DS-QAZ1A1000G1-VB4 (4 zonas de 250 W) y DS-QAZ1A500G1-VB2 (2 zonas de 250 W) reciben una señal independiente por canal: música relajante en pilates, algo con más ritmo en pesas, y el volumen se ajusta por zona. Salidas 100 V/70 V, Bluetooth 5.0 y calendarización de eventos.
 Conoce el amplificador de 4 zonas
-Yohana · 14h · Audio e Intercom
+Yohana · 1d · Audio e Intercom
 El aviso no espera a que alguien camine hasta la caseta.
 El DS-QAZ1MP10G1 es estación de micrófono IP con pantalla touch: eliges zona, hablas y el mensaje sale en tiempo real. Se integra con HikCentral Professional y no requiere amplificador.
 Mira la estación de voceo IP
-Leopoldo · 16h · Cableado Estructurado
+Leopoldo · 1d · Cableado Estructurado
 El evento es al aire libre. El RJ45 también.
 El SE8MC0532 de Seetronic encierra el enchufe RJ45 en una carcasa de fundición a presión con sello IP65: lluvia, polvo y jalones de cable afuera. Bloqueo rápido con pestillo y para cables de 5 a 7 mm de diámetro. Compatible con conectores de la serie 05.
 Conoce el RJ45 que aguanta la lluvia
-Rafael · 17h · Redes
+Rafael · 1d · Redes
 Cinco puertos. Cuatro con PoE+. Cabe en la mano.
 El GWN7700P es switch no administrable de 5 puertos Gigabit con 4 PoE+ de hasta 30W por puerto y 60W totales: alimenta un AP y una cámara sin adaptadores. Carcasa metálica de 145 x 80 x 27 mm, switching de 10 Gbps y Jumbo Frame de 9KB.
 Conoce el GWN7700P
-Fernando · 1d · Fibra Óptica
+Fernando · 2d · Fibra Óptica
 El roedor se topa con acero inoxidable, no con fibra.
 El cable drop redondo armado LP-FIG0-ARMD/1KM de LINKEDPRO lleva tubo de acero inoxidable integrado: se tiende en poste o en ducto sin funda extra. Fibra monomodo G.657.A2, 1 hilo, 3 mm, carrete de 1 km. Ya disponible en stock en las 11 sucursales.
 Conoce la fibra que aguanta roedores
-Jesús · 1d · Control de Acceso
-La puerta se abre. La sirena lo sabe.
-ENFORCER SECO-LARM cubre todo el recorrido de la puerta: chapa magnética E941SA600PQ de 600 lb (272 kg) con sensor de estado, cierra puertas SD-C101-SGQ grado 1 UL hasta 150 kg, botón de salida sin contacto SD-927-PKCNSQ, contacto magnético SM-216Q/GY, receptor RF SK-910RD4 de 4 canales, transmisor SK-919T4-GNQ y sirena estroboscópica SH816SSMQ/R de 115 dB IP65.
-Conoce la línea ENFORCER SECO-LARM
-Jesús · 1d · Control de Acceso
-Arma tu demo de control de acceso en dos puertas.
-El KITHIDVENTO/DEMO trae 2 lectores HID Vento20 con Bluetooth y OSDP, 10 tarjetas VENTO, controlador Hikvision DS-K2622X, gabinete y fuente 12 Vcd 8 A. Hasta 100,000 usuarios y administración en Hik-Connect Teams.
-Pide tu kit demo HID Vento20
-Yohana · 1d · Audio e Intercom
-Música en la tienda. Avisos en el almacén. Un solo amplificador.
-El DS-QAZ1A500G1-VB2 entrega 250 W en dos zonas de 100 V/70 V, con calendarización de eventos, biblioteca de audio y entrada de alarma. Programas el horario y él se encarga del resto del día.
-Conoce el amplificador de 2 zonas
-Fernando · 1d · Herramientas
-El instalador de fibra ya no carga el carrete a brazo.
-LINKEDPRO amplía su línea para tendido de fibra óptica: kit profesional de 28 piezas, bases con rodillos para carretes de 200, 300 y 500 kg, pértigas telescópicas de 3.8 y 7.8 m, soporte para bobina de 45 kg y fibra drop plana, figura 8 y armada antirroedor en carretes de 1 y 2 km. Los 12 modelos ya están en stock.
-Conoce las herramientas LINKEDPRO para fibra
 Eventos
 Ver todos
-En línea 48 Presencial 66 Ciudad de México 12 Monterrey 6 San Luis Potosí 6 León 5 Toluca 5 Puebla 4 Oaxaca de Juárez 3 Chihuahua 3 Hermosillo 1 Tijuana 1 Culiacán 1 Formación Empresarial y Habilidades 58 Redes y Conectividad 42 Videovigilancia 14
+En línea 47 Presencial 69 Ciudad de México 16 Monterrey 10 Toluca 7 San Luis Potosí 6 León 5 Puebla 4 Mérida 4 Chihuahua 4 Oaxaca de Juárez 3 Cancún 2 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Radiocomunicación 62 Formación y Gestión Empresarial 48 Videovigilancia y Seguridad 37
 3 y 4 de marzo de 2027
 Centro Banamex, CDMX
 Entrada gratuita
 Regístrate gratis Certificación
-Genera descripciones de puesto, perfiles y evaluaciones de competencias con IA (ChatGPT o Claude)
-17 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Certificación
-Finanzas para No Financieros
-17 - 18 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Certificación
-Taller de Tiempo y Asistencia Hikvision; Cumpliendo con la Ley Federal del Trabajo
-17 diciembre
-León, GTA
-a  (Hora del Centro GMT-6)
-Clase en línea SYSCOM
-Fundamentos para el diseño de redes: planeación y buenas prácticas
-17 diciembre
-En Línea
--  (CDMX)
-Clase en línea SYSCOM
-Certificación Online TAPCA – Aginet
-16 - 17 diciembre
-En Línea
--  (CDMX)
-Certificación
 Cierre Emocional del Año y Manejo del Estrés
 18 diciembre
 En Línea
@@ -109,25 +84,35 @@ Manejo y Solución de Quejas de Clientes y de Proceso
 22 diciembre
 En Línea
 a  (Hora del Centro GMT-6)
+Certificación
+Excel Intermedio
+22 diciembre
+En Línea
+a  (Hora del Centro GMT-6)
+Clase en línea SYSCOM
+Certificación Online OCNA – Omada
+22 - 23 diciembre
+En Línea
+-  (CDMX)
+Certificación
+Negociación Estratégica
+24 diciembre
+En Línea
+a  (Hora del Centro GMT-6)
+Certificación
+Documentación de procesos con IA (chatGPT/CLAUDE/Gemini): del flujo al procedimiento escrito de forma rápida y sencilla
+29 diciembre
+En Línea
+a  (Hora del Centro GMT-6)
+Certificación
+Inteligencia Artificial: Video Marketing
+29 diciembre
+En Línea
+a  (Hora del Centro GMT-6)
 Eventos y Certificaciones
 Ver todos
-En línea 48 Presencial 66 Ciudad de México 12 Monterrey 6 San Luis Potosí 6 León 5 Toluca 5 Puebla 4 Oaxaca de Juárez 3 Chihuahua 3 Hermosillo 1 Tijuana 1 Culiacán 1 Formación Empresarial y Habilidades 58 Redes y Conectividad 42 Videovigilancia 14 Energía Solar y Respaldo 14 Control de Acceso y Alarmas 14 Radiocomunicación y Señal Celular 12
+En línea 47 Presencial 69 Ciudad de México 16 Monterrey 10 Toluca 7 San Luis Potosí 6 León 5 Puebla 4 Mérida 4 Chihuahua 4 Oaxaca de Juárez 3 Cancún 2 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Radiocomunicación 62 Formación y Gestión Empresarial 48 Videovigilancia y Seguridad 37 Energía y Climatización 16 Telefonía IP y Comunicaciones 11 Automatización y Domótica 4
 3 - 4 marzo 3 - 4 marzo · Centro Banamex, CDMX · Entrada gratuita Regístrate gratis
-17 diciembre
-Genera descripciones de puesto, perfiles y evaluaciones de competencias con IA (ChatGPT o Claude)
-Plática Comercial
-17 - 18 diciembre
-Finanzas para No Financieros
-Plática Comercial
-17 diciembre
-Taller de Tiempo y Asistencia Hikvision; Cumpliendo con la Ley Federal del Trabajo
-León
-17 diciembre
-Fundamentos para el diseño de redes: planeación y buenas prácticas
-Clase en línea
-16 - 17 diciembre
-Certificación Online TAPCA – Aginet
-Clase en línea
 18 diciembre
 Cierre Emocional del Año y Manejo del Estrés
 Plática Comercial
@@ -136,6 +121,21 @@ La Evolución del Marketing Digital: Todo es Contenido
 Plática Comercial
 19 diciembre
 De Vendedor a Asesor Estratégico.
+Plática Comercial
+21 - 22 diciembre
+Inteligencia Artificial: Prompt Engineering
+Plática Comercial
+22 diciembre
+Manejo y Solución de Quejas de Clientes y de Proceso
+Plática Comercial
+22 diciembre
+Excel Intermedio
+Plática Comercial
+22 - 23 diciembre
+Certificación Online OCNA – Omada
+Clase en línea
+24 diciembre
+Negociación Estratégica
 Plática Comercial
 Videos
 Ver todos
@@ -160,52 +160,61 @@ Ver producto
 Ver producto
 Noticias
 Ver todas
-Jorge · 11h · Radios
+Daniel · 11h · Audio e Intercom
+El botón de la cama llega a la estación de enfermería en un segundo.
+El NX1021 de Ibernex es terminal IP de habitación con pantalla táctil de 7 pulgadas operable con guantes de látex, lector RFID 125 kHz, audio VoIP SIP y PoE 802.3af por un solo cable. Bus RS485 para dos pulsadores de cama y carcasa antibacteriana.
+Así se conecta la cama con enfermería en un hospital
+Leopoldo · 16h · Audio e Intercom
+La laptop llega a la mesa y necesita tres cables. O uno.
+El CA-U32/FF-15 de Kramer es un cable activo USB-C a USB-C USB 3.2 Gen-2 de 4.6 m (15 ft): 10 Gbps, video 4K@60, Ethernet de 1 Gbps y hasta 100 W de carga. Conectores con K-Lock para que no se suelten y blindaje S/FTP.
+Conoce el cable que reemplaza tres 1
+Fernando · 16h · Redes
+El equipo no falló. Se mojó.
+Un switch industrial a la intemperie sin gabinete es una garantía que se pierde en la primera lluvia. El WI-IOTBOX01 (V3) lo encierra en acero SPCC con IP55, disipación de calor y malla anti-insectos: 180 x 340 x 160 mm, rieles DIN y montaje en poste, pared o piso. Microswitch en puerta para alarma.
+Conoce el gabinete que salva la garantía
+Rafael · 17h · Telefonía IP
+La llamada se entiende aunque la oficina no ayude.
+El GRP2602P es teléfono IP de 2 líneas y 4 cuentas SIP con Noise Shield, que filtra el ruido del entorno, y conferencia de hasta 5 participantes. PoE para un solo cable, codec Opus, arranque seguro y aprovisionamiento cero-touch desde GDMS.
+Conoce el GRP2602P
+Jorge · 1d · Radios
 ¿Tu empresa necesita comunicación instantánea, GPS y control en campo?
 TASSTA + radios PoC TELOX y RugGear: habla con un botón y ubica a tu equipo en tiempo real sobre LTE.
 Solicita tu cuenta demo gratis: soportetassta@syscom.mx (nombre, cliente y correo).
 Conoce los productos TASSTA 3
-Yohana · 14h · Audio e Intercom
+Yohana · 1d · Audio e Intercom
 El área de pesas y el salón de pilates no tienen por qué escuchar lo mismo.
 Los amplificadores de red Hikvision DS-QAZ1A1000G1-VB4 (4 zonas de 250 W) y DS-QAZ1A500G1-VB2 (2 zonas de 250 W) reciben una señal independiente por canal: música relajante en pilates, algo con más ritmo en pesas, y el volumen se ajusta por zona. Salidas 100 V/70 V, Bluetooth 5.0 y calendarización de eventos.
 Conoce el amplificador de 4 zonas
-Yohana · 14h · Audio e Intercom
+Yohana · 1d · Audio e Intercom
 El aviso no espera a que alguien camine hasta la caseta.
 El DS-QAZ1MP10G1 es estación de micrófono IP con pantalla touch: eliges zona, hablas y el mensaje sale en tiempo real. Se integra con HikCentral Professional y no requiere amplificador.
 Mira la estación de voceo IP
-Leopoldo · 16h · Cableado Estructurado
+Leopoldo · 1d · Cableado Estructurado
 El evento es al aire libre. El RJ45 también.
 El SE8MC0532 de Seetronic encierra el enchufe RJ45 en una carcasa de fundición a presión con sello IP65: lluvia, polvo y jalones de cable afuera. Bloqueo rápido con pestillo y para cables de 5 a 7 mm de diámetro. Compatible con conectores de la serie 05.
 Conoce el RJ45 que aguanta la lluvia
-Rafael · 17h · Redes
+Rafael · 1d · Redes
 Cinco puertos. Cuatro con PoE+. Cabe en la mano.
 El GWN7700P es switch no administrable de 5 puertos Gigabit con 4 PoE+ de hasta 30W por puerto y 60W totales: alimenta un AP y una cámara sin adaptadores. Carcasa metálica de 145 x 80 x 27 mm, switching de 10 Gbps y Jumbo Frame de 9KB.
 Conoce el GWN7700P
-Fernando · 1d · Fibra Óptica
+Fernando · 2d · Fibra Óptica
 El roedor se topa con acero inoxidable, no con fibra.
 El cable drop redondo armado LP-FIG0-ARMD/1KM de LINKEDPRO lleva tubo de acero inoxidable integrado: se tiende en poste o en ducto sin funda extra. Fibra monomodo G.657.A2, 1 hilo, 3 mm, carrete de 1 km. Ya disponible en stock en las 11 sucursales.
 Conoce la fibra que aguanta roedores
-Jesús · 1d · Control de Acceso
-La puerta se abre. La sirena lo sabe.
-ENFORCER SECO-LARM cubre todo el recorrido de la puerta: chapa magnética E941SA600PQ de 600 lb (272 kg) con sensor de estado, cierra puertas SD-C101-SGQ grado 1 UL hasta 150 kg, botón de salida sin contacto SD-927-PKCNSQ, contacto magnético SM-216Q/GY, receptor RF SK-910RD4 de 4 canales, transmisor SK-919T4-GNQ y sirena estroboscópica SH816SSMQ/R de 115 dB IP65.
-Conoce la línea ENFORCER SECO-LARM
-Jesús · 1d · Control de Acceso
-Arma tu demo de control de acceso en dos puertas.
-El KITHIDVENTO/DEMO trae 2 lectores HID Vento20 con Bluetooth y OSDP, 10 tarjetas VENTO, controlador Hikvision DS-K2622X, gabinete y fuente 12 Vcd 8 A. Hasta 100,000 usuarios y administración en Hik-Connect Teams.
-Pide tu kit demo HID Vento20
-Yohana · 1d · Audio e Intercom
-Música en la tienda. Avisos en el almacén. Un solo amplificador.
-El DS-QAZ1A500G1-VB2 entrega 250 W en dos zonas de 100 V/70 V, con calendarización de eventos, biblioteca de audio y entrada de alarma. Programas el horario y él se encarga del resto del día.
-Conoce el amplificador de 2 zonas
-Fernando · 1d · Herramientas
-El instalador de fibra ya no carga el carrete a brazo.
-LINKEDPRO amplía su línea para tendido de fibra óptica: kit profesional de 28 piezas, bases con rodillos para carretes de 200, 300 y 500 kg, pértigas telescópicas de 3.8 y 7.8 m, soporte para bobina de 45 kg y fibra drop plana, figura 8 y armada antirroedor en carretes de 1 y 2 km. Los 12 modelos ya están en stock.
-Conoce las herramientas LINKEDPRO para fibra
 En Tendencia
-Biométricos UBIQUITI Almacenamiento SYSCOM VIDEO Gabinetes y Cajas (NEMA / Registros) AMANCO-WAVIN Cámaras y DVRs HD TurboHD / AHD / HD-TVI SMARTHOME BY EPCOM Cable - Bobinas HORION Fuentes de Poder Racks y Gabinetes
+Biométricos HIKVISION Material Eléctrico (Casa Eléctrica) EPCOM POWERLINE Gabinetes y Cajas (NEMA / Registros) ACCESSPRO Accesorios Generales TP-LINK Cámaras y DVRs HD TurboHD / AHD / HD-TVI PANDUIT Enlaces PtP y PtMP LINKEDPRO BY EPCOM
 HIKVISION
-Terminal Biométrica MinMoe Wi-Fi, Reconocimiento Facial Deep Learning HIK-IA, 500 Rostros y 1,000 Huellas, Batería de Respaldo 3h, HikConnect Teams, MIFARE
-DS-K1T320MFWX-B/S DS-K1T320MFWX-B/S
+Terminal Facial MinMoe Wi-Fi con Batería de Respaldo, Deep Learning, 500 Rostros, 3,000 Huellas y Tarjetas MIFARE, HikConnect Teams, Pantalla 2.4″
+DS-K1T321MFWX-B/S
+Iniciar sesión
 HIKVISION
 Terminal Min Moe Wi-Fi, Touch de Reconocimiento Facial Ultra Rápido para Asistencia y Control de Acceso, 1500 Rostros y 3,000 Tarjetas, Lee Códigos QR, Videoportero, Detección de Cubrebocas, SIP Estandar, HIK-IA
-DS-K1T343MWX DS-K
+DS-K1T343MWX
+Iniciar sesión
+ZKTECO
+Terminal Biométrica Facial, Rostro Huella y Tarjeta, 1,500 Usuarios, Pantalla 2.8″, TCP/IP USB, ADMS, Control de 1 Puerta
+MB160ID
+Reemplazo sugerido: MB160PLUS
+Iniciar sesión
+HIKVISION
+Terminal Facial Min Moe Wi-Fi con Batería de Respaldo, Administrable por Sma

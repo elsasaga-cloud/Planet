@@ -1,4 +1,4 @@
-# SB-230 adin.it · sitemap · https://adin.it/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-230 adin.it · sitemap · https://adin.it/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 	https://adin.it/
 	https://adin.it/it/prodotti/
 	https://adin.it/it/k-new-2/
@@ -10,6 +10,31 @@
 	https://adin.it/it/uniview-pro/
 	https://adin.it/it/uniview-linea-ptz/
 	https://adin.it/it/switch-poe-e-accessori/
+	https://adin.it/it/switch-ethernet-da-rack/
+	https://adin.it/it/switch-ethernet-da-rack/aivuswi16pm/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7516gepoe4gf/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7524gepoe4gf/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7624gsl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivuswi24g10/
+	https://adin.it/it/switch-ethernet-da-rack/aivuswi24g10p/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3218tspsb/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3226tspsb/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7624gepoep/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7624geie/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3318spsb250m0/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3324spsb250m0/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3324spsb410m0/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3328tspsb280l2/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp3328tspsbl2/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5328spsd2000/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5628tfsl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5628sl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5628spsbl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5652sl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp5652spsbl3/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp7310spsd/
+	https://adin.it/it/switch-ethernet-da-rack/aivul1218spsb150/
+	https://adin.it/it/switch-ethernet-da-rack/aivutp1305/
 	https://adin.it/it/monitor-anrecson/
 	https://adin.it/it/videowall-anrecson/
 	https://adin.it/it/digital-signage/
@@ -17,34 +42,6 @@
 	https://adin.it/it/accessori-tvcc/
 	https://adin.it/it/sotware-tvcc/
 	https://adin.it/it/tvt/
-	https://adin.it/it/telecamere-bullet/
-	https://adin.it/it/telecamere-bullet/td9441s4lcdpeaw1/
-	https://adin.it/it/telecamere-bullet/td9441s4cdpeaw2/
-	https://adin.it/it/telecamere-bullet/td9442s4cdazpeaw3/
-	https://adin.it/it/telecamere-bullet/td9441c4pewr1/
-	https://adin.it/it/telecamere-bullet/td9442c4azpewr2/
-	https://adin.it/it/telecamere-bullet/td9443c4hazpewr3/
-	https://adin.it/it/telecamere-bullet/td9483c4hazpewr3/
-	https://adin.it/it/telecamere-bullet/td9462e3badazpear3/
-	https://adin.it/it/telecamere-bullet/td9463e3badazpear7/
-	https://adin.it/it/telecamere-bullet/td9483c2hpa/
-	https://adin.it/it/telecamere-bullet/td9482s4cdazpeaw3/
-	https://adin.it/it/telecamere-bullet/td9442s4lcdazpeaw3/
-	https://adin.it/it/telecamere-bullet/td9442c4hpewr2/
-	https://adin.it/it/telecamere-bullet/td9482c4hpewr2/
-	https://adin.it/it/telecamere-bullet/td9442e3badazpear3/
-	https://adin.it/it/telecamere-bullet/td9443e3badazpear7/
-	https://adin.it/it/telecamere-bullet/td9482e3badpear3/
-	https://adin.it/it/telecamere-bullet/td9483e3badazpear5/
-	https://adin.it/it/telecamere-bullet/td94a3e3badazpear5/
-	https://adin.it/it/telecamere-bullet/td9442e4bpadpeaw3/
-	https://adin.it/it/telecamere-bullet/td9462e4badazpeaw3/
-	https://adin.it/it/telecamere-bullet/td9442c4apeaw3/
-	https://adin.it/it/telecamere-bullet/td9442e4badazpeaw3/
-	https://adin.it/it/telecamere-bullet/td9463e4badazpeaw5/
-	https://adin.it/it/telecamere-bullet/td9482s4cdpeaw3/
-	https://adin.it/it/telecamere-bullet/td9441e3badpear2/
-	https://adin.it/it/telecamere-bullet/td9442e4bpadazpeaw3/
 	https://adin.it/it/bdcom/
 	https://adin.it/it/azienda/
 	https://adin.it/it/servizi/
@@ -151,53 +148,53 @@
 	https://adin.it/it/news-2018-02-09-corso-privacy-a-firenze/
 	https://adin.it/it/news-2018-02-09-sicurezza-2017-advanced-innovations-rin/
 	https://adin.it/it/prova-42/
-2025-07-31	https://adin.it/it/moduli-sfp/aivufsfpt/
-2025-07-31	https://adin.it/en/moduli-sfp/aivufsfpt/
 2026-11-30	https://adin.it/it/poe-splitterinjector/aivust01/
 2026-11-30	https://adin.it/en/poe-splitterinjector/aivust01/
+2025-07-31	https://adin.it/it/moduli-sfp/aivufsfpt/
+2025-07-31	https://adin.it/en/moduli-sfp/aivufsfpt/
 2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivuswi04p2/
 2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivuswi04p2/
 2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp1g20ktr/
 2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp1g20ktr/
-2026-11-03	https://adin.it/it/switch-ethernet-da-rack/aivuswi16pm/
-2026-11-03	https://adin.it/en/switch-ethernet-da-rack/aivuswi16pm/
 2023-07-20	https://adin.it/it/moduli-sfp/aivuf2202bs20in/
 2023-07-20	https://adin.it/en/moduli-sfp/aivuf2202bs20in/
+2026-11-03	https://adin.it/it/switch-ethernet-da-rack/aivuswi16pm/
+2026-11-03	https://adin.it/en/switch-ethernet-da-rack/aivuswi16pm/
 2026-11-13	https://adin.it/it/poe-splitterinjector/aivupj12/
 2026-11-13	https://adin.it/en/poe-splitterinjector/aivupj12/
-2026-11-30	https://adin.it/it/poe-splitterinjector/aivupj02/
-2026-11-30	https://adin.it/en/poe-splitterinjector/aivupj02/
 2026-11-03	https://adin.it/it/switch-ethernet-da-rack/aivutp7516gepoe4gf/
 2026-11-03	https://adin.it/en/switch-ethernet-da-rack/aivutp7516gepoe4gf/
-2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp155m20k/
-2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp155m20k/
-2026-11-30	https://adin.it/it/poe-splitterinjector/aivupj03/
-2026-11-30	https://adin.it/en/poe-splitterinjector/aivupj03/
-2020-08-07	https://adin.it/it/telecamere-ip-bullet-3/unvipc2222sr5upf40/
-2020-08-07	https://adin.it/en/telecamere-ip-bullet-3/unvipc2222sr5upf40/
+2026-11-30	https://adin.it/it/poe-splitterinjector/aivupj02/
+2026-11-30	https://adin.it/en/poe-splitterinjector/aivupj02/
 2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivuswi04gp/
 2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivuswi04gp/
 2019-10-24	https://adin.it/it/telecamere-ip-bullet-2/unvipc2322lbr3spd/
 2019-10-24	https://adin.it/en/telecamere-ip-bullet-2/unvipc2322lbr3spd/
-2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp10g10k/
-2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp10g10k/
+2020-08-07	https://adin.it/it/telecamere-ip-bullet-3/unvipc2222sr5upf40/
+2020-08-07	https://adin.it/en/telecamere-ip-bullet-3/unvipc2222sr5upf40/
+2026-11-30	https://adin.it/it/poe-splitterinjector/aivupj03/
+2026-11-30	https://adin.it/en/poe-splitterinjector/aivupj03/
+2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp155m20k/
+2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp155m20k/
 2025-04-23	https://adin.it/it/switch-ethernet-compatti-poe/aivuswm04gp1/
 2025-04-23	https://adin.it/en/switch-ethernet-compatti-poe/aivuswm04gp1/
-2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivutp7304gepoe/
-2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivutp7304gepoe/
+2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp10g10k/
+2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp10g10k/
 2020-08-07	https://adin.it/it/telecamere-ip-bullet-3/unvipc2222sr5upf60/
 2020-08-07	https://adin.it/en/telecamere-ip-bullet-3/unvipc2222sr5upf60/
+2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivutp7304gepoe/
+2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivutp7304gepoe/
 2023-07-20	https://adin.it/it/moduli-sfp/aivufsfp155m2k/
 2023-07-20	https://adin.it/en/moduli-sfp/aivufsfp155m2k/
-2023-07-20	https://adin.it/it/moduli-sfp/aivuf2202am05/
-2023-07-20	https://adin.it/en/moduli-sfp/aivuf2202am05/
 2023-11-23	https://adin.it/it/switch-ethernet-industriali/aivutp7108epoe/
 2023-11-23	https://adin.it/en/switch-ethernet-industriali/aivutp7108epoe/
 2020-12-01	https://adin.it/it/telecamere-ip-bullet-3/unvipc2124sr3dpf36/
 2020-12-01	https://adin.it/en/telecamere-ip-bullet-3/unvipc2124sr3dpf36/
+2023-07-20	https://adin.it/it/moduli-sfp/aivuf2202am05/
+2023-07-20	https://adin.it/en/moduli-sfp/aivuf2202am05/
 2026-11-03	https://adin.it/it/switch-ethernet-da-rack/aivutp7524gepoe4gf/
 2026-11-03	https://adin.it/en/switch-ethernet-da-rack/aivutp7524gepoe4gf/
 2026-11-13	https://adin.it/it/switch-ethernet-industriali/aivuswi08p2/
 2026-11-13	https://adin.it/en/switch-ethernet-industriali/aivuswi08p2/
-2026-11-13	https://adin.it/it/switch-ethernet-da-rack/aivutp7624gsl3/
-2026-11-13	h
+2020-12-02	https://adin.it/it/telecamere-ip-bullet-3/unvipc2224sr5dpf40/
+2020-12-02	https://adin.it/en/telecamere-ip-bulle

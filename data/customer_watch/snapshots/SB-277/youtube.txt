@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-18T08:30:24Z · HTTP 200
 2026-12-17T08:37:35+00:00	Clústeres de IA con MikroTik: RoCE y NVIDIA DGX Spark	https://www.youtube.com/watch?v=iLdU4ahYOjk
 2026-12-15T18:54:40+00:00	Webinar Grandstream | Conecta edificios sin fibra: puesta en marcha del bridge GWN7302	https://www.youtube.com/watch?v=CWJHA2bG-YM
 2026-12-09T12:29:33+00:00	GDS Manager 2 | Gestión centralizada de videoporteros IP Grandstream	https://www.youtube.com/watch?v=8lN6cpRd_Ww

@@ -1,5 +1,5 @@
-# SB-243 hfcl.com · sitemap · https://www.hfcl.com/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
-2026-11-30T09:44:45.683Z	https://www.hfcl.com
+# SB-243 hfcl.com · sitemap · https://www.hfcl.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+2026-12-17T13:51:26.584Z	https://www.hfcl.com
 2026-08-21T18:47:11.298Z	https://www.hfcl.com/products/defence-solutions
 2026-10-23T05:18:26.786Z	https://www.hfcl.com/insights
 2026-08-21T18:47:11.331Z	https://www.hfcl.com/insights/blogs
@@ -35,7 +35,7 @@
 2026-08-21T18:47:13.179Z	https://www.hfcl.com/products/5g/5g-integration
 2026-08-21T18:47:13.198Z	https://www.hfcl.com/products/5g
 2026-08-21T18:47:13.209Z	https://www.hfcl.com/contact-us
-2026-08-21T18:47:13.213Z	https://www.hfcl.com/contact-us/sales
+2026-12-11T11:06:17.624Z	https://www.hfcl.com/contact-us/sales
 2026-08-21T18:47:13.218Z	https://www.hfcl.com/contact-us/support
 2026-08-21T18:47:13.287Z	https://www.hfcl.com/contact-us/media
 2026-08-21T18:47:13.354Z	https://www.hfcl.com/contact-us/investor-relations
@@ -49,11 +49,11 @@
 2026-08-21T18:47:14.160Z	https://www.hfcl.com/solutions/enterprises/datacenter-interconnect
 2026-08-21T18:47:14.167Z	https://www.hfcl.com/solutions/enterprises/5g-fwa-mdu
 2026-08-21T18:47:14.200Z	https://www.hfcl.com/search
-2026-12-08T04:16:17.488Z	https://www.hfcl.com/investors/investor-information
-2026-08-21T18:47:14.217Z	https://www.hfcl.com/investors/qip-2021
+2026-12-17T16:29:47.296Z	https://www.hfcl.com/investors/investor-information
+2026-12-14T11:39:05.790Z	https://www.hfcl.com/investors/qip-2021
 2026-08-21T18:47:14.222Z	https://www.hfcl.com/investors/qip-2023
 2026-11-30T09:52:17.415Z	https://www.hfcl.com/ofc/en-us
-2026-08-21T18:47:14.250Z	https://www.hfcl.com/products/optical-fiber
+2026-12-10T10:28:52.564Z	https://www.hfcl.com/products/optical-fiber
 2026-08-21T18:47:14.265Z	https://www.hfcl.com/insights/webinars-and-podcasts
 2026-08-21T18:47:14.279Z	https://www.hfcl.com/products/ip-mpls-routers
 2026-08-21T18:47:14.291Z	https://www.hfcl.com/event/imc-2024
@@ -84,6 +84,7 @@
 2026-04-21T09:45:05.457Z	https://www.hfcl.com/insights/blogs/bend-insensitive-fibers-and-their
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/benefits-and-applications-of-microcables-the-future-of-connectivity
 2026-07-16T08:03:10.232Z	https://www.hfcl.com/insights/blogs/beyond-high-speed-wi-fi-how-ai-managed-hospitality-networks-are-redefining-guest-experience
+2026-12-17T16:25:28.911Z	https://www.hfcl.com/insights/blogs/building-the-optical-foundation-of-the-ai-economy
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/c1-series-cloud-managed-network-switches-for-simplified-management
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/cloud-network-management
 2026-06-22T09:16:37.686Z	https://www.hfcl.com/insights/blogs/co-packaged-optics-explained-benefits-challenges-and-real-world-use-cases
@@ -117,6 +118,7 @@
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/heres-why-a-growing-number-of-network-operators-are-relying-on-micro-module-cables
 2026-08-27T12:24:10.074Z	https://www.hfcl.com/insights/blogs/hfcl-recognized-by-ise-for-advancing-high-density-fiber-infrastructure-innovation
 2026-07-02T04:58:49.222Z	https://www.hfcl.com/insights/blogs/high-density-data-center-interconnect-solutions-for-100g-to-800g-networks
+2026-12-17T16:25:28.911Z	https://www.hfcl.com/insights/blogs/high-density-fiber-cable-for-ai-data-centres-and-6g-networks
 2026-10-23T09:51:27.567Z	https://www.hfcl.com/insights/blogs/high-density-fiber-cabling-in-data-centers-benefits-and-best-practices
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/high-quality-digital-network-solutions
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/hollow-core-fiber
@@ -155,5 +157,4 @@
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/optical-fiber-manufacturers-73566
 2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/optical-fiber-network-interoperability-considerations
 2026-05-04T16:23:45.158Z	https://www.hfcl.com/insights/blogs/optical-fiber-networks-essential-role-in-5g-evolution
-2026-04-29T13:10:46.862Z	https://www.hfcl.com/insights/blogs/optical-fiber-splicing-the-complete-technical-guide-to-methods-standards-and-best-practices
-2026-04-17T11:57:33.381Z	https://www.hfcl.com/insights/blogs/optical-fiber-the-backbone-of-m
+2026-04-29T1

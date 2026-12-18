@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-17T08:38:02Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-18T08:30:24Z · HTTP 200
 16.12.2026 17:46:39	ACT Industrial Sensor kab M12-RJ45, 20m	https://www.leteng.no/act/sc4404/act-industrial-sensor-kab-m12-rj45-20m-d-coded-superflex-xtreme-tpe
 16.12.2026 10:03:59	SFTP Patch Cat.6A TPE/ LSZH - 5,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-5/sftp-patch-cat-dot-6a-tpe-lszh-5-0-m-sort-10gbit-500mhz-lszh
 16.12.2026 10:01:26	SFTP Patch Cat.6A TPE/ LSZH - 2,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-2/sftp-patch-cat-dot-6a-tpe-lszh-2-0-m-sort-10gbit-500mhz-lszh

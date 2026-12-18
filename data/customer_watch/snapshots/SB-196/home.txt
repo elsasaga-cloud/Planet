@@ -1,4 +1,4 @@
-# SB-196 extradigital.eu · home · https://www.extradigital.eu/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-196 extradigital.eu · home · https://www.extradigital.eu/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Smart electronics, computer accessories and DAHUA distributor-Extradigital
 welcome to ExtraDigital.eu
 Become Partner
@@ -185,12 +185,10 @@ DAHUA IP Video door phones
 DAHUA IP cameras DAHUA 2.0Mp IP cameras
 DAHUA 3.0Mp IP cameras
 DAHUA 4.0Mp IP cameras
-DAHUA 5.0Mp IP cameras
-DAHUA 6.0Mp IP cameras
+DAHUA 5Mp/6Mp IP cameras
 DAHUA 8.0Mp 4K IP cameras
 DAHUA 12.0Mp 4K IP cameras
 DAHUA PTZ IP surveillance cameras
-DAHUA Thermo IP cameras
 DAHUA NVR recorders DAHUA 4ch. NVR recorders
 DAHUA 8ch. NVR recorders
 DAHUA 16ch. NVR recorders
@@ -201,7 +199,7 @@ DAHUA 128ch. NVR recorders
 DAHUA 256ch. NVR recorders
 Alarm cables
 Cables UTP
-Camera brackets
+DAHUA Camera brackets
 LAN and PoE equipment Antenna 4G, 5G, LoRa
 LAN switch and adapters
 PoE switch and injectors
@@ -218,6 +216,9 @@ Lenses
 Vehicle monitoring systems
 Installation boxes
 ANPR automatic license plate recognition system LPR box
+HIKVISION IP camers HIKVISION 4Mp IP cameras
+HIKVISION 8Mp 4K IP cameras
+HIKVISION camera brackets
 EV charging solutions
 EV Cables
 EV Plugs
@@ -355,13 +356,15 @@ DAHUA IP cameras
 DAHUA NVR recorders
 Alarm cables
 Cables UTP
-Camera brackets
+DAHUA Camera brackets
 LAN and PoE equipment
 Power supply
 Lenses
 Vehicle monitoring systems
 Installation boxes
 ANPR automatic license plate recognition system
+HIKVISION IP camers
+HIKVISION camera brackets
 EV charging solutions
 EV Cables
 EV Plugs
@@ -419,30 +422,42 @@ BUY NOW
 TOP
 NEW
 SALE
-Professional drawing art sets
-Acrylic Marker Pens ARRTX, 32 Colours
-38.87€
 Circuit Breakers
 Miniature Circuit Breaker, 4P, 63A, Class C, 6kA
 27.79€
-HDMI converter and splitter
-HDMI cable tester NF622
-30.00€
+Professional drawing art sets
+Acrylic Marker Pens ARRTX, 32 Colours
+38.87€
 Smart bands
 Smart Watch for Kids with Calling Function, Q112A
 51.41€
-Label printers and labels
-Mobile Label Printer HiSmart WP9525
-51.92€
-Label printers and labels
-Mobile Label Printer HiSmart WP9520
-51.92€
 Tools
 Laser Tape Measurer 60m/5m
 72.62€
 HDMI converter and splitter
+HDMI cable tester NF622
+30.00€
+HDMI converter and splitter
 Video Capture HDMI 4K/30Hz to USB3.0 Type-C
 20.27€
+Label printers and labels
+Mobile Label Printer HiSmart WP9520
+51.92€
+Label printers and labels
+Mobile Label Printer HiSmart WP9525
+51.92€
+Graphics tablets
+Graphics Tablet HUION Kamvas Pad 12
+469.00€
+Graphics tablets
+Graphics Tablet HUION Kamvas Pro 24 Gen3
+1149.00€
+Graphics tablets
+Graphics Tablet HUION Kamvas Pro 27 (144Hz)
+1699.00€
+Graphics tablets
+Graphics Tablet HUION Kamvas 22 Gen3
+559.00€
 Notebook batteries
 Notebook battery, LENOVO L15C2PB1 Original
 77.00€
@@ -455,125 +470,93 @@ ARCTIC Liquid Freezer III PRO 240 A-RGB CPU Cooler (No Box), Black
 Coolers CPU
 ARCTIC Liquid Freezer III Pro 360 CPU Cooler (No Box), Black
 79.00€
-Coolers CPU
-ARCTIC Liquid Freezer III PRO 240 CPU Cooler (No Box), Black
-65.99€
-Small kitchen electronics
-Carpet Vacuum Cleaner, 1830W
-99.99€
-Small kitchen electronics
-Cordless Vacuum Cleaner, 140W
-99.99€
 Keyboards
-Keyboard ASUS VivoBook: 15 X1502
-30.00€
-Smartphone mounts
-Magnetic Car Phone Mount CHOETECH
-4.62€ 5.09€
+Keyboard HP Probook: 450, 450 G0, 450 G1, 450 G2, 455, 470, 650
+18.15€ 29.00€
+Chargers and adapters
+OTG USB adapter - Galaxy Tab 10.1, 25cm
+3.99€ 5.99€
 Printer toner cartridge
-Compatible cartridge HP Q7551A
-14.52€ 25.26€
-Laptop stand
-17"-32" Monitor Arm with 10”-15.6” Laptop Tray
-35.49€ 45.00€
+Compatible cartridge SAMSUNG ML-3470
+12.10€ 20.99€
+Camera battery
+Sony, battery NP-FV100
+50.52€ 72.12€
 Tempered glass screen protectors
-Tempered glass screen protector Xiaomi Mi 8 Lite (2.5D)
+Tempered glass screen protector Xiaomi Mi A2 (2.5D
 0.69€ 2.18€
-Powerbanks
-Power Bank 68400mAh, PD60W, QC3.0, 2x USB-C, USB-A, 9 connectors
-163.63€ 179.99€
+Tempered glass screen protectors
+Tempered Glass Screen Protector XIAOMI Mi 11X, Mi 11X Pro (2.5D)
+0.69€ 3.00€
 Printer toner cartridge
-Compatible cartridge HP CE390X
-24.20€ 39.99€
-Tool battery
-Power Tool Battery MAKITA ML143, ML1420, 14.4V, 3.0Ah, Ni-MH
-29.98€ 39.99€
-Printer toner cartridge
-Drum cartridge for CANON LBP112, MF112 (CRG-049)
-14.52€ 42.00€
+Compatible cartridge SAMSUNG CLP-320, Cyan
+12.10€ 15.98€
+Smartphone mounts
+Car Phone Holder LISEN, 65-87 mm
+9.60€ 10.56€
 Bestsellers
-Tools
-Laser Tape Measurer 60m/5m
-72.62€
 Label printers and labels
 Mobile Label Printer HiSmart WP9520
 51.92€
-HDMI converter and splitter
-Video Capture HDMI 4K/30Hz to USB3.0 Type-C
-20.27€
-Label printers and labels
-Mobile Label Printer HiSmart WP9525
-51.92€
+Tools
+Laser Tape Measurer 60m/5m
+72.62€
 HDMI converter and splitter
 HDMI cable tester NF622
 30.00€
-Smart bands
-Smart Watch for Kids with Calling Function, Q112A
-51.41€
-Circuit Breakers
-Miniature Circuit Breaker, 4P, 63A, Class C, 6kA
-27.79€
+HDMI converter and splitter
+Video Capture HDMI 4K/30Hz to USB3.0 Type-C
+20.27€
 Professional drawing art sets
 Acrylic Marker Pens ARRTX, 32 Colours
 38.87€
+Circuit Breakers
+Miniature Circuit Breaker, 4P, 63A, Class C, 6kA
+27.79€
+Label printers and labels
+Mobile Label Printer HiSmart WP9525
+51.92€
+Smart bands
+Smart Watch for Kids with Calling Function, Q112A
+51.41€
 Customer reviews
 ★ ★ ★ ★ ★
-4.89/5 based on 412 reviews
+4.89/5 based on 413 reviews
 ★ ★ ★ ★ ★
-Both the quality of service and the product I purchased exceeded my expectations. I would recommend it
-Lūkesčius viršijo tiek aptarnavimo kokybė, tiek įsigyta prekė. Rekomenduoju
+The shopping experience was smooth, and delivery was very quick. The service was top-notch. I'd recommend it to everyone!
+Apsipirkimas sklandus, pristatymas labai greitas. Aptarnavimas aukščiausiam lygyje. Rekomenduoju visiems!
 🇱🇹 Show original
-Justė January 2026
-★ ★ ★ ★ ★
-Everything was handled efficiently and quickly. Thank you
-Viskas operatyviai, greitai . Ačiū
-🇱🇹 Show original
-Indrė September 2025
-★ ★ ★ ★ ★
-Everything's fine, but it would be great to get a discount code for my next shopping trip
-Viskas gerai ,bet būtų labai smagu gauti kitam apsipirkimui nuolaidos koda
-🇱🇹 Show original
-Ričardas January 2026
-★ ★ ★ ★ ★
-That's great
-Šaunu
-🇱🇹 Show original
-Vitaras November 2025
-★ ★ ★ ★ ★
-The entire shopping process went smoothly. The product works perfectly.
-Visi apsipirkimo etapai sklandūs. Prekė veikia puikiai
-🇱🇹 Show original
-Rimantas May 2026
+Raminta March 2026
 ★ ★ ★ ★ ★
 ''
-viskas gerai
+Labai greit pristatė prekes tai kitą kartą pirksiu vėl
 Show original
-Dmitrij October 2026
+Darius September 2026
 ★ ★ ★ ★ ★
-Very fast delivery
-Labai greitas pristatymas
+very well
+labai puikiai
 🇱🇹 Show original
-Vadimas April 2026
+ARUNAS February 2026
 ★ ★ ★ ★ ★
 ''
-Geros kainos, greitai pristato. Ačiū!
+Viskas puikiai. Greitas pristatymas. Prekės atitiko aprašymą.
 Show original
-Andrius September 2026
+Arūnas September 2026
 ★ ★ ★ ★ ★
-Everything's fine. Accurate details and fast delivery.
-Viskas gerai. Patikslinti duomenys ir greitas pristatymas.
+Quick and convenient
+Greita, patogu
 🇱🇹 Show original
-Andrius September 2025
+Regina November 2025
 ★ ★ ★ ★ ★
 ''
-greitas siuntimas.tvarkinga
+Akumuliatorius neatitiko aprašymo, netiko mano telefonui. Tačiau labai greitai buvo grąžinti sumokėti pinigai. Klientų aptarnavimas suveikė labai operatyviai.
 Show original
-rimas December 2026
-All reviews
-Got questions? Call us!
-+370-671-30065
+Marius October 2026
 ★ ★ ★ ★ ★
-4.9/5 based on 412 reviews
-Find it Fast
-Smartphone accessories
-Comput
+Everything's great, the delivery was lightning-fast – what a misunderstanding
+Viskas super, pristatymas žaibiškas, kokiu nesusipratimu
+🇱🇹 Show original
+Gintaras November 2025
+★ ★ ★ ★ ★
+Hello, the shopping experience and delivery of the goods went very smoothly – thank you, that’s good service!
+It was a bit of a let-down that the thermal paste applied by the manufacturer in the coolers I bought had gone off – it had dried out and I had to find/buy a ne

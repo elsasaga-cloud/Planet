@@ -1,9 +1,9 @@
-# SB-889 teamon.com.tr · news_1 · https://teamon.com.tr/haberler · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-889 teamon.com.tr · news_1 · https://teamon.com.tr/haberler · fetched 2026-12-18T08:30:24Z · HTTP 200
 ﻿
 Haberler
 TeamOn ile teknoloji elinizde!
-51.40,
-55.01
+51.44,
+55.12
 Ana Sayfa
 Ürünler
 Kategoriler

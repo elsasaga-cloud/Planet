@@ -1,8 +1,8 @@
-# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-18T08:30:24Z · HTTP 200
 COMMANDO Networks – Telegram
 COMMANDO Networks
 @commandonetworks
-310 subscribers
+309 subscribers
 1.11K photos
 23 videos
 17 files
@@ -15,7 +15,7 @@ Apps
 Platform
 Join
 COMMANDO Networks
-310 subscribers
+309 subscribers
 COMMANDO Networks
 COMMANDO AIRY WIRELESS 🛜
 Powerful. Stable. Longer Wireless Transmission.
@@ -120,7 +120,7 @@ HIGHLIGHTS:
 • 2 × High-Gain 5dBi External Dual-Band Antennas
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-APO1200
-32 views
+33 views
 COMMANDO Networks
 AIRY-APO3000AX
 COMMANDO AirY 3000Mbps, Gigabit 802.11ax, 360° WiFi 6 Outdoor Access Point
@@ -184,7 +184,7 @@ HIGHLIGHTS:
 • 12V Passive PoE and 12V DC Dual Power Input
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB300-1K
-30 views
+31 views
 COMMANDO Networks
 AIRY-WB900-3K
 COMMANDO AirY 900Mbps, 5.8GHz, 12dBi, 802.11ac Wave 2, P2P/P2MP, 3KM Wireless Bridge

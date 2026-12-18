@@ -1,4 +1,4 @@
-# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-706 eworldme.com · home · https://eworldme.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Industrial Automation & Data Communication Distributor | eWorld
 Easy World Automation L.L.C
 Partners 0
@@ -240,7 +240,7 @@ Leased Line / PSTN Modems 6
 Multidrop Modems 9
 Short Haul Modems 4
 Ethernet Switches 238
-Managed 238
+Managed 241
 POE 60
 Unmanaged 37
 Routers 117

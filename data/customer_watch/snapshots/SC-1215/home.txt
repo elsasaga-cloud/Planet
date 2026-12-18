@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-18T08:30:24Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -13,13 +13,32 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 299.00 + PVN
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 100.00 + PVN
 ⇄
 Jaunums
 (EC25-EU&SXTsq) MikroTik SXTsq Embedded LTE4
 € 75.90 + PVN
+⇄
+Akcija!
+(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+€ 1555.74
+€ 1359.00 + PVN
+⇄
+Jaunums
+(D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
+€ 119.90 + PVN
+⇄
+Akcija!
+(FTC21) Fiber-to-Copper converter
+€ 49.20
+€ 42.20 + PVN
+⇄
+Akcija!
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 299.00 + PVN
 ⇄
 Akcija!
 wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
@@ -29,25 +48,6 @@ wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
 Karsts
 (MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
 € 218.90 + PVN
-⇄
-Jaunums
-(D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
-€ 119.90 + PVN
-⇄
-Akcija!
-(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
-€ 1555.74
-€ 1359.00 + PVN
-⇄
-Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 100.00 + PVN
-⇄
-Akcija!
-(FTC21) Fiber-to-Copper converter
-€ 49.20
-€ 42.20 + PVN
 ⇄
 ‹
 ›
@@ -1686,17 +1686,16 @@ Cena on-line :
 Noliktavā 2
 −
 +
-Akcija! (FTC21) Fiber-to-Copper converter
+Jaunums (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
 ⇄
-IP55 Fiber-to-Copper pārveidotājs ar viedām pārvaldības iespējām jūsu šķiedras un Ethernet iestatījumiem.
-Akcija!
-Papildus informācija
-Mazumcena: € 49.20 + PVN
+Pēc sajūtām vien ir grūti novērtēt, vai telpa ir pietiekami izvēdināta. Paverot logu, gaiss var šķist svaigāks, taču sajūtas nepasaka, cik daudz CO₂ vēl ir telpā. CLAIRÉ Lite parāda mērījumu skaitļos. Atver logu, vēro, kā CO₂ līmenis pazeminās, un aizver to, kad rādījums sasniedz tev vēlamo līmeni.
+Dienā tu ieelpo aptuveni 20 000 reižu. Sekojot līdzi gaisa kvalitātei mājās, vari vieglāk saprast, kad nepieciešams vēdināt. Svaigāks gaiss var palīdzēt labāk gulēt, vieglāk koncentrēties un justies mundrāk.
+Jaunums
 Cena on-line :
-€ 42.20
+€ 72.00
 + PVN
-Noliktavā 38
-E2 Noliktavā 20
+Noliktavā 9
+E2 Noliktavā 3
 Lūdzu zvaniet +371 67724000
 −
 +
@@ -1715,19 +1714,6 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Akcija! (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+Akcija! (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
 ⇄
-RDS ir augstas veiktspējas, all-in-one uzglabāšanas, 100G tīklu un konteineru platforma, kas paredzēta uzņēmuma vidēm. Attēloti 20 U.2 NVMe atmiņas sloti un īpašu RouterOS Edition for Storage & Compute (ROSE).
-Akcija!
-Papildus informācija
-Mazumcena: € 1555.74 + PVN
-Cena on-line :
-€ 1359.00
-+ PVN
-Noliktavā 1
-−
-+
-(RBD53iG-5HacD2HnD) MikroTik RouterBoard hAP ac³
-⇄
-Bezvadu divjoslu maršrutētājs ar 5 Gigabit Ethernet portiem un ārējām augstas pastiprinājuma antenām lielākam pārklājumam.
-Aizmirstie
+CRS418-8P-8G-2S+RM ir daudzfunkci

@@ -1,4 +1,5 @@
-# SB-752 enika.cz · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCu-XHkzP07Pf5r04O3tkYsQ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-752 enika.cz · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCu-XHkzP07Pf5r04O3tkYsQ · fetched 2026-12-18T08:30:24Z · HTTP 200
+2026-12-17T12:18:03+00:00	Vánoční přání do nového roku 2027	https://www.youtube.com/shorts/k50Lp1HRkBQ
 2026-09-23T11:01:50+00:00	POSEIDON: Od poptávky po realizaci	https://www.youtube.com/watch?v=0DxjV_OQQlg
 2026-06-16T10:00:18+00:00	Analogově řízený polovodičový spínač řady RGC1P..	https://www.youtube.com/watch?v=H5kjPMvwD9g
 2026-03-24T05:45:38+00:00	AMPER 2026 - děkujeme za vaši návštěvu	https://www.youtube.com/watch?v=nLx5OhwbcA8
@@ -13,4 +14,3 @@
 2024-05-14T08:10:25+00:00	Možnosti vizualizace v systému POSEIDON®	https://www.youtube.com/watch?v=26F_8mBUjEY
 2024-03-28T10:57:24+00:00	Elektronické součástky všude kolem nás	https://www.youtube.com/watch?v=u9uL-sH2XvM
 2024-02-27T12:26:09+00:00	Zakázkové služby - ENIKA.CZ	https://www.youtube.com/watch?v=WUJz1xha71E
-2024-02-14T07:05:51+00:00	POSEIDON® CITY - Comment fonctionne le système? (FR)	https://www.youtube.com/watch?v=E8KT45uuzHU

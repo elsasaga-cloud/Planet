@@ -1,4 +1,4 @@
-# SB-748 dnaelektro.cz · home · https://www.dnaelektro.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-748 dnaelektro.cz · home · https://www.dnaelektro.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Úvodní stránka | DNA Elektro
 Dostupnost zboží
 Doprava
@@ -12,8 +12,8 @@ Polovodiče
 Příslušenství pro součástky
 Senzory
 Automatizace Automatizace
-Dopravní technika
-Pneumatická technika a hydraulika Allfluid
+Manipulační a dopravníková technika
+Pneumatika, hydraulika a média
 Vývojářské sady
 Domácnost a volný čas Auto a cyklistika
 Domácnost & Kuchyně

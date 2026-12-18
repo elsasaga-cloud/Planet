@@ -1,4 +1,4 @@
-# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Solutions TV, WiFi et IPTV pour Hôtels et Établissements de Santé à Aix-en-Provence - Hotel Care
 Contact
 04 12 16 03 17
@@ -15,6 +15,7 @@ Accès Internet & Réseaux
 Room Directory Mobile
 Autres prestations
 Streaming & Divertissement
+Vidéosurveillance
 Sonorisation
 Hotel Care
 Expert dans le divertissement digital
@@ -116,6 +117,120 @@ Les attentes des patients évoluent avec des besoins de divertissement et une qu
 Camping
 Les besoins de la clientèle du plein air évolue constamment et ils recherchent de plus en plus de services.
 Avis clients
+Nous
+avons
+fait
+appel
+à
+Hotel
+Care
+pour
+moderniser
+l’ensemble
+de
+notre
+parc
+TV
+avec
+des
+solutions
+IPTV
+interactives
+et
+du
+Chromecast
+en
+chambre.
+Résultat
+:
+nos
+clients
+sont
+ravis,
+ils
+peuvent
+streamer
+Netflix
+ou
+YouTube
+en
+toute
+simplicité.
+L’interface
+personnalisée
+à
+nos
+couleurs
+ajoute
+une
+vraie
+touche
+premium.
+Installation
+rapide,
+équipe
+réactive
+et
+support
+client
+top
+!
+Sophie M
+Nous
+avions
+besoin
+d’un
+système
+de
+télévision
+hospitalier
+fiable
+et
+surtout
+facile
+à
+gérer
+!
+Hotel
+Care
+a
+installé
+des
+TV
+connectées
+pilotables
+à
+distance,
+avec
+ouverture
+automatique
+des
+droits
+et
+intégration
+avec
+notre
+logiciel
+de
+gestion
+patient.
+Le
+tout
+avec
+des
+casques
+audio
+jetables.
+C’est
+simple,
+fluide
+et
+parfaitement
+adapté
+au
+milieu
+médical.
+Jean-Luc R
 Nous
 cherchions
 une
@@ -236,131 +351,17 @@ de
 plein
 air.
 Claire D
-Nous
-avons
-fait
-appel
-à
-Hotel
-Care
-pour
-moderniser
-l’ensemble
-de
-notre
-parc
-TV
-avec
-des
-solutions
-IPTV
-interactives
-et
-du
-Chromecast
-en
-chambre.
-Résultat
-:
-nos
-clients
-sont
-ravis,
-ils
-peuvent
-streamer
-Netflix
-ou
-YouTube
-en
-toute
-simplicité.
-L’interface
-personnalisée
-à
-nos
-couleurs
-ajoute
-une
-vraie
-touche
-premium.
-Installation
-rapide,
-équipe
-réactive
-et
-support
-client
-top
-!
-Sophie M
-Nous
-avions
-besoin
-d’un
-système
-de
-télévision
-hospitalier
-fiable
-et
-surtout
-facile
-à
-gérer
-!
-Hotel
-Care
-a
-installé
-des
-TV
-connectées
-pilotables
-à
-distance,
-avec
-ouverture
-automatique
-des
-droits
-et
-intégration
-avec
-notre
-logiciel
-de
-gestion
-patient.
-Le
-tout
-avec
-des
-casques
-audio
-jetables.
-C’est
-simple,
-fluide
-et
-parfaitement
-adapté
-au
-milieu
-médical.
-Jean-Luc R
 Avis clients
 Ils nous font confiance
 Dernières réalisations
+Installation de caméras de surveillance pour hôtel et clinique : système de vidéosurveillance Dahua dôme, bullet et 360° avec vision de nuit en couleur, dans toute la France
+Caméras de sécurité Dahua adaptées à chaque zone de votre hôtel, camping ou établissement de santé : enregistrement sur site, image couleur la nuit, câblage neuf ou réutilisation de l'existant.
+En savoir plus
 Musique d'ambiance légale pour hôtel et restaurant : licence commerciale Soundtrack, SACEM et SPRE, sonorisation de l'Essentiel au Premium dans toute la France
 Un compte Spotify personnel n'autorise pas la diffusion dans un lieu public : découvrez comment diffuser une musique d'ambiance en règle dans votre hôtel.
 En savoir plus
 Sonorisation de salle de séminaire pour hôtel : micro sans fil, son de la TV, visioconférence et musique pilotés d'un seul bouton avec HC Musique dans toute la France
 Musique, son de la TV, visioconférence ou micro de l'orateur : un seul bouton suffit pour passer d'une source à l'autre dans votre salle de séminaire.
-En savoir plus
-Room service digital depuis le smartphone : commande en chambre reliée à votre logiciel de caisse pour augmenter les ventes additionnelles des hôtels dans toute la France
-Vos clients commandent petit-déjeuner, boissons ou plats depuis leur smartphone : la commande arrive directement en cuisine et se facture sans ressaisie.
 En savoir plus
 Nos Références
 Besoin de renseignements ?
@@ -406,19 +407,19 @@ Nos secteurs d'activité
 Plan du site
 Nos activités
 Solutions multimédia pour établissements de santé
+Musique d'ambiance légale pour hôtel et restaurant : licence commerciale Soundtrack, SACEM et SPRE, sonorisation de l'Essentiel au Premium dans toute la France
 Sonorisation de salle de séminaire pour hôtel : micro sans fil, son de la TV, visioconférence et musique pilotés d'un seul bouton avec HC Musique dans toute la France
 Room service digital depuis le smartphone : commande en chambre reliée à votre logiciel de caisse pour augmenter les ventes additionnelles des hôtels dans toute la France
 Room directory mobile par QR code : livret d'accueil digital sans application, multilingue et mis à jour en temps réel pour hôtels et campings dans toute la France
 Sonorisation multi-zones pour hôtel : une ambiance musicale et un volume par espace, pilotés depuis une tablette ou un téléphone avec l'application HC Musique dans toute la France
 Télécommande TV personnalisée pour hôtel avec le logo et le nom de votre établissement
-Google TV mode hotel : Netflix, myCanal, Disney+ et radios dans chaque chambre, sans laisser un seul compte connecté
 Intégration de solutions technologiques pour hôtellerie et établissements de santé : TV, WiFi, IPTV et téléphonie avec gestion clé en main
+Bordeaux Gironde
 Lyon Rhône
 Strasbourg Alsace
-Montpellier Hérault
-Bordeaux Gironde
-Nice Côte d'Azur
 Aix-en-Provence Bouches-du-Rhône
+Montpellier Hérault
+Paris Ile-de-France
 Solutions TV, WiFi et affichage dynamique pour hôtels et établissements de santé
 HOTEL CARE est votre partenaire expert en conception, déploiement et maintenance de solutions technologiques sur mesure pour les secteurs de l'hôtellerie et de la santé. Nous proposons une gamme complète de services conçus pour améliorer l'expérience de vos clients et patients, tout en optimisant votre gestion opérationnelle. De l' installation de téléviseurs professionnels hospitality à la mise en place de réseaux WiFi haute densité avec portail captif , notre mission est de vous fournir des infrastructures fiables, sécurisées et performantes. Nos experts vous accompagnent dans l'intégration de systèmes IPTV avec menus interactifs , de solutions de casting sécurisées comme Chromecast, et de plateformes de streaming (Netflix, Canal+). Chaque projet est étudié pour répondre précisément à vos contraintes architecturales, qu'il s'agisse d'un câblage coaxial, Ethernet ou fibre optique.
 Gestion centralisée et connectivité haute performance

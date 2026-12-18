@@ -1,4 +1,4 @@
-# SB-197 intellisystem.it · home · https://www.intellisystem.it/en/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-197 intellisystem.it · home · https://www.intellisystem.it/en/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Intellisystem Technologies Home Page
 Menu
 ≡
@@ -319,10 +319,6 @@ Contacts
 Language:
 Italiano
 English
-Industrial CCTV - Videosorveglianza industriale
-ATEX Certification - Prodotti Certificati ATEX
-Network Cameras - Telecamere di Rete
-continue reading
 Telemedicina Hi-Tech - Hi-Tech Telemedicine
 Telecontrollo remoto di sale operatorie - Remote control of operating rooms
 [:it] Per maggiori dettagli.... [:en] For more details ....
@@ -336,6 +332,10 @@ Droni di ultima generazione - Last generation drones
 Riprese video in Full HD e 3D - Video shooting in Full HD and 3D
 Riprese aeree termografiche - Aerial shots thermographic
 UAV - UAS di ultima generazione - Last generation UAV - UAS
+Industrial CCTV - Videosorveglianza industriale
+ATEX Certification - Prodotti Certificati ATEX
+Network Cameras - Telecamere di Rete
+continue reading
 Welcome in Intellisystem Technologies
 Our Mission:
 Addressed to all the lastest video surveillance and remote video surveillance new technologies by combining them to the scientific rigor, thus spread in all directions the utilities that it may ensue. Establish a national and international market network by offering collaboration and expertise that will satisfy any answer for any question and necessity.

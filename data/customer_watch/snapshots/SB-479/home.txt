@@ -1,4 +1,4 @@
-# SB-479 ezy.hr · home · https://ezy.hr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-479 ezy.hr · home · https://ezy.hr/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 EZY Infotech d.o.o.
 PRIJAVA
 *
@@ -140,7 +140,6 @@ Toneri
 Toneri za HP Laserske Štampače
 Toneri za Samsung Laserske Štampače
 Toneri za Brother Laserske Štampače
-Toneri za Lexmark Laserske Štampače
 POS potrošni materijal
 Papirnate termo role
 POS UREĐAJI

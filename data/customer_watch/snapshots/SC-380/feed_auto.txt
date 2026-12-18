@@ -1,4 +1,6 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/notices/28102
+Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/support/downloads/28101
 Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22 배포	https://iptime.com/notices/28060
 Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22	https://iptime.com/support/downloads/28059
 Thu, 17 Dec 2026 00:42:22 GMT	[펌웨어] ipTIME NAS4dual/ NAS2plus/ NAS2dual/ NAS1dual 펌웨어 1.6.20 배포	https://iptime.com/notices/28058
@@ -47,5 +49,3 @@ Tue, 24 Nov 2026 01:54:40 GMT	USB-A/C 겸용으로 활용성 높인 USB 허브 i
 Tue, 24 Nov 2026 01:52:21 GMT	새로운 플랫형 디자인의 BE5100 지원 와이파이7 유무선 공유기, EFM 아이피타임 BE5100plus	https://iptime.com/notices/28013
 Tue, 24 Nov 2026 01:38:01 GMT	ipTIME C300E 공식몰 특가 이벤트!	https://iptime.com/notices/28012
 Tue, 24 Nov 2026 00:59:39 GMT	[IP 카메라] C300E 사용설명서	https://iptime.com/support/downloads/28011
-Tue, 24 Nov 2026 00:05:24 GMT	실속형 Wi-Fi 5 AC1300 USB 랜카드 ‘ipTIME A3000UA5’ 출시	https://iptime.com/notices/28009
-Tue, 24 Nov 2026 00:01:43 GMT	Wi-Fi 7 공유기의 새 기준, 아이피타임 BE5100plus	https://iptime.com/notices/28008

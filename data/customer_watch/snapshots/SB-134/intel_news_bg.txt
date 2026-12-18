@@ -1,7 +1,2 @@
-# SB-134 Kassaba Systems · intel_news_bg · https://news.google.com/rss/search?q=%22Kassaba%20Systems%22&hl=bg&gl=BG&ceid=BG:bg · fetched 2026-12-17T08:38:02Z · HTTP 503
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SB-134 Kassaba Systems · intel_news_bg · https://news.google.com/rss/search?q=%22Kassaba%20Systems%22&hl=bg&gl=BG&ceid=BG:bg · fetched 2026-12-18T08:30:24Z · HTTP 200
+Tue, 22 Jan 2019 08:00:00 GMT	Национален конкурс за детско творчество - ЖЕНАТА ДНЕС	https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUlwU1BodGJ5WjRhbW5vSzhjM01lX2hmRlh6b05lWU1iVEQxQ2JSM2psMHZ6SC1VTFNDMU1wMkp5UVREbS1IRExlQkllb0pmaGN1Q2gxZm1PYlltN3RsQkgxa3RxLUhDT09VaEhzV3dySHBWTzhuYi1uRm8ycWw3bEk2V2ExN3Bna1RMeW1B?oc=5

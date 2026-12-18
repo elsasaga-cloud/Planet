@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -206,13 +206,13 @@ e-Lighten Fibre 5
 Tenda
 xPON Fibre Products 1
 IP Surveillance Shop all IP Surveillance 63
-WiFi & 4G Cameras 17 New
+WiFi & 4G Cameras 17
 PoE Cameras 22 New
 Security Camera Kits 2
 NVR & Home Hubs 6 New
 Camera Brackets & Enclosures 11
 Camera Accessories 1
-Doorbells & Intercoms 4 New
+Doorbells & Intercoms 4
 Shop by brand
 Reolink
 PoE Cameras 20
@@ -237,7 +237,7 @@ Multi-Plugs 11
 Extension & Power Cords 14
 Power Supplies & Adaptors 12
 PoE Injectors 21 New
-PoE Splitters & Converters 11
+PoE Splitters & Converters 11 New
 Shop by brand
 UltraLAN
 Multi Plugs 10
@@ -253,15 +253,15 @@ Accessories 1
 VoIP Shop all VoIP 14
 Desk IP Phones 6
 Cordless & DECT Phones 5
-Doorbells & Intercoms 4 New
+Doorbells & Intercoms 4
 Shop by brand
 Fanvil
 Wired IP Phones 6
 Wireless IP Phones 4
 Intercoms & Doorbells 1
-Audio Visual Shop all Audio Visual 49
-HDMI Cables 9
-HDMI Fibre Cables 5
+Audio Visual Shop all Audio Visual 43
+HDMI Cables 4
+HDMI Fibre Cables 4
 HDMI Extenders 8
 HDMI Splitters & Switches 4
 HDMI Adapters & Converters 6
@@ -269,9 +269,9 @@ Dash Cameras & Displays 3
 USB & Charging 14
 Shop by brand
 DTECH
-HDMI Cables 7
 HDMI Extenders 6
-HDMI Fibre Cables 4
+HDMI Fibre Cables 3
+HDMI Adapters 3
 Axxe
 Cables 4
 Dash Cameras 3
@@ -298,9 +298,9 @@ MikroTik
 Brackets & Accessories 7
 Ruijie/Reyee
 Accessories 2
-Deals & New Arrivals Shop all Deals & New Arrivals 42
-New Arrivals 12
-Deals and Clearance Items 26
+Deals & New Arrivals Shop all Deals & New Arrivals 50
+New Arrivals 15
+Deals and Clearance Items 31
 Software 4
 Brands
 AJAX
@@ -312,6 +312,7 @@ GOLF
 MikroTik
 Mimosa
 Optcore
+Patchbox
 Reolink
 Reyee / Ruijie
 Tenda
@@ -339,8 +340,8 @@ Cudy USB Adapters 2 products
 Cudy Switches 14 products
 Shop All Cudy Products
 DTECH HDMI Extenders 6 products
-DTECH HDMI Cables 7 products
-DTECH HDMI Fibre Cables 4 products
+DTECH HDMI Cables 2 products
+DTECH HDMI Fibre Cables 3 products
 DTECH HDMI Adapters 3 products
 DTECH HDMI Splitters 3 products
 DTECH HDMI Convertors 3 products
@@ -378,6 +379,7 @@ Fiber Flyleads 7 products
 DACs 5 products
 SFP Modules 11 products
 Shop All Optcore Products
+Shop All Patchbox Products
 Reolink WiFi Cameras 18 products
 Reolink PoE Cameras 20 products
 Reolink Home Hub 1 products
@@ -539,5 +541,4 @@ UltraLAN
 Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
-Network Cabinets & Racks 32
-Cabinet Accessor
+Network Cabine

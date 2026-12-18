@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,10 +546,10 @@ See all
 
 -35%
 New
-Hikvision DS-KC9570-WTE1/S HikVision Android 14 Video Intercom Tablet: 10,1-inch IPS touch display, Real Talk Anytime,…
-€700.35
-€1,077.47
-Monitors
+Optex SIP-AT SIP Optex, SIP-AT SIP series Alignments toolkit, inc AWT-3, AVF-1, plate, area set Subgrupo Detección…
+€305.04
+€469.30
+Wired detectors
 
 
 
@@ -558,148 +558,93 @@ Monitors
 Add to cart
 -35%
 New
-Vsol VSOL-V8601C-P - Funcionamiento pasivo sin consumo de energía, Filtro…
-€13.02
-€20.04
-CCTV IP
+DEM-1377 Smoke suction tubing for fire detection…
+€83.44
+€128.37
+Extintion
 More information
 -35%
 New
-UPS-UDC-BC72T-BATTERY-PACK - Armario de12x baterías (no instaladas) para SAIs,…
-€425.10
-€654.01
-Batteries
+Honeywell C016-E1-K1I-KPD9 Honeywell Galaxy Flex+ Hybrid Alarm…
+€963.65
+€1,482.54
+Honeywell
 More information
 -35%
 New
-UPS-UDC-BC72RT-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
-€434.15
-€667.92
-Batteries
+Texecom HAE-0001 Texecom replacement internal power supply for…
+€64.76
+€99.63
+home
 More information
 -35%
 New
-UPS-UDC-BC48T-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
-€307.52
-€473.11
-Batteries
+Morley-IAS 5000.00.003 Morley-IAS motherboard for analog fire…
+€294.09
+€452.44
+Accessories
 More information
 -35%
 New
-UPS-UDC-BC48RT-BATTERY-PACK - Armario de 8x baterías (no instaladas) para SAIs,…
-€325.61
-€500.94
-Batteries
+Visonic MC-302 E PG+ P8M0 VISONIC
+€45.60
+€70.16
+Intrusion /Alarms
 More information
+New
+Western Digital Ultrastar DC HC580 22TB SATA 512MB
+€1,409.80
+Hard drives
+
+
+
+
+
+Add to cart
 -35%
 New
-UPS-UDC-BC24T-BATTERY-PACK - Armario de 4x baterías (no instaladas) para SAIs,…
-€189.94
-€292.22
-Batteries
-More information
+LAIA CTC-410 The C-Pro 4K 10X is the PTZ camera designed for those who need professional results…
+€1,291.59
+€1,987.06
+Ptz/Motorized
+
+
+
+
+
+Add to cart
 -35%
 New
-UPS-MP-RT-6K-ES - SAI Online rack/torre 4U, Potencia 6000VA/6000W, 5x…
-€1,338.62
-€2,059.42
-UPS
-More information
+Veracity VLT-SFP-GC LIGHTSPAN SFP Gigabit copper Ethernet to fibre converter using SFP modules and POE…
+€339.18
+€521.81
+Transceivers / converters
+
+
+
+
+
+Add to cart
 -35%
 New
-UPS-MP-RT-6K-EH - SAI Online rack/torre 2U, Potencia 6000VA/10000W, 5x…
-€994.92
-€1,530.65
-UPS
-More information
--35%
-New
-UPS-MP-RT-10K-ES - SAI Online rack/torre 4U, Potencia 10000VA/10000W, 5x…
-€1,628.06
-€2,504.70
-UPS
-More information
+Ubiquiti UVC-G6-MINI-DOME-W UniFi G6 Mini Dome White
+€554.21
+€852.63
+IP Cameras
+
+
+
+
+
+Add to cart
 Featured products
 See all
 
 
--35%
-Hikvision DS-PDP15P-EG2-WE PIR detector via radio of the AX PRO…
-€45.91
-€70.63
-Intrusion /Alarms
-
-
-
-
-
-Add to cart
--35%
-Pyronix Hikvision KX15DTAM Pyronix dual technology detector with…
-€47.10
-€72.47
-Barriers
-
-
-
-
-
-Add to cart
--35%
-Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
-€41.15
-€63.31
-Magellan
-
-
-
-
-
-Add to cart
--35%
-X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
-€104.92
-€161.41
-Fire
-
-
-
-
-
-Add to cart
--35%
-Risco RWX332KF800B Panda Grade 2 4-button two-way radio remote control Risco
-€34.55
-€53.16
-Accessories
-
-
-
-
-
-Add to cart
--35%
-Sib SF-AC109-WIFI - Standalone access control, Access by EM card, PIN and…
-€53.80
-€82.76
-Access Controls
-
-
-
-
-
-Add to cart
-Comelit CR7721 HANDS-FREE CHRONOS MONITOR 4.3. 2 WIRE
-€148.50
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
-Golmar Spare T-540 PLUS SE phone
-€39.49
+-28%
+Golmar Spare CAR SOUL Front cover Soul
+€40.08
+€55.66
 Spare parts
 
 
@@ -707,8 +652,8 @@ Spare parts
 
 
 Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
+Viark SAT Full HD DVB-S2 H.265 HEVC satellite receiver
+€135.00
 Satellite
 
 
@@ -716,11 +661,72 @@ Satellite
 
 
 Add to cart
+Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
+€195.29
+Accessories plates
+
+
+
+
+
+Add to cart
 -35%
-Vicohome CQ1 - IP camera 3Mpx VicoHome Wifi battery powered, PT…
-€70.30
-€108.15
-Consumer IP Cameras
+Visonic LTE 868 VISONIC. LTE 868 cellular communication module.
+€200.18
+€307.97
+Intrusion /Alarms
+
+
+
+
+
+Add to cart
+-45%
+Bticino 346870. Video amplifier, for video installations with non-twisted cable and small section, where the…
+€67.92
+€123.49
+Accessories
+More information
+-35%
+Kidde commercial DP721RTA 700 series conventional multidetector…
+€52.55
+€80.84
+Detectors
+More information
+-35%
+Risco RWX73M86800D Magnetic contact and transmitter via…
+€43.68
+€67.20
+Risco
+
+
+
+
+
+Add to cart
+Auta 749701 KIT KF-1 portero electronico compact08 S/AP
+€64.53
+Intercom kits
+
+
+
+
+
+Add to cart
+Comelit 2608 BASIC TELEPHONE SYSTEM SIMPLEBUS STYLE SERIES
+€48.90
+Telephones
+
+
+
+
+
+Add to cart
+-35%
+Hochiki ALN-EN(WHT) - Analog photoelectric smoke sensor, Twin LEDs allow a…
+€39.55
+€60.84
+Detectors
 
 
 
@@ -857,4 +863,6 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred lan
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
+(Check all)
+(

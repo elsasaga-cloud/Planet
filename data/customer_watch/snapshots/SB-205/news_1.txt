@@ -1,4 +1,4 @@
-# SB-205 barox.de · news_1 · https://www.barox.ch/en-us/news/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-205 barox.de · news_1 · https://www.barox.ch/en-us/news/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 News | barox.ch
 Support
 Contact
@@ -46,6 +46,10 @@ All
 Event
 Products
 The company
+Products | 17.12.2026
+xNMS 1.1 is here – now with integrated backup and firmware management
+The newly released version 1.1 adds important features to the xNMS network management software, making it even easier to operate and manage network infrastructures.
+LEARN MORE
 The company | 30.11.2026
 Our Office Hours During the Holidays
 As the Christmas season approaches, an eventful year is drawing to a close for us. We will therefore take a short break over the holidays to recharge for the new year.
@@ -216,8 +220,4 @@ On May 16, 2024, the international KRITIS-Tage 2024 event series made its way to
 LEARN MORE
 Products | 19.04.2024
 New Light Core Switch for Structured Networks with High Data Load
-With the RY-LGSO38-10, barox introduces a managed multi-gigabit Switch that centrally connects multiple subnetworks thanks to its continuous 10Gb capability. The RY-LGSO38-10 was developed to meet the increasing bandwidth requirements of modern video-over-IP and video streaming applications.
-LEARN MORE
-Products | 05.04.2024
-Geutebrück and Barox – Excellence Together
-The new Geutebrück integration brochure highlights the key factors for ensuring a robust and highly secure netw
+With the RY-LGSO38-10, barox introduces a managed multi-gigabit Switch that centrally connects multiple subnetworks thanks to its continuous 10Gb capability. The RY-LGSO38-10 was developed to meet the increasing 

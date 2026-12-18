@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-18T08:30:24Z · HTTP 200
 2026-12-16T14:00:35+00:00	PLC'ye Uzaktan Erişim Nedir? Program Evden Açılabilir mi?	https://www.youtube.com/shorts/V7c22Ozxxcs
 2026-12-14T18:00:12+00:00	PLC Nasıl Seçilir? Önce Hangi Üç Şeye Bakılır?	https://www.youtube.com/shorts/XjOkjqwnSp0
 2026-12-12T18:00:27+00:00	PLC Programı Nasıl Yedeklenir? Hangi Dosya Gerçek Yedektir?	https://www.youtube.com/shorts/X8NFwnqvrPY

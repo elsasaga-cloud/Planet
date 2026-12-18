@@ -1,4 +1,5 @@
-# SB-409 xlrsecurity.com · feed_auto · https://www.xlrsecurity.com/feed/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-409 xlrsecurity.com · feed_auto · https://www.xlrsecurity.com/feed/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+Thu, 17 Dec 2026 22:56:39 +0000	How To Replace a Damaged RJ45 Connector on a Security Camera	https://www.xlrsecurity.com/blog/how-to-replace-a-damaged-rj45-connector-on-a-security-camera/
 Mon, 04 May 2026 17:49:36 +0000	Introducing Lysora – Powerful & Cost-effective Networking Equipment	https://www.xlrsecurity.com/blog/introducing-lysora-powerful-cost-effective-networking-equipment/
 Wed, 04 Feb 2026 20:34:34 +0000	MZE Door Controls – Manufacturer of Quality Push Buttons & Switches	https://www.xlrsecurity.com/blog/mze-door-controls-manufacturer-of-quality-push-buttons-switches/
 Fri, 08 Aug 2025 16:41:30 +0000	How to Capture License Plates with Uniview’s 8MP OwlView Plus	https://www.xlrsecurity.com/blog/how-to-capture-license-plates-with-univiews-8mp-owlview-plus/
@@ -8,4 +9,3 @@ Tue, 12 Nov 2024 03:29:35 +0000	How To Setup a Reyee Wi-Fi AP (two methods)	http
 Wed, 11 Sep 2024 20:39:26 +0000	How Long Do Security Cameras Typically Last?	https://www.xlrsecurity.com/blog/how-long-do-security-cameras-typically-last/
 Sun, 28 Jul 2024 23:40:31 +0000	Reyee P2P Wireless Bridge Connects Two Buildings in Toronto	https://www.xlrsecurity.com/blog/reyee-p2p-wireless-bridge-connects-two-buildings-in-toronto/
 Mon, 15 Jul 2024 18:20:57 +0000	Uniview’s Wise-ISP camera has the best low-light performance we’ve seen	https://www.xlrsecurity.com/blog/univiews-wise-isp-camera-has-the-best-low-light-performance-weve-seen/
-Mon, 24 Jun 2024 14:31:26 +0000	Should I Use an SSD or HDD inside an NVR?	https://www.xlrsecurity.com/blog/should-i-use-an-ssd-or-hdd-inside-an-nvr/

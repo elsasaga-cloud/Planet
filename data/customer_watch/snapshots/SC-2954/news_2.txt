@@ -1,4 +1,4 @@
-# SC-2954 videcon.co.uk · news_2 · https://videcon.co.uk/news/vms-projects-delivered-properly/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2954 videcon.co.uk · news_2 · https://videcon.co.uk/news/vms-projects-delivered-properly/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Network Optix | VMS Projects, Delivered Properly - Videcon
 Toggle menu
 +44 (0) 1924 528000
@@ -45,6 +45,7 @@ Wired
 Wireless
 Access Control
 All Access Control
+Accessories
 Cameras
 Demo Equipment
 Electronic Door Handles
@@ -60,13 +61,6 @@ Locking
 Power Supplies
 Transmitters
 Brands
-Accessories
-All Accessories
-Call Buttons
-Door Loops
-Exit Buttons
-Key Switches
-Other
 Clearance
 Support
 About Us

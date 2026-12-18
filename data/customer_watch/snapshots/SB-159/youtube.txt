@@ -1,4 +1,5 @@
-# SB-159 elmospa.com · youtube · https://www.youtube.com/c/Elmospa · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-159 elmospa.com · youtube · https://www.youtube.com/c/Elmospa · fetched 2026-12-18T08:30:24Z · HTTP 200
+2026-12-17T15:00:14+00:00	Nexya Connectors | Un’unica piattaforma, infinite possibilità	https://www.youtube.com/watch?v=9S6sNILvGcM
 2026-12-11T15:58:50+00:00	Tech Day Online 11-12	https://www.youtube.com/watch?v=ACcU0Zj70Bg
 2026-11-18T13:41:27+00:00	Nuova interfaccia e-Connect per la gestione TVCC	https://www.youtube.com/watch?v=vjVujC2Wh18
 2026-11-11T08:15:15+00:00	Nuovo speaker SPK-IP01	https://www.youtube.com/watch?v=xjwr9cA3tPM
@@ -13,4 +14,3 @@
 2025-01-23T13:54:18+00:00	Benvenuto in EL.MO.!	https://www.youtube.com/watch?v=4O-cht1MpoM
 2024-07-29T07:28:23+00:00	QHUBO - il nuovo hub per la sicurezza di casa!	https://www.youtube.com/watch?v=pV8OX2pSn7k
 2024-02-14T10:35:03+00:00	Telecamere notturne con tecnologia ZERO-L	https://www.youtube.com/watch?v=fYXQf5GnVQM
-2023-12-18T08:56:30+00:00	EL.MO. - QhubO: il nuovo HUB di casa EL.MO.!	https://www.youtube.com/watch?v=b10tEqoX5ls

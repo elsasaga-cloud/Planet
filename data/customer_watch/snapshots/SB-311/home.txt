@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -474,6 +474,12 @@ Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
 Akční cena Akční cena
+Kód: R9120324
+Do košíku
+Náhled
+19" propojovací panel pro 24 modulů keystone RJ-45
+447,60 Kč
+369,92 Kč bez DPH
 Kód: H1205
 Do košíku
 Náhled
@@ -613,4 +619,4 @@ Bude se televize vytvářet na míru?
 Společnost Google podala patentovou přihlášku týkající se koncepce vytváření individuálních video kanálů s využitím algoritmů umělé inteligence. Služba s názvem Google My Channel se na rozdíl od tradičních televizních a streamovacích platforem, kde si uživatel vybírá obsah z předem připravené knihovny, má umožnit generování obsahu přizpůsobeného konkrétnímu divákovi. Základem fungování bude kombinace mechanismů analýzy uživatelských preferencí, jazykových modelů a technologií generování obrazu ...
 Pokračovat ve čtení
 Devět kanálů RTV/SAT v jednom optickém vlákně.
-V hromadné instalaci RTV/SAT může jedna sada antén obsluhovat několik budov nebo schodišťových šachet. Na uvedeném schématu optický vysílač SIGNAL PRO TR-901 R69956 přenáší jedním monomodovým vláknem signály ze dvou satelitních pozic a signál televize a rozhlasu. Pasivní optický rozbočovač 1×4 A98864 rozděluje signál do čtyř větví. Na konci každé z nich přijímač REC-109 R69958 přehrává osm satelitních kanálů a jeden pozemní kanál pro potřeby místní kaskády
+V hromadné instalaci RTV/SAT může jedna sada antén obsluhovat několik budov nebo schodišťových šachet. Na uvedeném schématu optický vysílač SIGNAL PRO TR-901 R69956 přenáší jedním monomodovým vláknem signály ze dvou satelitních pozic a signál televize a rozhlasu. Pasivní optický rozbočovač 1×4 A98864 rozděluje signál do čtyř větví. Na konci každé z

@@ -1,11 +1,11 @@
-# SB-1011 binarteknik.se · home · https://binarteknik.se/sv/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1011 binarteknik.se · home · https://binarteknik.se/sv/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Industrielektronik och automation för proffs
 Välkommen till Binär Teknik
 B2B. Vi säljer endast till företag
 Log af
 Mitt Konto
 Log ind eller Registrer
-0,00 kr
+0,00 SEK
 Vi reserverar oss för prisändringar på grund av rörliga komponentpriser.
 Varor märkta " På väg in " visas med vägledande pris.
 Även för varor som är " Fysiskt i lager " kan priset ändras vid nästa leverans.
@@ -13,6 +13,7 @@ Ring oss nu
 042 14 10 85
 Skicka ett mejl till oss
 [email protected]
+SEK
 DKK
 EUR
 GBP
@@ -41,21 +42,21 @@ Vi erbjuder bland annat:
 - Professionellt stöd genom hela projektet
 Kontakta Oss
 32" IP66 TFT-skärm 6 sidor IP66-tät, optiskt bondad, PCAP-pekskärm, 1000 nits i rostfritt stål
-30 578,00 kr
-15U Tyst 19" rackskåp, 650 x 650 mm yttermått, tyst fläkt + digital temperaturkontroll, svart
-14 924,00 kr
-27" pekskärm med hög ljusstyrka, 1000 nits, IP65, HDMI/VGA/USB-C
-7 245,00 kr
-IP68 antibakteriellt silikontangentbord med Track Point - USB - LED-bakgrundsbelysning, nordisk teckenuppsättning
-836,00 kr
+48 925,00 SEK
 2 x 1-vägs digital I/O över single-mode eller multi-mode fiberkabel (simplex - 1 fiber) (torr kontakt)
-2 240,00 kr
-Wi-Fi 7 5100MBPS Dual Band Access Point, utomhus, externa antenner, PoE
-2 300,00 kr
-21,5" CPU I5, PCAP Panel PC FULL IP69K, SUS316/ASIS316 Rostfritt stål 250Nits eller 1500 nits version
-0,00 kr
+3 584,00 SEK
 15,6" bärbar dator, 12:e gen., Intel® Alder Lake-processor i5, TPM 2.0, RS232, 2xRJ45, 3xUSB 3.0, IP65 800 nit
-0,00 kr
+0,00 SEK
+15U Tyst 19" rackskåp, 650 x 650 mm yttermått, tyst fläkt + digital temperaturkontroll, svart
+23 878,00 SEK
+NVIDIA® Jetson AGX Orin™ AI inbyggd dator, 2x isolerad CAN-buss, NVIDIA Ampere™-arkitektur GPU med 56 tensorkärnor
+0,00 SEK
+21,5" CPU I5, PCAP Panel PC FULL IP69K, SUS316/ASIS316 Rostfritt stål 250Nits eller 1500 nits version
+0,00 SEK
+Wi-Fi 7 5100MBPS Dual Band Access Point, utomhus, externa antenner, PoE
+3 680,00 SEK
+13MP 4K Industrikamera Dual Band Wifi, PoE, Fast fokus med M12-linsfattning
+0,00 SEK
 Erfarenhet och expertis
 50+ års erfarenhet av tekniska lösningar och rådgivning.
 Kvalitetsprodukter
@@ -91,25 +92,25 @@ Från komponenter till kompletta lösningar hjälper vi er med teknisk rådgivni
 Skriv till oss
 Nya produkter
 Crimpverktyg för RJ10-, RJ11-, RJ12-, RJ45- och DEC-modulärkontakter med kabelavbitare och avisoleringsverktyg
-370,00 kr
+592,00 SEK
 Fjärrövervakningsenhet för miljö med Gigabit Ethernet, 4 analoga ingångar, CAN, 4 torrkontakter, 2 reläer, SD, USB
-3 434,00 kr
+5 494,00 SEK
 Vattenläckagedetekteringskabel 3 m, Gul, Seriekopplingsbar, Låsbara kontakter, -10°C till +80°C
-420,00 kr
+672,00 SEK
 Vattenläckagedetekteringskabel 10 m, gul, daisy chain-bar, låsbara kontakter, -10°C till +80°C
-830,00 kr
+1 328,00 SEK
 Vattenläckagedetekteringskabel 25 m, gul, daisy chain-bar, låsbara kontakter, -10°C till +80°C
-1 750,00 kr
+2 800,00 SEK
 Analog vattenläckagesensor för läckagedetekteringskabel, 2-ledare, 100 m max avstånd, -10 till +80°C
-465,00 kr
+744,00 SEK
 AC-strömtransduktor 50-500A, 0-5VDC utgång, Open-Loop, -10°C till +80°C
 Ring 042 14 10 85 för pris
 Fanless industriell mini-PC Intel Core i3-1215U, 3 x HDMI, 3 x 2.5G LAN, 2 x COM, DDR5, 12VDC, Barebone
 Ring 042 14 10 85 för pris
 Dome-nätverkskamera 8MP, IR 40 m, motoriserad varifokal 2.7-13.5 mm, IP67/IK10
-2 200,00 kr
+3 520,00 SEK
 Bullet-nätverkskamera 8MP, IR 30 m, fast lins 2.8 mm, IP67
-1 830,00 kr
+2 928,00 SEK
 Leverans
 Försäljnings och leveransvillkor
 Om oss

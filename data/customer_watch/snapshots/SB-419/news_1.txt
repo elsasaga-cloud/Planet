@@ -1,4 +1,4 @@
-# SB-419 avproglobal.com · news_1 · https://www.avproglobal.com/blogs/news · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-419 avproglobal.com · news_1 · https://www.avproglobal.com/blogs/news · fetched 2026-12-18T08:30:24Z · HTTP 200
 News
 – AVPro Global
 AVPro Edge
@@ -106,6 +106,11 @@ ThenAudio
 AVPro Global
 All
 News
+December 17 2026 ,
+by Steve Chase
+RTI Adds Native Integration for AVA Cinema Remote Dynamic Keypad
+RTI, a global leader in control and automation solutions, has announced the addition of native integration for AVA Cinema Remote’s Dynamic Keypad, responding to strong...
+Read more
 December 11 2026 ,
 by Ashley Stuntebeck
 AVPro Edge Best-In-Class Long-Distance 4K HDMI™ Extension
@@ -176,12 +181,7 @@ by Steve Chase
 Estadio Banorte - Every Screen Alive.
 A legendary venue, reimagined for the modern fan.AVPro worked alongside our partners to deliver this solution to the people of Mexico City and to the...
 Read more
-March 13 2026 ,
-by Ashley Stuntebeck
-Meet the Team Behind the Support: Customer Success Coordinators
-At AVPro, we believe a great product experience starts long before a box ships and continues well after it arrives. It starts with the people...
-Read more
-15 out of 618 Blog posts
+15 out of 619 Blog posts
 1
 2
 …

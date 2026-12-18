@@ -1,4 +1,4 @@
-# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 2024-10-02	https://www.sisegusa.com/catalogo
 2026-12-11	https://www.sisegusa.com/contactus
 2026-12-15	https://www.sisegusa.com/home
@@ -49,12 +49,6 @@
 	https://www.sisegusa.com/shop/ppa-combo-pivo-analogo-i-0-65mts-1-ppa-e07161002-1-ppa-a16510-7976
 	https://www.sisegusa.com/shop/ppa-combo-pivo-analogo-i-1mt-1-ppa-e07161002-1-ppa-a16511-7978
 	https://www.sisegusa.com/shop/ppa-combo-pivo-analogo-i-1-5mts-1-ppa-e07161002-1-ppa-a16512-7977
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-d-0-65mts-1-ppa-e07194001-1-ppa-a16510-7982
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-d-1-5mts-1-ppa-e07194001-1-ppa-a16512-7983
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-d-1mt-1-ppa-e07194001-1-ppa-a16511-7984
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-i-1-5mts-1-ppa-e07194002-1-ppa-a16512-7986
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-i-0-65mts-1-ppa-e07194002-1-ppa-a16510-7985
-	https://www.sisegusa.com/shop/ppa-combo-pivo-jetflex-i-1mt-1-ppa-e07194002-1-ppa-a16511-7987
 	https://www.sisegusa.com/shop/pt-kit-phanter3-1-pt-com-vox500-1-pa-s-parlante-1-pa-sirena-4245
 	https://www.sisegusa.com/shop/combo-hy5-10-hy-pnc360s-10-ht-s-poc-vil-4303
 	https://www.sisegusa.com/shop/pt-hb-1000-1000-pt-hb-7965
@@ -81,8 +75,8 @@
 	https://www.sisegusa.com/shop/tp-eap723-access-point-tplink-omada-be5000-wifi-7-mu-mimo-multi-gigabit-8448
 	https://www.sisegusa.com/shop/hw-ap661-access-point-wifi-6-alta-densidad-de-techo-ax6600-huawei-10068
 	https://www.sisegusa.com/shop/hw-ap266-access-point-wifi-6-de-pared-ax3000-huawei-10062
-	https://www.sisegusa.com/shop/hw-ap361h-access-point-wifi-6-de-techo-ax1800-huawei-10627
 	https://www.sisegusa.com/shop/hw-ap361-access-point-wifi-6-de-techo-ax1800-huawei-10063
+	https://www.sisegusa.com/shop/hw-ap361h-access-point-wifi-6-de-techo-ax1800-huawei-10627
 	https://www.sisegusa.com/shop/hw-ap362e-access-point-wifi-6-de-techo-ax3000-huawei-10065
 	https://www.sisegusa.com/shop/hw-ap362h-access-point-wifi-6-de-techo-ax3000-huawei-10464
 	https://www.sisegusa.com/shop/hw-ap761-access-point-wifi-6-exterior-ax1800-huawei-10070
@@ -129,4 +123,11 @@
 	https://www.sisegusa.com/shop/hy-an0141h08-antena-vhf-de-12cm-para-radio-136-147mhz-1575mhz-3275
 	https://www.sisegusa.com/shop/hy-an0160h13-antena-vhf-de-15cm-para-radio-146-174mhz-3277
 	https://www.sisegusa.com/shop/hy-an0155h08-antena-vhf-de-20cm-para-radio-136-147mhz-1575mhz-3276
-	https://www.sisegusa.com/shop/zk-zkam10-esclavo-antena
+	https://www.sisegusa.com/shop/zk-zkam10-esclavo-antenas-antihurto-zk-am-esclava-3772
+	https://www.sisegusa.com/shop/zk-zkam10a-esclavo-antenas-antihurto-zk-am-esclava-acrilico-3774
+	https://www.sisegusa.com/shop/zk-zkam10-master-antenas-antihurto-zk-am-principal-3773
+	https://www.sisegusa.com/shop/zk-zkam10a-master-antenas-antihurto-zk-am-principal-acrilico-3775
+	https://www.sisegusa.com/shop/ds-isd-smg1118l-arco-detector-de-metales-18-zonas-3883
+	https://www.sisegusa.com/shop/zk-d2180-arco-detector-de-metales-18-zonas-2966
+	https://www.sisegusa.com/shop/hy-ncn031-arnes-de-pecho-para-bodycam-4228
+	https://www.sisegusa.com/sh

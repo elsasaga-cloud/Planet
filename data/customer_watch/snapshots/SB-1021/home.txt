@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -61,11 +61,11 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5145)
-Wszystkie 5145
+Światłowody (5147)
+Wszystkie 5147
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1030
-Patchcordy światłowodowe 1350
+Patchcordy światłowodowe 1352
 Pigtaile światłowodowe 119
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 386
 Adaptery światłowodowe 129
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2338)
-Wszystkie 2338
+Zasilanie (2341)
+Wszystkie 2341
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 598
+Zasilacze impulsowe 601
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -245,21 +245,21 @@ Wszystkie 66
 Komputer i biuro (15)
 Wszystkie 15
 Produkty ergonomiczne 15
-Komputery, serwery i storage (256)
-Wszystkie 256
+Komputery, serwery i storage (258)
+Wszystkie 258
 Komputery 1
 Karty pamięci 5
 Akcesoria 11
 Licencje 12
 Pamięci RAM 6
 Dyski twarde 74
-Dyski sieciowe NAS 147
-Inteligentny dom (545)
-Wszystkie 545
+Dyski sieciowe NAS 149
+Inteligentny dom (546)
+Wszystkie 546
 Dzwonki i wideodzwonki Smart 9
 Monitoring Smart 82
 Sterowanie ogrzewaniem 13
-Kontrolery i przekaźniki Smart 157
+Kontrolery i przekaźniki Smart 158
 Czujniki Smart 51
 Oświetlenie Smart 184
 Gniazda Smart Plug 35
@@ -278,6 +278,21 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
+NAS UGREEN NASync DXP6800 Ultra serwer 6-kieszeniowy 2x 10GbE
+5784.5 zł netto
+Do koszyka
+NAS UGREEN NASync DXP4800 Pro serwer 4-zatokowy 10GbE
+2869.25 zł netto
+Do koszyka
+MEAN WELL ELG-150-54A-3Y zasilacz LED 54 V 151,2 W
+146.69 zł netto
+Do koszyka
+Moduł OXT Mini Przekaźnik beznapięciowy AC 230V DC 5V 12-48V ZigBee TUYA
+48.42 zł netto
+Do koszyka
+Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 5M 3.0mm LSZH
+26.43 zł netto
+Do koszyka
 MEAN WELL ELG-150-54A zasilacz LED 54 V 151,2 W
 146.69 zł netto
 Do koszyka
@@ -286,21 +301,6 @@ MEAN WELL ELG-150-48DA-3Y zasilacz LED 48 V 150,2 W DALI
 Do koszyka
 Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 2M 3.0mm LSZH
 18.7 zł netto
-Do koszyka
-Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 1M 3.0mm TURQUOISE LSZH
-17 zł netto
-Do koszyka
-MEAN WELL ELG-150-24DA-3Y zasilacz LED 24 V 150 W DALI
-191.19 zł netto
-Do koszyka
-TP-Link Omada ES206XPP-M2 przełącznik 5 portów 2,5G PoE++ i SFP+ 10G
-678.04 zł netto
-Do koszyka
-MEAN WELL ELG-100-48DA-3Y zasilacz LED 48 V 96 W DALI
-178.31 zł netto
-Do koszyka
-MEAN WELL ELG-100-48A-3Y zasilacz LED 48 V 96 W 2 A
-152.55 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

@@ -1,4 +1,4 @@
-# SB-085 DIGI Group · news_2 · https://thorbroadcast.com/articles · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-085 DIGI Group · news_2 · https://thorbroadcast.com/articles · fetched 2026-12-18T08:30:24Z · HTTP 200
 Broadcast Engineering Guides & Articles - Thor Broadcast
 Search Type
 By Name
@@ -157,6 +157,9 @@ Always verify the applicable spectrum regulations and legal requirements before 
 FCC Licensing
 and
 FCC Equipment Authorization – RF Device .
+How to Distribute 12 HDMI Channels to 48 Televisions Using Digital QAM Modulators - A Real-World Application Case Study
+Learn how to distribute 12 HDMI channels to 48 TVs using QAM modulators, RF splitters, coaxial cables, and an interactive RF calculator.
+Read Full Article
 GPS Re-Radiation Over Fiber: Distributing GPS L1, L2 and L5 Signals to 14 Remote Locations
 Learn how Thor Fiber designed a GPS-over-fiber solution to distribute L1, L2 and L5 signals to 14 remote locations using a 4-channel transmitter and optical splitters.
 Read Full Article
@@ -207,9 +210,6 @@ Learn how to transport multiple 3G-SDI video feeds over 30 km single-mode fiber 
 Read Full Article
 Health Club TV Distribution System Using HDMI to QAM Modulators Over Coax
 Build a reliable health club TV distribution system with HDMI to QAM/ATSC modulators, coax RF distribution, amplifiers, and meters.
-Read Full Article
-Prison and Correctional Facility RF TV Distribution Over Fiber
-Thor Broadcast RF over Fiber systems help prisons and correctional facilities distribute CATV, MATV, analog, or QAM TV channels to multiple buildings using fiber while keeping existing coax wiring.
 Read Full Article
 1
 2

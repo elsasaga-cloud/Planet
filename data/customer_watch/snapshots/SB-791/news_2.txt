@@ -1,4 +1,4 @@
-# SB-791 wachendorff-prozesstechnik.de · news_2 · https://www.wachendorff-prozesstechnik.de/newsletter-wp/newsletter-aktuell/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-791 wachendorff-prozesstechnik.de · news_2 · https://www.wachendorff-prozesstechnik.de/newsletter-wp/newsletter-aktuell/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Newsletter aktuell
 Wachendorff Unternehmen Wachendorff-Gruppe
 Unternehmenswerte: R O S E
@@ -103,6 +103,8 @@ CONTROL - Panel-PC Intel Core
 STAINLESS - Panel-PC Intel Celeron
 STAINLESS - Panel-PC Intel Core
 CONTROL - Displays
+Produkte PanelMate
+Mini-Box-PC
 APLEX
 AUHMI-1 - Displays Aluminium
 AUHMI-8B - Intel Celeron J6412
@@ -141,6 +143,8 @@ Industrie Displays
 Informationen zu WACHENDORFF MATCH Produkten
 Panel-PC
 Displays
+Informationen zu PanelMate
+Box-PC
 Informationen zu APLEX Produkten
 Panel-PC
 Box-PC

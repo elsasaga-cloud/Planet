@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,11 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+RoCE con MikroTik: qué necesita la red de un clúster NVIDIA DGX Spark
+17 de diciembre de 2026
+Tutorial
+Qué aporta RoCE sobre Ethernet y qué comprobar al interconectar equipos NVIDIA DGX Spark con MikroTik.
+Read More
 Grandstream GWN7823P: switch de capa 3 multigigabit con 720 W de PoE
 16 de diciembre de 2026
 Conoce
@@ -67,11 +72,6 @@ Yealink T74LTE ya en stock: telefonía de escritorio con 4G LTE
 30 de noviembre de 2026
 Conoce
 Ya disponible en Instant Byte el Yealink T74LTE, un teléfono de escritorio con Nano SIM, llamadas VoLTE, Wi-Fi 6 y Bluetooth 5.0 para despliegues profesionales flexibles.
-Read More
-Ya en stock: cámaras Ubiquiti G6 Edge Dome y G6 Edge Turret
-30 de noviembre de 2026
-Conoce
-Dos cámaras 4K para videovigilancia profesional ya disponibles en Instant Byte: G6 Edge Dome y G6 Edge Turret, con zoom óptico, visión nocturna IR y alimentación PoE+.
 Read More
 Paginación de entradas
 1
@@ -639,4 +639,7 @@ conectividad inalámbrica
 conector de fibra
 conexión
 conexión alta capacidad
-conexión eth
+conexión ethernet
+conexión inalámbrica
+conexion inalambrica
+conex

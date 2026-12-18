@@ -1,4 +1,4 @@
-# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-18T08:30:24Z · HTTP 200
 CCTV & Surveillance
 Skip to content
 Menu
@@ -504,7 +504,7 @@ BNC/DC (2)
 CAT 6 Cables (16)
 CCTV Mini Rack (4)
 CCTV Network Cable (3)
-CCTV Power Adapter (2)
+CCTV Power Adapter (3)
 Electric Rim Lock (1)
 EM Lock (1)
 Exit Button (3)
@@ -552,7 +552,7 @@ BNC/DC (2)
 CAT 6 Cables (16)
 CCTV Mini Rack (4)
 CCTV Network Cable (3)
-CCTV Power Adapter (2)
+CCTV Power Adapter (3)
 Electric Rim Lock (1)
 EM Lock (1)
 Exit Button (3)
@@ -581,11 +581,14 @@ Black
 Gray
 White
 Yellow
-95 products
+96 products
 *">
 Zeb Smart Cam 100
 Sale price ₹ 2,499.00
 Smart WiFi Cameras Smart WiFi | 2-way audio | Night Vision | 5 Meter IR Range
+Zeb PA125A
+Sale price ₹ 1,699.00
+CCTV Power Adapter DC 12V | 55W | Barrel pin | Overload protection
 New
 Zeb ACZLB01
 Sale price ₹ 1,899.00
@@ -659,9 +662,6 @@ CAT 6 Cables CAT 6 | 100 meter | UTP | PVC Insulation
 Zeb CVSK100
 Sale price ₹ 34,999.00
 Vehicle Surveillance 17.78 cm Display | IR Night Vision | Loop Recording | Parking Surveillance Mode
-Zeb 36CHV2S8TA8M
-Sale price ₹ 26,999.00
-NVR
 1 / 4
 Explore Collections
 Speakers

@@ -1,4 +1,4 @@
-# SB-347 avcomm.us · sitemap · https://www.avcomm.us/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-347 avcomm.us · sitemap · https://www.avcomm.us/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 	http://inc.avcomm.us/resource/linecard
 	http://inc.avcomm.us/profile/ranks_badges
 	http://inc.avcomm.us/profile/users
@@ -118,6 +118,7 @@
 	http://inc.avcomm.us/blog/solutions-11/industrial-ethernet-switch-virtualization-bvss-configuration-guide-44
 	http://inc.avcomm.us/blog/solutions-11/designing-data-diode-protection-strategies-for-industrial-network-isolation-43
 	http://inc.avcomm.us/blog/solutions-11/how-multi-configuration-methods-enhance-industrial-network-management-efficiency-41
+	http://inc.avcomm.us/blog/whitepaper-14/industrial-network-redundancy-erps-50-ms-class-ring-self-healing-65
 	http://inc.avcomm.us/blog/whitepaper-14/local-autonomous-wireless-robot-fleets-63
 	http://inc.avcomm.us/blog/case-studies-1
 	http://inc.avcomm.us/blog/comparison-12
@@ -176,6 +177,4 @@
 	http://inc.avcomm.us/shop/4003gxe-st-15-2005
 	http://inc.avcomm.us/shop/4003gxe-st-15-ac-2013
 	http://inc.avcomm.us/shop/4003gxe-st-15-hv-2021
-	http://inc.avcomm.us/shop/4003gxe-st-40-2007
-	http://inc.avcomm.us/shop/4003gxe-st-40-ac-2015
-	http://inc.avcomm.us/shop/4003gxe-
+	http://inc.avcomm.us

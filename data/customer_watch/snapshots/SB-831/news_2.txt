@@ -1,12 +1,14 @@
-# SB-831 actelis.com · news_2 · https://actelis.com/category/in-the-news/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-831 actelis.com · news_2 · https://actelis.com/category/in-the-news/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 In The News | Actelis Networks
 Skip to content
 [email protected]
+Happy Holidays from Actelis ▶ Watch
 My Actelis
-Log In
+Log Out
 Menu
+Happy Holidays from Actelis ▶ Watch
 My Actelis
-Log In
+Log Out
 Industries
 Intelligent Traffic Systems
 Anticipate & fast reaction to Incidents city-wide
@@ -151,6 +153,13 @@ In The News
 Home >
 Actelis News & Publications >
 In The News
+Thank you for a great year together
+As 2026 comes to a close, we want to thank our customers, partners and friends for another year of trust.
+This year, many of you didn’t just choose Actelis. You chose us again, with expansions, renewals and follow-on deployments across carriers, transportation, energy, government and remote communities. That continued confidence is the strongest connection we have.
+Continue Reading »
+Major North American Railway Renews Software License and Support Agreement with Actelis Networks for Three Years
+SUNNYVALE, Calif., Dec. 16, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that a major North American railway operator has renewed its license to Actelis’ Meta-Assist Element Management System (EMS), together with maintenance and support for its Actelis equipment, for three years through the end of 2029. The renewal is valued at approximately $0.4 million. Running through 2029 and valued at approximately $0.4 million, the contract adds to the Company’s focus on more recurring, high-margin software and services revenues across its installed base with cybersecurity in mind The railway uses
+Continue Reading »
 Actelis Networks Secures Two-Year Hardware and Software Support Contract for UK Motorways Network
 SUNNYVALE, Calif., Nov. 25, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that it has secured a new two-year support and maintenance contract for the hardware and software underpinning the Actelis hybrid networking systems running the UK’s national motorways network. Two-year renewal covers hardware, software and Meta-Assist EMS support and maintenance relied on for the day-to-day operation of the UK’s motorways network The contract extends Actelis’ multi-year support of the digital infrastructure behind England’s motorway network, in partnership with its long-time partner Kenton. The Actelis hardware connects more than 36,000
 Continue Reading »
@@ -165,12 +174,6 @@ SUNNYVALE, Calif, June 23, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTC
 Continue Reading »
 Actelis Networks Continues Momentum in Washington, D.C. Department of Transportation as Modernization Expands
 SUNNYVALE, Calif., May 07, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTCQB: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that it has received multiple follow-on orders in the first four months of 2026 for the Washington, D.C. Department of Transportation (“DDOT”), continuing the multi-year expansion of Actelis’ deployment across the nation’s capital intelligent transportation systems (“ITS”) infrastructure. Multiple follow-on orders received in 2026 to date reflect both deepening of Actelis’ footprint within DDOT’s intelligent transportation systems infrastructure The continued order activity builds on a deployment that began with the foundational modernization order announced in May 2024 and
-Continue Reading »
-Actelis Networks Secures New Order for Alaska State Department of Transportation Intelligent Transportation System Project
-Sunnyvale, Calif., April 23, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTC: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that it has received an order to supply its hybrid fiber-copper networking solution for an intelligent transportation system (“ITS”) project for the Alaska State Department of Transportation. The order, placed through one of Actelis’ long-standing partners, supports the modernization of traffic signal and cabinet infrastructure in the Anchorage area. Deployment Further Extends the Company’s Growing Roster of U.S. State, County, and Municipal Transportation Agency Customers “Our growing list of U.S. state,county and municipal transportation customers includes the State
-Continue Reading »
-U.S. Air Force Successfully Deploys a Pilot with Actelis’ Technology to Modernize Mission Critical Networks Generating Over 85% Cost Savings Compared to SpaceX’s StarShield and 5G
-Sunnyvale, Calif., April 14, 2026 (GLOBE NEWSWIRE) — Actelis Networks, Inc. (OTC: ASNS) (“Actelis” or the “Company”), a market leader in cyber-hardened, rapid-deployment networking solutions for IoT and broadband applications, today announced that its hybrid-fiber Ethernet technology has been successfully deployed in a pilot by the U.S. Air Force (“USAF”) at an undisclosed base, delivering over 85% in combined upfront and recurring cost savings. Rapid Deployment Over Existing Infrastructure Positions Actelis as a Cost-Effective Solution for Mission-Critical Defense Networks The deployment supports mission-critical sensors in remote and hard-to-reach environments, where traditional approaches would have required new infrastructure buildouts, extended timelines, and substantially higher costs. These types of deployments are increasingly
 Continue Reading »
 Page 1
 Page 2

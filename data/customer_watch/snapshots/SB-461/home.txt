@@ -1,4 +1,4 @@
-# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-461 EMOS · home · https://www.emos.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 EMOS - drobné elektro pro vás | Nakupujte výhodně | EMOS
 Přeskočit na hlavní obsah
 Přeskočit na záhlaví
@@ -14,7 +14,7 @@ Prázdný
 Doprava zdarma. Na vše!
 Vyberte si kategorii
 Žárovky
-(277)
+(273)
 Svítilny a čelovky
 (109)
 LED osvětlení
@@ -24,7 +24,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(240)
+(239)
 Meteostanice a budíky
 (37)
 Váhy
@@ -71,7 +71,7 @@ Do objednáte, dnes odesíláme!
 Využijte dnes slevu
 Naše nabídka
 Žárovky
-(277)
+(273)
 Svítilny a čelovky
 (109)
 LED osvětlení
@@ -81,7 +81,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(240)
+(239)
 Meteostanice a budíky
 (37)
 Váhy
@@ -121,7 +121,7 @@ Chytrá domácnost EMOS GoSmart
 Jaro / léto
 (175)
 Žárovky
-(277)
+(273)
 Svítilny a čelovky
 (109)
 LED osvětlení
@@ -131,7 +131,7 @@ Reflektory
 Lampičky a drobné osvětlení
 (55)
 Vánoční osvětlení
-(240)
+(239)
 Meteostanice a budíky
 (37)
 Váhy

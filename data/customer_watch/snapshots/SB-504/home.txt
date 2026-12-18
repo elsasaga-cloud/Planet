@@ -1,4 +1,4 @@
-# SB-504 eltech.com.au · home · https://eltech.com.au/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-504 eltech.com.au · home · https://eltech.com.au/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Eltech - Wholesale Electrical Supplies Cables and Installation Data and Instrumentation Cables
 Power Cables
 Lugs and Ferrules
@@ -75,10 +75,6 @@ Meters
 Current Transformers
 1800 007 458
 0
-Brisbane – No Local Picks Ups
-Our Banyo warehouse will be closed for pick ups from 5.00pm Tuesday 15th December
-Delivery is still available for all Queensland orders
-Banyo will re-open at 8am Wednesday 6th January 2027.
 Happy Holidays
 Eltech will be closed from 4.30pm Friday 18th December
 We will re-open at 8am Wednesday 6th January 2027

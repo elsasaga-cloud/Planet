@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_2 · https://www.xlrsecurity.com/blog/how-far-can-a-ptz-camera-see/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-409 xlrsecurity.com · news_2 · https://www.xlrsecurity.com/blog/how-far-can-a-ptz-camera-see/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 How Far Can a PTZ Camera See? | XLR Security
 Skip to main content
 Skip to footer
@@ -37,8 +37,8 @@ Successful projects
 St. Norbert’s church E-Recycling depot 270,000 sqft warehouse (YouTube)
 Latest posts
 All posts
+How To Replace a Damaged RJ45 Connector on a Security Camera
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
-MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 YouTube Channel Gallery
 View All Blog Posts
 Support
@@ -109,15 +109,15 @@ Be sure to contact us if you have any questions regarding Uniview, especially if
 Jaeden Wiens
 Jaeden has been working in the CCTV industry since 2018. He started with technical support, then quickly moved into sales and marketing. When he’s not writing articles or optimizing the performance of his website, you can find him listening to music or practicing piano at home. You can follow him here on LinkedIn .
 You Might Also Like
-Create your own Cloud Video Backup (no monthly fees)
-Cloud storage is important for keeping your security footage safe – but it can be expensive. In this article, we…
-April 1, 2024
-How to Choose the Right Memory Card for Your Security Camera
-When selecting a microSD card for your security camera, it's import to choose one with the right speed, capacity, and…
-May 15, 2023
-Lorex vs Uniview 8MP Turret – Image Quality
-Lorex and Uniview are popular choices for security, but how does their image quality compare? We installed one camera from…
-December 8, 2023
+Dahua vs Uniview 8MP Turret – Image Quality
+We compared the image quality between an 8MP turret camera from Uniview and a similar camera from Dahua. Both cameras…
+October 3, 2023
+Thoughts on the Eufy and Wyze Vulnerabilities
+In November 2022, security researcher Paul Moore discovered a security vulnerability with Eufy cameras. This is a relatively easy vulnerability…
+December 4, 2022
+Reyee P2P Wireless Bridge Connects Two Buildings in Toronto
+A Reyee P2P bridge is installed outside an alleyway in the Distillery District. The device is used to bridge to…
+July 28, 2024
 Our Company
 About Us Contact Us Our Partners Warranty & Returns Uniview Distributor Information
 Blog Gallery FAQ Security Camera Installers My Account

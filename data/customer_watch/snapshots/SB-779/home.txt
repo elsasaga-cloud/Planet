@@ -1,7 +1,7 @@
-# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Shop4Power - Power Supply, Switches & Planet Ethernet Specialist
 Ga naar inhoud
-Morgen verzonden
+Voor besteld, vandaag verzonden
 Gratis verzending in NL vanaf € 150
 Verzending door de hele EU
 Prijzen tonen
@@ -131,9 +131,9 @@ Vraag een offerte aan
 340 Planet-artikelen op voorraad
 Exclusief Scodeno in de Benelux
 ± 2 weken als iets niet voorradig is
-VOLGENDE VERZENDING
-Morgen
-Bestel nu, wij verzenden de eerstvolgende werkdag.
+VANDAAG VERZONDEN
+Nog 5u 35m
+Bestel voor , dan verzenden we vandaag nog.
 Op een werkdag vóór uur besteld, verzenden we dezelfde dag nog.
 Na uur of in het weekend verzenden we de volgende werkdag.
 Scodeno industriële switches Robuust, betaalbaar en een sterk alternatief voor Planet.
@@ -174,10 +174,13 @@ Planet POE-2400
 Planet FSD-2405
 € 29,00 excl. btw € 35,09 incl. btw In winkelwagen
 Nieuw binnen
-Cellpower CP2.9-12
+Planet DC power supply 48V 960
 Bekijk nieuwe producten
 Populair bij installateurs
 Alle Planet producten
+Op voorraad (1)
+Planet DC power supply 48V 960
+€ 279,00 excl. btw € 337,59 incl. btw +
 Op voorraad (16)
 Cellpower CP2.9-12
 € 16,50 excl. btw € 19,97 incl. btw +
@@ -187,9 +190,6 @@ Cellpower CPW270-12 - gebruikt
 Op voorraad
 PBQ LF64-24 LiFePo4 64Ah 24V batterij
 € 940,00 excl. btw € 1.137,40 incl. btw +
-Op voorraad
-PBQ LF400-12 LiFePo4 400Ah 12V batterij
-€ 1.230,00 excl. btw € 1.488,30 incl. btw +
 Accu-keuzehulp
 Welke accu heb je nodig?
 Kies je toepassing en, waar dat helpt, de spanning. Twijfel je? Stuur ons een chatbericht, we denken graag mee.
@@ -264,7 +264,7 @@ Ja. Op de homepage zoekt u een Wetac- of Intercel-nummer. U komt bij de opvolger
 Planet specialist Hoge voorraden, dus geen lange levertijden zoals elders.
 Scodeno exclusief Wij zijn de enige Scodeno-leverancier in de Benelux.
 Snel geleverd Op een werkdag vóór uur besteld, verzenden we dezelfde dag nog. Na uur of in het weekend verzenden we de volgende werkdag.
-Kiyoh 8,8 van 10 1.320 reviews 8,8 van 10 1.320 reviews
+Kiyoh 8,8 van 10 1.321 reviews 8,8 van 10 1.321 reviews
 Blijf op de hoogte
 Nieuwe producten en aanbiedingen, maximaal één mail per maand.
 E-mailadres
@@ -293,6 +293,14 @@ Telefoon
 E-mail
 info@shop4power.nl
 Herroeping bestelling
-Eigenaar Frans Maas Kiyoh 8,8 van 10 1.320 reviews 8,8 van 10 1.320 reviews
+Eigenaar Frans Maas Kiyoh 8,8 van 10 1.321 reviews 8,8 van 10 1.321 reviews
 Chat met ons
 Bel voor advies
+Mededeling
+Kerstdagen en prijswijziging
+Van 24 december t/m 3 januari zijn we alleen per e-mail bereikbaar, met een beperkte bezetting: info@shop4power.nl
+Bestellingen worden wel verwerkt en verzonden. Batterijen en accu's met een capaciteit groter dan 20 Ah worden pas in januari weer verzonden.
+Per 1 januari stijgen de prijzen van de accu's:
+Lood-batterijen, lood-zuur, lood-gel en lood-carbon 5%
+Alle lithiumproducten 6,5%
+Begrepen

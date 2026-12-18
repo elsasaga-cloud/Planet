@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Přihlášení
@@ -129,8 +129,8 @@ Solární svítidla exteriérová
 Svítidla s krytím IP65
 Příslušenství a náhradní díly pro exteriérová svítidla
 Interiérová svítidla
-Bodová svítidla interiérová
 Dle místnosti
+Bodová svítidla interiérová
 Dětská interiérová svítidla
 Koupelnová interiérová svítidla
 Kuchyňská interiérová svítidla
@@ -145,6 +145,7 @@ Zápustná, vestavná interiérová svítidla
 Závěsná interiérová svítidla
 Ostatní interiérová svítidla
 Náhradní díly ke svítidlům
+Prokognitivní LED osvětlení
 Kancelářská svítidla
 Downlight svítidla
 Přisazená/závěsná svítidla
@@ -157,7 +158,6 @@ Eglo connect
 Immax Neo
 Ledvance
 Ostatní výrobci inteligentního osvětlení
-Prokognitivní LED osvětlení
 LED pásky a příslušenství
 LED pásky
 Napájecí zdroje LED pásky
@@ -295,19 +295,19 @@ Ochrana zraku
 Domovní spínače a zásuvky
 ABB spínače a zásuvky
 Přístroje
-Neo, Neo Tech ABB
 Zoni ABB
 Busch-axcent
 Levit, Levit M ABB
 Element ABB
-Další kategorie
 Time, Time Arbo ABB
+Další kategorie
 Tango ABB
 Swing, Swing L ABB
 Solo, Solo carat ABB
 Future linear ABB
 Classic ABB
 Decento ABB
+Neo, Neo Tech ABB
 Bezdrátové ovládání ABB
 Pohybová čidla ABB
 Přístroje do hořlavých podkladů
@@ -368,11 +368,11 @@ Asfora Schneider
 Cedar plus
 Merten Schneider
 Mureva Styl - IP55
-Sedna Schneider
 Sedna Design & Elements
+Sedna Schneider
 Další kategorie
-Nová Unica Schneider
 Unica Schneider
+Nová Unica Schneider
 Ostatní řady Schneider
 Mechanické časové spínače
 Šňůrové spínače
@@ -483,7 +483,6 @@ Chytré vytápění
 Chytré zabezpečení
 Centrální jednotky a startovací kity
 Příslušenství pro chytrou domácnost
-ABB-free@home
 Chytrá domácnost SOMFY
 Chytrá domácnost
 Vrata a brány
@@ -493,6 +492,7 @@ Chytrá domácnost TP-Link Tapo
 Kamery a zabezpečení
 Chytrá domácnost
 Robotické vysávání
+ABB-free@home
 Chytrá domácnost AQARA
 Chytré kamery
 Chytré osvětlení AQARA

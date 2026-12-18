@@ -1,4 +1,4 @@
-# SB-029 ETRADINGKOREA Co., Ltd · home · https://etradingkorea.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-029 ETRADINGKOREA Co., Ltd · home · https://etradingkorea.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 이트레이딩코리아
 인증서/시험성적서
 관리자에게 제공받은 비밀번호를 입력해주세요.
@@ -78,17 +78,6 @@ Q&A
 kor
 eng
 Top
-1. 테스트중입니다.
-2. 테스트중입니다.
-3. 테스트중입니다.
-4. 테스트중입니다.
-5. 테스트중입니다.
-6. 테스트중입니다.
-7. 테스트중입니다.테스트중입니다.
-8. 테스트중입니다.테스트중입니다.
-9. 테스트중입니다.테스트중입니다. 테스트중입니다.
-10. 테스트중입니다.테스트중입니다.
-11. 테스트중입니다.테스트중입니다.
 ■
 최고급 PREMIUM 3 rd
 Party 광 모듈
@@ -99,11 +88,11 @@ Party 광 모듈
 ◎ Vendor 별 코드 적용으로 정품과 동등한 호환성 제공 .
 ◎ 3rd Party 명령어 없이 사용 가능한 편리한 제품 .
 ◈ CISCO,HPE/Aruba,
-Dell/ EMC,Arista,Juniper,Alcatel , Fortinet 외
+Dell/ EMC,Arista,Juniper,Alcatel 외
 ◎ 폭
 넓은 제품 Line Up.
 ◈ 1G
-/ 2.5G / 10G / 25G/ 40G / 50G/ 100G / 200G / 400G OSFP
+/ 2.5G / 10G / 25G/ 40G / 50G/ 100G / 200G / 400G
 ◈ 1Core
 (BIDI), 2Core , Cooper SFP/SFP+
 ◈ DAC
@@ -173,6 +162,18 @@ Switch: 전원과
 ◎ 소형화된 디자인으로 다양한 산업 환경에 최적
 ◎ 장거리 전송에 강한 광 통신 지원 (최대 80km)
 ◎ 전원 이상, 링크 상태 표시 LED로 손쉬운 유지보수
+■ ETK 네트워크 스위치 조달 등록 물품
+○ 조달(나라장터)등록 광모듈, 네트워크 스위치
+○ 공공기관, 교육기관, 기업 현장까지 모두 OK
+○ ETK 고성능 네트워크 스위치 & 광모듈로 안정적인 인프라 구축
+○ ETK 광 모듈, 네트워크 스위치 – 지금 나라장터에서 확인하세요!
+○ 나라장터 종합쇼핑몰 검색 키워드: 나은정보
+○ 나라장터 종합쇼핑몰 (네트워크스위치/ 나은정보를 찾으세요)
+■ PoE+/PoE++ Injector / PoE Extendor
+◎ PoE 인젝터 : IEEE 802.3af/at/bt 지원.
+◎ PoE Extender.
+◈ 전력공급과 데이터통신을 하나의 케이블로 완성.
+◈ Extender사용으로 최장 1km까지 PoE 전원 공급.
 ■ ETK 서버 랜카드
 ◎ 기업서버 · 데이터센터 · 통신
 인프라에 최적화된 NIC 전문 공급 .
@@ -195,18 +196,6 @@ Cooper NIC 공급 .
 ◎ Global Vendor NIC Full Line‑up
 ◈ DELL
 · HPE · IBM · Intel · NVIDIA · Broadcom
-■ ETK 네트워크 스위치 조달 등록 물품
-○ 조달(나라장터)등록 광모듈, 네트워크 스위치
-○ 공공기관, 교육기관, 기업 현장까지 모두 OK
-○ ETK 고성능 네트워크 스위치 & 광모듈로 안정적인 인프라 구축
-○ ETK 광 모듈, 네트워크 스위치 – 지금 나라장터에서 확인하세요!
-○ 나라장터 종합쇼핑몰 검색 키워드: 나은정보
-○ 나라장터 종합쇼핑몰 (네트워크스위치/ 나은정보를 찾으세요)
-■ PoE+/PoE++ Injector / PoE Extendor
-◎ PoE 인젝터 : IEEE 802.3af/at/bt 지원.
-◎ PoE Extender.
-◈ 전력공급과 데이터통신을 하나의 케이블로 완성.
-◈ Extender사용으로 최장 1km까지 PoE 전원 공급.
 ■ ETK 네트워크 공사자재
 ◎ 케이블류 (Cables)
 ◈ 광 패치코드: 싱글모드(SMF),멀티모드(MMF), MPO 케이블

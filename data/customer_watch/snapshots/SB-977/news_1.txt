@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -348,60 +348,7 @@ Měřiče tloušťky laku ,
 Nářadí do dílny ,
 Endoskopické kamery ,
 Elektrická dmychadla
-Novinky IP kamery pre uzavretý televízny okruh
-Uzavretý televízny okruh Kamery 4v1
-Automatizácia brán a parkovísk Riadiace jednotky
-Automatizácia budov Aktuátor Iné
-Automatizácia budov Príslušenstvo Ostatné
-Pre Domov Iné
-Automatizácia budov Termostaty
-Automatizácia budov Ovládacie zariadenie Ovládač roliet
-Interkomové a videointerkomové systémy Prijímače Monitory
-Uzavreté televízne okruhy IP DVR
-Automatizácia brán a parkovísk Pohony posuvných brán
-Elektrické príslušenstvo Rozvádzače
-Uzavretý televízny okruh Držiaky/adaptéry na kamery
-Elektrické príslušenstvo Nadprúdové ističe Nadprúdové ističe AC
-Automatizácia budov Ovládač SSR relé
-Elektrické príslušenstvo Zariadenia na zvyškový prúd
-Automatizácia budov Central
-Elektrické príslušenstvo Iné
-Elektrické príslušenstvo Zvodiče prepätia Zvodiče prepätia AC
-Automatizácia budov Príslušenstvo Montážny prvok
-IR osvetľovače pre uzavretý televízny okruh
-Relé pre automatizáciu budov
-Poplachové systémy Poplachové súpravy
-Audio/video Iné
-Stmievače pre automatizáciu budov
-Napájacie meniče UPS
-Audio/video zosilňovače
-Uzavretý televízny okruh Iné
-Rackové skrine a skrinky
-Regálové skrine a skrinky Nástenné skrine
-Audio/video Priemyselné monitory
-Napájanie UPS
-Interkomové a videointerkomové systémy Montážne prvky Rámy
-Interkomové a videointerkomové systémy Montážne prvky Prístrešky
-Interkomové a videointerkomové systémy Dverové vstupné systémy Videointerkomové panely
-Interkomové a videovrátniky Dverové panely Moduly
-Uzavretý televízny okruh Rekordéry Rekordéry 5v1
-Zásuvky, zástrčky, montážne príslušenstvo Elektrické krabice na zapustenú montáž
-Automatizácia budov Ovládaná zásuvka pohonom
-Interkomové a videointerkomové systémy Prijímače Uniphone
-Automatizácia budov Iné
-Hardvér Prenosné počítače / notebooky
-Kontrola prístupu a riadiace jednotky T&A
-Interkomové a videotelefonní systémy Videotelefonní soupravy
-Kamerový systém Kamery IP kamery
-Napájení Stolní napájecí zdroje
-Kamerové systémy Kryty pro kamery
-Počítačové vybavení – notebooky
-Budovová automatizace Relé
-Budovová automatizace – detektory; budovová automatizace – magnetické detektory (kontaktrony)
-Ostatní zařízení pro automatizaci budov
-Napájení – AGM akumulátory
-Počítačové vybavení Pevné disky (HDD)
-Napájení Ostatní
+Novinky Napájení – Generátory
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -494,8 +441,42 @@ Dvoukanálové dálkové ovládání NICE ERA INTI2
 328,88 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 249,38 Kč
-OPTICKÝ KABEL DAC 12J
-16,34 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-300 Kč
-Baterie LR03 / A
+315 Kč
+Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
+60,42 Kč
+Signální svítilna SL9 3-fázový SCHELINGER
+133,01 Kč
+Adata Flash disk UV250 32GB USB2.0 Metal
+200,70 Kč
+Nabíjecí baterie R03 / AAA 1,5 V Xtar 750 mAh (krabička se 4 kusy) s ochranou
+287,50 Kč
+Baterie LR6 / AA Energizer Industrial (balení 10 ks)
+59,89 Kč
+Blog
+Výpis článků
+Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
+9.12.2026
+Prasklá hadice pračky, netěsnící spoj pod kuchyňským dřezem nebo porucha bojleru mohou způsobit rozsáhlé škody, zvlášť pokud k úniku vody dojde během ...
+Jak doplnit otevírání dveří nebo branky kódem a čipem
+13.11.2026
+Vracíte se domů s nákupem a místo hledání klíčů přiložíte čip nebo zadáte PIN. Pokud už máte u dveří či branky elektrický otvírač, nemusí taková změna...
+Kam umístit PIR čidlo a jak předejít falešným poplachům?
+13.10.2026
+Pohybové čidlo může být správně zapojené, a přesto nezachytit člověka procházejícího místností nebo naopak spouštět alarm bez zjevné příčiny. Problém ...
+Kam ukládat záznam z bezpečnostních kamer? SD karta, NVR a cloud v praxi
+9.10.2026
+Bezpečnostní kamera může mít kvalitní obraz, noční vidění i chytrou detekci pohybu. Pokud ale záznam po několika dnech zmizí nebo se k němu při výpadk...
+Wi-Fi zásuvka v praxi: co umí, kde dává smysl a kdy už je lepší jít do širší automatizace
+15.9.2026
+Chytrá zásuvka patří k nejjednodušším způsobům, jak začít s automatizací domácnosti. Zapojíte ji mezi běžnou zásuvku a spotřebič a můžete jeho provoz ...
+Domovní telefon, interkom nebo videotelefon: co zvolit pro dům, byt či firmu
+10.9.2026
+Zazvoní návštěva u branky. Chcete ji jen slyšet, vidět na displeji, otevřít jí dveře, nebo vše vyřídit z telefonu, i když právě nejste doma? Právě pod...
+Detektory plynu do domu, bytu i karavanu: jak vybrat správný typ a kam ho umístit
+12.8.2026
+Pod označením „detektor plynu“ se skrývá několik různých zařízení. Jiný senzor potřebujete pro únik zemního plynu, jiný může být určený pro propan-but...
+Jak vybrat detektor oxidu uhelnatého: kam ho umístit a na co si dát pozor
+6.8.2026
+Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může při nedokonalém spalování v plynovém kotli, karmě, krbu...
+Solární kamera nebo 

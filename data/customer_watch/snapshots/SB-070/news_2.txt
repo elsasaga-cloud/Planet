@@ -1,4 +1,4 @@
-# SB-070 neowine · news_2 · https://neowine.com/bbs/board.php?bo_table=neowine · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-070 neowine · news_2 · https://neowine.com/bbs/board.php?bo_table=neowine · fetched 2026-12-18T08:30:24Z · HTTP 200
 Press 1 페이지 | neowine
 Company Logo
 cha
@@ -48,18 +48,18 @@ Press 목록
 작성자
 45
 지디넷 | "스마트폰으로 번호판 0.1초내 판독"...네오와인, '누구차' 앱 개발
-9일 전
-52
+10일 전
+56
 neowine
 44
 보안뉴스 | 네오와인, 복제 방지 칩으로 대만 시장 공략 나서
 26.06.08
-839
+840
 neowine
 43
 전자신문 | 이효승 한국시스템반도체협동조합 이사장 “국방반도체, K팹리스 키우는 마중물”
 26.02.24
-1357
+1358
 neowine
 42
 전자신문 | 40나노 파운드리, 늦었지만 반드시 가야 할 길
@@ -119,7 +119,7 @@ neowine
 31
 KBS 홍사훈의 경제쇼 | 이효승, 왜 한국은 대만에 게임이 안될까? KBS 230412 방송
 23.04.17
-3637
+3638
 neowine
 열린 1 페이지
 2 페이지

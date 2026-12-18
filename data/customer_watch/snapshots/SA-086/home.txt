@@ -1,4 +1,4 @@
-# SA-086 Netaş Telekomünikasyon A.Ş.（伊斯坦布尔，BIST: NETAS，ZTE 控股） · home · https://netas.com.tr/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SA-086 Netaş Telekomünikasyon A.Ş.（伊斯坦布尔，BIST: NETAS，ZTE 控股） · home · https://netas.com.tr/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 NETAŞ - Bilgi ve İletişim Teknolojileri
 Kariyer
 İletişim
@@ -178,3 +178,4 @@ Veri Koruma Görevlisi
 KVKK Bilgilendirme
 Bilgi Toplumu Hizmetleri
 Netaş Bildirim Hattı
+Bu site wpml.org adresine bir geliştirme sitesi olarak kaydedilmiştir. remove this banner için bir üretim sitesi anahtarına geçin.

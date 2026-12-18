@@ -1,4 +1,4 @@
-# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Distributore di Tecnologie per la Sicurezza - Controllo Accessi
 Building Security Continuity
 info@gsginternational.com
@@ -83,17 +83,17 @@ Nasce STORIE DI ACCESSO, il video podcast di GSG International dedicato alle sfi
 Il Predictive QR Code® di Euklis conquista anche gli Stati Uniti: Concesso il brevetto in USA! 23 giugno 2026
 EUKLIS annuncia con orgoglio che il Predictive QR Code®, sistema di autenticazione predittiva per i...
 I nostri prodotti in Evidenza:
-KLIS IPCAM - 4K - USB
-Bullet Camera
+Klis MD - 5M - NOF
+Telecamera IP NDAA Compliant
 Scopri
-KBC Thrulink
-Unità VPN Crittografata - Trasmissione WAN Sicura
+Vidar ANPR
+La telecamera di lettura targhe con OCR a bordo
 Scopri
-KLIS IPCAM-5M-NOB
-Telecamera Bullet IP 5MP NDAA Compliant
+Einar
+Telecamera Einar ANPR per controllo accessi e parcheggi
 Scopri
-SECUREPARK®
-Mobile App di Gestione Parcheggi
+KLISD36X-IP-UDV-IR 500
+IR Speed Dome Camera
 Scopri
 EVENTI / CORSI
 Calendario Corsi Genetec Security Center 2026 20 gennaio 2026

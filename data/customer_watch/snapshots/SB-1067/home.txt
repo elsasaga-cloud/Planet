@@ -1,4 +1,4 @@
-# SB-1067 raytelsecurity.com · home · https://www.raytelsecurity.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1067 raytelsecurity.com · home · https://www.raytelsecurity.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Access Control and Door Entry Systems and Associated Products - Elvox - Soyal - Raytel | Raytel Security Systems
 This website uses cookies to provide you with a full set of features. For more information on our cookie usage see our Privacy Policy page. You consent to our cookies by continuing to use this site.
 OK
@@ -161,32 +161,6 @@ Details
 | Add to Compare
 Raytel AR-TAGK73/R Secure RFID Encrypted Tokens
 Encrypted 13.56Mhz RFID Read Only Access Control Tokens compatible with all Dual Band Soyal-Raytel encrypted readers and controllers.
-Details
-| Add to Compare
-RSS IP-MW7 - 7” Monitor with WFi
-Raytel IP Lite product family
-Call divert to mobile device
-7” Colour TFT 800 x 400 display
-1x RJ45 PoE connector
-Low profile Surface mount
-Speech and Lock touch buttons
-Details
-| Add to Compare
-RSS IP-PD Digital Dial IP Video Door Entry Panel
-Surface mounting
-1 RJ45 connector for power/data
-Built in colour camera
-Noise cancelling audio
-Keypad for coded access
-Built in RFID reader
-DDA audio annunciati...
-Details
-| Add to Compare
-RSS IP-Connect-PMS - IP Adapter with PoE Injector
-Creates a unique connection between devices up to 1.2GHz connection speed
-1-128 devices
-Links door entry station to monitor using existing mains cabling (IP Units only)
-Smart auto connect po...
 Details
 | Add to Compare
 Latest News

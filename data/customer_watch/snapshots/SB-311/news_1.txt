@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-311 dipolnet.cz · news_1 · https://www.dipolnet.cz/nove_produkty,items-news.htm · fetched 2026-12-18T08:30:24Z · HTTP 200
 Obchod, Nové produkty
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -507,6 +507,14 @@ Napište nám!
 Všechny
 Do košíku
 Náhled
+19" propojovací panel pro 24 modulů keystone RJ-45
+Křížový panel pro 19" rackové skříně s prostorem pro 24 modulů Keystone RJ-45. Umožňuje montáž stíněných i nestíněných modulů. Zadní police slouží k vedení a upevnění kabelů.
+• Montáž do 19" rackové skříně
+• 24 míst pro moduly Keystone RJ-45
+• Možnost montáže stíněných i nestíněných modulů
+• Ocelová skříň s černým práškovým nástřikem
+• Integrovaná zadní police pro uchycení kabelů
+• Uzemňovací vodič s okovým konektorem
 Kód: R9120324
 447,60 Kč
 369,92 Kč bez DPH
@@ -606,17 +614,4 @@ Do košíku
 Náhled
 Dahua IPC-HFW2449S-S-IL-0280B-S2 tube-type IP camera (4 Mpix, 2.8 mm, 0.006 lx, IR 30 m, white light 20 m)
 4 Mpix kamera ze základní řady. Je vybavena systémem inteligentní detekce pohybu SMD Plus, inteligentní perimetrickou ochranou a hybridním osvětlovačem.
-• Rozlišení 4 MPix
-• Objektiv s pevnou ohniskovou vzdáleností 2,8 mm
-• Technologie Starlight – vysoká citlivost
-• Hybridní osvětlovač s inteligentním přepínáním
-• Vestavěný mikrofon
-• Full-color – barevný obraz při slabém osvětlení
-• Inteligentní detekce pohybu SMD Plus (Smart Motion Detection Plus)
-• Inteligentní perimetrická ochrana
-• Vodotěsné pouzdro (IP67)
-• Možnost nahrávání na kartu microSD
-• Napájení DC 12 V nebo PoE (802.3af)
-Kód: Q0758
-6304,11 Kč
-5210,01 Kč bez DPH
+• Rozl

@@ -1,4 +1,10 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-18T08:30:24Z · HTTP 200
+2026-12-17T20:33:19+00:00	Odoo Market Anaylsis for the West Coast	https://www.youtube.com/watch?v=K-YaUKQgNKQ
+2026-12-17T19:15:39+00:00	Webinaire Odoo 20 - Optimisez votre gestion des stocks grâce à l’IA	https://www.youtube.com/watch?v=lFbeBtvmrLw
+2026-12-17T16:15:17+00:00	Odoo Quick Tips - Duplicate detection [Accounting]	https://www.youtube.com/watch?v=v0qy0xZZldo
+2026-12-17T14:31:03+00:00	Webinar / Le novità di Odoo 20: Punto vendita	https://www.youtube.com/watch?v=FqGpgOluTFE
+2026-12-17T14:13:46+00:00	The Odoo Christmas Show	https://www.youtube.com/watch?v=Jib1pYGVqqo
+2026-12-17T11:20:39+00:00	Odoo Insider - Live Q&A - Last 2026 session with Antoine🕺🏻	https://www.youtube.com/watch?v=-FItVtcI4ss
 2026-12-16T20:10:29+00:00	Webinar - Reinvent Your Accounting Firm and Manage Your Client Portfolio with Odoo 20	https://www.youtube.com/watch?v=PAqBiRBhRcg
 2026-12-16T10:40:10+00:00	Webinaire - Gérez votre flotte de véhicules avec Odoo 20 🛻	https://www.youtube.com/watch?v=sBpXPPqtuSU
 2026-12-16T10:39:28+00:00	Odoo Deep Dive: KI	https://www.youtube.com/watch?v=KsKGWCBG1bI
@@ -8,9 +14,3 @@
 2026-12-14T18:48:03+00:00	Beyond the Books: Seamless QuickBooks to Odoo Migration	https://www.youtube.com/watch?v=wweIJddqdzw
 2026-12-14T17:46:44+00:00	Odoo Market Analysis for Texas	https://www.youtube.com/watch?v=vHlaWLxHVSA
 2026-12-13T22:28:37+00:00	Streamlining Your QLD Construction Business with Odoo	https://www.youtube.com/watch?v=4Ul2wg21DbU
-2026-12-11T12:30:38+00:00	La méthode Quickstart | Odoo Essentials	https://www.youtube.com/watch?v=szU7rQAIGn4
-2026-12-10T19:30:08+00:00	Analyse du marché Odoo pour Quebec	https://www.youtube.com/watch?v=9aTE_zPelDs
-2026-12-10T17:18:26+00:00	Webinar - Manage your restaurant with Odoo 20	https://www.youtube.com/watch?v=MZsH-C7gIf4
-2026-12-10T15:30:25+00:00	Odoo Insider - Session Questions-Réponses en direct - FR	https://www.youtube.com/watch?v=ftnCqEJi1TU
-2026-12-10T11:26:10+00:00	Webinar - Le novità di Odoo 20: Sito Web & E-Commerce	https://www.youtube.com/watch?v=npND6kGJcWA
-2026-12-10T10:42:29+00:00	Odoo Insider - Regular Live Q&A with Richard	https://www.youtube.com/watch?v=SPvMmMbWag0

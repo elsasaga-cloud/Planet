@@ -1,11 +1,11 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-18T08:30:24Z · HTTP 200
 15.12.2026 12:24:33	FiberKabel SM Mikro G96 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-96/fiberkabel-sm-mikro-g96-a-dqzn2y-g657a1-6-0mm-eia-tia-598
 15.12.2026 12:21:30	FiberKabel SM Mikro G48 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-48/fiberkabel-sm-mikro-g48-a-dqzn2y-g657a1-5-7mm-eia-tia-598
 15.12.2026 12:18:10	FiberKabel SM Mikro G432 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-432/fiberkabel-sm-mikro-g432-a-dqzn2y-g657a1-12-5mm-eia-tia-598
 15.12.2026 12:14:59	FiberKabel SM Mikro G288 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-288/fiberkabel-sm-mikro-g288-a-dqzn2y-g657a1-9-4mm-eia-tia-598
 15.12.2026 12:11:08	FiberKabel SM Mikro G24 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-24/fiberkabel-sm-mikro-g24-a-dqzn2y-g657a1-5-7mm-eia-tia-598
 15.12.2026 12:06:36	FiberKabel SM Mikro G144 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-144/fiberkabel-sm-mikro-g144-a-dqzn2y-g657a1-8mm-eia-tia-598
-15.12.2026 11:57:28	FiberKabel SM Mikro G12 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-12/fiberkabel-sm-mikro-g657a1-5-7mm-eia-tia-598
+15.12.2026 11:57:28	FiberKabel SM Mikro G12 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-12/fiberkabel-sm-mikro-g12-a-dqzn2y-g657a1-5-7mm-eia-tia-598
 10.12.2026 09:26:40	Austin Hughes IPDU 16A, 400V 3-fas, Blå	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_b/austin-hughes-ipdu-16a-400v-3-fas-bl%c3%a5-24xcombo-c13-c19-iec60309-3m
 10.12.2026 09:23:01	Austin Hughes IPDU 16A, 400V 3-fas, Red	https://www.alcadon.no/austin-hughes/vp24x19-16a-zsi-cr_r/austin-hughes-ipdu-16a-400v-3-fas-red-24xcombo-c13-c19-iec60309-3m
 04.12.2026 10:31:13	Enoc Koblings kit F1 / F3 / S1 Hvit	https://www.alcadon.no/enoc/58281/enoc-koblings-kit-f1-f3-s1-hvit-pakker-med-2-stk-festes-i-tak
@@ -73,4 +73,4 @@
 30.09.2026 11:38:35	Austin Hughes PDU 32A,230V 1-fas, Svart	https://www.alcadon.no/austin-hughes/v18l13-6x19-32a-cr/austin-hughes-pdu-32a-230v-1-fas-svart-18xc13-plus-6xc13-c19-iec60309-vertikal-3m
 30.09.2026 11:15:53	Austin Hughes PDU 16A,230V 1-fas, Svart	https://www.alcadon.no/austin-hughes/v18l13-6x19-16a-cr/austin-hughes-pdu-16a-230v-1-fas-svart-18xc13-plus-6xc13-c19-iec60309-vertikal-3m
 18.09.2026 12:02:32	FS NVIDIA/Mellanox Compatible 200G	https://www.alcadon.no/direct-attach-cables-(dac)/qsfp-200g-pc01/fs-nvidia-mellanox-compatible-200g-qsfp56-to-qsfp56-dac-cable-1m-3ft
-18.09.2026 11:51:18	Mikrotik Cloud Router Switch CRS804 DDQ	https://www.alcadon.no/industri-switch/crs804-4ddq-hrm/mikrotik-cloud-router-switch-crs804-ddq-4-port-400gbe-qsfp5
+18.09.2026 11:51:18	Mikrotik Cloud Router Switch CRS804 DDQ	https://www.alcadon.no/industri-switch/crs804-4ddq-hrm/mikrotik-cloud-router-switch-crs804-ddq-4-port

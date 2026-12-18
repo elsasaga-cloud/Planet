@@ -1,4 +1,4 @@
-# SB-766 invidtech.com · home · https://invidtech.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-766 invidtech.com · home · https://invidtech.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 InVid Tech | AI-Driven Security Cameras, Surveillance Systems & Cloud — Invidtech
 Skip to content
 Menu
@@ -142,8 +142,6 @@ PAR-P6ELEV28NH
 6 Megapixel Elevator Camera, 2.8mm
 PAR-P6PIR37NH
 6 Megapixel PIR Camera 3.7mm
-INVID-TTSST870G
-Mobile Solar Surveillance Trailer
 IMHD-27PVMPOE
 27" PVM PoE Monitor
 INV-AV2294KEXKVM2
@@ -152,6 +150,8 @@ PAR-P2INTJB
 Video Intercom Bracket
 PAR-P4DRIR28NH-AI2
 4 Megapixel Dome, 2.8mm
+PAR-P8TXIRL28LC-AI
+8 Megapixel Turret, 2.8mm
 All new products
 Support in the US
 Phone and email tech support from people who know the product.
@@ -1525,4 +1525,4 @@ $)
 Tanzania
 (USD
 $)
-Tha
+Thailand

@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-18T08:30:24Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -180,6 +180,11 @@ Linear programmable DC power supply, model SPD3000X, has 3 isolated outputs: 2 a
 (0)
 $459.00
 In stock.
+435NBX-N700-D
+Gateway ASCII to Allen-Bradley PLC. Move ASCII serial data to and from a MicroLogix, ControlLogix, CompactLogix, PLC-5, and SLC5/05 Allen Bradley PLC over EtherNet/IP. Din Rail Mount. Requieres 12 to 24 VDC power supply (power supply not included)
+(0)
+$941.28
+In stock.
 LTC-7PN
 3.6 Volt/ Lithium Battery/ 750 mAh
 (0)
@@ -285,11 +290,6 @@ LTH350 , 250 lb , Through Hole Donut Load Cell , RoHS Compliant, Material - 17-4
 (0)
 $1,098.00
 Check availability in chat.
-435NBX-N700-D
-Gateway ASCII to Allen-Bradley PLC. Move ASCII serial data to and from a MicroLogix, ControlLogix, CompactLogix, PLC-5, and SLC5/05 Allen Bradley PLC over EtherNet/IP. Din Rail Mount. Requieres 12 to 24 VDC power supply (power supply not included)
-(0)
-$941.28
-Check availability in chat.
 Z111
 Z111 allows a conversion of a frequency signal and provides a mA/V standard output signal.
 (0)
@@ -351,4 +351,4 @@ Terminal block Kit, break out DB37 connectors to screw terminals
 $78.00
 Check availability in chat.
 MICROTEMP
-Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ 
+Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ memory size 32/767

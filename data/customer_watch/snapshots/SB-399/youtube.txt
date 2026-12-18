@@ -1,4 +1,4 @@
-# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-18T08:30:24Z · HTTP 200
 2026-12-16T10:30:21+00:00	How to Factory Reset a Uniview (UNV) Camera.	https://www.youtube.com/shorts/k1n5FnOVRUE
 2026-12-10T18:00:18+00:00	IP Camera Installation Wiring Diagram | NVR, Router & Camera Connection Explained	https://www.youtube.com/shorts/O1hD-ubAzYI
 2026-12-10T17:00:22+00:00	IP Security Camera Wiring Diagrams with Explanations (Basic - Moderate difficulty)	https://www.youtube.com/watch?v=JS60QwavfXs

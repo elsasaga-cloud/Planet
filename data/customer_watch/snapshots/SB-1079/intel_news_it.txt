@@ -1,2 +1,2 @@
-# SB-1079 spesaelettrica.it · intel_news_it · https://news.google.com/rss/search?q=%22SPESA%20ELETTRICA%20S.C.A.R.L%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1079 spesaelettrica.it · intel_news_it · https://news.google.com/rss/search?q=%22SPESA%20ELETTRICA%20S.C.A.R.L%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-18T08:30:24Z · HTTP 200
 

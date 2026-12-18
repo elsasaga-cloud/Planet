@@ -1,4 +1,4 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 oeMarket.com
 Top
 My products
@@ -94,73 +94,76 @@ Single Mode Optical Fiber Patch Cord - G657 Fiber
 ITU.T G 657 fibers are co...
 Price: US$7.59
 Add to Cart Details
-1x2 Triplexer 1625nm WDM Coupler for FTTH
-This WDM coupler is used to combine or separate 1625nm channel wi...
-Price: US$135.00
-Add to Cart Details
-Polarization Maintaining (PM) Optical Coupler
-Polarization maintaining couplers (PMC) combine or split the inco...
-Price: US$279.00
-Add to Cart Details
 -10%
-1625nm Band Pass Filter
-This filter is designed to select 1600~1650nm from the remaining ...
-Price: US$145.00 US$129.99
+Optical Adapter - Hybrid (male-female)
+Hybrid optical adapters with male to female configuration are ver...
+Price: US$27.00 US$24.20
 Add to Cart Details
-780nm FP Laser Diode
-Price: US$58.90
+Optical Fiber In-line Polarizer
+Features
+High extinction ratio
+Low insertion loss
+High ...
+Price: US$169.00
 Add to Cart Details
-850nm Laser Diodes
-Price: US$49.50
+-18%
+APD-TIA InGaAs Detector Module - 1.25Gbps, 2.5Gbps or 10Gbps, Pigtailed or Receptacle
+This photodetector module integrates an InGaAs avalanche photodio...
+Price: US$79.00 US$64.90
 Add to Cart Details
-10GHz or 20Ghz InGaAs PIN Photodiode - Coaxial Pigtailed or Receptacle
--10%
-Price: US$59.90 US$53.95
+Optical Isolator - Super Wideband 1310~1550nm
+-23%
+Price: US$259.00 US$199.00
+Add to Cart Details
+InGaAs PIN Photodiode - 2mu
+Price: US$259.00
+Add to Cart Details
+Inline Optical Fiber Faraday Rotator - 1x1
+Price: US$85.00
 Add to Cart Details
 See all Popular
-Polarization Maintaining PM Optical Circulator - 3 Ports
--19%
-Price: US$359.00 US$289.00
+1550nm DFB MQW Laser Diode - Butterfly Package
+-11%
+Price: US$560.00 US$499.00
 Add to Cart Details
-Fixed Optical Attenuators - Single Mode or Multimode
--21%
-Price: US$18.99 US$14.99
+980nm Pump Laser Diode - Butterfly Package
+-9%
+Price: US$649.00 US$589.00
 Add to Cart Details
-1625nm DFB Laser Diode - Coaxial Pigtailed
--6%
-Price: US$339.00 US$319.00
+Handheld Visual Fiber Fault Finder
+-20%
+Price: US$235.00 US$189.00
 Add to Cart Details
 See all Specials
+980nm Pump Laser Diode Protection Filter
+-12%
+980nm laser diode is probably the most expensive component in an ...
 1310nm or 1550nm DFB Laser - Coaxial Pigtail
 -20%
 \"DFB\" here means distributed feedback.
 DFB laser diode is an ...
-10GHz Bandwidth PIN Photodetector
-High speed PIN photodiodes
-To reduce the response time of a ph ...
+1x2/2x2 Single Mode Wideband Optical Couplers
+-18%
+Fused fiber couplers
+Fused fiber coupler is one of the lowest- ...
+1610nm Laser and 1550nm PIN Diode Assembly for PON
+1550nm PIN photodiode and 1610nm laser diode assembly is often us ...
 Silicon Photodiode - 650nm
 Silicon photodiode is made from a single crystal Si wafer. The ba ...
+Mini Broadband ASE Light Source
+-14%
+ASE stands for amplified spontaneous emission. When a gain medium ...
 ASE Light Source - C+L Bands
 This instrument is a solid-built and very robust bench top produc ...
-Erbium Doped Fiber Amplifier - Mini Module
-Erbium Doped Fiber Amplifier - EDFA
-Optical fiber amplifier is ...
-Multimode Optical Fiber - 62.5/125 or 50/125
-Compared to single mode optical fiber, multimode optical fiber ha ...
-Optical Fiber Mirror - Faraday Rotator - Polarization Insensitive or PM
--9%
-Faraday rotator is a device that exploits the magnetic optical ef ...
+Optical Fiber Bragg Gratings
+-23%
+Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
+10Gb/s Surface-Mount PIN/TIA Detector
+10Gbps PIN-TIA has important role in today\'s ever growing fast o ...
 Fiber Optical Mux Demux Module - DWDM 100GHz
 -9%
 DWDM stands for dense wavelength division multiplexing.
 WDM is ...
-1310nm or 1550nm FP Laser - Coaxial Pigtail
--7%
-The \"FP\" stands for Fabry-Perot.
-Fabry-Perot laser diode has ...
-980nm Pump Laser Diode Protection Filter
--12%
-980nm laser diode is probably the most expensive component in an ...
 See all Reviews
 Extra Discount
 Instant 5% off (orders>USD1000)

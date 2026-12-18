@@ -1,4 +1,4 @@
-# SB-195 bkgrupe.lt · home · https://bkgrupe.lt/ · fetched 2026-12-17T08:38:02Z · HTTP 403
+# SB-195 bkgrupe.lt · home · https://bkgrupe.lt/ · fetched 2026-12-18T08:30:24Z · HTTP 403
 Attention Required! | Cloudflare
 Please enable cookies.
 Sorry, you have been blocked
@@ -10,6 +10,6 @@ You can email the site owner to let them know you were blocked. Please include w
 Cloudflare
 •
 Click to reveal
-172.193.11.99
+3.42.157.30
 •
 Performance & security by Cloudflare

@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-18T08:30:24Z · HTTP 200
 Security Camera News
 Visiotech | Security Systems Supplier
 Products IP
@@ -243,6 +243,11 @@ Detector testers
 Standalone Anka
 Ajax
 X-Sense
+Kilsen Central
+Detectors
+Sirens
+Modules
+Axendis
 ZKTeco Controllers
 Readers
 Standalone

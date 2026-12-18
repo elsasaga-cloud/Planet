@@ -1,4 +1,4 @@
-# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-942 dmtrade.pl · home · https://www.dmtrade.pl/en-PL/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 DMTrade.pl - Your Center for Electronics, Smart Home, and Ergonomics
 Select delivery country and language
 Apply changes
@@ -399,6 +399,7 @@ Nest Boxes and Feeders
 Smart Planters
 Self-Cleaning Litter Boxes
 Food Dispensers
+Autonomiczne roboty dla zwierząt
 Workshop and measurements Workshop and measurements
 Environmental meters Environmental meters
 Liquid Meters
@@ -558,5 +559,4 @@ Multiswitches Multiswitches
 Multiswitches 5x (1xSAT+DVBT)
 9x Multiswitches (2xSAT+DVBT)
 Unicable Multiswitches
-NET Class Multiswitches
-Multiswitc
+N

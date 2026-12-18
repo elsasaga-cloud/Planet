@@ -1,4 +1,4 @@
-# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-919 Bismon Co.,Ltd · home · https://www.bismon.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 BISMON | Communication Products - Fiber Optic, Industrial Switch, UTP Cable, OTDR Thailand
 [email protected]
 +662-563-5000
@@ -207,6 +207,7 @@ ODF & Fiber Termination ดูสินค้าทั้งหมด →
 ODF Cabinet (Floor Standing)
 720 Core High Density ODF Cabinet
 576 Core High Density ODF Cabinet
+1440 Core High Density ODF Cabinet
 ODF Wall Mount / Termination Box
 360 Core High Density ODF Wall Mount Box
 288 Core High Density ODF Wall Mount Box
@@ -462,5 +463,4 @@ Optical Transceivers
 - 10G SFP+
 - 100G QSFP28 AOC
 - 25G SFP28
-- Copper-T RJ45 transceiver
-Ethernet Extender IP
+- Copper-T RJ

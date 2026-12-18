@@ -1,4 +1,4 @@
-# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Alarmy, Monitoring i Domofony › Sklep internetowy Fonex.pl
 Szukaj
 Konto
@@ -141,6 +141,7 @@ System VERSA SATEL
 System alarmowy BE WAVE SATEL
 System alarmowy PRiMA GENEVO
 System PulsON Alarm
+System BCS Alarm
 Centrala alarmowa Power NEO DSC
 System alarmowy Neo-IP / NeoLTE-IP Ropam
 Przewody i adaptery do central
@@ -152,7 +153,6 @@ System BE WAVE SATEL
 System EvoLiNK GENEVO
 System Power NEO DSC
 System Qolsys IQ
-System BCS Alarm
 System Elmes
 System ABAX SATEL
 Zestawy alarmowe

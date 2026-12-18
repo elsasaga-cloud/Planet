@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,36 +150,37 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Moduli Switch Modulari
-Planet CS6-S48S: Modulo switch 48 porte SFP 100/1000BASE-X per chassis CS-6306R
+Unmanaged
+PLANET GT-802: media converter Gigabit 1000BASE-SX multimodale SC, 220/550 m
 Esegui l'accesso per visualizzare i prezzi
 +
-Loose Armato Metallico MDPE OM2
-Cavo fibra ottica 6 fibre multimodale OM2 armato da esterno, guaina PE | 4Net CF50A06PEM2
+Injector
+PLANET IPOE-175 v2: iniettore industriale 2.5G PoE++ 802.3bt 60 W IP67
 Esegui l'accesso per visualizzare i prezzi
 +
-L2/ Web Smart
-Planet GS-4210-16P2S: Switch Gigabit Ethernet PoE L2 16-Porte 10/100/1000-T
+Patch Cord Cat 6A
+4Net Patch Cord Cat 6A U/UTP 5 m LSZH rosso | CP6AUUTP50R
 Esegui l'accesso per visualizzare i prezzi
 +
-Adattatori per inserti RJ45
-Adattattore Per Frutto Serie Ave Blanc 4Net
+Esaurito
+Armadi 600x800
+Armadio Rack a Pavimento 22U 600×800 Porta Grigliata Alta Densità Monoanta | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Patch Cord Cat 6
-Patch cord Cat 6 U/UTP 20 cm LSZH rosso | 4Net
+UPS Third Power / Third Power Plus – Rack/Tower: gruppi di continuità on-line a doppia conversione
+Eurogroup Third Power Rack/Tower 1000: UPS 1000 VA / 900 W | THPMM01K10RT
 Esegui l'accesso per visualizzare i prezzi
 +
-Moduli Alimentazione Switch
-Alimentatore 65W 100-240Vac A 56Vdc
+Protezione da Sovratensione
+Protezione Da Scariche Atmosferiche Ethernet
 Esegui l'accesso per visualizzare i prezzi
 +
-Splitter
-PLANET IPOE-173S v2: splitter industriale PoE++ 12/19/24V 70W
+Armadi 800x1200
+Armadio Rack a Pavimento 42U 800×1200 Porta Grigliata Alta Densità RAL 9004 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Loose Dielettrico LSZH OM4
-Cavo fibra ottica 8 fibre multimodale OM4 loose LSZH Eca antiroditore | 4Net CF50L08LSM4
+Olt
+PLANET GPL-PWR75-AC: alimentatore AC 75 W per GPL-8000
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

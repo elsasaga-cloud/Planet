@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 News
 Contact Us
 +44 1438 909168
@@ -66,6 +66,7 @@ Door Controllers
 Enrolment
 Maglocks
 Readers
+Lockdown
 Latest Products
 About us
 Support Demos

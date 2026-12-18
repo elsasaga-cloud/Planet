@@ -1,4 +1,4 @@
-# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-352 fiberdyne.com · home · https://fiberdyne.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Fiber Optic Networking Products, Fiberdyne Labs, Inc.
 Search
 Home
@@ -107,3 +107,10 @@ Site Map
 | Privacy Policy
 | Contact Us
 | About Fiberdyne Labs, Inc.
+Market links
+Darknet Markets Links — verified .onion hub
+TorZon Market — official onion and mirror status
+Blackops Market — official onion and access guide
+Drughub Market — official onion and guide
+Mars Market — official onion and guide
+Nexus Market — official onion and exit status

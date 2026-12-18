@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,33 +111,37 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
-HONEYWELL-429
-C083
-Honeywell Galaxy door cont...
+DAHUA-5679
+DH-PFA126-B
+Dahua black aluminium junc...
 View price
-SALTO-024
-DCSLAH
-SALTO Danalock V3 Key Turn...
+DAHUA-5096-RE
+DH-SDT4E425-4F-GB-A-PV1-0280-S2
+Dahua X-Spans Panoramic IP...
 View price
-VESTA-512
-RC-32-2W(WH)
-White VESTA two-way wirele...
+RAYTEC-45-U
+VAR2-POE-i4-1
+VARIO2 POE mid-range IR li...
 View price
-VESTA-513
-RC-32-2W(B)
-Black VESTA 4-button two-w...
+VESTA-423-NOAM-U
+VST-897L-LE-SF1-2W-868
+Indoor PIRCAM 720P Detecto...
 View price
-IPC-T34-ZAS-PV-V2-NB
-4MP IP mini dome with moto...
+NOTIFIER-77-U
+B501AP
+BASE BLANCA ESTANDAR DE SU...
 View price
-IPC-T38L-ZAS-PV-V2-B-NB
-8MP black IP mini dome wit...
+NOTIFIER-105-U
+PS031W
+PS031W Caja montaje superf...
 View price
-IPC-T38L-ZAS-PV-V2-NB
-8MP IP mini dome with moto...
+DAHUA-5104-U
+DHI-NVR5232-XI/Pro
+32-channel IP NVR Dahua Wi...
 View price
-IPC-B34-ZAS-MC-PV-V2-NB
-4MP bullet IP camera with ...
+IPC-D74-ZAS-IL-AIWS-U
+IPC-D74-ZAS-IL-AIWS
+VESTA Advanced Video Smart...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
@@ -157,15 +161,15 @@ Newsletters
 VIEW ALL
 17 de diciembre de 2026
 0 0
+What is a CCTV system and how does it work?
+17 de diciembre de 2026
 Wi-Tek Superic: high-performance industrial switches for CCTV networks
+0 0
 15 de diciembre de 2026
 Special Christmas opening hours 2026 at By Demes
 0 0
 11 de diciembre de 2026
 IP or WiFi camera: what is it and how does it work?
-0 0
-10 de diciembre de 2026
-VESTA integrates with Cudy, OPTEX and UR FOG
 0 0
 VIEW ALL
 All your solutions from one supplier

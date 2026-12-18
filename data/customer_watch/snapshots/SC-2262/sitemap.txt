@@ -1,4 +1,4 @@
-# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SC-2262 1st-embedded.com · sitemap · https://1st-embedded.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
 2026-11-06	https://1st-embedded.com/1st-embedded
 2026-12-09	https://1st-embedded.com/contactus
 2026-11-28	https://1st-embedded.com/datenschutzerklarung
@@ -53,6 +53,7 @@
 	https://1st-embedded.com/shop/luefterloser-industrie-edge-pc-kgec-6200-938
 	https://1st-embedded.com/shop/luefterloser-industrie-edge-pc-kgec-6310-1115
 	https://1st-embedded.com/shop/luefterloser-industrie-pc-kmda-3305-954
+	https://1st-embedded.com/shop/luefterloser-ki-computer-m60c-1187
 	https://1st-embedded.com/shop/luefterloser-mini-pc-1st-nanoa4-1172
 	https://1st-embedded.com/shop/luefterloser-mini-pc-1st-nanoe2-939
 	https://1st-embedded.com/shop/luefterloser-mini-pc-1st-nanoe4-955

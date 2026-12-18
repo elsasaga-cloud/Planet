@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-18T08:30:24Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,12 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1840 result(s)
+1841 result(s)
 Loading...
-1840 result(s)
+1841 result(s)
+Business Hacks
+Which Financial & Management Reports Can Businesses in Vietnam Use Out of the Box in Odoo? Comparing Standard, Configurable, and Custom Reporting
+December 17, 2026
 Customer Reviews
 Intarcon and Odoo: Reducing 80% of Manual Processes
 December 17, 2026
@@ -188,7 +191,7 @@ Bridging the Graduate Skills Gap: How ANZ Educators Can Teach Real-World ERP in 
 December 16, 2026
 Customer Reviews
 The German Chamber of Commerce for Spain celebrates 12 years growing with Odoo
-December 16, 2026
+December 15, 2026
 Business Hacks
 How to prevent sensitive data leaks when connecting external apps, portals, and AI tools to your business system
 December 15, 2026
@@ -212,10 +215,7 @@ Odoo hosts first accountants’ dinner, opening a new path to clients for Kenyan
 December 14, 2026
 Odoo News
 University of Sri Jayewardenepura Partners with Odoo
-December 14, 2026
-Business Hacks
-How to Migrate Data from Excel and Accounting Software to Odoo Safely Without Discrepancies
-December 11, 2026
+December 13, 2026
 1
 2
 3

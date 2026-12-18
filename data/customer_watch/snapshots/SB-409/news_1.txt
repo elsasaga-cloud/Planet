@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -37,8 +37,8 @@ Successful projects
 St. Norbert’s church E-Recycling depot 270,000 sqft warehouse (YouTube)
 Latest posts
 All posts
+How To Replace a Damaged RJ45 Connector on a Security Camera
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
-MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 YouTube Channel Gallery
 View All Blog Posts
 Support
@@ -66,6 +66,10 @@ Contact
 My Account
 0
 Latest Blog Posts
+How To Replace a Damaged RJ45 Connector on a Security Camera
+December 17, 2026 Video Surveillance
+4 mins read
+In your camera installation adventures, you may have encountered a broken RJ45 socket. In our case, one of our customers returned a camera that had…
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
 May 4, 2026 Video Surveillance
 7 mins read
@@ -102,14 +106,11 @@ Uniview’s Wise-ISP camera has the best low-light performance we’ve seen
 July 15, 2024 Video Surveillance
 5 mins read
 These new cameras produce an incredible image thanks to a new deep-learning video algorithm created by Uniview. This technology, known as Wise-ISP, produces incredible results…
-Should I Use an SSD or HDD inside an NVR?
-June 24, 2024 Video Surveillance
-6 mins read
-An HDD and SSD both accomplish the same task (storing footage) but in different ways. A hard drive is a spinning metal disk, while a…
 1
 2
 3
-4
+…
+5
 →
 Our Company
 About Us Contact Us Our Partners Warranty & Returns Uniview Distributor Information

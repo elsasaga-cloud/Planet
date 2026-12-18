@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -27,7 +27,7 @@ Access Pointy (660)
 Akcesoria (445)
 Akcesoria GSM/LTE (388)
 Anteny (386)
-Automatyka i Przemysł (456)
+Automatyka i Przemysł (459)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
@@ -42,8 +42,8 @@ Radiolinie (85)
 Routery (186)
 Routery ADSL (5)
 Światłowody (1714)
-Switche (688)
-Szafy rack 10/19 cali (508)
+Switche (691)
+Szafy rack 10/19 cali (513)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
 Zasilanie (838)
@@ -51,7 +51,7 @@ Zdrowie (10)
 Złącza (248)
 MikroTik (409)
 Solarix (142)
-Teltonika (414)
+Teltonika (417)
 Tenda (175)
 TP-Link (489)
 Ubiquiti (809)
@@ -135,7 +135,7 @@ Joinwit (2)
 Kemot (2)
 Kingston (12)
 Kruger&Matz (4)
-Lanberg (160)
+Lanberg (164)
 LeoLabs (8)
 LH (1)
 Logitech (2)
@@ -187,11 +187,11 @@ Signamax (1)
 Simet (1)
 Solarix (152)
 SparkLAN (3)
-StalFlex (279)
+StalFlex (280)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
-Teltonika (324)
+Teltonika (327)
 Tenda (222)
 Tinycontrol (71)
 Tonze (1)
@@ -291,46 +291,43 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
+Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
+2,34 zł z VAT
+6,77 zł
+1,90 zł netto
+szt
+Najniższa cena z 30 dni: 6,77 zł
+IP-COM Pro-S24-410W
+1 291,50 zł z VAT
+1 620,53 zł
+1 050,00 zł netto
+szt
+Najniższa cena z 30 dni: 1 620,53 zł
 WYPRZEDAŻ
-Przetwornica 24V-48V 200W 4.2A, SD-200B-48
-246,00 zł z VAT
-335,79 zł
-200,00 zł netto
+Teltonika TAP200 z zasilaczem 15W (TAP200000300)
+244,77 zł z VAT
+380,93 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 335,79 zł
-Drzwiczki rewizyjne, 400x300
-60,27 zł z VAT
-70,11 zł
-49,00 zł netto
+Najniższa cena z 30 dni: 380,93 zł
+PowerWalker VI 1000 ERT HID, LCD Rack 19" (powystawowy)
+1 094,70 zł z VAT
+1 094,70 zł
+890,00 zł netto
 szt
-Najniższa cena z 30 dni: 70,11 zł
-NOWOŚĆ
-Teltonika ATRM50 router 5G
-2 890,50 zł z VAT
-3 969,53 zł
-2 350,00 zł netto
+Najniższa cena z 30 dni: 1 094,70 zł
+ExtraLink 8F Cable (FRP indoor/ outdoor)
+0,98 zł z VAT
+1,29 zł
+0,80 zł netto
 szt
-Najniższa cena z 30 dni: 3 969,53 zł
-Wavearena ANT57-SA90-17
-184,50 zł z VAT
-222,63 zł
-150,00 zł netto
+Najniższa cena z 30 dni: 1,29 zł
+Pigtail N/m kątowe - RP-SMA/m kątowe (25 cm)
+12,18 zł z VAT
+27,96 zł
+9,90 zł netto
 szt
-Najniższa cena z 30 dni: 222,63 zł
-WYPRZEDAŻ
-MikroTik RB5009UPr+S+OUT
-1 105,77 zł z VAT
-1 265,49 zł
-899,00 zł netto
-szt
-Najniższa cena z 30 dni: 1 265,49 zł
-WYPRZEDAŻ
-MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
-564,57 zł z VAT
-629,98 zł
-459,00 zł netto
-szt
-Najniższa cena z 30 dni: 629,98 zł
+Najniższa cena z 30 dni: 27,96 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -369,8 +366,8 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 573,53 zł z VAT
-6 970,35 zł netto
+8 534,04 zł z VAT
+6 938,24 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)

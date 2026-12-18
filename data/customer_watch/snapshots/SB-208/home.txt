@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-18T08:30:24Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,51 +66,47 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Ulkoinen kiintolevykotelo 2,5" USB 3.0, musta
-Ulkoinen kiintolevykotelo 2,5 ", SATA, USB 3.0, alumiini, musta
-LogiLinkin ulkoinen...
-14,90 €
-Saatavilla 3 kpl
--10 %
-USB - DC 5.5 - 2.5 mm virtakaapeli 1,5m
-Virran siirtämiseen USB-A-portista DC-laitteisiin
-Pituus 1,5m...
-3,80 €
+Delock Palvelinräkin syvyyslaajennussovitin 1U musta
+Delock Palvelinräkin syvyyslaajennussovitin, asennussyvyyden pidentämiseen jopa...
+8,40 €
+Logilink USB 3.2 Gen 1 -kaapeli, USB-C / uros - USB-A / uros, valkoinen, 0.50m
+Valkoinen USB 3.2 -kaapeli, USB-C / uros - USB-A...
+6,80 €
+Saatavilla 4 kpl
+Delock SATA kaapeli 6 Gb/s 0,7m, sininen
+SATA-III 6 Gb/s yhteensopiva kaapeli. Alaspäin yhteensopiva SATA-I, SATA-II kanssa.
+Väri sininen, pituus 0,7...
+4,90 €
+Delock Adapter HDMI-A uros - USB Type-C naaras (DP Alt Mode) 4K 60 Hz
+Tämä Delockin sovitin mahdollistaa USB Type-C (DisplayPort...
+40,00 €
+Saatavilla 1 kpl
+Delock USB 3.2 Gen 1 4-port + 1 lataus + 1 x USB-C PD hubi kytkimillä, valaistu
+Delockin jämäkkä USB-keskitin metallikotelolla voidaan...
+52,00 €
+Ethernetkaapeli Cat6 S/FTP sininen 20m
+equip® Cat.6 S/FTP Patch Cord on valmistettu korkealaatuisista materiaaleista ja...
+22,00 €
+HP 937 magenta mustekasetti
+Kuvaus: HP 937 - Magenta - alkuperäinen - mustepatruuna
+Tuotto: Jopa 800 sivua ISO/IEC 19752 Yhteensopiva HP OfficeJet...
+33,00 €
+-18 %
+Ethernetkaapeli Ultraflex, Cat.6A, S/FTP, sininen, 1,50 m
+Taipuisa Ethernetkaapeli Ultraflex, Cat.6A, S/FTP, sininen
+Pituus 1,50...
+4,90 €
 norm.
-4,20 €
+6,00 €
 alennus
-10 %
+18 %
 säästö
-0,40 €
-Saatavilla 11 kpl
-Johdotuskouru 16 x 16 mm harmaa, 1m
-Tämä Delockin johdotuskouru sopii sähkölinjojen ja -kaapeleiden turvalliseen ja siistiin...
-5,90 €
-Koroketaso tietokoneelle tai monitorille, metallinen, max. 20 kg
-Metallinen koroketaso monitorille, tietokoneelle.
-Nosta näyttöäsi...
-19,90 €
-Saatavilla 0 kpl
-Herma tarra-arkki Premium 105mm x 50,8mm (1000 kpl)
-10-osainen tarraetiketti A4 tarra-arkilla. Paketissa A4 tarra-arkkeja 100 kpl.
-Itsekiinnittyvät etiketit...
-30,50 €
-Delock High Speed HDMI kaapeli kulmalla harmaa 1m 4K 30Hz
-Laadukas HDMI kaapeli kulmalla.
-Kullatut liittimet, ARC...
-9,00 €
-Logitech mikrofonikuuloke Zone Wired MS Teams graphite
-Zone Wired...
-106,00 €
-Äänenmuunnin Digitaalinen -> Analoginen audiomuunnin
-Digitaalinen-analoginen audiomuunnin muuntaa digitaalisen koaksiaalisen tai...
-22,90 €
-Saatavilla 2 kpl
-Puhelin / modeemikaapeli RJ11-RJ45 6m valkoinen
-Puhelin- ja modeemikaapeli RJ-11 ja RJ-45 liitännöillä.
-Pituus 6 metriä. Väri...
-14,90 €
-Saatavilla 2 kpl
+1,10 €
+Saatavilla 17 kpl
+Roline Thunderbolt 5 80Gbit/s, 240W 1m kaapeli
+Thunderbolt™ 5 -kaapelit käyttävät USB Type C -liitintä ja tarjoavat jopa...
+49,90 €
+Saatavilla 1 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere

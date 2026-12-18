@@ -1,4 +1,4 @@
-# SB-028 fibotelecom.ru · home · https://fibotelecom.ru/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-028 fibotelecom.ru · home · https://fibotelecom.ru/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 FIBO — телекоммуникационное оборудование
 Каталог
 $ ₽
@@ -55,6 +55,15 @@ DWDM проекты
 Реализовали 560км со скоростью 200G
 Подробнее
 Совместимые трансиверы Активное оборудование Оборудование PON Коммутаторы Модульная система xWDM Оптическое уплотнение Оптические усилители Пассивные компоненты Инструменты
+800G / 1.6T трансиверы 1.6T OSFP224
+800G QSFP-DD
+800G OSFP
+800G OSFP Finned-top
+800G OSFP Closed-top
+800G OSFP IHS
+800G OSFP RHS
+800G DAC
+800G AOC
 100G/200G/400G трансиверы 400G QSFP-DD
 200G QSFP56
 100G QSFP28
@@ -65,15 +74,11 @@ DWDM проекты
 200G QSFP-DD
 400G OSFP
 Когерентные трансиверы
-400G Loopback
-16G/32G/128G QSFP28 FC
 25G/40G/50G Трансиверы 40G QSFP+
 25G SFP28
 25G WDM SFP28 (BiDi)
 25G CWDM SFP28
 25G DWDM SFP28
-50G QSFP28
-8G/16G/32G SFP28 FC
 10G/16G/32G Трансиверы 10G SFP+
 10G WDM SFP+ (BiDi)
 10G CWDM SFP+
@@ -91,30 +96,25 @@ SFP Трансиверы 2.5G SFP
 100BASE SFP
 2Mbps SFP
 Smart SFP
-2G/4G SFP
-1G SONET/SDH SFP
-SFP PON
-1G/2G/4G SFP FC
 Industrial трансиверы 10G SFP+
 1G SFP
 1G WDM SFP (BiDi)
 25G SFP28
 10G XFP
-100G QSFP28
-10G WDM SFP+ (BiDi)
-25G BiDi SFP28
 Конвертеры оптических интерфейсов 100G Converter
 40G Converter
 10G Converter
 CFP2
 QSFP28
-AOC QSFP56
+AOC 800G OSFP
+QSFP-DD
+QSFP56
 QSFP28
 QSFP+
 SFP28
 SFP+
+DAC 800G OSFP
 QSFP-DD
-DAC QSFP-DD
 QSFP56
 QSFP28
 QSFP+

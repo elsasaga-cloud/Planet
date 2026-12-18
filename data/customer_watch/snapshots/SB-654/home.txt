@@ -1,4 +1,4 @@
-# SB-654 davantel.com · home · https://www.davantel.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-654 davantel.com · home · https://www.davantel.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Davantel | Soluciones de telecomunicaciones corporativas
 Saltar al contenido
 Menú
@@ -467,7 +467,7 @@ Los controladores industriales NewPre inteligentes de KLG Smartec son la última
 Conversores de medio
 Disponemos de modelos tanto en rango comercial en miniatura con alimentador externo a 220Vac como en rango industrial para montaje ...
 Servidores NTP/PTP
-En DAVANTEL disponemos de una amplia gama de servidores NTP con receptor GNSS (GPS/GLONASS) que permiten su funcionamiento como reloj ...
+DAVANTEL ofrece una amplia gama de servidores NTP/PTP con receptor GNSS que funcionan como reloj primario (PRC) Stratum 1. Incluye ...
 TDM over IP
 La tecnología TDM over IP permite el transporte de flujos de datos síncronos a través de una red de conmutación ...
 CASOS DE USO
@@ -546,4 +546,4 @@ Gateways LoRaWAN
 Tarjetas SIM IoT prepago
 Trackers Teltonika
 Casos de Uso
-C
+Clie

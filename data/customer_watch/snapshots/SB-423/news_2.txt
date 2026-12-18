@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-18T08:30:24Z · HTTP 200
 Ressources d'ES France : Livres Blancs, Notes d'application, Etudes de cas, Catalogues
 Close
 Menu
@@ -321,14 +321,21 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+Tests des câbles sous-marins à fibre optique
+Découvrez les solutions de test EXFO pour fiabiliser vos câbles sous-marins : caractérisation optique, localisation...
 USRP B310 : radio SDR 400 MHz à 7,2 GHz
 Le NI Ettus USRP B310 associe 2 voies TX, 2 voies RX, jusqu’à 100 MHz de bande passante par voie et plusieurs formats...
 Analyse des huiles et lubrifiants – Maintenance prédictive
 Surveillez vos huiles industrielles avec YATEKS : viscosité, humidité, débris métalliques et comptage de particules,...
-Filtres CEM triphasés TDK : forte atténuation et encombrement réduit jusqu'à 200 A
-Les filtres CEM 4 lignes TDK B84244*121 : forte atténuation, format compact, 305/530 V AC et courants nominaux de 8 à...
 Ressources
-Il y a 413 Actualités.
+Il y a 414 Actualités.
+Tests des câbles sous-marins à fibre optique
+Posté le: 17/12/26
+|
+Catégories:
+Ressources , TESTS & MESURES
+Découvrez les solutions de test EXFO pour fiabiliser vos câbles sous-marins : caractérisation optique, localisation des défauts et validation des performances.
+Lire plus
 Essais hydrodynamiques : acquisition de données et mesure de déformation avec imc
 Posté le: 14/12/26
 |
@@ -391,13 +398,6 @@ Posté le: 13/11/26
 Catégories:
 Ressources , TESTS & MESURES
 Mesurez et analysez la puissance acoustique des équipements électriques avec les solutions imc CRONOSflex et imc WAVE noise.
-Lire plus
-Infrastructures IA et fibre optique : les enjeux de l'interconnexion des data centers
-Posté le: 12/11/26
-|
-Catégories:
-Ressources , TESTS & MESURES
-Découvrez comment la fibre optique, les réseaux DCI et l’automatisation des tests accompagnent le développement des infrastructures d’intelligence artificielle.
 Lire plus
 1
 2

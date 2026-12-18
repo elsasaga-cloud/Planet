@@ -1,4 +1,4 @@
-# SB-206 brainboxes.com · home · https://www.brainboxes.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-206 brainboxes.com · home · https://www.brainboxes.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 Brainboxes | Trusted Connectivity: Switches, IoT, Serial, IO
 Skip to content
 Contact Us
@@ -18,10 +18,10 @@ Experience the future of industry today
 Explore Case Studies
 Case Studies
 Safeguarding Infrastructure: Supporting Smarter Bridge Performance
-Brainboxes industrial Ethernet Switches and PoE modules allows engineers to detect early signs of structural degradation and respond before failures occur
+Brainboxes industrial Ethernet switches and PoE modules allow engineers to detect early signs of structural degradation and respond before failures occur
 Learn more
 Building Responsive Robotic Systems: Critical Communication in Extreme Environments
-Utilising Brainboxes’ Ethernet switches, Remote I/O and Embedded devices enables organisations to scale automation in challenging environments
+Utilising Brainboxes’ Ethernet switches, remote IO and embedded devices enables organisations to scale automation in challenging environments
 learn more
 BB Eco Keep the Work
 Moving

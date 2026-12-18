@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -37,8 +37,8 @@ Successful projects
 St. Norbert’s church E-Recycling depot 270,000 sqft warehouse (YouTube)
 Latest posts
 All posts
+How To Replace a Damaged RJ45 Connector on a Security Camera
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
-MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 YouTube Channel Gallery
 View All Blog Posts
 Support
@@ -75,15 +75,15 @@ Learn More About Us
 Brands We Carry
 Professional Video Surveillance & Networking Solutions
 Latest Blog Posts
+How To Replace a Damaged RJ45 Connector on a Security Camera
+In your camera installation adventures, you may have encountered a broken RJ45 socket. In our case, one of our customers…
+December 17, 2026
 Introducing Lysora – Powerful & Cost-effective Networking Equipment
 We're excited to partner with and distribute products from Lysora Technology. Their powerful networking equipment allows you to upsell to…
 May 4, 2026
 MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 As Canada strives to become fully accessible by January 1st, 2040, automated doors will become more important in the coming…
 February 4, 2026
-How to Capture License Plates with Uniview’s 8MP OwlView Plus
-Uniview's latest camera is their 8MP OwlView Plus. It performs well at night, but is it able to capture license…
-August 8, 2025
 Latest Products
 Accessories
 HDMI-5FT-4K

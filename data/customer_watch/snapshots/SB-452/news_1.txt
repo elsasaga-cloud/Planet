@@ -1,4 +1,4 @@
-# SB-452 espuk.com · news_1 · https://espuk.com/news-page · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-452 espuk.com · news_1 · https://espuk.com/news-page · fetched 2026-12-18T08:30:24Z · HTTP 200
 Latest News and Updates | ESP UK
 Scolmore Group Sites
 Click
@@ -193,8 +193,8 @@ ESP
 Marketing & Design
 External Sales
 Technical/Quality
-Operations Warehouse - Scolmore
 IT
+Operations - Warehouse
 View vacancy's with other Scolmore Group companies or departments
 Prev
 Next
@@ -205,7 +205,7 @@ Showing -
 to
 12
 of
-16
+15
 results
 Graphic Designer
 Find out more
@@ -216,8 +216,6 @@ Find out more
 Group Key Account & Specification Manager - Northern Ireland
 Find out more
 Product Design Engineer
-Find out more
-Inventory Cycle Count Colleague - x2
 Find out more
 Product Design Engineer
 Find out more
@@ -231,6 +229,8 @@ Area Sales Manager - East Midlands
 Find out more
 Group Key Accounts & Specification Manager - South West & South Wales
 Find out more
+Operations Manager
+Find out more
 Prev
 Next
 1
@@ -240,7 +240,7 @@ Showing -
 to
 12
 of
-16
+15
 results
 Your trusted partner for innovative and advanced fire &
 security solutions, ensuring protection, peace of mind,

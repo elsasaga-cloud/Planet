@@ -1,4 +1,4 @@
-# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-17T08:38:02Z · HTTP 200
+# XC-M148 Lakeland Engineering Equipment Company · news_2 · https://www.lakelandengineering.com/blog · fetched 2026-12-18T08:30:24Z · HTTP 200
 Blog: Lakeland Engineering Equipment Co. - Lakeland Engineering
 Skip to content
 855-544-0321
@@ -43,6 +43,9 @@ Contact
 Lakeland Engineering Blogs
 Discover the latest in industrial automation, electrical controls, and power solutions with the Lakeland Engineering blog. Whether you’re troubleshooting complex systems, exploring new technologies, or optimizing your operations, our blog delivers expert insights tailored to your needs.
 From product spotlights and application tips to updates on industry-leading brands like Fluke, Yaskawa, ABB, Eaton, and PULS, each article is designed to help you make informed decisions and stay ahead in a fast-moving industry.
+Data Logger Rental: Temperature, Humidity and Environmental Monitoring Made Simple
+Temperature and humidity problems rarely show up while someone is standing there with a handheld meter. A storage room drifts out of range overnight, a control panel overheats on the hottest afternoon of the week, or a production area picks up moisture every time a dock door opens. A data
+Read More
 What Should You Check Before Replacing an Existing PLC With a Unitronics PLC?
 Swapping out an existing controller for a Unitronics PLC is usually a straightforward upgrade, but the details decide whether the machine is back in production in one shift or sitting idle while parts are reordered. An I/O type that doesn’t match, a protocol the new controller can’t speak, or a
 Read More
@@ -70,9 +73,6 @@ Read More
 Employee Spotlight: Meet Gerry Gunn, Senior Vice President of Sales
 With 38 years of experience in electrical distribution, Gerry brings a wealth of industry knowledge, relationship-building experience, and a passion for finding solutions to his role as Senior Vice President of Sales at Lakeland Engineering. Gerry’s career began at just 16 years old, working his way through nearly every department
 Read More
-Power Logger Rental Guide: What to Rent and How to Prepare
-A power logger rental gives electricians, facility managers, and energy engineers access to calibrated measurement equipment for a specific project without a capital purchase. The right rental captures clean, defensible data on the first deployment. The wrong one can mean a second site visit, a second rental period, and a
-Read More
 « Previous
 Page 1
 Page 2
@@ -88,6 +88,7 @@ Page 11
 Page 12
 Page 13
 Page 14
+Page 15
 Next »
 For all media inquiries,
 contact Emily Hagel
