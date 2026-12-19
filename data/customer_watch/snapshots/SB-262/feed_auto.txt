@@ -1,4 +1,5 @@
-# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+Sat, 19 Dec 2026 00:17:47 +0000	Clear All Certificates On A SRX	https://www.seei.biz/clear-all-certificates-on-a-srx/
 Tue, 15 Dec 2026 17:57:00 +0000	ESP32 WROOM 32E Pinout	https://www.seei.biz/esp32-wroom-32e-pinout/
 Sat, 12 Dec 2026 21:01:29 +0000	Disable POE on port on Cisco Switch	https://www.seei.biz/disable-poe-on-port-on-cisco-switch/
 Fri, 11 Dec 2026 22:20:52 +0000	Junos Show Logged In Users	https://www.seei.biz/junos-show-logged-in-users/
@@ -8,4 +9,3 @@ Mon, 14 Sep 2026 12:50:17 +0000	Configure BIND to prefer IPv4 without disabling 
 Sun, 23 Aug 2026 21:58:07 +0000	GrapheneOS / Pixel 9a – screen turning on every time you move phone	https://www.seei.biz/grapheneos-pixel-9a-screen-turning-on-every-time-you-move-phone/
 Sat, 18 Jul 2026 18:29:35 +0000	Calculate power from falling water	https://www.seei.biz/calculate-power-from-falling-water/
 Mon, 18 May 2026 20:41:01 +0000	Steps to Enable Pop-Ups in Brave Browser	https://www.seei.biz/steps-to-enable-pop-ups-in-brave-browser/
-Mon, 18 May 2026 17:54:41 +0000	URL Shortcut on Synology NAS	https://www.seei.biz/url-shortcut-on-synology-nas/

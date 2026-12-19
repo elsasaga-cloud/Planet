@@ -1,80 +1,23 @@
-# SC-683 VOYGAR SYSTEMS GmbH · news_1 · https://voygar.de/en/blog · fetched 2026-12-18T08:30:24Z · HTTP 200
-VOYGAR Systems - Network solutions ">
-Email
-info@voygar.de
-Manufacturing Facility
-In Taiwan-Turkey-Korea
-Global Warehouse
-Covering 5 continents
-Support
-24 X 7
-Deutsch
-English
-Corporate About Us
-Mission and Vision
-Quality Policy
-Manufacturing
-Products Fiber Optic
-Copper
-Racks and Cabinets
-Data Center Solution
-Support/Downloads Cabling Glossary
-Catalogs
-Data sheets
-Video library
-Testing Facility & Certificates
-Warranty
-Training Certified Voygar Installer
-FAQ
-Visa Support
-Blog
-Partners How to become a Distributor
-How to become an Installer
-How to become a Data center Partner
-Become a Partner
-Contact Us
-Career
-Language Deutsch
-English
-Home
-Blog
-20 Jan
-Prepare for Tomorrow’s Data Innovations Today, with Airblown Fiber
-As the demands for faster, higher bandwidth data connections rise, businesses need a flexible solution for upgrading their data cabling efficiently. [...]
-By Kevin Wheat Technology Trends 2871 Read more...
-Categories
-Technology Trends
-Lasts
-Prepare for Tomorrow’s Data Innovations Today, with Airblown Fiber Jan 20, 2021
-Address : Stresemannstr 23, 10963 Berlin Deutschland
-Phone: 030 65774162
-Fax: 030 700143-1359
-Email: info@voygar.de
-Products
-Fiber Optic Outdoor cables
-Fiber Optic Indoor cables
-Airblown Fiber cables
-Active Fiber optic
-Copper cables
-Racks & Cabinets
-Trunk Cables
-Customer Resources
-Data sheets
-Catalogs
-Glossary
-Training
-Testing Facility & Certificates
-Warranty
-Blog
-Corporate
-About Us
-Quality Policy
-Mission and Vision
-Manufacturing
-Contact Us
-Career
-Imprint
-© Copyright 2026. All Rights Reserved.
-Facebook
-Linkedin
-Youtube
+# SC-683 VOYGAR SYSTEMS GmbH · news_1 · https://voygar.de/en/blog · fetched 2026-12-19T08:10:02Z · HTTP 200
+Security Check Required
+Firewall Block
+SECURITY CHECK
+Verify you are human
+We detected unusual traffic patterns from your network. Please complete the verification
+to continue.
+Human verification
+Try
+again
+What happened?
+We use automated security to prevent abusive traffic.  currently blocked or has been
+flagged for unusual activity.
+What can I do?
+If you are a visitor
+Complete the verification above, then retry. If it
+persists, wait for some time and try again.
+If you are the site owner
+Review cPGuard firewall/WAF/LFD activity to identify
+the trigger. If appropriate, whitelist or remove the IP from temporary blocklist.
+© cPGuard. All rights
+reserved.
+Protected by cPGuard Firewall

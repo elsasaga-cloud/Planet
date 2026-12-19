@@ -1,4 +1,4 @@
-# SB-235 bositaly.it · feed_auto · https://bositaly.it/feed/ · fetched 2026-12-18T08:30:24Z · HTTP 403
+# SB-235 bositaly.it · feed_auto · https://bositaly.it/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 403
 Access Blocked — IP Not Allowed
 Access Blocked
 has been blocked due to security restrictions or policy rules, check/delist it on TuoIP.eu

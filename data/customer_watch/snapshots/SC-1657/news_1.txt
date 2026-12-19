@@ -1,4 +1,4 @@
-# SC-1657 San Telequip Pvt. Ltd. · news_1 · https://santelequip.com/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-1657 San Telequip Pvt. Ltd. · news_1 · https://santelequip.com/blog/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Blog - San Telequip
 SEARCH
 Home
@@ -197,6 +197,12 @@ Blog
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
 Blogs
 Latest Blogs
+Managed vs Unmanaged Ethernet Switch: Key Difference
+By Radhika Kulkarni
+December 18, 2026
+Blog
+Managed vs Unmanaged Ethernet Switches Ethernet switches are very important...
+Read More
 Advanced Surge Protection for Industrial Communication Devices
 By SAN
 February 13, 2026
@@ -244,12 +250,6 @@ By SAN
 February 13, 2026
 Blog
 IoT technologies working principle in manufacturing operations...
-Read More
-Role of Routers in LTE Network Access
-By SAN
-February 13, 2026
-Blog
-Role of Routers in LTE Network Access...
 Read More
 SAN TELEQUIP
 Over the last three decades, SAN Telequip has evolved from process control and security surveillance solutions to advanced VPN Routers, Managed Industrial Ethernet Switches, and IIoT Gateways etc. Today, we serve diverse sectors including Building Automation, Oil & Gas, Telecom, Power & Energy, Renewables, Metro & Rail, ATMS/TMS, Data Centers, Mining, Healthcare, Infrastructure, and Industrial Automation. We design and manufacture rugged, high-reliability devices that connect systems, processes, and people in mission-critical environments. Driven by strong in-house R&D, we are advancing in Edge Computing, Secure Industrial Networking, TSN, Cybersecurity, 5G Technology and Cloud Connectivity – delivering future-ready solutions for next-generation infrastructure and Industrial Networks.

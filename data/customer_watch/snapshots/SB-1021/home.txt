@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2341)
-Wszystkie 2341
+Zasilanie (2351)
+Wszystkie 2351
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 601
+Zasilacze impulsowe 611
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158
@@ -160,9 +160,9 @@ Anteny 5 GHz 1x1 31
 Anteny 5 GHz 2x2 MIMO 65
 Anteny 5 GHz 3x3 MIMO / 4x4 MIMO 8
 Anteny 6 GHz 1x1 12
-MikroTik (394)
-Wszystkie 394
-Routery MikroTik 22
+MikroTik (395)
+Wszystkie 395
+Routery MikroTik 23
 Switche MikroTik 30
 Systemy bezprzewodowe MikroTik 24
 Systemy bezprzewodowe 60GHz MikroTik 8
@@ -278,29 +278,29 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
-NAS UGREEN NASync DXP6800 Ultra serwer 6-kieszeniowy 2x 10GbE
-5784.5 zł netto
+MEAN WELL PWM-40-12 zasilacz LED 12 V 40 W z regulacją PWM
+97.16 zł netto
 Do koszyka
-NAS UGREEN NASync DXP4800 Pro serwer 4-zatokowy 10GbE
-2869.25 zł netto
+MEAN WELL ELG-300-24A zasilacz LED 24 V 300 W 12,5 A
+302.23 zł netto
 Do koszyka
-MEAN WELL ELG-150-54A-3Y zasilacz LED 54 V 151,2 W
-146.69 zł netto
+MEAN WELL ELG-300-12A zasilacz LED 12 V 264 W IP67
+322.94 zł netto
 Do koszyka
-Moduł OXT Mini Przekaźnik beznapięciowy AC 230V DC 5V 12-48V ZigBee TUYA
-48.42 zł netto
+MEAN WELL ELG-240-54DA-3Y zasilacz LED 54 V 240,3 W DALI
+241.71 zł netto
 Do koszyka
-Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 5M 3.0mm LSZH
-26.43 zł netto
+Zasilacz LED MEAN WELL ELG-240-54DA 54 V 240,3 W DALI
+214.31 zł netto
 Do koszyka
-MEAN WELL ELG-150-54A zasilacz LED 54 V 151,2 W
-146.69 zł netto
+MEAN WELL ELG-240-24DA zasilacz LED 24 V 240 W DALI
+241.71 zł netto
 Do koszyka
-MEAN WELL ELG-150-48DA-3Y zasilacz LED 48 V 150,2 W DALI
-191.19 zł netto
+Zasilacz LED MEAN WELL ELG-240-24A-3Y 24 V 240 W 10 A
+202.11 zł netto
 Do koszyka
-Patchcord światłowodowy SILVER LC/UPC-LC/UPC MM OM3 DUPLEX 2M 3.0mm LSZH
-18.7 zł netto
+Hikvision DS-2CD1167G3-LIU(F)(/SX) kamera IP kopułkowa 6 MP ColorVu 3.0
+821.91 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

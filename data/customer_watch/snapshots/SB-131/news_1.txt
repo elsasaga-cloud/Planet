@@ -1,4 +1,4 @@
-# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Blog | Desecure Technology
 İçeriğe geç 7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 444 76 49
@@ -12,7 +12,7 @@ Tüm çözümler ->
 Hizmetler Alarm İzleme Merkezi 7/24 · 5188 7/24 doğrulama, müdahale ve raporlama
 Uzaktan Video İzleme Bağlantı, kayıt, VMS ve uzaktan bakım
 Tüm hizmetler ->
-Proaktif Teknolojiler Mobil Güvenlik Sistemleri MİK, MAS, MİD, MİA ve MGK; altyapısız sahalar
+Proaktif Teknolojiler Mobil Güvenlik Sistemleri Altyapısız sahalar için MİK, MAS, MİD, MİA ve MGK
 Canlı İletişim Desecure Vision, Desecure One ve Desecure MGS
 Tüm proaktif teknolojiler ->
 Sektörler Enerji ve Yenilenebilir RES, GES, BESS ve hibrit santraller
@@ -184,4 +184,4 @@ NVR (Network Video Recorder), IP kameralardan gelen görüntüyü ağ üzerinden
 -> Yazıyı oku
 Sektör ve çözüm · 31 Temmuz 2024
 Video analiz güvenlik sistemleri nasıl çalışır?
-Video analiz, kamera görüntüsünü yapay zeka des
+Video analiz, kamera görüntüsünü yapay zeka

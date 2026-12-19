@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · indiamart_minisite · https://www.sundartechno.in/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Sundar Techno Solutions - Exporter & Manufacturer of Industrial PC from Bengaluru
 Sundar Techno Solutions
 Bengaluru, Karnataka
@@ -64,8 +64,8 @@ Industrial Keyboard
 Network Appliance Processor
 RUGGED TABLET ANDROID
 IOT GATEWAY
-Modules
 INDUSTRIAL MOTHER BOARD
+Modules
 ABB PRODUCTS
 HMI
 Human Machine Interface
@@ -97,16 +97,16 @@ Switch Mode Power Supply
 SENSOR
 Poe Injector
 Home Appliances
-Touch Screen Panel
 Flat Panel Display
+embedded automation computers
 SIM BONDING DEVICE 5G DUAL SIM
 INDUSTRILA KEYBOARD
 Laptop
 RUGGED MILITARY DISPLAY
+Touch Screen Panel
 Keyboard
 INDUSTRIAL SWITCH
 Computer Servers
-embedded automation computers
 ATM KEYPAD
 KVM EXTENDER
 Control Card

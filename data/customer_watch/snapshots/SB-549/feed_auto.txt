@@ -1,4 +1,4 @@
-# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-18T08:30:24Z · HTTP 404
+# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 404
 PoEWit: Everyday lights that react.
 Skip to content Products
 Solutions

@@ -1,4 +1,4 @@
-# SB-745 comtrol.co.uk · sitemap · https://www.comtrol.co.uk/sitemap_index.xml · fetched 2026-12-12T17:02:39Z · HTTP 403
+# SB-745 comtrol.co.uk · sitemap · https://www.comtrol.co.uk/sitemap_index.xml · fetched 2026-12-19T08:10:02Z · HTTP 403
 {
 "message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
 }

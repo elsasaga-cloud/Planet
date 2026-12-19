@@ -1,4 +1,4 @@
-# SA-050 impakt.com.pl · sitemap · https://impakt.com.pl/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SA-050 impakt.com.pl · sitemap · https://impakt.com.pl/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
 	https://impakt.com.pl/
 	https://impakt.com.pl/o-firmie
 	https://impakt.com.pl/o-firmie/odpowiedzialny-biznes
@@ -64,7 +64,6 @@
 	https://impakt.com.pl/o-firmie/aktualnosci/genesis-i-fury-na-pga-2025-zaangazowanie-i-strategiczne-partnerstwa
 	https://impakt.com.pl/o-firmie/aktualnosci/strategiczna-rozbudowa-siedziby-impakt-s-a
 	https://impakt.com.pl/o-firmie/aktualnosci/harmonogram-pracy-w-okresie-swiateczno-noworocznym
-	https://impakt.com.pl/o-firmie/aktualnosci/swiateczne-podziekowania-od-impakt-s-a
 	https://impakt.com.pl/o-firmie/aktualnosci/relacja-z-wyjazdu-integracyjnego-impakt-s-a
 	https://impakt.com.pl/o-firmie/aktualnosci/impakt-health-safety-day-2025
 	https://impakt.com.pl/o-firmie/aktualnosci/genesis-w-czolowce-plebiscytu-ithardware-2025
@@ -75,6 +74,8 @@
 	https://impakt.com.pl/o-firmie/aktualnosci/harmonogram-pracy-czerwiec-2026
 	https://impakt.com.pl/o-firmie/aktualnosci/firmowy-wyjazd-integracyjny
 	https://impakt.com.pl/o-firmie/aktualnosci/piknik-rodzinny-impakt-2026
+	https://impakt.com.pl/o-firmie/aktualnosci/swiateczne-podziekowania-od-impakt-s-a
 	https://impakt.com.pl/o-firmie/aktualnosci/genesis-na-poznan-game-arena-2026
 	https://impakt.com.pl/o-firmie/aktualnosci/xv-lecie-genesis-wspolne-swietowanie-na-gali
+	https://impakt.com.pl/o-firmie/aktualnosci/podsumowanie-roku-2026-armac
 	https://impakt.com.pl/o-firmie/aktualnosci/podsumowanie-roku-2026-lanberg

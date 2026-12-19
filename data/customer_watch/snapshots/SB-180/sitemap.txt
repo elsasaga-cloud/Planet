@@ -1,2 +1,4 @@
-# SB-180 FOLINE · sitemap · https://foline.com.tr/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 500
-
+# SB-180 FOLINE · sitemap · https://foline.com.tr/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

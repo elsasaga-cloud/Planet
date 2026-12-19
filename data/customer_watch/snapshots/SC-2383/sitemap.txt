@@ -1,2 +1,4 @@
-# SC-2383 3grouterstore.co.uk · sitemap · https://routerstore.com/sitemap_index.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
-
+# SC-2383 3grouterstore.co.uk · sitemap · https://routerstore.com/sitemap_index.xml · fetched 2026-12-19T08:10:02Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

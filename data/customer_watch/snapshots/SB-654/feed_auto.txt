@@ -1,4 +1,6 @@
-# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-654 davantel.com · feed_auto · https://www.davantel.com/feed · fetched 2026-12-19T08:10:02Z · HTTP 200
+Fri, 18 Dec 2026 10:41:11 +0000	De helados derretidos a infraestructuras críticas: lo que el ataque al frigorífico en Francia nos revela sobre la vulnerabilidad del Internet de las cosas	https://www.davantel.com/de-helados-derretidos-a-infraestructuras-criticas-lo-que-el-ataque-al-frigorifico-en-francia-nos-revela-sobre-la-vulnerabilidad-del-internet-de-las-cosas
+Fri, 18 Dec 2026 09:00:00 +0000	Robustel presenta el controlador Edge para edificios LG5120 — Potenciado por Niagara	https://www.davantel.com/robustel-presenta-el-controlador-edge-para-edificios-lg5120-potenciado-por-niagara
 Thu, 17 Dec 2026 09:00:00 +0000	Router WiFi 6: guía para elegir un modelo empresarial	https://www.davantel.com/router-wifi-6
 Wed, 16 Dec 2026 09:00:53 +0000	La mejor arquitectura VPN para routers 5G industriales: ¿IPsec, OpenVPN o WireGuard?	https://www.davantel.com/la-mejor-arquitectura-vpn-para-routers-5g-industriales-ipsec-openvpn-o-wireguard
 Tue, 15 Dec 2026 09:00:00 +0000	De Modbus a MQTT con un router Teltonika: tutorial para enviar datos de contadores y sensores	https://www.davantel.com/lectura-de-datos-modbus-y-subida-a-la-nube-con-mqtt
@@ -53,7 +55,4 @@ Tue, 06 Oct 2026 08:00:00 +0000	Conectividad de ascensores 2026: voz de emergenc
 Mon, 05 Oct 2026 08:00:00 +0000	¿Cómo optimizar la gestión del tráfico de red en redes industriales?	https://www.davantel.com/como-optimizar-la-gestion-del-trafico-de-red-en-redes-industriales
 Fri, 02 Oct 2026 08:00:00 +0000	MQTT vs OPC UA: Entendiendo las diferencias y cómo conectarlos en IIoT	https://www.davantel.com/mqtt-vs-opc-ua-entendiendo-las-diferencias-y-como-conectarlos-en-iiot
 Wed, 30 Sep 2026 06:26:32 +0000	LTE frente a 5G: tecnología celular para su implementación	https://www.davantel.com/lte-frente-a-5g-tecnologia-celular-para-su-implementacion
-Mon, 28 Sep 2026 08:00:00 +0000	LoRaWAN frente a Celular: Qué usar en una arquitectura IoT industrial	https://www.davantel.com/lorawan-frente-a-celular-que-usar-en-una-arquitectura-iot-industrial
-Fri, 25 Sep 2026 08:00:00 +0000	¿Qué es Docker en IoT? Comprendiendo el Valor de la Contenedorización en el Edge	https://www.davantel.com/que-es-docker-iot-contenedorizacion-edge
-Wed, 23 Sep 2026 08:00:00 +0000	¿Cuándo está realmente justificado usar 5G RedCap? Guía de escenarios para IoT industrial	https://www.davantel.com/cuando-esta-realmente-justificado-usar-5g-redcap-guia-de-escenarios-para-iot-industrial
-Mon, 21 Sep 2026 08:00:00 +0000	Router 5G vs Router 4G LTE: ¿Cuándo Vale la Pena la Actualización?	https://www.davantel.com/router-5g-vs-router-4g-lte-cuando-vale-
+Mon, 28 Sep 2026 08:00:00 +0000	LoRaWAN frente a Celular: Qué usar en una arquitectura IoT industrial	https://www.davantel.com/lorawan-frente-a-celular-que-usar-en-una-arquitectura-i

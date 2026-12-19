@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-409 xlrsecurity.com · home · https://www.xlrsecurity.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 XLR Security | Security Cameras & Networking for Installers
 Skip to main content
 Skip to footer
@@ -85,41 +85,41 @@ MZE Door Controls – Manufacturer of Quality Push Buttons & Switches
 As Canada strives to become fully accessible by January 1st, 2040, automated doors will become more important in the coming…
 February 4, 2026
 Latest Products
-Accessories
-HDMI-5FT-4K
+Accessories , Uniview Camera Accessories
+TR-JB04-C-IN-BK
 Login for Pricing
-RJ45 Connector & Tools
-XLR-RJ45-5EP-100
+Accessories , Uniview Camera Accessories
+TR-JB07/WM03-F-IN-BK
 Login for Pricing
-RJ45 Connector & Tools
-XLR-RJ45-5E-100
-Login for Pricing
-Uniview Package Kit
-UNV-KIT-301-P4-4T4DL-2TB – Uniview 4 Camera Dual Light Kit
+Accessories , Uniview Camera Accessories
+TR-WE45-A-IN-BK
 Login for Pricing
 IP Cameras
-IPC3634SR-ADZK-DL3
+IPC94144SFW-X25-F40C-BK
+Login for Pricing
+Accessories , Uniview Camera Accessories
+TR-JB07/WM03-G-IN-BK
 Login for Pricing
 IP Cameras
-IPC3534SR-ADZK-DL3
+IPC3534SR-ADZK-DL3-BK
 Login for Pricing
 IP Cameras
-IPC6234LR-AX5C-VG3
+IPC3614SR-ADF28KM-H3-BK
 Login for Pricing
-IP Cameras
-IPC314SB-ADF28KMC-DL-I1
+Uniview NVR
+NVR508-64B-Z
 Login for Pricing
-PoE Switches , Switches & Routers
-NSW3000-24T1GT1GC-POE-IN
+Accessories , Uniview Camera Accessories
+TR-SM05-IN
 Login for Pricing
-PoE Switches , Switches & Routers
-NSW3000-16T1GT1GC-POE-IN
+Accessories , Uniview Camera Accessories
+TR-FM152-A-IN
 Login for Pricing
-IP Cameras
-IPC6628SR-X25E-VH2
+Accessories , Uniview Camera Accessories
+TR-FM180-IN
 Login for Pricing
-IP Cameras
-IPC6622SR-X33-VD2
+Accessories , Uniview Camera Accessories
+TR-JB07/WM03-H-IN
 Login for Pricing
 Security Cameras & Video Recorders
 IP Cameras

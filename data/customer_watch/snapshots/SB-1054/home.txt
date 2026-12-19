@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · home · https://www.luxritesecurity.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1054 luxritesecurity.com · home · https://www.luxritesecurity.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Luxrite Ltd - Trade CCTV Distributor
 Contact Us
 +44 1438 909168
@@ -184,6 +184,7 @@ Training
 Remote Support
 Returns
 Firmware
+Catalogues
 Statement of Compliance - PSTI
 Telephone: +44 (0)1438 909168
 Email: sales@luxritesecurity.com

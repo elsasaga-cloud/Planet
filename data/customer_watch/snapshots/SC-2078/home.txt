@@ -1,4 +1,4 @@
-# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-19T08:10:02Z · HTTP 200
 CCTV & Surveillance
 Skip to content
 Menu
@@ -490,7 +490,6 @@ Home
 Cctv & surveillance
 Filters
 Sort by
-Featured
 Most relevant
 Best selling
 Alphabetically, A-Z
@@ -537,7 +536,6 @@ Apply
 Filters
 Sort by:
 Best selling
-Featured
 Most relevant
 Best selling
 Alphabetically, A-Z

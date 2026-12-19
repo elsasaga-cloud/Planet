@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-19T08:10:02Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,21 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1841 result(s)
+1845 result(s)
 Loading...
-1841 result(s)
+1845 result(s)
+Customer Reviews
+How Brandley Business Solutions Builds Its Odoo Consulting Practice
+December 18, 2026
+Business Hacks
+What is the best HR software for Mexican SMBs?
+December 18, 2026
+Business Hacks
+AI for Business Management in Brazil: Know its Challenges and Benefits
+December 18, 2026
+Odoo News
+Odoo Fiduciaries Program: The Digital Partner to Grow Your Accounting
+December 18, 2026
 Business Hacks
 Which Financial & Management Reports Can Businesses in Vietnam Use Out of the Box in Odoo? Comparing Standard, Configurable, and Custom Reporting
 December 17, 2026
@@ -204,18 +216,6 @@ December 14, 2026
 Business Hacks
 ERP vs Multiple Business Apps: What's the Difference?
 December 14, 2026
-Security & Engineering
-The orjson vulnerabilities and their impact on your Odoo installation
-December 14, 2026
-Business Hacks
-Can Artificial Intelligence replace an ERP?
-December 14, 2026
-Odoo News
-Odoo hosts first accountants’ dinner, opening a new path to clients for Kenyan firms
-December 14, 2026
-Odoo News
-University of Sri Jayewardenepura Partners with Odoo
-December 13, 2026
 1
 2
 3

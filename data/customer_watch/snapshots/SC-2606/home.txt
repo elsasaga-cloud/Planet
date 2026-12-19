@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-19T08:10:02Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -44,6 +44,7 @@ Data Acquisition
 Cloud-IoT Technology
 Data Logger
 Recorders
+Controllers
 PC's and Industrial Communications
 Convertible Embedded System
 Industrial Keyboards
@@ -150,30 +151,20 @@ ModBUS RTU/ASCII Compact Gateway. Power Supply: 10~40VDC; 19~28VAC. 1x Ethernet 
 (0)
 $173.86
 In stock.
-100.000.00
-Controllino Mini PLC Compatible with Arduino; 4DI/AI, 2 AI, 2DI, 10DO (3PWM) to 2A, 6 Relay outputs (in parallel to DO); TTL, I²C, SPI interface; RTC; 12/24VDC power supply; 5VDC Pin Headers
+Z-SG
+Z-SG is a strain gauge signal converter. Measurements taken using the 6-wires or 4-wires technique are available through Modbus-RTU serial protocol
 (0)
-$188.13
+$218.89
 In stock.
 SDS1202X-E
 Oscilloscope Model SDS1000X-E. 200 MHz, 2 channels; 1 GSa/s, 14 M memory depth, 100,000 wfm/s waveform capture rate, LCD (800*480 pixels), SPO technology, 1Mpts FFT, Serial bus triggering and decode (Standard), supports IIC, SPI, UART, RS232, CAN, and LIN
 (0)
 $379.00
 In stock.
-Z-SG
-Z-SG is a strain gauge signal converter. Measurements taken using the 6-wires or 4-wires technique are available through Modbus-RTU serial protocol
-(0)
-$218.89
-In stock.
 435USB-NNCU-D
 USB printer or barcode scanner to AB PLC. Does not include power supply
 (0)
 $941.28
-In stock.
-460ESTCP-N34-D
-Gateway to connect an EtherNet/IP Scanner and Ethernet TCP/IP Device(s). Mounting: Din Rail, without Power Supply. Platform N34: 1x 5Pin Screw Terminal (RS232/485/422), 1x DB9 Port (RS232/485/422), 1x Ethernet RJ45. Barrel plug for power supply.
-(0)
-$963.56
 In stock.
 SPD3303X-E
 Linear programmable DC power supply, model SPD3000X, has 3 isolated outputs: 2 adjustable channels of 32V/3.2A and a selectable channel of 2.5/3.5/5V/3.2A, LCD TFT-LCD screen. Output modes: independent, series , parallel. USB and LAN interface.
@@ -189,6 +180,11 @@ LTC-7PN
 3.6 Volt/ Lithium Battery/ 750 mAh
 (0)
 $20.00
+In stock.
+460ESTCP-N34-D
+Gateway to connect an EtherNet/IP Scanner and Ethernet TCP/IP Device(s). Mounting: Din Rail, without Power Supply. Platform N34: 1x 5Pin Screw Terminal (RS232/485/422), 1x DB9 Port (RS232/485/422), 1x Ethernet RJ45. Barrel plug for power supply.
+(0)
+$963.56
 In stock.
 TCW122B-CM
 Remote I/O module with SNMPv1 support with authentication (SSL/TLS not supported), web-based intelligent temperature and humidity monitoring and control, 2 AI 0-60Vdc, 2 DI, 2 DO relay NO/NC, alerts by mail, HTTP and XML API commands.
@@ -260,6 +256,11 @@ QLA286 / 3000 lb / Tension & Compression In-line Load Cell / Material - 17-4 PH 
 (0)
 $1,798.00
 Check availability in chat.
+100.000.00
+Controllino Mini PLC Compatible with Arduino; 4DI/AI, 2 AI, 2DI, 10DO (3PWM) to 2A, 6 Relay outputs (in parallel to DO); TTL, I²C, SPI interface; RTC; 12/24VDC power supply; 5VDC Pin Headers
+(0)
+Discontinued
+Check information in Chat.
 FSH04088
 LSB200 , 10 g , JR S-Beam Load Cell , RoHS Compliant , Material - 2024-T4 , M3x0.5-Thread , Overload Protection , 29 Awg 4 Conductor Spiral Shielded Silicone Cable , 5 ft Long
 (0)
@@ -351,4 +352,4 @@ Terminal block Kit, break out DB37 connectors to screw terminals
 $78.00
 Check availability in chat.
 MICROTEMP
-Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ memory size 32/767
+Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure

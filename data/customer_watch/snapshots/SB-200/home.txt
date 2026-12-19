@@ -1,4 +1,4 @@
-# SB-200 sysnetcenter.com · home · https://sysnetcenter.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-200 sysnetcenter.com · home · https://sysnetcenter.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Sysnet Center จำหน่าย ติดตั้ง ระบบเครือข่าย อุปกรณ์ Network Line: @sysnet Line: @sysnet
 Contact Phone: 02-102-4284, 083-199-7002, 089-489-5970, 080-080-1115 Email: info@sysnetcenter.com
 เข้าสู่ระบบ
@@ -305,57 +305,29 @@ Network Solutions (12)
 โพสต์ล่าสุด
 เลิกใช้ Port Forwarding ใน Office เปลี่ยนมาใช้ VPN ด้วย Omada Fusion และ Navi โพสต์ใน : Review อุปกรณ์ Network , การตั้งค่าอุปกรณ์ Networtk
 2026-11-05
-19 มุมมอง 10 ชอบ
+20 มุมมอง 10 ชอบ
 ทดสอบความเสี่ยงจากการทำ Port Forwarding เพื่อเข้าถึง NAS, Windows Remote Desktop และ CCTV จาก Internet แนะนำการใช้...
 อ่านเพิ่มเติม
 ดูโพสต์ล่าสุดทั้งหมด
 กระทู้ยอดนิยม
 ต้องการเชื่อมเครือข่าย Network ระหว่างสำนักงานด้วย VPN โพสต์ใน : Review อุปกรณ์ Network
 2021-01-15
-57398 มุมมอง 20 ชอบ
+57399 มุมมอง 20 ชอบ
 ต้องการเชื่อมเครือข่าย Network ระหว่างสำนักงาน ให้สามารถใช้ Resource ต่างๆร่วมกัน หรือ ให้ Client เชื่อมต่อเข้ามาใช้...
 อ่านเพิ่มเติม
 กระทู้ยอดนิยมทั้งหมด
 Blog tags
-cloud wifi hotspot ruijie reyee mesh synology security engenius งานติดตั้ง access point controller repeater log internet loadbalance mikrotik software poe switch aruba zyxel ubiquiti
+reyee software controller wifi hotspot ruijie synology loadbalance repeater ubiquiti access point zyxel aruba log internet cloud engenius mikrotik mesh security poe switch งานติดตั้ง
 Blog RSS
 สินค้ายอดนิยม
 สินค้าใหม่
 สินค้ายอดนิยม
-รหัสสินค้า: RG-EST330F-P
-แบรนด์: Ruijie Networks
-RG-EST330F-P Ruijie Reyee 3km 13dBi Wireless Bridge, 3 FE Ports, Dual PoE Out, IP55, TDMA, Cloud Managed
+รหัสสินค้า: U7-Lite
+แบรนด์: Ubiquiti
+U7-Lite Ubiquiti UniFi Wi-Fi 7 Access Point, 5.0Gbps, 2.5GbE, PoE
 (0)
-RG-EST330F-P Reyee Wireless Bridge สำหรับระบบ CCTV รองรับ 5GHz Wi-Fi 5 ความเร็วสูงสุด 867Mbps, เสาอากาศ 13dBi, ระยะ Bridge สูงสุด 3km, 3 FE Ports, 2 PoE Out, TDMA, SON, IP55 และ Ruijie Cloud
-฿2,160.00
- หยิบใส่ตะกร้า More
-รหัสสินค้า: RG-RAP72
-แบรนด์: Ruijie Networks
-RG-RAP72 Ruijie Reyee Wi-Fi 7 BE3600 Dual-Band Ceiling Access Point, 2.5Gbps, Cloud Managed
-(0)
-RG-RAP72 Reyee Wireless Access Point Wi-Fi 7 แบบติดเพดาน/ผนัง รองรับ Dual-Band 2.4GHz/5GHz ความเร็วรวมสูงสุด 3570Mbps, พอร์ต 2.5Gbps, MLO, 4K-QAM, Roaming, AP Mesh และบริหารจัดการผ่าน Ruijie Cloud
-฿4,450.00
- หยิบใส่ตะกร้า More
-ใหม่
-แบรนด์: TP-Link
-SM9220-1M TP-Link Omada สาย Direct Attach Cable 100G QSFP28 ยาว 1 เมตร
-(0)
-SM9220-1M TP-Link Omada สาย Direct Attach Cable แบบ Passive Twinax ยาว 1 เมตร พร้อมหัว QSFP28 ทั้งสองด้าน รองรับ Data Rate 100 Gbps / 40 Gbps เหมาะสำหรับเชื่อมต่ออุปกรณ์ภายใน Rack หรือระหว่าง Rack ที่อยู่ติดกัน รองรับ Hot Swappable และอุณหภูมิใช้งาน 0–70°C
-฿2,790.00
- หยิบใส่ตะกร้า More
-รหัสสินค้า: Insight-S485Pi
-แบรนด์: TP-Link
-Insight S485Pi VIGI 8MP IR Panoramic Turret Network Camera 180องศา
-(0)
-Insight S485Pi TP-Link VIGI 8MP Outdoor IR Panoramic Turret Network Camera ความละเอียด 8MP มุมกว้าง 180 องศา ติดตั้งภายนอกอาคาร บันทึก Video มาตรฐาน H.265+ รองรับการบันทึกลงบน NVR หรือ Memory Card สูงสุด 512GB รองรับ POE
-฿4,990.00
- หยิบใส่ตะกร้า More
-รหัสสินค้า: RG-ES103F-P
-แบรนด์: Ruijie Networks
-RG-ES103F-P Ruijie Reyee 3-Port 10/100Mbps PoE-In Unmanaged Switch 2-Port PoE+ Out
-(0)
-RG-ES103F-P Ruijie Reyee Unmanaged Switch ขนาดเล็ก 3× 10/100BASE-T Port แบ่งเป็น 1× PoE/PoE+ In และ 2× PoE/PoE+ Out พร้อม PoE Budget 30 W รองรับกล้อง IP พร้อมกันสูงสุด 2 ตัว ติดตั้งได้ทั้ง Wall และ Desk เหมาะสำหรับขยาย Port และระยะเชื่อมต่อในระบบกล้องวงจรปิด
-฿390.00
+U7-Lite Ubiquiti UniFi Access Point มาตรฐาน Wi-Fi 7 แบบ Dual-Band ความเร็วสูงสุด 5GHz 4.3Gbps และ 2.4GHz 688Mbps รวมประมาณ 5.0Gbps ตามสเปก ครอบคลุมสูงสุด 115 ตร.ม. รองรับผู้ใช้ 200+ พร้อมพอร์ต 2.5GbE ใช้ไฟผ่าน PoE และจัดการผ่าน UniFi Network
+฿4,119.00
  หยิบใส่ตะกร้า More
 รหัสสินค้า: RG-ES210GS-P
 แบรนด์: Ruijie Networks
@@ -364,19 +336,40 @@ RG-ES210GS-P Reyee PoE Switch 8 Port Gigabit 120W SFP Combo Cloud Managed
 RG-ES210GS-P Reyee Cloud Managed PoE Switch สำหรับสำนักงาน ร้านค้า และระบบ CCTV ขนาดเล็ก มี 8 พอร์ต Gigabit PoE/PoE+, PoE Budget 120W, 1 Combo Port, รองรับ Ruijie Cloud, Reyee App, IP Camera Recognition, Automatic Loop Prevention และ PoE Watchdog
 ฿3,150.00
  หยิบใส่ตะกร้า More
-รหัสสินค้า: ER703WP-4G-Outdoor
-แบรนด์: TP-Link
-ER703WP-4G-Outdoor TP-Link Omada 4G+ Cat6 AX3000 WiFi 6 Outdoor Gateway
+รหัสสินค้า: RG-RAP72
+แบรนด์: Ruijie Networks
+RG-RAP72 Ruijie Reyee Wi-Fi 7 BE3600 Dual-Band Ceiling Access Point, 2.5Gbps, Cloud Managed
 (0)
-ER703WP-4G-Outdoor TP-Link Omada 4G+ Cat6 AX3000 Wi-Fi 6 Outdoor/Indoor Gateway รองรับเครือข่าย 4G ทุกเครือข่าย, WIFI AX Dual-Band, 3 Port Gigabit, รองรับ IPSec VPN, POE In/Out, รองรับ Omada Controller
-฿6,900.00
+RG-RAP72 Reyee Wireless Access Point Wi-Fi 7 แบบติดเพดาน/ผนัง รองรับ Dual-Band 2.4GHz/5GHz ความเร็วรวมสูงสุด 3570Mbps, พอร์ต 2.5Gbps, MLO, 4K-QAM, Roaming, AP Mesh และบริหารจัดการผ่าน Ruijie Cloud
+฿4,450.00
  หยิบใส่ตะกร้า More
-รหัสสินค้า: RG-CF10S
-แบรนด์: Cybrey
-RG-CF10S Ruijie Cybrey Next-Generation Firewall 8Gbps, IPS 1.7Gbps, 700K Sessions, IPsec VPN, SSL VPN, 8GE, 2 SFP
+รหัสสินค้า: RG-ES103F-P
+แบรนด์: Ruijie Networks
+RG-ES103F-P Ruijie Reyee 3-Port 10/100Mbps PoE-In Unmanaged Switch 2-Port PoE+ Out
 (0)
-RG-CF10S Ruijie Cybrey Next-Generation Firewall สำหรับสำนักงานและองค์กร รองรับ Firewall 6-8Gbps, IPS, Threat Protection, Application Control, URL Filtering, SSL VPN, IPsec VPN, Security Policy, Port Scan และ Cloud Management
-฿0.00
+RG-ES103F-P Ruijie Reyee Unmanaged Switch ขนาดเล็ก 3× 10/100BASE-T Port แบ่งเป็น 1× PoE/PoE+ In และ 2× PoE/PoE+ Out พร้อม PoE Budget 30 W รองรับกล้อง IP พร้อมกันสูงสุด 2 ตัว ติดตั้งได้ทั้ง Wall และ Desk เหมาะสำหรับขยาย Port และระยะเชื่อมต่อในระบบกล้องวงจรปิด
+฿390.00
+ หยิบใส่ตะกร้า More
+รหัสสินค้า: Insight-S385Pi
+แบรนด์: TP-Link
+Insight S385Pi VIGI 8MP Outdoor IR Panoramic Bullet Network Camera 180องศา
+(0)
+Insight S385Pi TP-Link VIGI 8MP Outdoor IR Panoramic Bullet Network Camera ความละเอียด 8MP มุมกว้าง 180 องศา Outdoor บันทึก Video มาตรฐาน H.265+ บันทึกลงบน NVR หรือ Memory Card สูงสุด 512GB รองรับ POE
+฿4,990.00
+ หยิบใส่ตะกร้า More
+รหัสสินค้า: Insight-S485Pi
+แบรนด์: TP-Link
+Insight S485Pi VIGI 8MP IR Panoramic Turret Network Camera 180องศา
+(0)
+Insight S485Pi TP-Link VIGI 8MP Outdoor IR Panoramic Turret Network Camera ความละเอียด 8MP มุมกว้าง 180 องศา ติดตั้งภายนอกอาคาร บันทึก Video มาตรฐาน H.265+ รองรับการบันทึกลงบน NVR หรือ Memory Card สูงสุด 512GB รองรับ POE
+฿4,990.00
+ หยิบใส่ตะกร้า More
+รหัสสินค้า: EAP610
+แบรนด์: TP-Link
+EAP610 TP-Link Omada Wi-Fi 6 Access Point, AX1800, Gigabit, PoE
+(0)
+EAP610 TP-Link Omada Access Point มาตรฐาน Wi-Fi 6 แบบ Ceiling Mount ความเร็ว AX1800 เหมาะกับออฟฟิศ ร้านค้า ห้องประชุม โรงแรม หรือพื้นที่ที่ต้องการ Wi-Fi ธุรกิจ รองรับ Gigabit Port, 802.3af PoE, Passive PoE, Omada SDN, Mesh และ Seamless Roaming
+฿2,990.00
  หยิบใส่ตะกร้า More
 รหัสสินค้า: RG-EG710XS
 แบรนด์: Ruijie Networks
@@ -385,16 +378,24 @@ RG-EG710XS Ruijie Reyee Cloud Managed Router 3Gbps, 700 Clients, 2×10G SFP+, VP
 RG-EG710XS Reyee Cloud Managed Router สำหรับสำนักงาน โรงแรม และองค์กรหลายสาขา รองรับ Throughput 3Gbps, 700 Clients, 8 Port RJ45, 2 Port 10G SFP+, VPN 300 Branches, SD-WAN, Load Balance, Captive Portal และจัดการผ่าน Ruijie Cloud / Reyee App
 ฿10,860.00
  หยิบใส่ตะกร้า More
-รหัสสินค้า: U7-Lite
-แบรนด์: Ubiquiti
-U7-Lite Ubiquiti UniFi Wi-Fi 7 Access Point, 5.0Gbps, 2.5GbE, PoE
+ใหม่
+รหัสสินค้า: Fusion-2.5G
+แบรนด์: TP-Link
+Fusion 2.5G TP-Link Omada Gateway พร้อม Controller, 5 Port 2.5G และ Cloud Management แบบ License-Free
 (0)
-U7-Lite Ubiquiti UniFi Access Point มาตรฐาน Wi-Fi 7 แบบ Dual-Band ความเร็วสูงสุด 5GHz 4.3Gbps และ 2.4GHz 688Mbps รวมประมาณ 5.0Gbps ตามสเปก ครอบคลุมสูงสุด 115 ตร.ม. รองรับผู้ใช้ 200+ พร้อมพอร์ต 2.5GbE ใช้ไฟผ่าน PoE และจัดการผ่าน UniFi Network
-฿4,119.00
+Fusion 2.5G TP-Link Omada Gateway รวม Controller ในตัว พร้อม 5 Port 2.5G รองรับ WAN พร้อมกันสูงสุด 4 Port พร้อม Load Balancing และ Auto Failover จัดการหลาย Site ผ่าน Cloud แบบ License-Free ตั้งค่าผ่าน Bluetooth มีจอสัมผัส 2.51 นิ้ว รองรับ IDS/IPS, LightLink VPN และ Full Mesh SD-WAN
+฿5,690.00
+ หยิบใส่ตะกร้า More
+รหัสสินค้า: ES210X-M2
+แบรนด์: TP-Link
+TP-LINK ES210X-M2 Omada 8-Port 2.5G Easy Managed Switch SFP+
+(0)
+TP-LINK ES210X-M2 Omada Easy Managed Switch, 8-Port 2.5G, 2 SFP+ รองรับ VLAN 802.1q, Port Mirroring, Loop Prevention, IGMP Snooping สามารถ Manage ผ่าน Omada Cloud Controller
+฿2,890.00
  หยิบใส่ตะกร้า More
 ใหม่
-รหัสสินค้า: SM6220-1M
+รหัสสินค้า: NX205
 แบรนด์: TP-Link
-SM6220-1M TP-Link Omada Cable 25G SFP28 Direct Attach Cable 1m
+Archer NX205 TP-Link 5G Router Wi-Fi 6 AX1500 พร้อม Gigabit Port และ EasyMesh
 (0)
-SM6220-1M TP-Link Omada Cable สาย Direct Attach Cable แบบ passive twin-ax ความยาว 1 m พร้อม 25G SFP28 connector ทั้งสองด้าน รองรับ Data Rate 25 Gbps / 10 Gbps / 1 Gbps เหมาะสำหรับเชื่อมต่อระยะสั้นภายใน rac
+Archer NX205 TP-Link 5G Router Wi-Fi 6 AX1500 ใส่ Nano SIM เพื่อแชร์ Internet ผ่าน Wi-Fi แบบ Dual-Band ความเร็ว 1201 Mbps บน 5 GHz และ 300 Mbps บน 2.4 GHz รองรับ 5G Download สูงสุด 2.9 Gbps พร้อม Gigabit LAN/WAN 1 P

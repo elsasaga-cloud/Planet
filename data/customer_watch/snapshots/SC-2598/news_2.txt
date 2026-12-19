@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · news_2 · https://digital-watchdog.com/case-studies/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-2598 digital-watchdog.com · news_2 · https://digital-watchdog.com/case-studies/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Digital Watchdog Case Studies | Security Success Stories
 Products
 DW Ai

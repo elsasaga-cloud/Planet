@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -27,7 +27,7 @@ Access Pointy (660)
 Akcesoria (445)
 Akcesoria GSM/LTE (388)
 Anteny (386)
-Automatyka i Przemysł (459)
+Automatyka i Przemysł (460)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
@@ -42,8 +42,8 @@ Radiolinie (85)
 Routery (186)
 Routery ADSL (5)
 Światłowody (1714)
-Switche (691)
-Szafy rack 10/19 cali (513)
+Switche (692)
+Szafy rack 10/19 cali (522)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
 Zasilanie (838)
@@ -187,7 +187,7 @@ Signamax (1)
 Simet (1)
 Solarix (152)
 SparkLAN (3)
-StalFlex (280)
+StalFlex (289)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
@@ -208,7 +208,7 @@ Ubiquiti (869)
 UltiPulse (4)
 UNI-T (4)
 UPLink (27)
-USR IoT (67)
+USR IoT (68)
 Verbatim (8)
 Volt (32)
 Wavearena Pacific (11)
@@ -291,43 +291,44 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
-2,34 zł z VAT
-6,77 zł
-1,90 zł netto
-szt
-Najniższa cena z 30 dni: 6,77 zł
-IP-COM Pro-S24-410W
-1 291,50 zł z VAT
-1 620,53 zł
-1 050,00 zł netto
-szt
-Najniższa cena z 30 dni: 1 620,53 zł
-WYPRZEDAŻ
-Teltonika TAP200 z zasilaczem 15W (TAP200000300)
-244,77 zł z VAT
-380,93 zł
-199,00 zł netto
-szt
-Najniższa cena z 30 dni: 380,93 zł
-PowerWalker VI 1000 ERT HID, LCD Rack 19" (powystawowy)
-1 094,70 zł z VAT
-1 094,70 zł
-890,00 zł netto
-szt
-Najniższa cena z 30 dni: 1 094,70 zł
-ExtraLink 8F Cable (FRP indoor/ outdoor)
-0,98 zł z VAT
-1,29 zł
-0,80 zł netto
-szt
-Najniższa cena z 30 dni: 1,29 zł
 Pigtail N/m kątowe - RP-SMA/m kątowe (25 cm)
 12,18 zł z VAT
 27,96 zł
 9,90 zł netto
 szt
 Najniższa cena z 30 dni: 27,96 zł
+WYPRZEDAŻ
+Grandstream HT881 analogowa bramka FXO
+699,87 zł z VAT
+991,26 zł
+569,00 zł netto
+szt
+Najniższa cena z 30 dni: 991,26 zł
+Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
+2,34 zł z VAT
+6,77 zł
+1,90 zł netto
+szt
+Najniższa cena z 30 dni: 6,77 zł
+Interline SECTOR HP
+92,25 zł z VAT
+202,95 zł
+75,00 zł netto
+szt
+Najniższa cena z 30 dni: 202,95 zł
+Szafka wewnętrzna PSN-15/20/5
+104,55 zł z VAT
+135,30 zł
+85,00 zł netto
+szt
+Najniższa cena z 30 dni: 135,30 zł
+WYPRZEDAŻ
+Teltonika RUTX08 router (RUTX08000000)
+613,77 zł z VAT
+766,36 zł
+499,00 zł netto
+szt
+Najniższa cena z 30 dni: 766,36 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -377,14 +378,13 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
-FedEx: o
+FedEx: od 14.90 PLN (netto)
+Paczkomat: od 14 PLN 

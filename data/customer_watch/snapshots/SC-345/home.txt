@@ -1,4 +1,4 @@
-# SC-345 pine-networks.com · home · https://pine-networks.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-345 pine-networks.com · home · https://pine-networks.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Open Networking for Sovereign Infrastructure | Pine Networks
 Home Products ▾ Switching 1G
 2.5G
@@ -58,12 +58,12 @@ Network engineers first. One team from the first architecture discussion to long
 Resources
 Learn from our engineers
 All resources →
-SONiC Configuration Guide SONiC Third-Party Containers: Running a DHCP Server
-Run your own applications on Enterprise SONiC with the third-party container framework. This guide installs a dnsmasq DHCP server with tpcm, explains why DHCP broadcasts do not reach the switch CPU by default and how to activate the DHCP trap, and validates a full DHCP exchange with a MikroTik client.
-OcNOS Configuration Guide OcNOS IS-IS Route Leaking (Level-2 into Level-1)
-Leak a selected Level-2 prefix into Level-1 on IP Infusion OcNOS to steer traffic to a chosen exit, with an access list and real lab outputs.
-OcNOS Configuration Guide OcNOS IS-IS Multi-Topology Configuration (IPv4 and IPv6)
-Run separate IPv4 and IPv6 SPF calculations with IS-IS Multi-Topology on IP Infusion OcNOS, on a network where one link carries only IPv6.
+OcNOS Configuration Guide OcNOS VXLAN with BGP EVPN, Part 2: EVPN Multihoming
+Part 2 of our OcNOS VXLAN series: dual-home a host to two VTEPs with an All-Active Ethernet Segment, DF election, aliasing and mass withdrawal, verified with real lab outputs.
+OcNOS Configuration Guide OcNOS VXLAN with BGP EVPN, Part 3: Integrated Routing and Bridging (IRB)
+Part 3 of our OcNOS VXLAN series: route between VLANs with a distributed anycast gateway on multihomed VTEPs, an L3VNI, Type 5 routes and BGP multipath, verified with real lab outputs.
+OcNOS Configuration Guide OcNOS VXLAN with BGP EVPN, Part 1: Layer-2 VNI
+Part 1 of our OcNOS VXLAN series: stretch VLAN 100 across a routed IS-IS fabric with a Layer-2 VNI, BGP EVPN route reflectors and ingress replication.
 Is open networking right for your network?
 Tell us about your plans. One of our network engineers will help you work it out.
 Talk to a network engineer

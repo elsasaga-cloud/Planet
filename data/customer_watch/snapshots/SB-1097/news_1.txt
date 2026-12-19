@@ -1,4 +1,4 @@
-# SB-1097 yatun.cz · news_1 · https://www.yatun.cz/blog-novinky · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1097 yatun.cz · news_1 · https://www.yatun.cz/blog-novinky · fetched 2026-12-19T08:10:02Z · HTTP 200
 Novinky | Yatun.cz
 CZK
 EUR
@@ -9,6 +9,8 @@ Menu eshopu
 Yatun.cz | Novinky
 Blog
 Novinky
+Pracovní doba konce roku 2026🎄
+18. Prosinec 2026
 Nové termostaty Ekinex: Když se technologie snoubí s designem.
 15. Říjen 2026
 Poznejte nový Araknis 530 Wi-Fi 7 a nástroje, které usnadní instalaci i správu sítě.
@@ -317,4 +319,4 @@ Google Analytics - Statistické, Funkční, nezbytně nutné
 Google Maps - Marketingové
 Ostatní - účel čekající zjištění
 7. Souhlas
-Když poprvé navštívíte náš web, ukážeme vám vyskakovací okno s vysvětlením o cookies. Jakmile kliknete na „Uložit předvolby“, vyjadřujete svůj souhlas s používáním kategorií souborů cookies a doplňků popsaných ve vyskakovacím okně a v těchto Zásadách cookies. Používání cookies můžete zakázat pomocí svého proh
+Když poprvé navštívíte náš web, ukážeme vám vyskakovací okno s vysvětlením o cookies. Jakmile kliknete na „Uložit předvolby“, vyjadřujete svůj souhlas s používáním kategorií souborů cookies a doplňků popsaných ve vyskakovacím okně a v těchto Zásadách cookies. P

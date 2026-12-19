@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · sitemap · https://cdr.pl/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-420 cdr.pl · sitemap · https://cdr.pl/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
 	https://www.cdr.pl/i26,aktualizacja-deco-m4r.html
 	https://www.cdr.pl/i32,aktualizacja-modemu-lte.html
 	https://www.cdr.pl/i29,huawei-olt-pierwszy-start.html
@@ -109,6 +109,14 @@
 	https://www.cdr.pl/k701,access-pointy-routery-xdsl-vdsl-routery.html
 	https://www.cdr.pl/k183,akcesoria-uchwyty.html
 	https://www.cdr.pl/k224,akcesoria-uchwyty-cybanty-obejmy.html
+	https://www.cdr.pl/k381,akcesoria-uchwyty-czesci-serwisowe.html
+	https://www.cdr.pl/k294,akcesoria-uchwyty-czesci-serwisowe-chipy-lan.html
+	https://www.cdr.pl/k383,akcesoria-uchwyty-czesci-serwisowe-el-dyskretne.html
+	https://www.cdr.pl/k382,akcesoria-uchwyty-czesci-serwisowe-gniazda.html
+	https://www.cdr.pl/k388,akcesoria-uchwyty-czesci-serwisowe-kondensatory.html
+	https://www.cdr.pl/k633,akcesoria-uchwyty-czesci-serwisowe-pozostale.html
+	https://www.cdr.pl/k386,akcesoria-uchwyty-czesci-serwisowe-przetwornice-switche.html
+	https://www.cdr.pl/k384,akcesoria-uchwyty-czesci-serwisowe-transformatory.html
 	https://www.cdr.pl/k329,akcesoria-uchwyty-dlawiki.html
 	https://www.cdr.pl/k767,akcesoria-uchwyty-huby-usb-usb-c.html
 	https://www.cdr.pl/k227,akcesoria-uchwyty-izolacje.html
@@ -166,11 +174,4 @@
 	https://www.cdr.pl/k194,mikrotik.html
 	https://www.cdr.pl/k825,mikrotik-routery-ethernet.html
 	https://www.cdr.pl/k827,mikrotik-routery-ethernet-seria-hex-powerbox.html
-	https://www.cdr.pl/k826,mikrotik-routery-ethernet-seria-l009-2011-3011-4011-5009-1100.html
-	https://www.cdr.pl/k828,mikrotik-routery-ethernet-seria-cloud-core-routers-ccr.html
-	https://www.cdr.pl/k829,mikrotik-switche-mikrotik.html
-	https://www.cdr.pl/k831,mikrotik-switche-mikrotik-seria-cloud-smart-switch-css.html
-	https://www.cdr.pl/k830,mikrotik-switche-mikrotik-seria-cloud-router-switch-crs.html
-	https://www.cdr.pl/k833,mikrotik-systemy-bezprzewodowe.html
-	https://www.cdr.pl/k834,mikrotik-systemy-bezprzewodowe-2-4-ghz-802-11n.html
-	https://www.cdr.pl/k835,mikrotik-systemy-bezprzewodowe-5-ghz-802-11n.ht
+	htt

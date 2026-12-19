@@ -1,7 +1,7 @@
-# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Shop4Power - Power Supply, Switches & Planet Ethernet Specialist
 Ga naar inhoud
-Voor besteld, vandaag verzonden
+Maandag verzonden
 Gratis verzending in NL vanaf € 150
 Verzending door de hele EU
 Prijzen tonen
@@ -131,9 +131,9 @@ Vraag een offerte aan
 340 Planet-artikelen op voorraad
 Exclusief Scodeno in de Benelux
 ± 2 weken als iets niet voorradig is
-VANDAAG VERZONDEN
-Nog 5u 35m
-Bestel voor , dan verzenden we vandaag nog.
+VOLGENDE VERZENDING
+Maandag
+Bestel nu, wij verzenden de eerstvolgende werkdag.
 Op een werkdag vóór uur besteld, verzenden we dezelfde dag nog.
 Na uur of in het weekend verzenden we de volgende werkdag.
 Scodeno industriële switches Robuust, betaalbaar en een sterk alternatief voor Planet.
@@ -282,6 +282,7 @@ Informatie
 Over Shop4Power
 Betaling
 Return Policy
+Algemene voorwaarden
 Veelgestelde vragen
 Mijn account
 Verzending
@@ -302,5 +303,7 @@ Van 24 december t/m 3 januari zijn we alleen per e-mail bereikbaar, met een bepe
 Bestellingen worden wel verwerkt en verzonden. Batterijen en accu's met een capaciteit groter dan 20 Ah worden pas in januari weer verzonden.
 Per 1 januari stijgen de prijzen van de accu's:
 Lood-batterijen, lood-zuur, lood-gel en lood-carbon 5%
-Alle lithiumproducten 6,5%
+Lithium van Cellpower en PBQ Alle lithium accu's van deze merken + 6,5%
+Lithium van BatteryLabs Deze prijzen veranderen niet Blijft
+gelijk
 Begrepen

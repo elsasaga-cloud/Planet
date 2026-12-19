@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,71 +8,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Teltonika TSW420, 2.5G PoE DIN switch, 10G uplink
-250.55 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch cable, 2m, white
-4.33 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-BL-24, UniFi patch cable, 1m, blue, 24-pack
-74.32 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-10, UniFi patch cable, 0.4m, blue, 10-pack
-22.62 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch cable, 0.4m, white, 10-pack
-22.62 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-3M-BK, UniFi patch cable, 3m, black
-5.27 EUR excl. VAT
-Huawei S310-48S4X, Gigabit optical switch
-534.10 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-W-24, UniFi patch cable, 0.4m, white, 24-pack
-47.41 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-24, UniFi patch cable, 0.4m, blue, 24-pack
-47.41 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-BL-10, UniFi patch cable, 1m, blue, 10-pack
+31.22 EUR excl. VAT
+Ubiquiti UACC-OM-SM-1G-S-I-2, Pair of SFP optical modules, Single-Mode, 20km, 1G, WDM
+30.16 EUR excl. VAT
 MikroTik DPD0830AL08, LGO-LTE-W combo LTE/LoRa antenna
-4.17 EUR excl. VAT
-MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
-244.79 EUR excl. VAT
-Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
-2 272.76 EUR excl. VAT
-Ubiquiti USW-Flex-3, UniFi PoE switch, 3-pack
-271.62 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-W, UniFi patch cable, 0.2m, white
-2.16 EUR excl. VAT
-Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
-12.94 EUR excl. VAT
+4.16 EUR excl. VAT
+Ubiquiti UACC-AOC-QSFP28-20M, QSFP28 AOC cable, 20m
+172.33 EUR excl. VAT
+Teltonika RUTM50, Industrial 5G Wi-Fi 5 router
+637.96 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BL, UniFi patch cable, 0.4m, blue
+2.37 EUR excl. VAT
 Ubiquiti UACC-Cable-Patch-8M-BK, UniFi patch cable, 8m, black
-8.17 EUR excl. VAT
-Teltonika WANplex, RMS+Bonding license for 1 device, 1 year
-29.81 EUR excl. VAT
+8.20 EUR excl. VAT
+Ubiquiti UACC-AOC-QSFP28-5M, QSFP28 AOC cable, 5m
+148.65 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-BL, UniFi patch cable, 1m, blue
+3.43 EUR excl. VAT
+Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
+47.43 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-8M-W, UniFi patch cable, 8m, white
+8.20 EUR excl. VAT
+MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
+244.78 EUR excl. VAT
+Ubiquiti UACC-PSU-12V-550W, Power module, 550W
+136.78 EUR excl. VAT
+Ubiquiti UACC-Cable-USB-100W-2M-BK, USB-C cable with display, 2m
+26.41 EUR excl. VAT
+Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
+925.31 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BL-10, UniFi patch cable, 3m, blue, 10-pack
+48.49 EUR excl. VAT
+MikroTik IAQM-THC2V-G, CLAIRÉ Lite air quality monitor, grey
+62.24 EUR excl. VAT
 Show next news
-Huawei OptiXstar EG8010Hv6-10, GPON ONT Bridge
-26.95 EUR excl. VAT
-Masterlan self-tapping keystone UTP Cat.5, white, rear terminal block
-0.76 EUR excl. VAT
-Masterlan fiber optic patch cord, SCapc-SCapc, Singlemode 9/125, simplex, 1m
-2.45 EUR excl. VAT
-Carrying mask for TANGO - for 1 keystone
-2.16 EUR excl. VAT
-Masterlan comfort patch cable UTP, flat, Cat6, 0,25m, blue
-1.11 EUR excl. VAT
+TP-Link POE260S PoE injector, 802.3af/at, 30W, 2.5Gbps
+24.65 EUR excl. VAT
+Ubiquiti UACC-CM-RJ45-1G (UF-RJ45-1G), 1G Copper Module
+15.06 EUR excl. VAT
+Ubiquiti UniFi Premium patch cable, Etherlighting, Cat6a, 1m
+6.04 EUR excl. VAT
+MikroTik RouterBOARD E60iUGS, hEX S
+49.80 EUR excl. VAT
+Ubiquiti UCG-Fiber, UniFi Cloud Gateway Fiber
+271.63 EUR excl. VAT
 Huawei OptiXstar EG8041X6-10, GPON ONT Gateway, WiFi 6
-35.28 EUR excl. VAT
-TP-Link EH210, 1 to 2 Gigabit ethernet splitter
-12.37 EUR excl. VAT
-Masterlan self-tapping keystone UTP Cat.6a, white, rear terminal block
-1.23 EUR excl. VAT
-Ubiquiti U6-IW - UniFi6 In-Wall
-184.69 EUR excl. VAT
-MikroTik RJ45 SFP+ 10/100/1000M/2.5G/5G/10G copper module
-46.67 EUR excl. VAT
-Masterlan comfort patch cable UTP, Cat6, 0,25m, gray
-0.85 EUR excl. VAT
-MikroTik CubeG-5ac60aypair, Wireless Wire Cube Pro
-220.87 EUR excl. VAT
-Masterlan coupling UTP Cat.5e, 2 cutting field
-1.69 EUR excl. VAT
-Masterlan fiber optic coupler SC-SC, APC, Singlemode, Simplex
-0.69 EUR excl. VAT
-MikroTik RouterBOARD L009UiGS-RM
-86.08 EUR excl. VAT
+35.31 EUR excl. VAT
+Masterlan FBOXSC2 - FTTH box, 2xSC
+1.32 EUR excl. VAT
+Ubiquiti U-PoE+ - Gigabit PoE injector 48V/0,65A (30W)
+12.94 EUR excl. VAT
+Ubiquiti M.2 SSD Tray
+16.16 EUR excl. VAT
+Masterlan comfort patch cable UTP, extra slim, Cat6, 2m, black
+1.79 EUR excl. VAT
+Masterlan coupling STP Cat.5e, 2 cutting field
+2.04 EUR excl. VAT
+MaxLink 10G SFP+ optical module, SM, 1310nm, 10km, 2x LC connector, DDM
+13.47 EUR excl. VAT
+MikroTik wAP ax - outdoor access point
+92.33 EUR excl. VAT
+Masterlan comfort patch cable UTP, Cat5e, 0,5m, gray
+1.00 EUR excl. VAT
+MikroTik RouterBOARD RB750r2, hEX lite
+31.06 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -119,10 +119,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-LAN cables
-Extension cords
-SFP+ optical modules
-Industrial powersource
+Tools for rent
+Active PoE
+IoT, SMART
+Tools
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -235,4 +235,6 @@ IP camera sets
 Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
 LCD monitor HDMI, Displayport cables
 Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
-Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Con
+Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapters
+PoE power
+Thermocamera Bullet , Dome and Turret , Cube , Speed dome (PTZ) , Handheld , Body temperature measure

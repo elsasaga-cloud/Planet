@@ -1,4 +1,10 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-19T08:10:02Z · HTTP 200
+2026-12-18T21:05:37+00:00	Odoo Planning: Schedules, Shifts & Routes in One App	https://www.youtube.com/watch?v=lS0chELne14
+2026-12-18T15:55:38+00:00	Webinaire - RH 360° : du recrutement à la gestion quotidienne pour une boite internationale	https://www.youtube.com/watch?v=Biyk6j0wNrE
+2026-12-18T14:07:17+00:00	Webinar - Il programma Partner: vantaggi, collaborazioni, requisiti	https://www.youtube.com/watch?v=ECY5Pw_jnxg
+2026-12-18T12:17:42+00:00	Webinaire Industrie - Hôtel	https://www.youtube.com/watch?v=p8jjqaDaTq0
+2026-12-18T08:39:44+00:00	Odoo Quick Tips - Return management {eCommerce}	https://www.youtube.com/watch?v=izrw-2sbpvI
+2026-12-18T08:32:39+00:00	Industry Webinar - Hotel	https://www.youtube.com/watch?v=0HTDArUhwfY
 2026-12-17T20:33:19+00:00	Odoo Market Anaylsis for the West Coast	https://www.youtube.com/watch?v=K-YaUKQgNKQ
 2026-12-17T19:15:39+00:00	Webinaire Odoo 20 - Optimisez votre gestion des stocks grâce à l’IA	https://www.youtube.com/watch?v=lFbeBtvmrLw
 2026-12-17T16:15:17+00:00	Odoo Quick Tips - Duplicate detection [Accounting]	https://www.youtube.com/watch?v=v0qy0xZZldo
@@ -8,9 +14,3 @@
 2026-12-16T20:10:29+00:00	Webinar - Reinvent Your Accounting Firm and Manage Your Client Portfolio with Odoo 20	https://www.youtube.com/watch?v=PAqBiRBhRcg
 2026-12-16T10:40:10+00:00	Webinaire - Gérez votre flotte de véhicules avec Odoo 20 🛻	https://www.youtube.com/watch?v=sBpXPPqtuSU
 2026-12-16T10:39:28+00:00	Odoo Deep Dive: KI	https://www.youtube.com/watch?v=KsKGWCBG1bI
-2026-12-15T19:59:20+00:00	Odoo Market Analysis for the Midwest	https://www.youtube.com/watch?v=fZAzfcqTevU
-2026-12-15T17:42:06+00:00	Odoo Distribution : Une gestion tout en un	https://www.youtube.com/watch?v=460aAapkBas
-2026-12-15T07:45:44+00:00	Webinaire - Au-delà du « Like » - Des résultats concrets avec Odoo Social Marketing	https://www.youtube.com/watch?v=bjsqKxZIe28
-2026-12-14T18:48:03+00:00	Beyond the Books: Seamless QuickBooks to Odoo Migration	https://www.youtube.com/watch?v=wweIJddqdzw
-2026-12-14T17:46:44+00:00	Odoo Market Analysis for Texas	https://www.youtube.com/watch?v=vHlaWLxHVSA
-2026-12-13T22:28:37+00:00	Streamlining Your QLD Construction Business with Odoo	https://www.youtube.com/watch?v=4Ul2wg21DbU

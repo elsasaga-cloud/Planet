@@ -1,4 +1,4 @@
-# SB-792 weltronproducts.com · home · https://weltronproducts.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-792 weltronproducts.com · home · https://weltronproducts.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Weltron® | Networking Infrastructure Manufacturer
 Search
 800-726-1411
@@ -18,7 +18,6 @@ Keystone Jack Punchdown Tool
 Patch Panels
 Category 5e Patch Panels
 Category 6 Patch Panels
-Category 6A Patch Panels
 Blank Patch Panels
 Bulk Network Cable
 Category 5e Bulk Cable

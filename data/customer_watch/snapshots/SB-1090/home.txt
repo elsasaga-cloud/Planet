@@ -1,4 +1,4 @@
-# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1090 tramaweb.com.br · home · https://www.tramaweb.com.br/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Grupo Trama Reputale | Agência de Comunicação Corporativa em SP Grupo Trama Reputale | Agência de Comunicação Corporativa em SP
 Ir para o menu do site
 Ir para o conteúdo do site
@@ -103,6 +103,10 @@ Cada Passo Conta
 E Alguns de nossos clientes
 Veja todos os trabalhos
 ' Blog da Trama
+Redes Sociais
+Novo Feed do Instagram: como se ajustar ao novo formato?
+Saiba qual formato usar no feed do Instagram, como evitar cortes nas imagens e o que mudou na grade do perfil.
+18 dezembro 2026
 Comunicação Corporativa
 Posicionamento ESG: como alinhar narrativa, práticas e reputação
 Entenda como a Comunicação Integrada e o Design da Narrativa® ajudam empresas a transformar compromissos ambientais, sociais e de governança em uma presença pública consistente e confiável.
@@ -111,10 +115,6 @@ Prêmios
 Grupo Trama Reputale vence Prémios Lusófonos com Castrol
 O case “Onde a paixão acelera” conquista reconhecimento internacional ao conectar a história da Castrol a novas gerações por meio do Marketing de Influência.
 11 dezembro 2026
-Clipping
-Grupo Trama Reputale é destaque na revista Comunicação Corporativa do Valor Econômico
-Leila Gasparindo e Denise Pragana participam da Revista Comunicação Corporativa, publicada pelo Valor Econômico em parceria com a Aberje.
-10 dezembro 2026
 Veja o blog completo
 Treinamentos em Comunicação Corporativa
 A competência comunicativa é cada vez mais exigida de todos os empregados e, principalmente, das lideranças. Oferecemos um amplo portfólio de treinamentos para melhorar o desempenho comunicacional do seu time. Atuamos com um casting de profissionais (mestres e doutores da USP, Top Voices do LinkedIn) altamente especializado em diversos temas.
@@ -124,7 +124,7 @@ Peça uma proposta
 Venha trabalhar com a gente
 Informação para a mídia
 Nossos projetos inspiram pessoas e negócios a se moverem rumo ao futuro. Quer ser um cliente do Grupo Trama Reputale? Entre em contato com a gente!
-URL
+Comments
 Este campo é para fins de validação e não deve ser alterado.
 Nome *
 E-mail *

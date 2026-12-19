@@ -1,4 +1,4 @@
-# SC-1251 bolid.ru · news_2 · https://bolid.ru/about/news/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-1251 bolid.ru · news_2 · https://bolid.ru/about/news/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Новости
 Где вы?
 Россия

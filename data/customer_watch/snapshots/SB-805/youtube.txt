@@ -1,4 +1,5 @@
-# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-805 cctvspot.co.uk · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCKCH9AwwPcfJ9Bil43oNVvA · fetched 2026-12-19T08:10:02Z · HTTP 200
+2026-12-19T08:28:16+00:00	Бобът свърши. Време е за терабайти. Как да изберете хард диск?	https://www.youtube.com/shorts/rLAFVaH_sEg
 2026-12-17T16:26:57+00:00	v Когато шпионката стане умна – EZVIZ EP4	https://www.youtube.com/shorts/v7EHR7QZsTQ
 2026-12-16T16:50:57+00:00	Само щях да местя един сървър… 🤦‍♂️🤣	https://www.youtube.com/shorts/vx19Ba-zUy0
 2026-12-13T12:34:57+00:00	Тези Hikvision камери не са от вчера! | 5 MP Turbo HD видеонаблюдение	https://www.youtube.com/shorts/Wu1vpDoCjdo
@@ -13,4 +14,3 @@
 2026-11-12T10:37:23+00:00	Защо пък не?“ Натиснах Update… и резултатът ме изненада! | Hik-Partner Pro	https://www.youtube.com/shorts/yaU9yatGDkU
 2026-11-11T13:34:26+00:00	Hikvision с нов бранд?! Запознайте се с VALKI!	https://www.youtube.com/shorts/Z12vL3egPgI
 2026-11-10T11:58:42+00:00	Hikvision HPP Designer: Не просто поставям камери – проектирам цялата система!	https://www.youtube.com/shorts/R3k-Kkm8gD8
-2026-11-09T17:31:12+00:00	Hikvision X-Ray скенер: 99% точност, но проверките продължават! 🤣	https://www.youtube.com/shorts/ILv_pd9k0rc

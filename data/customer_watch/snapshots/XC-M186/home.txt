@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-18T08:30:24Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-19T08:10:02Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1235,26 +1235,6 @@ With the updated Inim Fire App, alarm notifications will now also be delivered a
 Network Optix innovation in video management
 At Network Optix, video management goes beyond technology alone.
 SmartSD trainings
-Stid Secard training
-18 December
-@ Online
-19 January
-@ SmartSD Merchtem (BE)
-19 January
-@ SmartSD Merchtem (BE)
-16 February
-@ SmartSD Breda (NL)
-16 February
-@ SmartSD Breda (NL)
-1 March
-@ SmartSD Merchtem (BE)
-1 March
-@ SmartSD Merchtem (BE)
-Bandit Fog Generators
-18 December
-@ SmartSD Breda (NL)
-18 February
-@ SmartSD Breda (NL)
 Dahua Basic Training & Hands-on
 5 January
 @ SmartSD Breda (NL)
@@ -1295,6 +1275,19 @@ Acre SPCevo
 @ SmartSD Merchtem (BE)
 9 March
 @ SmartSD Merchtem (BE)
+Stid Secard training
+19 January
+@ SmartSD Merchtem (BE)
+19 January
+@ SmartSD Merchtem (BE)
+16 February
+@ SmartSD Breda (NL)
+16 February
+@ SmartSD Breda (NL)
+1 March
+@ SmartSD Merchtem (BE)
+1 March
+@ SmartSD Merchtem (BE)
 Milestone Professional Plus
 22 January
 @ SmartSD Breda (NL)
@@ -1315,6 +1308,9 @@ Inim SmartLine
 @ SmartSD Merchtem (BE)
 2 March
 @ SmartSD Merchtem (BE)
+Bandit Fog Generators
+18 February
+@ SmartSD Breda (NL)
 Welcome to SmartSD
 SmartSD is a distributor of camera security, access control, and intrusion and fire detection solutions.
 SmartSD employs more than 110 security professionals and represents more than 70 A-brands.

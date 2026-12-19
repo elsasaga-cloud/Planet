@@ -1,4 +1,7 @@
-# SB-594 kmsoltec.com · youtube · https://www.youtube.com/c/Kmsoltec · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-594 kmsoltec.com · youtube · https://www.youtube.com/c/Kmsoltec · fetched 2026-12-19T08:10:02Z · HTTP 200
+2026-12-18T11:45:38+00:00	Il tuo PC è pronto per l'AI? NUC 16 Pro vs NUC 15 Pro	https://www.youtube.com/shorts/zE75xl-B9n8
+2026-12-18T11:45:26+00:00	Perché un mini PC con 2 porte di rete? NUC 16 Pro vs NUC 15 Pro	https://www.youtube.com/shorts/TiLtIwGOkHg
+2026-12-18T11:30:03+00:00	NUC 15 Pro vs NUC 16 Pro: differenze e quale scegliere	https://www.youtube.com/watch?v=7nmlmWsUjgc
 2026-11-26T11:30:35+00:00	Mini pc NUC a gennaio? Rischi 50 giorni di attesa	https://www.youtube.com/shorts/-5H-DEZdo20
 2026-11-05T11:30:06+00:00	NUC 16 Pro Ultra X9: RAM saldata, ma più veloce per l’AI	https://www.youtube.com/shorts/1Na6Y-TARG8
 2026-11-03T11:30:23+00:00	Il tuo mini PC NUC è installato in un punto scomodo da raggiungere?	https://www.youtube.com/shorts/ddItfvakCGU
@@ -11,6 +14,3 @@
 2026-04-24T09:09:19+00:00	Nuc 15: doppia LAN e doppio disco? Finalmente è qui!	https://www.youtube.com/shorts/TI-Z8AV2q4w
 2026-04-10T10:53:39+00:00	Power Sync: la funzionalità “segreta” che sincronizza Monitor e Nuc	https://www.youtube.com/watch?v=T-tbdBC425M
 2026-03-11T09:50:34+00:00	L'attesa è finita: ecco il nuovo ASUS NUC 16 Pro!	https://www.youtube.com/shorts/pUiWyosywxE
-2026-02-17T10:42:22+00:00	Mini PC, massime prestazioni. Scopri MondoNuc!	https://www.youtube.com/watch?v=8FYotynhjFY
-2026-02-04T20:00:55+00:00	Quale mini pc NUC scegliere per il digital signage	https://www.youtube.com/shorts/ouD8bjcIm4Y
-2026-01-27T08:49:32+00:00	Test di velocità NUC: accedi ai tuoi programmi in meno di 60 secondi	https://www.youtube.com/shorts/Yt5T6y4fmNc

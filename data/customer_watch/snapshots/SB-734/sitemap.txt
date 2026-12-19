@@ -1,4 +1,4 @@
-# SB-734 SIGMA RECTRIX SYSTEMS (M) SDN BHD · sitemap · https://sigmarectrix.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-734 SIGMA RECTRIX SYSTEMS (M) SDN BHD · sitemap · https://sigmarectrix.com/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
 	http://sigmarectrix.com/supportzayd/account/create/process
 	http://sigmarectrix.com/supportzayd/portal/ticket/comment
 	http://sigmarectrix.com/supportzayd/subcategories/fetch
@@ -84,8 +84,8 @@
 	http://sigmarectrix.com/event/sigmarian-pkns-ramadan-iftar-2025-22
 	http://sigmarectrix.com/event/sigmarian-open-house-aidilfitri-2025-25
 	http://sigmarectrix.com/event/pkns-tech-update-2025-26
-	http://sigmarectrix.com/event/ai-integration-in-smart-city-design-27
 	http://sigmarectrix.com/event/mastering-a-i-d-a-the-art-of-influencing-persuading-in-sales-marketing-communication-28
+	http://sigmarectrix.com/event/ai-integration-in-smart-city-design-27
 	http://sigmarectrix.com/blog/mib-blog-time-3/myerp-v-15-1
 	http://sigmarectrix.com/blog/mib-blog-time-3
 	http://sigmarectrix.com/blog/myerp-ver15-2

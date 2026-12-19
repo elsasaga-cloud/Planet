@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
 	https://www.artsistem.com/
 	https://www.artsistem.com/hakkimizda
 	https://www.artsistem.com/oduller
@@ -177,7 +177,6 @@
 	https://www.artsistem.com/markalar/rampage
 	https://www.artsistem.com/markalar/razer
 	https://www.artsistem.com/markalar/redragon
-	https://www.artsistem.com/markalar/ruckus
 	https://www.artsistem.com/markalar/ruijie
 	https://www.artsistem.com/markalar/ruijie/urunler
 	https://www.artsistem.com/markalar/samsonite
@@ -259,4 +258,5 @@
 	https://www.artsistem.com/markalar/goodram
 	https://www.artsistem.com/markalar/haikon
 	https://www.artsistem.com/markalar/hi-level
-	https://www.artsistem.com/m
+	https://www.artsistem.com/markalar/high-power
+	https://www.artsistem.c

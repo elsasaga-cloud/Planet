@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,44 +39,41 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Triton zámek s klikou pro stojanové rozvaděče, X2
-758 Kč bez DPH
-917 Kč s DPH
-Hikvision IP dome kamera DS-2CD1127G3-LIU(4mm), 2Mpx, 4mm, ColorVu 3.0
-MEAN WELL RSD-60G-12 Měnič napětí DC/DC, 60W
-967 Kč bez DPH
-1 170 Kč s DPH
-Ubiquiti UniFi Premium Etherlighting patch kabel, 15cm, Cat6A, bílý, 50 pack
-4 293 Kč bez DPH
-5 195 Kč s DPH
-ASUS Ascent GX10, Nvidia DGX Spark 128GB GB10 Grace, 1TB Gen4
-176 178 Kč bez DPH
-213 175 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,4m, Cat5e, modrý
+TP-Link ER603WP-4G Omada 4G+ Outdoor Gateway
+3 694 Kč bez DPH
+4 470 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
+Ubiquiti UX7, UniFi Express 7, 3 pack
+14 743 Kč bez DPH
+17 838 Kč s DPH
+Ubiquiti UniFi Access Reader Fingerprint G3, černý
+4 158 Kč bez DPH
+5 031 Kč s DPH
+Teltonika Security BF1, Bezdrátový detektor zaplavení vodou
+964 Kč bez DPH
+1 167 Kč s DPH
+Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1270/Rx1330nm, 40km, 1x LC, DDM
+464 Kč bez DPH
+561 Kč s DPH
+Ubiquiti UniFi patch kabel, 12m, Cat5e, modrý
+419 Kč bez DPH
+507 Kč s DPH
+Ubiquiti UniFi patch kabel, 15m, Cat5e, bílý
+491 Kč bez DPH
+594 Kč s DPH
+SanDisk Micro SDXC Extreme GO 256GB
+1 704 Kč bez DPH
+2 062 Kč s DPH
+Ubiquiti UniFi patch kabel, 0,4m, Cat5e, bílý
 64 Kč bez DPH
 78 Kč s DPH
-MEAN WELL DDR-15G-5 Step-down měnič napětí DC/DC, 15W
-426 Kč bez DPH
-515 Kč s DPH
-Ubiquiti UniFi Access Reader Fingerprint G3, černý
-4 156 Kč bez DPH
-5 029 Kč s DPH
-Dahua LM24-C201P - LED monitor, 24"
-1 660 Kč bez DPH
-2 009 Kč s DPH
-MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, bílá
-1 667 Kč bez DPH
-2 017 Kč s DPH
-Teltonika Security KM24G, Klávesnice s LCD a senzorem tepla
-1 663 Kč bez DPH
-2 012 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD2383G2-LI2U(2.8mm)(BLACK), 8Mpx, 2.8mm, AcuSense, Černá
-Samsung 9100 PRO NVMe SSD, M.2, 2TB
-11 271 Kč bez DPH
-13 638 Kč s DPH
-Teltonika Security BK4VA, Bezdrátový mangetický detektor otevření dveří
-731 Kč bez DPH
-885 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2023G2-LI2U(2.8mm), 2Mpx, 2.8mm, AcuSense
+MEAN WELL DDR-120B-12 Měnič napětí DC/DC, 120W
+1 649 Kč bez DPH
+1 995 Kč s DPH
+SanDisk High Endurance Micro SDXC 256GB + SD adaptér
+1 825 Kč bez DPH
+2 209 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

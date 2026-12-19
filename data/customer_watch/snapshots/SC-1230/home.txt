@@ -1,4 +1,4 @@
-# SC-1230 wantec.com · home · http://www.wantec.de/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-1230 wantec.com · home · http://www.wantec.de/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 wantec.de
 Home
 Türsprechen MONOLITH B IP/VoIP
@@ -29,6 +29,8 @@ Daten EoL Geräte
 Impressum
 Datenschutz
 Suche
+Wir haben Betriebsferien vom 21.12.2026 bis zum 31.12.2026
+Ab Montag, 04.01.2027 sind wir zu den gewohnten Geschäftszeiten wieder für Sie da.
 wantec Produkte
 Unsere Produkte sollen Ihnen lange Freude bereiten, daher haben wir an diese entsprechende Anforderungen gestellt
 Wir verwenden nur hochwertigste Materialien wie V4A Edelstahl und Markenkunststoff wie Makrolon ® , Plexiglas ® oder Fabrikate mit gleicher Qualität welche bis zu 30 Jahren Garantie auf die Witterungsbeständigkeit bieten.

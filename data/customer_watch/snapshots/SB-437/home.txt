@@ -1,107 +1,177 @@
-# SB-437 tpole.it · home · https://www.tpole.it/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-437 tpole.it · home · https://www.tpole.it/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 TPole s.r.l. | Soluzioni PC based per automazione industriale ed applicazioni embedded
-Search
-it en
+myTPole
+IT EN
+myTPole
 Azienda
-Chi siamo
-Cosa facciamo
-Perché lavorare con noi
-La nostra storia
-Jobs
-ESG
-Prodotti
+Prodotti PC Embedded PC Embedded
+Box PC Fanless Box PC Fanless
+10G Ethernet Systems
+In Vehicle
+Ultra-Compact Systems
+High-Performance Systems
+Expandable Systems
+Vedi tutti →
+Box PC Rugged
+GPU Computing Systems
+mii670 Series
+mii470 Series
+TPBox-BTL
+TPBox-CFL
+TPBox18-AL
 PC Industriali
-PC Embedded
-HMI
-SBC e Motherboard
+HMI HMI
+Panel PC Panel PC
+ATeX
+IP66/IP69K
+Panel Mount
+Rugged
+Button Integrated
+Vedi tutti →
+Monitor Monitor
+ATeX
+IP66/IP69K
+Panel Mount
+Vedi tutti →
+Tablet
+SBC e Motherboard SBC e Motherboard
+SBC Embedded SBC Embedded
+1,8″
+2,5″
+3,5″
+5,25″
+Vedi tutti →
+Motherboard Industriali Motherboard Industriali
+Mini-ITX
+Micro-ATX
+ATX
+Vedi tutti →
+Server Grade
+Server Server
 Server Industriali
-Networking
-Periferiche
+Server HPC
+Networking Networking
+Convertitori Ethernet Industriali Convertitori Ethernet Industriali
+Unmanaged
+Vedi tutti →
+Switch Ethernet Industriali Switch Ethernet Industriali
+Unmanaged
+Premium
+Lite Managed
+Managed
+Vedi tutti →
+Mercati Verticali Mercati Verticali
+Power Substation
+Railway
+Marine
+Metro
+PROFINET
+Vedi tutti →
+Periferiche Periferiche
+Power Module
+Schede PCIe
+Vedi tutti →
 Soluzioni custom
-Chassis custom
-Periferiche custom
 Servizi
-Assemblaggio e test
-Sviluppo immagini OS personalizzate
-Strumenti di ripristino
-Corso di gestione immagini OS di produzione
+Scopri myTPole
 Supporto tecnico
-Sistemi operativi
+Assemblaggio e test
+Qualifica prodotto
+Soluzioni software
+Sviluppo immagini OS Microsoft®
+Sviluppo immagini OS Linux®
+Supporto per NVIDIA® JetPack™
+Sviluppo e porting software
 News
 Contatti
-QUALITY IN DETAILS
-Solution provider for Embedded and Industrial PC
-28 ottobre 2026
-Quando meno è meglio: perché Bartlett Lake può battere l’approccio ibrido Intel
-Scopri di più
-21 ottobre 2026
-Nuovo TPBox-BTL: la potenza di Intel® Bartlett Lake in formato industriale
-Scopri di più
-25 settembre 2026
-La versatilità di Yocto valorizzata dall’esperienza TPole in soluzioni Embedded su misura
-Scopri di più
-16 settembre 2026
-Edge AI: ACS-1000 basato su Qualcomm IQ9 è l’alternativa a Jetson che stavamo aspettando
-Scopri di più
-15 luglio 2026
-Strumenti di backup e ripristino dei sistemi operativi Microsoft: l’approccio TPole
-Scopri di più
-PC Industriali
-Scopri di più
-PC Embedded
-Scopri di più
+myTPole
+IT EN
+Cerca nel sito
+Cerca
+From edge to server
+Your embedded and industrial PC solution provider
+Esplora l'hardware
+Scopri il software
+PRODOTTI
+Hardware industriale per ogni
+esigenza applicativa
+Prodotti selezionati secondo i più elevati standard qualitativi, progettati per garantire
+affidabilità, prestazioni e continuità operativa.
+I nostri prodotti
+PC INDUSTRIALI
+PC rack 19”, wallmount, tower o totalmente custom progettati sulle specifiche del cliente.
+PC EMBEDDED
+PC compatti fanless o ventilati ad alta affidabilità per applicazioni Edge Computing.
 HMI
-Scopri di più
-SBC e Motherboard
-Scopri di più
-Server Industriali – HPC
-Scopri di più
-Networking
-Scopri di più
-TPole s.r.l.
+HMI industriali disponibili in molteplici formati, tecnologie touch e configurazioni.
+SBC E MOTHERBOARD
+Single Board Computer x86 e ARM per applicazioni industriali
+SERVER INDUSTRIALI – HPC
+Piattaforme server industriali modulari per AI, vision, HPC e analisi dati.
+NETWORKING
+Networking industriale sicuro e affidabile per comunicazioni mission-critical in tempo reale.
+SOLUZIONI SOFTWARE
+Consulenza, sviluppo e supporto software.
+Sviluppo immagini OS Microsoft®
+Sviluppo immagini OS Linux®
+Supporto per NVIDIA® JetPack™
+Sviluppo e porting software
+SERVIZI
+Consulenza, assistenza e supporto tecnico per ogni fase del progetto.
+Scopri myTPole
+Support Tecnico
+Assemblaggio e Test
+Qualifica Prodotto
+TPOLE S.R.L.
+Il nostro obiettivo è
+superare le vostre aspettative
+Operiamo da 1995 nel settore delle applicazioni embedded e dei sistemi industriali, sviluppando e integrando soluzioni hardware e software ad elevato contenuto tecnologico.
+Affidare a TPole la gestione degli aspetti hardware e software significa poter contare su un partner tecnologico solido e competente, consentendo ai clienti di concentrarsi sul proprio core business con la sicurezza di avere al proprio fianco un interlocutore affidabile, disponibile e orientato alla soluzione dei problemi.
+La nostra Azienda
+NEWS
+Aggiornamenti , novità e approfondimenti per restare sempre connessi all’innovazione.
+Ogni mese condividiamo con i nostri clienti le novità più interessanti su prodotti, servizi e nuove tecnologie, con approfondimenti e aggiornamenti utili per conoscere le nostre soluzioni e individuare nuove opportunità per i loro progetti.
+Tutte le news
+Azienda
+28
+Ott
+Quando meno è meglio: perché Bartlett Lake può battere l’approccio ibrido Intel
+Nel panorama dell’hardware industriale, l’innovazione non segue sempre le logiche del mercato consumer. I nuovi processori Intel® Bartlett…
+Leggi tutto
+21
+Ott
+Nuovo TPBox-BTL: la potenza di Intel® Bartlett Lake in formato industriale
+Il mercato dell’automazione e della visione artificiale richiede sistemi sempre più compatti ma allo stesso tempo più performanti.…
+Leggi tutto
+PARTNER
+Collaborazioni di eccellenza per i prodotti del futuro.
+Vedi tutti
+NEWSLETTER
+Scopri novità, soluzioni e approfondimenti
+Ricevi news, prodotti e aggiornamenti
+Indirizzo email
+Ho letto e accetto la privacy policy .
 Via De Gasperi, 4
 27040 Portalbera (PV) Italy
 Email: info@tpole.it
 Tel: +39 0385 245427
-Area clienti
+PEC: tpole@pec.tpole.it
+LinkedIn
+Sitemap
 Azienda
-Whistleblowing
-ESG
-Partner
 Jobs
-News
-Privacy Policy
-Cookies Policy
-Preferenze consenso cookie
-Dichiarazione Accessibilità
-Azienda
-Chi siamo
-Cosa facciamo
-Perché lavorare con noi
-La nostra storia
-Jobs
+Partners
 ESG
 Prodotti
-PC Industriali
-PC Embedded
-HMI
-SBC e Motherboard
-Server Industriali
-Networking
-Periferiche
 Soluzioni custom
-Chassis custom
-Periferiche custom
 Servizi
-Assemblaggio e test
-Sviluppo immagini OS personalizzate
-Strumenti di ripristino
-Corso di gestione immagini OS di produzione
-Supporto tecnico
-Sistemi operativi
+Soluzioni Software
 News
 Contatti
-Certificazioni
-Certifications
-ISO 9001:2015
-TPole s.r.l. - REA 330560 - P.IVA 02978370183 - PEC: tpole@pec.tpole.it - Cap. Sociale: € 50.000,00 | Credits
+Link utili
+Whistleblowing
+Privacy policy
+Cookie policy
+Preferenze consenso cookies
+Dichiarazione Accessibilità
+TPole s.r.l. - REA 330560 - P.IVA 02978370183 - Cap. Sociale: € 50.000,00 | Credits

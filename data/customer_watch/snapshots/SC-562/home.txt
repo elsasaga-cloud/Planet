@@ -1,4 +1,4 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik Network Equipment | Baltic Networks
@@ -471,21 +471,6 @@ $135.00
 | /
 The UISP-Cable-Pro is a Category 5e cable with a highly insulating, weatherproof jacket that prevents damage from rain, snow, and other extreme cli...
 View full details
-Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra]
-Original price
-$129.00
--
-Original price
-$129.00
-Original price
-$129.00
--
-$129.00
-Current price
-$129.00
-| /
-The Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra] is a powerful and compact multi-WAN UniFi Cloud Gateway with a full suite of advanced routing an...
-View full details
 Ubiquiti airMAX LiteAP Access Point (US) [LAP-120-US]
 Original price
 $89.00
@@ -549,7 +534,23 @@ $219.00
 | /
 The Ubiquiti airMAX PowerBeam 5AC 620 Bridge US [PBE-5AC-620-US] is a 5 GHz WiFi antenna with a 450+ Mbps Real TCP/IP throughput rate.Note. This pr...
 View full details
+Ubiquiti airMAX LiteBeam 5AC Long Range CPE US [LBE-5AC-LR-US]
+Original price
+$109.00
+-
+Original price
+$109.00
+Original price
+$109.00
+-
+$109.00
+Current price
+$109.00
+| /
+The Ubiquiti LiteBeam 5AC Long Range [LBE-5AC-LR-US] is an affordable airMAX AC CPE designed for long-distance applications. The LBE-5AC-LR feature...
+View full details
 Ubiquiti Picks
+Sold out
 Ubiquiti UniFi Cloud Gateway Ultra [UCG-Ultra]
 Original price
 $129.00
@@ -580,6 +581,7 @@ $599.00
 | /
 The Ubiquiti Dream Machine Pro Max [UDM-Pro-Max] is a 10G Cloud Gateway with 200+ UniFi device / 2,000+ client support, 5 Gbps IPS routing, and red...
 View full details
+Sold out
 Ubiquiti U7 Pro Access Point (US) [U7-Pro-US]
 Original price
 $189.00
@@ -605,7 +607,4 @@ Original price
 $99.00
 -
 $99.00
-Current price
-$99.00
-| /
-The Ubiquiti Uni
+Current

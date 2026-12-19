@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-19T08:10:02Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -115,11 +115,67 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-160 items
+169 items
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 5m, black
+UACC-Cable-Patch-Cert-C6A-5M-BK
+20.69 EUR excl. VAT
+25.11 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-BK is an F/UTP Cat.6a patch cable with a length of 5m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi de
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 5m, white
+UACC-Cable-Patch-Cert-C6A-5M-W
+20.69 EUR excl. VAT
+25.11 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-W is an F/UTP Cat.6a patch cable with a length of 5m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi dev
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 8m, black
+UACC-Cable-Patch-Cert-C6A-8M-BK
+28.45 EUR excl. VAT
+34.50 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-BK is an F/UTP Cat.6a patch cable with a length of 8m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi de
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 8m, white
+UACC-Cable-Patch-Cert-C6A-8M-W
+28.45 EUR excl. VAT
+34.50 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-W is an F/UTP Cat.6a patch cable with a length of 8m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi dev
+New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, black
 UACC-Cable-Patch-Cert-C6A-2M-BK
-12.05 EUR excl. VAT
-14.65 EUR incl. VAT
+12.08 EUR excl. VAT
+14.69 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -146,8 +202,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK-10 is an F/UTP Cat.6a patch cable w
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, white
 UACC-Cable-Patch-Cert-C6A-2M-W
-12.05 EUR excl. VAT
-14.65 EUR incl. VAT
+12.08 EUR excl. VAT
+14.69 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -158,10 +214,80 @@ shipmin:
 Not in stock
 The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W is an F/UTP Cat.6a patch cable with a length of 2m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi dev
 New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, white, 10-pack
+UACC-Cable-Patch-Cert-C6A-2M-W-10
+110.94 EUR excl. VAT
+134.31 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W-10 is an F/UTP Cat.6a patch cable with a length of 2m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, black
+UACC-Cable-Patch-Cert-C6A-3M-BK
+15.51 EUR excl. VAT
+18.84 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK is an F/UTP Cat.6a patch cable with a length of 3m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi de
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, black, 10-pack
+UACC-Cable-Patch-Cert-C6A-3M-BK-10
+145.43 EUR excl. VAT
+176.04 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK-10 is an F/UTP Cat.6a patch cable with a length of 3m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white
+UACC-Cable-Patch-Cert-C6A-3M-W
+15.51 EUR excl. VAT
+18.84 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W is an F/UTP Cat.6a patch cable with a length of 3m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi dev
+New product
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white, 10-pack
+UACC-Cable-Patch-Cert-C6A-3M-W-10
+145.43 EUR excl. VAT
+176.04 EUR incl. VAT
+Add to cart
+stiqtyfree:0
+_17:
+avail:0
+infocode: avail
+queu:
+shipmin:
+Not in stock
+The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W-10 is an F/UTP Cat.6a patch cable with a length of 3m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi
+New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 12m, white
 UACC-Cable-Patch-Cert-C6A-12M-W
-40.51 EUR excl. VAT
-49.09 EUR incl. VAT
+40.49 EUR excl. VAT
+49.07 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -174,8 +300,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-W is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, black
 UACC-Cable-Patch-Cert-C6A-15M-BK
-47.41 EUR excl. VAT
-57.44 EUR incl. VAT
+47.39 EUR excl. VAT
+57.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -188,8 +314,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-BK is an F/UTP Cat.6a patch cable wit
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, white
 UACC-Cable-Patch-Cert-C6A-15M-W
-47.41 EUR excl. VAT
-57.44 EUR incl. VAT
+47.39 EUR excl. VAT
+57.41 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -272,8 +398,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W is an F/UTP Cat.6a patch cable wi
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, white, 10-pack
 UACC-Cable-Patch-Cert-C6A-0.15M-W-10
-59.25 EUR excl. VAT
-71.77 EUR incl. VAT
+59.22 EUR excl. VAT
+71.73 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -286,8 +412,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W-10 is an F/UTP Cat.6a patch cable
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.3m, black, 10-pack
 UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
-64.64 EUR excl. VAT
-78.29 EUR incl. VAT
+64.61 EUR excl. VAT
+78.25 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -309,138 +435,4 @@ avail:0
 infocode: avail
 queu:
 shipmin:
-Not in stock
-The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W is an F/UTP Cat.6a patch cable with a length of 0.3m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi
-New product
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.3m, white, 10-pack
-UACC-Cable-Patch-Cert-C6A-0.3M-W-10
-64.64 EUR excl. VAT
-78.29 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.3M-W-10 is an F/UTP Cat.6a patch cable with a length of 0.3m in white, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible Un
-New product
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 12m, black
-UACC-Cable-Patch-Cert-C6A-12M-BK
-40.51 EUR excl. VAT
-49.09 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-BK is an F/UTP Cat.6a patch cable with a length of 12m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible UniFi
-New product
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, black
-UACC-Cable-Patch-Cert-C6A-0.15M-BK
-6.90 EUR excl. VAT
-8.42 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK is an F/UTP Cat.6a patch cable with a length of 0.15m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible Un
-New product
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, black, 10-pack
-UACC-Cable-Patch-Cert-C6A-0.15M-BK-10
-59.25 EUR excl. VAT
-71.77 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin:
-Not in stock
-The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-BK-10 is an F/UTP Cat.6a patch cable with a length of 0.15m in black, equipped with translucent connector boots for colorful Etherlighting illumination when used with a compatible
-New product
-MikroTik RMK10-009, 10" rack ears
-RMK10-009
-3.10 EUR excl. VAT
-3.75 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 18.1.2027
-Expected 18.1.2027
-The MikroTik RMK10-009 is a set of mounting brackets (rack ears) designed for installing compatible devices in a 10" rack, such as the L009 and RB5009 series.
-New product
-MikroTik DIN-RAIL-MOUNT-KIT-W25-R1, DIN rail mount for CRS306-6S
-DIN-RAIL-MOUNT-KIT-W25-R1
-3.10 EUR excl. VAT
-3.75 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 18.1.2027
-Expected 18.1.2027
-The MikroTik DIN-RAIL-MOUNT-KIT-W25-R1 is a mounting bracket designed for mounting the CRS306-6S on a DIN rail.
-New product
-MikroTik CRS306-6S, 2.5G optical switch
-CRS306-6S
-100.61 EUR excl. VAT
-121.81 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 26.2.2027
-Expected 26.2.2027
-The MikroTik CRS306-6S is a compact L3 switch featuring (6) 1Gbps/2.5Gbps SFP slots, (1) 1Gbps PoE-In port and an RJ45 console port. It supports redundant power via 802.3af/at PoE, an 18-57VDC terminal block or an 18-57VDC c
-New product
-MikroTik RB6011UiG+S+RM, 2.5G router
-RB6011UiG+S+RM
-289.38 EUR excl. VAT
-350.22 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 21.1.2027
-Expected 21.1.2027
-The MikroTik RB6011UiG+S+RM is a powerful RouterBOARD featuring (4) 2.5Gbps ports, (6) 1Gbps ports and (1) SFP+ slot. Thanks to its combination of a quad-core ARM processor, 2GB RAM and (2) M.2 slots for NVM
-New product
-Teltonika TSW223, Gigabit PoE DIN switch
-TSW223AAAAA0
-335.40 EUR excl. VAT
-405.91 EUR incl. VAT
-Add to cart
-stiqtyfree:0
-_17:
-avail:0
-infocode: avail
-queu:
-shipmin: 30.12.2077
-Ordered, unknown date
-The Teltonika TSW223 is an industrial L2+ switch with a switching capacity of 20Gbps, (2) SFP slots and (8) 1Gbps PoE ports (2x PoE++, 6x PoE+) delivering up to 90W/port (PoE++) and a total budget of
-New product
-Teltonika TSW213, Gigabit AC/DC DIN switch
-TSW213AAAAA0
-184.81 EUR excl. VAT
-223.69 EUR incl. VAT
-Add to cart
-stiqtyfree:0
+Not in stoc

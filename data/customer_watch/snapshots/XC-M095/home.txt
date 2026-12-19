@@ -1,4 +1,4 @@
-# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-18T08:30:24Z · HTTP 200
+# XC-M095 GOMA ELETTRONICA SpA · home · https://www.goma.it/it · fetched 2026-12-19T08:10:02Z · HTTP 200
 Soluzioni Embedded per Edge Computing | GOMA
 +39 011 7725024 info@goma.it
 Contatti Supporto Richiesta RMA Lavora con noi IT | EN
@@ -141,20 +141,20 @@ Schede e Moduli
 VME, OpenVPX, CompactPCI, COM e mezzanine: l'embedded scheda per scheda.
 Moduli Mezzanine 210
 MicroTCA 167
-Schede di I/O PCI e PCIe 162
+Schede di I/O PCI e PCIe 164
 Moduli Mezzanine 210
 MicroTCA 167
-Schede di I/O PCI e PCIe 162
-924 prodotti →
+Schede di I/O PCI e PCIe 164
+926 prodotti →
 Dispositivi Networking
 Switch, router e media converter per reti industriali affidabili.
-Switch Ethernet Industriali 119
+Switch Ethernet Industriali 126
 PoE Injector & Splitter 13
 Media Converter Industriali 10
-Switch Ethernet Industriali 119
+Switch Ethernet Industriali 126
 PoE Injector & Splitter 13
 Media Converter Industriali 10
-165 prodotti →
+172 prodotti →
 Marchio GOMA ELETTRONICA
 Rack e Cabinet
 Armadi 19″, telai open frame e strutture di contenimento per ogni installazione.

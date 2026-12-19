@@ -1,4 +1,4 @@
-# SB-532 eclipsecctv.com · news_1 · https://www.eclipsecctv.com/blog.asp · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-532 eclipsecctv.com · news_1 · https://www.eclipsecctv.com/blog.asp · fetched 2026-12-19T08:10:02Z · HTTP 200
 Blog - Eclipse CCTV
 0
 888-422-8826
@@ -57,6 +57,7 @@ Eclipse Radiant Series
 Shadow NVR
 Eclipse Net Certified Products
 Video Doorbell Camera
+Signature Managed POE Switches
 HD-Coax Products
 Pro Series Cameras
 Pro Series Dome Cameras
@@ -295,6 +296,3 @@ Wireless IP Cameras
 HD-CVI Cameras
 AHD Security Cameras
 HD-TVI Cameras
-Security NVRs
-HD-TVI DVRs
-AHD-

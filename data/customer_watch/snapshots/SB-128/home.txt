@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,10 +546,10 @@ See all
 
 -35%
 New
-Optex SIP-AT SIP Optex, SIP-AT SIP series Alignments toolkit, inc AWT-3, AVF-1, plate, area set Subgrupo Detección…
-€305.04
-€469.30
-Wired detectors
+IZYX SYSTEMS RSX2405C IZYX SYSTEMS power supply (UP) in ABS box RSX 230V AC / 24V DC (27.6V) / 5A - 271 x 265 x 103 mm.…
+€252.35
+€388.23
+Accessories
 
 
 
@@ -558,43 +558,52 @@ Wired detectors
 Add to cart
 -35%
 New
-DEM-1377 Smoke suction tubing for fire detection…
-€83.44
-€128.37
-Extintion
-More information
--35%
-New
-Honeywell C016-E1-K1I-KPD9 Honeywell Galaxy Flex+ Hybrid Alarm…
-€963.65
-€1,482.54
-Honeywell
-More information
--35%
-New
-Texecom HAE-0001 Texecom replacement internal power supply for…
-€64.76
-€99.63
-home
-More information
--35%
-New
-Morley-IAS 5000.00.003 Morley-IAS motherboard for analog fire…
-€294.09
-€452.44
+Dahua DHI-EEC400 Dahua EEC series charging and data collection…
+€1,291.37
+€1,986.72
 Accessories
 More information
 -35%
 New
-Visonic MC-302 E PG+ P8M0 VISONIC
-€45.60
-€70.16
-Intrusion /Alarms
+Dahua DHI-DAE-CFM5210-CYP Dahua 2MP front-view ADAS camera for…
+€66.00
+€101.54
+Vehicle (Anti-vibration)
 More information
+-35%
 New
-Western Digital Ultrastar DC HC580 22TB SATA 512MB
-€1,409.80
-Hard drives
+Dahua DHI-VTO6541H-S2 Dahua outdoor IP station with dual 2MP…
+€421.58
+€648.58
+Panels
+More information
+-35%
+New
+Dahua DH-IPC-HFE8441RP-Z-27135-304 Dahua WizMind explosion-proof…
+€920.88
+€1,416.74
+Bullet
+More information
+-35%
+New
+Notifier W3A-G000SF-K013-11 Conventional green Notifier…
+€487.62
+€750.19
+home
+More information
+-35%
+New
+Hikvision DS-PDTT15AM-LM(S)/wholecover Carcasa completa…
+€26.91
+€41.39
+Wired detectors
+More information
+-35%
+New
+Paxton 003-375-EX Server 10 with pre-installed software
+€1,543.02
+€2,373.87
+Controllers
 
 
 
@@ -603,67 +612,69 @@ Hard drives
 Add to cart
 -35%
 New
-LAIA CTC-410 The C-Pro 4K 10X is the PTZ camera designed for those who need professional results…
-€1,291.59
-€1,987.06
-Ptz/Motorized
-
-
-
-
-
-Add to cart
+Imou IMOU-0043 Imou Rex 3D 5MP@25/30fps indoor IP camera
+€66.66
+€102.56
+Consumer IP Cameras
+More information
 -35%
 New
-Veracity VLT-SFP-GC LIGHTSPAN SFP Gigabit copper Ethernet to fibre converter using SFP modules and POE…
-€339.18
-€521.81
-Transceivers / converters
-
-
-
-
-
-Add to cart
--35%
-New
-Ubiquiti UVC-G6-MINI-DOME-W UniFi G6 Mini Dome White
-€554.21
-€852.63
-IP Cameras
-
-
-
-
-
-Add to cart
+Dahua IPC-HFW5459E1-ZE-IL-ATC Tubular IP H265 4M WDR140dB Dual Lighting…
+€379.56
+€583.95
+Bullet
+More information
 Featured products
 See all
 
 
--28%
-Golmar Spare CAR SOUL Front cover Soul
-€40.08
-€55.66
-Spare parts
+-35%
+Alcad MVC-141 Hands-free 4.3'' enara monitor captur
+€144.36
+€222.10
+Video intercoms/intercoms
 
 
 
 
 
 Add to cart
-Viark SAT Full HD DVB-S2 H.265 HEVC satellite receiver
-€135.00
+-35%
+Sib SF-AC109-WIFI - Standalone access control, Access by EM card, PIN and…
+€53.80
+€82.76
+Access Controls
+
+
+
+
+
+Add to cart
+-32%
+Comelit 5802 GENIUS SERIES COLOR MONITOR WITH HEADPHONE
+€243.01
+€357.37
+Displays
+
+
+
+
+
+Add to cart
+-35%
+Paradox NV37M Dual outdoor curtain detector. 7.5x2m
+€56.26
+€86.55
+Detectors
+
+
+
+
+
+Add to cart
+Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
+€179.95
 Satellite
-
-
-
-
-
-Add to cart
-Bticino 351500. Wide-angle audio video module to create 2-WIRE color video systems
-€195.29
-Accessories plates
 
 
 
@@ -687,46 +698,33 @@ Bticino 346870. Video amplifier, for video installations with non-twisted cable 
 €123.49
 Accessories
 More information
--35%
-Kidde commercial DP721RTA 700 series conventional multidetector…
-€52.55
-€80.84
-Detectors
-More information
--35%
-Risco RWX73M86800D Magnetic contact and transmitter via…
-€43.68
-€67.20
-Risco
+-32%
+Comelit 3323/6 POWERCOM SERIES SIMPLEBUS SYSTEM MODULE
+€124.00
+€182.36
+Accessories plates
 
 
 
 
 
 Add to cart
-Auta 749701 KIT KF-1 portero electronico compact08 S/AP
-€64.53
-Intercom kits
+-45%
+Tegui 373031. LINEA 2000 monobloc video exterior panel in aluminum finish for surface installation for 1 home.
+€173.47
+€315.40
+Plates
 
 
 
 
 
 Add to cart
-Comelit 2608 BASIC TELEPHONE SYSTEM SIMPLEBUS STYLE SERIES
-€48.90
-Telephones
-
-
-
-
-
-Add to cart
--35%
-Hochiki ALN-EN(WHT) - Analog photoelectric smoke sensor, Twin LEDs allow a…
-€39.55
-€60.84
-Detectors
+-43%
+Anker - Soundcore SNC-SPACE-ONE-B - Soundcore Wireless Headphones by Anker, 55 hours of…
+€69.80
+€122.45
+Sound
 
 
 
@@ -863,6 +861,4 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
-(Check all)
-(
+Preference cookies enable a website to remember information that changes the way the website behaves or

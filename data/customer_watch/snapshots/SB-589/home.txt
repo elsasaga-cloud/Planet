@@ -1,4 +1,4 @@
-# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-589 bydemes.com · home · https://bydemes.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 The leading distributor in security technologies | By Demes Group
 Company About us Solutions Top brands Employment
 News News Newsletters
@@ -111,6 +111,10 @@ Networking
 IoT SmartHome
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome
 News
+DAHUA-5678
+DH-PFA151-B-V2
+Dahua black SECC steel cor...
+View price
 DAHUA-5679
 DH-PFA126-B
 Dahua black aluminium junc...
@@ -138,10 +142,6 @@ View price
 DAHUA-5104-U
 DHI-NVR5232-XI/Pro
 32-channel IP NVR Dahua Wi...
-View price
-IPC-D74-ZAS-IL-AIWS-U
-IPC-D74-ZAS-IL-AIWS
-VESTA Advanced Video Smart...
 View price
 Brands catalogue
 All All CCTV Video Door Phones Access Control Intrusion Fire Networking IoT SmartHome

@@ -1,4 +1,4 @@
-# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1061 obserwuj.pl · home · https://obserwuj.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Systemy zabezpieczeń i monitoringu CCTV - Sklep internetowy obserwuj.pl
 obserwujpl
 Zapraszamy na nasz kanał
@@ -189,7 +189,7 @@ Zapis na NVR, w chmurze lub karcie MicroSD.
 Cena: 539.00 zł
 329.00 zł
 Najniższa cena z 30 dni przed obniżką: 329.00 zł
-Do koszyka
+Zapytaj o produkt
 0
 -75%
 Dahua
@@ -231,97 +231,7 @@ Wbudowane funkcja aktywnego odstraszania
 Cena: 539.00 zł
 299.00 zł
 Najniższa cena z 30 dni przed obniżką: 299.00 zł
-Zapytaj o produkt
-Nowości
-Wszystkie nowości
-Nowość
-VIDOS
-VIDOS LS03 – Lampa sygnalizacyjna bramy, pomarańczowa, IP54
-VIDOS-1499
-Pomarańczowy sygnał
-Błysk co 1 s lub światło ciągłe
-Zasilanie 12–256 V AC/DC
-Źródło światła 2 W
-Obudowa z poliwęglanu, IP54
-Cena: 73.80 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS FT03 – Fotokomórki bramowe IR z regulacją kąta
-VIDOS-1498
-Zestaw TX i RX
-Zasięg 1–12 m
-Regulacja kąta ±90°
-Wyjście NO/NC
-Zasilanie 12–24 V AC/DC
-Cena: 86.10 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS ZW49-X – Zamek szyfrowy Wi-Fi z kamerą i czytnikiem RFID
-VIDOS-1497
-Wi-Fi, kamera i aplikacja Tuya
-RFID UNIQUE 125 kHz
-Do 1000 kart lub kodów
-Przekaźnik NO/NC i Wiegand
-Metalowa obudowa IP65
-Cena: 489.54 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS P15-1116 – Regulowany zasilacz impulsowy 11–16 V DC na szynę DIN
-VIDOS-1496
-Wyjście 11–16 V DC
-Moc wyjściowa 15 W
-Wejście 100–240 V AC
-Montaż na szynie DIN
-Szerokość 18 mm
-Cena: 59.04 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS P12-12 – Dopuszkowy zasilacz impulsowy 12 V DC, IP65
-VIDOS-1494
-12 V DC, 1 A
-Moc 12 W
-Wejście 100–240 V AC
-Do puszki Ø60 mm
-Stopień ochrony IP65
-Cena: 41.82 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS D111 – Aluminiowa puszka natynkowa do stacji S111
-VIDOS-1492
-Do stacji VIDOS S111
-Montaż natynkowy
-Aluminium
-Kolor czarny
-312 × 127 × 56 mm
-Cena: 405.90 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS S111 – Stacja zewnętrzna IP X z ekranem 7″ i rozpoznawaniem twarzy
-VIDOS-1491
-Ekran dotykowy 7″
-Kamera Full HD, kąt 116°
-Twarz, RFID, PIN i QR
-PoE 48 V lub 12 V DC
-Obudowa IP64, IK09
-Cena: 2927.40 zł
-Zapytaj o produkt
-Nowość
-VIDOS
-VIDOS P60-15 – Zasilacz impulsowy na szynę DIN 14–16 V DC, 60 W
-VIDOS-1490
-Wyjście regulowane 14–16 V DC
-Moc 60 W, prąd do 4 A
-Wejście 230 V AC
-Montaż na szynie DIN
-Szerokość 77 mm
-Cena: 104.55 zł
-Zapytaj o produkt
+Do koszyka
 Najciekawsze oferty w kategoriach
 Monitoring CCTV
 0

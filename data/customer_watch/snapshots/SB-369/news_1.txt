@@ -1,4 +1,4 @@
-# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-369 wieland-electric.com · news_1 · https://www.wieland-electric.com/en/company/news/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Press & Public Relations | Wieland Electric WEBSITE SETTINGS
 We use cookies on our website. Some of them are essential, while others help us improve this site and your experience. You can update your settings at any time.
 Privacy Policy
@@ -14,6 +14,7 @@ France | Français
 Italia | Italiano
 Schweiz | Deutsch
 Suisse | Français
+Sverige | English
 United Kingdom | English
 United States | English
 Contact
@@ -114,6 +115,7 @@ France | Français
 Italia | Italiano
 Schweiz | Deutsch
 Suisse | Français
+Sverige | English
 United Kingdom | English
 United States | English
 Products Back Products Electrical installation Back Electrical installation Building installation systems Circular connector systems Flat cable systems Distribution boxes
@@ -214,6 +216,4 @@ Modern electrical installation as the key to sustainable buildings
 14.07.2023
 Full power for health
 13.07.2023
-Anniversary celebration at Wieland Electric
-05.07.2023
-More serenity in
+Anniversary celebration at Wieland 

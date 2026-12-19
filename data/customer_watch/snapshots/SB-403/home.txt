@@ -1,4 +1,4 @@
-# SB-403 surveillance-video.com · home · https://www.surveillance-video.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-403 surveillance-video.com · home · https://www.surveillance-video.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Home Security Cameras & Security Camera Systems
 *Free Shipping on Orders Over $750 FREEUPS
 800-955-5201
@@ -570,18 +570,8 @@ AI
 H.265
 $189.99
 Add to Cart
-12%
-OFF #2 Best Seller
-InVid PAR-P4TXIR28-LC3
-InVid 4 Megapixel Network Outdoor Dome Camera with 2.8mm Lens
-4MP
-2.8mm
-Night Vision
-Outdoor
-was $100.00 Special Price $88.00
-Regular price $100.00 You save $12.00 Add to Cart
 23%
-OFF #3 Best Seller
+OFF #2 Best Seller
 Hikvision ECI-T24F2
 Hikvision 4 Megapixel Network IR Outdoor Dome Camera, 2.8mm Lens
 4MP
@@ -590,6 +580,16 @@ Night Vision
 H.265
 was $129.91 Special Price $99.99
 Regular price $129.91 You save $29.92 Add to Cart
+12%
+OFF #3 Best Seller
+InVid PAR-P4TXIR28-LC3
+InVid 4 Megapixel Network Outdoor Dome Camera with 2.8mm Lens
+4MP
+2.8mm
+Night Vision
+Outdoor
+was $100.00 Special Price $88.00
+Regular price $100.00 You save $12.00 Add to Cart
 #4 Best Seller
 Hikvision DS-2CD2183G2-IU-2-8MM
 Hikvision 8 MP AcuSense Network Dome Camera with 2.8mm Lens
@@ -633,7 +633,7 @@ Digital Watchdog 4 Megapixel Network Outdoor IR Bullet Camera with 2.8-12mm Lens
 2.8–12mm
 Night Vision
 H.265
-$201.17
+$195.35
 Add to Cart
 Shop all cameras
 #1 Best Seller

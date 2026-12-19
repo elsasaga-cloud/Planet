@@ -1,4 +1,4 @@
-# SB-1007 avnordic.se · home · https://avnordic.se/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1007 avnordic.se · home · https://avnordic.se/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 B2B-grossist för Kameraövervakning, Nätverk & Ljud | AV Nordic
 Hoppa till innehållet
 Endast för företag
@@ -103,6 +103,10 @@ Se fler varumärken →
 Kunskap, produktnyheter och guider
 Guider och tekniktips som svarar på det installatörer faktiskt undrar över: VMS, PoE, ljud, nätverk och porttelefoni.
 Se alla artiklar
+18 december 2026
+Tack för 2026!
+Tack för 2026! Året börjar lida mot sitt slut, och därför vill vi tacka alla installatörer, kunder och partners som...
+Läs artikeln →
 16 december 2026
 Nx Witness 6.1.4 släppt – säker streaming och stöd för Ubuntu 26.04
 Nx Witness 6.1.4.43821 är släppt med stöd för krypterad streaming (SRTP/RTSPS), Ubuntu 26.04 och macOS 27, AI Manager i paketet…
@@ -114,10 +118,6 @@ Läs artikeln →
 29 oktober 2026
 Tack för en fantastisk Skyddsmässa!
 Skydd i Stockholm är över för den här gången och vi på AV Nordic vill rikta ett stort tack till...
-Läs artikeln →
-16 oktober 2026
-Möt oss på SKYDD – Vi visar framtidens säkerhets- och tekniklösningar!
-Den 20–22 oktober är det äntligen dags för SKYDD på Stockholmsmässan i Älvsjö – Nordens största och viktigaste mötesplats för...
 Läs artikeln →
 Kom igång på tre steg
 1

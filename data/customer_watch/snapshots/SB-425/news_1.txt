@@ -1,4 +1,4 @@
-# SB-425 gsginternational.com · news_1 · https://www.gsginternational.com/it/news.html · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-425 gsginternational.com · news_1 · https://www.gsginternational.com/it/news.html · fetched 2026-12-19T08:10:02Z · HTTP 200
 News sulla Sicurezza e la Videosorveglianza
 Building Security Continuity
 info@gsginternational.com
@@ -73,6 +73,14 @@ Euklis protagonista della nuova puntata di Storie di Accesso, scopri di più...
 2026
 Iperammortamento: è il momento di investire?
 L’iperammortamento cambia le regole del gioco per chi investe in tecnologiaE questo vale anche per...
+10 set
+2026
+È online il primo episodio di Storie di Accesso!
+NIS2 e Iperammortamento: obbligo o opportunità?Scopri il primo episodio, Clicca qui...
+22 lug
+2026
+Segui Storie di Accesso su YouTube e Spotify!
+Il nuovo video podcast dedicato all’evoluzione della sicurezza e del controllo degli accessiNegli ...
 08 lug
 2026
 GSG International presenta il video podcast STORIE DI ACCESSO
@@ -129,14 +137,6 @@ Innovare il controllo dei flussi di persone, veicoli e merci non è più solo un
 2026
 Sicurezza, compliance e infrastrutture digitali: NIS2 e NDAA nel controllo accessi e nella videosorveglianza con Euklis
 La direttiva NIS2 e i requisiti di compliance NDAA rappresentano oggi standard fondamentali per la p...
-13 gen
-2026
-Tecnologia NVITE in azione: le prime aree di sosta modello sul Passante di Mestre
-Si è concluso il primo anno di collaborazione con NEDAP Identification Systems, e abbiamo chiuso il...
-17 dic
-2025
-Eventi più sicuri e digitali con il Predictive QR Code® di Euklis!
-Eventi senza code, più sicurezza e un’esperienza digitale all’altezza delle aspettative!Questa ...
 1
 2
 3

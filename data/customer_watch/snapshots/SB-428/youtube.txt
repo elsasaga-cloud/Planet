@@ -1,4 +1,4 @@
-# SB-428 media-konwertery.pl · youtube · https://www.youtube.com/user/intercomppl · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-428 media-konwertery.pl · youtube · https://www.youtube.com/user/intercomppl · fetched 2026-12-19T08:10:02Z · HTTP 200
 2026-12-14T14:19:53+00:00	Hikvision HPP Designer – od projektu do gotowej wyceny - www.kamery-ip.com	https://www.youtube.com/watch?v=GxSeLij-iIs
 2026-11-06T15:27:52+00:00	Hikvision DS-K2622X - kontroler dostępu z serii PRO - www.kamery-ip.com	https://www.youtube.com/watch?v=FQ0-G7-iv_M
 2026-09-24T11:25:05+00:00	Hikvision DS-KV6124-WBE1 - stacja bramowa Hikvision TalkVu z klawiaturą - www.kamery-ip.com	https://www.youtube.com/watch?v=xAPaoj8362U

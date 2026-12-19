@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · news_2 · https://www.karel.com.tr/haberler · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-2776 karel.com.tr · news_2 · https://www.karel.com.tr/haberler · fetched 2026-12-19T08:10:02Z · HTTP 200
 Haberler | Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -70,11 +70,6 @@ Dahili Muhabere Çözümleri
 Gemi Telefon Santralları
 Alarm ve Anons Sistemleri
 Uçuş Gösterge Sistemleri
-Projeler
-Yönetilebilir Servisler
-Telekom
-Kamu
-Belediyeler
 Sürücü Destek Sistemleri
 Elektronik Modüller
 Güç ve Aktarma Organları Elektroniği
@@ -167,13 +162,6 @@ Geri
 Uçuş Gösterge Sistemleri
 Test Laboratuvarı
 Saha Operasyonları
-Geri
-Projeler
-Geri
-Telekom
-Kamu
-Belediyeler
-Yönetilebilir Servisler
 Otomotiv Teknolojileri
 Geri
 Sürücü Destek Sistemleri

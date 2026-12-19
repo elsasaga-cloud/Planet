@@ -1,4 +1,4 @@
-# SB-1039 ico.de · news_2 · https://www.ico.de/messen-und-events · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1039 ico.de · news_2 · https://www.ico.de/messen-und-events · fetched 2026-12-19T08:10:02Z · HTTP 200
 Messen & Events | ICO Innovative Computer GmbH
 Cookies & Datenschutz
 Um die ordnungsgemäße Funktion unserer Website sicherzustellen (z. B. Warenkorb, Merkzettel und Kundenkonto), verwenden wir Cookies (Notwendig).
@@ -16,7 +16,7 @@ Nur Notwendige
 Auswahl speichern
 Alle zulassen
 Verstanden
-Wegen Chipknappheit steigen Preise stark, Server-RAM kaum verfügbar; auch CPUs, SSDs/HDDs betroffen. Mehr Informationen
+An den Weihnachtsfeiertagen und vom 28. bis einschließlich 30.12.2026 bleibt unser Unternehmen geschlossen. Mehr Informationen
 Suche Eingabefeld
 Anmelden
 0

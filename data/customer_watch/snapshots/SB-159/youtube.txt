@@ -1,4 +1,4 @@
-# SB-159 elmospa.com · youtube · https://www.youtube.com/c/Elmospa · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-159 elmospa.com · youtube · https://www.youtube.com/c/Elmospa · fetched 2026-12-19T08:10:02Z · HTTP 200
 2026-12-17T15:00:14+00:00	Nexya Connectors | Un’unica piattaforma, infinite possibilità	https://www.youtube.com/watch?v=9S6sNILvGcM
 2026-12-11T15:58:50+00:00	Tech Day Online 11-12	https://www.youtube.com/watch?v=ACcU0Zj70Bg
 2026-11-18T13:41:27+00:00	Nuova interfaccia e-Connect per la gestione TVCC	https://www.youtube.com/watch?v=vjVujC2Wh18

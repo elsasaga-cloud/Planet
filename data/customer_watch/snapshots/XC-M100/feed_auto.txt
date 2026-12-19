@@ -1,4 +1,5 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-18T08:30:24Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-19T08:10:02Z · HTTP 200
+18.12.2026 12:35:08	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-13/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-stcs99hhsesxx-dot-x
 17.12.2026 11:58:01	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-12/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhseaxx-dot-x
 17.12.2026 11:55:54	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-11/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhsesxx-dot-x
 17.12.2026 09:07:28	GRS2000 Ethernet Switch	https://www.adeptor.no/hirschmann/grs2130-05/grs2000-ethernet-switch-grs2130-gf8f8-f0000-a00-skkv9hge2a99
@@ -90,5 +91,4 @@
 28.09.2026 13:29:21	Seek Truck charger for FIREPRO 300	https://www.adeptor.no/fire-max/fc-aaa2/seek-truck-charger-for-firepro-300-truck-charger-for-2-pcs-dot--firepro300
 28.09.2026 13:23:01	Seek Truck charger for FIREPRO 300	https://www.adeptor.no/fire-max/fc-aaa/seek-truck-charger-for-firepro-300-truck-charger-for-1-pcs-dot--firepro300
 28.09.2026 08:19:04	Fluke 075-CLKT-GBL	https://www.adeptor.no/fluke/flk-075-clkt-gbl/fluke-075-clkt-gbl-75-mm-ir-vindu-for-c-omr%c3%a5de-kwik-twist
-23.09.2026 14:59:13	microSync XS, GPS, HQ oscillator	https://www.adeptor.no/meinberg/xs201hq-dc/microsync-xs-gps-hq-oscillator-8-node-ptp-license-with-display
-23.09.2026 11:14:22	Meinberg IMS GPS/Galileo GNSS Receiver	https://www.adeptor.no/meinberg/ims-clk-gns183-uc-hq/meinberg-ims-gps-gal
+23.09.2026 14:59:13	microSync XS, GPS, HQ oscillator	https://www.adeptor.no/meinberg/xs201hq-dc/microsync-xs-gps-hq-o

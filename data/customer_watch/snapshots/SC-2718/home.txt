@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -387,8 +387,22 @@ Precio
 Añadir al carrito
 Nuevo
  Vista rápida
+RG-PA550I-FC
+Módulo de alimentación 550 W para switch Ruijie Cybrey
+Ruijie Cybrey
+Módulo de alimentación AC de 550W
+Salida 12 V CC, 45 A
+Entrada 100-240 V CA, máx 7,2 A
+Extraíble en caliente, redundancia N+1
+Para switch CS65-24XS8VS2QXS-D
+Precio
+638,49 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 RG-PA150IB-FC
-Módulo de alimentación Ruijie Cybrey 150 W para switches
+Módulo de alimentación 150 W para switch Ruijie Cybrey
 Ruijie Cybrey
 Módulo de alimentación AC de 150W
 Salida 12 V CC, 12,5 A
@@ -467,20 +481,6 @@ Alimen. y ventilación redundantes N+1
 Cybrey Cloud, eWeb y CLI
 Precio
 4.230,17 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS62-48GT4XS
-Switch gestionable Capa 3 48 puertos Gb 4 SFP+ 10G Ruijie Cybrey
-Ruijie Cybrey
-Switch de acceso gestionable capa 3
-48 puertos GE y 4 uplinks SFP+ 10G
-Sin PoE (variante -P con PoE+ 370 W)
-Doble flash, arranque y bin
-Gestión con Cybrey Cloud y CLI
-Precio
-1.879,31 €
 
 Añadir al carrito
 Nuevo

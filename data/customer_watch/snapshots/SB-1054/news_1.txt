@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 News
 Contact Us
 +44 1438 909168
@@ -224,6 +224,7 @@ Training
 Remote Support
 Returns
 Firmware
+Catalogues
 Statement of Compliance - PSTI
 Telephone: +44 (0)1438 909168
 Email: sales@luxritesecurity.com

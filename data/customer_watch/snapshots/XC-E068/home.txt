@@ -1,4 +1,4 @@
-# XC-E068 Vesper Technologies Ltd. · home · https://vespertec.com/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# XC-E068 Vesper Technologies Ltd. · home · https://vespertec.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Infrastructure decisions start here - Vespertec Skip to content Skip to main content
 Products
 Services
@@ -41,6 +41,7 @@ Infrastructure
 decisions start here
 Choosing infrastructure isn’t just about selecting a server, storage platform or network switch. Every decision affects performance, compatibility, power, cooling, software and long-term growth.
 Explore our expertise
+Seven data centre predictions for 2027
 Introducing the new Vespertec look and feel
 NVIDIA GTC Berlin 2026: From Building AI Factories to Getting Them Producing Tokens
 From Paris to Berlin, and NVIDIA’s Role in Europe’s AI Infrastructure
@@ -50,7 +51,6 @@ Understanding NVIDIA’s 4-Way NVLink Bridgeboard
 Spectrum-6, Explained: What NVIDIA Changed and Why It Reaches Below Gigascale
 How Vespertec helped Civo scale its global cloud infrastructure
 How Krystal Built Its Katapult Public Cloud with Vespertec
-Arm’s AGI CPU Benchmarks Point to a New Evaluation Checklist for Agentic AI Infrastructure Buyers
 That’s why organisations engage Vespertec before they’ve chosen their hardware.
 We help you design, source and deploy the right combination of compute, storage and networking.
 Independent advice, proven infrastructure.
@@ -123,7 +123,7 @@ info@vespertec.com
 LinkedIn
 Stay Updated
 Subscribe to our newsletter for the latest updates and insights.
-Email
+Name
 This field is for validation purposes and should be left unchanged.
 Email Address (Required)
 Subscribe

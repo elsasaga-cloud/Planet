@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Alarm Absolon - dodavatel bezpečnostních technologií | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -34,63 +34,22 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Akce
-DS-PM501Z8T4
-Hikvision
-Skladem
-AX HYBRID PRO expander; 8 zón; 4x PGM výstup
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PK502MDX
-Hikvision
-Skladem
-DS-PK502MDX je odolná venkovní BUS klávesnice určená pro snadné ovládání a autorizaci uživatelů pomocí karty nebo PIN kódu. Díky robustnímu provedení je vhodná pro instalace v exteriéru i v náročnějších...
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PS1-II-WE (RED)
-Hikvision
-Skladem
-Bezdrátová vnitřní siréna AXPro DS-PS1-II-WE s červeným blikačem a obousměrnou hlasovou komunikací. Obousměrná komunikace 868MHz šifrování AES-128, dosah až 1000m, výkon 110dB, 2x tamper. Provozní teplota: ...
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PZ501SHL-P
-Hikvision
-Skladem
-AX HYBRID PRO plastový box, prostor pro aku 7Ah, 2x slot na expandér
-Pro zobrazení ceny se přihlaste
-Akce
 KVU8190V
 Comelit
 Skladem
 Zapuštěný ULTRA video kit pro 1 uživatele s 4,3" hands-free videotelefonem Mini.
 Pro zobrazení ceny se přihlaste
 Akce
-GSM VT-11
-Skladem
-Deska GSM SMS modulu s externí anténou se 6 vstupy a 2x relé výstupem NO/NC, zajištění heslem, odpovídací SMS o stavu vstupů/výstupů, programovací kabel, vyžaduje adaptér 12V/0,8A
-Pro zobrazení ceny se přihlaste
-Akce
-KVU8190W
-Comelit
-Skladem
-Zapuštěný ULTRA video kit pro 1 uživatele s 4,3" hands-free videotelefonem Mini s WiFi umožňující volání na aplikaci.
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PK670W/White
+DS-PD501PC12
 Hikvision
 Skladem
-Dotyková klávesnice Hikvision DS-PK670W/White slouží k pohodlnému ovládání zabezpečovacího systému AX Hybrid Pro prostřednictvím přehledného dotykového rozhraní. Umožňuje živý náhled z připojených kamer,...
+Drátový AX PRO PIR detektor DS-PD501PC12 Hikvision kombinovaný s integrovanou FullHD kamerou. SEC, AES-128, PET 24Kg. Dosah a úhel detekce je 12m a 90°. Úhel záběru kamery je 109° a IR přísvit 12m. ....
 Pro zobrazení ceny se přihlaste
 Akce
-JA-156E
-Jablotron
+RKZ 121
+ASITA
 Skladem
-Bezdrátová dotyková klávesnice s čtečkou - bílý Jablotron JA-156E
-Pro zobrazení ceny se přihlaste
-Akce
-JA-156E-AN
-Jablotron
-Skladem
-Bezdrátová dotyková klávesnice s čtečkou - antracitový Jablotron JA-156E
+Montážní krabice pod omítku s 8 pájecími dvojsvorkami Asita RKZ 121
 Pro zobrazení ceny se přihlaste
 Akce
 DS-PR531-3A
@@ -99,10 +58,52 @@ Skladem
 AX HYBRID PRO napájecí zdroj 3A v boxu, prostor pro aku 7Ah
 Pro zobrazení ceny se přihlaste
 Akce
+6701W/8
+Comelit
+Skladem
+Barevný 4,3" monitor Mini se sluchátkem a 8-mi tlačítky pro systém Comelit Simplebus včetně terminálu 1214/2C. Bílé provedení, 8 dotykových tlačítek. Rozměry: 175x160x22mm.
+Pro zobrazení ceny se přihlaste
+Akce
+EASY konektor RJ45 CAT5E UTP 8p8c na drát i licnu SXRJ45-5E-UTP-EASY
+Solarix
+Skladem
+EASY nestíněný pass-through konektor RJ45 8p8c kategorie 5E pro vodič typu drát i licna.
+Pro zobrazení ceny se přihlaste
+Akce
+MAS 353-6
+ASITA
+Skladem
+Polarizovaný čtyřvodičový zápustný magnetický kontakt Asita, pracovní vzdálenost 26 mm.
+Pro zobrazení ceny se přihlaste
+Akce
+DS-PK502MDX
+Hikvision
+Skladem
+DS-PK502MDX je odolná venkovní BUS klávesnice určená pro snadné ovládání a autorizaci uživatelů pomocí karty nebo PIN kódu. Díky robustnímu provedení je vhodná pro instalace v exteriéru i v náročnějších...
+Pro zobrazení ceny se přihlaste
+Akce
+SC 30AH
+Dexon
+Skladem
+SC 30AH reentrantní reproduktor, 30 W / 100 V, 250 – 14 000 Hz, 109 dB
+Pro zobrazení ceny se přihlaste
+Akce
+DS-PA502-64
+Hikvision
+EU sklad, obvykle 7-10 dnů
+AX PRO hybridní ústředna DS-PA502-64, 64 vstupů, 32 oblastí, PIR CAM: max 24, Klávesnice max 16, Ethernet 10/100 Mbps , Wi-Fi 2,4GHz 802.11b/g/n, 1x Tamper
+Pro zobrazení ceny se přihlaste
+Akce
 JA-102KY
 Jablotron
 Skladem
 Ústředna Jablotron Mercury JA-102KY s LAN komunikátorem a LTE komunikátorem Lite, v plastovém krytu se zdrojem, prostor pro Aku 2,6Ah.
+Pro zobrazení ceny se přihlaste
+Akce
+DS-PA502-96
+Hikvision
+EU sklad, obvykle 7-10 dnů
+AX PRO hybridní ústředna DS-PA502-96, 96 vstupů, 48 oblastí, PIR CAM: max 36, Klávesnice max 24, Ethernet 10/100 Mbps , Wi-Fi 2,4GHz 802.11b/g/n, 1x Tamper
 Pro zobrazení ceny se přihlaste
 dalsi
 Novinky
@@ -111,77 +112,76 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Novinka
-20TB HDD Seagate SkyHawk ST20000VE003
-Seagate Technology
-Na objednání
-Pevný disk Seagate SkyHawk 20TB, 3.5" SATA III/6Gb, 7200 RPM, Rychlost čtení i zápisu je 260 Mb/s, cache 256 MB
-Pro zobrazení ceny se přihlaste
-ColorVu 3.0 AI
-Novinka
-DS-2CD1347G3-LIU(4mm)
+DS-D5027F3-2P2
 Hikvision
 Skladem
-4MPx IP ColorVu 3.0 hybridní venkovní Turret kamera Hikvision, s fixním objektivem 4mm, úhel záběru 84° (horizontální), 0,0005Lux, 120db WDR, LED + IR až 30m, 12V DC/PoE, -30°C až do +60°C, IP67
+27" monitor Hikvision DS-D5027F3-2P2 s maximálním rozlišením 1920 x 1080 a poměrem stran 16:9. Pozorovací úhel 178°/178. 1x HDMI, 1x VGA, VESA 100 x 100, napájení 12V DC. Rozměry jsou 613 x 471 x 193mm.
 Pro zobrazení ceny se přihlaste
 Novinka
-TL-SM5220-1M
+DS-2CD2T46G3-IZS2UY/SL(2.8/4mm)
+Hikvision
+Skladem
+4 MPx AcuSense venkovní IP kamera HIKVISION DS 2CD2T46G3 IZS2UY/SL(2.8/4mm)(O STD) s motorovým varifokálním objektivem a aktivní světelnou/zvukovou signalizací.
+Pro zobrazení ceny se přihlaste
+Novinka
+DS-2CE70DF3T-PTLXTS(2.8mm)
+Hikvision
+EU sklad, obvykle 7-10 dnů
+2MPx TVI ColorVu hybridní vnitřní PT kamera Hikvision s fixním objektivem a ohniskovou vzdáleností 2.8mm. 0,0005lux, 1920 x 1080 @25fps. 120dB WDR, 3D DNR, BLC, HLC. IR až do 25 m a bílý LED až do 20m....
+Pro zobrazení ceny se přihlaste
+Novinka
+3S450F
+Eaton
+Na objednání
+Záložní zdroj Eaton, mini-tower UPS, offline, výkon 450VA,/270W, vstup 1,5 kabel s FR zástrčkou, výstup 6x zásuvka FR (z toho 3 x pouze přepětí)
+Pro zobrazení ceny se přihlaste
+Novinka
+LS105GP
 TP-Link
 Na objednání
-Patch kabel TP-link pro optické sítě s délkou 1 m a dvěma konektory SFP+ na každé straně je vhodný k použití na krátké vzdálenosti v rámci propojení jednotlivých zařízení, např. switchů, routerů, převodníků...
+5 portový neřízený PoE switch TP-link s 4 PoE+ porty s 802.3af/at, maximální ýkon 65W (max 30W na port). extend modu až do 250m na portech 1-2. 5x RJ-45 10/100/1000 Mb/s. Funkce obnovení PoE zařízení....
 Pro zobrazení ceny se přihlaste
 Novinka
-iDS-7732NXI-M4/16P/X
+5SC 3000IRT
+Eaton
+Na objednání
+Záložní zdroj Eaton 2U rack/tower , LCD displej, 3000VA/2700W, vstup 1x IEC C20, výstup 8x IEC C13, 1x IEC C19, porty 1x USB, 1x RS-232, 1x mini-svorkovnice
+Pro zobrazení ceny se přihlaste
+Novinka
+DS-2CE17H0T-IT3FS(2.8mm)
 Hikvision
-Na objednání
-Síťový DeepInMind videorekordér Hikvision pro připojení až 32 IP kamer s maximálním rozlišením 32MPx. Datová propustnost I/O (320Mb/s / 400Mb/s). 16xPoE, 4x HDD SATA až 16TB. H.265+/H.265/H.264+/H.264. 1x...
-Pro zobrazení ceny se přihlaste
-Novinka
-HL KGI60.060.060
-HL system
-Na objednání
-Žlab kabelový neperforovaný 60*60*0,60mm, délka 3m, integrované spojky, pozinkováno metodou Sendzimir, S
-Pro zobrazení ceny se přihlaste
-Novinka
-IP150+MQ
-Paradox
-Skladem do 48 hod
-IP150+MQ umožňuje vzdálené připojení k systémům Paradox, hlášení do CMS přes IPC10, podporuje aplikaci BlueEye, PC software, vzdálené upgrady, připojení přes Ethernet a odesílání systémových událostí e-mailem.
-Pro zobrazení ceny se přihlaste
-Novinka
-LC-18-55-G
-Solarix
 Skladem
-Nástěnný Rozvaděč Solarix o rozměrech (Š x V x H) 550 x 550 x 150 mm na patentní klíč s kabelovými prostupy ve spodní, horní i zadní časti. Nosnost je 30kg. IP20. Dveře otevíratelné v uhlu 180° s možností...
+5MPx 4v1 venkovní bullet kamera Hikvision DS-2CE17H0T-IT5FS s monofokálním objektivem a ohniskovou vzdáleností 2,8mm. 0,01lux, 2560 x 1944@20fps. digitální WDR, DNR, BLC, HLC. IR až do 40m. Formáty (HD-TVI...
 Pro zobrazení ceny se přihlaste
 Novinka
-DS-2CD3046G3-LIU(4mm)(eF)
+iDS-7204HQHI-M1/XT
 Hikvision
-Na objednání
-4MPx IP hybridní DarkFighter 2.0 venkovní Bullet kamera Hikvision s fixním objektivem 4 mm, CMOS 1/1.8, citlivost 0,0001lux, 2688x1520@25fps, H.265+/H.265/H.264+/H.264/ MJPEG, Adaptivní130dB WDR, Přísvit IR...
-Pro zobrazení ceny se přihlaste
-Novinka
-DING2-12V5A
-Pulsar
-Na objednání
-Spínaný záložní zdroj 13,8VDC/5A na DIN lištu. V souladu s normou EN50131 Grade2. Tlačítko pro start z AKU. Max kapacita připojitelného AKU 40Ah. max dobíjecí proud AKU 2A. Ochrana SCP, OLP, OVP, UVP....
-Pro zobrazení ceny se přihlaste
-Novinka
-C6-315GY-2MB
-Solarix
 Skladem
-Patch kabel CAT6 SFTP PVC 2m šedý snag-proof Solarix
+Digitální smart AcuSense videorekordér Hikvision pro připojení až 4 analogových kamer (5MPx) a 1 IP kamery (6MPx). Maximálně lze připojit 6 IP kamer. 1x HDD SATA 10TB. H.265 Pro+/H.265 Pro. 1x VGA,1x HDMI...
 Pro zobrazení ceny se přihlaste
 Novinka
-DS-2CD3386G3-LISU(2.8mm)(eF)
+DS-D5227U3-1P0
+Hikvision
+Skladem
+27" monitor Hikvision s rozlišením 3840 × 2160 (4K), 14ms, 60Hz,178°/178°. 2x HDMI, 1x DisplayPort a 1x audio port. VESA 100 x 100. Napájení 230V AC.
+Pro zobrazení ceny se přihlaste
+Novinka
+DS-1200KI(B)
 Hikvision
 Na objednání
-8MPx IP hybridní DarkFighter 2.0 venkovní Turret kamera Hikvision s fixním objektivem 2.8mm, CMOS 1/1.8, citlivost 0,0005lux, 3840x2160@25fps, H.265+/H.265/H.264+/H.264/ MJPEG, Adaptivní130dB WDR, Přísvit IR...
+Ovládací klávesnice HIKVISION DS-1200KI(B) s podporou řady kamer, NVR a DVR Hikvision, disponuje 4 osým joystickem s ovládáním zoomu na hlavici. LCD displej 128 × 64 pro zobrazení informací. USB port k...
 Pro zobrazení ceny se přihlaste
-ca bílý SXKO-RISER-24-OS-LSOH-WH" data-code="881694"> Novinka
-Riser kabel Solarix 24vl 9/125 LSOH E ca bílý SXKO-RISER-24-OS-LSOH-WH
+Novinka
+Patch kabel CAT6 SFTP PVC 7m šedý snag-proof C6-315GY-7MB
 Solarix
 Na objednání
-Riser kabel Solarix s LSOH pláštěm a třídou reakce na oheň Eca. 24 vláken SM 9/125 s těsnou sekundární ochranou 900um
+Stíněný patch kabel Solarix CAT6 SFTP PVC 7m šedý snag-proof
+Pro zobrazení ceny se přihlaste
+Novinka
+DS-1705ZJ-DM35
+Hikvision
+Na objednání
+Držák kamer Hikvision DS-1705ZJ-DM35
 Pro zobrazení ceny se přihlaste
 dalsi
 Reference

@@ -1,4 +1,6 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-19T08:10:02Z · HTTP 200
+2026-12-18T13:25:29+00:00	Jak działa i jak jest sterowana nowoczesna oczyszczalnia ścieków?	https://www.youtube.com/watch?v=cq6DnxGr6NU
+2026-12-18T09:20:02+00:00	SWS w przekaźnikach Guardmaster: globalny E-stop i strefy	https://www.youtube.com/watch?v=IYnJgUGZSuU
 2026-12-18T08:21:01+00:00	NPort 6000-G2: serwer portów szeregowych z IEC 62443	https://www.youtube.com/shorts/bCdmz-jt0ls
 2026-12-17T09:00:16+00:00	Analizator energii Janitza na farmie fotowoltaicznej: klasa, MID i komunikacja	https://www.youtube.com/watch?v=7Y0A346n3lI
 2026-12-17T07:15:28+00:00	Wesołych Świąt!	https://www.youtube.com/shorts/519OWJ8dFiE
@@ -12,5 +14,3 @@
 2026-12-01T08:01:33+00:00	Aktywna ochrona sieci OT w ciepłowni. Braki kadrowe a cyberbezpieczeństwo w dobie NIS2	https://www.youtube.com/shorts/DIqLO7mtHI8
 2026-11-30T08:45:19+00:00	Jak monitorować komunikację w automatyce stacyjnej IEC 61850?	https://www.youtube.com/watch?v=HZv88JS33HM
 2026-11-30T07:00:18+00:00	Serwonapęd z S7-1200 przez PTO: step i dir	https://www.youtube.com/shorts/_OcitHGLzUA
-2026-11-28T07:30:36+00:00	Serwonapęd z tabelą pozycji: bez motion control	https://www.youtube.com/shorts/tl8EBMcBGJ8
-2026-11-27T07:30:39+00:00	Uruchomienie serwonapędu w kilka minut bez PC	https://www.youtube.com/shorts/w_lwkxtgOP4

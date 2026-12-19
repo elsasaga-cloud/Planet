@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-18T08:30:24Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -431,7 +431,7 @@ LINDY
 L43420
 300,27 zł
 Dostawa:
-do środy, 30.12
+do czwartku, 31.12
 227 szt.
 Maksymalna dostępna ilość: 227 szt. Większą ilość możemy sprowadzić na zapytanie.
 Aktywny przedłużacz USB-C wydłużający połączenie o 8 mPełna przepustowość USB 3.2 / 3.1 Gen 2 – do 10 Gbit/sSzeregowo można połączyć 2 przedłużacze (także z wersją 5 m 43419)Zasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play; kabel zasilający USB-C/A 1 m w zestawie
@@ -444,7 +444,7 @@ LINDY
 L43419
 198,98 zł
 Dostawa:
-do środy, 30.12
+do czwartku, 31.12
 287 szt.
 Maksymalna dostępna ilość: 287 szt. Większą ilość możemy sprowadzić na zapytanie.
 Aktywny przedłużacz USB-C wydłużający połączenie o 5 mPełna przepustowość USB 3.2 / 3.1 Gen 2 – do 10 Gbit/sSzeregowo można połączyć do 5 przedłużaczy, łącznie do 25 mZasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play; kabel zasilający USB-C/A 1 m w zestawie
@@ -457,7 +457,7 @@ LINDY
 L43418
 397,88 zł
 Dostawa:
-do środy, 30.12
-196 szt.
-Maksymalna dostępna ilość: 196 szt. Większą ilość możemy sprowadzić na zapytanie.
-Aktywny przedłużacz USB-C wydłużający połączenie o 15 mPełna przepustowość USB 3.2 / 3.1 Gen 1 – do 5 Gbit/sSzeregowo można połączyć do 2 przedłużaczy, łącznie do 30 mZasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play; kabel za
+do czwartku, 31.12
+195 szt.
+Maksymalna dostępna ilość: 195 szt. Większą ilość możemy sprowadzić na zapytanie.
+Aktywny przedłużacz USB-C wydłużający połączenie o 15 mPełna przepustowość USB 3.2 / 3.1 Gen 1 – do 5 Gbit/sSzeregowo można połączyć do 2 przedłużaczy, łącznie do 30 mZasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play;
