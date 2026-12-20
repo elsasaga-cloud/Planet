@@ -1,27 +1,26 @@
 {
- "generated_at": "2026-12-19T09:04:20Z",
+ "generated_at": "2026-12-20T09:00:53Z",
  "total": 2327,
  "by_status": {
   "ok": 2173,
-  "http_error": 107,
-  "unreachable": 27,
-  "parked_or_empty": 7,
-  "timeout": 13
+  "http_error": 111,
+  "unreachable": 24,
+  "parked_or_empty": 8,
+  "timeout": 11
  },
  "by_grade": {
   "B": {
    "ok": 2072,
-   "http_error": 103,
-   "unreachable": 26,
-   "timeout": 10,
-   "parked_or_empty": 5
+   "http_error": 107,
+   "unreachable": 24,
+   "parked_or_empty": 6,
+   "timeout": 7
   },
   "A": {
    "ok": 101,
    "parked_or_empty": 2,
    "http_error": 4,
-   "timeout": 3,
-   "unreachable": 1
+   "timeout": 4
   }
  }
 }
