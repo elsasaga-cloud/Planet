@@ -1,4 +1,6 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-20T08:27:23Z · HTTP 200
+2026-12-20T05:35:14+00:00	VIDEO SILICON KEYBOARD FOR PHARMA AND MEDICAL PLANTS SUNDAR TECHNO SOLUTIONS INDIA	https://www.youtube.com/shorts/_8XpiQzpcgk
+2026-12-20T05:26:26+00:00	Backlit Silicone Keyboards for Sugar Mill Packing Stations SUNDAR TECHNO SOLUTIONS, BANGALORE INDIA	https://www.youtube.com/shorts/JyM_CwlyPnM
 2026-12-18T16:37:01+00:00	AMD Ryzen Industrial Motherboards & SBCs | CPU + GPU + NPU | Edge AI & Automation | STS India	https://www.youtube.com/shorts/CpG0X_OoIFA
 2026-12-18T14:21:29+00:00	Windows 11 IoT Enterprise LTSC 2024 | Industrial Panel PC, Rack PC, Rugged Tablet & Laptop | STS	https://www.youtube.com/shorts/S9EzdDBcdpo
 2026-12-11T16:57:44+00:00	3 STS Private AI Servers Explained | Fanless Box PC, STS-680H 4U Rack PC & GPU Server_SUNDAR TECHNO	https://www.youtube.com/shorts/mknvPJE2h6I
@@ -12,5 +14,3 @@
 2026-12-02T14:56:50+00:00	Sugar Mill Bagasse Conveyor Run & Trip Monitoring | 4 Drives, 8 Inputs STS Remote I/O_SUNDAR TECHNO	https://www.youtube.com/shorts/M7Lh-PIvxzI
 2026-12-02T11:24:47+00:00	Aluminium Extrusion Press Monitoring | STS IPC-680H 4U Rackmount SCADA PC_SUNDAR TECHNO SOLUTIONS	https://www.youtube.com/watch?v=ytGUHKa7QEs
 2026-12-01T15:17:38+00:00	Rugged Tablet for Mining Fleets | Haul Truck Pre-Start Inspection STS-Q8A14T_SUDNAR TECHNO SOLUTIONS	https://www.youtube.com/shorts/cG1WihBxNKk
-2026-12-01T14:41:18+00:00	Rugged Android Tablet for Shipbuilding | Hull Drawing vs Actual Construction | STS 10.1″_SUNDAR TECH	https://www.youtube.com/shorts/j6wOkX9O6t8
-2026-12-01T12:56:40+00:00	PLC to SCADA over 20 m of Optical Fibre | Allen-Bradley Micro850 & STS Rackmount PC_SUNDAR TECHNO	https://www.youtube.com/watch?v=hvADr_tZtFI

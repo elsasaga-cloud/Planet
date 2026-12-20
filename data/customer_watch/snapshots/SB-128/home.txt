@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -628,10 +628,19 @@ Featured products
 See all
 
 
--35%
-Alcad MVC-141 Hands-free 4.3'' enara monitor captur
-€144.36
-€222.10
+-40%
+Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
+€80.59
+€134.31
+Accessories
+
+
+
+
+
+Add to cart
+Comelit CR7741 HANDS-FREE CHRONOS MONITOR WIFI5 2 WIRE
+€199.00
 Video intercoms/intercoms
 
 
@@ -640,21 +649,10 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Sib SF-AC109-WIFI - Standalone access control, Access by EM card, PIN and…
-€53.80
-€82.76
-Access Controls
-
-
-
-
-
-Add to cart
--32%
-Comelit 5802 GENIUS SERIES COLOR MONITOR WITH HEADPHONE
-€243.01
-€357.37
-Displays
+Dahua IPC-HDW1639T-A-IL-0280B-S6 Dahua Lite - H265 6M dWDR IP…
+€75.43
+€116.04
+Domo
 
 
 
@@ -662,9 +660,20 @@ Displays
 
 Add to cart
 -35%
-Paradox NV37M Dual outdoor curtain detector. 7.5x2m
-€56.26
-€86.55
+Paradox TM70 7" touch screen keyboard with built-in temperature…
+€169.99
+€261.52
+Keyboards
+
+
+
+
+
+Add to cart
+-35%
+Paradox DG85 Outdoor High-Security Digital Motion Detector…
+€54.93
+€84.51
 Detectors
 
 
@@ -672,9 +681,11 @@ Detectors
 
 
 Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
-Satellite
+-35%
+Jade Bird JBE-BOX-2102 - Protection box for Jade Bird push button, Transparent…
+€36.79
+€56.60
+Fire
 
 
 
@@ -682,55 +693,37 @@ Satellite
 
 Add to cart
 -35%
-Visonic LTE 868 VISONIC. LTE 868 cellular communication module.
-€200.18
-€307.97
-Intrusion /Alarms
-
-
-
-
-
-Add to cart
--45%
-Bticino 346870. Video amplifier, for video installations with non-twisted cable and small section, where the…
-€67.92
-€123.49
-Accessories
+Kidde commercial DP721RTA 700 series conventional multidetector…
+€52.55
+€80.84
+Detectors
 More information
--32%
-Comelit 3323/6 POWERCOM SERIES SIMPLEBUS SYSTEM MODULE
-€124.00
-€182.36
-Accessories plates
+-35%
+Risco RP432EWV800A Wireless video expander module for ProSYS…
+€83.30
+€128.15
+Risco
 
 
 
 
 
 Add to cart
--45%
-Tegui 373031. LINEA 2000 monobloc video exterior panel in aluminum finish for surface installation for 1 home.
-€173.47
-€315.40
-Plates
+-35%
+Hikvision Value Limited DS-2CD1343G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
+€95.26
+€146.56
+Domo
 
 
 
 
 
 Add to cart
--43%
-Anker - Soundcore SNC-SPACE-ONE-B - Soundcore Wireless Headphones by Anker, 55 hours of…
-€69.80
-€122.45
-Sound
-
-
-
-
-
-Add to cart
+Comelit 2738W/A MINI PHONE WITH SIMPLEBUS2 HEARER
+€40.99
+Video intercoms/intercoms
+More information
 Worldwide shipping
 Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
@@ -861,4 +854,9 @@ Personalize the content of the website based on your browsing.
 30 days
 Allow
 Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
+(Check all)
+(Uncheck all)
+Name
+Provider
+Wh

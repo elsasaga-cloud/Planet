@@ -1,2 +1,2 @@
-# SB-145 digicomm.de · sitemap · https://www.addsecure.de/sitemap_index.xml · fetched 2026-12-19T08:10:02Z · HTTP 403
-Just a moment...
+# SB-145 digicomm.de · sitemap · https://www.addsecure.de/sitemap_index.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+

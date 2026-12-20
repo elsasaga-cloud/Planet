@@ -1,4 +1,4 @@
-# SB-223 2mtechnology.net · home · https://www.2mtechnology.net/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-223 2mtechnology.net · home · https://www.2mtechnology.net/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Advanced Security for High-Risk Environments | 2M Technology
 Skip to content
 Get a Free Quote →
@@ -174,6 +174,7 @@ CCTV Downloads
 Calculators
 Security Blog
 Catalogs
+Projects & Case Studies
 Search
 Free Quotes
 Engineered Security Systems for High-Risk & Critical Infrastructure
@@ -318,11 +319,11 @@ Ensure patient safety and secure restricted areas with touchless access control 
 Learn More
 Trusted By Commercial & Industrial Clients Across the U.S.
 From small businesses to industrial leaders, organizations nationwide scale their security with 2M Technology.
+Remington Park Racing & Casino: Mobile Solar Surveillance Trailer
+Discover how a mobile solar trailer from 2M Technology delivered turnkey casino parking lot surveillance at Remington Park without trenching or grid power.
+Read Case Study
 Petrochemical Integrator: Custom Explosion-Proof Hanwha Dome Camera Housing
 2M Technology engineered 3 custom hazardous area camera housings rated NEC Class II, Division 1 to fit the Hanwha PNV-A9081RLP dome camera for an integrator.
 Read Case Study
 DrSnip Vasectomy Clinic: Ubiquiti UniFi Camera System Installation
-2M Technology installed a turnkey Ubiquiti UniFi clinic video surveillance system for DrSnip Vasectomy Clinic in Plano, TX in two days with competitive pricing.
-Read Case Study
-Adapting One Explosion-Proof Housing for Two Verkada Camera Models
-We adapted one explosion-proof enclosure fo
+2M Technology installed a

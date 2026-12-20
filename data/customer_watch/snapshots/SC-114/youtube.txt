@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-12-15T12:00:27+00:00	Telecom 2026 in Review: Hype, Reality and What's Next for 2027	https://www.youtube.com/watch?v=NWRKnzOfZHE
 2026-12-15T12:00:13+00:00	6G Won't Repeat 5G's Mistakes	https://www.youtube.com/shorts/mUhit0paq0g
 2026-11-18T19:00:17+00:00	What Happens When 50 Neighbours Plug In Their EVs?	https://www.youtube.com/shorts/v5ravoOjEgk

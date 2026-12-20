@@ -1,4 +1,4 @@
-# SB-932 acceed.com · news_1 · https://acceed.com/de/news · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-932 acceed.com · news_1 · https://acceed.com/de/news · fetched 2026-12-20T08:27:23Z · HTTP 200
 Neuigkeiten | acceed
 info@acceed.com
 +49 211 938898 0
@@ -50,6 +50,10 @@ SUCHEN SIE DIE PASSENDE
 INDUSTRIELLE LÖSUNG?
 Entdecken Sie Embedded-, Kommunikations- und Automatisierungslösungen für Ihre Anwendung.
 Neuigkeiten
+Nuvo-9200VTC: Der Nuvo-9200VTC packt 24 Kerne ins Fahrzeug
+Fahrzeugcomputer teilten sich bisher grob in zwei Klassen. Auf der einen Seite kompakte, robuste Controller auf Basis sparsamer Embedded-Prozessoren. Zuverlässig, aber für rechenintensive Workloads…
+Weiterlesen
+18.12.2026
 Nuvo-11501: Industrielle KI-Lasten in rauer Umgebung bewältigen
 Der neue Industrie-Box-PC Nuvo-11501 ist der jüngste Vertreter der Neousys-11000-Familie und übernimmt darin die Rolle des kosteneffizienten Allrounders. Mit seiner Kombination aus hoher…
 Weiterlesen
@@ -207,8 +211,4 @@ Hohe Leistung, einfacher Zugang zu Schnittstellen, flexible Datenkommunikation u
 Weiterlesen
 12.12.2022
 Nuvo-8111: Erweiterbare KI-Plattform für autonome Prozesse
-Nuvo-8111 ist eine neu entwickelte Baureihe kosteneffizienter Rechnerplattformen, die kompromisslos auf den KI-Einsatz ausgerichtet sind. Der jetzt über den deutschen Distributor Acceed in mehreren…
-Weiterlesen
-11.11.2022
-PXI/PXIe-Systeme: Aufwand reduzieren mit mobiler PXI-Lösung
-Das Bild, das viele vor Augen haben, wenn sie an den Arbeitsplatz eines Konstrukteurs und Hardware-Entwicklers denken: ein chaotischer Arbeitstisc
+Nuvo-8111 ist eine neu entwickelte Baureihe kosteneffizienter Rechnerplattformen, die kompromisslos auf den KI-Einsatz ausgerichtet sind. Der jetzt

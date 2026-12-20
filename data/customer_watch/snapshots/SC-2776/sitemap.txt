@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · sitemap · https://www.karel.com.tr/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-2776 karel.com.tr · sitemap · https://www.karel.com.tr/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 	https://www.karel.com.tr/
 2026-12-10T10:06Z	https://www.karel.com.tr/node/1
 2024-01-24T11:33Z	https://www.karel.com.tr/bilgi/ve-ev-alarm-sistemleri

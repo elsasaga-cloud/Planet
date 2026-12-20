@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -139,61 +139,6 @@ Megrendelésre 2hét a beérkezése
 db
 Kosárba
 Részletek
-SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP030C6APU
-Ár:
-2.710 Ft + ÁFA
-(3.442 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP010C6APU
-Ár:
-1.160 Ft + ÁFA
-(1.473 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP020C6APU
-Ár:
-1.920 Ft + ÁFA
-(2.438 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP070C6APU
-Ár:
-6.110 Ft + ÁFA
-(7.760 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 10 m PUR DK-1644-A-PUR-100
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP100C6APU
-Ár:
-8.095 Ft + ÁFA
-(10.281 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
 SFTP Cat6A patch kábel 15 m PUR DK-1644-A-PUR-150
 ÚJDONSÁG!
 Villámnézet
@@ -227,6 +172,28 @@ Előrendelhető _
 db
 Kosárba
 Részletek
+SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP010C6APU
+Ár:
+1.160 Ft + ÁFA
+(1.473 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 2 m PUR DK-1644-A-PUR-020
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP020C6APU
+Ár:
+1.920 Ft + ÁFA
+(2.438 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
 SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
 ÚJDONSÁG!
 Villámnézet
@@ -234,6 +201,39 @@ Cikkszám: TA-PFTP050C6APU
 Ár:
 4.265 Ft + ÁFA
 (5.417 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 3 m PUR DK-1644-A-PUR-030
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP030C6APU
+Ár:
+2.710 Ft + ÁFA
+(3.442 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 7 m PUR DK-1644-A-PUR-070
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP070C6APU
+Ár:
+6.110 Ft + ÁFA
+(7.760 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+SFTP Cat6A patch kábel 10 m PUR DK-1644-A-PUR-100
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP100C6APU
+Ár:
+8.095 Ft + ÁFA
+(10.281 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -256,28 +256,6 @@ Cikkszám: HDIG-DN-652103
 Ár:
 23.939 Ft + ÁFA
 (30.403 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC DN-PWR12048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-PWR1204
-Ár:
-17.032 Ft + ÁFA
-(21.631 Ft)
-1 db raktáron
-db
-Kosárba
-Részletek
-Industrial Power Supply 48V DC 240 W DN-PWR24048
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-PWR2404
-Ár:
-28.547 Ft + ÁFA
-(36.255 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -359,35 +337,24 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+Industrial Power Supply 48V DC DN-PWR12048
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651161
+Cikkszám: HDIG-DN-PWR1204
 Ár:
-161.135 Ft + ÁFA
-(204.641 Ft)
-Előrendelhető _
+17.032 Ft + ÁFA
+(21.631 Ft)
+1 db raktáron
 db
 Kosárba
 Részletek
-Industrial 16+2-Port L2 Gigabit switch DN-651158
+Industrial Power Supply 48V DC 240 W DN-PWR24048
 ÚJDONSÁG!
 Villámnézet
-Cikkszám: HDIG-DN-651158
+Cikkszám: HDIG-DN-PWR2404
 Ár:
-135.783 Ft + ÁFA
-(172.444 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial 16+2-Port L2 Gigabit PoE DN-651159
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651159
-Ár:
-150.393 Ft + ÁFA
-(190.999 Ft)
+28.547 Ft + ÁFA
+(36.255 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -414,6 +381,39 @@ Előrendelhető _
 db
 Kosárba
 Részletek
+Industrial 8+2-Port L2 Gigabit Switch DN-651156
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651156
+Ár:
+85.484 Ft + ÁFA
+(108.565 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8+2-Port L2 Gigabit PoE DN-651157
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651157
+Ár:
+99.034 Ft + ÁFA
+(125.773 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 8 + 4 10G Gigabit PoE switch DN-651161
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651161
+Ár:
+161.135 Ft + ÁFA
+(204.641 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
 Industrial 4 port Gigabit PoE Switch DN-651135
 ÚJDONSÁG!
 Villámnézet
@@ -421,6 +421,28 @@ Cikkszám: HDIG-DN-651135
 Ár:
 41.879 Ft + ÁFA
 (53.186 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit switch DN-651158
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651158
+Ár:
+135.783 Ft + ÁFA
+(172.444 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Industrial 16+2-Port L2 Gigabit PoE DN-651159
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-651159
+Ár:
+150.393 Ft + ÁFA
+(190.999 Ft)
 Előrendelhető _
 db
 Kosárba
@@ -480,28 +502,6 @@ Előrendelhető _
 db
 Kosárba
 Részletek
-Industrial 8+2-Port L2 Gigabit Switch DN-651156
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651156
-Ár:
-85.484 Ft + ÁFA
-(108.565 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Industrial 8+2-Port L2 Gigabit PoE DN-651157
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-651157
-Ár:
-99.034 Ft + ÁFA
-(125.773 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
 Tooltest - 4p,6p,8p fogó + teszter
 ÚJDONSÁG!
 Villámnézet
@@ -510,6 +510,28 @@ Cikkszám: HOBHTC-0022
 28.640 Ft + ÁFA
 (36.373 Ft)
 2 db raktáron
+db
+Kosárba
+Részletek
+Szellőző panel 1E szürke DN-97692
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-97692
+Ár:
+2.140 Ft + ÁFA
+(2.718 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
+Szellőző panel 1E fekete DN-97693
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: HDIG-DN-97693
+Ár:
+2.140 Ft + ÁFA
+(2.718 Ft)
+Előrendelhető _
 db
 Kosárba
 Részletek
@@ -565,28 +587,6 @@ Cikkszám: K289543TD
 810 Ft + ÁFA
 (1.029 Ft)
 88 db raktáron
-db
-Kosárba
-Részletek
-Szellőző panel 1E szürke DN-97692
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-97692
-Ár:
-2.140 Ft + ÁFA
-(2.718 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-Szellőző panel 1E fekete DN-97693
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: HDIG-DN-97693
-Ár:
-2.140 Ft + ÁFA
-(2.718 Ft)
-Előrendelhető _
 db
 Kosárba
 Részletek

@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,12 +291,36 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Pigtail N/m kątowe - RP-SMA/m kątowe (25 cm)
-12,18 zł z VAT
-27,96 zł
-9,90 zł netto
+TotoLink P100
+6,15 zł z VAT
+12,00 zł
+5,00 zł netto
 szt
-Najniższa cena z 30 dni: 27,96 zł
+Najniższa cena z 30 dni: 12,00 zł
+Grandstream GWN7052
+195,57 zł z VAT
+243,58 zł
+159,00 zł netto
+szt
+Najniższa cena z 30 dni: 243,58 zł
+Daszek Orno OR-Dom-RL-901DN/G
+55,35 zł z VAT
+61,49 zł
+45,00 zł netto
+szt
+Najniższa cena z 30 dni: 61,49 zł
+TornadoBox 18 dBi (mmcx)
+104,55 zł z VAT
+147,60 zł
+85,00 zł netto
+szt
+Najniższa cena z 30 dni: 147,60 zł
+Uchwyt kablowy KP10/10, na przewód płaski 10x10 mm
+2,34 zł z VAT
+8,61 zł
+1,90 zł netto
+szt
+Najniższa cena z 30 dni: 8,61 zł
 WYPRZEDAŻ
 Grandstream HT881 analogowa bramka FXO
 699,87 zł z VAT
@@ -304,31 +328,6 @@ Grandstream HT881 analogowa bramka FXO
 569,00 zł netto
 szt
 Najniższa cena z 30 dni: 991,26 zł
-Uchwyt kablowy KP10/5, na przewód płaski 10x5 mm
-2,34 zł z VAT
-6,77 zł
-1,90 zł netto
-szt
-Najniższa cena z 30 dni: 6,77 zł
-Interline SECTOR HP
-92,25 zł z VAT
-202,95 zł
-75,00 zł netto
-szt
-Najniższa cena z 30 dni: 202,95 zł
-Szafka wewnętrzna PSN-15/20/5
-104,55 zł z VAT
-135,30 zł
-85,00 zł netto
-szt
-Najniższa cena z 30 dni: 135,30 zł
-WYPRZEDAŻ
-Teltonika RUTX08 router (RUTX08000000)
-613,77 zł z VAT
-766,36 zł
-499,00 zł netto
-szt
-Najniższa cena z 30 dni: 766,36 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -367,8 +366,8 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 534,04 zł z VAT
-6 938,24 zł netto
+8 046,71 zł z VAT
+6 542,04 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
@@ -378,13 +377,17 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Tenda CP6 obrotowa kamera do monitoringu domowego
-79,40 zł z VAT
-64,55 zł netto
+Cudy BU530
+14,76 zł z VAT
+16,87 zł
+12,00 zł netto
 more
+Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
 DHL: od 13 PLN (netto)
 FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN 
+Paczkomat: od 14 PLN (netto)
+Poczta: zgodnie z cennikiem
+Zlokalizuj przes

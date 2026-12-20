@@ -1,4 +1,4 @@
-# SB-187 pelikanbilgisayar.com · home · https://pelikanbilgisayar.com/ · fetched 2026-12-19T08:10:02Z · HTTP 403
+# SB-187 pelikanbilgisayar.com · home · https://pelikanbilgisayar.com/ · fetched 2026-12-20T08:27:23Z · HTTP 403
 Attention Required! | Cloudflare
 Please enable cookies.
 Sorry, you have been blocked
@@ -10,6 +10,6 @@ You can email the site owner to let them know you were blocked. Please include w
 Cloudflare
 •
 Click to reveal
-3.42.157.18
+20.161.55.38
 •
 Performance & security by Cloudflare

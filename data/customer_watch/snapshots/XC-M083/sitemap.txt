@@ -1,4 +1,4 @@
-# XC-M083 Aspect（Skopje） · sitemap · https://aspect.com.mk/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# XC-M083 Aspect（Skopje） · sitemap · https://aspect.com.mk/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 	https://www.aspect.com.mk
 	https://www.aspect.com.mk/about
 	https://www.aspect.com.mk/contact

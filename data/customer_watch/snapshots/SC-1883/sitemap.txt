@@ -1,4 +1,4 @@
-# SC-1883 anfatech.com.vn · sitemap · https://anfatech.com.vn/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-1883 anfatech.com.vn · sitemap · https://anfatech.com.vn/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-12-18T06:47:59+00:00	https://anfatech.com.vn/
 2026-12-18T06:48:06+00:00	https://anfatech.com.vn/test-table-press/
 2026-12-18T06:48:04+00:00	https://anfatech.com.vn/lien-he/

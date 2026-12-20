@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -474,8 +474,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-IMOU LIFE | PROMOTIONS
-Discover all the official IMOU promotions available on our e-commerce store:Wi-Fi cameras, video surveillance kits, smart home solutions and much more...
+DAHUA | PROMOTIONS
+DAHUA SDT SERIES | EXTRA 10% AND QUANTITY DISCOUNTS
+CODE: DAHUA-EXTRA-10
+...
 FIND AN INSTALLER
 Looking for an installer
 near you?

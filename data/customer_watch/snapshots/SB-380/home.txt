@@ -1,4 +1,4 @@
-# SB-380 Yellowbox Co Pty Ltd · home · https://yellowboxglobal.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-380 Yellowbox Co Pty Ltd · home · https://yellowboxglobal.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Smart Locker Systems for Workplaces | Yellowbox
 Product Product overview Access methods Badge, mobile, PIN and more
 Software and integrations Management dashboard, app and integrations
@@ -71,11 +71,6 @@ Temporary locker settings, booking limits and automations keep lockers free for 
 fewer lockers
 ~35%
 less storage floor space
-Watch the demo video.
-A short video of Yellowbox in action, sent to your inbox.
-Work email Send me the video
-Thanks for your request. We’ll send the demo video to your inbox.
-Oops! Something went wrong while submitting the form. Please email contact@yellowboxglobal.com if you are unable to submit the form.
 Why Yellowbox
 Best user experience
 01 / 03

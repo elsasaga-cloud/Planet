@@ -1,4 +1,4 @@
-# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-425 gsginternational.com · home · https://www.gsginternational.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Distributore di Tecnologie per la Sicurezza - Controllo Accessi
 Building Security Continuity
 info@gsginternational.com
@@ -83,17 +83,17 @@ NIS2 e Iperammortamento: obbligo o opportunità?Scopri il primo episodio, Clicca
 Segui Storie di Accesso su YouTube e Spotify! 22 luglio 2026
 Il nuovo video podcast dedicato all’evoluzione della sicurezza e del controllo degli accessiNegli ...
 I nostri prodotti in Evidenza:
-SECUREPARK®
-Mobile App di Gestione Parcheggi
-Scopri
 HID SIGNO
 L'ultima generazione di lettori di controllo accessi
 Scopri
-KLIS IPCAM-5M-NOB
-Telecamera Bullet IP 5MP NDAA Compliant
+TRANSIT Ultimate
+Lettore per l'identificazione a lungo raggio di veicoli e conducenti
 Scopri
-Klis MD - 5M - NOF
-Telecamera IP NDAA Compliant
+ANPR Lumo
+Telecamera di Lettura Targhe per controllo accessi veicolari
+Scopri
+Vidar ANPR
+La telecamera di lettura targhe con OCR a bordo
 Scopri
 EVENTI / CORSI
 Calendario Corsi Genetec Security Center 2026 20 gennaio 2026

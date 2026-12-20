@@ -1,2 +1,2 @@
-# SB-066 comtec.com.vn · feed_auto · https://comtec.com.vn/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 500
+# SB-066 comtec.com.vn · feed_auto · https://comtec.com.vn/feed/ · fetched 2026-12-20T08:27:23Z · HTTP 500
 

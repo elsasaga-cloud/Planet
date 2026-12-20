@@ -1,16 +1,16 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
+Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Wired Routers & Gateways
+Core Routers
 Ceiling Access Points
 Routers & Firewalls
-Core Routers
+Firewalls
 Wireless Networking (ISP)
 Wall & In-Wall Access Points
-Firewalls
 Outdoor Access Points
 Structured Cabling
 LTE Routers
@@ -32,15 +32,15 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
+Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Wired Routers & Gateways
+Core Routers
 Ceiling Access Points
 Routers & Firewalls
-Core Routers
+Firewalls
 Wireless Networking (ISP)
 Wall & In-Wall Access Points
-Firewalls
 Outdoor Access Points
 Structured Cabling
 LTE Routers
@@ -237,17 +237,17 @@ Multi-Plugs 11
 Extension & Power Cords 14
 Power Supplies & Adaptors 12
 PoE Injectors 21 New
-PoE Splitters & Converters 11 New
+PoE Splitters & Converters 11
 Shop by brand
 UltraLAN
 Multi Plugs 10
 PoE Splitters 8
 Mini UPS Series (MUPS) 6
-MikroTik
-Brackets & Accessories 7
 Ubiquiti
 PoE injectors 6
 Accessories 1
+MikroTik
+Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
@@ -298,9 +298,9 @@ MikroTik
 Brackets & Accessories 7
 Ruijie/Reyee
 Accessories 2
-Deals & New Arrivals Shop all Deals & New Arrivals 50
-New Arrivals 15
-Deals and Clearance Items 31
+Deals & New Arrivals Shop all Deals & New Arrivals 42
+New Arrivals 14
+Deals and Clearance Items 24
 Software 4
 Brands
 AJAX
@@ -541,4 +541,4 @@ UltraLAN
 Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
-Network Cabine
+Network Cabinets &

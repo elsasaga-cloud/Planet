@@ -1,4 +1,4 @@
-# SC-2078 zebeye.com · feed_auto · https://zebronics.com/collections/cctv.atom · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-2078 zebeye.com · feed_auto · https://zebronics.com/collections/cctv.atom · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-12-17T17:08:45+05:30	Zeb PA125A	https://zebronics.com/products/zeb-pa125a
 2026-11-18T17:11:40+05:30	Zeb ACZLB01	https://zebronics.com/products/zeb-aczlb01
 2026-11-18T16:54:04+05:30	Zeb ACLB01	https://zebronics.com/products/zeb-aclb01

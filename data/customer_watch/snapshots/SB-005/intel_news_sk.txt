@@ -1,2 +1,2 @@
-# SB-005 rovez.sk · intel_news_sk · https://news.google.com/rss/search?q=%22ROVEZ%2C%20s.r.o%22&hl=sk&gl=SK&ceid=SK:sk · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-005 rovez.sk · intel_news_sk · https://news.google.com/rss/search?q=%22ROVEZ%2C%20s.r.o%22&hl=sk&gl=SK&ceid=SK:sk · fetched 2026-12-20T08:27:23Z · HTTP 200
 

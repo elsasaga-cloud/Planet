@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Wed, 16 Dec 2026 10:52:18 +0000	IEC61850 CYBER SECURITY GATEWAY FOR DIGITAL SUBSTATIONS	https://sundartechno.com/2026/12/16/iec-61850-cyber-security-gateway-substation/
 Wed, 16 Dec 2026 10:14:45 +0000	ONE GATEWAY. ALL CONNECTIONS. ENDLESS POSSIBILITIES.	https://sundartechno.com/2026/12/16/industrial-box-pc-opc-software/
 Wed, 16 Dec 2026 10:05:20 +0000	MAKE IN INDIA INDUSTRIAL PANEL PCs POWERING AUTOMOBILE ASSEMBLY LINE AUTOMATION	https://sundartechno.com/2026/12/16/sts-industrial-panel-pc-smart-manufacturing/

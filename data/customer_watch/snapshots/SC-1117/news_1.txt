@@ -1,21 +1,23 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-20T08:27:23Z · HTTP 200
 Blog | SYSCOM
 Productos
 0
-Noticias 0 Especiales
+Iniciar Sesión
 0
 Noticias 0 Especiales
+Iniciar Sesión Carrito
+0
 Productos
-Nuevos Demos Para Ti Caja Abierta Eventos Soporte
+Nuevos Demos Para Ti Lo más vendido Caja Abierta Eventos Soporte
 Apps
 Blog Buscar artículos
 Todos
 Ventas 835
-Videovigilancia 773
+Videovigilancia 774
 Radiocomunicación 746
 Sistemas de Seguridad 605
 Networking 596
-Control de acceso 441
+Control de acceso 442
 Wireless 372
 Intrusión 308
 Acceso 300
@@ -25,16 +27,19 @@ Energía Solar 190
 Cableado Estructurado 185
 Radios Digitales 173
 Sistemas de Protección 157
-Sistemas de Alarmas 149
+Sistemas de Alarmas 150
 Energía 146
 Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog SYSCOM
+Videovigilancia Control de acceso
+Hikvision Diciembre 2026: accesos inteligentes, audio IP y desarmado automático
+Accesos con video, desarmado automático, barreras con ANPR, audio IP y disuasión con IA.
+IS
+Ingeniería SYSCOM · 19 dic 2026
 Videovigilancia TP-Link
 Adopción de cámaras Tapo mediante ONVIF: cómo integrarlas a proyectos de videovigilancia centralizada
-Las cámaras TP-Link Tapo con alimentación continua incorporan ONVIF Profile S y RTSP, lo que permite integrarlas a NVR, NAS y VMS de terceros. Guía completa: qué habilita el protocolo, puertos, paso a paso de configuración y buenas prácticas en campo.
-VV
 Víctor Villarreal · 17 dic 2026
 Navidad y Reyes con UGREEN: 189 ideas para regalar tecnología y potenciar tus ventas
 Zaira Romero · 17 dic 2026
@@ -62,9 +67,6 @@ Jorge Saad · 4 dic 2026
 Control de acceso Automatización
 Akubela y Shelly ya son compatibles: domótica y automatización en una sola pantalla
 Jorge Saad · 4 dic 2026
-Networking Wireless
-LINKPlanner 6.5.0 de Cambium Networks: qué cambia y cómo migrar tus proyectos de Airspan
-RAFAEL CENICEROS MU&Ntilde;OZ · 4 dic 2026
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM
@@ -90,10 +92,3 @@ Contacto Pre-registro WhatsApp Messenger Ventas Ayuda MCP - Agentes AI SYSCOM M�
 Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
-Productos
-Iniciar Sesión
-0
-Iniciar Sesión
-Carrito
-0
-Productos

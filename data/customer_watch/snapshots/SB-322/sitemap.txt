@@ -1,4 +1,4 @@
-# SB-322 Blackbear TechHive · sitemap · https://blackbear-ics.com/sitemap_index.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-322 Blackbear TechHive · sitemap · https://blackbear-ics.com/sitemap_index.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-06-17	https://blackbear-ics.com/
 2022-06-30	https://blackbear-ics.com/privacy-policy/
 2022-06-30	https://blackbear-ics.com/zh/privacy-policy-2/

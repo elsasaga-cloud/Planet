@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -56,13 +56,14 @@ Bayi Başvurusu 130 Markaya Göz At
 Canlı Vitrin ‹ ›
 Bu Hafta En Çok İncelenen Tiwox Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Stokta
+Görsel Hazırlanıyor
 Ürünü İncele
 Yeni Geldi Hp HP Pro Mini 260 G9 883X8EA I5-1335U 16GB 512GB DOS
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka SanDisk
-492 ürün
-SanDisk Ürünleri
+Öne Çıkan Marka Brother
+677 ürün
+Brother Ürünleri
 Son Duyuru Seagate'ten Türkiye Yılın İş Ortağı Ödülü
 16 Aralık 2026
 Duyuruyu Oku
@@ -107,8 +108,6 @@ Bu Haftanın Öne Çıkanları
 Bayilerimizin son 7 günde en çok incelediği ürünler. Stok ve fiyat için bayi panelinden detaylı görüntüleme yapabilirsiniz.
 Tiwox
 Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
-Seagate
-2 TB Seagate 3.5 SkyHawk SATA 5900RPM 256MB 7/24 Guvenlik ST2000VX017 (3 Yıl Resmi Dist Garantili)
 Leaderhub
 Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
 Görsel Hazırlanıyor
@@ -117,6 +116,8 @@ Beek BN-J9283D-DAC-03 / 10G SFP+ 10G Dac Cable 3 Mt
 Görsel Hazırlanıyor
 Kingston
 32 GB Kingston DDR5 6400MHZ CL52 KSM64R52BD8-32MH
+Dell
+Dell NB Pro Essentials PV15250 PV15250_RPLU_P_U I5-1334U 16GB 512SSD DOS 15.6
 Dell
 Dell PC Essential BTO005B_QVT1260_U I5-14500 16GB 512SSD Ubuntu
 2021 – 2026 Ödülleri

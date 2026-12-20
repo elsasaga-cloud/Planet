@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · home · https://www.absolon.cz/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Alarm Absolon - dodavatel bezpečnostních technologií | Absolon.cz
 ×
 Z důvodu uzavírky části ulice Šaldova v úseku od Rohanského nábřeží doporučujeme při cestě na naši pražskou pobočku využít náhradní trasu přes ulici Thámova nebo Sokolovská.
@@ -34,46 +34,46 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Akce
-KVU8190V
-Comelit
+JA-156E
+Jablotron
 Skladem
-Zapuštěný ULTRA video kit pro 1 uživatele s 4,3" hands-free videotelefonem Mini.
+Bezdrátová dotyková klávesnice s čtečkou - bílý Jablotron JA-156E
 Pro zobrazení ceny se přihlaste
 Akce
-DS-PD501PC12
+DS-PA502-128
 Hikvision
 Skladem
-Drátový AX PRO PIR detektor DS-PD501PC12 Hikvision kombinovaný s integrovanou FullHD kamerou. SEC, AES-128, PET 24Kg. Dosah a úhel detekce je 12m a 90°. Úhel záběru kamery je 109° a IR přísvit 12m. ....
+AX PRO hybridní ústředna DS-PA502-128, 128 vstupů, 64 oblastí, PIR CAM: max 48, Klávesnice max 32, Ethernet 10/100 Mbps , Wi-Fi 2,4GHz 802.11b/g/n, 1x Tamper
 Pro zobrazení ceny se přihlaste
 Akce
-RKZ 121
-ASITA
-Skladem
-Montážní krabice pod omítku s 8 pájecími dvojsvorkami Asita RKZ 121
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PR531-3A
-Hikvision
-Skladem
-AX HYBRID PRO napájecí zdroj 3A v boxu, prostor pro aku 7Ah
-Pro zobrazení ceny se přihlaste
-Akce
-6701W/8
+KVU8190W
 Comelit
 Skladem
-Barevný 4,3" monitor Mini se sluchátkem a 8-mi tlačítky pro systém Comelit Simplebus včetně terminálu 1214/2C. Bílé provedení, 8 dotykových tlačítek. Rozměry: 175x160x22mm.
+Zapuštěný ULTRA video kit pro 1 uživatele s 4,3" hands-free videotelefonem Mini s WiFi umožňující volání na aplikaci.
 Pro zobrazení ceny se přihlaste
 Akce
-EASY konektor RJ45 CAT5E UTP 8p8c na drát i licnu SXRJ45-5E-UTP-EASY
-Solarix
+DS-PR501-HWE
+Hikvision
 Skladem
-EASY nestíněný pass-through konektor RJ45 8p8c kategorie 5E pro vodič typu drát i licna.
+Bezdrátový přijímač Tri-X DS-PR501-HWE kompatibilní s ústřednou AX Hybrid Pro k rozšíření bezdrátových možností ústředny. Zařízení podporuje připojení až 32 bezdrátových detektorů, 8 bezdrátových vnitřních...
 Pro zobrazení ceny se přihlaste
 Akce
-MAS 353-6
-ASITA
+DS-PS1-II-WE (RED)
+Hikvision
 Skladem
-Polarizovaný čtyřvodičový zápustný magnetický kontakt Asita, pracovní vzdálenost 26 mm.
+Bezdrátová vnitřní siréna AXPro DS-PS1-II-WE s červeným blikačem a obousměrnou hlasovou komunikací. Obousměrná komunikace 868MHz šifrování AES-128, dosah až 1000m, výkon 110dB, 2x tamper. Provozní teplota: ...
+Pro zobrazení ceny se přihlaste
+Akce
+JA-102KY
+Jablotron
+Skladem
+Ústředna Jablotron Mercury JA-102KY s LAN komunikátorem a LTE komunikátorem Lite, v plastovém krytu se zdrojem, prostor pro Aku 2,6Ah.
+Pro zobrazení ceny se přihlaste
+Akce
+RWX350D
+RISCO
+Skladem
+Venkovní obousměrně komunikující bezdrátový PIR + MW detektor s pet imunitou, IP65
 Pro zobrazení ceny se přihlaste
 Akce
 DS-PK502MDX
@@ -82,22 +82,21 @@ Skladem
 DS-PK502MDX je odolná venkovní BUS klávesnice určená pro snadné ovládání a autorizaci uživatelů pomocí karty nebo PIN kódu. Díky robustnímu provedení je vhodná pro instalace v exteriéru i v náročnějších...
 Pro zobrazení ceny se přihlaste
 Akce
-SC 30AH
-Dexon
-Skladem
-SC 30AH reentrantní reproduktor, 30 W / 100 V, 250 – 14 000 Hz, 109 dB
-Pro zobrazení ceny se přihlaste
-Akce
-DS-PA502-64
+DS-PM501Z8T4
 Hikvision
-EU sklad, obvykle 7-10 dnů
-AX PRO hybridní ústředna DS-PA502-64, 64 vstupů, 32 oblastí, PIR CAM: max 24, Klávesnice max 16, Ethernet 10/100 Mbps , Wi-Fi 2,4GHz 802.11b/g/n, 1x Tamper
+Skladem
+AX HYBRID PRO expander; 8 zón; 4x PGM výstup
 Pro zobrazení ceny se přihlaste
 Akce
-JA-102KY
-Jablotron
+DS-PWA96-M-WE/BLACK
+Hikvision
 Skladem
-Ústředna Jablotron Mercury JA-102KY s LAN komunikátorem a LTE komunikátorem Lite, v plastovém krytu se zdrojem, prostor pro Aku 2,6Ah.
+HIKVISION AXpro DS-PWA96-M-WE v černé barvě, Bezdrátová ústředna, 96 vstupů, Wi-Fi, TCP/IP, GPRS/3G/4G, AES-128, Tri-X. 96 bezdrátových vstupů, Až 48 připojitelných bezdrátových klíčenek, 4 opakovače, 6...
+Pro zobrazení ceny se přihlaste
+Akce
+GSM VT-11
+Skladem
+Deska GSM SMS modulu s externí anténou se 6 vstupy a 2x relé výstupem NO/NC, zajištění heslem, odpovídací SMS o stavu vstupů/výstupů, programovací kabel, vyžaduje adaptér 12V/0,8A
 Pro zobrazení ceny se přihlaste
 Akce
 DS-PA502-96
@@ -112,76 +111,77 @@ Zboží bylo přidáno do košíku
 Zobrazit košík
 Pokračovat v nákupu
 Novinka
-DS-D5027F3-2P2
-Hikvision
-Skladem
-27" monitor Hikvision DS-D5027F3-2P2 s maximálním rozlišením 1920 x 1080 a poměrem stran 16:9. Pozorovací úhel 178°/178. 1x HDMI, 1x VGA, VESA 100 x 100, napájení 12V DC. Rozměry jsou 613 x 471 x 193mm.
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-2CD2T46G3-IZS2UY/SL(2.8/4mm)
-Hikvision
-Skladem
-4 MPx AcuSense venkovní IP kamera HIKVISION DS 2CD2T46G3 IZS2UY/SL(2.8/4mm)(O STD) s motorovým varifokálním objektivem a aktivní světelnou/zvukovou signalizací.
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-2CE70DF3T-PTLXTS(2.8mm)
-Hikvision
-EU sklad, obvykle 7-10 dnů
-2MPx TVI ColorVu hybridní vnitřní PT kamera Hikvision s fixním objektivem a ohniskovou vzdáleností 2.8mm. 0,0005lux, 1920 x 1080 @25fps. 120dB WDR, 3D DNR, BLC, HLC. IR až do 25 m a bílý LED až do 20m....
-Pro zobrazení ceny se přihlaste
-Novinka
-3S450F
-Eaton
-Na objednání
-Záložní zdroj Eaton, mini-tower UPS, offline, výkon 450VA,/270W, vstup 1,5 kabel s FR zástrčkou, výstup 6x zásuvka FR (z toho 3 x pouze přepětí)
-Pro zobrazení ceny se přihlaste
-Novinka
-LS105GP
+TL-MR100
 TP-Link
 Na objednání
-5 portový neřízený PoE switch TP-link s 4 PoE+ porty s 802.3af/at, maximální ýkon 65W (max 30W na port). extend modu až do 250m na portech 1-2. 5x RJ-45 10/100/1000 Mb/s. Funkce obnovení PoE zařízení....
+Bezdrátový router umožňující sdílet 3G/4G bezdrátové připojení s až 32 dalšími bezdrátovými zařízeními. Disponuje dvěma odnímatelnými anténami a rychlostí stahování až 150 Mb/s. Rychlost přenosu: 300 Mb/s na...
 Pro zobrazení ceny se přihlaste
 Novinka
-5SC 3000IRT
-Eaton
-Na objednání
-Záložní zdroj Eaton 2U rack/tower , LCD displej, 3000VA/2700W, vstup 1x IEC C20, výstup 8x IEC C13, 1x IEC C19, porty 1x USB, 1x RS-232, 1x mini-svorkovnice
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-2CE17H0T-IT3FS(2.8mm)
+DS-2CD3T46G3-LISU(4mm)(eF)
 Hikvision
+Na objednání
+4MPx IP hybridní DarkFighter 2.0 venkovní bullet kamera Hikvision s monofokálním objektivem 4 mm, CMOS 1/1.8, citlivost 0,0001lux, 2688x1520@25fps, H.265+/H.265/H.264+/H.264, 130dB WDR, Přísvit IR a bílým...
+Pro zobrazení ceny se přihlaste
+Novinka
+Originální objímka HIKMICRO pro předsádku THUNDER 2.0 a 3.0
+Hikmicro
+Na objednání
+Originální rychloupínací objímka od značky HIKMICRO pro předsádky Thunder 2.0 a Thunder 3.0 různých velikostí. Objímka také pasuje na předsádky Hunt od značky ThermTec.
+Pro zobrazení ceny se přihlaste
+Novinka
+HIK450N ALU
+CSAT
 Skladem
-5MPx 4v1 venkovní bullet kamera Hikvision DS-2CE17H0T-IT5FS s monofokálním objektivem a ohniskovou vzdáleností 2,8mm. 0,01lux, 2560 x 1944@20fps. digitální WDR, DNR, BLC, HLC. IR až do 40m. Formáty (HD-TVI...
+Konzole HIK450N pro montáž patic Hikvision. Délka 450mm. Adaptér je vyroben z hliníku. Tento model je v stříbrném provedení. Konzole je kompatibilní s těmito typy držáků a konzolí: DS-1260ZJ, DS-1280ZJ-S, DS...
 Pro zobrazení ceny se přihlaste
 Novinka
-iDS-7204HQHI-M1/XT
-Hikvision
+ABT-M30BL
+AMBIENT
+Na objednání
+ABT-M30BL - EN54 dvoupásmový nástěnný reproduktor ABS; 30W, 100V - černý
+Pro zobrazení ceny se přihlaste
+Novinka
+HDR-15-24
+MEANWELL
+Na objednání
+Spínaný síťový zdroj na DIN lištu MEAN WELL 24 V DC/0,63 A, 15 W. Rozměry: 17,5 x 90 x 54,5 mm. Účinnost 86 %. Vstupní napětí: 85 ~ 264VAC / 120 ~ 370VDC. Ochrana: OLP, SCP, OVP, provozní teplota -30 °C - 70...
+Pro zobrazení ceny se přihlaste
+Novinka
+RWA666-G
+Pulsar
 Skladem
-Digitální smart AcuSense videorekordér Hikvision pro připojení až 4 analogových kamer (5MPx) a 1 IP kamery (6MPx). Maximálně lze připojit 6 IP kamer. 1x HDD SATA 10TB. H.265 Pro+/H.265 Pro. 1x VGA,1x HDMI...
+6U rozložený nástěnný rozvaděč (Rack) od výrobce Pulsar o rozměrech 600 x 368 x 600 mm. 19" standard s maximální nosností 50 kg. Rozvaděč je určený k zavěšení na stěnu. Rack disponuje prosklenými dveřmi s...
 Pro zobrazení ceny se přihlaste
 Novinka
-DS-D5227U3-1P0
+DS-2CD3646G3T-LIZSU(2.7-13.5mm)(eF)
 Hikvision
+Na objednání
+4MPx IP hybridní DarkFighter 2.0 venkovní Bullet kamera Hikvision s varifokálním objektivem 2.7-13,5mm, CMOS 1/1.8, citlivost 0,0005lux, 2688x1520@25fps, H.265+/H.265/H.264+/H.264/ MJPEG, Adaptivní 130dB WDR...
+Pro zobrazení ceny se přihlaste
+Novinka
+DS-2TD4228T-7/S2
+Hikvision
+Na objednání
+Termální bi-spektrální IP venkovní PTZ kamera Hikvision s objektivy 4 a 4,8-153 mm, CMOS 1/2.8", 0,05lux, 256 x 192@25 a 2688 x 1520@25fps. H.265+/H.265/H.264+/ H.264/MJPEG, 120 dB WDR, 3D DNR, AGC, DDE a...
+Pro zobrazení ceny se přihlaste
+Novinka
+Energetická třída A
+LC801A/SI
+NEDES
+Na objednání
+LED svítidlo přisazené kulaté, 176-264VAC/50W, 3600lm, plynulá volba odstínu 2700-6500K, stmívatelné pomocí přiloženého ovladače rozměry, noční režim
+Pro zobrazení ceny se přihlaste
+Novinka
+UT9211MB
+Comelit
 Skladem
-27" monitor Hikvision s rozlišením 3840 × 2160 (4K), 14ms, 60Hz,178°/178°. 2x HDMI, 1x DisplayPort a 1x audio port. VESA 100 x 100. Napájení 230V AC.
+Černé jednotlačítko ULTRA RAL9005. UV Odolný plast.
 Pro zobrazení ceny se přihlaste
 Novinka
-DS-1200KI(B)
-Hikvision
-Na objednání
-Ovládací klávesnice HIKVISION DS-1200KI(B) s podporou řady kamer, NVR a DVR Hikvision, disponuje 4 osým joystickem s ovládáním zoomu na hlavici. LCD displej 128 × 64 pro zobrazení informací. USB port k...
-Pro zobrazení ceny se přihlaste
-Novinka
-Patch kabel CAT6 SFTP PVC 7m šedý snag-proof C6-315GY-7MB
-Solarix
-Na objednání
-Stíněný patch kabel Solarix CAT6 SFTP PVC 7m šedý snag-proof
-Pro zobrazení ceny se přihlaste
-Novinka
-DS-1705ZJ-DM35
-Hikvision
-Na objednání
-Držák kamer Hikvision DS-1705ZJ-DM35
+JB-112TH
+Jablotron
+Skladem
+Sběrnicový senzor teploty, vlhkosti a CO2 s funkcí termostatu Jablotron JB-112TH
 Pro zobrazení ceny se přihlaste
 dalsi
 Reference

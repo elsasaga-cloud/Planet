@@ -1,23 +1,5 @@
-# XC-C0155 Sapphire Trading & Marketing Ltd · home · https://sapphire.co.ke/ · fetched 2026-12-19T08:10:02Z · HTTP 200
-Security Check Required
-Firewall Block
-SECURITY CHECK
-Verify you are human
-We detected unusual traffic patterns from your network. Please complete the verification
-to continue.
-Human verification
-Try
-again
-What happened?
-We use automated security to prevent abusive traffic.  currently blocked or has been
-flagged for unusual activity.
-What can I do?
-If you are a visitor
-Complete the verification above, then retry. If it
-persists, wait for some time and try again.
-If you are the site owner
-Review cPGuard firewall/WAF/LFD activity to identify
-the trigger. If appropriate, whitelist or remove the IP from temporary blocklist.
-© cPGuard. All rights
-reserved.
-Protected by cPGuard Firewall
+# XC-C0155 Sapphire Trading & Marketing Ltd · home · https://sapphire.co.ke/ · fetched 2026-12-20T08:27:23Z · HTTP 503
+503 Service Unavailable
+503
+Service Unavailable
+The server is temporarily busy, try again later!

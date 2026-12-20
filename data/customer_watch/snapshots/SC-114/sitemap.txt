@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-04-21	https://www.ceragon.com/blog/private-network-innovation-integration-insight-improvement
 2024-09-01	https://www.ceragon.com/blog/why-struggle-to-get-additional-wireless-backhaul-spectrum-when-you-can-reuse-the-spectrum-you-already-have/
 2026-11-25	https://www.ceragon.com/products/network-intelligence-management

@@ -1,4 +1,4 @@
-# SB-932 acceed.com · home · https://acceed.com/de · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-932 acceed.com · home · https://acceed.com/de · fetched 2026-12-20T08:27:23Z · HTTP 200
 Startseite | acceed
 info@acceed.com
 +49 211 938898 0
@@ -71,6 +71,10 @@ Sensors
 Other
 Others
 Neuigkeiten
+18.12.2026
+Nuvo-9200VTC: Der Nuvo-9200VTC packt 24 Kerne ins Fahrzeug
+Fahrzeugcomputer teilten sich bisher grob in zwei Klassen. Auf der einen Seite kompakte, robuste Controller auf Basis sparsamer Embedded-Prozessoren. Zuverlässig, aber für rechenintensive Workloads…
+Weiterlesen
 13.11.2026
 Nuvo-11501: Industrielle KI-Lasten in rauer Umgebung bewältigen
 Der neue Industrie-Box-PC Nuvo-11501 ist der jüngste Vertreter der Neousys-11000-Familie und übernimmt darin die Rolle des kosteneffizienten Allrounders. Mit seiner Kombination aus hoher…
@@ -114,10 +118,6 @@ Weiterlesen
 17.10.2025
 SEMIL-2000GC: Edge-KI-Leistung in Extremzonen und Fahrzeugen
 Widerstandsfähig, lüfterlos, GPU-beschleunigt: So lauten die Anforderungen für KI-fokussierte Rechner an der Produktionslinie, in der Entwicklung, im Feld und unter Extrembedingungen. Oder Deep…
-Weiterlesen
-18.09.2025
-POC-764VR: Autonom überwachen und HD-Bilder auswerten
-Acceed erweitert sein Angebot industrieller Box-Controller um den speziell für die Videoanalyse und Objekterkennung entwickelten lüfterlosen Kompakt-Computer POC-764VR. Neben der auf industrielle…
 Weiterlesen
 TOPSCCC
 ×

@@ -1,4 +1,4 @@
-# SA-066 ccs-msk.ru · home · https://www.ccs-msk.ru/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SA-066 ccs-msk.ru · home · https://www.ccs-msk.ru/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 CCS - Lenovo, Microsens, Sumitomo, Tyco, Emcore, OCulink, FDR, CXP, HD mSAS, SFP, QSFP, кабели SAS II, кабели SAS III, кабели mSAS, кабели SAS, infiniband, direct attach cable, micro coaxial wire, SFP+/QSFP+, data center
 Ваше имя:
 Ваш контактный телефон:
@@ -43,11 +43,11 @@ FTTO против СКС
 Компания Lenovo анонсировала выпуск новой системы хранения данных ThinkSystem DM5100F
 Подробнее
 Специальные предложения
-SFP трансиверы
+7Y63A000WW
 Подробнее
-ST250V3
+QSFP+ to QSFP+
 Подробнее
-Защитный оптический коммутатор MICROSENS Fiber Protection Switch (MS650090)
+10 портовые промышленные Gigabit Ethernet кольцевые коммутаторы, Profi Line (MS650852)
 Подробнее
 Полезно знать
 Немецкая компания MICROSENS GmbH & Co. KG - является мировым лидером в области проектирования, производства и маркетинга продуктов волоконно-оптического преобразования и передачи данных

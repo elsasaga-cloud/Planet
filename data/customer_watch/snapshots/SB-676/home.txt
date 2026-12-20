@@ -1,10 +1,9 @@
-# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-17T08:38:02Z · HTTP 200
+# SB-676 pctedarik.com · home · https://pctedarik.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 PC Tedarik | İstanbul Toptan Kamera, Harddisk ve Bilgisayar
 İçeriğe atla
 ANA SAYFA
 ÜRÜNLER
-Güvenlik Ürünleri
-IP Dome Kameralar
+Güvenlik Ürünleri IP Dome Kameralar
 IP Bullet Kameralar
 AHD Dome Kameralar
 AHD Bullet Kameralar
@@ -19,8 +18,7 @@ Kamera Kabloları ve Aksesuarları
 Alarm Sistemleri
 Yangın Algılama
 Diafon ve Geçiş Kontrol
-Ses ve Görüntü
-Kulaklıklar
+Ses ve Görüntü Kulaklıklar
 Hoparlörler
 Mikrofonlar
 TV Box ve TV Stick
@@ -28,8 +26,7 @@ Projeksiyon Cihazları
 TV Askı Aparatları
 HDMI ve Görüntü Aktarım Ürünleri
 LED Tabela ve Posterler
-Bilgisayar ve Ağ
-Bilgisayarlar ve Tabletler
+Bilgisayar ve Ağ Bilgisayarlar ve Tabletler
 Monitörler
 Bilgisayar Bileşenleri
 Harddisk ve SSD
@@ -40,48 +37,40 @@ Modem ve Ağ Ürünleri
 Rack Kabinler
 Yazıcı ve Ofis Ürünleri
 UPS ve Güç Kaynakları
-Ev Aletleri ve Bakım
-Küçük Ev Aletleri
+Ev Aletleri ve Bakım Küçük Ev Aletleri
 Şarjlı Su Pompaları
 Tıraş ve Epilasyon Cihazları
 Masaj Aletleri
 Tansiyon Aletleri
-Telefon Aksesuarları
-Şarj Cihazları
+Telefon Aksesuarları Şarj Cihazları
 Şarj ve Data Kabloları
 Powerbankler
 Telefon Tutucular
-Oto ve Motosiklet
-Araç Kameraları
+Oto ve Motosiklet Araç Kameraları
 CarPlay ve Multimedya
 Kask Kulaklıkları ve İnterkomlar
 Aksiyon Kameraları
 Akü Takviye ve Hava Kompresörleri
 Araç Bakım Ürünleri
-Hediyelik ve Promosyon
-Termoslar ve Termos Bardaklar
+Hediyelik ve Promosyon Termoslar ve Termos Bardaklar
 Hediyelik Gece Lambaları
 Promosyon Elektroniği
-Ev ve Mutfak
-Mutfak Gereçleri
+Ev ve Mutfak Mutfak Gereçleri
 Bıçak ve Doğrayıcılar
 Bardak ve Servis Ürünleri
 Saklama ve Düzenleme
 Banyo ve Temizlik Gereçleri
-Oyun ve Oyuncak
-Oyun Konsolları
+Oyun ve Oyuncak Oyun Konsolları
 Oyun Kolları
 Drone ve Kumandalı Oyuncaklar
 Elektronik Oyuncaklar
 Çocuk Kameraları
-Hırdavat ve Kamp
-Matkap ve Vidalama
+Hırdavat ve Kamp Matkap ve Vidalama
 El Aletleri
 Bant ve Paketleme Malzemeleri
 Kamp Malzemeleri
 Hamak ve Uyku Tulumları
-Aydınlatma ve Elektrik
-Ampul ve Aplikler
+Aydınlatma ve Elektrik Ampul ve Aplikler
 Masa ve Gece Lambaları
 Solar Aydınlatma
 El ve Kafa Fenerleri
@@ -98,102 +87,6 @@ Giriş
 Alışveriş Sepeti
 0
 Giriş Yap Kayıt Ol Hesabım
-Tüm Kategoriler ▾ Güvenlik Ürünleri ›
-Ses ve Görüntü ›
-Bilgisayar ve Ağ ›
-Ev Aletleri ve Bakım ›
-Telefon Aksesuarları ›
-Oto ve Motosiklet ›
-Hediyelik ve Promosyon ›
-Ev ve Mutfak ›
-Oyun ve Oyuncak ›
-Hırdavat ve Kamp ›
-Aydınlatma ve Elektrik ›
-Güvenlik Ürünleri Tümünü gör ›
-IP Dome Kameralar
-IP Bullet Kameralar
-AHD Dome Kameralar
-AHD Bullet Kameralar
-Wi-Fi ve Bebek Kameraları
-Solar ve 4G Kameralar
-PTZ Kameralar
-IP Kayıt Cihazları (NVR)
-AHD Kayıt Cihazları (XVR/DVR)
-Güvenlik Harddiskleri
-PoE Switch ve Enjektörler
-Kamera Kabloları ve Aksesuarları
-Alarm Sistemleri
-Yangın Algılama
-Diafon ve Geçiş Kontrol
-Ses ve Görüntü Tümünü gör ›
-Kulaklıklar
-Hoparlörler
-Mikrofonlar
-TV Box ve TV Stick
-Projeksiyon Cihazları
-TV Askı Aparatları
-HDMI ve Görüntü Aktarım Ürünleri
-LED Tabela ve Posterler
-Bilgisayar ve Ağ Tümünü gör ›
-Bilgisayarlar ve Tabletler
-Monitörler
-Bilgisayar Bileşenleri
-Harddisk ve SSD
-USB Bellek ve Hafıza Kartları
-Klavye ve Mouse
-Notebook Aksesuarları
-Modem ve Ağ Ürünleri
-Rack Kabinler
-Yazıcı ve Ofis Ürünleri
-UPS ve Güç Kaynakları
-Ev Aletleri ve Bakım Tümünü gör ›
-Küçük Ev Aletleri
-Şarjlı Su Pompaları
-Tıraş ve Epilasyon Cihazları
-Masaj Aletleri
-Tansiyon Aletleri
-Telefon Aksesuarları Tümünü gör ›
-Şarj Cihazları
-Şarj ve Data Kabloları
-Powerbankler
-Telefon Tutucular
-Oto ve Motosiklet Tümünü gör ›
-Araç Kameraları
-CarPlay ve Multimedya
-Kask Kulaklıkları ve İnterkomlar
-Aksiyon Kameraları
-Akü Takviye ve Hava Kompresörleri
-Araç Bakım Ürünleri
-Hediyelik ve Promosyon Tümünü gör ›
-Termoslar ve Termos Bardaklar
-Hediyelik Gece Lambaları
-Promosyon Elektroniği
-Ev ve Mutfak Tümünü gör ›
-Mutfak Gereçleri
-Bıçak ve Doğrayıcılar
-Bardak ve Servis Ürünleri
-Saklama ve Düzenleme
-Banyo ve Temizlik Gereçleri
-Oyun ve Oyuncak Tümünü gör ›
-Oyun Konsolları
-Oyun Kolları
-Drone ve Kumandalı Oyuncaklar
-Elektronik Oyuncaklar
-Çocuk Kameraları
-Hırdavat ve Kamp Tümünü gör ›
-Matkap ve Vidalama
-El Aletleri
-Bant ve Paketleme Malzemeleri
-Kamp Malzemeleri
-Hamak ve Uyku Tulumları
-Aydınlatma ve Elektrik Tümünü gör ›
-Ampul ve Aplikler
-Masa ve Gece Lambaları
-Solar Aydınlatma
-El ve Kafa Fenerleri
-Kamp Lambaları
-Şerit LED
-Priz ve Uzatma Kabloları
 Güvenlik Ürünleri Güvenlik Ürünleri Tümünü gör ›
 IP Dome Kameralar
 IP Bullet Kameralar
@@ -377,102 +270,6 @@ Menü
 Alışveriş Sepeti
 0
 Giriş Yap Kayıt Ol Hesabım
-Tüm Kategoriler ▾ Güvenlik Ürünleri ›
-Ses ve Görüntü ›
-Bilgisayar ve Ağ ›
-Ev Aletleri ve Bakım ›
-Telefon Aksesuarları ›
-Oto ve Motosiklet ›
-Hediyelik ve Promosyon ›
-Ev ve Mutfak ›
-Oyun ve Oyuncak ›
-Hırdavat ve Kamp ›
-Aydınlatma ve Elektrik ›
-Güvenlik Ürünleri Tümünü gör ›
-IP Dome Kameralar
-IP Bullet Kameralar
-AHD Dome Kameralar
-AHD Bullet Kameralar
-Wi-Fi ve Bebek Kameraları
-Solar ve 4G Kameralar
-PTZ Kameralar
-IP Kayıt Cihazları (NVR)
-AHD Kayıt Cihazları (XVR/DVR)
-Güvenlik Harddiskleri
-PoE Switch ve Enjektörler
-Kamera Kabloları ve Aksesuarları
-Alarm Sistemleri
-Yangın Algılama
-Diafon ve Geçiş Kontrol
-Ses ve Görüntü Tümünü gör ›
-Kulaklıklar
-Hoparlörler
-Mikrofonlar
-TV Box ve TV Stick
-Projeksiyon Cihazları
-TV Askı Aparatları
-HDMI ve Görüntü Aktarım Ürünleri
-LED Tabela ve Posterler
-Bilgisayar ve Ağ Tümünü gör ›
-Bilgisayarlar ve Tabletler
-Monitörler
-Bilgisayar Bileşenleri
-Harddisk ve SSD
-USB Bellek ve Hafıza Kartları
-Klavye ve Mouse
-Notebook Aksesuarları
-Modem ve Ağ Ürünleri
-Rack Kabinler
-Yazıcı ve Ofis Ürünleri
-UPS ve Güç Kaynakları
-Ev Aletleri ve Bakım Tümünü gör ›
-Küçük Ev Aletleri
-Şarjlı Su Pompaları
-Tıraş ve Epilasyon Cihazları
-Masaj Aletleri
-Tansiyon Aletleri
-Telefon Aksesuarları Tümünü gör ›
-Şarj Cihazları
-Şarj ve Data Kabloları
-Powerbankler
-Telefon Tutucular
-Oto ve Motosiklet Tümünü gör ›
-Araç Kameraları
-CarPlay ve Multimedya
-Kask Kulaklıkları ve İnterkomlar
-Aksiyon Kameraları
-Akü Takviye ve Hava Kompresörleri
-Araç Bakım Ürünleri
-Hediyelik ve Promosyon Tümünü gör ›
-Termoslar ve Termos Bardaklar
-Hediyelik Gece Lambaları
-Promosyon Elektroniği
-Ev ve Mutfak Tümünü gör ›
-Mutfak Gereçleri
-Bıçak ve Doğrayıcılar
-Bardak ve Servis Ürünleri
-Saklama ve Düzenleme
-Banyo ve Temizlik Gereçleri
-Oyun ve Oyuncak Tümünü gör ›
-Oyun Konsolları
-Oyun Kolları
-Drone ve Kumandalı Oyuncaklar
-Elektronik Oyuncaklar
-Çocuk Kameraları
-Hırdavat ve Kamp Tümünü gör ›
-Matkap ve Vidalama
-El Aletleri
-Bant ve Paketleme Malzemeleri
-Kamp Malzemeleri
-Hamak ve Uyku Tulumları
-Aydınlatma ve Elektrik Tümünü gör ›
-Ampul ve Aplikler
-Masa ve Gece Lambaları
-Solar Aydınlatma
-El ve Kafa Fenerleri
-Kamp Lambaları
-Şerit LED
-Priz ve Uzatma Kabloları
 Güvenlik Ürünleri Güvenlik Ürünleri Tümünü gör ›
 IP Dome Kameralar
 IP Bullet Kameralar
@@ -544,4 +341,166 @@ Oyun Kolları
 Drone ve Kumandalı Oyuncaklar
 Elektronik Oyuncaklar
 Çocuk Kameraları
-Hırdavat ve Kamp Hırdavat
+Hırdavat ve Kamp Hırdavat ve Kamp Tümünü gör ›
+Matkap ve Vidalama
+El Aletleri
+Bant ve Paketleme Malzemeleri
+Kamp Malzemeleri
+Hamak ve Uyku Tulumları
+Aydınlatma ve Elektrik Aydınlatma ve Elektrik Tümünü gör ›
+Ampul ve Aplikler
+Masa ve Gece Lambaları
+Solar Aydınlatma
+El ve Kafa Fenerleri
+Kamp Lambaları
+Şerit LED
+Priz ve Uzatma Kabloları
+Güvenlik ve Elektronik Sistemler
+Kamera, alarm, yangın ihbar ve veri depolama çözümleri.
+Toptan fiyatına perakende satış.
+Ürünleri İncele
+Borescope AN98B 5 Metre Yılan Kamera
+678,49 TL
+Stok: 10+
+Airpoll HF02 Uzaktan Kumandalı Sıcak & Soğuk Su ve Buz Hazneli Dikey Vantilatör
+5.400 TL
+Stok: 10+
+Dahua DHI-LM27-U200PM 27" Monitör Tablet
+29.607,04 TL
+Stok: 10+
+Seagate BarraCuda ST8000DM004 8TB 256MB SATA 3 Harddisk
+20.046,43 TL
+Stok: 10+
+Popüler Ürünler
+En çok tercih edilen ürünler
+Tümünü gör ›
+Unimax SMK08 Beyaz Mini Kare Buat – Arka Kapaksız (K400)
+₺ 8,40
+Kamera Kabloları ve Aksesuarları
+Sepete Ekle
+Hikvision (Botech) BT-IP272 2MP 2.8-12mm Motorize Varifocal Metal PoE IP Dome Kamera
+₺ 801,85
+IP Dome Kameralar
+Sepete Ekle
+Hikvision E100 256GB 2.5″ SATA 3 SSD 550/450MB/s – HS-SSD-E100/256G
+₺ 2.467,25
+Harddisk ve SSD
+Sepete Ekle
+PC HD 14TB TOSHIBA 7200R MG09 7/24 SATA 512M MG08ACA14TE
+₺ 40.092,86
+Harddisk ve SSD
+Sepete Ekle
+Toshiba MG06ACA10TE 10TB 7200 RPM 256MB SATA III 6Gb/s 3.5″ 7/24 Enterprise Hard Disk
+₺ 27.756,60
+Harddisk ve SSD
+Sepete Ekle
+WD Ultrastar DC HC510 HUH721010ALE601 10TB 7200 RPM SATA III 6Gb/s 3.5″ Enterprise Hard Disk
+₺ 27.756,60
+Harddisk ve SSD
+Sepete Ekle
+Toshiba MD09ACA18TR 18TB 7200 RPM 512MB SATA III 6Gb/s 3.5″ Hard Disk
+₺ 52.429,13
+Harddisk ve SSD
+Sepete Ekle
+WD Ultrastar DC HC550 WUH721816ALE6L4 16TB 7200 RPM 512MB SATA III 6Gb/s 3.5″ Enterprise Hard Disk
+₺ 46.261,00
+Harddisk ve SSD
+Sepete Ekle
+OS Seagate 14TB 3.5″ SATA Enterprise Hard Disk – 2TX103-899
+₺ 40.092,86
+Harddisk ve SSD
+Sepete Ekle
+Seagate Exos X14 ST14000NM0018 14TB 7200 RPM 256MB SAS 12Gb/s 3.5″ Enterprise Hard Disk
+₺ 40.092,86
+Harddisk ve SSD
+Sepete Ekle
+WD Ultrastar WUH721414AL4204 DC HC530 14TB 7200 RPM 3.5″ SAS 12Gb/s Enterprise Hard Disk
+₺ 40.092,86
+Harddisk ve SSD
+Sepete Ekle
+Turbox Trustier S MT-L238CFHD100 23.8″ 100Hz 2ms Full HD Curved Monitör – R1800, VGA, HDMI, Frameless
+₺ 4.256,02
+Monitörler
+Sepete Ekle
+DAHUA 192X96 CM DİKEY POSTER P2.5 MM DIŞ ORTAM
+₺ 180.000,00
+LED Tabela ve Posterler , Ses ve Görüntü
+Sepete Ekle
+Zeytek ZE-DTKR01 Dikili Tip Kabin Tekerlek Takımı – 4 Adet (2 Frenli, 2 Frensiz)
+₺ 1.418,68
+Rack Kabinler
+Sepete Ekle
+PC HD 1TB SEAGATE Skyhawk ST1000VX005 (SEAGATE)
+₺ 4.729,70
+Harddisk ve SSD
+Sepete Ekle
+GL-601L Kamera Muhafaza Aparatı
+₺ 246,64
+Kamera Kabloları ve Aksesuarları
+Sepete Ekle
+GL-617 Kamera Muhafaza Aparatı
+₺ 184,98
+Kamera Kabloları ve Aksesuarları
+Sepete Ekle
+Ajax MotionProtect Kablosuz PIR Hareket Dedektörü – Beyaz
+₺ 2.713,98
+Alarm Sistemleri
+Sepete Ekle
+Turbox Aztech TR-309 1000DPI USB Kablolu Optik Mouse
+₺ 135,70
+Klavye ve Mouse
+Sepete Ekle
+Hadron HD554 3.5mm AUX PC Mikrofonu
+₺ 308,41
+Kulaklıklar
+Sepete Ekle
+Reolink P320 5MP 2.8mm Gece Renkli PoE IP Bullet Kamera – Çift Yönlü Ses, Metal
+₺ 3.824,24
+IP Bullet Kameralar
+Sepete Ekle
+PR-CR18 Manyetik Mıknatıslı WiFi Solar Kamera
+₺ 3.824,24
+PTZ Kameralar
+Sepete Ekle
+Livon LV-804 100W Şarjlı Projektör + Floresan El Feneri
+₺ 420,00
+El ve Kafa Fenerleri
+Sepete Ekle
+Silver Toss ST-2836T 1W + 16 LED Güneş Enerjili Işıldaklı Projektör
+₺ 300,00
+Solar Aydınlatma
+Sepete Ekle
+14mm Siyah Plastik Spiral Boru – 100 Metre
+₺ 780,00
+Kamera Kabloları ve Aksesuarları
+Sepete Ekle
+Venandin ACFLM-001 Inflamo Kompresör ve Mini Araç Akü Takviye Cihazı
+₺ 2.775,66
+Akü Takviye ve Hava Kompresörleri
+Sepete Ekle
+Metal Çek Bırak Classic Oyuncak Araba
+₺ 240,00
+Drone ve Kumandalı Oyuncaklar
+Sepete Ekle
+Metal Büyük Jeep Drive Oyuncak Araba
+₺ 480,00
+Drone ve Kumandalı Oyuncaklar
+Sepete Ekle
+Metal Dozer Oyuncak Araba
+₺ 300,00
+Drone ve Kumandalı Oyuncaklar
+Sepete Ekle
+Metal Çek Bırak Oyuncak Araba
+₺ 180,00
+Drone ve Kumandalı Oyuncaklar
+Sepete Ekle
+Tümü ›
+Unimax SMK08 Beyaz Mini Kare Buat – Arka Kapaksız (K400)
+₺ 8,40
+Kamera Kabloları ve Aksesuarları
+Sepete Ekle
+Hikvision (Botech) BT-IP272 2MP 2.8-12mm Motorize Varifocal Metal PoE IP Dome Kamera
+₺ 801,85
+IP Dome Kameralar
+Sepete Ekle
+Hikvision E100 256GB 2.5″ SATA 3 SSD 550/450MB/s – HS-SSD-E100/25

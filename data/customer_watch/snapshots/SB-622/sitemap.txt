@@ -1,4 +1,4 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
 	https://market-telecom.kz/
 2026-12-19	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
@@ -112,13 +112,13 @@
 2026-12-12	https://market-telecom.kz/blog/mark-svc
 2026-04-23	https://market-telecom.kz/blog/video-wildberries
 2026-11-17	https://market-telecom.kz/blog/wifi-bridge-2026
-2026-09-28	https://market-telecom.kz/blog/vybor-ipphone2026
+2026-12-19	https://market-telecom.kz/blog/vybor-ipphone2026
 2026-12-04	https://market-telecom.kz/blog/mnogozhilka
 2026-09-28	https://market-telecom.kz/blog/fxo-fxs-otlichie
 2026-02-15	https://market-telecom.kz/blog/vlan
 2026-12-10	https://market-telecom.kz/blog/provod-vs-wifi
 2026-12-18	https://market-telecom.kz/blog/videodomofon-multi
-2026-09-30	https://market-telecom.kz/blog/poe-phone-good
+2026-12-19	https://market-telecom.kz/blog/poe-phone-good
 2026-02-05	https://market-telecom.kz/blog/video-ritail
 2026-12-18	https://market-telecom.kz/blog/barrier-zhk
 2026-12-11	https://market-telecom.kz/blog/video-lte

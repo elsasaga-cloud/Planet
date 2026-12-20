@@ -1,4 +1,2 @@
-# SB-062 Aarya ITES Pvt. Ltd. · feed_auto · https://www.a-ites.com/feed/ · fetched 2026-12-19T08:10:02Z · HTTP 403
-{
-"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
-}
+# SB-062 Aarya ITES Pvt. Ltd. · feed_auto · https://www.a-ites.com/feed/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+Thu, 23 Jun 2022 11:28:27 +0000	Hello world!	https://www.a-ites.com/hello-world/

@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-20T08:27:23Z · HTTP 200
 18.12.2026 16.02.16	QSFP28, 100GBASE-ER4L, 4x25.8 Gbps, 40km	https://www.fiberworks.no/fiberworks-as/qsfp28-er4l-h/qsfp28-100gbase-er4l-4x25-dot-8-gbps-40km-1310nm-14-18db-sm-lc-hp
 18.12.2026 16.00.49	QSFP28, 100GBASE-CWDM4, 2 km	https://www.fiberworks.no/fiberworks-as/qsfp28-cwdm4-h/qsfp28-100gbase-cwdm4-2-km-cwdm-1270-1330nm-3-dot-5db-sm-hp
 18.12.2026 11.25.44	Preterm SM G48 QXAI SC/UPC-Åpen 100 m	https://www.fiberworks.no/fiberworks-as/pk-y48lt-scu-pig-100/preterm-sm-g48-qxai-sc-upc-%c3%a5pen-100-m-9-os2-g-dot-657-dot-a1-900%c2%b5m-haler-l1-8m

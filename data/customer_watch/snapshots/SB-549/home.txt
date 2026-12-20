@@ -1,4 +1,4 @@
-# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 PoE Lighting: Everyday lights that react. | PoEWit
 Skip to content Products
 Solutions
@@ -35,7 +35,7 @@ Talk to us
 Support Contact Get a Demo
 Get a Demo Support Store Become a Dealer Dealer Login
 Everyday lights that react.
-Power over Ethernet (PoE) lighting
+Power over Ethernet lighting
 Every PoEWit light is a network device, so it does far more than an ordinary light. Run schedules, dimming, sensors, switches and color from one app, the PoEWit API, or the camera, alert and control systems we already integrate with.
 Powered over Ethernet (PoE), the same cable as your cameras and other network devices, with no high voltage. When a camera, alarm or sensor detects something, the lights respond in half a second.
 Get a Demo See it in action
@@ -204,4 +204,4 @@ PoEWit Platform Groups, schedules and remote control in one app.
 Integrations Verkada, Rhombus, Eagle Eye, Control4 and more, plus alarm panels and sensors through the IP-1.
 PoEWit API Open to any account holder. Control any light from your own software.
 Indoor Lighting
-Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedule
+Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dim

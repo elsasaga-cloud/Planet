@@ -1,4 +1,4 @@
-# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SA-036 svn-video.ru · sitemap · https://svn-video.ru/index.php?route=extension/feed/yandex_sitemap · fetched 2026-12-20T08:27:23Z · HTTP 200
 	https://svn-video.ru/wi-fi-oborudovanie/kabel-utp-4pr-24awg-cat5e-305m
 	https://svn-video.ru/konnektery-razemy/soedinitel-rca-papa--rca-papa-
 	https://svn-video.ru/index.php?route=product/product&product_id=672
@@ -32,6 +32,8 @@
 	https://svn-video.ru/ip-camery/svn-800sl20hpoe
 	https://svn-video.ru/ip-camery/ulichnaya-povorotnaya-kamera-ai-ip-svn-am5hs500ip
 	https://svn-video.ru/ip-camery/svn-as30ip3cm
+	https://svn-video.ru/ip-camery/svn-as30ip4cm
+	https://svn-video.ru/ip-camery/svn-as30ip5cm
 	https://svn-video.ru/ip-camery/svn-as30ip6s
 	https://svn-video.ru/ip-camery/kupolnye/svn-as30ip8cm
 	https://svn-video.ru/ahd-camery/svn-bq40htc200s
@@ -227,5 +229,4 @@
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500bqaf2
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-500sbc2
 	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-800mbaf2
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/yantar-800sba2
-	https://svn-video.ru/gotovye-komplekty-videonablyudeniya/ya
+	https://svn-video.ru/gotovye-komplekty-v

@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-20T08:27:23Z · HTTP 200
 2026-12-18T21:05:37+00:00	Odoo Planning: Schedules, Shifts & Routes in One App	https://www.youtube.com/watch?v=lS0chELne14
 2026-12-18T15:55:38+00:00	Webinaire - RH 360° : du recrutement à la gestion quotidienne pour une boite internationale	https://www.youtube.com/watch?v=Biyk6j0wNrE
 2026-12-18T14:07:17+00:00	Webinar - Il programma Partner: vantaggi, collaborazioni, requisiti	https://www.youtube.com/watch?v=ECY5Pw_jnxg

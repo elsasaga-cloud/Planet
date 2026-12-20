@@ -1,4 +1,7 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-20T08:27:23Z · HTTP 200
+2026-12-19T10:03:59+00:00	HMI WECON Tutorial EP33 | สร้าง Dropdown List เลือกสูตรและส่งค่าให้ PLC ใน PI Studio	https://www.youtube.com/watch?v=TYsSsbeMJFg
+2026-12-19T09:48:09+00:00	HMI WECON Tutorial EP32 | สร้าง Pie Chart แสดงสัดส่วนข้อมูลเป็นเปอร์เซ็นต์ใน PI Studio	https://www.youtube.com/watch?v=8HtCfiAn-DE
+2026-12-19T09:25:49+00:00	HMI WECON Tutorial EP31 | สร้าง Bar Chart แสดงระดับน้ำและอุณหภูมิใน PI Studio	https://www.youtube.com/watch?v=nGK2zQhfV2w
 2026-12-17T13:57:07+00:00	ส่งข้อมูลข้าม Site ด้วย WECON V-BOX ไม่ต้องเขียนโค้ด! | Mapping Address	https://www.youtube.com/shorts/pJKDjK1EsOw
 2026-12-09T11:22:34+00:00	เบื้องหลังทดสอบ FAT ตู้ควบคุม HMI PLC WECON LX6V | ESO TECH x WAN TECH	https://www.youtube.com/watch?v=ndhuwT5ro2Q
 2026-12-06T06:20:01+00:00	HMI WECON Tutorial EP30 | สร้าง Gauge Meter สำหรับแสดงข้อมูลเพื่อตรวจสอบในรูปแบบเข็มอนาล็อก	https://www.youtube.com/watch?v=zDOueANj7FQ
@@ -11,6 +14,3 @@
 2026-11-23T17:19:35+00:00	METALEX 2026 Highlights | 4 Days with ESO TECH × WECON	https://www.youtube.com/shorts/R84p5mNItoI
 2026-11-18T14:54:12+00:00	METALEX 2026 | บูธ ESO TECH อยู่ตรงไหน? พาเดินไป Booth 9E44 ใกล้ EH99	https://www.youtube.com/shorts/ForpiG7bYRY
 2026-11-11T13:04:30+00:00	แกะกล่อง WECON INVERTER VC SERIES | รีวิวตัวเครื่องและฟังก์ชันควบคุมมอเตอร์	https://www.youtube.com/watch?v=FYpdBsSP0pc
-2026-11-09T14:49:24+00:00	จากประกอบตู้ถึงทดสอบจริง! อบรมระบบวัด DO ด้วย PLC HMI WECON | ESO TECH	https://www.youtube.com/watch?v=eUrir0SwND4
-2026-11-01T10:56:54+00:00	รีวิว Radar Level Meter FYM501 80GHz วัดระดับน้ำแบบไม่สัมผัส เชื่อมต่อ Bluetooth ได้	https://www.youtube.com/shorts/vDwNrjHfQhs
-2026-10-28T15:46:51+00:00	HMI WECON Tutorial EP27 | สร้าง Real Time Trend Chart พล็อตกราฟติดตามค่าระบบควบคุม	https://www.youtube.com/watch?v=boOHfuk5jgg

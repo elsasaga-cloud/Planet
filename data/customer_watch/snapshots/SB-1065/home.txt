@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -393,8 +393,8 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-sobota, 19 grudnia 2026
-0 o C
+niedziela, 20 grudnia 2026
+3 o C
 MOŻLIWA MGŁA
 jakość powietrza:
 UMIARKOWANA
@@ -412,4 +412,4 @@ Sierpień w Poznaniu zabrzmi w rytm kultowych przebojów, koncertów legendarnyc
 18.12.2026
 Hydranty w kubraczkach? W Poznaniu to już tradycja
 Nie są to świąteczne ozdoby, choć pojawiają się w okresie bożonarodzeniowym. Biało-czerwone ubranka, które trafiają na poznańskie hydranty, mają...
-18.12.202
+18.12.

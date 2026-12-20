@@ -1,8 +1,8 @@
-# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-19T08:10:02Z · HTTP 200
-2026-12-17	https://ness.com.au/
-2026-12-17	https://ness.com.au/search
-2026-12-17	https://ness.com.au/contactus
-2026-12-17	https://ness.com.au/blog
+# SB-546 ness.com.au · sitemap · https://ness.com.au/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+2026-12-19	https://ness.com.au/
+2026-12-19	https://ness.com.au/search
+2026-12-19	https://ness.com.au/contactus
+2026-12-19	https://ness.com.au/blog
 2026-10-06	https://ness.com.au/security-alarms
 2026-10-06	https://ness.com.au/alarm-control-panels
 2024-11-07	https://ness.com.au/home-security
@@ -56,7 +56,6 @@
 2024-07-15	https://ness.com.au/hikvision
 2021-04-07	https://ness.com.au/41
 2021-04-07	https://ness.com.au/42
-2021-04-07	https://ness.com.au/43
 2021-04-07	https://ness.com.au/44
 2024-07-23	https://ness.com.au/45
 2021-04-07	https://ness.com.au/46
@@ -244,4 +243,5 @@
 2026-08-17	https://ness.com.au/114-565
 2026-11-02	https://ness.com.au/114-564-hikvision-ds-kv7413ey-ime2-2-wire-door-station-stainless-steel
 2026-08-17	https://ness.com.au/114-563-hikvision-ds-kis708ey-2-wire-hd-interom-kit-with-keypad
-2026-08-17	https://ness.com.au/114-562-hikvision-ds-kis707ey-2-wire
+2026-08-17	https://ness.com.au/114-562-hikvision-ds-kis707ey-2-wire-hd-kit
+2026-08-16	https://ness.co

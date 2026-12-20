@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-20T08:27:23Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -146,11 +146,6 @@ High performance universal converter, programmable via MicroUSB/App
 (0)
 $206.38
 In stock.
-R-KEY-LT
-ModBUS RTU/ASCII Compact Gateway. Power Supply: 10~40VDC; 19~28VAC. 1x Ethernet Port, 1x serial Port RS232/RS485 commutable. Modbus Bridge Finction: from ModBUS TCP-IP to Modbus RTU/ASCII or from ModBUS RTU/ASCII to Modbus TCP-IP
-(0)
-$173.86
-In stock.
 Z-SG
 Z-SG is a strain gauge signal converter. Measurements taken using the 6-wires or 4-wires technique are available through Modbus-RTU serial protocol
 (0)
@@ -180,6 +175,11 @@ LTC-7PN
 3.6 Volt/ Lithium Battery/ 750 mAh
 (0)
 $20.00
+In stock.
+R-KEY-LT
+ModBUS RTU/ASCII Compact Gateway. Power Supply: 10~40VDC; 19~28VAC. 1x Ethernet Port, 1x serial Port RS232/RS485 commutable. Modbus Bridge Finction: from ModBUS TCP-IP to Modbus RTU/ASCII or from ModBUS RTU/ASCII to Modbus TCP-IP
+(0)
+$173.86
 In stock.
 460ESTCP-N34-D
 Gateway to connect an EtherNet/IP Scanner and Ethernet TCP/IP Device(s). Mounting: Din Rail, without Power Supply. Platform N34: 1x 5Pin Screw Terminal (RS232/485/422), 1x DB9 Port (RS232/485/422), 1x Ethernet RJ45. Barrel plug for power supply.

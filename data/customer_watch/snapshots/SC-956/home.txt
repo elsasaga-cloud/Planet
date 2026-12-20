@@ -1,4 +1,4 @@
-# SC-956 systerra.de · home · https://www.systerra.de/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SC-956 systerra.de · home · https://www.systerra.de/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 systerra computer GmbH
 Produkte
 Boards

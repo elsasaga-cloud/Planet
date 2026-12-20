@@ -1,4 +1,4 @@
-# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-19T08:10:02Z · HTTP 200
+# XC-M100 Adeptor AS · feed_auto · https://www.adeptor.no/WebPages/produkt/rss.aspx · fetched 2026-12-20T08:27:23Z · HTTP 200
 18.12.2026 12:35:08	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-13/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-stcs99hhsesxx-dot-x
 17.12.2026 11:58:01	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-12/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhseaxx-dot-x
 17.12.2026 11:55:54	Hirschmann BOBCAT 6xFE, 4xTX,2xSC	https://www.adeptor.no/hirschmann/brs20-0600m2m2-11/hirschmann-bobcat-6xfe-4xtx-2xsc-brs20-0600m2m2-ttcs99hhsesxx-dot-x

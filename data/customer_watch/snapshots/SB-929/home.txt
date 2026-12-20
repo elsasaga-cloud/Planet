@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-19T08:10:02Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-20T08:27:23Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -163,9 +163,20 @@ SFC300-SCM2 산업용 멀티모드 광 2포트 TP 4포트 스위칭허브
 판매가 : 222,200원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC200-SCM 멀티모드 100Mbps 광컨버터
-상품요약정보 : 멀티모드, 2km, 1310nm, SC 커넥터 / 71(W) x 94(D) x 26(H)mm
-판매가 : 53,900원
+(솔메이트 SOLmate 전용) 900μm 패치코드용 SC 광커넥터 10개 Single
+상품요약정보 : SOL-SCU-24(UPC) / SOL-SCA-24(APC)
+소비자가 : 26,400원
+판매가 : 26,400원
+LIKE IT ! 0
+Sold Out
+SFP-SM20 광모듈 미니지빅 싱글모드
+상품요약정보 : 100Mbps, Single-mode, 20km,1310nm, LC
+판매가 : 19,300원
+LIKE IT ! 0
+Sold Out
+솔텍 SFC501G 1Gbps PoE 인젝터
+상품요약정보 : PoE Max. 60W / PoE 전송거리 Max. 100m /63(W) x 139(D) x 32(H)mm
+판매가 : 33,000원
 LIKE IT ! 0
 Sold Out
 슈미트햄머 NS NSR GS GSR NR 기록지 종이 5개1묶음
@@ -174,26 +185,14 @@ Sold Out
 판매가 : 56,600원
 LIKE IT ! 0
 Sold Out
-(솔메이트 SOLmate 전용) 900μm 패치코드용 SC 광커넥터 10개 Single
-상품요약정보 : SOL-SCU-24(UPC) / SOL-SCA-24(APC)
-소비자가 : 26,400원
-판매가 : 26,400원
-LIKE IT ! 0
-Sold Out
 SOLTECH-2600 V3 기가비트 스위칭허브 24포트+ 2 SFP
 상품요약정보 : 광2포트 (SFP 1000Mbps slots) ,TP 24-Port (10/100/1000Mbps,100m) / 랙마운트형
 판매가 : 236,500원
 LIKE IT ! 0
 Sold Out
-SFP-SM20 광모듈 미니지빅 싱글모드
-상품요약정보 : 100Mbps, Single-mode, 20km,1310nm, LC
-판매가 : 19,300원
-LIKE IT ! 0
-Sold Out
-인네트워크 IN-LC-SC-DP-SM-5M 국산 LC-SC 싱글모드 광 점퍼코드 5M INO008
-상품요약정보 : OS1 / 2CORE / 노란색
-소비자가 : 10,000원
-판매가 : 8,000원
+솔텍 SFC200-SCM 멀티모드 100Mbps 광컨버터
+상품요약정보 : 멀티모드, 2km, 1310nm, SC 커넥터 / 71(W) x 94(D) x 26(H)mm
+판매가 : 53,900원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -549,4 +548,4 @@ SOLTECH 전 회원 10% 할인 EVENT
 대표 이정원
 주소 07217 서울 영등포구 당산로41길 11 당산 SK V1 center, W동 1702호
 통신판매업신고번호 2018-서울영등포-1417
-사업
+사업자등
