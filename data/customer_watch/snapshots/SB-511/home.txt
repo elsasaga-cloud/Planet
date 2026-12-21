@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -171,6 +171,11 @@ CAT8 S-FTP 40G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 �
 {#item_lazy}
 상품리뷰
 고객님의 생생한 후기를 확인해 보세요.
+넥시 DP to HDMI 케이블 V1.1
+HDMI 제가 원했던 싸이즈가 아니라 조금아쉽지만 저렴하게 구매했어요
+네이버 페이..
+2026-12-21
+0
 넥시 HDMI to MINI HDMI 케이블 V2.0
 외관도 예쁘고 성능도 좋은 것 같아요
 네이버 페이..
@@ -195,11 +200,6 @@ CAT7 S-FTP 파인골드 10G 기가 인터넷선 이더넷 랜 케이블 랜선 �
 만족
 네이버 페이..
 2026-12-01
-0
-넥시 DP 일반형 케이블 V1.2
-긴 dp케이블이 필요했는데 잘 구매했어요.
-네이버 페이..
-2026-11-29
 0
 Our Highlights
 {#item_lazy} {#html}

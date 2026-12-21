@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,10 +546,10 @@ See all
 
 -35%
 New
-IZYX SYSTEMS RSX2405C IZYX SYSTEMS power supply (UP) in ABS box RSX 230V AC / 24V DC (27.6V) / 5A - 271 x 265 x 103 mm.…
-€252.35
-€388.23
-Accessories
+Hikvision Value DS-2CE60KF0T-PTLXTS(2.8MM) - Cámara PT exterior HDTVI Gama Value ColorVu, Lente…
+€106.84
+€164.37
+Analog cameras
 
 
 
@@ -558,100 +558,9 @@ Accessories
 Add to cart
 -35%
 New
-Dahua DHI-EEC400 Dahua EEC series charging and data collection…
-€1,291.37
-€1,986.72
-Accessories
-More information
--35%
-New
-Dahua DHI-DAE-CFM5210-CYP Dahua 2MP front-view ADAS camera for…
-€66.00
-€101.54
-Vehicle (Anti-vibration)
-More information
--35%
-New
-Dahua DHI-VTO6541H-S2 Dahua outdoor IP station with dual 2MP…
-€421.58
-€648.58
-Panels
-More information
--35%
-New
-Dahua DH-IPC-HFE8441RP-Z-27135-304 Dahua WizMind explosion-proof…
-€920.88
-€1,416.74
-Bullet
-More information
--35%
-New
-Notifier W3A-G000SF-K013-11 Conventional green Notifier…
-€487.62
-€750.19
-home
-More information
--35%
-New
-Hikvision DS-PDTT15AM-LM(S)/wholecover Carcasa completa…
-€26.91
-€41.39
-Wired detectors
-More information
--35%
-New
-Paxton 003-375-EX Server 10 with pre-installed software
-€1,543.02
-€2,373.87
-Controllers
-
-
-
-
-
-Add to cart
--35%
-New
-Imou IMOU-0043 Imou Rex 3D 5MP@25/30fps indoor IP camera
-€66.66
-€102.56
-Consumer IP Cameras
-More information
--35%
-New
-Dahua IPC-HFW5459E1-ZE-IL-ATC Tubular IP H265 4M WDR140dB Dual Lighting…
-€379.56
-€583.95
-Bullet
-More information
-Featured products
-See all
-
-
--40%
-Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
-€80.59
-€134.31
-Accessories
-
-
-
-
-
-Add to cart
-Comelit CR7741 HANDS-FREE CHRONOS MONITOR WIFI5 2 WIRE
-€199.00
-Video intercoms/intercoms
-
-
-
-
-
-Add to cart
--35%
-Dahua IPC-HDW1639T-A-IL-0280B-S6 Dahua Lite - H265 6M dWDR IP…
-€75.43
-€116.04
+Hikvision Pro DS-2CD23167G3P-LIS2UY/SRB(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
+€430.21
+€661.86
 Domo
 
 
@@ -660,10 +569,11 @@ Domo
 
 Add to cart
 -35%
-Paradox TM70 7" touch screen keyboard with built-in temperature…
-€169.99
-€261.52
-Keyboards
+New
+Hikvision Pro DS-2CD23167G3P-LIS2UY/SRB(180°) - Cámara IP Turret Panorámica 180º gama PRO,…
+€430.21
+€661.86
+Domo
 
 
 
@@ -671,9 +581,108 @@ Keyboards
 
 Add to cart
 -35%
-Paradox DG85 Outdoor High-Security Digital Motion Detector…
-€54.93
-€84.51
+New
+Hikvision Pro DS-2CD23167G3P-LIS2UY/SL(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
+€430.21
+€661.86
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23127G3P-LIS2UY/SRB(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
+€402.15
+€618.69
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23127G3P-LIS2UY/SRB(180°) - Cámara IP Turret Panorámica 180º gama PRO,…
+€402.15
+€618.69
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23127G3P-LIS2UY/SL(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
+€402.15
+€618.69
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23123G2-LIS2UY/SL(4MM) - Cámara IP Turret gama PRO, Resolución 12 Mpx…
+€308.25
+€474.22
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23123G2-LIS2UY/SL(2.8MM)BLACK - Cámara IP Turret gama PRO, Resolución 12 Mpx…
+€308.25
+€474.22
+Domo
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-2CD23123G2-LIS2UY/SL(2.8MM) - Cámara IP Turret gama PRO, Resolución 12 Mpx…
+€308.25
+€474.22
+Domo
+
+
+
+
+
+Add to cart
+Featured products
+See all
+
+
+-35%
+HIKVISION Hiwatch HW-HWD-5108MH/T DVR 5 in 1 Hikvision HiWatch…
+€107.20
+€164.92
+XVR/DVR Recorders
+
+
+
+
+
+Add to cart
+-35%
+Paradox SD360 Smoke detector via radio 868MHz for ceiling mount
+€112.57
+€173.19
 Detectors
 
 
@@ -682,9 +691,9 @@ Detectors
 
 Add to cart
 -35%
-Jade Bird JBE-BOX-2102 - Protection box for Jade Bird push button, Transparent…
-€36.79
-€56.60
+X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
+€104.92
+€161.41
 Fire
 
 
@@ -693,16 +702,58 @@ Fire
 
 Add to cart
 -35%
-Kidde commercial DP721RTA 700 series conventional multidetector…
-€52.55
-€80.84
-Detectors
+Dahua DH-IPC-HDW1439VP-A-IL-0280B-S6-QH Dahua Entry Series IP…
+€55.64
+€85.60
+Domo
+
+
+
+
+
+Add to cart
+-32%
+Comelit 33436 MODULE 6 IKALL SIMPLEBUS AND VIP BUTTONS
+€88.36
+€129.94
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+-35%
+Dahua OEM IPC-K42P WiFi IP compact camera
+€84.19
+€129.52
+Consumer IP Cameras
 More information
 -35%
-Risco RP432EWV800A Wireless video expander module for ProSYS…
-€83.30
-€128.15
-Risco
+Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
+€153.76
+€236.56
+Terminals
+
+
+
+
+
+Add to cart
+Edision Mini HDMI Modulator 3in1 to DVB-T DVB-C ISDB-T
+€99.90
+Digital
+
+
+
+
+
+Add to cart
+-35%
+Pyronix Hikvision KX15DTAM Pyronix dual technology detector with…
+€47.10
+€72.47
+Barriers
 
 
 
@@ -720,10 +771,6 @@ Domo
 
 
 Add to cart
-Comelit 2738W/A MINI PHONE WITH SIMPLEBUS2 HEARER
-€40.99
-Video intercoms/intercoms
-More information
 Worldwide shipping
 Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
@@ -850,13 +897,4 @@ Browse the website and use its features.
 Allow
 Personalization
 PrestaShop
-Personalize the content of the website based on your browsing.
-30 days
-Allow
-Preferences
-Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in.
-(Check all)
-(Uncheck all)
-Name
-Provider
-Wh
+Personalize the content of the website 

@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,71 +8,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-MikroTik IAQM-THC2V-W, CLAIRÉ Lite air quality monitor, white
-62.24 EUR excl. VAT
-Ubiquiti USW-Industrial-DIN-8, UniFi DIN switch
-268.53 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, white, 10-pack
-85.10 EUR excl. VAT
-Teltonika WANplex, Bonding-only license for 1 device, 1 year
-16.29 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, black
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, white
 47.39 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, black
-12.08 EUR excl. VAT
-Ubiquiti U7-Industrial, Outdoor UniFi Wi-Fi 7 AP
-344.65 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-15M-BK, UniFi patch cable, 15m, black
-18.33 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch cable, 2m, white
-4.33 EUR excl. VAT
-Huawei IdeaHub B3 Base, Interactive display, 98"
-5 366.53 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, white
-6.90 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-5M-W, UniFi patch cable, 5m, white
-6.37 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-12M-BK, UniFi patch cable, 12m, black
-15.63 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-W-24, UniFi patch cable, 1m, white, 24-pack
-74.33 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-BL-10, UniFi patch cable, 0.2m, blue, 10-pack
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white, 10-pack
+145.43 EUR excl. VAT
+MikroTik RMK10-009, 10" rack ears
+3.10 EUR excl. VAT
+Teltonika WANplex, RMS+Bonding license for 1 device, 5 years
+47.43 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.2M-W-10, UniFi patch cable, 0.2m, white, 10-pack
 19.39 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, black, 10-pack
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, white, 10-pack
 59.22 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, black
-15.51 EUR excl. VAT
+Huawei AR280-4T2N, 2.5G router
+100.57 EUR excl. VAT
+MikroTik L14G-2ax-BT5-LR8&EG800K, KNOT Gateway LR8
+108.90 EUR excl. VAT
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.3m, black, 10-pack
+64.61 EUR excl. VAT
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, white
+9.47 EUR excl. VAT
+Teltonika WANplex, RMS+Bonding license for 1 device, 3 years
+35.22 EUR excl. VAT
+Teltonika WANplex, Bonding-only license for 1 device, 10 years
+35.22 EUR excl. VAT
+Huawei IdeaHub B3 Base, Interactive display, 75"
+2 563.27 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BL-24, UniFi patch cable, 0.4m, blue, 24-pack
+47.39 EUR excl. VAT
+MikroTik DIN-RAIL-MOUNT-KIT-W25-R1, DIN rail mount for CRS306-6S
+3.10 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BL-10, UniFi patch cable, 0.4m, blue, 10-pack
+22.61 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-BL-24, UniFi patch cable, 2m, blue, 24-pack
+86.16 EUR excl. VAT
 Show next news
-TP-Link Tapo T310 - Smart temperature and humidity sensor
-15.47 EUR excl. VAT
-MikroTik RJ45 SFP+ 10/100/1000M/2.5G/5G/10G copper module
-46.69 EUR excl. VAT
-MikroTik R11e-LTE7, LTE miniPCI-e modem, 2x u.Fl
-46.69 EUR excl. VAT
-TP-Link Kasa KE100 - Smart thermostatic radiator valve
-36.16 EUR excl. VAT
-Ubiquiti POE-48-24W-G, Gigabit PoE Injector, 48V/0.5A (24W)
-11.84 EUR excl. VAT
-MikroTik 24V Power Adapter (24V/0,8A) for RouterBOARD, ALIX - 18POW
-5.18 EUR excl. VAT
-Masterlan conector FTP RJ45, Cat.5e, 8p8c, wire, golded
-0.17 EUR excl. VAT
-Solarix tool-free keystone CAT6A STP RJ45, black
-4.37 EUR excl. VAT
-Masterlan Cable Management Panel 1U, 24 spaces, plastic
-6.04 EUR excl. VAT
-Masterlan DROPX universal fiber optic drop cable - 4F 9/125, SM, LSZH, black, G657A2, 1m
-0.38 EUR excl. VAT
-Ubiquiti G6 Turret - UniFi Protect camera, 8MP, white
-195.39 EUR excl. VAT
+Huawei OptiXstar EG8010Hv6-10, GPON ONT Bridge
+26.94 EUR excl. VAT
+Ubiquiti UniFi Switch USW-Flex-Mini
+26.94 EUR excl. VAT
+Masterlan fiber optic pigtail, SCapc, Singlemode 9/125, 1.5m
+1.38 EUR excl. VAT
+Masterlan fiber optic pigtail, SCupc, Singlemode 9/125, G.657.A2, 1.5m
+1.54 EUR excl. VAT
 TP-Link Archer C64 Dual-Band Wi-Fi Router
 30.24 EUR excl. VAT
-Ubiquiti UniFi Etherlighting Patch Cable 2m, white
-6.04 EUR excl. VAT
-Masterlan comfort patch cable UTP, extra slim, Cat6, 0,5m, grey
-1.07 EUR excl. VAT
-Solarix konektor RJ45 CAT5E STP 8p8c stíněný neskládaný na drát
-0.27 EUR excl. VAT
+Masterlan conector FTP RJ45, Cat.5e, 8p8c, wire, golded, grounding pinhole
+0.22 EUR excl. VAT
+Masterlan DROPX universal fiber optic drop cable - 4F 9/125, SM, LSZH, black, G657A2, 1m
+0.38 EUR excl. VAT
+Frame for TANGO single white
+1.56 EUR excl. VAT
+Ubiquiti UACC-CM-RJ45-MG, 10G Copper Module, SFP+
+59.22 EUR excl. VAT
+Teltonika RMS - Remote administration system for 1 month (Credit)
+3.02 EUR excl. VAT
+MikroTik CubeG-5ac60aypair, Wireless Wire Cube Pro
+220.90 EUR excl. VAT
+Masterlan FBOX4SC - FTTH optic box, 4xSC simplex, 8 fibers
+2.98 EUR excl. VAT
+MikroTik RouterBOARD RB750r2, hEX lite
+31.06 EUR excl. VAT
+Masterlan comfort patch cable UTP, Cat6, 1m, gray
+1.62 EUR excl. VAT
+Solarix connector RJ45 CAT6A a CAT7 STP 8p8c shielded for wire
+1.02 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -83,10 +83,6 @@ Opening Hours over Christmas and New Year 2026/2027
 Informations TOP
 11.12.2026
 Please see our adjusted opening hours during the Christmas holidays and over the New Year period. From 5 January 2027, we will be back to our regular opening hours. Thank you for your continued support and cooperation. We wish you a Merry Christmas and a Happy New Year!
-Read more
-Huawei eKit Discount: Reward for Cooperation – Free Headphones!
-News 20.11.2026
-Take advantage of special promotional prices on Huawei eKit products. Purchase the complete Bundle 1 between 20 November and 20 December 2026 and, if you are a registered HUAWEI eKit Installer Partner in your local Huawei region with a valid Partner Code and meet the campaign conditions, you may also qualify for a free pair of Huawei FreeBuds NEO wireless earphones (approx. value: EUR 100).
 Read more
 New SFP/SFP+ modules for HPE and H3C now in stock!
 Products tip 29.8.2025
@@ -109,6 +105,10 @@ We have expanded the Masterlan product range for optical networks
 Products tip 17.12.2024
 Under the Masterlan brand, you will now find several products that will make building, repairing, and maintaining optical networks easier and more efficient .
 We have expanded the range of optical patch cords with the frequently requested 0.5m length in various versions . For working with optical fibers, we have added tools and devices , such as laser locators, optical fiber cleavers, stripper, and a new optical fiber fusion splicer. For maintaining existing optical networks, you can use accessories for cleaning ferrules and fibers . We have also expanded our existing portfolio of optical splice boxes .
+October News in the Maxlink Portfolio
+Products tip 7.10.2024
+The Maxlink POE injector offer expands with a total of 4 new models starting in October! Another new addition is the enhanced optical outdoor patch cords, which we included in the offer based on customer demand. The new product portfolio is rounded off by Singlemode BiDi SFP28 modules.
+Read more
 Next news
 Sale out
 Unpacked and used
@@ -119,9 +119,9 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-19" Data cabinets
-TP-Link Deco
-UPS batteries
+UniFi Switches
+Tools for rent
+Mast brackets
 Tubular poles
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
@@ -234,4 +234,7 @@ IP NVR Recorders 4 cameras , 8 cameras , 16 cameras , 32 cameras , 64 cameras , 
 IP camera sets
 Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
 LCD monitor HDMI, Displayport cables
-Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Co
+Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
+Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapters
+PoE power
+Thermocamera Bullet , Dome and 

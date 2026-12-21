@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -159,12 +159,16 @@ Hik-Partner Pro
 Hik-Connect
 JVSG
 SERVICES
+Same-day delivery? Order by 3.00 pm
 Wait for a moment!
 We are checking your email address
 WhatsApp Sales
 +3903621855440
 Call us
 +39 0362 1855440
+MONDAY - THURSDAY
+9am - 1pm | 2pm - 6pm
+FRIDAY 9am - 1pm | 2pm - 5pm
 Shipping from €12.00
 English
 en
@@ -356,10 +360,10 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-DAHUA CLEARANCE SALE
-LAST FEW ITEMS - WHILE STOCKS LAST
-NEW, ORIGINAL, FULLY FUNCTIONAL Dahua products... ON A HUGE SALE!
-...
+HYUNDAI SPECIAL: SUPER DISCOUNTS AND FREE SHIPPING
+-50%
+HYU-657
+HYU-657 Hyundai PRO HDTVI series outdoor dome CCTV camera. CMOS sensor, 2 MP (2-megapixel) resolution a...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -368,7 +372,7 @@ SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
 
-IN STOCK: 5
+IN STOCK: 4
 Pieces
 *}
 IN PROMOTION
@@ -416,6 +420,7 @@ Pieces
 *}
 ES210GMP - TP-Link Omada ES210GMP Easy Managed 10-Port Gigabit Switch with 8 PoE+ Ports
 ES210GMP - The TP-Link Omada switch is a smart-managed Layer 2 PoE+ switch for businesses and professional networks. It has 8 Gigabit RJ45 PoE+ ports , 1 Gigabit RJ45 port and 1 Gigabit SFP/RJ45 combo port . Total PoE budget: 123 W, up to 30 W per port for access points, IP cameras and VoIP phones . With Omada SDN integration, it supports cloud management via the web and the Omada app for intuitive, secure remote control. OMADA
+Data sheet
 VIEW PRICE
 €150.98
 
@@ -441,7 +446,7 @@ VIEW PRICE
 €352.09
 -35%
 
-IN STOCK: 2
+IN STOCK: 1
 Pieces
 *}
 -57%
@@ -452,7 +457,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 49
+IN STOCK: 45
 Pieces
 *}
 IN PROMOTION
@@ -474,10 +479,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-DAHUA | PROMOTIONS
-DAHUA SDT SERIES | EXTRA 10% AND QUANTITY DISCOUNTS
-CODE: DAHUA-EXTRA-10
-...
+UPS READY FOR DELIVERY GIVE AWAY...
+FREE SHIPPING!
+Choose a UPS in stock and we will pay for shipping!
+Continuity of service for your systems, ze...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -515,13 +520,8 @@ Shipping
 Payment
 Compare Now ( 0 )‎
 © 2025 | Powered by Calypso ( Atik Project )
-Postepay · Bank transfer · Cash on delivery
 ×
 Some text in the modal.
 Chiudi
 Aggiunta al Carrello
-This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find out more here .
-Accept
-
-×
-
+This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find ou

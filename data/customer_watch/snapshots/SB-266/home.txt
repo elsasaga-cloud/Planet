@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,44 +39,37 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-VAMI VMBF-51314 baterie, 16.08 kWh, LV
-37 893 Kč bez DPH
-45 850 Kč s DPH
-D-F13G Držák do racku pro TP-Link Fusion G+
-380 Kč bez DPH
-460 Kč s DPH
-Teltonika TeltoCharge redukce pro EVC Lite, vstup: EU Schuko, výstup: CEE 32A
-412 Kč bez DPH
-499 Kč s DPH
-Teltonika Security GSV0G, Univerzální komunikační rozhraní pro EZS s 4G Cat 1
-2 428 Kč bez DPH
-2 938 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1T47G3-LIU(4mm), 4Mpx, 4mm, ColorVu 3.0
-Hikvision IP bullet kamera DS-2CD2T43G2-4LI(2.8mm), 4Mpx, 2.8mm, 80m LED/IR, AcuSense
-MikroTik CLAIRÉ Multifunkční senzor kvality ovzduší, bílá
-1 667 Kč bez DPH
-2 017 Kč s DPH
-SanDisk Dash Cam High Endurance Micro SDHC 32GB
-595 Kč bez DPH
-720 Kč s DPH
-Teltonika WANPLEX SD-WAN bonding licence na 10 let
-829 Kč bez DPH
-1 003 Kč s DPH
-Teltonika TRB143 Průmyslová LTE Gateway Router, M-Bus, eSIM
-5 551 Kč bez DPH
-6 717 Kč s DPH
-MERCUSYS MD210 Video zvonek
-1 324 Kč bez DPH
-1 602 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý, 50 pack
-2 262 Kč bez DPH
-2 737 Kč s DPH
-MikroTik G1317-0600W Hot Swap napájecí DC/DC zdroj pro CRS320-8P-8B-4S+RM, 600W
-3 811 Kč bez DPH
-4 612 Kč s DPH
-Teltonika Security EXM800, Rozšiřující modul pro 8 zón
-533 Kč bez DPH
-645 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 0.5m, 50 pack
+2 538 Kč bez DPH
+3 071 Kč s DPH
+Teltonika TSW400 Průmyslový PoE switch bez managementu, 8x 2.5GbE, 8x PoE, 1x SFP+
+5 689 Kč bez DPH
+6 883 Kč s DPH
+Hikvision IP bullet kamera DS-2CD1067G3-LIU(2.8mm), 6Mpx, 2.8mm, ColorVu 3.0
+Hikvision IP turret hybrid kamera DS-2CD23123G2-LI2UY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
+Teltonika Telematics Tacho Cable PRO, Propojovací kabel k tachografu
+355 Kč bez DPH
+430 Kč s DPH
+WD Ultrastar DC HC555, 3.5", 18TB, SATA
+28 751 Kč bez DPH
+34 789 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 10m
+122 Kč bez DPH
+148 Kč s DPH
+Seagate HDD Exos M, 3.5", 32TB, SATA
+39 261 Kč bez DPH
+47 506 Kč s DPH
+Ubiquiti UniFi patch kabel, 3m, Cat5e, modrý, 10 pack
+1 328 Kč bez DPH
+1 607 Kč s DPH
+Hikvision IP bullet kamera DS-2CD1043G2-LIU(2.8mm)(BLACK), 4Mpx, 2.8mm, ColorVu, Černá
+Ubiquiti UniFi patch kabel, 5m, Cat5e, bílý
+176 Kč bez DPH
+213 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm), 4Mpx, 2.8mm
+MEAN WELL DDR-15L-24 Step-down měnič napětí DC/DC, 15W
+504 Kč bez DPH
+610 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

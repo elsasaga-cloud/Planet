@@ -1,4 +1,4 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
 Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/notices/28102
 Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/support/downloads/28101
 Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22 배포	https://iptime.com/notices/28060

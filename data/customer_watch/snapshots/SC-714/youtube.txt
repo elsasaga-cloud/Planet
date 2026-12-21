@@ -1,4 +1,4 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-21T09:13:38Z · HTTP 200
 2026-12-18T10:54:28+00:00	Системы безопасности в кинематографе ЧАСТЬ 1 | «Бегущий по лезвию» 🎬	https://www.youtube.com/shorts/42DBh00GuSw
 2026-12-17T12:55:15+00:00	Расширенные настройки вызывных панелей на примере Hikvision DS-KV8114T	https://www.youtube.com/watch?v=Pmy3rv7fNW4
 2026-12-16T10:07:23+00:00	Почему дешёвая камера не удешевляет видеонаблюдение?🤔	https://www.youtube.com/shorts/4_iOO-LcRe0

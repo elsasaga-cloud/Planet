@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Control remoto 4 botones 1832 / 1737 868 mhz, LANTEK SEN.443R
-$ 8 + IVA
-Sensor Exteriores QUAD PIR dual MW 30KG PET 868MHz, LANTEK SEN.89R
-$ 117 + IVA
+Cable de alarma 22/2 Solido CM CL2 1000FT Gris UL, VERTICAL 210-222SO/GY
+$ 66 + IVA
+Soporte pared sensores inalambricos techo, esquina o cielo, LANTEK SOP.302
+$ 2 + IVA
 OTROS
 ENERGIA
 Search
@@ -204,16 +204,30 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Patch cord fibra optica SC-SC OM3 multimodo aqua 3...
-$ 6 + IVA
+CONTROL DE ACCESO
+Soporte en GZ chapas magn?ticas con alarma sigue a...
+$ 28 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-CONTROL DE ACCESO
-Soporte L para chapas con cobertor h/afuera, LANTE...
-$ 12 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI de 1 m (3.28 ft), LANTEK TTHDMI1M
+$ 5 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 5 mts cobre macho a macho, ...
+$ 11 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+ESTRUCTURADO , GABINETES Y RACKS
+Soportes de montaje para Poste Gab.9U Exteriores K...
+$ 35 + IVA
 Añadir al carrito
 Compare
 Quick view
@@ -221,20 +235,6 @@ Add to wishlist
 ESTRUCTURADO , FIBRA OPTICA
 Adaptador FO monomodo/multimodo LC dúplex Unión ...
 $ 16 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ACCESORIOS CCTV
-Conector RG6 rosca, VERTICAL 083-1041/S
-$ 1 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-CONTROL DE ACCESO
-Soporte en L para chapas magn?ticas con zumbador N...
-$ 7 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -268,36 +268,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Protector de voltaje 12VDC Din Rail, LANTEK 12V SP...
-$ 24 + IVA
+Fuente 740w para RG-S5310-PoE, RUIJIE RG-PA1000I-P...
+$ 620 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 16 GE / Vlan, Loop prevention, Remote Boot,...
-$ 121 + IVA
+Switch Acceso L2 / 8 GE / 2 x SFP / PoE 125w V2 ra...
+$ 212 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch L3 NeverDie / 48 GE PoE / 4 x SFP+ / NO inc...
+$ 1,415 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch 8 GE PoE+ / 2GE + 1 SFP(combo) uplink, 120W...
+$ 83 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 SWITCHES
-Switch Acceso L2 / 24 GE / 4 SFP+, REYEE RG-NBS320...
-$ 365 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch 8 GE Administrable / Vlan, Loop prevention,...
-$ 36 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch 24 GE PoE+ / 2GE + 2SFP uplink, 370W 4KV Vl...
-$ 292 + IVA
+Consola KVM 17.3 8 Port CAT5 LCD KVM over IP Switc...
+$ 1,457 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

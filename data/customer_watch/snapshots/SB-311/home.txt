@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -615,8 +615,8 @@ Předchozí nejnižší cena: 196,63 Kč
 156,00 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
-Bude se televize vytvářet na míru?
-Společnost Google podala patentovou přihlášku týkající se koncepce vytváření individuálních video kanálů s využitím algoritmů umělé inteligence. Služba s názvem Google My Channel se na rozdíl od tradičních televizních a streamovacích platforem, kde si uživatel vybírá obsah z předem připravené knihovny, má umožnit generování obsahu přizpůsobeného konkrétnímu divákovi. Základem fungování bude kombinace mechanismů analýzy uživatelských preferencí, jazykových modelů a technologií generování obrazu ...
+Wi-Fi 8 – stabilnější připojení v přetížených sítích.
+Wi-Fi 8 je další generace bezdrátových sítí, vyvíjená v rámci projektu standardu IEEE 802.11bn. Jedním z jejích hlavních cílů je zlepšení spolehlivosti připojení v místech, kde síť současně využívá mnoho zařízení a kde se dosahy přístupových bodů překrývají. V kancelářské budově nebo bytovém domě může uživatel tuto změnu pocítit v podobě menších zpoždění a stabilnějšího přenosu v době největšího zatížení....
 Pokračovat ve čtení
-Devět kanálů RTV/SAT v jednom optickém vlákně.
-V hromadné instalaci RTV/SAT může jedna sada antén obsluhovat několik budov nebo schodišťových šachet. Na uvedeném schématu optický vysílač SIGNAL PRO TR-901 R69956 přenáší jedním monomodovým vláknem signály ze dvou satelitních pozic a signál televize a rozhlasu. Pasivní optický rozbočovač 1×4 A98864 rozděluje signál do čtyř větví. Na konci každé z
+TRISET-302 – praktické balení, snazší přeprava a odvíjení kabelu.
+Koaxiální kabel TRISET-302 Eca o délce 250 m (E1005_250) se dodává v praktickém kartonovém balení s cívkou. Toto řešení představuje pohodlnou alternativu k tradičním velkým cívkám o délce 500 m. Menší množství kabelu znamená nižší hmotnost celého balení, díky čemuž se snáze přenáší, přepravuje a skladuje. Balení bylo navrženo také s ohledem na pohodlí instalatéra. Cívka umístěná v krabici umožňuje pl

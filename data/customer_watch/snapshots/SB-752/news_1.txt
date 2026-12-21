@@ -1,4 +1,4 @@
-# SB-752 enika.cz · news_1 · https://www.enika.eu/articles/2/aktuality// · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-752 enika.cz · news_1 · https://www.enika.eu/articles/2/aktuality// · fetched 2026-12-21T09:13:38Z · HTTP 200
 News - Enika Nová Paka
 Contact us
 Load
@@ -140,6 +140,7 @@ Components
 Manufacturers
 Terms and conditions
 Protection of personal data
+Complaints Procedure
 Contact form for complaints/repairs
 Contract Withdrawal Form
 Remote Support
@@ -150,7 +151,6 @@ Careers
 Downloads
 Tutorials
 Customised development
-Search
 Media
 We support
 Take-back of old electrical equipment/batteries

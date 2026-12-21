@@ -1,4 +1,4 @@
-# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-21T09:13:38Z · HTTP 200
 2026-12-18T07:56:38+00:00	Terfi merkezi yarın devrede. Program nerede? | AeroDiagram	https://www.youtube.com/shorts/r69NGtM6JZE
 2026-12-15T06:00:39+00:00	Basamağı PLC Simulator ile test edin | AeroDiagram PLC 03	https://www.youtube.com/watch?v=l3rcodkm9II
 2026-12-12T14:00:45+00:00	Tag Table ve ilk Ladder basamağı | Adım Adım AeroDiagram 02	https://www.youtube.com/watch?v=MjcY6NNrxx0

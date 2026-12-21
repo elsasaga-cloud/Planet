@@ -1,4 +1,6 @@
-# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+Sun, 20 Dec 2026 02:13:48 +0000	How to Size Camera Power Supply for CCTV	https://worldstarsecuritycameras.com/how-to-size-camera-power-supply/
+Fri, 18 Dec 2026 02:20:31 +0000	Secure Wireless Access Points for Security Networks	https://worldstarsecuritycameras.com/secure-wireless-access-points-security-networks/
 Wed, 16 Dec 2026 02:14:27 +0000	How to Configure Camera Motion Zones Right	https://worldstarsecuritycameras.com/configure-camera-motion-zones/
 Mon, 14 Dec 2026 21:23:14 +0000	Lysora vs Ubiquiti UniFi: Which Network Gear Fits Your CCTV Jobs?	https://worldstarsecuritycameras.com/lysora-vs-ubiquiti/
 Mon, 14 Dec 2026 02:13:12 +0000	Office Security Example for a Safer Workplace	https://worldstarsecuritycameras.com/office-security-example/
@@ -7,5 +9,3 @@ Sat, 12 Dec 2026 02:13:55 +0000	Security Camera Placement Guide for Better Cover
 Thu, 10 Dec 2026 02:13:00 +0000	9 Essential Access Control Features That Matter	https://worldstarsecuritycameras.com/essential-access-control-features/
 Tue, 08 Dec 2026 02:13:24 +0000	How Many Cameras Per Switch? Size It Right	https://worldstarsecuritycameras.com/how-many-cameras-per-switch/
 Sun, 06 Dec 2026 02:20:41 +0000	Camera Installation Permits: What to Check	https://worldstarsecuritycameras.com/camera-installation-permits/
-Fri, 04 Dec 2026 02:22:08 +0000	How to Install Door Strikes for Access Control	https://worldstarsecuritycameras.com/how-to-install-door-strikes/
-Thu, 03 Dec 2026 18:46:11 +0000	Hikvision US Exit 2026: FCC Ban, NDAA, and Dealer Options	https://worldstarsecuritycameras.com/hikvision-us-exit-2026/

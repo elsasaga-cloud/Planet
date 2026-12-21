@@ -1,4 +1,4 @@
-# SA-001 Astel Digicom Electronics LLC（迪拜 Deira 卫星市场，线缆/光纤/FTTH 批发） · home · https://asteldigicom.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SA-001 Astel Digicom Electronics LLC（迪拜 Deira 卫星市场，线缆/光纤/FTTH 批发） · home · https://asteldigicom.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Astel Digicom I House of all kinds of cables and connectors
 The store will not work correctly when cookies are disabled.
 X
@@ -60,6 +60,7 @@ Solar Cables
 Electrical Cables All products
 Building and Panel Wires
 Multi Core Flexible Wires
+LV AC 0.6/1KV Armoured Cabble
 Bare Conductor Cables
 Aerial Bundle Cables
 MV Cables
@@ -113,17 +114,18 @@ WORLDWIDE DELIVERY
 ONE STOP SHOP
 FREE TECHNICAL SUPPORT
 New Products
+HOT
+ASTEL FTTH Wall Mount Fiber Optic Distribution Box – AST-FO-FDB-0208A
+HOT
+ASTEL IP65 Outdoor Wall Mount Fiber Optic Distribution Frame (ODF) – 24, 48 & 96 Fibers
+HOT
+ASTEL Indoor Wall Mount Fiber Optic Distribution Frame (ODF) – 24, 48 & 96 Fibers
 Industrial Gigabit Non-PoE Media Converter Switch – 1xRJ45 + 1xSFP
 HOT
 ASTEL 19-Inch Fixed Rack Mount Fiber Optic Patch Panel – 12, 24 & 48 Ports
-Deye 125kW Three-Phase High Voltage Hybrid Solar Inverter
-Deye 12kW Single-Phase Hybrid Solar Inverter
 Deye 80kW Three-Phase High-Voltage Hybrid Solar Inverter
 Deye Off Grid Single Phase LV 6.6 KW
-HOT
-ASTEL Gigabit Industrial Media Converter – Non-PoE, 1XRJ45 Ports Dual Fiber
-HOT
-ASTEL Gigabit Industrial Media Converter – Non-PoE, 4XRJ45 Ports Dual Fiber
+Deye 125kW Three-Phase High Voltage Hybrid Solar Inverter
 Best Sellers
 Video to Fiber Converter 4V1D 5MP
 HOT

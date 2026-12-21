@@ -1,88 +1,161 @@
-# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-12-20T08:27:23Z · HTTP 200
-Bilgi Merkezi | PCG Bilgisayar
-İçeriğe atla GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
-+90 216 441 0 724 [email protected]
-Ana Sayfa
-Ürünler GIGABYTE
-NVIDIA
-E-View
-Edge AI & Endüstriyel
-Kurumsal Hakkımızda
-Hizmetlerimiz
-Kalite Politikası
-KVKK Aydınlatma Metni
-Markalar
-Bilgi Merkezi Yapay Zeka
-Gigabyte Haberleri
-Ürün Duyuruları
-Teknoloji Makaleleri
-Veri Merkezi
-Destek Garanti Sorgula
-İletişim
-Ana Sayfa
-Ürünler GIGABYTE
-NVIDIA
-E-View
-Edge AI & Endüstriyel
-Kurumsal Hakkımızda
-Hizmetlerimiz
-Kalite Politikası
-KVKK Aydınlatma Metni
-Markalar
-Bilgi Merkezi Yapay Zeka
-Gigabyte Haberleri
-Ürün Duyuruları
-Teknoloji Makaleleri
-Veri Merkezi
-Destek Garanti Sorgula
-İletişim
-Teklif İste
-Bilgi Merkezi
-GIGABYTE AI TOP ATOM: Kişisel Yapay Zekâ Süper Bilgisayarı Dönemi Başlıyor
-Yapay zekâ projelerinin büyümesiyle birlikte geliştiriciler, veri bilimcileri ve araştırma ekipleri yalnızca bulut servislerine bağımlı çalışmak istemiyor. Büyük dil modelleri (LLM), RAG uygulamaları ve özel
-Makaleyi İncele »
-Direct Liquid Cooling (DLC) Nedir? Veri Merkezlerinde Sıvı Soğutma Teknolojisi
-Veri Merkezleri Yapay Zekâya Hazır mı? Yeni Nesil Soğutma Teknolojileri ve DLC’nin Yükselişi Doğrudan Sıvı Soğutma: Tasarımın İçinde Yer Alıyor, Sonradan Eklenmiyor Hava soğutmalı
-Makaleyi İncele »
-AI Factory Nedir? Yapay Zeka Fabrikaları Kurumları Nasıl Dönüştürüyor?
-Yapay Zekâ Çağının Yeni Veri Merkezi Yaklaşımı Yapay zekâ teknolojilerinin hızla gelişmesiyle birlikte veri merkezleri de dönüşüm geçiriyor. Geleneksel altyapılar artık yalnızca uygulama çalıştırmak ve
-Makaleyi İncele »
-GIGAPOD: AI ve HPC İçin Ölçeklenebilir Rack-Scale Altyapı Çözümleri
-Yüksek Performanslı GPU İşlem Gücüne Sahip Anahtar Teslim Yapay Zeka Veri Merkezini Hayata Geçirin GIGABYTE, teknoloji liderlerine yüksek performanslı GPU sunucuları üzerine kurulu süper bilgisayar
-Makaleyi İncele »
-Yapay Zeka İşlemlerinde GPU’lar Neden Avantajlı?
-Yapay Zeka İşlemlerinde GPU’lar Neden Avantajlı? Yapay zekâ teknolojileri son yıllarda büyük bir dönüşüm geçirirken, bu dönüşümün merkezinde yer alan en önemli donanım bileşenlerinden biri
-Makaleyi İncele »
-GIGABYTE NVIDIA HGX B200 Sunucuları: Yeni Nesil AI ve HPC Platformu
-GIGABYTE, NVIDIA HGX B200 Platformlu Yeni Sunucularını Tanıttı GIGABYTE’ın bir yan kuruluşu olan Giga Computing, NVIDIA HGX B200 platformunu kullanan yeni GIGABYTE G893 serisi sunucularını
-Makaleyi İncele »
-Projeniz için doğru donanımı birlikte seçelim
-Sunucu, GPU, iş istasyonu ve endüstriyel çözümler için uzman ekibimize ulaşın.
-Teklif İste →
-1998'den bu yana kurumlara ve bayilere sunucu, iş istasyonu, GPU ve endüstriyel bilişim çözümleri sunuyoruz.
-GIGABYTE Enterprise Türkiye Distribütörü · NVIDIA Compute Partner
-Ürünler
-GIGABYTE Enterprise
-NVIDIA
-E-View
-Edge AI & Endüstriyel
-Tüm markalar
+# SB-566 PCG Bilgisayar LTD.STI. · news_1 · https://pcgbilgisayar.com/haberler · fetched 2026-12-21T09:13:38Z · HTTP 200
+Bilgi Merkezi | PCG Bilgisayar İçeriğe atla Satış ve ön satış +90 216 441 0 724 · Pzt–Cum –Garanti sorgula ↗ (yeni sekmede açılır) Teknik servis Bayimiz olun Müşteri girişi ↗ (yeni sekmede açılır) TR EN
+Ürünler Ürün ara
+GPU sunucular 37
+Hızlı seçim 8 GPU 22 4 GPU 6 Intel Xeon 19 AMD EPYC 13 2U 14 4U 8
+Yeni modeller AI-AC-POD Intel Gaudi 3 AI-AC-POD NVIDIA HGX B200 AI-AC-POD NVIDIA HGX B300
+Rack ve HPC sunucular 64
+Hızlı seçim Intel Xeon 30 AMD EPYC 27 1U 27 2U 27 Çift işlemci 53 Tek işlemci 10
+Yeni modeller R283-Z92-AAV1 2U · Sunucu R283-Z92-AAJ1 2U · Sunucu R283-Z92-AAJ3 2U · Sunucu
+Edge sunucular 14
+Hızlı seçim AMD EPYC 7 Intel Xeon 6 2U 8 1U 3 GPU’suz 5 2 GPU 2
+Yeni modeller B353-C60-LAS1 3U · Blade DLC Sunucu B353-C60-AAS1 3U · Blade Sunucu R283-S90-AAJ1 2U · Sunucu
+Depolama sistemleri 16
+Hızlı seçim AMD EPYC 8 Intel Xeon 8 2U 13 4U 2 Çift işlemci 15 Tek işlemci 1
+Yeni modeller R283-Z92-AAJ1 2U · Sunucu R283-Z92-AAJ3 2U · Sunucu R283-S95-AAH1 2U · Sunucu
+İş istasyonları 9
+Hızlı seçim Intel Xeon W 2 Intel Core 2
+Yeni modeller W793-ZU0-LA71 Tower · GPU İş İstasyonu W773-W80-AAF1 Tower · GPU İş İstasyonu W753-W50-AA01 Tower · İş İstasyonu
+Sunucu anakartları 18
+Hızlı seçim Intel Xeon 11 AMD EPYC 7 Tek işlemci 11 Çift işlemci 7
+Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı
+NVIDIA GPU ve ağ ürünleri 19
+Alt kategoriler İş İstasyonu GPU Kartları 9 Network Kartları 5 Sunucu GPU Kartları 5
+Yeni modeller ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA ConnectX-6 Dx NVIDIA
+E-View 8
+Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
+Yeni modeller EVB-PB760N Mini PC · Mini PC EVS-7U-12B4N-2A 7U · 7U AMD EPYC Sunucu EVN-1U4S 1U · Network Appliance
+Endüstriyel ve edge AI 5
+Alt kategoriler Edge AI Çözümleri 4 Endüstriyel Çözümler 2
+Yeni modeller AIP-CR68 Box PC · Mega Edge M.2 Serisi Aetina AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi Box PC · AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi AEX-2UA1 2U · NVIDIA MGX Kısa Derinlikli Edge Sunucu
+Tüm GIGABYTE sunucular 92 Tüm ürünler 156
+Çözümler Tüm çözümler Yapay zeka altyapısı Sıvı ve daldırma soğutma HPC ve bilimsel hesaplama Sanallaştırma ve kurumsal altyapı Tasarım, simülasyon ve AI geliştirme Edge ve endüstriyel yapay zeka
+Markalar Tüm markalar ve yetkiler GIGABYTE NVIDIA E-View Aetina
+Bilgi Merkezi Tüm yazılar Yapay Zeka GIGABYTE Haberleri Ürün Duyuruları Teknoloji Makaleleri Veri Merkezi
+Kurumsal Şirket Hakkımızda Hizmetlerimiz Kalite politikası Kariyer Destek ve iş ortaklığı Teknik servis Garanti sorgula ↗ Müşteri girişi ↗ Bayimiz olun KVKK aydınlatma metni
+İletişim Satış sonrası Garanti sorgula ↗ (yeni sekmede açılır) Teknik servis Müşteri girişi ↗ (yeni sekmede açılır) Bayimiz olun TR EN
+Ürün ara /
+Teklif listesi 0
+Ürün ara Ara
+Tüm ürünlerde ara
+Aileyi seçin, ihtiyacı işaretleyin Tüm ürünler (156) →
+Sunucular GPU sunucular 37 Rack ve HPC sunucular 64 Edge sunucular 14 Depolama sistemleri 16 Tüm GIGABYTE sunucular 92 İş istasyonu ve bileşenler İş istasyonları 9 Sunucu anakartları 18 NVIDIA GPU ve ağ ürünleri 19 E-View ve endüstriyel E-View 8 Endüstriyel ve edge AI 5 GPU sunucular → Yapay zeka eğitimi ve çıkarımı için 8 GPU taban kartlı HGX/OAM sistemler ve PCIe GPU sunucular.
+GPU adedi 2 GPU 4 4 GPU 6 8 GPU 22 10 GPU 2
+İşlemci platformu Intel Xeon 19 AMD EPYC 13 NVIDIA Grace 1 AMD Instinct 1
+Kasa 2U 14 3U 1 4U 8 5U 5 8U 5 8OU 1
+Soğutma Hava soğutma 34 Sıvı soğutma (DLC) 2 Daldırma soğutma 1
+37 model Seçimi temizle Tüm modelleri listele
+Yeni modeller AI-AC-POD Intel Gaudi 3 AI-AC-POD NVIDIA HGX B200 AI-AC-POD NVIDIA HGX B300 G894-SG1-AAX1 8U · GPU Sunucu
+Rack ve HPC sunucular → Sanallaştırma, veritabanı ve HPC kümeleri için 1U ve 2U rack sunucular.
+İşlemci platformu Intel Xeon 30 AMD EPYC 27 AMD Ryzen 3 Ampere 2 NVIDIA Grace 1 AMD Instinct 1
+Kasa 1U 27 2U 27 3U 1 5U 4 8U 5
+İşlemci soketi Çift işlemci 53 Tek işlemci 10 4 işlemci 1
+GPU adedi GPU’suz 9 1 GPU 4 2 GPU 4 4 GPU 2 8 GPU 10
+64 model Seçimi temizle Tüm modelleri listele
+Yeni modeller R283-Z92-AAV1 2U · Sunucu R283-Z92-AAJ1 2U · Sunucu R283-Z92-AAJ3 2U · Sunucu R183-Z92-AAV3 1U · Sunucu
+Edge sunucular → Kısa derinlikli, saha ve şube ortamları için edge sunucular.
+İşlemci platformu AMD EPYC 7 Intel Xeon 6 AMD Ryzen 4
+Kasa 1U 3 2U 8 3U 3
+GPU adedi GPU’suz 5 2 GPU 2
+Soğutma Hava soğutma 9 Sıvı soğutma (DLC) 1
+14 model Seçimi temizle Tüm modelleri listele
+Yeni modeller B353-C60-LAS1 3U · Blade DLC Sunucu B353-C60-AAS1 3U · Blade Sunucu R283-S90-AAJ1 2U · Sunucu B343-C40-AAJ3 3U · Edge Sunucu
+Depolama sistemleri → Yüksek kapasiteli NVMe ve SAS depolama sunucuları.
+İşlemci platformu AMD EPYC 8 Intel Xeon 8
+Kasa 1U 1 2U 13 4U 2
+İşlemci soketi Çift işlemci 15 Tek işlemci 1
+16 model Seçimi temizle Tüm modelleri listele
+Yeni modeller R283-Z92-AAJ1 2U · Sunucu R283-Z92-AAJ3 2U · Sunucu R283-S95-AAH1 2U · Sunucu R283-S92-AAJ2 2U · Sunucu
+İş istasyonları → Tasarım, simülasyon ve yerel yapay zeka için GPU iş istasyonları.
+İşlemci platformu Intel Xeon W 2 Intel Core 2 AMD EPYC 1 Intel Xeon 1 AMD Ryzen 1 NVIDIA Grace 1
+9 model Seçimi temizle Tüm modelleri listele
+Yeni modeller W793-ZU0-LA71 Tower · GPU İş İstasyonu W773-W80-AAF1 Tower · GPU İş İstasyonu W753-W50-AA01 Tower · İş İstasyonu W533-W30-AA01 Tower · İş İstasyonu
+Sunucu anakartları → AMD, Intel ve Ampere platformları için GIGABYTE sunucu anakartları.
+İşlemci platformu Intel Xeon 11 AMD EPYC 7
+İşlemci soketi Tek işlemci 11 Çift işlemci 7
+18 model Seçimi temizle Tüm modelleri listele
+Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı MZ73-LM0 Sunucu Anakartı
+NVIDIA GPU ve ağ ürünleri → Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
+Alt kategoriler İş İstasyonu GPU Kartları 9 Network Kartları 5 Sunucu GPU Kartları 5
+GPU mimarisi NVIDIA Ampere 5 NVIDIA Ada Lovelace 4 NVIDIA Blackwell 2 NVIDIA Hopper 1
+GPU belleği 6 GB 1 12 GB 1 16 GB 1 20 GB 2 24 GB 2 32 GB 2 48 GB 2 96 GB 1 141 GB 1
+Soğutma Aktif (fanlı) 9 Pasif (fansız) 3
+19 model Seçimi temizle Tüm modelleri listele
+Yeni modeller ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA ConnectX-6 Dx NVIDIA ConnectX-6 Lx NVIDIA
+E-View → E-View iş istasyonları, mini PC, sunucu ve ağ cihazları.
+Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
+Kasa Mini PC 3 1U 2 7U 1 Tower 1 4U 1
+İşlemci platformu Intel Core 3 Intel Xeon 2 AMD EPYC 1 AMD Ryzen 1 Intel N 1
+8 model Seçimi temizle Tüm modelleri listele
+Yeni modeller EVB-PB760N Mini PC · Mini PC EVS-7U-12B4N-2A 7U · 7U AMD EPYC Sunucu EVN-1U4S 1U · Network Appliance EVW-AM5120 Tower · İş İstasyonu
+Endüstriyel ve edge AI → Aetina edge AI sistemleri, endüstriyel box PC ve MXM grafik.
+Alt kategoriler Edge AI Çözümleri 4 Endüstriyel Çözümler 2
+Yapay zeka platformu Hailo-8 M.2 1 M.2 AI hızlandırıcı 1 NVIDIA MGX 1 MXM GPU 1
+Kasa Box PC 3 2U 1
+5 model Seçimi temizle Tüm modelleri listele
+Yeni modeller AIP-CR68 Box PC · Mega Edge M.2 Serisi Aetina AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi Box PC · AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi AEX-2UA1 2U · NVIDIA MGX Kısa Derinlikli Edge Sunucu AIP-SQ67 Box PC · MegaEdge MXM Serisi
+Öne çıkan model G894 G894-SD3-AAX7 8U · GPU Sunucu
+2× Intel Xeon 6500 / Intel Xeon 6700 8 GPU
+Detaylar + Teklif listesi
+Öne çıkan model R283 R283-Z92-AAV1 2U · Sunucu
+2× AMD EPYC / AMD EPYC 9004 Hava
+Detaylar + Teklif listesi
+Öne çıkan model E283 E283-Z90-AAV1 2U · Edge Sunucu
+2× AMD EPYC 9004 / AMD EPYC 9005 24
+Detaylar + Teklif listesi
+Öne çıkan model S453 S453-S70-AAV1 4U · Depolama Sunucusu
+2× Intel Xeon Scalable 4th Gen / Intel Xeon Scalable 5th Gen Yok
+Detaylar + Teklif listesi
+Öne çıkan model W793 W793-ZU0-LA71 Tower · GPU İş İstasyonu
+AMD EPYC / AMD EPYC 9004 12
+Detaylar + Teklif listesi
+Ailedeki en yeni model MZ73 MD25-CG0 Sunucu Anakartı
+AMD EPYC / AMD EPYC 9006 16
+Detaylar + Teklif listesi
+Öne çıkan model CX8 ConnectX-8 SuperNIC
+800 Gb/sn'ye kadar PCIe Gen6
+Detaylar + Teklif listesi
+Ailedeki en yeni model EVW EVB-PB760N Mini PC · Mini PC
+Intel Core / Intel Core i3 2
+Detaylar + Teklif listesi
+Ailedeki en yeni model AI AIP-CR68 Box PC · Mega Edge M.2 Serisi
+Intel Core i5 / Intel Core i7 Pasif soğutma (fansız)
+Detaylar + Teklif listesi
+Çözümler
+İş yüküne göre doğru altyapı
+Tüm çözümler (6) →
+Yapay zeka altyapısı HGX GPU sunuculardan GIGAPOD raf ölçeğine G894 · G593 · GIGAPOD Sıvı ve daldırma soğutma DLC ve daldırma soğutmalı GPU ve blade sunucular G593 · G293 · B353 HPC ve bilimsel hesaplama Simülasyon, analiz ve araştırma kümeleri R283 · H223 · R2A3 Sanallaştırma ve kurumsal altyapı Sanallaştırma, veritabanı, depolama ve şube altyapısı R283 · S463 · E163 Tasarım, simülasyon ve AI geliştirme CAD, render, CAE ve masaüstünde model geliştirme W793 · W775 · W773 Edge ve endüstriyel yapay zeka Verinin üretildiği noktada gerçek zamanlı çıkarım Aetina · E263 · E283
+Proje danışmanlığı İş yükünüzü anlatın, uygun mimariyi birlikte belirleyelim. GPU sayısı, soğutma, güç ve ağ ihtiyacını ön satış aşamasında birlikte netleştiriyoruz.
+Satış ve ön satış +90 216 441 0 724 Uzmanımıza danışın
+Markalar ve yetkiler
+Distribütörü ve iş ortağı olduğumuz markalar
+Tüm markalar ve yetkiler →
+Enterprise Türkiye Distribütörü Sunucu, iş istasyonu, anakart ve raf ölçeğinde GIGAPOD çözümleri.
+Ürünler 117 → Marka ve yetki bilgisi →
+Preferred Partner · Compute Partner Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
+Ürünler 19 → Marka ve yetki bilgisi →
+Intel Intel Partner – Solution Integrator Intel Xeon işlemcili sunucu ve iş istasyonu çözümlerinin projelere entegrasyonu.
+Intel Xeon işlemcili ürünler 64 → Marka ve yetki bilgisi →
+PCG markası PCG markası iş istasyonları, mini PC, sunucu ve ağ cihazları.
+Ürünler 8 → Marka ve yetki bilgisi →
+Türkiye Nurture Partner Endüstriyel ve edge yapay zeka sistemleri.
+Ürünler 4 → Marka ve yetki bilgisi →
+Projeniz için hangi markanın uygun olduğundan emin değil misiniz? Uzmanımıza danışın
+Kategoriler Yapay Zeka Eğitim, çıkarım ve AI altyapısı 4 GIGABYTE Haberleri Yeni ürünler ve duyurular 3 Ürün Duyuruları Yeni model duyuruları 3 Teknoloji Makaleleri Kavramlar ve karşılaştırmalar 3 Veri Merkezi Soğutma, güç ve raf tasarımı 2 Tüm yazılar (8) →
+Bilgi merkezinde ara
+Son yazılar Veri Merkezi · 18 Eylül 2026 · 10 dk Direct Liquid Cooling (DLC) Nedir? Veri Merkezlerinde Sıvı Soğutma Teknolojisi Yapay Zeka · 18 Eylül 2026 · 7 dk AI Factory Nedir? Yapay Zeka Fabrikaları Kurumları Nasıl Dönüştürüyor? GIGABYTE Haberleri · 17 Eylül 2026 · 6 dk GIGAPOD: AI ve HPC İçin Ölçeklenebilir Rack-Scale Altyapı Çözümleri Yapay Zeka · 13 Aralık 2023 · 6 dk Yapay Zeka İşlemlerinde GPU’lar Neden Avantajlı? GIGABYTE Haberleri · 27 Kasım 2022 · 6 dk GIGABYTE NVIDIA HGX B200 Sunucuları: Yeni Nesil AI ve HPC Platformu
+Öne çıkan yazı GIGABYTE HABERLERİ · 24 Eylül 2026 GIGABYTE AI TOP ATOM: Kişisel Yapay Zeka Süper Bilgisayarı Dönemi Başlıyor Yapay zeka projelerinin büyümesiyle birlikte geliştiriciler, veri bilimcileri ve araştırma ekipleri yalnızca bulut servislerine bağımlı çalışmak istemiyor. Büyük…
+Yazıyı okuyun · 9 dk
 Kurumsal
-Hakkımızda
-Hizmetlerimiz
-Kalite Politikası
-Kariyer
-Bilgi Merkezi
-İletişim
-Destek
-Garanti Sorgula
-İletişim
-Adres Baltacı Mehmet Paşa Sok. No:4
-Moment İstanbul B Blok D:77
-Soğanlık, 34880 Kartal / İstanbul
-Telefon +90 216 441 0 724
-+90 546 292 0 724
-E-posta [email protected]
-[email protected]
-Saat Pazartesi – Cuma,  –
-© 2026 PCG Bilgisayar Sist. Paz. San. ve Tic. Ltd. Şti. · Tüm hakları saklıdır. KVKK Aydınlatma Metni · Gizlilik Politikası
+1998'den beri kurumsal donanımda tercih edilen teknoloji PCG Bilgisayar; GIGABYTE Enterprise Türkiye distribütörü, NVIDIA Preferred Partner ve Compute Partner olarak yapay zeka, HPC ve veri merkezi projelerinde kurumlarla çalışır.
+1998 Kuruluş
+156 Katalogdaki model
+5 Marka ve iş ortağı
+Şirket Hakkımızda 1998'den bugüne PCG Hizmetlerimiz Ön satış, kurulum ve entegrasyon Kalite politikası Süreçlerimiz ve taahhütlerimiz Kariyer Bizimle çalışın
+Destek ve iş ortaklığı Teknik servis Servis başvurusu ve süreç Garanti sorgula ↗ Seri numarasıyla, servis portalında Müşteri girişi ↗ Sözleşmeli müşteri portalı Bayimiz olun Bayi ve sistem entegratörleri
+KVKK aydınlatma metni
+İletişim PCG Bilgisayar Moment İstanbul B Blok D:77
+Soğanlık, Kartal / İstanbul Yol tarifi al ↗ +90 216 441 0 724 +90 546 292 0 724 [email protected] Pazartesi – Cuma  –
+İletişim sayfası
+Bilgi merkezi
+Yapay zeka, veri

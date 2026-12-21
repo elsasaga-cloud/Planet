@@ -1,4 +1,4 @@
-# SB-507 fibreoptic.com.au · sitemap · https://www.fibreoptic.com.au/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-507 fibreoptic.com.au · sitemap · https://www.fibreoptic.com.au/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
 2025-08-26	https://www.fibreoptic.com.au/privacy-notice
 2025-08-26	https://www.fibreoptic.com.au/about-us/the-fos-difference
 2025-08-26	https://www.fibreoptic.com.au/sustainability

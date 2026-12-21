@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,43 +291,47 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-TotoLink P100
-6,15 zł z VAT
-12,00 zł
-5,00 zł netto
+Wavearena ANT57-SA90-17
+184,50 zł z VAT
+222,63 zł
+150,00 zł netto
 szt
-Najniższa cena z 30 dni: 12,00 zł
-Grandstream GWN7052
-195,57 zł z VAT
-243,58 zł
-159,00 zł netto
-szt
-Najniższa cena z 30 dni: 243,58 zł
-Daszek Orno OR-Dom-RL-901DN/G
-55,35 zł z VAT
-61,49 zł
-45,00 zł netto
-szt
-Najniższa cena z 30 dni: 61,49 zł
-TornadoBox 18 dBi (mmcx)
-104,55 zł z VAT
-147,60 zł
-85,00 zł netto
-szt
-Najniższa cena z 30 dni: 147,60 zł
-Uchwyt kablowy KP10/10, na przewód płaski 10x10 mm
-2,34 zł z VAT
-8,61 zł
-1,90 zł netto
-szt
-Najniższa cena z 30 dni: 8,61 zł
+Najniższa cena z 30 dni: 222,63 zł
 WYPRZEDAŻ
-Grandstream HT881 analogowa bramka FXO
-699,87 zł z VAT
-991,26 zł
-569,00 zł netto
+MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
+564,57 zł z VAT
+629,98 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 991,26 zł
+Najniższa cena z 30 dni: 629,98 zł
+WYPRZEDAŻ
+IP-COM Pro-S8-150W
+564,57 zł z VAT
+629,70 zł
+459,00 zł netto
+szt
+Najniższa cena z 30 dni: 629,70 zł
+WYPRZEDAŻ
+MikroTik RB5009UPr+S+OUT
+1 105,77 zł z VAT
+1 265,49 zł
+899,00 zł netto
+szt
+Najniższa cena z 30 dni: 1 265,49 zł
+WYPRZEDAŻ
+Przetwornica 24V-48V 200W 4.2A, SD-200B-48
+246,00 zł z VAT
+335,79 zł
+200,00 zł netto
+szt
+Najniższa cena z 30 dni: 335,79 zł
+WYPRZEDAŻ
+Mufa światłowodowa nasłupowa FDB-0224G-E, 2 wejścia, 24 wyjścia
+43,05 zł z VAT
+82,50 zł
+35,00 zł netto
+szt
+Najniższa cena z 30 dni: 82,50 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -377,17 +381,11 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Cudy BU530
-14,76 zł z VAT
-16,87 zł
-12,00 zł netto
+Tenda CP6 obrotowa kamera do monitoringu domowego
+79,40 zł z VAT
+64,55 zł netto
 more
-Najniższa cena z 30 dni: 20,75 zł
 WYSYŁKA
 Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
 Koszty przesyłki:
-DHL: od 13 PLN (netto)
-FedEx: od 14.90 PLN (netto)
-Paczkomat: od 14 PLN (netto)
-Poczta: zgodnie z cennikiem
-Zlokalizuj przes
+DHL

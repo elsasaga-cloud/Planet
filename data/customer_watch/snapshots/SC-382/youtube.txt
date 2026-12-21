@@ -1,4 +1,5 @@
-# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-21T09:13:38Z · HTTP 200
+2026-12-21T07:28:41+00:00	Dahua Airshield — Video Verification Accuracy	https://www.youtube.com/watch?v=WIeTI3KWhtU
 2026-12-15T07:36:13+00:00	OPTEX & IDS | Advanced Indoor and Outdoor Security Detection Solutions	https://www.youtube.com/watch?v=aS3D41TvvqQ
 2026-12-08T06:55:55+00:00	Paradox M25 Overview | Connecting Devices, Features & Systems	https://www.youtube.com/watch?v=cRKIdfsp9M8
 2026-12-02T07:21:36+00:00	Ajax intrusion detectors. Your protection in an imperfect world	https://www.youtube.com/watch?v=IItAEetJ5y0
@@ -13,4 +14,3 @@
 2026-09-29T06:36:59+00:00	Discover the WIZORD Range | Reliable Electric Fencing Solutions	https://www.youtube.com/watch?v=qL91WTNCH9o
 2026-09-28T07:00:20+00:00	The Nemtek Client Day held on 22 September 2026	https://www.youtube.com/watch?v=dmpgILEf5Mw
 2026-09-21T12:17:31+00:00	How a Nemtek 3-Way Gate Contact Electrifies a Sliding Gate	https://www.youtube.com/watch?v=rsmi-8E4nmw
-2026-09-14T09:52:33+00:00	How to Wire a Nemtek Security Electric Fence in Series	https://www.youtube.com/watch?v=5iL8rWXoxOs

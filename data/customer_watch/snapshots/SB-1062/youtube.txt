@@ -1,4 +1,5 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-21T09:13:38Z · HTTP 200
+2026-12-21T01:46:53+00:00	Odoo 20 CRM Unlocked for Aussie SMEs	https://www.youtube.com/watch?v=iIs42w2-hA8
 2026-12-18T21:05:37+00:00	Odoo Planning: Schedules, Shifts & Routes in One App	https://www.youtube.com/watch?v=lS0chELne14
 2026-12-18T15:55:38+00:00	Webinaire - RH 360° : du recrutement à la gestion quotidienne pour une boite internationale	https://www.youtube.com/watch?v=Biyk6j0wNrE
 2026-12-18T14:07:17+00:00	Webinar - Il programma Partner: vantaggi, collaborazioni, requisiti	https://www.youtube.com/watch?v=ECY5Pw_jnxg
@@ -13,4 +14,3 @@
 2026-12-17T11:20:39+00:00	Odoo Insider - Live Q&A - Last 2026 session with Antoine🕺🏻	https://www.youtube.com/watch?v=-FItVtcI4ss
 2026-12-16T20:10:29+00:00	Webinar - Reinvent Your Accounting Firm and Manage Your Client Portfolio with Odoo 20	https://www.youtube.com/watch?v=PAqBiRBhRcg
 2026-12-16T10:40:10+00:00	Webinaire - Gérez votre flotte de véhicules avec Odoo 20 🛻	https://www.youtube.com/watch?v=sBpXPPqtuSU
-2026-12-16T10:39:28+00:00	Odoo Deep Dive: KI	https://www.youtube.com/watch?v=KsKGWCBG1bI

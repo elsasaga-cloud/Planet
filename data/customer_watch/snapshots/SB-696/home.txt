@@ -1,32 +1,72 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-20T08:27:23Z · HTTP 200
-Home - Aironix Systems Skip to content
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+Home - Aironix Systems Accessibility menu Accessibility
+× Close the accessibility menu
+A- Smaller text 100% A+ Larger text
+High contrast Light background Grayscale Highlight links Readable font Stop animations Reset settings Accessibility statement Accessibility menu by DreamFast Studio (Opens in a new tab)
+Skip to content
 Home
+Blog
+About Us
+Partners
 News
 Products Embedded systems
-Industrial Motherboards
-Industrial Panel PCs & Rugged Displays
 Embedded Fanless Systems Edge AI & GPU Systems
+Edge AI Servers
 Expandable Fanless Systems
 High-Performance Fanless Systems
 In-Vehicle & Railway Computers
+Industrial IoT Gateways
 Robotics & AMR
+Rackmount Industrial PCs
 Ultra-Compact Fanless PCs
-Rugged Systems
-Medical Products
-Military Products & Solutions
-Dynamic RAM
-Embedded Storage
-Servers
-Servers And Boards
-SSD’s And Memory Modules
-SST MIL-STD
-Water proof
-Rugged Tablet PCs
+Industrial Computers Industrial Computer Chassis
+Industrial Motherboards ATX Motherboards
+ATX Servers
+COM Express (COM-EX)
+COM-HPC Server
+Embedded CPU Boards
+MicroATX Motherboards
+Mini-ITX Motherboards
+Passive Backplanes
+PC/104 CPU Boards & I/O Modules
+Single-Board Computer (SBC)
+System on Module (SoM)
+Rackmount Servers Rugged & Defense Servers
+Edge & Industrial Servers
+Storage Servers Storage Server Systems
+Storage Server Chassis
+GPU Servers
+Industrial Panel PCs & Rugged Displays
+Industrial Displays & Monitors Barebone Appliances
+High-Brightness / Outdoor Displays
+Marine Displays
+Medical Displays & Monitors
+MIL-STD / Defense Displays
+Open-Frame Displays
+Rack LCD Console Drawer
+Stainless-Steel / Washdown Displays
+Standard Industrial Displays
 Water Proof monitors
-Partners
-Blog
-About Us
+Industrial Panel PCs & HMIs Aluminum Bezel Panel PCs
+Defense / MIL-STD Panel PCs
+Explosion-Proof / ATEX Panel PCs
+High-Brightness / Outdoor Panel PCs
+Marine Panel PCs
+Medical Panel PCs & HMIs
+Rugged Steel / SECC Panel PCs
+Stainless-Steel / Full Washdown Panel PCs
+Standard Industrial Panel PCs
+Vehicle-Mount Panel PCs
+Portable PCs
+Rugged Systems Ground Control Stations
+Rugged Laptops
+Rugged Tablet PCs
+Rugged Touch Screens
+Military Products Avionics
+Ground & Naval
 Contact Us
+Accessibility Statement
+Privacy Policy
 Search
 Search products Search Close search
 Technology that works where you do.
@@ -50,28 +90,28 @@ At Aironix, innovation drives everything we do. We continuously pursue ambitious
 Customer Service
 Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer’s unique needs.
 Our Latest Products
-RTP-1000
-The Vecow RTP-1000 is a 10.1-inch IP67 and MIL-STD-810H rugged tablet powered by the 13th Gen
-Read more : RTP-1000
-UWD-1000 Series
-The Vecow UWD-1000 Series is an ultra-wide, sunlight-readable industrial display family in 37", 43"
-Read more : UWD-1000 Series
-MTD-6000 Series
-The Vecow MTD-6000 Series is an industrial multi-touch display family in 15" to 24" sizes with
-Read more : MTD-6000 Series
-MTC-1010W
-The Vecow MTC-1010W is a fanless 10.1-inch open frame multi-touch computer powered by the Intel
-Read more : MTC-1010W
+VMC Defence Panel PC Series
+The Winmate VMC Defence Panel PC Series is a family of rugged vehicle-mounted computers for onboard
+Read more : VMC Defence Panel PC Series
+G-WIN Defence Panel PC Series
+The Winmate G-WIN Defence Panel PC Series provides compact, rugged integrated computing for fixed
+Read more : G-WIN Defence Panel PC Series
+Defence Console Rack Panel PC Series
+The Winmate Defence Console Rack Panel PC Series integrates computing and display in a rack or
+Read more : Defence Console Rack Panel PC Series
+Shelby 1U PQC Gateway
+The Elgens Shelby 1U PQC Gateway is a quantum-safe network security gateway that adds post-quantum
+Read more : Shelby 1U PQC Gateway
 All Products
 Partners
 We provide system solutions for ground, airborne, naval, medical, test, telecom and industrial requirements.
 Diagnostic testing is performed on integrated products and test reports issued.
 Our Blog
+Aironix Sales VP Shiri Amzaleg: Powering Israel’s Defense and Infrastructure
+At the 14th Israel Infrastructure and Industry Conference, Aironix VP of Sales and Business Development Shiri Amzaleg spoke with SUPERLIFE about rugged computing, defense projects, the AI-driven memory shortage and the sense of mission behind her work.
+Read More »
 Drones and Autonomous Vehicles in Israel: How Aironix Helps
 Israel is one of the world's leading centers for drones and autonomous vehicles. This article looks at how the sector grew, where it is heading, and how Aironix supports it with rugged computing, control and networking from leading vendors.
-Read More »
-Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing
-Rugged computing, operational resilience and intelligence at the edge The defense sector is undergoing a profound technological transformation. Modern military and security operations increasingly depend on reliable computing infrastructure capable of operating in challenging environments, supporting real-time information processing and
 Read More »
 More Articles
 About

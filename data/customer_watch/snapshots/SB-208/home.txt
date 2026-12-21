@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-21T09:13:38Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,42 +66,45 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Ethernetkaapeli slim 3.6mm Cat6 U/UTP musta 3m
-Erikoisohut, halkaisijaltaan 3.6mm Cat6 ethernet kaapeli
-Kuparia, AWG...
-5,90 €
-Navilock NL-60561M Dualfeed Multi GNSS BEIDOU GALILEO GLONASS GPS TNC -liitäntään aktiiviantenni
-Navilock NL-60561M Dualfeed...
-188,00 €
-Kahden tietokonenäytön teline, 17–32" alumiinia, litteät ja kaarevat näytöt
-Kiinnitä kaksi televisiota tai tietokonenäyttöäsi suoraan...
-137,00 €
-M8-liitin A-koodattu 4-nastainen urosliitin ruuvikiinnitykseen
-Tätä Delockin liitintä voidaan käyttää kaapelin liittämiseen ruuviliittimellä M8-liittimeen, esim. koneenohjausta...
-8,80 €
-27" HP 727pk Series 7 Pro UHD IPS HDMI+DP+TB4
-Luo vaikuttavia töitä todenmukaisella kuvan selkeydellä. 27 tuuman HP 4K...
-740,00 €
-Delock Keystone RJ45 liitin LSA Cat.6A työkaluton oranssi 10kpl
-Näitä Delockin Keystone-moduuleja voidaan käyttää verkkokaapeleiden...
-37,00 €
-Mapin selkätarra/monikäyttötarra A4 (800 kpl), 192 x 34 mm, valkoinen
-Monikäyttötarra A4 (800 kpl), 192 x 34 mm, valkoinen...
-34,90 €
-HP 201X CF401X cyan laserkasetti
-HP 201X - Sinivihreä - alkuperäinen - väriainekasetti ( CF401X )
-YhteensopivaYhteensopivuus:: HP...
-170,00 €
-Coreparts monitori, tulostin tietokone 48W 12V 4A (5.5*2.5) laturi
-Näyttöjen, tulostimien ja joidenkin HP pöytätietokoneiden virtalähde
-Sopii...
-29,00 €
+Uusiotietokone DELL Precision 3260 COMPACT I5-13500 / 16GB / 256SSD / W11P
+Upcycle laatuluokitus A: Kahden vuoden nouto-korjaus-palautustakuu Tuotteessa...
+640,00 €
+USB 2.0 A/V video- ja audiokaappari, USB-A - 3x RCA + S-Video
+Digitalisoi muistosi vanhoilta analogisilta videonauhoilta helposti...
+22,90 €
+Saatavilla 3 kpl
+Neomounts by Newstar NOTEBOOK-D100 kannettavan pöytäteline
+Neomounts by Newstar kannettavan tietokoneen pöytäteline, malli...
+110,00 €
+MADBOY TUBE-022 KAHDEN MIKROFONIN SETTI
+Kahden mikrofonin setti
+MadBoy TUBE-022 pakkaus ratkaisee kerralla kahden...
+29,90 €
+Saatavilla 1 kpl
+Ethernetkaapeli Cat.6 U/UTP, EconLine, 100m
+Taloudellinen versio Ethernet Cat 6 23 AWG -kaapelista on jaettu neljään suojattuun...
+37,90 €
+Saatavilla 1 kpl
+FTTH-liitäntärasia, 1x LCD/APC, 60 m liitäntäkaapelilla
+FTTH-asennussarja...
+32,90 €
+HP 207A (W2211A) cyan laserkasetti
+Kuvaus: HP 207A - sinivihreä - alkuperäinen - LaserJet - väriainekasetti
+Tuotto: Jopa...
+106,00 €
+Epson 102 EcoTank keltainenväri
+Epson 102 - 70 ml - keltainen - alkuperäinen - mustesäiliö Yhteensopivuus: Epson EcoTank ET-15000, ET-15000 All-in-One Supertank Printer, ET-2700, ET-2750, ET-2750U, ET-2751, ET-2756, ET-2850, ET-2851, ET-2856, ET-3700, ET-3750, ET-3850, ET-4750, ET-4750...
+14,00 €
+Saatavilla 2 kpl
+Delock RJ45 Cat.6 kaapeli riviliitinadapterilla 30 cm 2-osainen
+RJ45 kaapeli Cat.6 pistoke riviliitinadapterilla 30 cm 2-osainen...
+8,00 €
+Saatavilla 2 kpl
 Triosoft kivijalkamyymälä
 Rautatienkatu 19
 33100 Tampere
 Avoinna
 ma-pe 9.00-17.00
-Avaamme to 10.12 poikkeuksellisesti klo. 12. Olemme auki klo. 18.00 asti
 Yhteystiedot
 puh. 044 0272077
 myynti@triosoft.fi

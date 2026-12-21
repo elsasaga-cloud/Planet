@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -148,14 +148,14 @@ Sold Out
 판매가 : 81,800원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC4000C 10G 관리형 L2 스위치 (1Gbps TP 8포트/1G SFP 24슬롯/10G SFP 4슬롯)
-상품요약정보 : 1Gbps TP 8포트(콤보 1~8) / 4k VLAN entries / 440(W) x 280(D) x 44(H)mm
-판매가 : 801,900원
-LIKE IT ! 0
-Sold Out
 솔텍 SFC200-SCM/I 100Mbps 이더넷 광컨버터 (전원내장형)
 상품요약정보 : 100Mbps 이더넷 광컨버터, 10/100Mbps-TX to 100Mbps-FX
 판매가 : 91,300원
+LIKE IT ! 0
+Sold Out
+솔텍 SFC4000C 10G 관리형 L2 스위치 (1Gbps TP 8포트/1G SFP 24슬롯/10G SFP 4슬롯)
+상품요약정보 : 1Gbps TP 8포트(콤보 1~8) / 4k VLAN entries / 440(W) x 280(D) x 44(H)mm
+판매가 : 801,900원
 LIKE IT ! 0
 Sold Out
 SFC300-SCM2 산업용 멀티모드 광 2포트 TP 4포트 스위칭허브
@@ -163,26 +163,14 @@ SFC300-SCM2 산업용 멀티모드 광 2포트 TP 4포트 스위칭허브
 판매가 : 222,200원
 LIKE IT ! 0
 Sold Out
-(솔메이트 SOLmate 전용) 900μm 패치코드용 SC 광커넥터 10개 Single
-상품요약정보 : SOL-SCU-24(UPC) / SOL-SCA-24(APC)
-소비자가 : 26,400원
-판매가 : 26,400원
+[TP-Link] 티피링크 EAP613 WiFi6 AX1800 듀얼밴드 무선 AP
+상품요약정보 : IEEE 802.11a/b/g/n/ac/ax | 듀얼 밴드 | 최대 1.8Gbps 지원 | MIMO | 1 x 1G PoE+ 포트 | 2 x 4/5dBi 내장 Omni 안테나 | PoE+ 용량 : 11W | Mesh, Omada SDN 통합 관리 | 전원 어댑터 미포함
+판매가 : 129,000원
 LIKE IT ! 0
 Sold Out
 SFP-SM20 광모듈 미니지빅 싱글모드
 상품요약정보 : 100Mbps, Single-mode, 20km,1310nm, LC
 판매가 : 19,300원
-LIKE IT ! 0
-Sold Out
-솔텍 SFC501G 1Gbps PoE 인젝터
-상품요약정보 : PoE Max. 60W / PoE 전송거리 Max. 100m /63(W) x 139(D) x 32(H)mm
-판매가 : 33,000원
-LIKE IT ! 0
-Sold Out
-슈미트햄머 NS NSR GS GSR NR 기록지 종이 5개1묶음
-상품요약정보 : 슈미트햄머 NS NSR GS GSR NR 기록지 종이 5개1묶음
-소비자가 : 60,000원
-판매가 : 56,600원
 LIKE IT ! 0
 Sold Out
 SOLTECH-2600 V3 기가비트 스위칭허브 24포트+ 2 SFP
@@ -193,6 +181,18 @@ Sold Out
 솔텍 SFC200-SCM 멀티모드 100Mbps 광컨버터
 상품요약정보 : 멀티모드, 2km, 1310nm, SC 커넥터 / 71(W) x 94(D) x 26(H)mm
 판매가 : 53,900원
+LIKE IT ! 0
+Sold Out
+슈미트햄머 NS NSR GS GSR NR 기록지 종이 5개1묶음
+상품요약정보 : 슈미트햄머 NS NSR GS GSR NR 기록지 종이 5개1묶음
+소비자가 : 60,000원
+판매가 : 56,600원
+LIKE IT ! 0
+Sold Out
+노벡스 절연장갑 17000V class2 전기작업장갑
+상품요약정보 : 노벡스 절연장갑 17000V class2 전기작업장갑
+소비자가 : 90,000원
+판매가 : 74,000원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -471,6 +471,10 @@ Sold Out
 먼저 사용해본 분들의 후기를 확인해보세요
 더보기
 만족
+배송도빠르고 상품도만족.
+(2026-12-20 에 등록된 네이버 페이 구매평)
+인네트워크 IN-325ST USB3.0 to SATA 컨버터 INV169
+만족
 잘 받았어요
 배송조회 알림이 늦어요
 (2026-12-15 에 등록된 네이버 페이 구매평)
@@ -506,9 +510,6 @@ APC UPS 정품 교체 배터리 (RBC6)
 실용적으로 사용하기 좋습니다.
 (2026-11-17 에 등록된 네이버 페이 구매평)
 산업용 2구 멀티탭 1.5SQ [10호/9M]
-보통
-음이 끊겨요 왜 그렇죠? 다른제품 주문해야하나 미챠
-(2026-11-13 에 등록된 네이버 페이 구매평)
 문의 및 상담
 {#imgTag_1}
 {#imgTag_2}
@@ -542,10 +543,4 @@ SOLTECH 전 회원 10% 할인 EVENT
 솔텍 공식홈페이지
 회사소개
 이용안내
-개인정보처리방침
-이용약관
-상호 (주)솔텍네트웍스
-대표 이정원
-주소 07217 서울 영등포구 당산로41길 11 당산 SK V1 center, W동 1702호
-통신판매업신고번호 2018-서울영등포-1417
-사업자등
+개

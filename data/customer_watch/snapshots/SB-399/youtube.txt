@@ -1,4 +1,4 @@
-# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-399 petawise.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCU3Nq4CjuDP8-51g6jo4njw · fetched 2026-12-21T09:13:38Z · HTTP 200
 2026-12-18T11:30:03+00:00	How to Upgrade Firmware in the UniEase App (Uniview)	https://www.youtube.com/shorts/um3sOG8xozA
 2026-12-16T10:30:21+00:00	How to Factory Reset a Uniview (UNV) Camera.	https://www.youtube.com/shorts/k1n5FnOVRUE
 2026-12-10T18:00:18+00:00	IP Camera Installation Wiring Diagram | NVR, Router & Camera Connection Explained	https://www.youtube.com/shorts/O1hD-ubAzYI

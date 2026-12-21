@@ -1,4 +1,4 @@
-# SB-372 很多UK公司在卖他们的产品 · sitemap · https://amgsystems.com/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-372 很多UK公司在卖他们的产品 · sitemap · https://amgsystems.com/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
 	https://amgsystems.com/about
 	https://amgsystems.com/about/about-us
 	https://amgsystems.com/about/news
@@ -142,6 +142,7 @@
 	https://amgsystems.com/products/ethernet/ethernet-kits
 	https://amgsystems.com/products/appliance
 	https://amgsystems.com/products/appliance/ntp-time-server
+	https://amgsystems.com/products/appliance/network-appliance
 	https://amgsystems.com/products/wireless
 	https://amgsystems.com/products/wireless/wireless-ethernet
 	https://amgsystems.com/products/wireless/4g-lte-router

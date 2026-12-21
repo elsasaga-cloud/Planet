@@ -1,13 +1,13 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Pn–Pt – · +48 504 500 007 info@ctr.pl
 O nas Pomoc i FAQ
 Sklep
 Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
 Wszystkie kategorie
-▾ Monitoring IP 5107 › Monitoring IP
-Zobacz całą kategorię (5107) →
-Kamery IP 3188 Kamery IP zewnętrzne 2649
+▾ Monitoring IP 5104 › Monitoring IP
+Zobacz całą kategorię (5104) →
+Kamery IP 3184 Kamery IP zewnętrzne 2644
 Kamery IP PTZ 486
 Kamery samochodowe 70
 Kamery IP fisheye 46
@@ -31,22 +31,22 @@ BOSCH software 578
 Hanwha Vision software 17
 Mirasys software 37
 Polecane Kamery IP Zestawy gotowe
-Zestawy monitoringu 201 › Zestawy monitoringu
-Zobacz całą kategorię (201) →
-Zestawy monitoringu IP 132 Ilość kamer: 4 37
+Zestawy monitoringu 200 › Zestawy monitoringu
+Zobacz całą kategorię (200) →
+Zestawy monitoringu IP 131 Ilość kamer: 4 36
 Ilość kamer: 8 24
 Ilość kamer: 16 20
 Rozdzielczość: 2MP 31
 Rozdzielczość: 5MP 16
-Zastosowanie: zewnętrzne 88
+Zastosowanie: zewnętrzne 87
 Zestawy monitoringu Wi-Fi 3 Zobacz wszystkie →
 Zestawy monitoringu analogowego 66 Standard: AHD 32
 Ilość kamer: 4 22
 Ilość kamer: 8 24
 Polecane Kamery IP Zestawy gotowe
-Monitoring analogowy 901 › Monitoring analogowy
-Zobacz całą kategorię (901) →
-Kamery analogowe (4w1 / AHD / TVI / CVI) 649 Kamery analogowe zewnętrzne 595
+Monitoring analogowy 903 › Monitoring analogowy
+Zobacz całą kategorię (903) →
+Kamery analogowe (4w1 / AHD / TVI / CVI) 651 Kamery analogowe zewnętrzne 595
 Kamery analogowe wewnętrzne 79
 Kamery analogowe PTZ 47
 Rejestratory DVR/XVR 300 Hybryda: analog+IP 177
@@ -105,8 +105,8 @@ Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
 Polecane Kamery IP Zestawy gotowe
-Akcesoria 2793 › Akcesoria
-Zobacz całą kategorię (2793) →
+Akcesoria 2796 › Akcesoria
+Zobacz całą kategorię (2796) →
 Dyski do monitoringu 211 Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 120
 Dyski do NAS / archiwizacji 72
@@ -118,16 +118,16 @@ Kable koncentryczne 27
 Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
-Akcesoria pozostałe 374 Zobacz wszystkie →
+Akcesoria pozostałe 375 Zobacz wszystkie →
 Zasilanie CCTV 386 Akumulatory 89
 Zasilacze impulsowe 113
 Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 1011 Uchwyty montażowe 691
+Montaż (uchwyty / puszki / obudowy) 1012 Uchwyty montażowe 691
 Puszki montażowe 214
-Adaptery montażowe 374
+Adaptery montażowe 375
 Obudowy kamer 173
 Maszty / wysięgniki 43
 Szafy RACK 289 Szafy RACK wiszące 103
@@ -144,7 +144,7 @@ Uchwyty do monitorów 26
 Monitory CCTV 24/7 62
 Monitory HDMI/VGA 112
 Atrapy kamer 10 Zobacz wszystkie →
-Obiektywy 58 Zobacz wszystkie →
+Obiektywy 59 Zobacz wszystkie →
 Polecane Kamery IP Zestawy gotowe
 Marki › Marki
 Zobacz wszystkich producentów →
@@ -202,32 +202,13 @@ Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
 Cenniki Instalacje Kontakt Baza wiedzy
 Kategorie
-Monitoring IP 5107 Zestawy monitoringu 201 Monitoring analogowy 901 Alarmy 608 Wideodomofony i kontrola dostępu 952 Akcesoria 2793 Marki
-◆ Promocja tygodnia
-LC-CUBE PTZ
--35%
-Zewnętrzna kamera obrotowa akumulatorowa QHD WI-FI
-559,00 zł
+Monitoring IP 5104 Zestawy monitoringu 200 Monitoring analogowy 903 Alarmy 608 Wideodomofony i kontrola dostępu 952 Akcesoria 2796 Marki
+◆ Taniej -67 zł
+LC-2400-NVR POE 1HDD
+1HDD
+272,00 zł 217,60 zł
 Sprawdź ofertę →
-◆ Promocja tygodnia
-DS-9632NI-M8 rejestrator NVR 32ch Hikvision
--51%
-Hikvision DS-9632NI-M8 to 32-kanałowy rejestrator NVR do systemów IP, obsługujący nagrywanie i dekodowanie do 32 MP / 8K. Ma 8 interfejsów SATA z obsługą RAID oraz obudowę 2U do mo...
-11 931,99 zł 5846,68 zł
-Sprawdź ofertę →
-◆ Wyprzedaz
-IPC-HFW7442H-Z4-FR Kamera Dahua
--35%
-## Kamera Dahua IPC-HFW7442H-Z4-FR: Inteligentna Ochrona i Analiza Danych w Rozdzielczości 4MP Kamera Dahua IPC-HFW7442H-Z4-FR to więcej niż urządzenie do monitoringu – to strategi...
-8189,01 zł 5322,89 zł
-Sprawdź ofertę →
-◆ Promocja tygodnia
-Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp
--50%
-1/2.8 matryca CMOS ze skanowaniem progresywnym; H.265+/H.265/H.264+/H.264/MJPEG; Kolor: 0.005 lux@ F1.6, AGC włączone , 0 lux with IR; 20fps 3200x1800 , 25fps/30fps 2688×1520, 1920...
-1349,99 zł 661,50 zł
-Sprawdź ofertę →
-56469
+Strefa instalatora
 Ceny netto, faktura VAT, doradztwo techniczne.
 Zobacz ofertę montażu → Doradca CTR
 Nie wiesz, co wybrać? Zadzwoń lub napisz do doradcy.
@@ -241,44 +222,48 @@ Najlepiej sprzedające
 Bestsellery
 Zobacz wszystkie →
 ← Zestaw 1 z 4 →
-Taniej -19 455 zł Bestseller Rekomendowany
-Axis · ID 44991
-Termowizyjna kamera ip AXIS Q1942-E ★ 5.0 · 1 opinii
+Taniej -60 zł Bestseller
+lc-security · ID 8149
+LC-4000 - Rejestrator hybrydowy CCTV / AHD / IP ★ 4.7 · 8 opinii
 Dostępny
 Wysyłka 24h
-35 149,00 zł 19 331,95 zł
+322,61 zł 274,22 zł
 netto
-23 778,30 zł brutto
+337,29 zł brutto
+Najniższa cena z 30 dni przed obniżką: 322,61 zł netto (396,81 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
-Taniej -3525 zł Bestseller Rekomendowany
-Dahua · ID 45006
-IPC-HFW7442H-Z4-FR Kamera Dahua ★ 4.8 · 0 opinii
+Taniej -69 zł Bestseller
+lc-security · ID 8700
+LC-501 AHD PREMIUM - Kamera przemysłowa zewnętrzna ★ 4.9 · 25 opinii
 Dostępny
 Wysyłka 24h
-8189,00 zł 5322,89 zł
+373,80 zł 317,73 zł
 netto
-6547,15 zł brutto
+390,80 zł brutto
+Najniższa cena z 30 dni przed obniżką: 373,80 zł netto (459,77 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
-Taniej -847 zł Bestseller Rekomendowany
-Hikvision · ID 56469
-Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★ 4.5 · 2 opinii
+Taniej -113 zł Bestseller
+lc-security · ID 8820
+LC-8002 - 8 kanałowy rejestrator hybrydowy ★ 0.0 · 26 opinii
 Dostępny
 Wysyłka 24h
-1350,00 zł 661,50 zł
+615,05 zł 522,79 zł
 netto
-813,65 zł brutto
+643,03 zł brutto
+Najniższa cena z 30 dni przed obniżką: 615,05 zł netto (756,51 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
-Taniej -7485 zł Bestseller Rekomendowany
-Hikvision · ID 61345
-DS-9632NI-M8 rejestrator NVR 32ch Hikvision ★ 4.6 · 5 opinii
+Taniej -52 zł Bestseller
+lc-security · ID 9208
+LC-4000-AHD v1 / LC-400 - Rejestrator hybrydowy dla 4 kamer ★ 0.0 · 0 opinii
 Dostępny
 Wysyłka 24h
-11 932,00 zł 5846,68 zł
+280,54 zł 238,46 zł
 netto
-7191,42 zł brutto
+293,30 zł brutto
+Najniższa cena z 30 dni przed obniżką: 280,54 zł netto (345,06 zł brutto)
 Do koszyka ♡
 Dodaj do porównania
 Wyprzedaż Promocje i obniżki
@@ -331,17 +316,17 @@ Dodaj do porównania
 Wybierz po kategorii
 Kategorie monitoringu
 Monitoring IP
-5107 produktów
+5104 produktów
 → Zestawy monitoringu
-201 produktów
+200 produktów
 → Monitoring analogowy
-901 produktów
+903 produktów
 → Alarmy
 608 produktów
 → Wideodomofony i kontrola dostępu
 952 produktów
 → Akcesoria
-2793 produktów
+2796 produktów
 → Marki
 →
 Świeżo na półkach

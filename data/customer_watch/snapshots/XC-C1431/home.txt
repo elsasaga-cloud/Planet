@@ -1,4 +1,4 @@
-# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# XC-C1431 HOTEL CARE（Groupe TB6） · home · https://hotel-care.fr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Solutions TV, WiFi et IPTV pour Hôtels et Établissements de Santé à Aix-en-Provence - Hotel Care
 Contact
 04 12 16 03 17
@@ -177,68 +177,6 @@ déranger
 les
 résidents.
 Isabelle L
-Grâce
-à
-Hotel
-Care,
-nous
-avons
-pu
-proposer
-un
-Wi‑Fi
-stable
-sur
-tout
-le
-camping,
-y
-compris
-dans
-les
-zones
-boisées.
-Ils
-ont
-aussi
-équipé
-notre
-salle
-commune
-d’un
-affichage
-dynamique
-ultra
-qualitatif,
-programmable
-à
-distance.
-C’est
-un
-vrai
-plus
-pour
-notre
-image
-et
-nos
-animations.
-Une
-équipe
-sérieuse,
-flexible
-et
-qui
-connaît
-bien
-le
-monde
-de
-l’hôtellerie
-de
-plein
-air.
-Claire D
 Nous
 avions
 besoin
@@ -353,17 +291,79 @@ client
 top
 !
 Sophie M
+Grâce
+à
+Hotel
+Care,
+nous
+avons
+pu
+proposer
+un
+Wi‑Fi
+stable
+sur
+tout
+le
+camping,
+y
+compris
+dans
+les
+zones
+boisées.
+Ils
+ont
+aussi
+équipé
+notre
+salle
+commune
+d’un
+affichage
+dynamique
+ultra
+qualitatif,
+programmable
+à
+distance.
+C’est
+un
+vrai
+plus
+pour
+notre
+image
+et
+nos
+animations.
+Une
+équipe
+sérieuse,
+flexible
+et
+qui
+connaît
+bien
+le
+monde
+de
+l’hôtellerie
+de
+plein
+air.
+Claire D
 Avis clients
 Ils nous font confiance
 Dernières réalisations
-Vidéosurveillance conforme RGPD pour hôtel et clinique : zones filmées, autorisation préfectorale, information du personnel et conservation des images 30 jours, dans toute la France
-Installer des caméras dans un hôtel, une clinique ou un camping impose des règles. Hotel Care vous accompagne sur vos obligations, et HC One en fournit les preuves.
+Caméra de vidéosurveillance à vision nocturne couleur pour parking et extérieurs d'hôtel : infrarouge, WizColor et Smart Dual Light dans toute la France
+La nuit, vos parkings et vos accès restent sous surveillance : trois technologies de vision nocturne, et une détection intelligente des personnes et des véhicules pour beaucoup moins de fausses alertes.
 En savoir plus
-Vidéosurveillance intelligente pour hôtel : alertes filtrées par l'IA, levée de doute, recherche vidéo en une phrase et accès mobile avec HC One, dans toute la France
-Avec HC One, vos caméras Dahua deviennent intelligentes : l'IA trie les fausses alertes, décrit la scène et prévient le directeur sur son téléphone, sans VPN ni application constructeur.
+Vidéosurveillance multi-sites pour groupes hôteliers et cliniques : tous vos établissements dans un seul accès web et mobile avec HC One, dans toute la France
+Un directeur, plusieurs établissements : HC One réunit toutes vos caméras dans un seul portail, accessible depuis un ordinateur, une tablette ou un téléphone, sans VPN ni application constructeur.
 En savoir plus
-Installation de caméras de surveillance pour hôtel et clinique : système de vidéosurveillance Dahua dôme, bullet et 360° avec vision de nuit en couleur, dans toute la France
-Caméras de sécurité Dahua adaptées à chaque zone de votre hôtel, camping ou établissement de santé : enregistrement sur site, image couleur la nuit, câblage neuf ou réutilisation de l'existant.
+Moderniser une vidéosurveillance analogique sans travaux : caméras IP sur câble coaxial existant avec adaptateur ePoE pour hôtels et cliniques dans toute la France
+Vos anciens câbles coaxiaux peuvent transporter l'image et l'alimentation de caméras IP modernes : moins de travaux, pas de saignées, et un système de vidéosurveillance enfin intelligent.
 En savoir plus
 Nos Références
 Besoin de renseignements ?
@@ -409,18 +409,18 @@ Nos secteurs d'activité
 Plan du site
 Nos activités
 Solutions multimédia pour établissements de santé
+Vidéosurveillance multi-sites pour groupes hôteliers et cliniques : tous vos établissements dans un seul accès web et mobile avec HC One, dans toute la France
+Moderniser une vidéosurveillance analogique sans travaux : caméras IP sur câble coaxial existant avec adaptateur ePoE pour hôtels et cliniques dans toute la France
+Vidéosurveillance conforme RGPD pour hôtel et clinique : zones filmées, autorisation préfectorale, information du personnel et conservation des images 30 jours, dans toute la France
 Vidéosurveillance intelligente pour hôtel : alertes filtrées par l'IA, levée de doute, recherche vidéo en une phrase et accès mobile avec HC One, dans toute la France
 Installation de caméras de surveillance pour hôtel et clinique : système de vidéosurveillance Dahua dôme, bullet et 360° avec vision de nuit en couleur, dans toute la France
 Musique d'ambiance légale pour hôtel et restaurant : licence commerciale Soundtrack, SACEM et SPRE, sonorisation de l'Essentiel au Premium dans toute la France
-Sonorisation de salle de séminaire pour hôtel : micro sans fil, son de la TV, visioconférence et musique pilotés d'un seul bouton avec HC Musique dans toute la France
-Room service digital depuis le smartphone : commande en chambre reliée à votre logiciel de caisse pour augmenter les ventes additionnelles des hôtels dans toute la France
-Room directory mobile par QR code : livret d'accueil digital sans application, multilingue et mis à jour en temps réel pour hôtels et campings dans toute la France
 Intégration de solutions technologiques pour hôtellerie et établissements de santé : TV, WiFi, IPTV et téléphonie avec gestion clé en main
-Strasbourg Alsace
-Nice Côte d'Azur
-Aix-en-Provence Bouches-du-Rhône
 Bordeaux Gironde
+Aix-en-Provence Bouches-du-Rhône
 Paris Ile-de-France
+Nice Côte d'Azur
+Montpellier Hérault
 Lyon Rhône
 Solutions TV, WiFi et affichage dynamique pour hôtels et établissements de santé
 HOTEL CARE est votre partenaire expert en conception, déploiement et maintenance de solutions technologiques sur mesure pour les secteurs de l'hôtellerie et de la santé. Nous proposons une gamme complète de services conçus pour améliorer l'expérience de vos clients et patients, tout en optimisant votre gestion opérationnelle. De l' installation de téléviseurs professionnels hospitality à la mise en place de réseaux WiFi haute densité avec portail captif , notre mission est de vous fournir des infrastructures fiables, sécurisées et performantes. Nos experts vous accompagnent dans l'intégration de systèmes IPTV avec menus interactifs , de solutions de casting sécurisées comme Chromecast, et de plateformes de streaming (Netflix, Canal+). Chaque projet est étudié pour répondre précisément à vos contraintes architecturales, qu'il s'agisse d'un câblage coaxial, Ethernet ou fibre optique.

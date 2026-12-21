@@ -1,25 +1,25 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
 Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Core Routers
 Ceiling Access Points
 Routers & Firewalls
+Core Routers
+Wall & In-Wall Access Points
 Firewalls
 Wireless Networking (ISP)
-Wall & In-Wall Access Points
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
+Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-Fibre Networking
-WiFi Range Extenders
 IP Surveillance
+WiFi Range Extenders
 Alarms & Security
 Power & UPS
 VoIP
@@ -35,21 +35,21 @@ Product category All categories
 Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Core Routers
 Ceiling Access Points
 Routers & Firewalls
+Core Routers
+Wall & In-Wall Access Points
 Firewalls
 Wireless Networking (ISP)
-Wall & In-Wall Access Points
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
+Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-Fibre Networking
-WiFi Range Extenders
 IP Surveillance
+WiFi Range Extenders
 Alarms & Security
 Power & UPS
 VoIP
@@ -243,11 +243,11 @@ UltraLAN
 Multi Plugs 10
 PoE Splitters 8
 Mini UPS Series (MUPS) 6
+MikroTik
+Brackets & Accessories 7
 Ubiquiti
 PoE injectors 6
 Accessories 1
-MikroTik
-Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14

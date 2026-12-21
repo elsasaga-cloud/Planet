@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -218,11 +218,6 @@ Fanvil
 Все предложения
 HP PROBOOK 440 G10
 HP
-14" FHD / i7-1355U / 16GB / 512GB / DOS / RUS KB
-82 000 руб.
-46 000 руб.
-HP PROBOOK 440 G10
-HP
 14" FHD / i5-1335U / 16GB / 512GB / DOS / RUS KB / + чехол
 68 980 руб.
 46 000 руб.
@@ -231,19 +226,16 @@ Dell
 19.5" / 1600x900 / LED / TN / VGA
 9 550 руб.
 4 025 руб.
-Dell Display 27" S2722DC
+Dell Display 21.5" E2221HN
 Dell
-27" / 2560x1440 / 75 Hz / LED / IPS / HDMI / USB-C / USB / Speakers
-62 628 руб.
-28 750 руб.
-NVIDIA Quadro GV100
-32 GB / 4xDisplayPort
-450 000 руб.
-201 250 руб.
-WD19 Upgrade Module
-Дополнительный модуль для WD19DC, без адаптера питания
-4 000 руб.
-2 300 руб.
+21.5" / 1920х1080 / LED / TN / VGA / HDMI
+12 480 руб.
+5 750 руб.
+Performance Dock WD19DCS, 240W
+Dell
+2xUSB-C 3.1 Gen 2 / USB-A 3.1 Gen 1 / 2xDP / HDMI / USB-C / 2xUSB-A 3.1 Gen1 / RJ45
+77 895 руб.
+13 800 руб.
 Dell Privacy Filter - 13.3"
 Dell
 3 200 руб.
@@ -252,11 +244,21 @@ Dell Wireless Mouse WM126
 Dell
 1 100 руб.
 500 руб.
-Dell Pro Lite 16" Business Case
+Dell Commercial Grade Case
 Dell
-Сумка-портфель для ноутбука
-1 800 руб.
-1 500 руб.
+Защитный чехол для планшета Latitude 7200 2-in-1
+780 руб.
+575 руб.
+Dell Premier Sleeve 15"
+Dell
+Чехол-папка для ноутбука/документов
+2 420 руб.
+1 725 руб.
+Dell Premier Sleeve (M)
+Dell
+Чехол-папка для ноутбука/документов
+1 700 руб.
+1 150 руб.
 Dell Nylon Handle
 Dell
 for the Latitude 12 Rugged Tablet

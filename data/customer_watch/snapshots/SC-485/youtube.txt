@@ -1,4 +1,5 @@
-# SC-485 fxc.jp · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCSeFIJnPa22B2ovSxz_pxUQ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-485 fxc.jp · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCSeFIJnPa22B2ovSxz_pxUQ · fetched 2026-12-21T09:13:38Z · HTTP 200
+2026-12-21T02:28:02+00:00	【2026/12/21】8ポートマルチギガビット L2+PoEスイッチ「FXCX5512PE」	https://www.youtube.com/watch?v=ZdE2TWeig9I
 2026-10-29T00:44:22+00:00	【2026/10/28】セキュリティと応答性能を両立！「Progress KEMP LoadMaster」WAF実践解説セミナー	https://www.youtube.com/watch?v=bAOfn9JvV5s
 2026-10-16T03:05:17+00:00	【2026/8/26】ネットワーク管理システムFSV-MGR01実践セミナー	https://www.youtube.com/watch?v=FWZDIU7FD_0
 2026-10-16T00:47:31+00:00	【2026/9/30】HCI投資の効果を最大化するロードバランサー戦略─Progress Kemp LoadMasterの実力とは？	https://www.youtube.com/watch?v=_g04sso9HBA
@@ -13,4 +14,3 @@
 2026-04-23T06:44:52+00:00	ロングセラーから最新モデルまで。現場で選ばれるFXC PoEスイッチの「全貌」と「使いどころ」	https://www.youtube.com/watch?v=qQWaUYj0mJQ
 2025-12-03T00:42:47+00:00	サイバー攻撃をWAFの適切なルールセットで防御するロードバランサLoadMasterセミナー	https://www.youtube.com/watch?v=9MIsez0jXf0
 2025-11-25T06:02:58+00:00	InteropにおけるShownetのインフラを担うFXCの技術力とは？FXCプロフェッショナルサービスセミナー	https://www.youtube.com/watch?v=cVR18LaXyuA
-2025-11-18T07:31:02+00:00	メディアコンバータLightEdgeXchange®3000シリーズセミナー	https://www.youtube.com/watch?v=kKGeA7WdFfc

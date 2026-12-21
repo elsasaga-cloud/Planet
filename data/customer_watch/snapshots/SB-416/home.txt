@@ -1,4 +1,4 @@
-# SB-416 abcv.pl · home · https://abcv.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-416 abcv.pl · home · https://abcv.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 ABC VISION - SYSTEMY ZABEZPIECZEŃ ALARMY MONITORING IP TELEWIZJA PRZEMYSŁOWA CCTV
 Przejdź do głównej treści
 polski
@@ -289,14 +289,14 @@ Moduły kontroli dostępu
 Moduły radiowe
 Moduły rozszerzeń
 Moduły specjalne
-Centrale alarmowe
-Akcesoria
 Zestawy alarmowe
 Czujki ruchu
 Klawiatury LCD
 Moduły
 Czujki pozostałe
 Płyty główne
+Centrale alarmowe
+Akcesoria
 Centrale alarmowe
 Manipulatory
 Moduły i ekspandery
@@ -573,13 +573,13 @@ Przejścia i łączniki JACK
 Przejścia i łączniki F
 Przejścia i łączniki IEC
 Pozostałe
-Gniazda pozostałe
 Antenowe
 Gniazda BNC
 Gniazda CINCH (RCA)
 Gniazda koncentryczne IEC
 Gniazda JACK
 Gniazda RJ
+Gniazda pozostałe
 Obudowy do rejestratorów
 Metalowe natynkowe
 Metalowe podtynkowe

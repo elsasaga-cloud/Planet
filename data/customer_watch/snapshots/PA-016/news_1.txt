@@ -1,4 +1,4 @@
-# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-20T08:27:23Z · HTTP 200
+# PA-016 VOIP24SKLEP.PL Sp. z o.o. · news_1 · https://www.voip24sklep.pl/pl/blog · fetched 2026-12-21T09:13:38Z · HTTP 200
 | voip24sklep.pl - Better communication
 Przejdź do głównej treści
 Darmowa dostawa już od 2000 zł netto
@@ -361,6 +361,7 @@ AUDIOKONFERENCJE
 GOTOWE ROZWIĄZANIA
 PĘTLE INDUKCYJNE
 Wróć do:
+Akcesoria
 Głośniki
 Wzmacniacze
 Miksery
@@ -368,7 +369,6 @@ Matryce
 Mikrofony
 Systemy mikrofonowe
 Źródła dźwięku
-Akcesoria
 Kamery szerokokątne
 Wideobary
 Wideoterminale

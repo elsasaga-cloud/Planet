@@ -1,4 +1,4 @@
-# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-2695 everfocus.com · youtube · https://www.youtube.com/@EverFocusIP · fetched 2026-12-21T09:13:38Z · HTTP 200
 2026-12-17T16:32:45+00:00	Data Center Resource Utilization: Practical Tactics | Intel	https://www.youtube.com/watch?v=04IPFBdVpD4
 2026-12-17T16:32:39+00:00	Cloud vs On Prem Workload Management | Intel	https://www.youtube.com/watch?v=9SRUg_GBeEU
 2026-12-17T16:32:39+00:00	AI Workload Orchestration Options Explained | Intel	https://www.youtube.com/watch?v=JXmafURHsgE

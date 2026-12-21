@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,16 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+MikroTik CRS306-6S: cómo ampliar a 2,5 Gb/s solo los enlaces de fibra que lo necesitan
+21 de diciembre de 2026
+Conoce
+Tres naves y un solo enlace saturado. Vemos cómo combinar fibra Gigabit y 2,5 Gb/s con el MikroTik CRS306-6S y qué comprobar en el camino hasta el servidor.
+Read More
+Grandstream GWN7302: conecta edificios sin desplegar fibra
+21 de diciembre de 2026
+Conoce
+El puente Wi-Fi Grandstream GWN7302 permite extender la red entre edificios sin desplegar fibra entre ellos.
+Read More
 RoCE con MikroTik: qué necesita la red de un clúster NVIDIA DGX Spark
 17 de diciembre de 2026
 Tutorial
@@ -62,16 +72,6 @@ Yealink SIP-T85W ya disponible en stock: telefonía IP para puestos exigentes
 3 de diciembre de 2026
 Conoce
 El teléfono IP Yealink SIP-T85W ya está disponible en Instant Byte. Pantalla de 5,5 pulgadas, Wi-Fi 6, Bluetooth 5.0 y cancelación de ruido con IA para el escritorio profesional.
-Read More
-Huawei eKit AP361: Wi-Fi 6 por 39,95 € + IVA
-2 de diciembre de 2026
-Conoce
-El AP361 de Huawei eKit, un punto de acceso Wi-Fi 6 de techo para instalaciones interiores, está en oferta por 39,95 € + IVA. También repasamos el AP263 y las familias de Huawei eKit.
-Read More
-Yealink T74LTE ya en stock: telefonía de escritorio con 4G LTE
-30 de noviembre de 2026
-Conoce
-Ya disponible en Instant Byte el Yealink T74LTE, un teléfono de escritorio con Nano SIM, llamadas VoLTE, Wi-Fi 6 y Bluetooth 5.0 para despliegues profesionales flexibles.
 Read More
 Paginación de entradas
 1
@@ -642,4 +642,6 @@ conexión alta capacidad
 conexión ethernet
 conexión inalámbrica
 conexion inalambrica
-conex
+conexión por cable
+conexion punto a multipunto
+conexion

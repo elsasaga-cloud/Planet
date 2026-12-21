@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-21T09:13:38Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -1541,7 +1541,6 @@ VesselOS
 Yacht Logistics
 Guru XO
 Digitizing
-Your privacy choices
 Country/region
 United States |
 USD
@@ -1580,4 +1579,7 @@ AMD
 Aruba
 AWG
 ƒ
-Asce
+Ascension Island
+SHP
+£
+Au

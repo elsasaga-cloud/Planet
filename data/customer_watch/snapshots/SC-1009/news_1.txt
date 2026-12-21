@@ -1,4 +1,4 @@
-# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-1009 arasvarel.com · news_1 · https://varelalarm.com/?page=blog · fetched 2026-12-21T09:13:38Z · HTTP 200
 Blog | Varel Alarm
 Kurumsal expand_more
 Hakkımızda
@@ -197,14 +197,10 @@ News
 Patlayıcı Ortamlarda Alev Algılama: Siemens FDF242-EX
 Patlayıcı ortamlarda alev algılama nasıl yapılır? Siemens FDF242-EX'in çalışma prensibi, Zone 0-1-2 kullanımı ve projede dikkat edilecek noktalar.
 Devamını Oku arrow_forward
+News
+Küçük Projede Adresli Yangın Algılama: FC361-ZZ
+Siemens Cerberus FIT FC361-ZZ ile küçük projelerde adresli yangın algılama: 126 adres, tarayıcıdan devreye alma, entegre izolatör ve teknik özellikler.
+Devamını Oku arrow_forward
 A member of
 VAG Group
-1990 yılından bu yana yangın algılama, CCTV, kartlı geçiş ve acil anons sistemlerinde uluslararası standartlarda güvenlik çözümleri sunan entegratör.
-mail
-Çözümlerimiz
-Yangın Algılama Sistemleri
-Acil Anons ve Seslendirme Sistemleri
-CCTV Kamera Sistemleri
-Kartlı Geçiş Sistemleri
-Gaz Algılama Sistemleri
-Entegrasyon Sis
+1990 yılından bu yana yangın algılama, CCTV, kartlı geçiş ve acil anons sistemlerinde 

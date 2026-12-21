@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -61,11 +61,11 @@ Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5147)
-Wszystkie 5147
+Światłowody (5149)
+Wszystkie 5149
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1030
-Patchcordy światłowodowe 1352
+Patchcordy światłowodowe 1354
 Pigtaile światłowodowe 119
 Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 386
 Adaptery światłowodowe 129
@@ -121,12 +121,12 @@ System 45x45 40
 Kable sterownicze i alarmowe YTDY 9
 Ograniczniki przepięć LAN 21
 Kable telefoniczne 23
-Zasilanie (2351)
-Wszystkie 2351
+Zasilanie (2353)
+Wszystkie 2353
 Zasilacze UPS 374
 Zasilacze PoE 91
 Zasilacze buforowe 226
-Zasilacze impulsowe 611
+Zasilacze impulsowe 613
 Adaptery POE 53
 Akumulatory 106
 Przetwornice napięcia 158

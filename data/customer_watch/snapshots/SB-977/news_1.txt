@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -348,10 +348,7 @@ Měřiče tloušťky laku ,
 Nářadí do dílny ,
 Endoskopické kamery ,
 Elektrická dmychadla
-Novinky Počítačové vybavení – Myši
-Kamerový systém Kamery IP kamery
-Kamerové systémy Záznamníky IP záznamníky
-Interkomové a videofonní systémy Přijímače Monitory
+Novinky
 Obchodní podmínky
 Kontakty
 Přihlášení
@@ -437,13 +434,13 @@ Přeskočit kategorie
 Přijímáme online platby
 Top 10 produktů
 Dálkové ovládání FAAC XT4 433 RC
-274,50 Kč
-Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
-2 849 Kč
+275,72 Kč
 Dvoukanálové dálkové ovládání NICE ERA INTI2
 329,97 Kč
+Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
+2 849 Kč
 Adata microSD Premier 64GB UHS1/CL10/A1+adaptér
-284 Kč
+278 Kč
 ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
 249,38 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
@@ -451,11 +448,11 @@ Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 Signální svítilna SL9 3-fázový SCHELINGER
 133,01 Kč
 Adata Flash disk UV250 32GB USB2.0 Metal
-200,70 Kč
-Baterie LR6 / AA Energizer Industrial (balení 10 ks)
-59,89 Kč
-Adata Flash disk UV150 64GB USB3.2 černý
-227 Kč
+150,29 Kč
+Pojistková vložka gPV 10x38 20A DC VCX CF 10PV 20A
+35,94 Kč
+KOAXIÁLNÍ KABEL NS100 S GELOVOU NÁPLNÍ ČERNÝ
+12,87 Kč
 Blog
 Výpis článků
 Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
@@ -481,4 +478,6 @@ Detektory plynu do domu, bytu i karavanu: jak vybrat správný typ a kam ho umí
 Pod označením „detektor plynu“ se skrývá několik různých zařízení. Jiný senzor potřebujete pro únik zemního plynu, jiný může být určený pro propan-but...
 Jak vybrat detektor oxidu uhelnatého: kam ho umístit a na co si dát pozor
 6.8.2026
-Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout
+Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může při nedokonalém spalování v plynovém kotli, karmě, krbu...
+Solární kamera nebo kamera na SIM kartu: kdy dává smysl řešení bez pevné sítě
+

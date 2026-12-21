@@ -1,4 +1,4 @@
-# SB-750 enableit.com · news_2 · https://enableit.com/news-blog/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-750 enableit.com · news_2 · https://enableit.com/news-blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Enable-IT News | Ethernet Extender | PoE Extender Uses
 Skip to content
 (888) 309-0910 Mon - Fri: 5AM - 4PM PST
@@ -64,6 +64,9 @@ Why Risk Your Business On Anything Else? We Use Trusted Secure Encryption Built-
 Your Network Data Deserves Better! – Secure IT, Enable-IT
 Get a Custom Design Consultation
 Latest Solution News
+How Saudi Aramco Keeps Critical Oil Field Data Flowing with Enable-IT 860 PRO Ethernet Extenders
+December 20, 2026
+Read More »
 ADOT Roadside Connectivity Solutions
 November 2, 2026
 Read More »
@@ -90,10 +93,6 @@ July 11, 2026
 Read More »
 Leverage Old Wire for High Speed LAN: Enable-IT Extenders
 June 15, 2026
-Read More »
-PoE Power Budget in PoE-Powered Applications:
-The Silent Killer of “Almost Working” Networks
-May 14, 2026
 Read More »
 Enable-It Technology in Action, On and Off Planet
 Discover Amazing Enable-IT Technology Uses - Real Solutions. Visit this link above
@@ -138,4 +137,4 @@ W-Pitura Talon Projects, Inc.
 J Berg Killdeer Elementary
 "As a global leader in security solutions, we select the best possible equipment exceeding our customers demands. Enable-IT has provided us with incredible products and solutions for over 10 years and the 821 Ethernet LAN Extender has to be the fastest and simplest up and running on the Planet. We rely on professional grade performance, security and mission critical reliability to match our brand. Enable-It delivers!"
 M Bovey Securitas (Diebold)
-"We relentlessly focus on the customer experience—delivering what the customer wants, when they want it. We are proud to be supported by Enable-IT products in our networks and our c
+"We relentlessly focus on the customer experience—delivering what the customer wants, when they want it. We are proud to be supported by Enable-IT products in our networks 

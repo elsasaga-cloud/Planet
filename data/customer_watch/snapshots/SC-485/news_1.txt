@@ -1,4 +1,4 @@
-# SC-485 fxc.jp · news_1 · https://www.fxc.jp/news/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-485 fxc.jp · news_1 · https://www.fxc.jp/news/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 ニュース
 / ニュース /
 カタログ /
@@ -158,6 +158,8 @@ English
 ニュース
 新着情報一覧
 すべて サポート ファームウェア イベント リリース お知らせ ソリューション
+2026/12/21/ サポート
+「ES1008TP」在庫限定のお知らせ
 2026/12/17/ お知らせ
 DHL Expressの輸送サービス「GoGreen Plus」の導入について
 2026/12/14/ イベント
@@ -561,5 +563,4 @@ Interop Tokyo 2024 アフターエキスポ
 2024/06/27/ イベント
 JANOG54ミーティング 出展のお知らせ
 2024/06/11/ お知らせ
-「LEX3891-2QF-EH」Best of Show Award のファイナリストにノミネート
-2024/06/10/ ファームウェア
+「LEX3891-2QF-EH」Best of Show Awa

@@ -1,4 +1,4 @@
-# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-883 phuongdung.com · home · https://phuongdung.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Nhà phân phối sỉ & lẻ thiết bị công nghệ - Phương Dung Telecom
 Giới thiệu
 Tin tức
@@ -107,6 +107,7 @@ soyal
 hikvision
 Ronald jack
 Dahua
+Chuông cửa
 Thiết Bị Quang
 WinTop
 Sametel
@@ -302,6 +303,7 @@ soyal
 hikvision
 Ronald jack
 Dahua
+Chuông cửa
 Thiết Bị Quang
 WinTop
 Sametel
@@ -497,6 +499,7 @@ soyal
 hikvision
 Ronald jack
 Dahua
+Chuông cửa
 Thiết Bị Quang
 WinTop
 Sametel
@@ -615,108 +618,132 @@ Thiết bị điện máy
 Mã giảm giá
 Xem thêm
 Mã giảm giá
-30K
-Mã: P9AD4
+100K
+Mã: XO0MTX
 Lấy mã
-Đơn giá tối thiểu: 500K
-Hiệu lực đến 20/12/2026
+Đơn giá tối thiểu: 1 Triệu 500 K
+Hiệu lực đến 21/12/2026
 Mã giảm giá
-9K
-Mã: 0ZJEEV
+70K
+Mã: 3U9UC9
 Lấy mã
-Đơn giá tối thiểu: 300K
-Hiệu lực đến 20/12/2026
-Mã giảm giá
-20K
-Mã: E2MXW0
-Lấy mã
-Đơn giá tối thiểu: 199K
-Hiệu lực đến 20/12/2026
+Đơn giá tối thiểu: 1 Triệu
+Hiệu lực đến 21/12/2026
 Mã giảm giá
 50K
-Mã: 1ZF07G
+Mã: HGGWHP
 Lấy mã
 Đơn giá tối thiểu: 699K
-Hiệu lực đến 20/12/2026
+Hiệu lực đến 21/12/2026
 Mã giảm giá
-300K
-Mã: LPRA56
+20K
+Mã: T7NAI6
 Lấy mã
-Đơn giá tối thiểu: 5 Triệu
-Hiệu lực đến 20/12/2026
+Đơn giá tối thiểu: 199K
+Hiệu lực đến 21/12/2026
 Mã giảm giá
-200K
-Mã: MVCTAW
+30K
+Mã: B6LKPA
 Lấy mã
-Đơn giá tối thiểu: 2 Triệu
-Hiệu lực đến 20/12/2026
+Đơn giá tối thiểu: 500K
+Hiệu lực đến 21/12/2026
+Mã giảm giá
+9K
+Mã: S78T6Q
+Lấy mã
+Đơn giá tối thiểu: 300K
+Hiệu lực đến 21/12/2026
 CÔNG TY TNHH VIỄN THÔNG PHƯƠNG DUNG
-GIỜ VÀNG GIÁ SỐC
-00 : 12 : 20
-Giờ vàng -20/12/2026
-Đang diễn ra
-Giờ vàng -20/12/2026
+Khuyến mãi Bắt đầu sau
+01 : 26 : 15
+Giờ vàng -21/12/2026
 Sắp diễn ra
 Tất cả
 -63%
-Switch Hrui HR-SW0080+ 8 cổng RJ45 10/100Mbps, băng thông 1.6Gbps, nguồn DC 5V/1A, vỏ nhựa nhỏ gọn. Liên hệ: 0989865766
-Switch Hrui HR-SW0080+ 8 cổng 10/100Mbps
-104.000 đ
-277.940 đ
+Switch PLANET GSD-803 8 cổng Gigabit 10/100/1000Mbps, vỏ kim loại để bàn.
+Switch PLANET GSD-803 8 cổng Gigabit LAN
+693.000 đ
+1.852.500 đ
 Số lượng còn lại 0
 -63%
-Cáp HDMI UNITEK C11088 chuẩn HDMI 2.1, hỗ trợ 8K60Hz, chiều dài 5 mét. Liên hệ đặt hàng 0989865766.
-Cáp HDMI UNITEK C11088 2.1 8K60Hz 5m
-161.000 đ
-430.000 đ
+Cáp HDMI IPLINK IPL-PK09 4K@60Hz dài 10m
+163.000 đ
+436.768 đ
 Số lượng còn lại 0
 -63%
-Module quang SFP APTEK APS1115-40 1.25Gbps 40km, DDM, Tx1550/Rx1310 (B), Single Mode 1 sợi, đầu LC.
-Module quang SFP APTEK APS1115-40 1.25Gbps 40km
-177.000 đ
-472.500 đ
-Số lượng còn lại 0
--63%
-Module quang SFP APTEK APS1135-40 1.25Gbps, DDM, Tx1310/Rx1310, Single Mode 2 sợi, khoảng cách 20km.
-Module quang SFP APTEK APS1135-40 1.25Gbps
-185.000 đ
-495.000 đ
-Số lượng còn lại 0
--63%
-Nhân jack CommScope 1375055-1 Cat6 UTP SL
-88.000 đ
-234.900 đ
+Nguồn PoE+ UniFi U-PoE+ 30W 48V Gigabit
+561.000 đ
+1.500.000 đ
 Số lượng còn lại 0
 -35%
-Quạt mini cầm tay AECOOLY Aero Pro 3500 mAh – màu vàng (Gold) — quạt sạc pin nhỏ gọn, tiện mang theo khi đi làm, học, du lịch, dã ngoại hoặc sử dụng cá nhân khi trời nóng. Với thiết kế chắc chắn và hiện đại, quạt cung cấp luồng gió mạnh và ổn định — phù hợp dùng cả khi đi ngoài trời lẫn trong nhà.
-Quạt tích điện Mini cầm tay AECOOLY Aero Pro (3500mAh) – GOLD
-430.000 đ
-658.190 đ
-Số lượng còn lại 300
--35%
-Quạt mini cầm tay AECOOLY Aero Pro 3500 mAh – Pink là quạt sạc pin, nhỏ gọn và hiện đại, phù hợp để mang theo khi đi học, đi làm, đi du lịch, dã ngoại hoặc dùng khi cần làm mát cá nhân. Thiết kế chắc chắn, dễ cầm tay hoặc đặt bàn, quạt cung cấp luồng gió mạnh giúp làm mát nhanh trong ngày nóng.
-Quạt tích điện Mini cầm tay AECOOLY Aero Pro (3500mAh) – PINK
-430.000 đ
-658.190 đ
-Số lượng còn lại 300
--35%
-Quạt mini cầm tay AECOOLY Aero Pro 3500 mAh – Black là quạt sạc pin, nhỏ gọn và hiện đại, phù hợp để mang theo khi đi học, đi làm, đi du lịch, dã ngoại hay dùng khi cần làm mát cá nhân. Với thiết kế chắc chắn, dễ cầm tay hoặc đặt bàn, quạt cung cấp luồng gió mạnh, đủ để làm mát nhanh trong ngày nóng.
-Quạt tích điện Mini cầm tay AECOOLY Aero Pro (3500mAh) – BLACK
-430.000 đ
-658.190 đ
-Số lượng còn lại 300
--35%
-AECOOLY Aero Pro được thiết kế để mang đến luồng gió mạnh mẽ và hiệu quả làm mát tức thì. Với tốc độ quay ấn tượng lên đến 19000 vòng/phút, chiếc quạt mini này dễ dàng đánh tan cái nóng oi bức trong những ngày hè hoặc khi bạn đang di chuyển.
-Quạt tích điện Mini cầm tay AECOOLY Aero Pro (3500mAh) – BLUE (AEPH01-BL)
-430.000 đ
-658.190 đ
-Số lượng còn lại 300
--35%
-Quạt cầm tay AECOOLY Pocket 01 Mirror là lựa chọn hoàn hảo cho những ai cần một thiết bị làm mát tiện lợi, đẹp mắt và mang tính ứng dụng cao trong cuộc sống hằng ngày. Phiên bản màu Beige thanh lịch phù hợp cho cả nam và nữ, dễ mang theo mọi nơi.
-Quạt Cầm Tay AECOOLY Pocket 01 Mirror – BEIGE
-192.000 đ
-293.410 đ
-Số lượng còn lại 300
+Là đầu báo nhiệt không dây dùng công nghệ LoRa để truyền tín hiệu đến hệ thống trung tâm
+Cảm biến bằng phần tử nhiệt để phát hiện sự thay đổi nhiệt độ
+Nguồn điện: pin lithium, điện áp làm việc khoảng 3.0 V
+Đầu báo nhiệt Lora – Model NP-FW100
+536.000 đ
+820.300 đ
+Số lượng còn lại 189
+-66%
+Camera HD-TVI Hikvision 5MP có mic
+Hồng ngoại 30m, cắt lọc ICR
+Chống ngược sáng DWDR, BLC, HLC
+4 chế độ TVI/AHD/CVI/CVBS, IP67
+Bảo hành: 24 tháng
+Camera Hikvision DS-2CE16H0T-ITPFS 5MP Mic IP67
+589.000 đ
+1.750.000 đ
+Số lượng còn lại 1023
+-57%
+– Đầu dò hồng ngoại kép không dây anti-pet (Indoor).
+– Đầu dò hồng ngoại kép chống báo giả.
+– Tần số hoạt động: 433,92 MHz.
+– Khoảng cách kết nối về trung tâm ≥ 300m (in open area).
+– Khoảng cách dò: 8 – 12m, góc dò: 110°.
+Đầu dò hồng ngoại không dây KARASSN KS-318DCT
+643.000 đ
+1.500.000 đ
+Số lượng còn lại 19
+-20%
+– 9 Cổng RJ45 10/100 Mbps
+– 8 Cổng PoE+ truyền dữ liệu và nguồn trên từng cáp riêng lẻ
+– Hoạt động với các PD theo chuẩn IEEE 802.3af/at
+– Cấp nguồn POE lên đến 30 W cho mỗi cổng PoE
+– Cấp nguồn POE lên đến 67 W cho tất cả các cổng POE
+Switch 9 Cổng 10/100Mbps với 8 Cổng PoE+ TP-LINK TL-SF1009P
+800.000 đ
+1.000.000 đ
+Số lượng còn lại 120
+-51%
+Ghi lại mọi hình ảnh ở độ phân giải 3MP cực kì sắc nét
+Cung cấp khoảng cách hình ảnh lên đến 30m ngay cả trong bóng tối hoàn toàn
+âm thanh 2 chiều, cho phép giao tiếp thông qua micrô và loa tích hợp
+Chống chịu thời tiết IP66 kể cả trong thời tiết khắc nghiệt như mưa gió và bụi bẩn
+Lưu trữ nội bộ video 3MP lên đến 128 GB trên thẻ nhớ microSD
+Hoạt động với Trợ lý ảo Google và Amazon Alexa
+Camera IP Wifi TP-Link Tapo C310 3MP
+734.000 đ
+1.500.000 đ
+Số lượng còn lại 1201
+-30%
+Góc quay ngang 360 độ, dọc 114 độ, ghi lại video cực nét với độ phân giải cao 3MP.
+Tầm nhìn ban đêm hồng ngoại 850 nm quan sát với khoảng cách đến 9 m.
+Phát hiện chuyển động và gửi thông báo tức thì đến thiết bị di động của bạn.
+Kích hoạt đèn và âm báo để hù dọa những vị khách không mong muốn.
+Tương tác 2 chiều với loa và mic tích hợp sẵn.
+Hỗ trợ thẻ MicroSD 256 GB lưu được nhiều dữ liệu.
+Cài đặt và điều khiển dễ dàng qua ứng dụng Tapo.
+Camera IP 360 Độ 1536P TP-Link Tapo C210
+700.000 đ
+1.000.000 đ
+Số lượng còn lại 1201
+-21%
+Cổng giao tiếp: 8 Cổng Gigabit
+Tốc độ LAN: 10/100/1000Mbps
+Chức năng Plug&Play, MDI-MDIX, tự động dò tìm tốc độ, tính năng chuyển mạch Store & Forward (Vỏ sắt)
+Switch Chia Mạng 5 Port D-Link DGS-108 Chuẩn 1Gbps
+425.000 đ
+539.000 đ
+Số lượng còn lại 167
 Sản phẩm bán chạy
 Sản phẩm nổi bật
 Sản phẩm khuyến mãi
@@ -728,6 +755,12 @@ Hikvision
 Dahua
 Uniarch
 Xem thêm
+-56%
+Đầu ghi Imou NVR-N110-8A0E 10 kênh 4K camera
+Đã bán
+0
+896.500 đ
+2.037.500 đ
 -56%
 Camera Dome Wifi Dahua IPC-HDBW1230DE-SW 2MP
 Đã bán
@@ -758,12 +791,6 @@ Combo Camera Tiandy TC-C32QN 2MP + Thẻ 64GB
 0
 650.700 đ
 1.478.863 đ
--56%
-Combo Camera Tiandy TC-C32QN 2MP + Thẻ 32GB
-Đã bán
-0
-596.701 đ
-1.356.138 đ
 Báo Cháy, Báo Trộm
 Hochiki
 Kawasan
@@ -784,12 +811,12 @@ Camera tích hợp đầu báo nhiệt – Model HF-VH 221
 975.000 đ
 1.267.500 đ
 1
--23%
-Đầu báo khói RF – Model HF-S3E-R
+-56%
+Đầu báo khói Hikvision HF-S3E-R RF chạy pin
 Đã bán
 36
-377.000 đ
-490.100 đ
+510.400 đ
+1.160.000 đ
 2
 -23%
 Còi đèn báo động Lora – Model HK-SG-1124
@@ -875,5 +902,4 @@ Xem thêm
 282.100 đ
 651.000 đ
 -56%
-Công tắc từ xa Kawasan RF15B-RM2C 1500W bơm đèn
-Đã b
+Công tắc từ x

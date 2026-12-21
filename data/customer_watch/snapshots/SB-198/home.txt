@@ -1,4 +1,4 @@
-# SB-198 katalita.lt · home · https://www.katalita.lt/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-198 katalita.lt · home · https://www.katalita.lt/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Nauji produktai - Katalita.lt
 0
 Turite klausimų? Tel: +370 603 03213 ,
@@ -354,14 +354,14 @@ Nauji produktai
 MIKROTIK Compact Heavy-duty LTE Access Point LtAP LTE12 ax ( LtAP-5HaxT2HaxD&EG120K-EA)
 3x Gigabit LAN ports (802.3af/at PoE in) | 2.4 GHz 802.11b/g/n/ax dual-chain and 5 GHz 802.11a/n/ac/ax triple-chain | Multiple powering options (DC jack, PoE-IN, 2-pin terminal) | 1x MiniPCI-e slot | 2x Nano SIM slots | 1x USB 2.0 port type A | Built in GPS | IP54 | Router OS (Licence level 4)
 2026-11-20
-TP-LINK Outdoor Dual Lens Pan/Tilt Security Camera Tapo C575D (TapoC575D)
-4K Dual Lens Camera (3840 × 2160) | 170° Ultra-Wide View | Infrared and Full Color Night Vision (up to 30 m (98 ft)) | 1x LAN port | WiFi IEEE 802.11b/g/n/ac/ax | PoE/DC Power Supply | Person/Pet/Vehicle Detection and Notifications | Smart Motion Tracking | Two-way Audio| Up to 512 GB on a microSD card | IP66 | Google Assistant, Amazon Alexa,Samsung Smartthings
+TP-LINK Pan/Tilt Home Security Wi-Fi Camera, Tapo C212 (TapoC212)
+2K 3MP (2304x1296) | H.264 | Infrared Night Vision | Motion, Person and Sound Detection and Notifications | Motion Tracking | Two-Way Audio with Noise Cancellation| Up to 512 GB on a microSD card
 2026-11-20
 IMOU 6MP Outdoor Wi-Fi P&T Camera Titan Pro 6MP (IPC-U7LP-6T0N)
 6MP (3200x1800) | H.265 | Full-color Night Vision | 360° Coverage | Human Detection | Smart Tracking | Two-way Talk | Built-in Siren | Blue & Red Warning Light | Cloud Storage | 3.6 mm lens
 2026-11-20
-TP-LINK Pan/Tilt Home Security Wi-Fi Camera, Tapo C212 (TapoC212)
-2K 3MP (2304x1296) | H.264 | Infrared Night Vision | Motion, Person and Sound Detection and Notifications | Motion Tracking | Two-Way Audio with Noise Cancellation| Up to 512 GB on a microSD card
+TP-LINK Outdoor Dual Lens Pan/Tilt Security Camera Tapo C575D (TapoC575D)
+4K Dual Lens Camera (3840 × 2160) | 170° Ultra-Wide View | Infrared and Full Color Night Vision (up to 30 m (98 ft)) | 1x LAN port | WiFi IEEE 802.11b/g/n/ac/ax | PoE/DC Power Supply | Person/Pet/Vehicle Detection and Notifications | Smart Motion Tracking | Two-way Audio| Up to 512 GB on a microSD card | IP66 | Google Assistant, Amazon Alexa,Samsung Smartthings
 2026-11-18
 TP-LINK VIGI 5MP Full-Color Turret Network Camera, 2.8mm (VIGI-InSightS455-2.8)
 5MP Super-High Definition | 1/2.65” Progressive Scan CMOS | Aperture: F1.6 | H.265+ | SD card slot (up to 512 GB) | Smart Detection | Human & Vehicle Classification | PoE/12V DC | Full-Color Night Vision (30m) | Active Defense and Two-Way Audio | IP67 Waterproof | DIY Installation | Supports ONVIF | 2.8mm lens

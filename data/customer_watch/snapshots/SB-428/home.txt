@@ -1,4 +1,4 @@
-# SB-428 media-konwertery.pl · home · https://www.media-konwertery.pl/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-428 media-konwertery.pl · home · https://www.media-konwertery.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Mediakonwertery, konwertery światłowodowe, konwerter, mediakonwerter • www.media-konwertery.pl
 kamery-ip.com
 | routery.sklep.pl
@@ -70,20 +70,14 @@ Akcesoria
 (17)
 Login
 Hasło
-TP-Link MC112CS
-152,21 zł
-zoom
-Gwarancja: 2 lata
-Ilość:
-Kup teraz
-Fibrain FGMS-S31L-020-E
-261,74 zł
-zoom
-Gwarancja: 2 lata
-Ilość:
-Kup teraz
 TP-Link MC210CS
 222,94 zł
+zoom
+Gwarancja: 2 lata
+Ilość:
+Kup teraz
+TP-Link MC112CS
+152,21 zł
 zoom
 Gwarancja: 2 lata
 Ilość:
@@ -100,55 +94,61 @@ zoom
 Gwarancja: 2 lata
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT SC/PC-ST/PC OM4 (50/125 um) duplex 3m
-79,62 zł
+Fibrain FGMS-S31L-020-E
+261,74 zł
+zoom
+Gwarancja: 2 lata
+Ilość:
+Kup teraz
+Patchcord światłowodowy BKT LC/PC-SC/PC OM2 (50/125um) duplex 2m
+19,68 zł
 zoom
 Ilość:
 Kup teraz
-ATTE xFIBER-2-70
-351,78 zł
+Fibrain FMU-ABR01M-35O-020-E
+246,59 zł
 zoom
-Gwarancja: 3 lata
+Gwarancja: 2 lata
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT LC/PC-LC/PC OM2 (50/125um) duplex 1m
-35,23 zł
-zoom
-Ilość:
-Kup teraz
-Patchcord światłowodowy BKT LC/PC-ST/PC OM4 (50/125 um) duplex 5m
-77,77 zł
+Patchcord światłowodowy BKT ST/UPC-ST/UPC OS2 (9/125um) duplex 3m
+67,63 zł
 zoom
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT LC/UPC-SC/UPC OS2 (9/125um) duplex 3m
-12,10 zł
+Patchcord światłowodowy BKT LC/APC-SC/APC OS2 (9/125um) duplex 1m
+54,12 zł
 zoom
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT LC/PC-LC/PC OM2 (50/125um) duplex 2m
-24,21 zł
+Każdy dodatkowy metr 9/125 kabla 2,8mm I-V (ZN) H 2E 9/125um żółty OS2
+1,61 zł
 zoom
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT SC/PC-ST/PC OM2 (50/125um) duplex 5m
-67,26 zł
+Patchcord światłowodowy BKT SC/PC-ST/PC OM3 (50/125 um) duplex 1m
+59,41 zł
+zoom
+Ilość:
+Kup teraz
+Patchcord światłowodowy BKT ST/PC-ST/PC OM3 (50/125 um) duplex 3m
+70,11 zł
 zoom
 Ilość:
 Kup teraz
 Ostatnio dodane produkty
 Producenci
 Ostatnio szukane
-MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 3KM 1GB/S 1550NM/1310NM GIGABIT ...
-26,21 zł
 MODUŁ ŚWIATŁOWODOWY SFP DO 10KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
 29,75 zł
+MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 20KM 1GB/S 1550NM/1310NM GIGABIT ...
+26,92 zł
+MODUŁ ŚWIATŁOWODOWY SFP DO 20KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
+31,17 zł
 MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 3KM 1GB/S 1550NM/1310NM GIGABIT ...
 26,21 zł
 MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 3KM 1GB/S 1310NM/1550NM GIGABIT ...
 24,80 zł
-MODUŁ ŚWIATŁOWODOWY SFP DO 2KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
-28,34 zł
 Allied Telesis
 ATTE
 BKT-ELEKTRONIK
@@ -248,11 +248,11 @@ Kontakt
 Praca
 Statystyki:
 Ostatnia aktualizacja:
-2026-12-20
+2026-12-21
 W ofercie:
 - 602 produktów,
 - 18 producentów.
-Użytkownicy on-line: 8
+Użytkownicy on-line: 3
 Obserwuj produkty
 Najczęściej sprzedawane
 Najczęściej oglądane

@@ -1,5 +1,5 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-20T08:27:23Z · HTTP 200
-Blog | SYSCOM
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-21T09:13:38Z · HTTP 200
+Blog Técnico | SYSCOM
 Productos
 0
 Iniciar Sesión
@@ -32,7 +32,7 @@ Energía 146
 Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
-Blog SYSCOM
+Blog Técnico SYSCOM
 Videovigilancia Control de acceso
 Hikvision Diciembre 2026: accesos inteligentes, audio IP y desarmado automático
 Accesos con video, desarmado automático, barreras con ANPR, audio IP y disuasión con IA.

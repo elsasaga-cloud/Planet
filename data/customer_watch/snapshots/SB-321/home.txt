@@ -1,7 +1,7 @@
-# SB-321 BWsystems · home · https://bwsystems.de/ · fetched 2026-12-20T08:27:23Z · HTTP 503
+# SB-321 BWsystems · home · https://bwsystems.de/ · fetched 2026-12-21T09:13:38Z · HTTP 503
 The page is temporarily unavailable
 The page you are looking for is temporarily unavailable.
 Please try again later.
-9e1b448f63ae3136f0b9af3f374ed0f0
-9bf5c0f823783d4746e7f56dc9056ec4
-4312a26075a71ce9ce54e90238a60fbc
+ef2d2ad0f4b38455261f4e23b00158a3
+27664d983f00756663c1ad51d4dc16a1
+fa06c4f21f0e73c3b5a335704b7d967a

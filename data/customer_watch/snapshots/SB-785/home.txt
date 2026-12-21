@@ -1,4 +1,4 @@
-# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Smart Systems | Online Computer Store in Amman
 Welcome visitor you can login or create an account .
 Home
@@ -6,6 +6,7 @@ About Us
 Brands
 A
 Acronis
+APC (Schneider Electric)
 Apacer
 Acer
 Adata
@@ -21,15 +22,6 @@ Remax
 RAPOO
 Romoss
 Riello
-S
-Schneider Electric
-SAMSUNG
-SanDisk
-Seagate
-Share Technology
-Sony
-SUMFFIS
-Synology
 T
 TP-Link
 Tecnoware
@@ -91,6 +83,14 @@ Canon
 Clay Regazzoni
 Creative
 Crucial
+S
+SAMSUNG
+SanDisk
+Seagate
+Share Technology
+Sony
+SUMFFIS
+Synology
 M
 MSI
 Microsoft
@@ -362,6 +362,14 @@ Car Charger Maintenance
 Laptop maintenance
 Special Deals
 Stock Update
+APC Easy UPS 1600VA / 900W, Tower, 230V, 4 UNIVERSAL Outlets, AVR
+JOD 129 . 00
+Earning In Reward Points:
+0
+Power HQ Distribution Unit-6 Outlets 13A - PDU FOR CABINET 6 WAYS (Metal)
+JOD 23 . 00
+Earning In Reward Points:
+16
 Schneider Electric Easy Rack UPS 1 Ph On-Line, 3000VA / 2400W, Rackmount 2U, 230V, 6x IEC C13 + 1x IEC C19 outlets, Intelligent Card Slot, LCD, W/ Rail Kit
 JOD 579 . 00
 Earning In Reward Points:
@@ -402,14 +410,6 @@ Vention RJ45 Strain Relief Boots Milky Gray PVC Type 50 Pack IODM0-50
 JOD 4 . 00
 Earning In Reward Points:
 6
-Vention Cat.6A SFTP Patch Cable 10M Gray
-JOD 10 . 00
-Earning In Reward Points:
-0
-Vention Cat6 UTP Patch Cable 15M Black
-JOD 10 . 00
-Earning In Reward Points:
-0
 Trending
 Canon Ink Cartridge PG-445 Black
 JOD 15 . 00

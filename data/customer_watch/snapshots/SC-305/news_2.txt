@@ -1,33 +1,308 @@
-# SC-305 prosoft.ru · news_2 · https://prosoft.ru/news/product/ · fetched 2026-12-20T08:27:23Z · HTTP 500
-[Bitrix\Main\DB\ConnectionException]
-Mysql connect error [localhost]: (2002) Connection refused (400)
-/home/bitrix/www/bitrix/modules/main/lib/db/mysqliconnection.php:86
-#0: Bitrix\Main\DB\MysqliConnection->connectInternal
-/home/bitrix/www/bitrix/modules/main/lib/Data/Connection.php:53
-#1: Bitrix\Main\Data\Connection->getResource
-/home/bitrix/www/bitrix/modules/main/lib/db/mysqlisqlhelper.php:413
-#2: Bitrix\Main\DB\MysqliSqlHelper->forSql
-/home/bitrix/www/bitrix/modules/main/lib/Config/Option.php:225
-#3: Bitrix\Main\Config\Option::load
-/home/bitrix/www/bitrix/modules/main/lib/Config/Option.php:96
-#4: Bitrix\Main\Config\Option::getRealValue
-/home/bitrix/www/bitrix/modules/main/lib/Config/Option.php:34
-#5: Bitrix\Main\Config\Option::get
-/home/bitrix/www/bitrix/modules/main/lib/HttpRequest.php:422
-#6: Bitrix\Main\HttpRequest->prepareCookie
-/home/bitrix/www/bitrix/modules/main/lib/HttpRequest.php:70
-#7: Bitrix\Main\HttpRequest->__construct
-/home/bitrix/www/bitrix/modules/main/lib/HttpApplication.php:40
-#8: Bitrix\Main\HttpApplication->initializeContext
-/home/bitrix/www/bitrix/modules/main/lib/Application.php:150
-#9: Bitrix\Main\Application->initialize
-/home/bitrix/www/bitrix/modules/main/include.php:18
-#10: require_once(string)
-/home/bitrix/www/bitrix/modules/main/include/prolog_before.php:19
-#11: require_once(string)
-/home/bitrix/www/bitrix/modules/main/include/prolog.php:10
-#12: require_once(string)
-/home/bitrix/www/bitrix/header.php:2
-#13: require(string)
-/home/bitrix/www/news/product/index.php:2
-----------
+# SC-305 prosoft.ru · news_2 · https://prosoft.ru/news/product/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+Продуктовые новости
+Партнерам
+Избранное
+Авторизация
+English
+Каталог
+Направления
+Бренды
+Встраиваемые и магистральные системы
+Биометрическая идентификация
+Программное обеспечение для АСУТП
+Промышленные и мобильные компьютеры
+ПЛК и системы ввода‑вывода
+Промышленное коммуникационное оборудование
+Визуализация и операторский интерфейс
+УСО и взрывозащита
+Источники питания и ИБП
+Монтажные шкафы и конструктивы
+Клеммы, кабели, инструмент
+Измерения и автоматизация
+A AAEON
+ACME PORTABLE CORP.
+ADDI-DATA
+ADLINK Technology Inc.
+Advanced Micro Peripherals
+Advantech
+AdvantiX
+Aetina Corporation
+Apacer Technology BV
+APC
+APLEX
+Art Technology
+B Belden
+BioSmart
+C CHUX
+CONTEG
+CyberPower Systems
+D Dataforth
+Delta Electronics
+Duagon
+E EFFERT
+Emdoor Info
+EtherWAN
+EvroPribor
+F Fastwel
+G GCAN
+GE Digital Energy GE/DE
+GeoVision
+Getac
+GM International
+Grayhill
+H HIDEN
+Hilscher
+Hirschmann
+HOLLYSYS
+I iBASE
+ICONICS
+iEi
+IFC Technology
+iKey
+InduKey
+Innodisk
+Intellect
+J JHC Technology
+K Key Technology
+L Libelium
+M MasterSCADA
+N NARIONIX
+NewPwr
+NSI
+O On Time
+ORing
+P Pepperl+Fuchs (FA)
+Pepperl+Fuchs (PA)
+Perfectron
+PFORT
+PINGHE
+POWERCOM
+ProVS
+Q QNX
+R RDEKONO
+Remer
+Rittal
+S Scaime
+Schroff
+Spectrum Instrumentation GmbH
+Swissbit AG
+T TDK-Lambda
+TiePie Engineering
+V VIPA
+VIVOTEK
+W WAGO
+Weidmuller
+Weintek
+Wind River
+X XP Power
+Y Yingjiao Electrical
+А Адваланж (АРМА ПЛК)
+Д ДКС
+К Кастом Инжиниринг
+Клемсан РУС
+Л Ленпромавтоматика
+Н НИИ ВК
+Р РЕГЛАБ
+С Сайбер Электро
+Э Эремекс
+Товары на складе
+О компании
+О Компании
+Центральный офис
+Представители в регионах
+Партнеры
+Дилеры
+Медиаблог
+Продуктовые новости
+Отраслевые новости
+Календарь мероприятий
+Видео
+Публикации
+Инфопортал «Современная электроника и технологии автоматизации»
+Поддержка
+Доставка продукции
+Гарантийное обслуживание
+Техническая библиотека
+Учебный центр
+Обратная связь
+HR
+Вакансии
+Найти
+en
+Главная Новости Продуктовые новости
+Продуктовые новости
+Единственные в России: операторские панели Weintek серии cMTx получили сертификат РМРС
+Представитель ПРОСОФТ в Санкт-Петербурге получил эксклюзивное право на поставку панелей оператора Weintek с Сертификатом Типового Одобрения (СТО) Российского морского регистра судоходства (РМРС).
+04.12.2026
+Getac MX60 — новый защищённый планшет с поддержкой ИИ для самых ответственных применений
+Компания Getac представила защищённый планшет MX60, разработанный для использования в сложных полевых условиях.
+26.11.2026
+Компания AAEON выпустила новую линейку промышленных панельных компьютеров для работы с ИИ
+Представлена новая серия панельных компьютеров ACP-4000 от AAEON, объединяющая промышленные сенсорные экраны и высокопроизводительные вычисления на базе искусственного интеллекта (ИИ).
+05.11.2026
+Одноплатный компьютер размером с банковскую карту — UP WCL от AAEON на базе процессоров Intel Wildcat Lake
+Компания AAEON анонсировала выход одноплатного компьютера UP WCL (UP Wildcat Lake), предназначенного для создания встраиваемых систем и периферийных устройств с поддержкой искусственного интеллекта (ИИ).
+28.10.2026
+Новое поколение ноутбука B360X с поддержкой ИИ и диагональю экрана 14 дюймов
+Компания Getac Technology Corporation представила новое поколение полностью защищённого ноутбука B360XG4. Он оснащён новейшими процессорами Intel Core Ultra (серия 3) с технологией Intel AI Boost.
+27.10.2026
+Рабочая станция BRAV‑7138 с поддержкой ИИ — вычислительная мощность для эффективных граничных решений
+Сегодня искусственный интеллект (ИИ) стремительно проникает во все сферы жизнедеятельности: технология эволюционирует от «цифровой генерации» к «физической реализации». Модели ИИ уже не ограничиваются функциями чат‑ботов — они напрямую управляют промышленными роботами, беспилотным транспортом и производственными линиями.
+15.10.2026
+Новое поколение взрывозащищённого 10‑дюймового планшета UX10, адаптированное под задачи ИИ
+Компания Getac, мировой лидер по производству защищённых мобильных ноутбуков и планшетов, представила новое поколение взрывозащищённого 10‑дюймового планшета UX10 на базе операционной системы Windows.
+12.10.2026
+Масштабная распродажа электронных компонентов со склада — продукция мировых брендов по низким ценам!
+ПРОЧИП, подразделение компании ПРОСОФТ, специализирующееся на дистрибуции электронных компонентов, объявляет реализацию складских запасов полупроводников и комплектующих от ведущих зарубежных производителей, в том числе Texas Instruments, Intel, Infineon, STMicroelectronics и Analog Devices.
+16.09.2026
+Новый релиз MasterSCADA 4D — 1.3.10
+Отечественная компания-разработчик IEK Digital выпустила новый релиз платформы для автоматизации и диспетчеризации MasterSCADA 4D - 1.3.10.
+06.08.2026
+Новая серия панельных компьютеров AdvantiX PPC-EA
+Компания Адвантикс представляет новую серию панельных компьютеров PPC-EA, которая является логическим развитием линейки PPC‑ES. Все модели PPC‑EA поставляются с резистивными сенсорными экранами диагональю 15–21″. Опционально доступны к заказу модели и с ёмкостными сенсорными экранами. Также можно заказать устройства с экраном повышенной яркости и контрастности. Модели серии защищены от попадания воды и пыли по стандарту IP66 (по передней панели) и могут эксплуатироваться при температурах от +5 °C до +40 °C.
+24.07.2026
+Показать больше
+Разделы
+Продуктовые новости
+Отраслевые новости
+Календарь мероприятий
+Видео
+Публикации
+Инфопортал «Современная электроника и технологии автоматизации»
+Фильтр
+По брендам
+AAEON (41)
+ACME PORTABLE CORP. (4)
+ADDI-DATA (1)
+ADLINK Technology Inc. (74)
+Advanced Micro Peripherals (2)
+Advantech (107)
+AdvantiX (64)
+Aetina Corporation (5)
+Apacer Technology BV (21)
+APC (3)
+APLEX (14)
+Belden (1)
+BioSmart (13)
+CHUX (1)
+CyberPower Systems (13)
+Dataforth (8)
+Delta Electronics (13)
+Duagon (1)
+Emdoor Info (1)
+EtherWAN (23)
+EvroPribor (2)
+Fastwel (83)
+GE Digital Energy GE/DE (1)
+GeoVision (16)
+Getac (42)
+GM International (8)
+Grayhill (1)
+HIDEN (2)
+Hilscher (2)
+Hirschmann (28)
+iBASE (33)
+ICONICS (21)
+iEi (12)
+iKey (6)
+InduKey (5)
+Innodisk (46)
+Intellect (1)
+JHC Technology (16)
+Key Technology (7)
+Libelium (9)
+MasterSCADA (15)
+NewPwr (3)
+NSI (6)
+ORing (1)
+Pepperl+Fuchs (FA) (4)
+Pepperl+Fuchs (PA) (6)
+Perfectron (3)
+PFORT (7)
+POWERCOM (3)
+ProVS (2)
+Remer (6)
+Rittal (8)
+Scaime (1)
+Schroff (6)
+Spectrum Instrumentation GmbH (18)
+Swissbit AG (1)
+TDK-Lambda (39)
+TiePie Engineering (8)
+VIPA (8)
+VIVOTEK (2)
+WAGO (16)
+Weintek (40)
+Wind River (8)
+XP Power (25)
+Ленпромавтоматика (3)
+РЕГЛАБ (3)
+Сайбер Электро (7)
+По направлениям
+Программное обеспечение для АСУТП (26)
+Промышленные и мобильные компьютеры (77)
+Источники питания и ИБП (71)
+ПЛК и системы ввода‑вывода (31)
+Промышленное коммуникационное оборудование (50)
+УСО и взрывозащита (11)
+Визуализация и операторский интерфейс (75)
+Монтажные шкафы и конструктивы (8)
+Клеммы, кабели, инструмент (2)
+Измерения и автоматизация (25)
+Биометрическая идентификация (16)
+Встраиваемые и магистральные системы (145)
+По годам
+2026
+2025
+2024
+2023
+2022
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007
+2006
+2005
+2004
+2003
+2002
+2001
+Подписка
+на новости
+© ПРОСОФТ, 1996-2026
+Конфиденциальность
+Контакты
+Телефон: +7 (495) 234-06-36
+Факс: +7 (495) 234-06-40
+info@prosoft.ru
+×
+Авторизация
+E-mail
+Пароль
+Войти
+Запомнить меня
+Восстановить пароль
+Регистрация
+×
+Обратная связь
+Ваше сообщение *
+ФИО *
+E-mail *
+Телефон
+Наименование компании
+* - поля, обязательные для заполнения
+Нажимая кнопку "отправить", я даю свое согласие на
+обработку персональных данных
+Мы используем cookie. Продолжая использовать сайт, вы соглашаетесь с Политикой конфиденциальности .
+Принять

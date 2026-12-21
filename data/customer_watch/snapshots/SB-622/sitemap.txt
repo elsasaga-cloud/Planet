@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-19	https://market-telecom.kz/blog
+2026-12-21	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -68,6 +68,7 @@
 2026-11-09	https://market-telecom.kz/entry-control
 2026-11-09	https://market-telecom.kz/fire-alarm
 2026-11-09	https://market-telecom.kz/video-for-shop
+2026-12-21	https://market-telecom.kz/call-records
 2026-12-18	https://market-telecom.kz/blog/raschet-turniketov
 2026-12-17	https://market-telecom.kz/blog/kak-pravilno-prolozhit-vituyu-paru-na-ulitse-po-fasadu-vozduhu-i-v-zemle
 2026-12-02	https://market-telecom.kz/blog/antivirus-dlya-ofisa-chem-otlichaetsya-zaschita-otdelnyh-pk-ot-korporativnogo-resheniya
@@ -211,5 +212,4 @@
 2024-11-08	https://market-telecom.kz/news/jabra-ai
 2025-12-08	https://market-telecom.kz/news/grandstream-ghp630w-i-ghp631w
 2025-09-04	https://market-telecom.kz/blog/data-storage-systems
-2025-09-09	https://market-telecom.kz/blog/video-dom
-2025-09-03	https://market-telecom.kz/blog/v
+2025-09-09	https://market-telecom.kz/blog/vid

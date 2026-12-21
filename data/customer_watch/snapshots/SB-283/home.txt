@@ -1,8 +1,8 @@
-# SB-283 oncuguvenlik.com.tr · home · https://www.oncuguvenlik.com.tr/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-283 oncuguvenlik.com.tr · home · https://www.oncuguvenlik.com.tr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Öncü Güvenlik Sistemleri A.Ş.
-$(USD): 51.4239
+$(USD): 51.4462
 |
-€(EUR): 54.8947
+€(EUR): 55.0614
 Ara
 KURUMSAL
 ÜRÜNLERİMİZ
@@ -80,7 +80,7 @@ ETKİNLİKLERİMİZ
 TR
 Türkçe (TR)
 English (EN)
-$(USD): 51.4239 | €: 54.8947
+$(USD): 51.4462 | €: 55.0614
 Bayi Girişi
 Öncü Güvenlik Sistemleri A.Ş.
 Hızlı Teslimat

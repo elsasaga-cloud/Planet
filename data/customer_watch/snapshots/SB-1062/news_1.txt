@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-21T09:13:38Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,15 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1845 result(s)
+1847 result(s)
 Loading...
-1845 result(s)
+1847 result(s)
+Customer Reviews
+Omega 3’s quest for a single source of truth to scale fishing operations in Croatia
+December 21, 2026
+Business Hacks
+How Long Does Odoo Implementation Take? Stages, Prerequisites, and Timeline Risks
+December 21, 2026
 Customer Reviews
 How Brandley Business Solutions Builds Its Odoo Consulting Practice
 December 18, 2026
@@ -209,12 +215,6 @@ How to prevent sensitive data leaks when connecting external apps, portals, and 
 December 15, 2026
 Customer Reviews
 How Japan Travel Streamlined Project Management and Team Visibility Across 3 Businesses with Odoo
-December 14, 2026
-Success Stories
-Katium Design: How Odoo Supports the Growth of a Specialized Operation
-December 14, 2026
-Business Hacks
-ERP vs Multiple Business Apps: What's the Difference?
 December 14, 2026
 1
 2

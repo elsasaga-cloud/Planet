@@ -1,4 +1,4 @@
-# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-2976 blake-uk.com · home · https://blake-uk.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 TV, Networking, Fibre and LEO Mounts - Blake UK
 Free delivery available
 Google Reviews 4.9
@@ -598,23 +598,24 @@ View All
 Kits
 Perfectly Curated Bundles for You
 View All
-3ft x 1in Eaves Fix Kit-Alloy Single Bend Mast
-EAVESFIXKIT1
-Loft bracket installation kit
-Single bend pole
-Aluminium & complete with an end cap
-3ft pole
-£22.21 Inc VAT
-£18.51 Exc VAT
+9x9 Welded Wall Bracket Painted & Kit
+WALLFIXKIT2A
+Kit for installing an aerial on a wall
+Wall bracket, pole & fixing kit
+Ideal for temporary installs
+Suitable for TV & Wi-Fi aerials
+£24.30 Inc VAT
+£20.25 Exc VAT
 Add To Basket More Info
-Wi-Fi Kit For 4 Rooms - Wall Mountable
-WIFIKIT-WALL-4
+Aerial Fixing Kit For Loft Mounting - Up To 2 TVs
+AERIALKIT-LOFT-2
 Perfect for residential DIY
+Full system for up to 2 TVs
 Pre-made kit
 Includes all necessary parts
-Comes with 4x 100m and 1x 3m CAT6 patch lead
-£673.18 Inc VAT
-£560.98 Exc VAT
+Comes with 3x 10m of RG6 cable
+£116.36 Inc VAT
+£96.97 Exc VAT
 Add To Basket More Info
 Aerial Fixing Kit For Wall Mounting - Up To 4 TVs
 AERIALKIT-WALL-4
@@ -626,44 +627,43 @@ Comes with 100m of RG6 cable
 £346.74 Inc VAT
 £288.95 Exc VAT
 Add To Basket More Info
-4G Router Kit For Caravans, Motorhomes, and Boat
-4GKIT-CARAVAN
-Perfect for residential DIY
-Pre-made kit
-Includes all necessary parts
-£689.14 Inc VAT
-£574.28 Exc VAT
+Fibre Optical Tool Kit
+BFTL-KIT-1
+7 Piece Tool Kit
+Preparation
+Cleaning
+Fault finding and testing
+£90.30 Inc VAT
+£75.25 Exc VAT
 Add To Basket More Info
-Pole Mount Adaptor Kit for BLCAB1 and BLCAB2 Enclosures Mounts cabinet...
-BLCABPOLE1-2
-Enables you to pole mount any of the IRS cabinet...
-Various sizes to suit cabinet size and weights
-Mount on up to a 4in pole
-£23.33 Inc VAT
-£19.44 Exc VAT
+6 Pressed Chimney Full Kit
+CHIMNEYFIXKIT1A
+Kit to install an aerial on a chimney
+Chimney plate, pole & U bolts
+Ideal for temporary installs
+Suitable for TV & Wi-Fi aerials
+£15.18 Inc VAT
+£12.65 Exc VAT
 Add To Basket More Info
 New
 View All
 New
 Explore Our Latest Innovations
 View All
-One Gang Brush Faceplate
-BLA-MOD-BRUSH-1G
-Supports Euro Module inserts
-Standard 1 gang format
-Industry‑Standard white finish
-Square edge plate design
-Neat cable management
-£5.03 Inc VAT
-£4.19 Exc VAT
+0.5m FTP HQ CAT6 Patch Leads Pack 12 - 4 Colours: Violet, White, Black...
+PROPATCH0050M-6-12PK
+25cm x 12 Pack, ideal for patching 1U or 2U...
+Multi-coloured (White, Black, Violet, Green)
+Solid Copper S/FTP CAT6 patch cable
+CAT6 shielded plugs
+Colour-blind friendly
+£17.51 Inc VAT
+£14.59 Exc VAT
 Add To Basket More Info
-Blake QuikCab Side Lock Kit
-BLA-QUIKCAB-LOCK
-Secures side panel access
-Includes one lock and two keys
-Restricts unauthorised access
-Quick and easy to install
-Compatible with the Blake QuikCab range
-£4.18 Inc VAT
-£3.48 Exc VAT
-Add
+Blake QuikCab Wi-Fi Antenna
+BLA-QUIKCAB-WIFI
+Dual-band 2.4GHz/5GHz Wi-Fi
+5dBi omnidirectional gain
+SMA male pin connector
+50 Ohm impedance
+Compatible with 

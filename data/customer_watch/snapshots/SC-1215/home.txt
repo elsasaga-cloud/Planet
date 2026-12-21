@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-21T09:13:38Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -13,31 +13,26 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(FTC21) Fiber-to-Copper converter
-€ 49.20
-€ 42.20 + PVN
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 299.00 + PVN
 ⇄
 Jaunums
 (EC25-EU&SXTsq) MikroTik SXTsq Embedded LTE4
 € 75.90 + PVN
 ⇄
 Akcija!
-wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
-€ 118.80
-€ 102.00 + PVN
+(FTC21) Fiber-to-Copper converter
+€ 49.20
+€ 42.20 + PVN
 ⇄
 Jaunums
 (D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
 € 119.90 + PVN
 ⇄
 Karsts
-(CRS354-48G-4S+2Q+RM) Cloud Router Switch 354-48G-4S+2Q+RM with RouterOS L5 license
-€ 493.35 + PVN
-⇄
-Akcija!
-(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
-€ 1555.74
-€ 1359.00 + PVN
+(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+€ 218.90 + PVN
 ⇄
 Akcija!
 (FTC11XG) Smart Fiber-to-Copper Converter (EU)
@@ -45,9 +40,14 @@ Akcija!
 € 100.00 + PVN
 ⇄
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 299.00 + PVN
+wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
+€ 118.80
+€ 102.00 + PVN
+⇄
+Akcija!
+(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+€ 1555.74
+€ 1359.00 + PVN
 ⇄
 ‹
 ›
@@ -57,7 +57,7 @@ Katalogs 2
 Ražotājs
 Vērtības 15
 MikroTik
-270
+269
 Ubiquiti
 1
 TP-Link
@@ -135,7 +135,7 @@ Komplekts
 Poe inžektors
 5
 60 GHz bezvadu iekārta
-6
+5
 Optiskais savienojums
 21
 Video ierakstītājs
@@ -155,7 +155,7 @@ Optikas formāta adapters
 Pieslēgvietas 15
 Ethernet portu skaits
 1
-57
+56
 2
 25
 3
@@ -185,7 +185,7 @@ Ethernet ātrums
 100 Mb/s
 40
 1 Gb/s
-129
+128
 2,5 Gb/s
 19
 5 Gb/s
@@ -278,7 +278,7 @@ PoE-out porti
 1
 1 Gb/s RJ45 porti
 1
-41
+40
 2
 10
 3
@@ -323,7 +323,7 @@ Kombinēto portu skaits
 Barošana 17
 PoE-in
 Jā
-139
+138
 PoE-out
 Jā
 58
@@ -333,9 +333,9 @@ PoE-in standarts
 Passive PoE
 56
 802.3af
-73
+72
 802.3at
-59
+58
 802.3bt
 5
 PoE-out standarts
@@ -353,7 +353,7 @@ DC
 AC
 34
 PoE
-139
+138
 USB
 11
 Terminālis
@@ -399,7 +399,7 @@ Min. PoE-in spriegums
 17 V
 1
 18 V
-26
+25
 20 V
 2
 24 V
@@ -417,8 +417,6 @@ Maks. PoE-in spriegums
 19
 30 V
 25
-48 V
-1
 56 V
 4
 57 V
@@ -477,7 +475,7 @@ Maks. patēriņš
 9 W
 2
 10 W
-8
+7
 11 W
 5
 12 W
@@ -662,9 +660,9 @@ Bezvadu tīkls 12
 Wi-Fi standarts
 Vērtības 7
 Wi-Fi 4
-76
+75
 Wi-Fi 5
-43
+42
 Wi-Fi 6
 22
 Wi-Fi 7
@@ -672,21 +670,21 @@ Wi-Fi 7
 Wi-Fi 1
 57
 Wi-Fi 2
-45
+44
 Wi-Fi 3
 57
 Wi-Fi frekvence
 2,4 GHz
 59
 5 GHz
-50
+49
 6 GHz
 1
 Lietojums
 Iekštelpām
 10
 Ārtelpām
-62
+61
 Antenas pastiprinājums
 2 dBi
 6
@@ -719,7 +717,7 @@ Antenas pastiprinājums
 6.5
 1
 11.5
-3
+2
 4.3
 2
 3.9
@@ -836,7 +834,7 @@ LTE B13
 2
 Wi-Fi radio ķēžu skaits
 1
-8
+7
 2
 64
 3
@@ -851,7 +849,7 @@ Vērtības 16
 300 Mb/s
 40
 433 Mb/s
-6
+5
 450 Mb/s
 1
 574 Mb/s
@@ -929,7 +927,7 @@ Vērtības 39
 5 GHz / 5.5 dBi
 5
 5 GHz / 11.5 dBi
-3
+2
 2.4 GHz / 6 dBi
 4
 2.4 GHz / 12 dBi
@@ -982,7 +980,7 @@ ip69k
 1
 Arhitektūra
 ARM 32 bit
-53
+52
 ARM 64 bit
 32
 MIPSBE
@@ -996,7 +994,7 @@ Vērtības 34
 IPQ-5018
 2
 IPQ-4019
-13
+12
 IPQ-4018
 5
 IPQ-5010
@@ -1067,7 +1065,7 @@ Procesora kodoli
 2
 38
 4
-43
+42
 16
 3
 RAM
@@ -1078,7 +1076,7 @@ RAM
 128 MB
 26
 256 MB
-36
+35
 512 MB
 16
 1 GB
@@ -1098,7 +1096,7 @@ Vērtības 14
 32 MB
 14
 64 MB
-3
+2
 128 MB
 50
 256 MB
@@ -1123,7 +1121,7 @@ Vērtības 14
 1
 Krātuves tips
 FLASH
-90
+89
 NAND
 64
 Operētājsistēma
@@ -1134,12 +1132,12 @@ SwOS
 SwOS Lite
 1
 RouterOS (versija nav norādīta)
-68
+67
 RouterOS licence
 3
 18
 4
-70
+69
 5
 35
 6
@@ -1175,7 +1173,7 @@ DIN sliede
 1
 Dzesēšana
 Pasīva
-128
+127
 Aktīva
 25
 Papildu iespējas
@@ -1195,7 +1193,7 @@ Konsoles ports
 Bluetooth
 7
 GNSS/GPS
-13
+12
 LoRa
 11
 Komutācijas mikroshēma
@@ -1287,7 +1285,7 @@ Min. darba temperatūra
 0 °C
 17
 -40 °C
-137
+136
 -30 °C
 13
 -20 °C
@@ -1310,7 +1308,7 @@ Maks. darba temperatūra
 65 °C
 4
 70 °C
-134
+133
 75 °C
 1
 80 °C
@@ -1686,15 +1684,18 @@ Cena on-line :
 Noliktavā 2
 −
 +
-Jaunums (IAQM-THC2PV-W) MikroTik CLAIRÉ-White
+Akcija! (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
 ⇄
-Ar CLAIRÉ vari izmērīt CO₂ koncentrāciju, sīko daļiņu un gaistošo organisko savienojumu (GOS) līmeni, kā arī temperatūru un gaisa mitrumu. Izmanto šos mērījumus viedmājas automatizācijai ar Matter over Thread.
-Jaunums
+CRS418-8P-8G-2S+RM ir daudzfunkciju tīkla komutators ar 16 Gigabit Ethernet portiem, no kuriem astoņi atbalsta PoE-out, atsevišķu pārvaldības portu, diviem 10G SFP+ augšupsavienojumiem un 2,2 GHz četrkodolu ARM procesoru. Piemērots arī mazu un vidēju biroju maršrutēšanai. Pēc MikroTik datiem, tas ir aptuveni trīsreiz ātrāks par CRS320 vai CRS328.
+Akcija!
 Papildus informācija
+Mazumcena: € 396.80 + PVN
 Cena on-line :
-€ 84.00
+€ 299.00
 + PVN
-Noliktavā 15
+Noliktavā 40
+E2 Noliktavā 13
+Lūdzu zvaniet +371 67724000
 −
 +
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
@@ -1712,18 +1713,6 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Karsts (MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
+Jaunums (IAQM-THC2PV-W) MikroTik CLAIRÉ-White
 ⇄
-Jaudīgs Wi-Fi 7 mājas maršrutētājs un multivides centrmezgls, kas apvieno trīsjoslu bezvadu savienojumu, piecus 2,5G Ethernet portus, iebūvētu viedo mājas atbalstu Matter/Thread un četrkodolu ARM procesoru konteineriem, uzglabāšanai un uzlabotai tīklošanai.
-Karsts
-Papildus informācija
-Cena on-line :
-€ 218.90
-+ PVN
-Noliktavā 21
-Nākamā piegāde: 2027-01-04
-−
-+
-(RBD53iG-5HacD2HnD) MikroTik RouterBoard hAP ac³
-⇄
-Bezvad
+Ar CLAIRÉ vari izmērīt CO₂ koncentrāciju, sīko daļiņu un gaistošo organisko savienojumu (GOS) līmeni, kā arī temperatūru un gaisa mitrumu. Izmanto šos mērījumus viedmājas automatizācijai ar Matter over Threa

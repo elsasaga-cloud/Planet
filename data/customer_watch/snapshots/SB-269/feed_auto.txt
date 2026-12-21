@@ -1,4 +1,4 @@
-# SB-269 contradata.it · feed_auto · https://www.contradata.it/feed/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-269 contradata.it · feed_auto · https://www.contradata.it/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Fri, 11 Dec 2026 08:34:09 +0000	28 nuovi Slim Panel PC industriali di Cincoze	https://www.contradata.it/28-nuovi-panel-pc-industriali-sottili-di-cincoze/
 Mon, 26 Oct 2026 11:47:06 +0000	DPC-1210 Darveen: IA sempre più efficiente	https://www.contradata.it/dpc-1210-darveen-ia-sempre-piu-efficiente/
 Fri, 16 Oct 2026 10:34:20 +0000	Stabilità ed efficienza produttiva: la nuova soluzione EMC esterna di Cincoze	https://www.contradata.it/stabilita-ed-efficienza-produttiva-la-nuova-soluzione-emc-esterna-di-cincoze/

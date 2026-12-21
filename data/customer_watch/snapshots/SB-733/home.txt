@@ -1,4 +1,4 @@
-# SB-733 Preciso Technology SDN BHD · home · https://precisotechnology.com.my/ · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-733 Preciso Technology SDN BHD · home · https://precisotechnology.com.my/ · fetched 2026-12-21T09:13:38Z · HTTP 200
 Accurate, Secure & Synchronize | Preciso Technology Sdn. Bhd.
 Skip to content
 Precise, Secure & Protection
@@ -6,7 +6,7 @@ Menu
 MENU MENU
 Products
 Albedo Telecom
-Ether. xGenius
+xGenius
 Net.Time φ
 Efento
 Sensor
@@ -43,17 +43,6 @@ Soil Moisture
 Soil Moisture & Temp.
 Efento Gateway
 Efento Cloud
-Elproma
-Time Server NTP/PTP
-NTS Pico3
-NTS-3000
-NTS-4000 OCXO
-NTS-5000 Rb
-Time & Frequency Distribution
-GNSS Receivers
-Level 1 GPS Antenna
-Level 2 Active Filter
-Level 3 GPS Firewall
 Furuno
 Multi-GNSS Antennas (AU-500/AU-300)
 Field Time Sync Generator (TB-1)
@@ -164,7 +153,7 @@ TB-1 is designed as a portable GNSS reference signal generator.
 Do you want to know your PTP or NTP performance in real time ?
 We can measure & monitor all types of PTP/NTP networks !
 Contact Us Today !
-Ether. xGenius
+xGenius
 xGenius is a nice handheld tester equipped with a large touch-screen to make easier the analysis and results interpretation.
 Read more
 Protempis Unveils Thunderbolt GM330 PTP Grandmaster Clock

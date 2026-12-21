@@ -1,4 +1,4 @@
-# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-20T08:27:23Z · HTTP 200
+# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-21T09:13:38Z · HTTP 200
 wifi6 MESH Router|AirLive|Managed Switch|5G|Your best choice of Smart Network Solution - News 鑫志科技
 Open Navigation Search
 AirCloud
@@ -51,14 +51,12 @@ AirCore Windows Updates
 Press Review and Award
 Event
 EDM
-AirCore Windows 2.19.15
-2026/12/15
+AirCore Windows 2.19.16
+2026/12/21
 AirCore Windows Updates
-AirCore Windows Companion 2.19.15
-What's fixed:
-- NVR recording client no longer crashes when the backend returns alarm rows with a missing time offset.
-- Companion online-device count now also accounts for devices confirmed offline.
-- Update check:
+AirCore Windows Companion 2.19.16
+What's changed (this release contains exactly one change vs 2.19.15):
+- Privacy/consent: the camera/NVR cloud-sync consent gate (the existing CameraCloudSyncPolicy switch on the Companion's Camera/NVR settings tab,
 Social
 Facebook
 Youtube
