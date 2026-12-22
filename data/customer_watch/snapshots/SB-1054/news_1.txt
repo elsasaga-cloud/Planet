@@ -1,4 +1,4 @@
-# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1054 luxritesecurity.com · news_1 · https://www.luxritesecurity.com/blog/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 News
 Contact Us
 +44 1438 909168
@@ -87,6 +87,11 @@ Video Intercom Training
 Home > News
 Next Page
 News
+Reinventing intruder detection: why Ajax security systems are built for the long haul
+21 December 2026
+Ajax Systems has become the modern standard for professional intruder detection in the UK. Certified to EN 50131 Grade 2/3, it combines long-range wireless, MotionCam photo verification and smart false alarm filtering with over-the-air updates and a fast setup app. The result is quicker installs, fewer call-outs and lower maintenance costs for installers.
+Posted in News
+Read more...
 SPROs New 12MP Turret: Sharper Detail and Nearly 100m Detection Range
 16 December 2026
 SPRO has released a standalone, all-metal IP67-rated 12MP turret CCTV camera engineered for commercial and high-end domestic installations that require high detail without upgrading to bulky PTZ or multi-sensor units. Equipped with a 4000 × 3000 sensor, Colour Night 2.0, AI Pro human/vehicle detection, and 256GB onboard storage, it significantly outperforms standard 4MP models like the SPRO 4MP AD LITE at long distances. Side-by-side testing demonstrates that the 12MP turret delivers nearly 100m of DORI detection range—a 35m increase over the 4MP model—allowing installers to capture readable number plates and clear detail across deep yards or gates from a single camera position.
@@ -133,13 +138,8 @@ Beyond the Box: Why World-Class Technical Support is a Security Installers Gre
 In the fast-moving security industry, choosing a equipment supplier goes far beyond hardware specs and pricing. As CCTV systems grow increasingly complexincorporating AI analytics, IP networking, and multi-site remote monitoringexpert after-sales technical support has become a security installer's most valuable asset. Having direct access to experienced technicians saves critical time on-site, protects project profitability, and safeguards the installer's reputation with end-users. Backed by over 33 years of collective experience, Luxrites dedicated support team provides the real-time expertise installers need to complete jobs efficiently and with total confidence.
 Posted in News
 Read more...
-Pre-Configuration Services for Installers | Luxrite Ltd
-23 July 2026 | Admin
-Save installation time with Luxrite's pre-configuration service for Door Entry, Ruijie Reyee and Dahua AirShield systems. Install faster, work smarter. Every installer knows that time is money. The faster you complete an installation without compromising quality, the sooner you can move on to the next job. That's exactly why Luxrite offers a professional Pre-Configuration Service for selected product ranges, helping you reduce installation time while delivering a seamless experience for your customers.
-Posted in News
-Read more...
 Next Page
-Page 1 of 5 (42 Posts)
+Page 1 of 5 (43 Posts)
 News Archives
 All Results
 December 2026
@@ -174,6 +174,8 @@ March 2022
 January 2022
 December 2021
 Recent Posts
+21/12/2026
+Reinventing intruder detection: why Ajax security systems are built for the long haul
 16/12/2026
 SPROs New 12MP Turret: Sharper Detail and Nearly 100m Detection Range
 03/12/2026
@@ -202,7 +204,6 @@ SPRO 4+2x4MP Duo Panoramic IP PTZ: The Ultimate All-in-One Solution for Speciali
 The Future of Signaling: Why the Texecom SmartCom Pro is a Game-Changer for UK Installers
 25/02/2026
 SPRO 2-Wire 2MP Intercom Kit: The Professional Choice for Seamless Retrofits Reliable, Scalable, and Designed for Simple Installation.
-Ajax EN54 Fire Hub Jeweller: A Smarter, Wireless Fire Alarm Control Panel for Modern Installations
 Home
 About us
 Request a Trade Account

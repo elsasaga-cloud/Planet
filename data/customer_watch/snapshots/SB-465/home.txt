@@ -1,4 +1,4 @@
-# SB-465 Koza · home · https://kozaguvenlik.com.tr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-465 Koza · home · https://kozaguvenlik.com.tr/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Koza Güvenlik, IP Kamera, AHD Kamera, Teletek Alarm, Akıllı Ev Sistemleri
 Daha Fazla
 Bayi Girişi / Bayi Başvurusu
@@ -55,6 +55,7 @@ Hırsız Alarm Sistemleri
 Kablolu Alarm Sistemleri
 Kablosuz Alarm Sistemleri
 Beam Dedektör
+Ajax Hırsız Alarm Sistemleri
 Aksiyon Kameraları
 Yangın Alarm Sistemleri
 Adresli Sistem
@@ -273,9 +274,22 @@ Hırsız Alarm Sistemleri
 Kablolu Alarm Sistemleri
 Kablosuz Alarm Sistemleri
 Beam Dedektör
+Ajax Hırsız Alarm Sisteml..
 Tümünü Göster
 ▼
 Recommend
+Yeni
+AJAX Hub 2
+Yeni
+AJAX Hub 2 4G
+Yeni
+AJAX Hub 2 Plus
+Yeni
+AJAX Hub 4G
+Yeni
+AJAX StarterKit 4G
+Yeni
+StarterKit 4G
 Teletek Eclipse 8 Alarm P..
 Teletek Eclipse 16 Alarm ..
 Teletek Eclipse 32 Alarm ..
@@ -290,12 +304,6 @@ Teletek AUMS-12S Manyetik..
 Teletek Eclipse LCD32/PR ..
 Teletek Eclipse LCD32S PR..
 Teletek Eclipse LED16A Tu..
-Teletek Eclipse LED32/PR ..
-Teletek Eclipse LED8 Tuş ..
-Teletek Eclipse PGM 8 PGM..
-Teletek Eclipse PGM 8 PS ..
-Teletek Eclipse PR IT Tem..
-Teletek Eclipse PR Temass..
 Yangın İhbar
 Adresli Sistem
 Konvansiyonel Sistem
@@ -393,6 +401,7 @@ Hırsız Alarm Sistemleri
 Kablolu Alarm Sistemleri
 Kablosuz Alarm Sistemleri
 Beam Dedektör
+Ajax Hırsız Alarm Sistemleri
 Aksiyon Kameraları
 Yangın Alarm Sistemleri
 Adresli Sistem

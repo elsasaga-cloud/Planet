@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -314,8 +314,10 @@ Ubiquiti UniFi Protect G6 Pro 360, белая (UVC-G6-Pro-360-W) — всепо�
 Сетевой шлюз Ubiquiti Cloud Gateway Ultra (UCG-Ultra)
 Ubiquiti UniFi Cloud Gateway Ultra (UCG-Ultra) — компактный облачный шлюз с UniFi Network, 4 WAN-портами и IDS/IPS 1 Гбит/сОбзорUbiquiti UniFi Cloud G..
 15100 руб.
-В корзину ">
-В корзину
+Купить сейчас ">
+Купить сейчас
+По запросу ">
+По запросу
 В закладки
 В сравнение
 Быстрый просмотр
@@ -509,4 +511,4 @@ Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-
 В сравнение
 Быстрый просмотр
 MikroTik hAP ax Lite (L41G-2axD)
-MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CОбзорMikroTik hAP ax lite — это ид
+MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CО

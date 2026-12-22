@@ -1,4 +1,6 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-22T09:13:55Z · HTTP 200
+2026-12-21T15:27:09+00:00	STS 680H 4U Rackmount Industrial PC | 13th Gen Intel Core i9, 16GB NVIDIA GPU & 4x Legacy PCI Slots	https://www.youtube.com/watch?v=IO5uP2fqQjM
+2026-12-21T13:43:55+00:00	STS 5G Industrial Gateways with SIM Bonding & Link Aggregation | Make in India | Sundar Techno	https://www.youtube.com/shorts/GM0k9PtsPts
 2026-12-20T05:35:14+00:00	VIDEO SILICON KEYBOARD FOR PHARMA AND MEDICAL PLANTS SUNDAR TECHNO SOLUTIONS INDIA	https://www.youtube.com/shorts/_8XpiQzpcgk
 2026-12-20T05:26:26+00:00	Backlit Silicone Keyboards for Sugar Mill Packing Stations SUNDAR TECHNO SOLUTIONS, BANGALORE INDIA	https://www.youtube.com/shorts/JyM_CwlyPnM
 2026-12-18T16:37:01+00:00	AMD Ryzen Industrial Motherboards & SBCs | CPU + GPU + NPU | Edge AI & Automation | STS India	https://www.youtube.com/shorts/CpG0X_OoIFA
@@ -12,5 +14,3 @@
 2026-12-03T12:55:03+00:00	Siemens S7-300 to SCADA via Ethernet | ODOT-S7MPI V2 Gateway & STS RPC-680H_SUNDAR TECHNO SOLUTIONS	https://www.youtube.com/shorts/4o-54d0v6hg
 2026-12-03T08:09:32+00:00	Sugar Mill Juice Tank & Pump Monitoring, Wi-Fi Remote I/O with Pt100 | USR-IO424T-EWR _SUNDAR TECHNO	https://www.youtube.com/shorts/ykBaVwVk76E
 2026-12-02T14:56:50+00:00	Sugar Mill Bagasse Conveyor Run & Trip Monitoring | 4 Drives, 8 Inputs STS Remote I/O_SUNDAR TECHNO	https://www.youtube.com/shorts/M7Lh-PIvxzI
-2026-12-02T11:24:47+00:00	Aluminium Extrusion Press Monitoring | STS IPC-680H 4U Rackmount SCADA PC_SUNDAR TECHNO SOLUTIONS	https://www.youtube.com/watch?v=ytGUHKa7QEs
-2026-12-01T15:17:38+00:00	Rugged Tablet for Mining Fleets | Haul Truck Pre-Start Inspection STS-Q8A14T_SUDNAR TECHNO SOLUTIONS	https://www.youtube.com/shorts/cG1WihBxNKk

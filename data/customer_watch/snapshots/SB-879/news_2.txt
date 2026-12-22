@@ -1,4 +1,4 @@
-# SB-879 mfd.com.tr · news_2 · https://mfd.com.tr/References.aspx?lang=tr · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-879 mfd.com.tr · news_2 · https://mfd.com.tr/References.aspx?lang=tr · fetched 2026-12-22T09:13:55Z · HTTP 200
 MCS Factory Digitalization
 Ana Sayfa
 Kurumsal

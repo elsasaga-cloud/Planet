@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-21T09:13:38Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-22T09:13:55Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1226,14 +1226,14 @@ SmartSD Spain strengthens its portfolio with Hanwha Vision
 This addition strengthens our offering in video surveillance, artificial intelligence, cybersecurity and advanced video management.
 Orders during the Christmas period!
 On 23 and 24 December, we will be carrying out scheduled system maintenance.
+Flexible IoT Connectivity with Cellhire
+SmartSD expands its IoT connectivity offering with Cellhire SIM cards.
+Data Center Security: A New Era
+When it comes to data center security, OPTEX emphasizes the importance of a layered security approach.
 SmartSD Spain expands IP intercom and access control portfolio with 2N
 SmartSD Spain has added 2N to its portfolio of manufacturers, expanding its range of IP intercom and access control solutions for installers and systems integrators.
-New firmware for ANPR Lumo
-With the latest firmware for ANPR Lumo, Nedap takes another step forward in secure and reliable vehicle identification and access control.
-The Inim Fire App supports critical alarm notifications
-With the updated Inim Fire App, alarm notifications will now also be delivered as critical alerts.
-Network Optix innovation in video management
-At Network Optix, video management goes beyond technology alone.
+Lixit expands its emergency lighting range
+Lixit heeft zijn assortiment noodverlichting uitgebreid met verschillende nieuwe productlijnen.
 SmartSD trainings
 Dahua Basic Training & Hands-on
 5 January

@@ -1,6 +1,8 @@
-# SB-419 avproglobal.com · home · https://www.avproglobal.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-419 avproglobal.com · home · https://www.avproglobal.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Audio. Video. Control.
 – AVPro Global
+Year-End Shipping and Inventory Note:
+The last shipping day of 2026 at the Sioux Falls location will be Tuesday, December 29 . To make sure your orders arrive on time, we encourage you to place them early and give your account rep a heads-up on any big year-end needs.
 AVPro Edge
 AudioControl
 RTI
@@ -575,6 +577,4 @@ The AVPro Edge
 THE SUPPORT EDGE
 Our CTS Certified Tech Support team has a unique philosophy. Instead of providing support on our products only, we will stay with you until your entire installation is up and running, no matter the different brands or products used.
 THE DEVELOPMENT EDGE
-AVPro Edge designs, engineers, and manufactures our products. Because of this, we are typically first to market with the latest technologies. This also means that we have unique features not seen from other companies.
-THE MANUFACTURING EDGE
-AVPro owns our manufacturing in Shenzhen, China. This allows us to control the entire process down to component selection for circuit boards inside our products. The more of the p
+AVPro Edge designs, engineers, and manufactures our products. Because of this, we are typically first to market with the latest technologies. This also

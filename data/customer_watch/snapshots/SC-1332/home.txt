@@ -1,25 +1,25 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
-Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
+Wired Routers & Gateways
 Ceiling Access Points
 Routers & Firewalls
 Core Routers
+Wireless Networking (ISP)
 Wall & In-Wall Access Points
 Firewalls
-Wireless Networking (ISP)
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
-Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-IP Surveillance
+Fibre Networking
 WiFi Range Extenders
+IP Surveillance
 Alarms & Security
 Power & UPS
 VoIP
@@ -32,24 +32,24 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
-Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
+Wired Routers & Gateways
 Ceiling Access Points
 Routers & Firewalls
 Core Routers
+Wireless Networking (ISP)
 Wall & In-Wall Access Points
 Firewalls
-Wireless Networking (ISP)
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
-Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-IP Surveillance
+Fibre Networking
 WiFi Range Extenders
+IP Surveillance
 Alarms & Security
 Power & UPS
 VoIP
@@ -157,15 +157,15 @@ UltraLAN
 Cabinets & Racks 39
 Structured Cabling Products 35
 Cabinet Accessories 32
-Switching Shop all Switching 129
+Switching Shop all Switching 130
 Unmanaged Switches 19
-Managed Switches 18
+Managed Switches 19
 PoE Switches 73
 Aggregation & Fibre Switches 13
 PoE Extenders 8
 Shop by brand
 Ruijie/Reyee
-Switches 35
+Switches 36
 Ubiquiti
 UniFi Switches 24
 UltraLAN
@@ -243,11 +243,11 @@ UltraLAN
 Multi Plugs 10
 PoE Splitters 8
 Mini UPS Series (MUPS) 6
-MikroTik
-Brackets & Accessories 7
 Ubiquiti
 PoE injectors 6
 Accessories 1
+MikroTik
+Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
@@ -390,7 +390,7 @@ Ruijie Reyee Home Routers (EW Series) 7 products
 Ruijie Reyee Gateway Routers (EG Series) 10 products
 Ruijie Reyee Access Points (RAP Series) 15 products
 Ruijie Reyee Range Extenders & Mesh Units 1 products
-Ruijie Reyee Switches 35 products
+Ruijie Reyee Switches 36 products
 Ruijie Reyee Firewalls 7 products
 Ruijie Reyee Wireless Bridges (EST Series) 5 products
 Ruijie Reyee Wireless Bridges (AirMetro) 6 products

@@ -1,4 +1,4 @@
-# SB-804 bm-switch.com · home · https://bm-switch.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-804 bm-switch.com · home · https://bm-switch.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 All about bare metal switches – Bare metal switches, networking software, optics.
 Skip to content
 Shop
@@ -17,6 +17,9 @@ BM-switch.com is dedicated to delivering the open economy model to networking wo
 An open economy with transparent pricing decrease OPEX/CAPEX and break free from vendor lock-in.
 A significant part of these efforts is providing a stable, feature-rich NOS with open source code, and the industry choice here is SONiC – Software for Open Networking in the Cloud. Widely supported, with a strong roadmap, and working on multiple ASICs because of SAI adoption, it’s a natural choice for many applications.
 We aim to provide accurate product information, availability and ensure your orders are fulfilled as quickly and efficiently as possible.
+Aurora X2-81 with Xsight X2 chipset has arrived
+December 22, 2026
+Read More »
 How to Run Custom Code on Broadcom-based Switches Using SONiC
 January 20, 2026
 Read More »
@@ -25,9 +28,6 @@ July 7, 2025
 Read More »
 Promo for Marvell Teralynx systems
 October 21, 2024
-Read More »
-How to start developing custom apps on Broadcom Trident-based switches?
-July 3, 2024
 Read More »
 Contact us at sales@bm-switch.com
 Company

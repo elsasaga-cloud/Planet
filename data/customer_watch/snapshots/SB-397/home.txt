@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,7 +25,7 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4035)
+Svi proizvodi (4033)
 Kablovi (485)
 UTP, FTP, SFTP (213)
 Puna žica - solid (24)
@@ -469,8 +469,8 @@ RF Control (7)
 BUS kablovi
 Prekidači i utičnice (67)
 Konvencionalne centrale, detektori i oprema (3)
-Video nadzor (190)
-Fiksne IP kamere (71)
+Video nadzor (189)
+Fiksne IP kamere (70)
 Pokretne IP kamere (16)
 Video serveri i risiveri (7)
 NVR snimači HW (12)

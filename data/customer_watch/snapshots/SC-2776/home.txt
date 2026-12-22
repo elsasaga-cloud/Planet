@@ -1,4 +1,4 @@
-# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-2776 karel.com.tr · home · https://www.karel.com.tr/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Karel
 Ana içeriğe atla
 İletişim Teknolojileri
@@ -241,6 +241,8 @@ Detaylı Bilgi
 03
 Haber
 Tümü
+Karel'e Doğan Değer Ödülleri 2026'dan İki Özel Değer Ödülü
+21 Aralık, 2026
 Karel'in Yapay Zekâ Destekli SENTRA Projesine TESİD'den Ödül
 10 Aralık, 2026
 Karel, 2026'nın İlk Dokuz Ayında Operasyonel Performansını İyileştirdi
@@ -249,8 +251,6 @@ Karel’in Ar-Ge Gücüne Savunma Sanayii Başkanlığı’ndan Ödül
 19 Ekim, 2026
 Karel, Bütünleşik Taktik Haberleşme yaklaşımını Azerbaycan’da ilk kez ADEX 2026’da tanıtıyor
 30 Eylül, 2026
-Karel, sürdürülebilirlikte attığı adımları verilerle paylaşmaya devam ediyor
-23 Eylül, 2026
 Blog
 Tümü
 #Teknoloji ve İnovasyon

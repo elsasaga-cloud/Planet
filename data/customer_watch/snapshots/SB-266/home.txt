@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,37 +39,47 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 0.5m, 50 pack
-2 538 Kč bez DPH
-3 071 Kč s DPH
-Teltonika TSW400 Průmyslový PoE switch bez managementu, 8x 2.5GbE, 8x PoE, 1x SFP+
-5 689 Kč bez DPH
-6 883 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1067G3-LIU(2.8mm), 6Mpx, 2.8mm, ColorVu 3.0
-Hikvision IP turret hybrid kamera DS-2CD23123G2-LI2UY(2.8mm)(BLACK), 12Mpx, 2.8mm, AcuSense, Černá
-Teltonika Telematics Tacho Cable PRO, Propojovací kabel k tachografu
-355 Kč bez DPH
-430 Kč s DPH
-WD Ultrastar DC HC555, 3.5", 18TB, SATA
-28 751 Kč bez DPH
-34 789 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC UPC/SC APC, 10m
-122 Kč bez DPH
-148 Kč s DPH
-Seagate HDD Exos M, 3.5", 32TB, SATA
-39 261 Kč bez DPH
-47 506 Kč s DPH
-Ubiquiti UniFi patch kabel, 3m, Cat5e, modrý, 10 pack
-1 328 Kč bez DPH
-1 607 Kč s DPH
-Hikvision IP bullet kamera DS-2CD1043G2-LIU(2.8mm)(BLACK), 4Mpx, 2.8mm, ColorVu, Černá
-Ubiquiti UniFi patch kabel, 5m, Cat5e, bílý
-176 Kč bez DPH
-213 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD1043G3-LIU(2.8mm), 4Mpx, 2.8mm
-MEAN WELL DDR-15L-24 Step-down měnič napětí DC/DC, 15W
-504 Kč bez DPH
-610 Kč s DPH
+MEAN WELL SCP-50-12 Spínaný zdroj s funkcí nabíječky (UPS) 50W 13,8 V, box
+587 Kč bez DPH
+710 Kč s DPH
+SanDisk Micro SDXC Extreme GO 256GB
+1 701 Kč bez DPH
+2 059 Kč s DPH
+MikroTik Cloud Router Switch CRS306-6S
+2 310 Kč bez DPH
+2 795 Kč s DPH
+Dataway FTTx box na DIN lištu, 6x SC duplex
+379 Kč bez DPH
+459 Kč s DPH
+Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 5m kabelem, 7.4kW, 1 fáze, GSM, bez krytu
+16 751 Kč bez DPH
+20 268 Kč s DPH
+SanDisk Nintendo Switch Micro SDXC 64GB (GN6ZN)
+867 Kč bez DPH
+1 050 Kč s DPH
+Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 10m
+119 Kč bez DPH
+144 Kč s DPH
+DEYE hybridní měnič 125 kW, 3 fázový, HV
+160 992 Kč bez DPH
+194 800 Kč s DPH
+DEYE měnič 6 kW, 3 fázový, G06
+10 858 Kč bez DPH
+13 139 Kč s DPH
+Conexpro GNT-ES20GDH2-P, PoE switch, 18x LAN, 16x PoE, 2x 1/2.5G SFP
+2 310 Kč bez DPH
+2 795 Kč s DPH
+Teltonika Security S32GE, Hybridní zabezpečovací ústředna s 2G/LTE Cat 1 a eSIM, 32 zón + 10let eSIM
+3 823 Kč bez DPH
+4 626 Kč s DPH
+Hikvision IP turret hybrid kamera DS-2CD1343G3-LIU(2.8mm), 4Mpx, 2.8mm
+Dahua IP turret kamera IPC-HDW3649H-AS-PV-0360B-PRO, 6Mpx, 3.6mm, WizColor, SMD4
+12 458 Kč bez DPH
+15 075 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2043G2-LI2U(2.8mm)(BLACK), 4Mpx, 2.8mm, AcuSense, Černá
+Samsung Micro SDXC 256GB PRO Endurance + USB adaptér
+2 511 Kč bez DPH
+3 039 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

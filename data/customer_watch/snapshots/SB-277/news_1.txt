@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-277 instantbyte.com · news_1 · https://www.instantbyte.com/blog/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Blog de Instant Byte - Mayorista de valor añadido espcializados en networking, wireless, VoIP, seguridad y vídeovigilancia, fibra óptica e IoT
 Skip to content
 Twitter
@@ -13,6 +13,11 @@ Conoce
 Casos de éxito
 Promociones
 Webinar
+UniFi Remote: cómo acceder a la BIOS de un PC en otra sede con un KVM
+22 de diciembre de 2026
+Conoce
+Si el sistema no arranca, el escritorio remoto no basta. Te explicamos cuándo compartir pantalla, instalar el agente o conectar un KVM físico en UniFi.
+Read More
 MikroTik CRS306-6S: cómo ampliar a 2,5 Gb/s solo los enlaces de fibra que lo necesitan
 21 de diciembre de 2026
 Conoce
@@ -67,11 +72,6 @@ Auriculares Gigaset PRO OH3XX: cable o Bluetooth, próximamente disponibles en I
 4 de diciembre de 2026
 Conoce
 Cuatro modelos para llamadas profesionales: OH31C y OH30C cableados; OH31B y OH30B Bluetooth. Tres llegan previsiblemente en diciembre; el OH31B, en marzo de 2027.
-Read More
-Yealink SIP-T85W ya disponible en stock: telefonía IP para puestos exigentes
-3 de diciembre de 2026
-Conoce
-El teléfono IP Yealink SIP-T85W ya está disponible en Instant Byte. Pantalla de 5,5 pulgadas, Wi-Fi 6, Bluetooth 5.0 y cancelación de ruido con IA para el escritorio profesional.
 Read More
 Paginación de entradas
 1
@@ -644,4 +644,6 @@ conexión inalámbrica
 conexion inalambrica
 conexión por cable
 conexion punto a multipunto
-conexion
+conexiones
+conexiones de red
+conexiones i

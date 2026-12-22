@@ -1,4 +1,4 @@
-# SC-678 QVIS · home · https://qvis.co.uk/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-678 QVIS · home · https://qvis.co.uk/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Home |
 { scrolled = window.scrollY > 100 })"
 :class="scrolled ? 'bg-brand-light-blue shadow-md' : 'bg-transparent shadow-0'">

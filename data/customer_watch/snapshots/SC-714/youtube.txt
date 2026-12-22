@@ -1,4 +1,5 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-22T09:13:55Z · HTTP 200
+2026-12-21T11:06:38+00:00	Камера для кафе, ресторана и офиса — Hikvision DS-2CD2443G2-I	https://www.youtube.com/shorts/EpgUN-ksTUA
 2026-12-18T10:54:28+00:00	Системы безопасности в кинематографе ЧАСТЬ 1 | «Бегущий по лезвию» 🎬	https://www.youtube.com/shorts/42DBh00GuSw
 2026-12-17T12:55:15+00:00	Расширенные настройки вызывных панелей на примере Hikvision DS-KV8114T	https://www.youtube.com/watch?v=Pmy3rv7fNW4
 2026-12-16T10:07:23+00:00	Почему дешёвая камера не удешевляет видеонаблюдение?🤔	https://www.youtube.com/shorts/4_iOO-LcRe0
@@ -13,4 +14,3 @@
 2026-12-03T12:56:14+00:00	🚨 Тревогу нашли | А что было за несколько секунд до неё?	https://www.youtube.com/shorts/3EUBh4wWNr8
 2026-12-02T09:53:00+00:00	🔐 Два реле в вызывной панели: какие возможности они дают?	https://www.youtube.com/shorts/Vc3r_0VMJA8
 2026-12-01T11:00:29+00:00	🚘 Что делать, если фары засвечивают номер автомобиля? | Функция HLC	https://www.youtube.com/shorts/0rOL6FohmvM
-2026-11-30T09:36:19+00:00	Обучение HCSA завершено! 🎓	https://www.youtube.com/shorts/w8LGbXh3cBU

@@ -1,4 +1,4 @@
-# SB-1126 klinger.fi · feed_auto · https://klinger.fi/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1126 klinger.fi · feed_auto · https://klinger.fi/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Wed, 16 Dec 2026 13:34:00 +0000	PFAS-sääntely ja tiivisteiden valinta: Mitä suunnittelijoiden ja kunnossapidon ammattilaisten tulee tietää?	https://klinger.fi/sisallot-ja-uutiset/pfas-saantely-ja-tiivisteiden-valinta-mita-suunnittelijoiden-ja-kunnossapidon-ammattilaisten-tulee-tietaa/
 Tue, 15 Dec 2026 06:35:22 +0000	Ennakoiva kunnossapito alkaa elinkaariajattelusta	https://klinger.fi/sisallot-ja-uutiset/ennakoiva-kunnossapito-alkaa-elinkaariajattelusta/
 Wed, 09 Dec 2026 06:50:35 +0000	Kokonaisvaltaiset tuotemerkintäratkaisut tuovat huolettomuutta Delipapin tuotantoon	https://klinger.fi/sisallot-ja-uutiset/kokonaisvaltaiset-tuotemerkintaratkaisut-tuovat-huolettomuutta-delipapin-tuotantoon/

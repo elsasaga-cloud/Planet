@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -14,70 +14,55 @@ SYSCOM — Mayorista Tecnológico B2B en México: Videovigilancia, Redes IT, Rad
 Para Ti Lo más vendido Nuevos Demos Noticias Especiales Eventos Blog Caja Abierta Soporte
 Noticias
 Ver todas
+Victor Vega @ victor.vega · 9h
+El panel avisa. La cámara confirma.
+El M2M-HUB-LAN se cuelga del comunicador MN01-LTE-M por Micro-USB y le suma Wi-Fi 2.4 GHz y Ethernet como redundancia donde la señal celular no alcanza. Admite hasta 200 cámaras ONVIF: ligas zonas a cámaras y la central ve el snapshot antes y después de la alarma, en RControl.
+Conoce el hub M2M-HUB-LAN syscom.mx
+Adrian Chavira @ adrian.chavira · 10h
+Cuatro laptops, una pantalla, cero cables.
+El kit Fanvil CA200 comparte pantalla en 4K a 30 fps por Wi-Fi 5 en banda de 5 GHz, sin instalar software ni drivers: el pod CP20L va por USB-C y transmite hasta 10 m. El receptor RC10 admite hasta 4 pods con cambio de fuente en un botón, y el modo Freeze congela la imagen mientras se revisa algo en privado. Salida HDMI a cualquier pantalla.
+Conoce el kit CA200 de Fanvil syscom.mx
+Victor Vega @ victor.vega · 11h
+Alarma inteligente, ahora posible: por WiFi y sin licenciamiento.
+El DX Full Wi-Fi se conecta al panel por Contact ID y manda la notificación push al celular. Armas, desarmas y disparas las 2 salidas domóticas desde la app Full Control, sin cambiar de central. Programación web y WiFi 2.4 GHz.
+Controla tu panel desde el celular syscom.mx 1
 Rafael Ceniceros @ rafael.ceniceros · 18h
+El AP de hotel que también es switch de cuarto.
+El GWN7624 se monta en la pared y suma tres puertos Gigabit para teléfono IP, IPTV o laptop, más un uplink con PoE/PoE+. Wi-Fi 5 de doble banda con MU-MIMO 4x4:4 en 5 GHz, 200 clientes y gestión en GWN.Cloud.
+Conoce el GWN7624 syscom.mx 2
+Rafael Ceniceros @ rafael.ceniceros · 1d
 Una puerta, siete formas de abrirla.
 El GDS3725 es videoportero IP con cámara 2K, lector RFID de 13.56 MHz y 125 kHz para hasta 5000 tarjetas, y apertura por PIN, NFC, BLE, QR o app. Dos micrófonos con reducción de ruido por IA, IP66 e IK10, y ONVIF Perfil S.
 Conoce el GDS3725 syscom.mx 1
 IS
-Ingeniería SYSCOM @ ingenieria · 1d
+Ingeniería SYSCOM @ ingenieria · 2d
 Hikvision Diciembre 2026: accesos inteligentes y audio IP
 MinMoe que deja cada acceso con su video, alarma AX PRO que se desarma con reconocimiento facial, barreras con ANPR y audio IP por zonas. Los modelos para cada proyecto, en el blog.
 Ver las soluciones del mes syscom.mx 1
-Fernando Orozco @ fernando.orozco · 1d
+Fernando Orozco @ fernando.orozco · 2d
 El rancho no tiene fibra. Tiene 4G.
 Zonas rurales, parcelas y casetas de obra donde la banda ancha no llega: el WI-LTE117-O V2 comparte la red celular por Wi-Fi y Ethernet, con bandas LTE FDD B1/B2/B3/B4/B5/B7/B8/B28/B66 y respaldo WCDMA y GSM. Exterior de -30 a 55 °C, PoE IN desde el switch y 2 PoE out para las cámaras.
 Conoce el router para donde no llega nada syscom.mx 1
-Rafael Ceniceros @ rafael.ceniceros · 1d
+Rafael Ceniceros @ rafael.ceniceros · 2d
 El patio del almacén también necesita Wi-Fi.
 El GWN7630LR es AP 802.11ac Wave-2 para exterior con carcasa IP66 y antenas 4x4:4 de doble banda: 2.33 Gbps, más de 200 clientes y hasta 300 m de cobertura. Controlador integrado para 50 AP y gestión en GWN.Cloud.
 Conoce el GWN7630LR syscom.mx
-Adrian Chavira @ adrian.chavira · 2d
+Adrian Chavira @ adrian.chavira · 3d
 El rostro abre la puerta. La foto no.
 El videoportero IP Fanvil i68 valida el rostro con detección de vida contra fotos, videos y máscaras, y guarda hasta 10,000 rostros y 10,000 tarjetas en el propio equipo. Doble cámara de 2 MP con infrarrojo, pantalla táctil IPS de 8 pulgadas en cuerpo de aluminio, apertura por rostro, tarjeta, PIN, QR o BLE, y PoE 802.3at con IP66 e IK07 para exterior.
 Conoce el videoportero Fanvil i68 syscom.mx
-Daniel Carmona @ daniel.carmona · 2d
+Daniel Carmona @ daniel.carmona · 3d
 El intruso escucha el viento. El cable escucha al intruso.
 El cable sensor perimetral IRONCLAD de RBTEC detecta vibración de intrusión forzada en 610 m (2,000 ft) en 2 zonas independientes, con malla de acero inoxidable, triple filtrado contra falsas alarmas por viento y autocalibración climática. Tarjeta LPU400 y carcasa NEMA 4X/IP66 para intemperie.
 Conoce el cable sensor IRONCLAD syscom.mx 2
-Rafael Ceniceros @ rafael.ceniceros · 2d
-Doscientos cincuenta usuarios. Una central. Ningún servidor.
-El UCM6300A sostiene 250 usuarios registrados y 50 llamadas simultáneas en un chasis de 1U. Solución híbrida: extensiones en sitio y remotas con la app Wave, IVR, colas y grabación, administradas desde GDMS sin licencias por extensión.
-Conoce el UCM6300A syscom.mx
-Leopoldo Barragan @ leopoldo.barragan · 2d
-La bocina no tiene que verse. Tiene que alcanzar.
-El FS2CW de Bose Professional es un par de altavoces de techo FreeSpace de 2.25 in: transductor de rango completo, cobertura nominal de 150° y 86 dB de sensibilidad. Transformador 70V/100V con niveles de potencia seleccionables y respuesta hasta 83 Hz. 85 piezas en stock.
-Conoce el FS2CW de Bose Professional syscom.mx
-Daniel Carmona @ daniel.carmona · 3d
-El botón de la cama llega a la estación de enfermería en un segundo.
-El NX1021 de Ibernex es terminal IP de habitación con pantalla táctil de 7 pulgadas operable con guantes de látex, lector RFID 125 kHz, audio VoIP SIP y PoE 802.3af por un solo cable. Bus RS485 para dos pulsadores de cama y carcasa antibacteriana.
-Así se conecta la cama con enfermería en un hospital syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 3d
-La laptop llega a la mesa y necesita tres cables. O uno.
-El CA-U32/FF-15 de Kramer es un cable activo USB-C a USB-C USB 3.2 Gen-2 de 4.6 m (15 ft): 10 Gbps, video 4K@60, Ethernet de 1 Gbps y hasta 100 W de carga. Conectores con K-Lock para que no se suelten y blindaje S/FTP.
-Conoce el cable que reemplaza tres syscom.mx 1
 Ver todas las noticias
 Eventos
 Ver todos
-En línea 53 Presencial 69 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Puebla 4 León 4 Mérida 4 Chihuahua 4 Cancún 3 Oaxaca de Juárez 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 78 Videovigilancia y Seguridad 40 Formación Empresarial 40
+En línea 51 Presencial 75 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Puebla 4 León 4 Mérida 4 Chihuahua 4 Cancún 3 Oaxaca de Juárez 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y telecomunicaciones 62 Videovigilancia y seguridad 43 Habilidades y gestión 38
 3 y 4 de marzo de 2027
 Centro Banamex, CDMX
 Entrada gratuita
-Regístrate gratis Certificación
-Inteligencia Artificial: Prompt Engineering
-21 - 22 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Certificación
-Manejo y Solución de Quejas de Clientes y de Proceso
-22 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Certificación
-Excel Intermedio
-22 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Clase en línea SYSCOM
+Regístrate gratis Clase en línea SYSCOM
 Certificación Online OCNA – Omada
 22 - 23 diciembre
 En Línea
@@ -112,19 +97,25 @@ Planeación y Dirección Estratégica con IA
 05 enero
 En Línea
 a  (Hora del Centro GMT-6)
+Clase en línea SYSCOM
+¡No elijas mal! Aprende a seleccionar la fibra óptica ideal
+05 enero
+En Línea
+-  (CDMX)
+Certificación
+Inteligencia Artificial: Video Marketing
+07 enero
+En Línea
+a  (Hora del Centro GMT-6)
+Certificación
+Consultoría en Sistemas de Calidad ISO 9001
+07 enero
+En Línea
+a  (Hora del Centro GMT-6)
 Eventos y Certificaciones
 Ver todos
-En línea 53 Presencial 69 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Puebla 4 León 4 Mérida 4 Chihuahua 4 Cancún 3 Oaxaca de Juárez 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 78 Videovigilancia y Seguridad 40 Formación Empresarial 40 Energía Solar y Eléctrica 16 Expos y Eventos 8 Domótica y Automatización 5
+En línea 51 Presencial 75 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Puebla 4 León 4 Mérida 4 Chihuahua 4 Cancún 3 Oaxaca de Juárez 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y telecomunicaciones 62 Videovigilancia y seguridad 43 Habilidades y gestión 38 Energía, potencia e industria 18 Radiocomunicación y móvil 17 Eventos y expos 7
 3 - 4 marzo 3 - 4 marzo · Centro Banamex, CDMX · Entrada gratuita Regístrate gratis
-21 - 22 diciembre
-Inteligencia Artificial: Prompt Engineering
-Plática Comercial
-22 diciembre
-Manejo y Solución de Quejas de Clientes y de Proceso
-Plática Comercial
-22 diciembre
-Excel Intermedio
-Plática Comercial
 22 - 23 diciembre
 Certificación Online OCNA – Omada
 Clase en línea
@@ -140,6 +131,15 @@ Plática Comercial
 31 diciembre
 Capacitación en ISO 9000 con Enfoque en Servicio al Cliente
 Plática Comercial
+04 enero
+Excel Básico
+Plática Comercial
+05 enero
+Planeación y Dirección Estratégica con IA
+Plática Comercial
+05 enero
+¡No elijas mal! Aprende a seleccionar la fibra óptica ideal
+Clase en línea
 Videos
 Ver todos
 Conoce el WAGO Compact Controller 100 (751-9301) y descubre cómo aprovechar sus capacidades para impulsar tus soluciones de automatización industrial. Aprende a configurarlo paso a paso en nuestro artículo: https://conocimiento.syscom.mx/dashboar
@@ -163,49 +163,49 @@ Ver producto
 Ver producto
 Noticias
 Ver todas
+Victor Vega @ victor.vega · 9h
+El panel avisa. La cámara confirma.
+El M2M-HUB-LAN se cuelga del comunicador MN01-LTE-M por Micro-USB y le suma Wi-Fi 2.4 GHz y Ethernet como redundancia donde la señal celular no alcanza. Admite hasta 200 cámaras ONVIF: ligas zonas a cámaras y la central ve el snapshot antes y después de la alarma, en RControl.
+Conoce el hub M2M-HUB-LAN syscom.mx
+Adrian Chavira @ adrian.chavira · 10h
+Cuatro laptops, una pantalla, cero cables.
+El kit Fanvil CA200 comparte pantalla en 4K a 30 fps por Wi-Fi 5 en banda de 5 GHz, sin instalar software ni drivers: el pod CP20L va por USB-C y transmite hasta 10 m. El receptor RC10 admite hasta 4 pods con cambio de fuente en un botón, y el modo Freeze congela la imagen mientras se revisa algo en privado. Salida HDMI a cualquier pantalla.
+Conoce el kit CA200 de Fanvil syscom.mx
+Victor Vega @ victor.vega · 11h
+Alarma inteligente, ahora posible: por WiFi y sin licenciamiento.
+El DX Full Wi-Fi se conecta al panel por Contact ID y manda la notificación push al celular. Armas, desarmas y disparas las 2 salidas domóticas desde la app Full Control, sin cambiar de central. Programación web y WiFi 2.4 GHz.
+Controla tu panel desde el celular syscom.mx 1
 Rafael Ceniceros @ rafael.ceniceros · 18h
+El AP de hotel que también es switch de cuarto.
+El GWN7624 se monta en la pared y suma tres puertos Gigabit para teléfono IP, IPTV o laptop, más un uplink con PoE/PoE+. Wi-Fi 5 de doble banda con MU-MIMO 4x4:4 en 5 GHz, 200 clientes y gestión en GWN.Cloud.
+Conoce el GWN7624 syscom.mx 2
+Rafael Ceniceros @ rafael.ceniceros · 1d
 Una puerta, siete formas de abrirla.
 El GDS3725 es videoportero IP con cámara 2K, lector RFID de 13.56 MHz y 125 kHz para hasta 5000 tarjetas, y apertura por PIN, NFC, BLE, QR o app. Dos micrófonos con reducción de ruido por IA, IP66 e IK10, y ONVIF Perfil S.
 Conoce el GDS3725 syscom.mx 1
 IS
-Ingeniería SYSCOM @ ingenieria · 1d
+Ingeniería SYSCOM @ ingenieria · 2d
 Hikvision Diciembre 2026: accesos inteligentes y audio IP
 MinMoe que deja cada acceso con su video, alarma AX PRO que se desarma con reconocimiento facial, barreras con ANPR y audio IP por zonas. Los modelos para cada proyecto, en el blog.
 Ver las soluciones del mes syscom.mx 1
-Fernando Orozco @ fernando.orozco · 1d
+Fernando Orozco @ fernando.orozco · 2d
 El rancho no tiene fibra. Tiene 4G.
 Zonas rurales, parcelas y casetas de obra donde la banda ancha no llega: el WI-LTE117-O V2 comparte la red celular por Wi-Fi y Ethernet, con bandas LTE FDD B1/B2/B3/B4/B5/B7/B8/B28/B66 y respaldo WCDMA y GSM. Exterior de -30 a 55 °C, PoE IN desde el switch y 2 PoE out para las cámaras.
 Conoce el router para donde no llega nada syscom.mx 1
-Rafael Ceniceros @ rafael.ceniceros · 1d
+Rafael Ceniceros @ rafael.ceniceros · 2d
 El patio del almacén también necesita Wi-Fi.
 El GWN7630LR es AP 802.11ac Wave-2 para exterior con carcasa IP66 y antenas 4x4:4 de doble banda: 2.33 Gbps, más de 200 clientes y hasta 300 m de cobertura. Controlador integrado para 50 AP y gestión en GWN.Cloud.
 Conoce el GWN7630LR syscom.mx
-Adrian Chavira @ adrian.chavira · 2d
+Adrian Chavira @ adrian.chavira · 3d
 El rostro abre la puerta. La foto no.
 El videoportero IP Fanvil i68 valida el rostro con detección de vida contra fotos, videos y máscaras, y guarda hasta 10,000 rostros y 10,000 tarjetas en el propio equipo. Doble cámara de 2 MP con infrarrojo, pantalla táctil IPS de 8 pulgadas en cuerpo de aluminio, apertura por rostro, tarjeta, PIN, QR o BLE, y PoE 802.3at con IP66 e IK07 para exterior.
 Conoce el videoportero Fanvil i68 syscom.mx
-Daniel Carmona @ daniel.carmona · 2d
+Daniel Carmona @ daniel.carmona · 3d
 El intruso escucha el viento. El cable escucha al intruso.
 El cable sensor perimetral IRONCLAD de RBTEC detecta vibración de intrusión forzada en 610 m (2,000 ft) en 2 zonas independientes, con malla de acero inoxidable, triple filtrado contra falsas alarmas por viento y autocalibración climática. Tarjeta LPU400 y carcasa NEMA 4X/IP66 para intemperie.
 Conoce el cable sensor IRONCLAD syscom.mx 2
-Rafael Ceniceros @ rafael.ceniceros · 2d
-Doscientos cincuenta usuarios. Una central. Ningún servidor.
-El UCM6300A sostiene 250 usuarios registrados y 50 llamadas simultáneas en un chasis de 1U. Solución híbrida: extensiones en sitio y remotas con la app Wave, IVR, colas y grabación, administradas desde GDMS sin licencias por extensión.
-Conoce el UCM6300A syscom.mx
-Leopoldo Barragan @ leopoldo.barragan · 2d
-La bocina no tiene que verse. Tiene que alcanzar.
-El FS2CW de Bose Professional es un par de altavoces de techo FreeSpace de 2.25 in: transductor de rango completo, cobertura nominal de 150° y 86 dB de sensibilidad. Transformador 70V/100V con niveles de potencia seleccionables y respuesta hasta 83 Hz. 85 piezas en stock.
-Conoce el FS2CW de Bose Professional syscom.mx
-Daniel Carmona @ daniel.carmona · 3d
-El botón de la cama llega a la estación de enfermería en un segundo.
-El NX1021 de Ibernex es terminal IP de habitación con pantalla táctil de 7 pulgadas operable con guantes de látex, lector RFID 125 kHz, audio VoIP SIP y PoE 802.3af por un solo cable. Bus RS485 para dos pulsadores de cama y carcasa antibacteriana.
-Así se conecta la cama con enfermería en un hospital syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 3d
-La laptop llega a la mesa y necesita tres cables. O uno.
-El CA-U32/FF-15 de Kramer es un cable activo USB-C a USB-C USB 3.2 Gen-2 de 4.6 m (15 ft): 10 Gbps, video 4K@60, Ethernet de 1 Gbps y hasta 100 W de carga. Conectores con K-Lock para que no se suelten y blindaje S/FTP.
-Conoce el cable que reemplaza tres syscom.mx 1
 Ver todas las noticias
 En Tendencia
-Redes FTTH/PON ALTAI TECHNOLOGIES Networking GLOBALSTAR Energía Solar SIMON Material Eléctrico (Casa Eléctrica) SHAKESPEARE Cámaras y DVRs HD TurboHD / AHD / HD-TVI YALE-ASSA ABLOY Cables y Conectores COMPUSTAR
-V-SOL
-Módulo
+Enlaces PtP y PtMP COBRA WIRE & CABLE Biométricos SHINESTAGE Accesorios SIMON Networking COMPUSTAR Accesorios Generales RBTEC Energía Solar EGI AUDIO SOLUTIONS
+CAMBIUM NETWORKS
+Radio Suscriptor 6 GHz con Antena Integrada de 25 dBi para PtP y PtMP Force 462

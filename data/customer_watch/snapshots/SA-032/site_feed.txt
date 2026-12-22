@@ -1,11 +1,11 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
-Wed, 16 Dec 2026 10:52:18 +0000	IEC61850 CYBER SECURITY GATEWAY FOR DIGITAL SUBSTATIONS	https://sundartechno.com/2026/12/16/iec-61850-cyber-security-gateway-substation/
-Wed, 16 Dec 2026 10:14:45 +0000	ONE GATEWAY. ALL CONNECTIONS. ENDLESS POSSIBILITIES.	https://sundartechno.com/2026/12/16/industrial-box-pc-opc-software/
-Wed, 16 Dec 2026 10:05:20 +0000	MAKE IN INDIA INDUSTRIAL PANEL PCs POWERING AUTOMOBILE ASSEMBLY LINE AUTOMATION	https://sundartechno.com/2026/12/16/sts-industrial-panel-pc-smart-manufacturing/
-Wed, 16 Dec 2026 09:51:52 +0000	Next-Generation Railway Mobile NVR Platform – Designed for Connected, Safe & Intelligent Rail Operations	https://sundartechno.com/2026/12/16/railway-mobile-nvr-platform/
-Wed, 16 Dec 2026 09:40:38 +0000	Introducing the STS Edge AI Computer – Fully Fanless Industrial AI Platform	https://sundartechno.com/2026/12/16/fanless-edge-ai-computer/
-Wed, 16 Dec 2026 09:22:31 +0000	Panasonic TOUGHBOOK with Red Hat Enterprise Linux (RHEL) Rugged Computing for Defence, Industrial Automation & Mission-Critical Applications	https://sundartechno.com/2026/12/16/rhel-powered-panasonic-toughbooks/
-Wed, 16 Dec 2026 09:03:37 +0000	Reliable Aircraft Wheel & Brake Test Bench HMI with STS Industrial Panel PC	https://sundartechno.com/2026/12/16/aircraft-wheel-brake-test-bench-hmi/
-Wed, 16 Dec 2026 07:56:10 +0000	CONTROL WITH CONFIDENCE IN HAZARDOUS AREAS	https://sundartechno.com/2026/12/16/stainless-steel-ex-trackball-mouse/
-Wed, 16 Dec 2026 07:26:49 +0000	INDUSTRIAL PANEL PC WITH PCI / PCIe SLOT – EXPANDABLE PERFORMANCE FOR CRITICAL APPLICATIONS	https://sundartechno.com/2026/12/16/industrial-panel-pc-with-pcie-slot/
-Wed, 16 Dec 2026 07:11:09 +0000	STS PRIVATE AI SERVERS | From a fanless Box PC to a GPU rack server	https://sundartechno.com/2026/12/16/private-ai-servers/
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · site_feed · https://sundartechno.com/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+Tue, 22 Dec 2026 06:24:14 +0000	Embedded Fanless Computer for EDM Machines	https://sundartechno.com/2026/12/22/embedded-computer-for-edm-machine/
+Tue, 22 Dec 2026 06:05:07 +0000	WHEN EVERY SECOND COUNTS – TECHNOLOGY CAN SAVE LIVES	https://sundartechno.com/2026/12/22/ip67-rugged-tablet-for-fire-engines/
+Tue, 22 Dec 2026 05:52:15 +0000	Transmit Relay Signals Up To 20KM Over Fiber	https://sundartechno.com/2026/12/22/transmit-relay-signals-20km-over-fiber-ifc-ccf40a/
+Tue, 22 Dec 2026 05:42:53 +0000	IP65 ALL SIDES WATERPROOF STAINLESS STEEL 304 TOUCH PANEL PC FOR THERMAL POWER PLANTS	https://sundartechno.com/2026/12/22/ip65-all-8-sides-stainless-steel-304-touch-panel-pc/
+Tue, 22 Dec 2026 05:34:44 +0000	IP65 ALL SIDES WATERPROOF SS304 INDUSTRIAL TOUCH PANEL PC FOR THERMAL POWER PLANTS	https://sundartechno.com/2026/12/22/all-sides-ip65-ss-panel-pc-thermal-power-plants/
+Tue, 22 Dec 2026 05:22:07 +0000	SMART CONTROL. PRECISE PLATING. GLOBAL PERFORMANCE.	https://sundartechno.com/2026/12/22/sts-industrial-panel-pc-electroplating-automation/
+Tue, 22 Dec 2026 05:02:58 +0000	BUILDING SMART CITY TRAFFIC INFRASTRUCTURE WITH STS INDUSTRIAL NETWORKING SOLUTIONS	https://sundartechno.com/2026/12/22/smart-city-traffic-infrastructure-sts-ethernet-switches-smps/
+Tue, 22 Dec 2026 04:26:53 +0000	Make in India 5G Industrial Gateways	https://sundartechno.com/2026/12/22/make-in-india-5g-industrial-gateways/
+Mon, 21 Dec 2026 13:01:32 +0000	AMD PROCESSOR BASED INDUSTRIAL MOTHERBOARDS + SBCs	https://sundartechno.com/2026/12/21/sts-amd-industrial-motherboards-sbc/
+Mon, 21 Dec 2026 12:53:27 +0000	Backlit Silicone Keyboards for Pharma Cleanrooms	https://sundartechno.com/2026/12/21/backlit-silicone-keyboards-pharma-cleanrooms/

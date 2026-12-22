@@ -1,4 +1,4 @@
-# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-21T09:13:38Z · HTTP 200
+# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-22T09:13:55Z · HTTP 200
 Alarmsysteem kopen? 20+ Jaar expertise in Premium Beveiliging
 Enable or disable accessibility mode (a)
 Go to the homepage (h)
@@ -6,119 +6,48 @@ Go to navigation (n)
 Go to the search function (s)
 Go to content (c)
 Go to footer (f)
-Order by p.m. , delivered tomorrow *
-Gorinchem Showroom: By Appointment Only
-Free shipping from €99
+4.57 Trusted Shops
+WhatsApp
+See delivery times on the product page
+Personal advice
+Payment by invoice
 Excl. Incl. VAT
-Need advice? 085-016 0316
-US (USD $)
-Menu
-Australia (AUD $)
-Austria (EUR €)
-Belgium (EUR €)
-Bulgaria (EUR €)
-Canada (CAD $)
-Croatia (EUR €)
-Cyprus (EUR €)
-Czechia (CZK Kč)
-Denmark (DKK kr.)
-Estonia (EUR €)
-Finland (EUR €)
-France (EUR €)
-Germany (EUR €)
-Greece (EUR €)
-Hong Kong SAR (HKD $)
-Hungary (HUF Ft)
-Ireland (EUR €)
-Israel (ILS ₪)
-Italy (EUR €)
-Japan (JPY ¥)
-Latvia (EUR €)
-Lithuania (EUR €)
-Luxembourg (EUR €)
-Malaysia (MYR RM)
-Malta (EUR €)
-Netherlands (EUR €)
-New Zealand (NZD $)
-Norway (EUR €)
-Poland (PLN zł)
-Portugal (EUR €)
-Romania (RON Lei)
-Singapore (SGD $)
-Slovakia (EUR €)
-Slovenia (EUR €)
-South Korea (KRW ₩)
-Spain (EUR €)
-Sweden (SEK kr)
-Switzerland (CHF CHF)
-United Arab Emirates (AED د.إ)
-United Kingdom (GBP £)
-United States (USD $)
-Menu
-Nederlands
-Deutsch
-English
-français
+4.57 Trusted Shops
+Need advice? 085 016 0316
 View assortment
 Search
 Search Results
+★ Trusted Shops
 Excl. Incl. VAT
 Need advice? 085-016 0316
-US (USD $)
-Menu
-Australia (AUD $)
-Austria (EUR €)
-Belgium (EUR €)
-Bulgaria (EUR €)
-Canada (CAD $)
-Croatia (EUR €)
-Cyprus (EUR €)
-Czechia (CZK Kč)
-Denmark (DKK kr.)
-Estonia (EUR €)
-Finland (EUR €)
-France (EUR €)
-Germany (EUR €)
-Greece (EUR €)
-Hong Kong SAR (HKD $)
-Hungary (HUF Ft)
-Ireland (EUR €)
-Israel (ILS ₪)
-Italy (EUR €)
-Japan (JPY ¥)
-Latvia (EUR €)
-Lithuania (EUR €)
-Luxembourg (EUR €)
-Malaysia (MYR RM)
-Malta (EUR €)
-Netherlands (EUR €)
-New Zealand (NZD $)
-Norway (EUR €)
-Poland (PLN zł)
-Portugal (EUR €)
-Romania (RON Lei)
-Singapore (SGD $)
-Slovakia (EUR €)
-Slovenia (EUR €)
-South Korea (KRW ₩)
-Spain (EUR €)
-Sweden (SEK kr)
-Switzerland (CHF CHF)
-United Arab Emirates (AED د.إ)
-United Kingdom (GBP £)
-United States (USD $)
-Menu
-Nederlands
-Deutsch
-English
-français
 Login
 Shopping
-Alarm Systems
-(1)
-All categories
+Alarm systems
+Video surveillance
+Intercom & Access Control
+Fire Prevention
+Camera Masts
+Sale Advice
+Buying guide
+Menu
+Alarm systems
+Video surveillance
+Intercom & Access Control
+Fire Prevention
+Camera Masts
+Sale
+Advice Buying guide
+Alarm systems View all
 Ajax Alarm System
-Turn submenu Ajax Alarm System on or off
+Ajax Pro Installer
+Hikvision Alarm System
+Jablotron alarm system
+Dahua Alarm System
+Mobeye Alarm Systems
+Eufy Alarm System
+Other
+Construction Site Security
+Ajax Alarm System View all
 Ajax Alarm System Kits
 Ajax Hub control centers
 Ajax NVR Recorder
@@ -126,16 +55,20 @@ Ajax Control
 Ajax Wireless Detection
 Ajax Sirens and Strobes
 Ajax Accessories
-Show more
-Ajax Pro Installer
-Turn submenu Ajax Pro Installer on or off
+Spare Parts and Batteries
+Ajax Waterstop
+Ajax Smart Wall Outlets (Type F)
+Ajax Smart Light Switches
+Ajax Doorbell
+Ajax Security Cameras
+Ajax Grounds Security
+Ajax Pro Installer View all
 Ajax Baseline
 Ajax Superior
 Ajax Fibra
 Ajax Fire Alarm Systems
 Request a Quote
-Hikvision Alarm System
-Turn submenu Hikvision Alarm System on or off
+Hikvision Alarm System View all
 Hikvision Alarm System Kits
 Hikvision Hub Control Center
 Hikvision Wireless Detection
@@ -143,8 +76,7 @@ Hikvision Controls
 Hikvision Sirens / Strobes
 Hikvision Wired Detection
 Hikvision Accessories
-Jablotron alarm system
-Turn submenu Jablotron alarm system on or off
+Jablotron alarm system View all
 Jablotron Alarm System Kits
 Standalone alarm control center
 Control Panels and Accessories
@@ -152,17 +84,18 @@ Wireless Detection
 Wired Detection
 Sirens and strobe lights
 Tags and Handheld Transmitters
-Show more
-Dahua Alarm System
-Turn submenu Dahua Alarm System on or off
+Rechargeable and disposable batteries
+Accessories
+Thermal Management
+Robbery and panic buttons
+Dahua Alarm System View all
 Dahua Alarm System Kits
 Dahua Hub Control Center
 Dahua Operation
 Dahua Wireless Detection
 Dahua Sirens and Strobes
 Dahua Alarm Accessories
-Mobeye Alarm Systems
-Turn submenu Mobeye Alarm Systems on or off
+Mobeye Alarm Systems View all
 All-in-one GSM burglar alarm
 Fire and Panic Alarms
 Temperature Monitoring
@@ -170,33 +103,34 @@ Water Alarm System
 Power Outage Monitoring
 Accessories
 Alarm Detectors
-Eufy Alarm System
-Turn submenu Eufy Alarm System on or off
+Eufy Alarm System View all
 Eufy Complete Alarm Kits
 Eufy Alarm Components
-Other
-Turn submenu Other on or off
+Other View all
 Smart Home Products
 Safes
 Emergency Lighting
 Smart Doorbells
-Construction Site Security
-Turn submenu Construction Site Security on or off
+Construction Site Security View all
 SecuTower Surveillance Kiosk
-Shop Ajax
-Surveillance Cameras
-All categories
-(2)
+Video surveillance View all
 Brand
-Turn submenu Brand on or off
+IP camera
+Recording & Storage
+Accessories
+Hikvision Video Surveillance
+Dahua IP Camera Surveillance
+AJAX Video Surveillance
+HD Video Surveillance via Coaxial Cable
+Complete Camera Kits
+Brand
 Ajax Systems
 Dahua
 Eufy
 Hikvision
 Reolink
 TP-Link VIGI
-IP camera
-Turn submenu IP camera on or off
+IP camera View all
 Outdoor IP Cameras
 Wi-Fi Cameras
 Indoor IP Cameras
@@ -205,13 +139,11 @@ Rotating cameras
 Black IP Cameras
 Spy-Security
 Dummy cameras
-Recording & Storage
-Turn submenu Recording & Storage on or off
+Recording & Storage View all
 NVR Recorder
 Hard Drives
 SD cards
-Accessories
-Turn submenu Accessories on or off
+Accessories View all
 Networking and the Internet
 Monitors and Accessories
 HDMI Cables
@@ -219,228 +151,357 @@ HDMI Splitters/Extenders
 IR/LED Bulbs
 Power Supply
 Other
-Hikvision Video Surveillance
-Turn submenu Hikvision Video Surveillance on or off
+Hikvision Video Surveillance View all
 Hikvision Camera Kit
 Hikvision IP Camera
 Hikvision NVR Recorder
 Hikvision Accessories
-Dahua IP Camera Surveillance
-Turn submenu Dahua IP Camera Surveillance on or off
+Dahua IP Camera Surveillance View all
 Dahua Camera Kit
 Dahua IP Camera
 Dahua NVR Recorder
 Dahua Accessories
-AJAX Video Surveillance
-Turn submenu AJAX Video Surveillance on or off
+AJAX Video Surveillance View all
 Ajax Complete Camera Kits
 Ajax IP Cameras
 Ajax Doorbells
 Ajax NVR Recorder
 Ajax Accessories
-HD Video Surveillance via Coaxial Cable
-Turn submenu HD Video Surveillance via Coaxial Cable on or off
+HD Video Surveillance via Coaxial Cable View all
 Hikvision Turbo HD
 Dahua HDCVI
 Complete Camera Kits
-Turn submenu Complete Camera Kits on or off
 Indoor Set
-Intercom & Access Control
-(3)
-All categories
+Intercom & Access Control View all
 Doorbell
-Turn submenu Doorbell on or off
+Hikvision Intercom
+Dahua Intercom
+Hikvision IP Access Control System
+Intercom Stations
+Doorbell View all
 Ajax Doorbell
 Eufy Doorbell
 Dahua Doorbell
 Hikvision Doorbell
 Reolink Doorbell
 Doorbell Accessories
-Hikvision Intercom
-Turn submenu Hikvision Intercom on or off
+Hikvision Intercom View all
 Hikvision IP Modular
 Hikvision 2-Wire Modular
-Dahua Intercom
-Turn submenu Dahua Intercom on or off
+Dahua Intercom View all
 Dahua IP Intercom
 Dahua IP Modular
 Dahua 2-wire
-Hikvision IP Access Control System
-Turn submenu Hikvision IP Access Control System on or off
+Hikvision IP Access Control System View all
 Door Controllers
 Face Recognition
 Readers
 Accessories
-Intercom Stations
-Fire Prevention
-(4)
-All categories
+Fire Prevention View all
 Smoke Detectors
-Turn submenu Smoke Detectors on or off
+Other reporters
+Fire Extinguishers
+Fire Blankets
+Fire Alarm Systems
+Smoke Detectors View all
 230V smoke detectors
 Smoke Detectors with 10-Year Batteries
 Linkable smoke detectors
 Smart smoke detectors
-Other reporters
-Turn submenu Other reporters on or off
+Other reporters View all
 Carbon Monoxide Detectors
 Heat Detectors
 Combined Alarms
 Gas Detectors
-Fire Extinguishers
-Turn submenu Fire Extinguishers on or off
+Fire Extinguishers View all
 Foam Fire Extinguishers
 Powder Fire Extinguishers
-Fire Blankets
-Fire Alarm Systems
-Camera Masts
-All categories
-(5)
+Camera Masts View all
 Inexpensive camera poles
 Tilting Masts
 Fixed camera masts
 Wall-mounted poles
 Movable masts
 Accessories for camera booms
-Sale
-Show more
+Need help choosing?
+Answer three questions to find out what suits your needs.
+Buying guide Ask an expert
+Menu
+Back
+Menu
+Language · English Nederlands Deutsch English français
+Country/region · United States (USD) Australia (AUD) Austria (EUR) Belgium (EUR) Bulgaria (EUR) Canada (CAD) Croatia (EUR) Cyprus (EUR) Czechia (CZK) Denmark (DKK) Estonia (EUR) Finland (EUR) France (EUR) Germany (EUR) Greece (EUR) Hong Kong SAR (HKD) Hungary (HUF) Ireland (EUR) Israel (ILS) Italy (EUR) Japan (JPY) Latvia (EUR) Lithuania (EUR) Luxembourg (EUR) Malaysia (MYR) Malta (EUR) Netherlands (EUR) New Zealand (NZD) Norway (EUR) Poland (PLN) Portugal (EUR) Romania (RON) Singapore (SGD) Slovakia (EUR) Slovenia (EUR) South Korea (KRW) Spain (EUR) Sweden (SEK) Switzerland (CHF) United Arab Emirates (AED) United Kingdom (GBP) United States (USD)
 Added to cart
 To shopping cart
 Shopping Cart
-We are looking for your order, but it looks like your shopping cart is empty...
-Experts in the
-field of alarm systems
+Your cart is empty
+Alarm systems and
+video surveillance.
+From a smart doorbell to a complete alarm system. Answer three questions to find out what fits your home. Free remote installation in English
+Help me choose
+Explore a sample home →
+×
++ Outdoor camera
++ Video doorbell
++ Window sensor
++ Alarm system
++ Smoke alarm
++ Indoor camera
+Outside
+Inside
 21
-Years of experience
-233.622
-Homes and businesses secured
-4.72
-4.72/5 on Trusted Shops
-Previously viewed products
-Our categories
-Alarm Systems
-Camera surveillance
-Intercom access systems
-Popular Categories Ajax Systems
-Ajax alarm system
-Ajax complete camera sets
-Ajax IP Cameras
-Ajax intercom
-Ajax Network Video Recorders (NVR)
-Ajax Smart light switches
-Popular categories of Hikvision
-Hikvision complete camera sets
-Hikvision IP camera
-Hikvision NVR
-Hikvision smart doorbell
-Hikvision alarm system
-Hikvision Turret Cameras
-Our Brands
-Popular products
-Sale
--40%
-Add to Cart
+years of experience
+233,772
+homes and businesses secured
+4.57 / 5
+on Trusted Shops
+Recently viewed
+What are you looking for?
+All products
+Alarm systems
+Get notified of a break-in
+Security cameras
+Keep an eye on your home
+Video doorbells
+See who’s at the door
+Smoke alarms
+Get an early warning of smoke
+Shop by brand
+Ajax Systems
+Hikvision
+Reolink
+Dahua
+Eufy
+What would you like to secure?
+Front door Driveway Home
+Practical advice
+Who’s at the door?
+See who’s ringing and talk to them on your phone.
+Choose a doorbell
+See an example Reolink D340W Smart 2K+ WiFi Video doorbell with separate bell
+Practical advice
+What’s happening on my driveway?
+Choose an outdoor camera that works with your Wi-Fi and power supply.
+Choose a camera
+See an example Reolink W320, 5Mp Dual Band Wifi Smart Detection
+Practical advice
+How can I spot a break-in?
+Start with the door or window you’d like to secure first.
+Choose an alarm
+See an example Ajax Systems Alarm System Kit 1 Wireless (White)
+Question 1 of 3
+What would you like to protect?
+House
+Apartment
+Business premises
+Question 2 of 3
+What would you like to do?
+Detect a break-in
+Check in on my property
+See who’s at the door
+Detect smoke
+Question 3 of 3
+What do you need from your alarm system?
+Keypad
+Remote control
+I’d also like a 4G backup connection
+Question 3 of 3
+Where will you use the camera?
+Indoors
+Outside with a power socket
+Outside with a network cable
+Outside with solar power
+Several locations with a recorder
+Question 3 of 3
+What connection is available?
+Doorbell wiring
+Powered network cable
+I prefer a battery
+Question 3 of 3
+Would you like an alert on your phone too?
+Yes
+No
+Product finder
+Our recommendation
 Ajax Systems Alarm System Kit 1 Wireless (White)
-5 reviews
-Delivery time 1 - 2 working days
-$896.61 $741.00
+The keypad lets you arm and disarm the system without a phone. The hub needs a power socket and a network cable.
+$446.00 USD
+View product
+Dahua Airshield ART-ARC3800H-03-W2(868) Wireless Alarm Kit Hub 2 with Wi-Fi/LAN
+Use the remote to arm and disarm your alarm. Connect the hub via Wi-Fi or a network cable.
+$289.00 USD
+View product
+Hikvision DS-PWA96-KIT-WE AxPro starter kit 4G LAN Wifi
+Use the app or the remote to control your alarm. With a compatible SIM card, the hub can also connect over 4G.
+$542.00 USD
+View product
+Let’s find another option
+We can’t show a matching product right now. Ask our team for an alternative.
+Reolink W320, 5Mp Dual Band Wifi Smart Detection
+This camera uses Wi-Fi for video and a socket for power. To save footage, add a compatible memory card or recorder.
+$76.00 USD
+View product
+Hikvision DS-2CD2387G3-LI2UY, 8MP 4K Turret, ColorVu 3.0, Anti-corrosion and Dual-Mic
+One network cable can carry power and video. You’ll need a powered network port at the other end, also called PoE.
+$307.00 USD
+View product
+Eufy SoloCam S340 WiFi camera with PTZ and Dual Lens + Solar
+The solar panel charges the battery. Pick a sunny spot with a reliable 2.4 GHz Wi-Fi signal.
+$181.00 USD
+View product
+Hikvision Set 2x Turret 8MP + Recorder & Cabling
+Connect both cameras to one recorder. You’ll need a separate compatible hard drive to store recordings.
+$763.00 USD
+View product
+Reolink D340W Smart 2K+ WiFi Video doorbell with separate bell
+The doorbell uses existing wiring for power and Wi-Fi for video. Check that the transformer supplies 12 to 24 volts AC.
+$133.00 USD
+View product
+Reolink D340P Smart 2K+ PoE Video doorbell with separate bell
+The doorbell gets power and sends video through the same cable. Check that your network port supplies power via PoE.
+$123.00 USD
+View product
+Eufy Video Doorbell E340 including Chime
+With a rechargeable battery, you won’t need doorbell wiring. Check your 2.4 GHz Wi-Fi signal at the front door.
+$181.00 USD
+View product
+X-Sense XS01-WX Wi-Fi Smoke Detector with App
+As well as hearing the alarm on site, you can get alerts in the app. You’ll need 2.4 GHz Wi-Fi and internet access.
+$27.00 USD
+View product
+X-Sense XS01 Mini Smoke Detector - 10-Year Battery Life
+This standalone smoke alarm sounds locally. There’s no app to install or Wi-Fi to set up.
+$17.00 USD
+View product
+Check your back door and ground-floor windows. Count how many extra contacts you’d like.
+Decide which part of your house you want to see. Test the view before mounting the camera.
+Check whether you can see both shorter and taller visitors at your front door.
+Sketch each floor and use the manual to plan suitable alarm locations.
+As well as the front door, consider the balcony door and any windows accessible from outside.
+If you share an entrance, discuss mounting in advance and keep shared spaces out of view.
+If you have a shared intercom, check whether you can add a separate video doorbell at your apartment door.
+Check which alarms are already in your apartment and discuss any additions with the building manager.
+List the entrances and areas you want to arm separately. Discuss any insurance requirements with a specialist.
+Map your entrances and loading areas. Decide who should have access to recordings.
+Decide who will answer the doorbell during work hours and who will get alerts afterwards.
+Ask a specialist to assess your premises first. A standalone smoke alarm may be insufficient.
+Previous question
+Start again
+Ask an expert
+Our experts’ picks
+All products
+Sale
+-16%
+Add to Cart
+Hikvision
+DS-2CD2387G2H-LIU ColorVu Hybrid Turret 8MP/4K Black
+4.78 (9)
+Delivery time 1-2 working days
+$289.00 $289.00 -16%
+-16%
+$243.00 $243.00 Incl. VAT Excl. VAT
+The DS-2CD2387G2H-LIU hybrid ColorVu black AcuSense infrared camera from Hikvision - the epitome of advanced surveillance technology that brings a new dimension to security. Combining the power of color imaging, intelligent detection and infrared capabilities, this advanced camera delivers unparalleled...
+Add to Cart
+Sale
+-39%
+Add to Cart
+Ajax Systems
+DoorProtect Magnetic Contact Wireless
+4.97 (36)
+Delivery time 1-2 working days
+$56.00 $56.00 -39%
+-39%
+$34.00 $34.00 Incl. VAT Excl. VAT
+The AJAX door/window sensor is perfect as an addition to your alarm system, a few of these detectors in the right places are a perfect addition to the base of motion detectors!The contact can be placed on most doors and...
+Add to Cart
+Sale
+-39%
+Add to Cart
+Ajax Systems
+FireProtect 2 RB (Heat/Fire) replaceable batteries, White
+4.78 (9)
+Delivery time 1-2 working days
+$123.00 $123.00 -39%
+-39%
+$75.00 $75.00 Incl. VAT Excl. VAT
+FireProtect 2 is a new detector for fire detection. Externally, the sensor has two thermistors that detect a temperature rise as well as smoke. The AJAX FireProtect 2 RB (Heat/Fire) - Advanced dual-mode fire detection Ensure the utmost safety of...
+Add to Cart
+Sale
 -40%
-$538.45 $445.00 Incl. VAT Excl. VAT
-Especially for you this carefully hand-chosen kit to secure your home.All these Kits are provided with our 1,2,3 & ready quality mark.That means securing your home in no time in an easy way! Do you want a SIM card in...
-Sale
--31%
 Add to Cart
-Hikvision Colorvu Set 1x Turret 4MP Recorder + Cabling
-No reviews
-Delivery time 1 - 2 working days
-$847.00 $700.00
--31%
-$584.43 $483.00 Incl. VAT Excl. VAT
-Note! Hard drive is not included. Hikvision:The Hikvision IP 1x Dome 4 megapixel camera surveillance set includes 1 IP camera, which is suitable for indoor or outdoor use. Capturing bright and sharp color images full of vivid detail in dark...
-Sale
--20%
-Add to Cart
-Hikvision DS-2CD2347G2H-LISU/SL ColorVu Hybrid 4MP Turret Black Flash Light/Siren
-No reviews
+Ajax Systems
+Ajax MotionProtect Jeweller Wireless Motion Detector, Pet-Friendly – White
+4.93 (15)
 Delivery time 1-2 working days
-$326.70 $270.00
--20%
-$261.36 $216.00 Incl. VAT Excl. VAT
-DS-2CD2347G2H-LISU/SL ColorVu Hybrid 4MP Turret Black Flash/Siren Improve your security and surveillance capabilities with the advanced Hikvision DS-2CD2347G2H-LISU/SL, a high-performance network Eyeball camera designed to give you unparalleled peace of mind and protection. Whether you are securing your home, business...
-Sale
--23%
+$96.00 $96.00 -40%
+-40%
+$58.00 $58.00 Incl. VAT Excl. VAT
+The Ajax MotionProtect Jeweller is a wireless motion detector that reliably detects people while leaving your pets undisturbed. This way, you’re immediately alerted to any unwanted presence, without your dog or cat triggering a false alarm. The detector can be...
 Add to Cart
-Dahua IPC-HDBW2841E-S 8MP/4K WizSense Black Starlight Micro SD slot PoE IR LEDs Microphone
-No reviews
-Delivery time 1-2 working days
-$283.14 $234.00
--23%
-$217.80 $180.00 Incl. VAT Excl. VAT
-The IPC-HDBW2841E-S 8MP WizSense Dome Camera (Black Series) When it comes to securing your home or business, nothing beats the remarkable IPC-HDBW2841E-S 8MP WizSense Dome Camera. This state-of-the-art dome camera is designed to deliver unmatched performance, exceptional clarity, and...
-Sale
--12%
-Add to Cart
-Dahua IPC-HDW2849T-ZS-IL Black, 8MP Smart Dual Light, Vari-focal Zoom camera, Full Color, Wizsense
-No reviews
-Delivery time 1-2 working days
-$359.37 $297.00
--12%
-$315.81 $261.00 Incl. VAT Excl. VAT
-Whether securing a business park, retail premises or residential property, the Dahua IPC-HDW2849T-ZS-IL is a powerful and intelligent security solution. This 8 megapixel IP camera combines crisp 4K images with smart AI technology, ensuring reliable detection and impressive image quality...
-Sale
--35%
-Add to Cart
-Dahua IPC-HDW2841TM-S | 8MP/4K Turret | WizSense | SD slot | PoE | IR-Leds | Build-in Mic.
-1 review
-Delivery time 1 - 2 working days
-$283.14 $234.00
--35%
-$185.13 $153.00 Incl. VAT Excl. VAT
-Experience unparalleled surveillance capabilities with the IPC-HDW2834TM-S Starlight and WizSense security camera from Dahua. This cutting-edge device pushes the boundaries of high-quality video surveillance, offering crystal-clear images and advanced features to keep your home, office or business safe 24 hours...
-Blog
-04 November 2026 ,
-by Martin Vos
+All products
+News and tips
+All articles →
+04 November 2026
+7 min read
 Best NVR Recorder
 Read more
-26 October 2026 ,
-by Alarmsysteemexpert.nl
+26 October 2026
+4 min read
 Repeat burglary often within a year
 Read more
-09 October 2026 ,
-by Martin Vos
+09 October 2026
+11 min read
 Best Smoke Detector of 2026
 Read more
-01 October 2026 ,
-by Martin Vos
-Best Smart Doorbell of 2026
-Read more
-By  ordered, morning delivered*
-Gorinchem Showroom: By Appointment Only
-Free shipping from €99
-Alarmsysteemexpert.nl
-Edisonweg 12
-4207 HG Gorinchem
-Phone: 085-0160316
+Frequently asked questions
+Still have a question?
+Ask our experts
+How do I secure my home or business?
+Start with the entrances, such as a back door, shop entrance or warehouse door. A door sensor paired with a compatible alarm hub can alert you when the door opens. A camera also lets you see who’s there.
+Try the product finder
+Does a Wi-Fi camera need a power cable?
+Wi-Fi describes how the camera connects to the internet. Many Wi-Fi cameras plug into a wall socket. If there’s no socket nearby, consider a battery-powered or solar-powered model.
+Try the product finder
+Can I expand my alarm system later?
+Yes, with an expandable system you can add protection for a garage or an extra office later. Check which sensors work with your hub and how many sensors and users it supports before you buy.
+Try the product finder
+Can I reuse my existing doorbell wiring?
+That depends on the power supply and the doorbell you choose. Check the specifications of your doorbell transformer or ask a professional to check them for you.
+Try the product finder
+How many cameras do I need?
+Count the areas you want to monitor. At home, that might be the front door and driveway. At work, it could be the entrance and loading bay. Recognising a face at the door often calls for a different camera angle from one that shows the entire site.
+Can I watch recordings without a subscription?
+Yes, if your camera supports local recording. Depending on the model, you can save footage to a microSD card in the camera or a separate recorder. Check whether the memory card or hard drive is included before you order.
+Can I secure one area while people are still in the building?
+Yes, if your system supports it. At home, night mode can protect outside doors and windows while you move around inside. At work, separate alarm groups let you arm the warehouse while staff are still in the office.
+Can I use an alarm if I have a dog or cat?
+Yes. Door and window sensors respond when a door or window opens. If you also want motion detection, choose a detector suited to your pet. Check the recommended mounting height and consider any furniture your cat can jump onto.
+Ordering and delivery
+Ask our AI assistant
+Shipping rates
+Personal advice
+Need help choosing?
+We help you choose a system and offer free remote installation in English.
+Ask our AI assistant →
++31 85 016 0316
+WhatsApp
+E-mail
+Contact
+AlarmsysteemExpert.nl
+Edisonweg 12, 4207 HG Gorinchem, NL
++31 85 016 0316
 info@alarmsysteemexpert.nl
-WhatsApp: 06-83823011
-Gorinchem Showroom
-By appointment only
-Monday through Friday:  –
-Saturday and Sunday: closed
-Schedule your showroom appointment
+WhatsApp +31 6 8382 3011
 YouTube
 facebook
 WhatsApp
 Customer Service
 About Us
-Schedule an Appointment Showroom
-Securing Your Home in Spain
 Payment Options
+Ordering & delivery
 Exchanges and Returns
-Job Openings
+Securing Your Home in Spain
 Blog
-Terms and Conditions
-Privacy Policy
 Account
 My Account
 My Orders
@@ -448,27 +509,9 @@ Newsletter
 Sign up for our newsletter
 Subscribe to our newsletter
 Subscribe
-© 2026 alarmsysteemexpert, Powered by Shopify
+© 2026 Terms and Conditions Privacy Policy
+US (USD $)
 Menu
-Nederlands
-Deutsch
-English
-français
-Login
-Email address *
-Password * Toon Hide
-Forgot your password?
-Login
-Don't have an account yet?
-Create a free account and enjoy many benefits.
-Back to top
-Wishlist Items
-No products are added.
-Copy to clipboard
-Wishlist saved successfully
-Could not save wishlist, please try again.
-Save into account
-Share wishlist
-Close
-'s wishlist
-Close
+Australia (AUD $)
+Austria (EUR €)
+Belgium (E

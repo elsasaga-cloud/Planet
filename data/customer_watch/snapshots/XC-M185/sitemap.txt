@@ -1,4 +1,4 @@
-# XC-M185 Koning & Hartman B.V. · sitemap · https://www.koningenhartman.com/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
+# XC-M185 Koning & Hartman B.V. · sitemap · https://www.koningenhartman.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
 	https://www.koningenhartman.com/nl/
 	https://www.koningenhartman.com/en/
 	https://www.koningenhartman.com/fr/

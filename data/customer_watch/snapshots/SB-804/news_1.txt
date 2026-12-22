@@ -1,4 +1,4 @@
-# SB-804 bm-switch.com · news_1 · https://bm-switch.com/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-804 bm-switch.com · news_1 · https://bm-switch.com/blog/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Blog – All about bare metal switches
 Skip to content
 Shop
@@ -14,6 +14,11 @@ $ 0.00
 0
 Cart
 Our Blog
+Aurora X2-81 with Xsight X2 chipset has arrived
+The first systems running a fully programmable Xsight Labs X2 XLX2B128A ASIC are available for software developers. Key features: 32x 400GbE QSFP112 ports in 1 RU for high-density applications 2x200G and 4x100G breakout configurations per port 2× 10/25/50GbE SFP56 X2 management ports 2x 10G SFP+ CPU ports 12.8 Tbps Bandwidth with a
+Read More »
+December 22, 2026
+No Comments
 How to Run Custom Code on Broadcom-based Switches Using SONiC
 Accessing Broadcom SDK It’s no secret that gaining access to the Broadcom SDK is challenging. Broadcom is notoriously secretive and restrictive, making it difficult for researchers or small development teams to start a project. There is the OpenBCM repository, but it’s read-only and has’t been updated in years. Plus, it
 Read More »
@@ -54,11 +59,6 @@ No Comments
 A new Intel Tofino 2 IFP system is ready for deliveries – Aurora 810 from Netberg. The Aurora 810 has 32x400G QSFP-DD ports for Spine, Leaf, NPB, DCI, ToR, Enterprise, Edge, and 5G deployment scenarios. With quad programmable packet processing pipelines and 20 Match Action Unit stages per pipe, Aurora
 Read More »
 May 2, 2023
-No Comments
-Summer time promotion!
-We have a promotion for Netberg Aurora 720 and Aurora 620 switches! New prices: Aurora 720 BMS – US$5,500 Aurora 720 with ICOS – US$7,500 Aurora 620 BMS – US$5,000 Aurora 620 with ICOS – US$6,200
-Read More »
-June 28, 2022
 No Comments
 « Previous
 Page 1

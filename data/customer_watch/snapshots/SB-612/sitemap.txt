@@ -1,10 +1,4 @@
-# SB-612 clouditnetwork.com · sitemap · https://www.clouditnetwork.com/sitemap_index.xml · fetched 2026-12-21T09:13:38Z · HTTP 404
-404 Not Found
-Server Error
-404
-Page Not Found
-This page either doesn't exist, or it moved somewhere else.
-That's what you can do
-Reload Page
-Back to Previous Page
-Home Page
+# SB-612 clouditnetwork.com · sitemap · https://www.clouditnetwork.com/sitemap_index.xml · fetched 2026-12-22T09:13:55Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

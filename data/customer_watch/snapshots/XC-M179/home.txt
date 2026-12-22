@@ -1,4 +1,4 @@
-# XC-M179 LC Automation Ltd · home · https://www.lcautomation.com:443/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# XC-M179 LC Automation Ltd · home · https://www.lcautomation.com:443/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 LC Automation - Welcome to the Home of Industrial Automation
 Site Availability Details
 My items £0.00)
@@ -53,6 +53,7 @@ Pilz
 Red Lion
 Rittal
 Schmersal
+Secomea
 Sick
 Siemens
 SMC

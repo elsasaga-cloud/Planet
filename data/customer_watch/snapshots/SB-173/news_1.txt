@@ -1,4 +1,4 @@
-# SB-173 inaxsys.com · news_1 · https://inaxsys.com/en/about-us/press-center · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-173 inaxsys.com · news_1 · https://inaxsys.com/en/about-us/press-center · fetched 2026-12-22T09:13:55Z · HTTP 200
 Contact Marketing Team | Inaxsys Security Systems
 ICT × Inaxsys: Expanded partnership
 for Protege GX & WX in the USA and Canada.
@@ -177,7 +177,7 @@ FR
 Privacy Policy -
 Terms of Use -
 Returns and warranty policies -
-Manage cookies
+Cookie settings
 © Inaxsys Security Systems Inc. 2024 - All Rights Reserved. SiteWeb developed by 3wDesign
 INTERRUPTION DE SERVICE – RÉPARATION D'URGENCE
 SERVICE INTERRUPTION – EMERGENCY REPAIR

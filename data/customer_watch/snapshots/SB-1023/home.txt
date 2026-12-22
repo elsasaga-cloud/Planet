@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -463,12 +463,12 @@ Informação Empresa
 Log in
 Inscrever-se | Sou Empresa Profissional
 Ajuda
-Máquinas de Soldar Signal Fire
-Qual o modelo ideal para si?
-Descobrir mais
 Sinal Pro
 Multiswitches Signal Pro
 nova linha de multiswitches
+Descobrir mais
+Máquinas de Soldar Signal Fire
+Qual o modelo ideal para si?
 Descobrir mais
 Produtos recomendados
 Novos Produtos Novos itens
@@ -565,7 +565,6 @@ Preço mais baixo anterior: €419.63
 €404.82
 €329.12 s/IVA
 Código: E1017_500
-Ao carrinho
 Visualização
 Cabo Coaxial (75 ohm, Classe A): TRISET-113 PE (com gel) Fca 1,13/4,8/6,8 100 dB [500m]
 €479.16
@@ -615,4 +614,4 @@ Preço mais baixo anterior: €9.08
 Ver todos
 Na última Revisão Semanal
 Wi-Fi 8 – ligações mais estáveis ​​em redes congestionadas.
-O Wi-Fi 8 é a próxima geração de redes sem fios, estando a ser de
+O Wi-Fi 8 é a próxima geração de redes sem fios, estando a ser desenvolvido n

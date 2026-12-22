@@ -1,113 +1,62 @@
-# SA-028 entasource.co.th · home · https://www.entasource.co.th/ · fetched 2026-12-21T09:13:38Z · HTTP 200
-ย้อนกลับ
+# SA-028 entasource.co.th · home · https://www.entasource.co.th/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+ผู้จำหน่าย SFP Transceiver และอุปกรณ์ Fiber Optic ครบวงจร
+เพิ่มเติม
 Home
-Network
-Industrial Switch
-SFP Transceiver
-Media Converter
-Cisco SFP Transceivers
-Multimedia Converter
-4k Over Fiber
-HD Over Fiber
-Fiber optic & Reel Cable For Lighting
+Network Switch
+SFP Transceivers
 Fiber Product
-Fiber Patch Cord
-Fiber Adepter
-Fiber Connector
-Fiber Pigtail
-Fiber Optic ODF
-Fiber Optic FTTx
-Fiber SNAP-IN
-Tactical Optical Fiber Reel Specs
+Multimedia
 Service
-Network Service
-Fiber Optic Service
-About Us
-Download Price List
-Registration
-Contact Us
-Home
-Network
-Industrial Switch
-SFP Transceiver
-Media Converter
-Cisco SFP Transceivers
-Multimedia Converter
-4k Over Fiber
-HD Over Fiber
-Fiber optic & Reel Cable For Lighting
+Contact us
+เพิ่มเติม
+0
+1
+2
+3
+4
+DIN-Rail Industrial Ethernet Switch
+Industrial Ethernet Switch เป็นอุปกรณ์เชื่อมต่อสัญญาณสื่อสารผ่านระบบ Ethernet (อีเทอร์เน็ต) สามารถใช้งานภายใต้สภาวะเลวร้ายได้เป็นอย่างดี เช่น พื้นที่ที่มีอุณหภูมิ ความชื้น สูงกว่าปกติหรือต่ำกว่าปกติ มีความเสถียรภาพสูงในการส่งข้อมูล ซึ่งระบบอีเทอร์เน็ตเป็นเทคโนโลยีเครือข่ายที่ได้รับความนิยมเป็นอย่างมาก เป็นระบบเครือข่ายที่ตั้งอยู่บนพื้นฐานเครือข่ายแบบบัสที่ใช้วิธีการส่งข้อมูลแบบเบสแบนด์ (Baseband) ด้วยการใช้ช่องทางเดียวในการสื่อสาร
+View more
+Rack Mount Industrial Gigabit Switch
+Industrial Ethernet Switch เป็นอุปกรณ์เชื่อมต่อสัญญาณสื่อสารผ่านระบบ Ethernet (อีเทอร์เน็ต) สามารถใช้งานภายใต้สภาวะเลวร้ายได้เป็นอย่างดี เช่น พื้นที่ที่มีอุณหภูมิ ความชื้น สูงกว่าปกติหรือต่ำกว่าปกติ มีความเสถียรภาพสูงในการส่งข้อมูล ซึ่งระบบอีเทอร์เน็ตเป็นเทคโนโลยีเครือข่ายที่ได้รับความนิยมเป็นอย่างมาก เป็นระบบเครือข่ายที่ตั้งอยู่บนพื้นฐานเครือข่ายแบบบัสที่ใช้วิธีการส่งข้อมูลแบบเบสแบนด์ (Baseband) ด้วยการใช้ช่องทางเดียวในการสื่อสาร
+View more
+SFP Transceivers
+Audio & Video Converter
 Fiber Product
-Fiber Patch Cord
-Fiber Adepter
-Fiber Connector
-Fiber Pigtail
-Fiber Optic ODF
-Fiber Optic FTTx
-Fiber SNAP-IN
-Tactical Optical Fiber Reel Specs
-Service
-Network Service
-Fiber Optic Service
-About Us
-Download Price List
-Registration
-Contact Us
-Optical Transceiver
-ความเร็ว : 1Gb/s, 10Gb/s(SFP+), 16Gb/s(SFP+), 25Gb/s(SFP28), 40Gb/s(QSFP+), 100Gb/s(QSFP28)
-ระยะทาง: 200km, 160km, 120km, 80km, 60km, 40km, 20km, 10km, 2km, 550m, 300m, 100m
-จำหน่ายสาย fiber patch cord / Media Converter / SFP Transceivers และอุปกรณ์สื่อสารทุกชนิด
-MORE
-Optical Transceiver
-ดูสินค้า
-Industrial Switch
-ดูสินค้า
-Media Converter
-ดูสินค้า
-FIBER OPTIC & ACCESSORIES
-Fiber Patch Cord สำหรับระบบ Network และ Fiber Optic
-จำหน่าย Fiber Patch Cord สำหรับงานระบบเครือข่ายและ Data Center
-รองรับหัวต่อ LC, SC, ST และ FC พร้อมสาย Single Mode และ Multimode
-Fiber Patch Cord
-Fiber Adepter
-จำหน่าย Fiber Adepter (ตัวต่อ/หัวต่อไฟเบอร์) เป็นอุปกรณ์พาสซีฟที่ทำหน้าที่เป็น ตัวเชื่อมต่อหัวสาย Fiber Optic เข้าด้วยกัน (เช่น SC, LC, FC, ST)
-Fiber Adepter
-Fiber Connector
-Fiber Optic Connector (หัวต่อสายใยแก้วนำแสง) SC, LC, FC, ST
-Fiber Optic Connector
-Fiber Terminal BoxName
-จัดเก็บและป้องกันสาย: ช่วยจัดระเบียบสายใยแก้วนำแสงที่มาจากภายนอกอาคาร ไม่ให้หัก หักงอ หรือเสียหาย
-Fiber Optic ODF
-Fiber Pigtail
-Fiber Pacth Cord
-Optical Distribution Frame (ODF)
-read more
-FOLLOW US
-< >
+Our Service
+หากคุณกำลังมองหาบริการเครือข่ายที่ตอบโจทย์ทั้งด้านความเร็ว ความปลอดภัย และความคุ้มค่า ทีมผู้เชี่ยวชาญของเราพร้อมให้คำปรึกษาและออกแบบโซลูชันที่เหมาะสมกับความต้องการของคุณ
+Internet Access
+Maintenance Service
+Replacement Service
+Technical Support
+Initial Setup & Configuration
+เว็บไซต์นี้มีการใช้งานคุกกี้ เพื่อเพิ่มประสิทธิภาพและประสบการณ์ที่ดีในการใช้งานเว็บไซต์ของท่าน ท่านสามารถอ่านรายละเอียดเพิ่มเติมได้ที่
+นโยบายความเป็นส่วนตัว และ นโยบายคุกกี้
+ตั้งค่าคุกกี้
+ยอมรับทั้งหมด
+About
+About us
+Review
+Privacy Policy
+Support
+How to Order
+How to Payment
+Order Tracking
+Shipping
+Subscribe
+รับข่าวสาร
+@ets.online
 Home
-Multimedia Converter
-4k Over Fiber
-HD Over Fiber
-Fiber optic & Reel Cable For Lighting
-Network
-Industrial Switch
-SFP Transceiver
-Media Converter
-Cisco SFP Transceivers
+Network Switch
+SFP Transceivers
+Fiber Product
+Multimedia
 Service
-Network Service
-Fiber Optic Service
-Network Products
-Optical Transceiver
-Optical Passive Components
-Fiber Media Converter
-Fiber Switch
-Access Switch
-Access PoE Switch
-Industrial Switch
-Industrial PoE Switch
-HDMI Over Fiber
-Multimedia/ HDMI KVM 1x9 Fiber Based
-Multimedia/ HDMI 1x9 Fiber Based
-Multimedia/ HDMI KVM SFP Based
-Multimedia/ HDMI SFP Based
-Visitors: 138,383
+Contact us
+Home
+Network Switch
+SFP Transceivers
+Fiber Product
+Multimedia
+Service
+Contact us

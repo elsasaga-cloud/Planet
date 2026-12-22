@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
@@ -150,37 +150,37 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Splitter
-PLANET POE-162S v2: splitter PoE+ Gigabit 12V/24V
+Chassis Mount
+PLANET FST-801: media converter 10/100BASE-TX a 100BASE-FX ST
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 600x600
-Armadio Rack a Pavimento 22U 600×600 Porte Cieche | 4Net
-Esegui l'accesso per visualizzare i prezzi
-+
-Unmanaged
-Planet FGSD-1821P: Switch Unmanaged 16-Porte 10/100Tx 802.3At Poe + 2-Porte Condivise 1000X Sfp (190W)
-Esegui l'accesso per visualizzare i prezzi
-+
-Video HDMI su IP
-Planet IHD-420PR: Ricevitore Ultra 4K HDMI 2.0/USB su IP con PoE PD
+UPS Micro Multi
+Eurogroup Micro Multi 650: UPS 650 VA / 360 W | MCMMM065010T
 Esegui l'accesso per visualizzare i prezzi
 +
 Esaurito
-Armadi 800x800
-Armadio Rack a Pavimento 22U 800×800 Porta in Vetro RAL 9004 | 4Net
+Loose Armato Metallico LSZH OM2
+4Net Cavo fibra ottica OM2 12 fibre loose armato LSZH Eca | CF50A12LSM2
 Esegui l'accesso per visualizzare i prezzi
 +
-L3
-Planet SGS-6341-16S8C4XR: Switch Layer 3, 16x1GbE + 8 SFP+ + 4x10GbE, Stackable
+Bretelle Multimodali Zip Duplex 62,5/125 OM1
+Bretella Fibra OM1 LC-SC 1m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi 600x600
-Armadio Rack a Pavimento 22U 600×600 Porta Grigliata Alta Densità Doppia Anta | 4Net
+Passacavi, Pannelli ciechi e Barra di alimentazione
+Barra Alimentazione 19″ 1,5U Con 8 Prese e Interruttore Luminoso
 Esegui l'accesso per visualizzare i prezzi
 +
-Ripiani a sbalzo
-4Net Ripiani a sbalzo Rack 70352U3820 RAL 7035 | RS70352U3820
+UPS Guida DIN
+Ups Domo Potenza Nominale 400Va – Batteria non inclusa
+Esegui l'accesso per visualizzare i prezzi
++
+Extender
+Planet LRP-101CE: Extender Lunga Distanza 1 Porta 10/100-TX PoE PSE + 1 Porta Coassiale
+Esegui l'accesso per visualizzare i prezzi
++
+Armadi 600x1000
+Armadio Rack a Pavimento 37U 600×1000 Porte Cieche | 4Net
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

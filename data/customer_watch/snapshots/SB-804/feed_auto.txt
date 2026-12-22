@@ -1,4 +1,5 @@
-# SB-804 bm-switch.com · feed_auto · https://bm-switch.com/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-804 bm-switch.com · feed_auto · https://bm-switch.com/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+Tue, 22 Dec 2026 03:12:10 +0000	Aurora X2-81 with Xsight X2 chipset has arrived	https://bm-switch.com/2026/12/22/aurora-x2-81-with-xsight-x2-chipset-has-arrived/
 Tue, 20 Jan 2026 02:10:55 +0000	How to Run Custom Code on Broadcom-based Switches Using SONiC	https://bm-switch.com/2026/01/20/how-to-run-custom-code-on-broadcom-based-switches-using-sonic/
 Mon, 07 Jul 2025 04:44:14 +0000	Intel Tofino EOL	https://bm-switch.com/2025/07/07/intel-tofino-eol/
 Mon, 21 Oct 2024 06:21:19 +0000	Promo for Marvell Teralynx systems	https://bm-switch.com/2024/10/21/promo-for-marvell-teralynx-systems/
@@ -8,4 +9,3 @@ Mon, 01 Apr 2024 07:48:28 +0000	1G copper connectivity in 25G SFP28 ports	https:
 Mon, 08 Jan 2024 05:21:04 +0000	Our new design	https://bm-switch.com/2024/01/08/our-new-design/
 Tue, 02 May 2023 07:26:00 +0000	32x400G Aurora 810 with Intel Tofino 2 IFP	https://bm-switch.com/2023/05/02/aurora-810-intel-tofino-2-ifp/
 Tue, 28 Jun 2022 07:24:00 +0000	Summer time promotion!	https://bm-switch.com/2022/06/28/summer-promo-2022/
-Fri, 12 Nov 2021 07:23:00 +0000	Official SONiC support for the Innovium Teralynx platforms	https://bm-switch.com/2021/11/12/sonic_innovium_netberg_github/

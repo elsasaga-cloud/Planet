@@ -1,4 +1,4 @@
-# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-933 airlive.com · news_1 · https://www.airlive.com/news.php · fetched 2026-12-22T09:13:55Z · HTTP 200
 wifi6 MESH Router|AirLive|Managed Switch|5G|Your best choice of Smart Network Solution - News 鑫志科技
 Open Navigation Search
 AirCloud
@@ -51,6 +51,10 @@ AirCore Windows Updates
 Press Review and Award
 Event
 EDM
+AirLive Technology Honored as One of Taiwan’s “Top 100 AI Transformation Enterprises”
+2026/12/22
+Press Review and Award
+TAIPEI, Taiwan — AirLive Technology Corporation (鑫志股份有限公司) is proud to announce that it has been selected as one of the “Top 100 AI Transformation Enterprises” by Taiwan’s Ministry of Economic Affairs (MOEA).
 AirCore Windows 2.19.16
 2026/12/21
 AirCore Windows Updates

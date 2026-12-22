@@ -1,4 +1,5 @@
-# SC-2078 zebeye.com · feed_auto · https://zebronics.com/collections/cctv.atom · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-2078 zebeye.com · feed_auto · https://zebronics.com/collections/cctv.atom · fetched 2026-12-22T09:13:55Z · HTTP 200
+2026-12-22T12:05:25+05:30	Zeb C4PCAT6CCA-305M1-(Prime)	https://zebronics.com/products/zeb-c4pcat6cca-305m1-prime
 2026-12-17T17:08:45+05:30	Zeb PA125A	https://zebronics.com/products/zeb-pa125a
 2026-11-18T17:11:40+05:30	Zeb ACZLB01	https://zebronics.com/products/zeb-aczlb01
 2026-11-18T16:54:04+05:30	Zeb ACLB01	https://zebronics.com/products/zeb-aclb01
@@ -23,4 +24,3 @@
 2025-11-12T18:42:48+05:30	Zeb 36CHV2S8TA8M	https://zebronics.com/products/zeb-36chv2s8ta8m
 2025-11-05T10:43:55+05:30	Zeb HDTVI D2	https://zebronics.com/products/zeb-hdtvi-d2
 2025-11-04T16:13:16+05:30	Zeb 16CHV2S4TA5M XVR	https://zebronics.com/products/zeb-16chv2s4ta5m-xvr
-2025-11-03T15:33:20+05:30	Zeb HDXVR 208	https://zebronics.com/products/zeb-hdxvr-208

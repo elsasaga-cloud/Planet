@@ -1,4 +1,4 @@
-# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1074 setik.biz · home · https://www.setik.biz/en/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 CCTV Cameras, Alarm Systems and Security Kits | Setik - Setik.biz
 
 Menu
@@ -360,10 +360,9 @@ SERVICES
 BRAND PRICELISTS
 Download OFFICIAL PRICELISTS of our brands!
 PROMO SETIK
-HYUNDAI SPECIAL: SUPER DISCOUNTS AND FREE SHIPPING
--50%
-HYU-657
-HYU-657 Hyundai PRO HDTVI series outdoor dome CCTV camera. CMOS sensor, 2 MP (2-megapixel) resolution a...
+AJAX SYSTEMS | PROMOTIONS
+Discover all the official AJAX Systems promotions available on our e-commerce site:
+alarm control panels, motion sensors, magnetic contacts, sirens, ...
 CCTV cameras, alarm systems and security kits
 BEST SELLER
 BEST PRICE
@@ -371,10 +370,7 @@ IN PROMO
 SUPER SALES
 BELOW COST
 ►FEATURED PRODUCTS
-
-IN STOCK: 4
-Pieces
-*}
+Available in 5 days
 IN PROMOTION
 -10%
 IPC-F42P-IMOU - Imou Bullet 2C 4MP Outdoor Camera with Human Detection and Wi-Fi
@@ -432,7 +428,7 @@ HYU-261 Hyundai Outdoor PTZ IP Bullet Camera. 1 / 2.8 "CMOS sensor, 4 MP resolut
 VIEW PRICE
 €708.04
 
-IN STOCK: 16
+IN STOCK: 15
 Pieces
 *}
 IN PROMOTION
@@ -446,7 +442,7 @@ VIEW PRICE
 €352.09
 -35%
 
-IN STOCK: 1
+IN STOCK: 2
 Pieces
 *}
 -57%
@@ -457,7 +453,7 @@ from
 38,72 €
 -57%
 
-IN STOCK: 45
+IN STOCK: 42
 Pieces
 *}
 IN PROMOTION
@@ -479,10 +475,10 @@ Soluzioni per casa, uffici, negozi, aziende e grandi infrastrutture
 Spedizioni rapide in tutta Europa e catalogo multilingua
 Popular Brands
 PROMO SETIK
-UPS READY FOR DELIVERY GIVE AWAY...
-FREE SHIPPING!
-Choose a UPS in stock and we will pay for shipping!
-Continuity of service for your systems, ze...
+Four Aces | Up to 20% off and free shipping
+FOUR ACES
+Up to 20% off and free shipping
+The more you spend, the more you save on our selection of Dahua, Hikvision, Imou and VIGI security cameras...
 FIND AN INSTALLER
 Looking for an installer
 near you?
@@ -524,4 +520,4 @@ Compare Now ( 0 )‎
 Some text in the modal.
 Chiudi
 Aggiunta al Carrello
-This site uses cookies. By continuing to browse the site you are agreeing to our use of cookies. Find ou
+This site uses cookies. By continuing to browse the s

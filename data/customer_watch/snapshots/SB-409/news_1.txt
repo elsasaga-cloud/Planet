@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-409 xlrsecurity.com · news_1 · https://www.xlrsecurity.com/blog/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Blog | XLR Security
 Skip to main content
 Skip to footer
@@ -18,7 +18,7 @@ Power & PoE
 Petenet PoE Switches 12V Power Supplies PoE Extenders PoE Splitters Injectors
 Door Automation
 Omega |
-MZE Door Contols
+MZE Door Controls
 Door Operators Push Buttons Wave Switches Barrier-Free Kits Electric Strikes
 New Arrivals Clearance
 Become a Dealer

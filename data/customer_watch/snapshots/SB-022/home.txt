@@ -1,4 +1,4 @@
-# SB-022 Desk Technologies · home · https://desk-sicherheit.de/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-022 Desk Technologies · home · https://desk-sicherheit.de/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 DESK Sicherheit
 Startseite
 Leistungen Sicherheitsdienst
@@ -50,11 +50,11 @@ Sie oder Ihre Anlagen erreichen uns zu jeder Stunde – für eine permanente Gef
 Zuverlässigkeit
 Weltweit vertrauen uns 36 Rechenzentren , mehrere DAX-Unternehmen & Betreiber kritischer Infrastrukturen .
 Unsere Expertise
-12 Jahre Erfahrung
+Erfahrung seit 2013
 mit herausfordernden Sicherheitszielen
 Mit unserem Team aus Experten in den jeweiligen Sicherheitsbereichen gewährleisten wir, Ihre Schutzziele präzise zu identifizieren und effizient umzusetzen – für maximale Sicherheit und zuverlässigen Schutz.
 +36 Betreute Rechenzentren
-+3700 Verwaltete Alarme
++3700 abgewehrte physische Angriffe
 +8 Entwickelte Algorithmen
 Erfolgreiche Projekte & Referenzen
 Erfolgsgeschichten:

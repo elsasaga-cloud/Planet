@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -566,7 +566,6 @@ Předchozí nejnižší cena: 9091,94 Kč
 8771,05 Kč
 7248,80 Kč bez DPH
 Kód: E1017_500
-Do košíku
 Náhled
 Koaxiální kabel 75ohm: TRISET-113 PE (gelem plněný) Fca 1,13/4,8/6,8 100 dB [500 m]
 10381,80 Kč
@@ -619,4 +618,4 @@ Wi-Fi 8 – stabilnější připojení v přetížených sítích.
 Wi-Fi 8 je další generace bezdrátových sítí, vyvíjená v rámci projektu standardu IEEE 802.11bn. Jedním z jejích hlavních cílů je zlepšení spolehlivosti připojení v místech, kde síť současně využívá mnoho zařízení a kde se dosahy přístupových bodů překrývají. V kancelářské budově nebo bytovém domě může uživatel tuto změnu pocítit v podobě menších zpoždění a stabilnějšího přenosu v době největšího zatížení....
 Pokračovat ve čtení
 TRISET-302 – praktické balení, snazší přeprava a odvíjení kabelu.
-Koaxiální kabel TRISET-302 Eca o délce 250 m (E1005_250) se dodává v praktickém kartonovém balení s cívkou. Toto řešení představuje pohodlnou alternativu k tradičním velkým cívkám o délce 500 m. Menší množství kabelu znamená nižší hmotnost celého balení, díky čemuž se snáze přenáší, přepravuje a skladuje. Balení bylo navrženo také s ohledem na pohodlí instalatéra. Cívka umístěná v krabici umožňuje pl
+Koaxiální kabel TRISET-302 Eca o délce 250 m (E1005_250) se dodává v praktickém kartonovém balení s cívkou. Toto řešení představuje pohodlnou alternativu k tradičním velkým cívkám o délce 500 m. Menší množství kabelu znamená nižší hmotnost celého balení, díky čemuž se snáze přenáší, přepravuje a skladuje. Balení bylo navrženo také s ohledem na pohodlí instalatéra. Cívka umístěná v krabici umožňuje plynulé odví

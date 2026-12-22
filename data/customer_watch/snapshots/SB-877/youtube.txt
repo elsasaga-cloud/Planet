@@ -1,4 +1,6 @@
-# SB-877 ltv-cctv.ru · youtube · https://www.youtube.com/user/TheLuisplus · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-877 ltv-cctv.ru · youtube · https://www.youtube.com/user/TheLuisplus · fetched 2026-12-22T09:13:55Z · HTTP 200
+2026-12-22T06:30:20+00:00	Как проверить работу ИИ	https://www.youtube.com/shorts/4qog_o4qG90
+2026-12-21T14:44:43+00:00	Открой презентацию	https://www.youtube.com/shorts/NmwpR1DP1GQ
 2026-12-08T11:26:17+00:00	Со 100 до 1000 камер: почему нельзя просто добавить ещё?	https://www.youtube.com/watch?v=8ZczWLyvbZY
 2026-11-26T14:00:20+00:00	45 млн рублей в год: как робот помогает контролировать полки в гипермаркете	https://www.youtube.com/shorts/JBTKhIDY9rY
 2026-11-25T11:52:09+00:00	45 млн рублей в год: как робот помогает контролировать полки в гипермаркете	https://www.youtube.com/watch?v=jjn8RfnYv-M
@@ -12,5 +14,3 @@
 2026-10-29T13:25:31+00:00	Недостаток освещения при детекции автомобильного номера	https://www.youtube.com/shorts/w83U0JUZzhM
 2026-10-28T14:00:55+00:00	Взлом нейросетьевой аналитики shorts	https://www.youtube.com/shorts/Bd-67XVoReY
 2026-10-27T06:00:38+00:00	Видеоаналитика ТЕОРИЯ VS ПРАКТИКА	https://www.youtube.com/shorts/y5P0b4_LgZo
-2026-10-26T06:00:31+00:00	ИИ в видеонаблюдении: что реально работает, а что остаётся красивым демо	https://www.youtube.com/watch?v=srpRnpC5TSQ
-2026-09-14T15:00:16+00:00	3 типа коммутаторов: неуправляемый, Smart, управляемый shorts	https://www.youtube.com/shorts/Gbns63hOzDY

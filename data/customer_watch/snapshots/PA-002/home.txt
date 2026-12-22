@@ -1,4 +1,4 @@
-# PA-002 Cartronic Memory S.A.（Cartronic Group） · home · https://cartronic.es/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# PA-002 Cartronic Memory S.A.（Cartronic Group） · home · https://cartronic.es/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Soluciones Tecnológicas Innovadoras | Cartronic
 Ir al contenido
 +34 916588760
@@ -141,7 +141,7 @@ Contacto
 Soluciones tecnológicas para
 infraestructuras críticas y
 entornos profesionales.
-Cartronic Group es un distribuidor tecnológico de valor añadido especializado en soluciones avanzadas de seguridad, comunicaciones, networking, telemedicina e IoT. Acompañamos a ingenierías, integradores e instaladores en el diseño, prescripción e implementación de proyectos tecnológicos para infraestructuras críticas y sectores estratégicos.
+Cartronic Group es un distribuidor tecnológico de valor añadido (VAD) especializado en seguridad, comunicaciones, telemedicina e IoT . Acompañamos a ingenierías, integradores e instaladores en el diseño, prescripción e implementación de proyectos tecnológicos de alta exigencia .
 Hospitality
 Entornos seguros y controlados con soluciones avanzadas de comunicación y
 seguridad para hoteles.
@@ -167,8 +167,8 @@ Tecnologías innovadoras en videovigilancia, control de accesos y gestión, adap
 las necesidades de cada instalación.
 Saber más
 El periodo de verificación de reCAPTCHA ha caducado. Por favor, recarga la página.
-Soluciones para entornos exigentes.
-Impulse su proyecto con nuestro portfolio de más de 30 aplicaciones, diseñadas para los estándares más exigentes.
+Soluciones para entornos críticos.
+Conozca nuestro portfolio de más de 30 soluciones tecnológicas , diseñadas para proyectos de alta exigencia
 Saber más
 Vigíacare Telemedicina
 Monitorización

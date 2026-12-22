@@ -1,4 +1,4 @@
-# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-22T09:13:55Z · HTTP 200
 CCTV & Surveillance
 Skip to content
 Menu
@@ -500,7 +500,7 @@ Date, old to new
 Date, new to old
 Product type
 BNC/DC (2)
-CAT 6 Cables (16)
+CAT 6 Cables (17)
 CCTV Mini Rack (4)
 CCTV Network Cable (3)
 CCTV Power Adapter (3)
@@ -547,7 +547,7 @@ Date, new to old
 Filter and sort
 Product type
 BNC/DC (2)
-CAT 6 Cables (16)
+CAT 6 Cables (17)
 CCTV Mini Rack (4)
 CCTV Network Cable (3)
 CCTV Power Adapter (3)
@@ -579,7 +579,7 @@ Black
 Gray
 White
 Yellow
-96 products
+97 products
 *">
 Zeb Smart Cam 100
 Sale price ₹ 2,499.00
@@ -654,13 +654,13 @@ HD Dome 2MP | Night Vision | Flicker Adjust | Upto 15M range
 Zeb HDTVI MSB2
 Sale price ₹ 3,899.00
 HD Dome 30M IR Range(Max.) | IP67 | Low Illumination | 5 Mega pixels
+Zeb C4PCAT6CCA-305M1-(Prime)
+Sale price ₹ 6,299.00
+CAT 6 Cables CAT 6 | 305 meter | PVC Insulation | CCA
 Zeb C4PCAT6CCA-100M1-Prime
 Sale price ₹ 2,199.00
 CAT 6 Cables CAT 6 | 100 meter | UTP | PVC Insulation
-Zeb CVSK100
-Sale price ₹ 34,999.00
-Vehicle Surveillance 17.78 cm Display | IR Night Vision | Loop Recording | Parking Surveillance Mode
-1 / 4
+1 / 5
 Explore Collections
 Speakers
 LED TV

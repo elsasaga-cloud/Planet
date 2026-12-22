@@ -1,4 +1,4 @@
-# SA-047 sge.com.tr · news_2 · https://sge.com.tr/duyurular.html · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SA-047 sge.com.tr · news_2 · https://sge.com.tr/duyurular.html · fetched 2026-12-22T09:13:55Z · HTTP 200
 SGE Mühendislik - Ölçüm & Analiz & Uygulama
 Online Alışveriş
 ANASAYFA

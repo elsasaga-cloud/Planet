@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -60,9 +60,9 @@ Stokta
 Yeni Geldi Asus Asus Geforce DUAL-RTX5060-O8G-A 8GB GDDR7 128BIT 1XHDMI 3XDP Ekran Kartı
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Microsoft
-777 ürün
-Microsoft Ürünleri
+Öne Çıkan Marka Epson
+1.030 ürün
+Epson Ürünleri
 Son Duyuru Seagate'ten Türkiye Yılın İş Ortağı Ödülü
 16 Aralık 2026
 Duyuruyu Oku
@@ -87,11 +87,11 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-898 ürün
+899 ürün
 Güvenlik Ürünleri
 915 ürün
 Ağ Ürünleri
-779 ürün
+781 ürün
 Baskı Çözümleri
 89 ürün
 Barkod Ürünleri
@@ -117,8 +117,8 @@ Beek BN-J9283D-DAC-03 / 10G SFP+ 10G Dac Cable 3 Mt
 Görsel Hazırlanıyor
 Kingston
 32 GB Kingston DDR5 6400MHZ CL52 KSM64R52BD8-32MH
-Dell
-Dell PC Essential BTO005B_QVT1260_U I5-14500 16GB 512SSD Ubuntu
+Lenovo
+Lenovo NB E16 ThinkPad 22AY0038TX Ultra 7 258V 32GB 1TB SSD O/B 16 DOS (3 Yıl Garanti)
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 13 markadan 30 ödül. Tedarik gücümüzün üçüncü taraf onayı.

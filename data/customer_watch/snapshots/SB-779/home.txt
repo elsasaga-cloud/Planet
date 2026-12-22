@@ -1,7 +1,7 @@
-# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-779 shop4power.nl · home · https://shop4power.nl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Shop4Power - Power Supply, Switches & Planet Ethernet Specialist
 Ga naar inhoud
-Morgen verzonden
+Voor besteld, vandaag verzonden
 Gratis verzending in NL vanaf € 150
 Verzending door de hele EU
 Prijzen tonen
@@ -131,9 +131,9 @@ Vraag een offerte aan
 340 Planet-artikelen op voorraad
 Exclusief Scodeno in de Benelux
 ± 2 weken als iets niet voorradig is
-VOLGENDE VERZENDING
-Morgen
-Bestel nu, wij verzenden de eerstvolgende werkdag.
+VANDAAG VERZONDEN
+Nog 5u 30m
+Bestel voor , dan verzenden we vandaag nog.
 Op een werkdag vóór uur besteld, verzenden we dezelfde dag nog.
 Na uur of in het weekend verzenden we de volgende werkdag.
 Scodeno industriële switches Robuust, betaalbaar en een sterk alternatief voor Planet.
@@ -174,22 +174,22 @@ Planet POE-2400
 Planet FSD-2405
 € 29,00 excl. btw € 35,09 incl. btw In winkelwagen
 Nieuw binnen
-Planet DC power supply 48V 960
+Cellpower ML924-7215
 Bekijk nieuwe producten
 Populair bij installateurs
 Alle Planet producten
+Op voorraad
+Cellpower ML924-7215
+€ 335,00 excl. btw € 405,35 incl. btw +
+Op voorraad
+Cellpower Lithium accu CLF105-72 - NIEUW
+€ 2.856,00 excl. btw € 3.455,76 incl. btw +
 Op voorraad (1)
 Planet DC power supply 48V 960
 € 279,00 excl. btw € 337,59 incl. btw +
 Op voorraad (16)
 Cellpower CP2.9-12
 € 16,50 excl. btw € 19,97 incl. btw +
-Op voorraad (36)
-Cellpower CPW270-12 - gebruikt
-€ 30,00 excl. btw € 36,30 incl. btw +
-Op voorraad
-PBQ LF64-24 LiFePo4 64Ah 24V batterij
-€ 940,00 excl. btw € 1.137,40 incl. btw +
 Accu-keuzehulp
 Welke accu heb je nodig?
 Kies je toepassing en, waar dat helpt, de spanning. Twijfel je? Stuur ons een chatbericht, we denken graag mee.
@@ -208,7 +208,7 @@ UPS-batterij
 36V 10
 48V 33
 60V 15
-72V 1
+72V 2
 12V 15
 6V 1
 12V 20
@@ -218,6 +218,7 @@ UPS-batterij
 36V 1
 48V 4
 60V 1
+72V 1
 Toon 24V accu's voor scootmobiel
 Merken uit eigen voorraad
 Planet

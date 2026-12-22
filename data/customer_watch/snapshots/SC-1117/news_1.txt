@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-22T09:13:55Z · HTTP 200
 Blog Técnico | SYSCOM
 Productos
 0
@@ -33,10 +33,18 @@ Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog Técnico SYSCOM
+NAS UGREEN NASync, por qué un NAS y no la nube pública
+Almacenamiento local, respaldo y virtualización, sin cuotas mensuales, desde el DXP2800 de 2 bahías hasta el DXP8800 Plus de 8 bahías con Thunderbolt 4.
+CM
+Cecilia Martinez · 21 dic 2026
+SmartLine 020-4: detección de incendio certificada EN 54 para proyectos pequeños
+Zaira Romero · 21 dic 2026
+Alarmas vehiculares Teltonika: inmovilizador CAN bus y protección multisensor
+Zaira Romero · 21 dic 2026
+Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
+Zaira Romero · 21 dic 2026
 Videovigilancia Control de acceso
 Hikvision Diciembre 2026: accesos inteligentes, audio IP y desarmado automático
-Accesos con video, desarmado automático, barreras con ANPR, audio IP y disuasión con IA.
-IS
 Ingeniería SYSCOM · 19 dic 2026
 Videovigilancia TP-Link
 Adopción de cámaras Tapo mediante ONVIF: cómo integrarlas a proyectos de videovigilancia centralizada
@@ -56,17 +64,6 @@ Registros de concreto polimérico: la base subterránea de las redes eléctricas
 Zaira Romero · 8 dic 2026
 Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
 Zaira Romero · 7 dic 2026
-Almacenamiento Redes e IT
-Serie iDX de UGREEN: dos NAS con IA local, seis bahías y doble 10GbE
-ALBAMARIA MARQUEZ MARQUEZ · 4 dic 2026
-Jabra PanaCast U30: la sala pequeña, por fin bien equipada
-Zaira Romero · 4 dic 2026
-Iluminación Material Eléctrico
-Iluminación LED en SYSCOM: Lithonia Lighting, Tecnolite, JWJ y EPCOM Industrial
-Jorge Saad · 4 dic 2026
-Control de acceso Automatización
-Akubela y Shelly ya son compatibles: domótica y automatización en una sola pantalla
-Jorge Saad · 4 dic 2026
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM
@@ -92,3 +89,4 @@ Contacto Pre-registro WhatsApp Messenger Ventas Ayuda MCP - Agentes AI SYSCOM M�
 Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
+Te estaremos atendiendo con mucho gusto este 24 de diciembre hasta las  ¡Felices Fiestas! 🎄❤️

@@ -1,4 +1,4 @@
-# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1021 cyberbajt.pl · home · https://www.cyberbajt.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Cyberbajt Wireless, Światłowody, MikroTik, Ubiquiti, Anteny WiFi i LTE, Monitoring
 Koszyk
 Kontakt
@@ -40,8 +40,8 @@ Wyniki wyszukiwania:
 Kategorie
 Nowości
 Promocje
-Urządzenia (2765)
-Wszystkie 2765
+Urządzenia (2766)
+Wszystkie 2766
 Switche 1031
 Access Pointy 188
 Routery WiFi 391
@@ -56,18 +56,18 @@ Stacje bazowe ISP 88
 Dekodery IPTV 21
 Rozwiązania IoT 92
 Telefony i bramki VoIP 22
-Akcesoria dedykowane 25
+Akcesoria dedykowane 26
 Modemy LTE/5G 8
 Lokalizatory GPS 9
 Teltonika 119
 VDSL, G.SHDSL, ADSL 1
-Światłowody (5149)
-Wszystkie 5149
+Światłowody (5167)
+Wszystkie 5167
 Kable DAC/AOC SFP+ QSFP+ SFP28 QSFP28 117
 Kable światłowodowe 1030
 Patchcordy światłowodowe 1354
 Pigtaile światłowodowe 119
-Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 386
+Moduły optyczne SFP, SFP+, QSFP+, SFP28, QSFP28 404
 Adaptery światłowodowe 129
 Budowa sieci optotelekomunikacyjnej 369
 Spawarki światłowodowe i akcesoria 50
@@ -206,8 +206,8 @@ Kable koncentryczne 28
 Zaciskarki do kabli koncentrycznych 23
 Anteny GPS/GNSS (6)
 Wszystkie 6
-Kontrola dostępu (18)
-Wszystkie 18
+Kontrola dostępu (19)
+Wszystkie 19
 Zasilacze i akumulatory 0
 Interfejsy komunikacyjne 0
 Ekspandery i moduły I/O 0
@@ -217,7 +217,7 @@ Przyciski wyjścia i awaryjne 0
 Zamki, elektrozaczepy i zwory 2
 Monitory i stacje odbiorcze 0
 Terminale kontroli dostępu 0
-Zestawy kontroli dostępu 2
+Zestawy kontroli dostępu 3
 Kontrolery i centrale 3
 Czytniki dostępu 2
 Wideodomofony i interkomy IP 8
@@ -278,29 +278,29 @@ Produkty archiwalne (557)
 Wszystkie 557
 Czołowi producenci
 Nowości
-MEAN WELL PWM-40-12 zasilacz LED 12 V 40 W z regulacją PWM
-97.16 zł netto
+FS CW-SFP1G40-61 wkładka SFP CWDM 1610 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-MEAN WELL ELG-300-24A zasilacz LED 24 V 300 W 12,5 A
-302.23 zł netto
+FS CW-SFP1G40-59 moduł SFP CWDM 1G 1590 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-MEAN WELL ELG-300-12A zasilacz LED 12 V 264 W IP67
-322.94 zł netto
+FS CW-SFP1G40-57 wkładka SFP CWDM 1570 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-MEAN WELL ELG-240-54DA-3Y zasilacz LED 54 V 240,3 W DALI
-241.71 zł netto
+FS CW-SFP1G40-55 wkładka SFP CWDM 1G 1550 nm 40 km dla Juniper
+352.07 zł netto
 Do koszyka
-Zasilacz LED MEAN WELL ELG-240-54DA 54 V 240,3 W DALI
-214.31 zł netto
+FS CWDM-SFP-1530 wkładka SFP 1G CWDM 1530 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-MEAN WELL ELG-240-24DA zasilacz LED 24 V 240 W DALI
-241.71 zł netto
+FS CW-SFP1G40-51 moduł SFP CWDM 1510 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-Zasilacz LED MEAN WELL ELG-240-24A-3Y 24 V 240 W 10 A
-202.11 zł netto
+FS CW-SFP1G40-49 wkładka SFP CWDM 1490 nm 40 km do Juniper
+352.07 zł netto
 Do koszyka
-Hikvision DS-2CD1167G3-LIU(F)(/SX) kamera IP kopułkowa 6 MP ColorVu 3.0
-821.91 zł netto
+FS CW-SFP1G40-47 wkładka SFP CWDM 1470 nm 40 km Juniper
+352.07 zł netto
 Do koszyka
 Projektowanie,
 budowa i integracja

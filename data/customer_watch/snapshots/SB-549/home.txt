@@ -1,4 +1,4 @@
-# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-549 poewit.com · home · https://poewit.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 PoE Lighting: Everyday lights that react. | PoEWit
 Skip to content Products
 Solutions
@@ -19,16 +19,14 @@ PoEWit API
 Integrations Verkada Rhombus Eagle Eye Avigilon Alta Raptor Technologies Control4 Crestron URC Alarm panels and sensors
 Solutions Industries
 Commercial, Office & Retail Industrial & Warehouses Schools & Campuses Healthcare & Senior Living Multifamily & Hospitality Parking, Storage & Auto Lots Homes For Specifiers and Facility Managers
-Everyday Control Lights Off in Empty Rooms Daylight-Aware Lighting Schedules and After-Hours Shutoff Meeting Rooms and Classrooms Warm to Daylight White
-Adaptive Lighting Perimeter Security Parking Lot Security License Plate Capture Forced Door Vape Detection Lockdown Everything the lights do
+Everyday Control Lights Off in Empty Rooms Daylight-Aware Lighting Schedules and After-Hours Shutoff
+Adaptive Lighting Perimeter Security Parking Lot Security Vape Detection Everything the lights do
 Resources Learn
-How It Works Compare Technology & Savings Glossary
+How It Works Why PoE Lighting Glossary Trust & Compliance
 Build & Install
 Get Started Wiring & Power Integration Guides & Drivers Data Sheets & Manuals API
 News
 Blog
-Trust
-Trust & Compliance
 Partners Dealers
 Become a Dealer Dealer Login Store
 Talk to us
@@ -38,7 +36,15 @@ Everyday lights that react.
 Power over Ethernet lighting
 Every PoEWit light is a network device, so it does far more than an ordinary light. Run schedules, dimming, sensors, switches and color from one app, the PoEWit API, or the camera, alert and control systems we already integrate with.
 Powered over Ethernet (PoE), the same cable as your cameras and other network devices, with no high voltage. When a camera, alarm or sensor detects something, the lights respond in half a second.
-Get a Demo See it in action
+Get a Demo See how it works
+See it in action
+How it works
+Follow the cable
+One Cat cable from the switch powers two recessed lights and a camera. Press Play, or pick a scene.
+Switch Cable Driver Lights Camera Hallway Detection
+Explore the installation →
+▶ Play .0 / .5
+01 / 07 The black Cat cable carries power and control from the NS-8B-10G switch.
 Start with your project
 One platform for every kind of building
 Commercial & industrial lighting
@@ -104,7 +110,7 @@ A demonstration on an illustration. The times and levels are examples: you choos
 Why can’t my regular lights do this?
 Regular lights are wired to a switch. PoEWit lights are on the network, so anything on the network can tell them what to do.
 The PoE in PoEWit is Power over Ethernet. One network cable carries both power and data, the same way it does for your cameras. Everything PoEWit makes works this way: the lights, wall switches, motion and daylight sensors, and the IP-1.
-See how it works
+How PoE lighting works
 How PoEWit differs from other PoE lighting
 Regular lights compared with PoEWit lights
 Regular lights
@@ -127,14 +133,6 @@ Change it in the app
 Color and strobe
 Rarely
 Any light, on command
-How it works
-Every reaction follows the same three steps, whatever sets it off.
-Event
-A camera, door, alarm or sensor detects something.
-Group
-PoEWit finds the group of lights you linked to it.
-Response
-Every light in that group turns on, flashes or changes color in half a second.
 Adaptive lighting
 Your cameras detected it. Your PoEWit lights deterred it.
 Cameras record what happened. PoEWit lights change what happens next: the moment a camera, door or sensor detects something, the lights around it flood, strobe or turn red.
@@ -204,4 +202,4 @@ PoEWit Platform Groups, schedules and remote control in one app.
 Integrations Verkada, Rhombus, Eagle Eye, Control4 and more, plus alarm panels and sensors through the IP-1.
 PoEWit API Open to any account holder. Control any light from your own software.
 Indoor Lighting
-Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dim
+Panels, high bays and recessed downlights for offices, warehouses, schools and homes. They run on schedules, dimming, motion and daylight every day, and any of them can respond wh

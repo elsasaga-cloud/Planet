@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.3581zł)
+Prices in zł (1 € = 4.3404zł)
 €
-Kč (1 € = 24.4975Kč)
-$ (1 € = 1.0837$)
+Kč (1 € = 24.4944Kč)
+$ (1 € = 1.0803$)
 Country of collecting the order Austria
 Belgium
 Bułgaria
@@ -361,11 +361,11 @@ Inspirations
 Check out our profile on Instagram
 Blog
 View all
+2026-12-21
+Vacuum cleaner with LED lighting and floor washing in one – how does it work and is it worth it?
 2026-12-17
 Corner desk vs. straight desk: Which solution should you choose for a small room, and which for a spacious office?
 2026-12-10
 Orthopedic pillow for the cervical spine: the ideal holiday gift for health
 2026-12-08
-No more misguided gifts: choose Christmas presents that care for health and ergonomics
-2026-12-03
-Does a TV tire your eyes? How a 
+No more misguided gift

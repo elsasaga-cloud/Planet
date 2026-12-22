@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
 2026-11-22	https://www.ceragon.com/case-studies/partnering-with-codipro-to-bring-high-power-e-band-to-spain
 2026-11-25	https://www.ceragon.com/ip-50-platform
 2026-11-26	https://www.ceragon.com/blog/building-resilient-utility-networks-from-smart-grids-to-intelligent-operations
@@ -21,8 +21,8 @@
 2023-03-01	https://www.ceragon.com/blog/wideband-microwave-regulation-as-catalyst-for-economic-growth
 2026-04-21	https://www.ceragon.com/blog/seeing-your-network-with-digital-twin-technology
 2026-04-30	https://www.ceragon.com/blog/connectivity-service-providers-5g-challenges-ai-solutions
-2026-12-21	https://www.ceragon.com/about-ceragon/careers/bookkeeper-2e-57d
 2026-12-16	https://www.ceragon.com/get-a-quote
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/sme-ceragon-b9-37f
 2022-02-16	https://www.ceragon.com/blog/the-multidimensional-challenge-curve-of-5g
 2026-11-22	https://www.ceragon.com/case-studies/high-speed-wi-fi-solution-backhaul-connectivity-siklu-by-ceragon
 2024-05-23	https://www.ceragon.com/solutions/last-mile-gigabit-wireless-access
@@ -60,11 +60,11 @@
 2026-07-15	https://www.ceragon.com/products/ip-50cx
 2025-09-08	https://www.ceragon.com/blog/facilitating-multimedia-in-public-safety
 2024-08-28	https://www.ceragon.com/blog/powered-up-solutions-connectivity-for-energy
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/mechanical-design-engineer-r-d-59-668
 2025-12-07	https://www.ceragon.com/news/ceragon-wins-2.7m-managed-services-contract-with-colombian-mobile-operator-leveraging-network-digital-twin
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20n-assured-ww
 2026-11-25	https://www.ceragon.com/blog/offshore-stabilized-connectivity
 2026-05-17	https://www.ceragon.com/blog/future-of-water-navigating-obstacles-with-utility-digital-transformation
-2026-12-21	https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679
 2026-06-04	https://www.ceragon.com/news/ceragon-networks-to-acquire-siklu-expanding-presence-with-private-networks-and-small-service-providers-in-north-america
 2026-11-11	https://www.ceragon.com/news/ceragon-to-participate-in-upcoming-investor-conferences-in-november
 2026-12-14	https://www.ceragon.com/case-studies/c%C3%B3rdoba-modernizes-and-extends-municipal-wireless-connectivity
@@ -78,6 +78,7 @@
 2026-04-30	https://www.ceragon.com/blog/20gbps-wireless-connectivity-today
 2023-09-20	https://www.ceragon.com/blog/what-to-do-with-an-obsolete-network
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20lh-assured-ww
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/director-of-global-planning-ca-674
 2026-04-30	https://www.ceragon.com/blog/how-to-gain-1-2gps-capacity-with-existing-mw-spectrum
 2024-09-24	https://www.ceragon.com/blog/podcast/ceragon-delivers-open-routing-solutions-for-wireless-transport
 2026-05-03	https://www.ceragon.com/staging-news
@@ -105,6 +106,7 @@
 2024-07-10	https://www.ceragon.com/blog/case-study-resolving-urban-network-challenges
 2025-05-12	https://www.ceragon.com/investors/contact-ir
 2026-06-04	https://www.ceragon.com/news/ceragon-networks-to-announce-fourth-quarter-and-full-year-2024-financial-results-and-host-investor-conference-call-on-february-11-2025
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/team-lead-rf-systems-46-37a
 2024-08-14	https://www.ceragon.com/blog/unlock-your-5g-potential-any-capacity-any-spectrum
 2023-02-01	https://www.ceragon.com/blog/6-take-aways-from-this-year
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20gx-assured-ww
@@ -114,15 +116,13 @@
 2024-09-25	https://www.ceragon.com/blog/high-bandwidth-connectivity-for-aerospace-defense
 2024-11-18	https://www.ceragon.com/blog/ceragons-5th-generation-chip-set-is-here-2
 2024-06-06	https://www.ceragon.com/blog/the-essential-link-end-to-end-network-solutions-services
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/hw-board-design-engineer-6e-575
 2026-11-22	https://www.ceragon.com/case-studies/colombian-mno-adopts-predictive-managed-services
 2024-09-22	https://www.ceragon.com/blog/painless-wireless-backhaul-network-modernization
 2026-06-01	https://www.ceragon.com/event/partners-event-2026-apachs_previewtlvnxxck-211112091207
 2024-08-07	https://www.ceragon.com/blog/get-big-bottomline-benefits-with-sustainability
 2025-10-22	https://www.ceragon.com/news/ceragon-demonstrates-e-band-innovations-in-tier-1-and-isp-deployments-across-north-america-and-europe
 2024-07-24	https://www.ceragon.com/blog/ceragon-connects-what-to-expect-from-ceragons-acquisition-of-siklu
+2026-12-22	https://www.ceragon.com/about-ceragon/careers/tier-3-technical-support-engineer-network-management-systems-dd-c6b
 2026-04-21	https://www.ceragon.com/blog/solving-public-safety-connectivity-challenges-with-wireless-solutions
-2024-10-30	https://www.ceragon.com/blog/revolutionizing-broadcasting-with-private-5g-networks
-2026-05-04	https://www.ceragon.com/emea_partner_event26_agenda
-2026-04-16	https://www.ceragon.com/network-services/advisory-planning
-2026-05-05	https://www.ceragon.com/news/ceragon-receives-approximately-86-million-in-orders-from-operators-in-india-year-to-date-reinforcing-2026-outlook
-2024-06-26	https://www.ceragon.com/blog/
+2024-10-30	https://www.cerag

@@ -1,4 +1,4 @@
-# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-785 smartsystems.jo · home · https://smartsystems.jo/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Smart Systems | Online Computer Store in Amman
 Welcome visitor you can login or create an account .
 Home
@@ -362,10 +362,18 @@ Car Charger Maintenance
 Laptop maintenance
 Special Deals
 Stock Update
+APC Easy UPS 700VA / 360W, Tower, 230V, 2 UNIVERSAL Outlets, AVR
+JOD 68 . 00
+Earning In Reward Points:
+33
+APC Easy UPS 1200VA / 650W, Tower, 230V, 4 UNIVERSAL Outlets, AVR
+JOD 99 . 00
+Earning In Reward Points:
+28
 APC Easy UPS 1600VA / 900W, Tower, 230V, 4 UNIVERSAL Outlets, AVR
 JOD 129 . 00
 Earning In Reward Points:
-0
+35
 Power HQ Distribution Unit-6 Outlets 13A - PDU FOR CABINET 6 WAYS (Metal)
 JOD 23 . 00
 Earning In Reward Points:
@@ -402,14 +410,6 @@ Vention Multi-Function Type - C to HDMI/USB 3.2 Gen 1 Type-C/USB 3.0*2/RJ45/PD T
 JOD 22 . 00
 Earning In Reward Points:
 0
-Vention RJ45 Strain Relief Boots White PVC Type 50 Pack IODW0-50
-JOD 4 . 00
-Earning In Reward Points:
-6
-Vention RJ45 Strain Relief Boots Milky Gray PVC Type 50 Pack IODM0-50
-JOD 4 . 00
-Earning In Reward Points:
-6
 Trending
 Canon Ink Cartridge PG-445 Black
 JOD 15 . 00

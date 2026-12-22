@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-22T09:13:55Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -13,36 +13,36 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 299.00 + PVN
+(FTC21) Fiber-to-Copper converter
+€ 49.20
+€ 42.20 + PVN
 ⇄
 Jaunums
 (EC25-EU&SXTsq) MikroTik SXTsq Embedded LTE4
 € 75.90 + PVN
 ⇄
 Akcija!
-(FTC21) Fiber-to-Copper converter
-€ 49.20
-€ 42.20 + PVN
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 100.00 + PVN
 ⇄
 Jaunums
 (D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
 € 119.90 + PVN
 ⇄
-Karsts
-(MA53UG+HbeH) hAP be³ Media with RouterOS L6, International version
-€ 218.90 + PVN
-⇄
-Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 100.00 + PVN
-⇄
 Akcija!
 wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
 € 118.80
 € 102.00 + PVN
+⇄
+Akcija!
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 299.00 + PVN
+⇄
+Karsts
+(RB5009UPr+S+OUT) Mikrotik RB5009UPr+S+ maršrutētājs ārtelpu korpusā ar RouterOS L5 licenci
+€ 274.80 + PVN
 ⇄
 Akcija!
 (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
@@ -1684,18 +1684,16 @@ Cena on-line :
 Noliktavā 2
 −
 +
-Akcija! (CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+Akcija! (RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
 ⇄
-CRS418-8P-8G-2S+RM ir daudzfunkciju tīkla komutators ar 16 Gigabit Ethernet portiem, no kuriem astoņi atbalsta PoE-out, atsevišķu pārvaldības portu, diviem 10G SFP+ augšupsavienojumiem un 2,2 GHz četrkodolu ARM procesoru. Piemērots arī mazu un vidēju biroju maršrutēšanai. Pēc MikroTik datiem, tas ir aptuveni trīsreiz ātrāks par CRS320 vai CRS328.
+RDS ir augstas veiktspējas, all-in-one uzglabāšanas, 100G tīklu un konteineru platforma, kas paredzēta uzņēmuma vidēm. Attēloti 20 U.2 NVMe atmiņas sloti un īpašu RouterOS Edition for Storage & Compute (ROSE).
 Akcija!
 Papildus informācija
-Mazumcena: € 396.80 + PVN
+Mazumcena: € 1555.74 + PVN
 Cena on-line :
-€ 299.00
+€ 1359.00
 + PVN
-Noliktavā 40
-E2 Noliktavā 13
-Lūdzu zvaniet +371 67724000
+Noliktavā 1
 −
 +
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
@@ -1713,6 +1711,11 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Jaunums (IAQM-THC2PV-W) MikroTik CLAIRÉ-White
+Karsts (CCR2004-16G-2S+) Cloud Core Router 2004-16G-2S+ with RouterOS L6 license
 ⇄
-Ar CLAIRÉ vari izmērīt CO₂ koncentrāciju, sīko daļiņu un gaistošo organisko savienojumu (GOS) līmeni, kā arī temperatūru un gaisa mitrumu. Izmanto šos mērījumus viedmājas automatizācijai ar Matter over Threa
+Šis jaudīgais un pieejamais maršrutētājs sasmalcina visus iepriekšējos CCR modeļus ar vienu kodolu veiktspēju. 16x Gigabit Ethernet porti, 2x10G SFP+ būri, aktīvā dzesēšana un labākā viena kodola veiktspēja uz vatu un labākā vispārējā veiktspēja uz vatu starp visām CCR ierīcēm.
+Īsa rokasgrāmata
+Lietotāja rokasgrāmatas
+MikroTik SFP moduļu saderības tabula
+Karsts
+Papildus infor

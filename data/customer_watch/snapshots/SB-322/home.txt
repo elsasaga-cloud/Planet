@@ -1,4 +1,4 @@
-# SB-322 Blackbear TechHive · home · https://blackbear-ics.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-322 Blackbear TechHive · home · https://blackbear-ics.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Your Security is Our Duty | BlackBear Cyber Security Skip to content WHY BlackBear SOLUTIONS RESOURCES CONTACT English English 中文 (台灣) 日本語 Español
 WHY BlackBear SOLUTIONS RESOURCES CONTACT English 中文 (台灣) 日本語 Español
 Your Security is Our Duty
@@ -53,7 +53,7 @@ Read about our real cases
 Credentials
 30+ years experience in industrial networks
 6+ pentests validated by renowned OT cyber security labs
-3 offices around the world
+6 offices around the world
 30+ engineers for software and hardware
 Validated by
 Your Security is Our Duty
@@ -64,7 +64,9 @@ Email: [email protected]
 COMPANY
 About Us Careers BlackBear TechHive
 LEGAL
-Social Responsibility Privacy Policy
+Social Responsibility Privacy Policy Cookie settings We use optional Google cookies to measure visits and successful requests. You can also allow Google Ads conversion tracking. Privacy policy
+Your choice applies to this page. We couldn’t save it. Please try again before leaving, as a previous choice may still apply on other pages.
+Decline Analytics only Allow both
 CONTACT
 Contact Us
 © 2021-2026 BlackBear (Taiwan) Industrial Networking Security Ltd.｜by BlackBear TechHive

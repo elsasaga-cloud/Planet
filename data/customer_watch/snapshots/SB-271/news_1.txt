@@ -1,4 +1,4 @@
-# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-271 dodicelettronica.it · news_1 · https://www.dodicgroup.it/news/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 News - Dodic Group
 0775 840029
 marketing@dodic.it
@@ -159,6 +159,9 @@ Novità
 Eventi
 Corsi di formazione
 Editoriali
+Chiusura Festività Dicembre 2026
+Consulta l'articolo per conoscere le date di chiusura delle nostre sedi.
+Scopri di più
 Promo ProExpert Hikvision
 Offerta valida da Dicembre fino al 25 Gennaio 2027 salvo esaurimento scorte. Scopri la Promo!
 Scopri di più
@@ -174,9 +177,6 @@ Scopri di più
 Corso Ajax – Roma Nord
 Iscriviti al corso formativo Ajax su TVCC e gamma Superior in data 19 Novembre presso Roma Nord.
 Scopri di più
-Corso Ajax – Latina
-Riserva il tuo posto al corso Ajax in data 12 novembre e scopri le potenzialità Superior e TVCC.
-Scopri di più
 Scopri i meno recenti
 Fine articolo
 Scopri il nostro Company Profile
@@ -188,12 +188,12 @@ Instagram
 Linkedin-in
 Categorie
 Altro (Non Pubblicato) (2)
-Comunicazioni (9)
+Comunicazioni (10)
 Corsi di formazione (56)
 Editoriali (6)
 Eventi (33)
-Non Pubblicati (5)
-Novità (5)
+Non Pubblicati (4)
+Novità (6)
 Sede di Casoria (7)
 Sede di Fiumicino (12)
 Sede di Frosinone (11)
@@ -208,6 +208,10 @@ Uncategorized (14)
 Resta aggiornato con le comunicazioni dell'azienda!
 Tutti gli articoli
 Comunicazioni
+Chiusura Festività Dicembre 2026
+Dicembre 9, 2026
+Consulta l'articolo per conoscere le date di chiusura delle nostre sedi.
+Leggi l'articolo
 Promo ProExpert Hikvision
 Novembre 30, 2026
 Offerta valida da Dicembre fino al 25 Gennaio 2027 salvo esaurimento scorte. Scopri la Promo!
@@ -223,10 +227,6 @@ Leggi l'articolo
 Promo ProExpert Hikvision
 Giugno 23, 2026
 Scopri la Promo Hikvision pensata per offrire agli installatori due soluzioni tecnologiche vantaggiose.
-Leggi l'articolo
-Convenzione CNA Roma e Dodic
-Giugno 17, 2026
-CNA di Roma e Il Gruppo Dodic hanno sottoscritto una convenzione a scopo di sviluppare nuove attività.
 Leggi l'articolo
 Scopri i meno recenti
 Fine articolo
@@ -286,10 +286,10 @@ Sede di Casoria
 Novità
 Comunicazioni
 Corsi di formazione
+Chiusura Festività Dicembre 2026
+Dicembre 9, 2026
 Promo ProExpert Hikvision
 Novembre 30, 2026
 Corso Ajax – Casoria
-Novembre 10, 2026
-Corso FAAC – Casoria
 Novembre 10, 2026
 Torna in alto

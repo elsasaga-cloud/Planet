@@ -1,5 +1,6 @@
-# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-21T09:13:38Z · HTTP 200
-2026-12-21T08:08:15+00:00	EAM’s suo-moto statement in Lok Sabha on PM’s visit to 4 countries (10-17 Dec)	https://www.youtube.com/watch?v=XxwTuX7TQjY
+# SC-1352 globusinfocom.com · youtube · https://www.youtube.com/c/globusinfocomlimited · fetched 2026-12-22T09:13:55Z · HTTP 200
+2026-12-22T07:51:37+00:00	EAM’s suo-moto statement in Rajya Sabha on PM’s visit to 4 countries (10-17 Dec)	https://www.youtube.com/watch?v=uy54KQy34CU
+2026-12-21T21:14:26+00:00	EAM’s suo-moto statement in Lok Sabha on PM’s visit to 4 countries (10-17 Dec)	https://www.youtube.com/watch?v=XxwTuX7TQjY
 2026-12-17T10:50:28+00:00	Special Briefing by Minister of Commerce and Industries	https://www.youtube.com/watch?v=U1IWbzONWR0
 2026-12-16T18:57:39+00:00	India- EU: Exchange of MoUs and Press Statements	https://www.youtube.com/watch?v=ClOHUp6ISUI
 2026-12-16T10:13:23+00:00	Special Briefing by MEA on the visit of PM to USA	https://www.youtube.com/watch?v=f1ewDs-R4Gg
@@ -13,4 +14,3 @@
 2026-12-11T16:23:16+00:00	Bharatiya Bhasha Diwas Celebrations	https://www.youtube.com/watch?v=SPsya6klMJw
 2026-12-11T09:34:43+00:00	Special Briefing by MEA on the visit of PM to the Czech Republic	https://www.youtube.com/watch?v=CRIUGhjTefg
 2026-12-11T06:54:22+00:00	India- Czech Republic : Exchange of MoUs and Press Statements	https://www.youtube.com/watch?v=fo4adGrfhmA
-2026-12-09T23:25:23+00:00	EAM’s remarks : Second Aravalli Summit	https://www.youtube.com/watch?v=J_3c4lXzOoU

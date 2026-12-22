@@ -1,4 +1,4 @@
-# SC-1033 Bausch Datacom · home · https://www.bausch.eu · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1033 Bausch Datacom · home · https://www.bausch.eu · fetched 2026-12-22T09:13:55Z · HTTP 200
 Bausch Datacom - specialist in industrial data communication
 menu
 Home
@@ -136,10 +136,6 @@ LTE Cat.1 / GPRS RTU
 The DinBox RTU M4 is a cost-effective RTU with built-in wide range AC power supply. The power supply comes with a supercap back-up, in order to ensu..
 Find out more
 News & Events
-Meet Bausch Datacom & Ritter Technologie at Enlit Europe 2026 in Vienna! more_vert
-Read more
-Meet Bausch Datacom & Ritter Technologie at Enlit Europe 2026 in Vienna! close
-Bausch Datacom and sister company Ritter Technologie, both members of the Ritter Group, are pleased to welcome you to our booth at Enlit Europe 2026.
 A major cybersecurity milestone: DB RTU portfolio achieves TÜV certification! more_vert
 Read more
 A major cybersecurity milestone: DB RTU portfolio achieves TÜV certification! close
@@ -148,6 +144,10 @@ Minister of Social Integration of Belgium honors collaboration Bausch Datacom an
 Read more
 Minister of Social Integration of Belgium honors collaboration Bausch Datacom and Demival close
 Cooperation between Demival and Bausch Datacom recognized as competitive and social!
+Bausch Datacom and social enterprise Demival strengthen their collaboration: exclusive production partnership confirmed! more_vert
+Read more
+Bausch Datacom and social enterprise Demival strengthen their collaboration: exclusive production partnership confirmed! close
+Important milestone for Bausch Datacom formalising a long-term, exclusive production partnership with Demival, reinforcing our commitment to European manufacturing, technological excellence and...
 Load more
 Proven & Versatile Technology
 State-of-the-Art

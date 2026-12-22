@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1335 discomp.cz · news_1 · https://www.discomp.cz/default.asp?cls=stoitems&catalog=scategory&status=1&setstiordercook=stic_desc · fetched 2026-12-22T09:13:55Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -115,11 +115,11 @@ Cheapest
 Most expensive
 Bestsellers
 Latest
-169 items
+170 items
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 5m, black
 UACC-Cable-Patch-Cert-C6A-5M-BK
-20.69 EUR excl. VAT
-25.11 EUR incl. VAT
+20.70 EUR excl. VAT
+25.12 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -132,8 +132,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-BK is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 5m, white
 UACC-Cable-Patch-Cert-C6A-5M-W
-20.69 EUR excl. VAT
-25.11 EUR incl. VAT
+20.70 EUR excl. VAT
+25.12 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -146,8 +146,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-5M-W is an F/UTP Cat.6a patch cable with 
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 8m, black
 UACC-Cable-Patch-Cert-C6A-8M-BK
-28.45 EUR excl. VAT
-34.50 EUR incl. VAT
+28.46 EUR excl. VAT
+34.51 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -160,8 +160,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-BK is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 8m, white
 UACC-Cable-Patch-Cert-C6A-8M-W
-28.45 EUR excl. VAT
-34.50 EUR incl. VAT
+28.46 EUR excl. VAT
+34.51 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -174,8 +174,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-8M-W is an F/UTP Cat.6a patch cable with 
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, black
 UACC-Cable-Patch-Cert-C6A-2M-BK
-12.08 EUR excl. VAT
-14.69 EUR incl. VAT
+12.09 EUR excl. VAT
+14.70 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -188,8 +188,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, black, 10-pack
 UACC-Cable-Patch-Cert-C6A-2M-BK-10
-110.94 EUR excl. VAT
-134.31 EUR incl. VAT
+110.98 EUR excl. VAT
+134.36 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -202,8 +202,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-BK-10 is an F/UTP Cat.6a patch cable w
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, white
 UACC-Cable-Patch-Cert-C6A-2M-W
-12.08 EUR excl. VAT
-14.69 EUR incl. VAT
+12.09 EUR excl. VAT
+14.70 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -216,8 +216,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W is an F/UTP Cat.6a patch cable with 
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, white, 10-pack
 UACC-Cable-Patch-Cert-C6A-2M-W-10
-110.94 EUR excl. VAT
-134.31 EUR incl. VAT
+110.98 EUR excl. VAT
+134.36 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -230,8 +230,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-2M-W-10 is an F/UTP Cat.6a patch cable wi
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, black
 UACC-Cable-Patch-Cert-C6A-3M-BK
-15.51 EUR excl. VAT
-18.84 EUR incl. VAT
+15.52 EUR excl. VAT
+18.85 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -244,8 +244,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, black, 10-pack
 UACC-Cable-Patch-Cert-C6A-3M-BK-10
-145.43 EUR excl. VAT
-176.04 EUR incl. VAT
+145.45 EUR excl. VAT
+176.07 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -258,8 +258,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-BK-10 is an F/UTP Cat.6a patch cable w
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white
 UACC-Cable-Patch-Cert-C6A-3M-W
-15.51 EUR excl. VAT
-18.84 EUR incl. VAT
+15.52 EUR excl. VAT
+18.85 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -272,8 +272,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W is an F/UTP Cat.6a patch cable with 
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white, 10-pack
 UACC-Cable-Patch-Cert-C6A-3M-W-10
-145.43 EUR excl. VAT
-176.04 EUR incl. VAT
+145.45 EUR excl. VAT
+176.07 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -286,8 +286,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-3M-W-10 is an F/UTP Cat.6a patch cable wi
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 12m, white
 UACC-Cable-Patch-Cert-C6A-12M-W
-40.49 EUR excl. VAT
-49.07 EUR incl. VAT
+40.51 EUR excl. VAT
+49.09 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -300,8 +300,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-12M-W is an F/UTP Cat.6a patch cable with
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, black
 UACC-Cable-Patch-Cert-C6A-15M-BK
-47.39 EUR excl. VAT
-57.41 EUR incl. VAT
+47.41 EUR excl. VAT
+57.44 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -314,8 +314,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-15M-BK is an F/UTP Cat.6a patch cable wit
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, white
 UACC-Cable-Patch-Cert-C6A-15M-W
-47.39 EUR excl. VAT
-57.41 EUR incl. VAT
+47.41 EUR excl. VAT
+57.44 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -398,8 +398,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W is an F/UTP Cat.6a patch cable wi
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, white, 10-pack
 UACC-Cable-Patch-Cert-C6A-0.15M-W-10
-59.22 EUR excl. VAT
-71.73 EUR incl. VAT
+59.25 EUR excl. VAT
+71.77 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:
@@ -412,8 +412,8 @@ The Ubiquiti UACC-Cable-Patch-Cert-C6A-0.15M-W-10 is an F/UTP Cat.6a patch cable
 New product
 Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.3m, black, 10-pack
 UACC-Cable-Patch-Cert-C6A-0.3M-BK-10
-64.61 EUR excl. VAT
-78.25 EUR incl. VAT
+64.64 EUR excl. VAT
+78.29 EUR incl. VAT
 Add to cart
 stiqtyfree:0
 _17:

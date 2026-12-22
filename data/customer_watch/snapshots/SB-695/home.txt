@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,30 +421,6 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
-Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
-R$ 549,00
-R$
-532 , 53
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Switch Industrial 8 Portas Gigabit Gerenciável L2+ e 4 Portas SFP com Alimentação Redundante LRI-SW-8G4S1C
-R$ 1.959,00
-R$
-1.900 , 23
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Switch Ethernet Industrial Gerenciável Rack 19" 24 Portas Gigabit RJ45 + 4 Portas Combo - LRI-SW-24G4CS1C-RM
-R$ 5.400,00
-R$
-5.238 , 00
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
 -50%
 Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 24V - LRI-PS6524
 R$ 255,00
@@ -455,46 +431,56 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
+LRS-350 - Fonte CA/CC até 350,4W, 8 saídas de 3,3 a 48Vcc Mean Well
+A partir de
+R$ 348,13
+R$
+337 , 69
+à vista
+com desconto Pix - Vindi
+Ver opções
+Switch Ethernet não Gerenciável 5 Portas Gigabit com PoE, Trilho DIN LRI-SWI-5GP
+R$ 549,00
+R$
+532 , 53
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+LRI-SWI-8G - Switch Ethernet Industrial não Gerenciável 8 Portas Gigabit RJ45, Trilho DIN
+R$ 499,00
+R$
+484 , 03
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
 Lançamentos
-Inversor Industrial CC/CA 600W 48Vcc Saída 127 Vca LRI48-600-127T2-V3
-R$ 990,00
-R$
-960 , 30
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Módulo Industrial Monitoramento e Controle IoT TCW242
-R$ 2.454,59
-R$
-2.380 , 95
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Sensor Digital de Temperatura TST103
+1-Wire Transmissor PT100 TST200
 Sob consulta
 Saiba mais
 Pedir cotação
-Módulo E/S Remoto TCW122B-CM Suporta SNMP
-R$ 1.051,31
+Ethernet Data Logger TCW220
+R$ 2.014,70
 R$
-1.019 , 77
+1.954 , 26
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
+Ethernet Módulo IO Digital TCW181B-CM
+R$ 1.543,64
+R$
+1.497 , 33
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Módulo de Controle de Relé Remoto TCW122B-RR
+Sob consulta
+Saiba mais
+Pedir cotação
 Depoimentos
-Nome: Manoel
-Avaliação: Positivo
-Depoimento: Atendimento/entrega rápida e eficiente
-Comentado em: 31/01/2024
-LRI Automação Industrial
-Atendimento/entrega rápida e eficiente
-Written by: Manoel
-LRI Automação Industrial
-1 / 1 stars
-1200
 Nome: Djalma Filho
 Avaliação: Positivo
 Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
@@ -505,6 +491,16 @@ Written by: Djalma Filho
 LRI Automação Industrial
 1 / 1 stars
 1255
+Nome: Manoel
+Avaliação: Positivo
+Depoimento: Atendimento/entrega rápida e eficiente
+Comentado em: 31/01/2024
+LRI Automação Industrial
+Atendimento/entrega rápida e eficiente
+Written by: Manoel
+LRI Automação Industrial
+1 / 1 stars
+1200
 [ Ver todos ]
 Institucional
 Empresa
@@ -547,5 +543,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 2.214 secs - 21-12-2026  - node: commerce-web4-bot-lw - store
+Load time: 1.051 secs - 22-12-2026  - node: commerce-web1-bot-lw - store
 ×

@@ -1,11 +1,7 @@
-# SB-465 Koza · sitemap · https://kozaguvenlik.com.tr/sitemap.xml · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-465 Koza · sitemap · https://kozaguvenlik.com.tr/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
 2024-03-28T16:50:45+00:00	https://www.kozaguvenlik.com.tr/kodicom-kd-8543ie-30x-4-megapiksel-speed-dome-ip-kamera
 2023-09-05T12:01:05+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-510-ahd-2-megapiksel-ahd-dome-kamera
 2017-07-04T16:22:40+00:00	https://www.kozaguvenlik.com.tr/1-amper-adaptor
-2026-07-08T13:51:48+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1058
-2026-07-08T13:53:02+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1059
-2026-07-09T12:10:31+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1071
-2026-07-08T21:29:34+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1067
 2017-07-25T14:24:29+00:00	https://www.kozaguvenlik.com.tr/bft-moovi-30-otopark-bariyer-sistemi
 2017-06-08T15:20:45+00:00	https://www.kozaguvenlik.com.tr/everday-ev-1120-kartli-ve-sifreli-kapi-acma-cihazi
 2017-08-04T17:11:50+00:00	https://www.kozaguvenlik.com.tr/gl-305-pan-motor
@@ -94,8 +90,8 @@
 2021-12-14T17:09:08+00:00	https://www.kozaguvenlik.com.tr/platinium-pdr-5040-ahd-4-kanal-xvr-kayit-cihazi
 2021-12-14T17:09:19+00:00	https://www.kozaguvenlik.com.tr/platinium-pdr-5080-ahd-8-kanal-xvr-kayit-cihazi
 2026-07-31T16:05:18+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1088
-2026-07-31T15:59:54+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1087
-2026-07-31T14:24:42+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1085
+2026-12-22T11:10:35+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1090
+2026-12-22T11:14:49+00:00	https://www.kozaguvenlik.com.tr/index.php?route=product/product&product_id=1087
 2020-04-14T13:30:25+00:00	https://www.kozaguvenlik.com.tr/teletek-eclipse-8-zone-alarm-paneli
 2020-04-17T15:16:04+00:00	https://www.kozaguvenlik.com.tr/teletek-iris-pro-1-looplu-adresli-yangin-paneli
 2020-04-17T15:16:24+00:00	https://www.kozaguvenlik.com.tr/teletek-iris-pro-2-looplu-adresli-yangin-paneli
@@ -115,4 +111,8 @@
 2017-12-02T10:08:35+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2804-ns-cl-4-kanal-1080p-nvr
 2017-12-02T11:15:30+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2808-d1-8p-8-kanal-poe-nvr
 2017-12-02T10:09:42+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2808-ns-cl-8-kanal-1080p-nvr
-2017-03-23T17
+2017-03-23T17:30:30+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2816-nd-c-16-kanal-4mp-nvr
+2017-12-02T10:25:52+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2816-ne-c-16-kanal-4mp-nvr
+2017-12-02T10:10:22+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2816-ns-c-16-kanal-3mp-nvr
+2017-12-02T10:11:37+00:00	https://www.kozaguvenlik.com.tr/xrplus-xr-2816-pe-c8-16-kanal-poe-nvr
+2017-12-02T10:12:56+00:00	https://www.kozaguvenlik.com.t

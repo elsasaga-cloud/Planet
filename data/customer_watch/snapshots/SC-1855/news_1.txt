@@ -1,4 +1,4 @@
-# SC-1855 kirac bilisim · news_1 · https://www.zkr.com.tr/news/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1855 kirac bilisim · news_1 · https://www.zkr.com.tr/news/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 News – ZKR
 Skip to content
 Home

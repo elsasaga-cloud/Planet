@@ -1,4 +1,4 @@
-# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-420 cdr.pl · home · https://cdr.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 CDR.pl - Dystrybutor dla operatorów internetowych. MikroTIK, Ubiquiti, TPLink, Anteny, Kable, Zasilanie
 Szukaj w opisach
 Kontakt
@@ -40,6 +40,7 @@ Koszyk
 close Koszyk
 Twój koszyk jest pusty
 favorite Wishlist
+W dniach 24-26 grudnia sklep będzie nieczynny z powodu świąt.
 menu Kategorie
 Promocje
 Nowości
@@ -180,36 +181,36 @@ Bestsellery
 862,11 zł
 1 060,40 zł z VAT
 MikroTik Chateau PRO ax router Wi-Fi 6 AX3600 5x GE, USB, 1x PoE OUT
-279,19 zł
-343,40 zł z VAT
-MikroTik L41G-2axD hAP ax lite bezprzewodowy router AX574 (Wi-Fi 6), 4x GE
-657,74 zł
-809,02 zł z VAT
-MikroTik C53UiG+5HPaxD2HPaxD hAP ax3 bezprzewodowy router Wi-Fi 6 AX1800, 1x 2.5GE, 4x GE
+497,20 zł
+611,56 zł z VAT
+MikroTik RouterBOARD C52iG-5HaxD2HaxD-TC hAP ax2 bezprzewodowy router AX1800, 5x GE
+61,45 zł
+75,58 zł z VAT
+Przełącznica (mufa) światłowodowa FDB-0216G-C - 2 IN, 16 OUT
 293,38 zł
 360,86 zł z VAT
 MikroTik RouterBOARD D52G 5HacD2HnD TC hAP ac2 bezprzewodowy router dual band
 Promocje
--44%
-13 499,00 zł
-7 499,00 zł
-9 223,77 zł z VAT
-Huawei CloudEngine CE6820H-48S6CQ-B switch 48x SFP+, 6x QSFP28, zasilanie AC, front to back
 -26%
 8 999,00 zł
 6 699,00 zł
 8 239,77 zł z VAT
 Zestaw Huawei: terminal OLT MA5800-X17 z szafą N63E-22
--14%
-9 999,00 zł
-8 598,00 zł
-10 575,54 zł z VAT
-HUAWEI MA5800-X7 GPON OLT bez płyty GPON, płyta kontrolna MPLA
--58%
-174,86 zł
-72,60 zł
-89,30 zł z VAT
-Opton 1.25G CWDM SFP TX1371 SM LC 40km
+-50%
+59,85 zł
+29,64 zł
+36,46 zł z VAT
+OPTON 1.25G DUAL GBIC TX850 MM SC 500m (GBIC-SX-MM)
+-41%
+188,99 zł
+111,17 zł
+136,74 zł z VAT
+Opton mufa światłowodowa FDB-0208X 4 IN 8 OUT wbudowane adaptery
+-29%
+15,14 zł
+10,82 zł
+13,31 zł z VAT
+BBS Power AGM6V4.5AH akumulator AGM VRLA 6 V, 4.5 Ah
 Promocja!
 -20%
 25 000,00 zł netto
@@ -222,7 +223,7 @@ Otrzymane dotacje
 Znajdziesz nas:
 Najczęściej kupowane
 zł
-Aktualna data: 2026-12-21 Data Ostatniej Aktualizacji: 19.06.2023
+Aktualna data: 2026-12-22 Data Ostatniej Aktualizacji: 19.06.2023
 © www.cdr.pl.Wszelkie Prawa Zastrzeżone.
 Oprogramowanie: KQS.store
 Strona używa cookies do obsługi koszyka, statystyk i reklam

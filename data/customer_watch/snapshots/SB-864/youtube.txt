@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-22T09:13:55Z · HTTP 200
 2026-12-20T14:00:28+00:00	İnternete Açık PLC Bulunabilir mi? Açık Port Nasıl Bulunur?	https://www.youtube.com/shorts/wEHtDyiRYUA
 2026-12-18T14:00:21+00:00	V-BOX Nedir? V-BOX Kapanınca Makine Durur mu?	https://www.youtube.com/shorts/aaENm0Z2OyA
 2026-12-16T14:00:35+00:00	PLC'ye Uzaktan Erişim Nedir? Program Evden Açılabilir mi?	https://www.youtube.com/shorts/V7c22Ozxxcs

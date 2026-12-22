@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-22T09:13:55Z · HTTP 200
 2026-12-18T13:25:29+00:00	Jak działa i jak jest sterowana nowoczesna oczyszczalnia ścieków?	https://www.youtube.com/watch?v=cq6DnxGr6NU
 2026-12-18T09:20:02+00:00	SWS w przekaźnikach Guardmaster: globalny E-stop i strefy	https://www.youtube.com/watch?v=IYnJgUGZSuU
 2026-12-18T08:21:01+00:00	NPort 6000-G2: serwer portów szeregowych z IEC 62443	https://www.youtube.com/shorts/bCdmz-jt0ls

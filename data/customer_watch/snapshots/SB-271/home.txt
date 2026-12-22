@@ -1,4 +1,4 @@
-# SB-271 dodicelettronica.it · home · https://www.dodicgroup.it/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-271 dodicelettronica.it · home · https://www.dodicgroup.it/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Dodic: soluzioni di sicurezza antifurto, video e domotica -
 0775 840029
 marketing@dodic.it
@@ -168,6 +168,8 @@ Sistemi di Accumulo
 Porte Automatiche
 Con 50 anni di esperienza, offriamo ai nostri clienti installatori e professionisti del settore della sicurezza, le soluzioni ed il supporto adeguati ad ogni esigenza: prodotti dei migliori brand, assistenza tecnica, consulenza di vendita, corsi di formazione, e-commerce, sopralluoghi in affiancamento; preventivi strutturati e supporto nei progetti.
 Scopri le ultime novità Dodic!
+Chiusura Festività Dicembre 2026
+Consulta l'articolo per conoscere le date di chiusura delle nostre sedi.
 Promo ProExpert Hikvision
 Offerta valida da Dicembre fino al 25 Gennaio 2027 salvo esaurimento scorte. Scopri la Promo!
 Corso Ajax – Casoria
@@ -186,9 +188,7 @@ Percorso formativo – CNA Roma
 Partecipa al nostro percorso formativo dedicato al fotovoltaico in collaborazione con CNA Roma.
 Corso Hikvision – Latina
 Scopri le potenzialità dei sistemi Hikvision MX Pro il 23 Ottobre 2026.
-Corso Risco – Roma Ovest
-Riserva il tuo posto al corso Risco in data 20 ottobre e scopri le potenzialità di VuPoint Ai.
-Showing Slide 1 of 10: Promo ProExpert Hikvision
+Showing Slide 1 of 10: Chiusura Festività Dicembre 2026
 Il punto di riferimento per i professionisti del settore.
 Dal 1975, una storia di sicurezza e innovazione.
 Supporto Tecnico
@@ -334,4 +334,5 @@ All Post
 Sede di Roma Sud
 Sede di Roma Ovest
 Sede di Pescara
-Sede di Roma
+Sede di Roma Nord
+S

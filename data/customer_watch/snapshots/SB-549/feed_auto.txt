@@ -1,4 +1,4 @@
-# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 404
+# SB-549 poewit.com · feed_auto · https://poewit.com/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 404
 PoEWit: Everyday lights that react.
 Skip to content Products
 Solutions
@@ -19,16 +19,14 @@ PoEWit API
 Integrations Verkada Rhombus Eagle Eye Avigilon Alta Raptor Technologies Control4 Crestron URC Alarm panels and sensors
 Solutions Industries
 Commercial, Office & Retail Industrial & Warehouses Schools & Campuses Healthcare & Senior Living Multifamily & Hospitality Parking, Storage & Auto Lots Homes For Specifiers and Facility Managers
-Everyday Control Lights Off in Empty Rooms Daylight-Aware Lighting Schedules and After-Hours Shutoff Meeting Rooms and Classrooms Warm to Daylight White
-Adaptive Lighting Perimeter Security Parking Lot Security License Plate Capture Forced Door Vape Detection Lockdown Everything the lights do
+Everyday Control Lights Off in Empty Rooms Daylight-Aware Lighting Schedules and After-Hours Shutoff
+Adaptive Lighting Perimeter Security Parking Lot Security Vape Detection Everything the lights do
 Resources Learn
-How It Works Compare Technology & Savings Glossary
+How It Works Why PoE Lighting Glossary Trust & Compliance
 Build & Install
 Get Started Wiring & Power Integration Guides & Drivers Data Sheets & Manuals API
 News
 Blog
-Trust
-Trust & Compliance
 Partners Dealers
 Become a Dealer Dealer Login Store
 Talk to us
@@ -61,6 +59,7 @@ Everyday and Adaptive Lighting
 For Specifiers
 Resources
 How It Works
+Why PoE Lighting
 Get Started
 Integration Guides & Drivers
 Data Sheets & Manuals

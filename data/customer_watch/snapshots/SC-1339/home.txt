@@ -1,4 +1,4 @@
-# SC-1339 econtroldevices.com · home · https://econtroldevices.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-1339 econtroldevices.com · home · https://econtroldevices.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Thermal Management | Specialty Fluids | Industrial Adhesives & Tapes
 – Econtroldevices
 Thermal Management | Specialty Fluids | Industrial Adhesives & Tapes
@@ -467,7 +467,7 @@ Add to Wishlist
 Add to Compare
 Quick view
 View product
-TMC Thermasolv CF3
+Thermasolv CF3
 Request for Price
 Sold out
 Add to Wishlist
@@ -512,4 +512,4 @@ Railway HVAC applications
 Data communication applications
 Ai & Data Center’s
 High Availability
-Advanced
+Advanced Sec

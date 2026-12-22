@@ -1,4 +1,4 @@
-# SB-338 MAX protect · home · https://max-protect.com/ · fetched 2026-12-21T09:13:38Z · HTTP 509
+# SB-338 MAX protect · home · https://max-protect.com/ · fetched 2026-12-22T09:13:55Z · HTTP 509
 509 Bandwidth Limit Exceeded
 509
 Bandwidth Limit Exceeded

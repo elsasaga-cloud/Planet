@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -43,7 +43,7 @@ Routery (186)
 Routery ADSL (5)
 Światłowody (1714)
 Switche (692)
-Szafy rack 10/19 cali (522)
+Szafy rack 10/19 cali (523)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
 Zasilanie (838)
@@ -187,7 +187,7 @@ Signamax (1)
 Simet (1)
 Solarix (152)
 SparkLAN (3)
-StalFlex (289)
+StalFlex (290)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
@@ -291,33 +291,26 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Wavearena ANT57-SA90-17
-184,50 zł z VAT
-222,63 zł
-150,00 zł netto
-szt
-Najniższa cena z 30 dni: 222,63 zł
 WYPRZEDAŻ
-MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
-564,57 zł z VAT
-629,98 zł
-459,00 zł netto
+Teltonika TAP200 z zasilaczem 15W (TAP200000300)
+244,77 zł z VAT
+380,93 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 629,98 zł
+Najniższa cena z 30 dni: 380,93 zł
+Szafkowy zasilacz buforowy ZBF-R35E
+183,27 zł z VAT
+232,47 zł
+149,00 zł netto
+szt
+Najniższa cena z 30 dni: 232,47 zł
 WYPRZEDAŻ
-IP-COM Pro-S8-150W
-564,57 zł z VAT
-629,70 zł
-459,00 zł netto
+USR-W660
+490,77 zł z VAT
+915,30 zł
+399,00 zł netto
 szt
-Najniższa cena z 30 dni: 629,70 zł
-WYPRZEDAŻ
-MikroTik RB5009UPr+S+OUT
-1 105,77 zł z VAT
-1 265,49 zł
-899,00 zł netto
-szt
-Najniższa cena z 30 dni: 1 265,49 zł
+Najniższa cena z 30 dni: 915,30 zł
 WYPRZEDAŻ
 Przetwornica 24V-48V 200W 4.2A, SD-200B-48
 246,00 zł z VAT
@@ -326,12 +319,18 @@ Przetwornica 24V-48V 200W 4.2A, SD-200B-48
 szt
 Najniższa cena z 30 dni: 335,79 zł
 WYPRZEDAŻ
-Mufa światłowodowa nasłupowa FDB-0224G-E, 2 wejścia, 24 wyjścia
-43,05 zł z VAT
-82,50 zł
-35,00 zł netto
+MikroTik R11e-4G (R11e-4G)
+184,50 zł z VAT
+216,48 zł
+150,00 zł netto
 szt
-Najniższa cena z 30 dni: 82,50 zł
+Najniższa cena z 30 dni: 216,48 zł
+MikroTik Cloud Router Switch CRS305-1G-4S+OUT (FiberBox Plus)
+725,70 zł z VAT
+867,81 zł
+590,00 zł netto
+szt
+Najniższa cena z 30 dni: 867,81 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -347,6 +346,21 @@ NOWOŚĆ
 QuickFlex Cage Installer do szybkiego montażu koszyczków w szafach Rack (QFCI-1)
 16,90 zł z VAT
 13,74 zł netto
+szt
+NOWOŚĆ
+Szafa wisząca Opti 19" 4U, 350mm, drzwi metalowe, szara
+174,00 zł z VAT
+141,46 zł netto
+szt
+NOWOŚĆ
+Szafa wisząca Opti 19" 6U, 350mm, drzwi metalowe, biała
+186,00 zł z VAT
+151,22 zł netto
+szt
+NOWOŚĆ
+Szafa wisząca Opti 19" 6U, 350mm, drzwi szklane, czarna
+192,00 zł z VAT
+156,10 zł netto
 szt
 NOWOŚĆ
 Teltonika KeepCam (KEPCAMAAAA01)
@@ -376,16 +390,4 @@ szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
 16 625,85 zł z VAT
-13 516,95 zł netto
-szt
-Porównywarka
-Wybierz produkty do porównania
-Towar dnia
-Tenda CP6 obrotowa kamera do monitoringu domowego
-79,40 zł z VAT
-64,55 zł netto
-more
-WYSYŁKA
-Zamówienia złożone i potwierdzone do godz. 15-tej są realizowane w tym samym dniu*.
-Koszty przesyłki:
-DHL
+13 516,9

@@ -1,4 +1,4 @@
-# SA-040 success-network.co.th · news_1 · https://www.success-network.co.th/news-blogs/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SA-040 success-network.co.th · news_1 · https://www.success-network.co.th/news-blogs/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 ข่าวสารและบทความ (News & Blogs) | Success Network
 Skip to content
 หน้าแรก
@@ -168,8 +168,8 @@ Product
 การเลือกใช้อุปกรณ์ IR หรือ Infrared ให้เหมาะสมตามสถานการณ์ต่างๆ
 Anviz Core Technology
 Software (VMS) สำหรับกล้องวงจรปิด กับ Server ทำอะไรได้บ้าง
-Industrial Flat-type Ethernet สำหรับอุตสาหกรรม by PLANET
 ภาพเข้าร่วมงานประชุมวิชาการ “การบริหารจัดการวิกฤตด้านความมั่นคงปลอดภัยต่อโครงสร้างพื้นฐานสำคัญ
+Industrial Flat-type Ethernet สำหรับอุตสาหกรรม by PLANET
 Network Security
 ช่องทางติดต่อ
 Success Network and Communication Co.,Ltd

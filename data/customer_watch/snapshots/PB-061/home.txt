@@ -1,70 +1,68 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
-Pn–Pt – · +48 504 500 007 info@ctr.pl
-O nas Pomoc i FAQ
-Sklep
-Szukaj Zaloguj Ulubione Porównaj 0 Koszyk
+Uwaga! To nie jest oficjalna strona CTR.
+Nasz sklep działa wyłącznie pod adresem . Ta strona się pod nas podszywa.
+Nie loguj się, nie podawaj danych i nie płać na tej stronie. Przejdź do prawdziwego sklepu
+Darmowa dostawa od 499 zł · wysyłka do 24 h od skompletowania zamówienia Kontakt Pomoc i FAQ O nas
+Szukaj 504 500 007 Pn–Pt –Zaloguj się Ulubione Porównaj 0 Koszyk 0
 Wszystkie kategorie
-▾ Monitoring IP 5104 › Monitoring IP
-Zobacz całą kategorię (5104) →
-Kamery IP 3184 Kamery IP zewnętrzne 2644
+Monitoring IP 5096 › Monitoring IP
+Zobacz wszystko (5096)
+Kamery IP Kamery IP zewnętrzne 2636
 Kamery IP PTZ 486
 Kamery samochodowe 70
 Kamery IP fisheye 46
 Kamery IP mini/ukryte 93
-Kamery IP wewnętrzne 741
-Kamery IP wandaloodporne 1034
-Rejestratory NVR 1216 AI 233
+Kamery IP wewnętrzne 740
+Kamery IP wandaloodporne 1033
+Rejestratory NVR AI 233
 PoE: tak 264
 PoE: Bez PoE 917
 Kanały: 4 107
 Kanały: 8 150
 Kanały: 16 195
-Switche PoE / Sieć 434 Typ: zarządzalny 145
+Switche PoE / Sieć Typ: zarządzalny 145
 Typ: niezarządzalny 141
 Typ: przemysłowe 77
 Prędkość: Fast Ethernet 96
 Prędkość: Gigabit 221
 Porty: 4 44
-Oprogramowanie IP 750 Dahua software 30
+Oprogramowanie IP Dahua software 30
 BOSCH software 578
 Hanwha Vision software 17
 Mirasys software 37
-Polecane Kamery IP Zestawy gotowe
-Zestawy monitoringu 200 › Zestawy monitoringu
-Zobacz całą kategorię (200) →
-Zestawy monitoringu IP 131 Ilość kamer: 4 36
-Ilość kamer: 8 24
+Zestawy monitoringu 199 › Zestawy monitoringu
+Zobacz wszystko (199)
+Zestawy monitoringu IP Ilość kamer: 4 36
+Ilość kamer: 8 23
 Ilość kamer: 16 20
-Rozdzielczość: 2MP 31
+Rozdzielczość: 2MP 30
 Rozdzielczość: 5MP 16
 Zastosowanie: zewnętrzne 87
-Zestawy monitoringu Wi-Fi 3 Zobacz wszystkie →
-Zestawy monitoringu analogowego 66 Standard: AHD 32
+Zestawy monitoringu Wi-Fi 3 produktów
+Zestawy monitoringu analogowego Standard: AHD 32
 Ilość kamer: 4 22
 Ilość kamer: 8 24
-Polecane Kamery IP Zestawy gotowe
 Monitoring analogowy 903 › Monitoring analogowy
-Zobacz całą kategorię (903) →
-Kamery analogowe (4w1 / AHD / TVI / CVI) 651 Kamery analogowe zewnętrzne 595
+Zobacz wszystko (903)
+Kamery analogowe (4w1 / AHD / TVI / CVI) Kamery analogowe zewnętrzne 595
 Kamery analogowe wewnętrzne 79
 Kamery analogowe PTZ 47
-Rejestratory DVR/XVR 300 Hybryda: analog+IP 177
+Rejestratory DVR/XVR Hybryda: analog+IP 177
 Ilość kanałów: 16-kanałowy 105
 Ilość kanałów: 32-kanałowy 28
 Ilość kanałów: 4-kanałowy 89
 Ilość kanałów: 8-kanałowy 79
-Polecane Kamery IP Zestawy gotowe
 Alarmy 608 › Alarmy
-Zobacz całą kategorię (608) →
-Alarmy bezprzewodowe 95 Zestawy alarmowe bezprzewodowe 6
+Zobacz wszystko (608)
+Alarmy bezprzewodowe Zestawy alarmowe bezprzewodowe 6
 Centrale bezprzewodowe 12
 Czujki bezprzewodowe 50
 Sygnalizatory bezprzewodowe 6
 Piloty / breloki 29
-Centrale alarmowe 47 Centrale do domu 35
+Centrale alarmowe Centrale do domu 35
 Centrale do firmy 24
-Czujki alarmowe 247 Czujki PIR 80
+Czujki alarmowe Czujki PIR 80
 Czujki dualne 31
 Czujki dymu 17
 Czujki czadu 1
@@ -74,80 +72,77 @@ Czujki PET 21
 Kontaktrony (otwarcia) 86
 Czujki gazu 5
 Czujki zalania 3
-Sygnalizatory 61 Sygnalizatory wewnętrzne 15
+Sygnalizatory Sygnalizatory wewnętrzne 15
 Sygnalizatory zewnętrzne 38
 Sygnalizatory optyczno-akustyczne 41
 Sygnalizatory optyczne 1
 Sygnalizatory akustyczne 6
-Moduły komunikacyjne 165 Moduły GSM/LTE 36
+Moduły komunikacyjne Moduły GSM/LTE 36
 Moduły Ethernet 34
 Moduły Wi-Fi 34
 Powiadamianie / monitoring alarmów 79
-Manipulatory / klawiatury 91 Manipulatory LCD 58
+Manipulatory / klawiatury Manipulatory LCD 58
 Manipulatory LED 31
 Manipulatory dotykowe 34
-Polecane Kamery IP Zestawy gotowe
 Wideodomofony i kontrola dostępu 952 › Wideodomofony i kontrola dostępu
-Zobacz całą kategorię (952) →
-Wideodomofony IP/Wi-Fi 161 Stacje bramowe 93
+Zobacz wszystko (952)
+Wideodomofony IP/Wi-Fi Stacje bramowe 93
 Monitory wewnętrzne 55
 Zestawy wideodomofonowe IP 25
-Wideodomofony 2-żyłowe 46 Zestawy 2-żyłowe 23
+Wideodomofony 2-żyłowe Zestawy 2-żyłowe 23
 Monitory 2-żyłowe 26
 Stacje bramowe 2-żyłowe 16
-Elektrozaczepy / zwory 96 Zwory elektromagnetyczne 32
+Elektrozaczepy / zwory Zwory elektromagnetyczne 32
 Zamki elektryczne 22
 Akcesoria montażowe do zamków 37
-Kontrola dostępu 725 Kontrolery dostępu 322
+Kontrola dostępu Kontrolery dostępu 322
 Czytniki kart / breloków 240
 Karty / breloki / identyfikatory 101
 Przyciski wyjścia 21
 Zamki i zwory 51
 Akcesoria SKD 253
-Polecane Kamery IP Zestawy gotowe
-Akcesoria 2796 › Akcesoria
-Zobacz całą kategorię (2796) →
-Dyski do monitoringu 211 Dyski HDD CCTV 51
-Dyski HDD do NVR/DVR 120
+Akcesoria 2799 › Akcesoria
+Zobacz wszystko (2799)
+Dyski do monitoringu Dyski HDD CCTV 51
+Dyski HDD do NVR/DVR 119
 Dyski do NAS / archiwizacji 72
 Karty pamięci microSD 18
-Okablowanie 96 Patchcordy 3
+Okablowanie Patchcordy 3
 Skrętka UTP 20
 Skrętka FTP 13
 Kable koncentryczne 27
 Kable combo (video + zasilanie) 11
 Kable zewnętrzne 26
 Kable wewnętrzne 47
-Akcesoria pozostałe 375 Zobacz wszystkie →
-Zasilanie CCTV 386 Akumulatory 89
+Akcesoria pozostałe 376 produktów
+Zasilanie CCTV Akumulatory 89
 Zasilacze impulsowe 113
 Zasilacze buforowe 92
 Zasilacze na szynę DIN 54
 UPS / zasilanie awaryjne 37
 Ochrona przepięciowa 109
-Montaż (uchwyty / puszki / obudowy) 1012 Uchwyty montażowe 691
-Puszki montażowe 214
-Adaptery montażowe 375
+Montaż (uchwyty / puszki / obudowy) Uchwyty montażowe 690
+Puszki montażowe 212
+Adaptery montażowe 377
 Obudowy kamer 173
 Maszty / wysięgniki 43
-Szafy RACK 289 Szafy RACK wiszące 103
+Szafy RACK Szafy RACK wiszące 103
 Szafy RACK stojące 157
 Półki / organizery / patch panele 106
-Złącza i drobnica 320 Wtyki RJ45 12
+Złącza i drobnica Wtyki RJ45 12
 Wtyki DC 6
 Złącza BNC 35
 Przejściówki 63
 Gniazda / rozgałęźniki 14
 Drobne akcesoria instalacyjne 249
-Monitory i podgląd 159 Monitory CCTV 89
+Monitory i podgląd Monitory CCTV 89
 Uchwyty do monitorów 26
 Monitory CCTV 24/7 62
 Monitory HDMI/VGA 112
-Atrapy kamer 10 Zobacz wszystkie →
-Obiektywy 59 Zobacz wszystkie →
-Polecane Kamery IP Zestawy gotowe
+Atrapy kamer 10 produktów
+Obiektywy 59 produktów
 Marki › Marki
-Zobacz wszystkich producentów →
+Zobacz wszystkich producentów
 A
 Acar 8
 ACTi 111
@@ -197,275 +192,299 @@ Videotec 3
 VIVOTEK 42
 W
 WD 6
-Polecane Kamery IP Zestawy gotowe
+Gotowe zestawy Nowości Promocje
+Nie wiesz, co wybrać?
+Nasz doradca dobierze sprzęt idealny do Twojego budynku i budżetu.
+504 500 007 Pn–Pt –
+Dobierz zestaw sam →
 Cenniki Baza wiedzy Instalacje Kontakt O nas
 Monitoring IP Zestawy monitoringu Monitoring analogowy Alarmy Wideodomofony i kontrola dostępu
-Cenniki Instalacje Kontakt Baza wiedzy
-Kategorie
-Monitoring IP 5104 Zestawy monitoringu 200 Monitoring analogowy 903 Alarmy 608 Wideodomofony i kontrola dostępu 952 Akcesoria 2796 Marki
-◆ Taniej -67 zł
-LC-2400-NVR POE 1HDD
-1HDD
-272,00 zł 217,60 zł
-Sprawdź ofertę →
+Cenniki Instalacje Baza wiedzy Promocje
+Promocja tygodnia
+LC-CUBE PTZ
+-35%
+Zewnętrzna kamera obrotowa akumulatorowa QHD WI-FI
+559,00 zł netto
+Sprawdź ofertę Wszystkie promocje
+Promocja tygodnia
+DS-9632NI-M8 rejestrator NVR 32ch Hikvision
+-51%
+Hikvision DS-9632NI-M8 to 32-kanałowy rejestrator NVR do systemów IP, obsługujący nagrywanie i dekodowanie do 32 MP / 8K. Ma 8 interfejsów SATA z obsługą RAID oraz obudowę 2U do mo...
+5846,68 zł netto 11 931,99 zł
+Sprawdź ofertę Wszystkie promocje
+Wyprzedaz
+IPC-HFW7442H-Z4-FR Kamera Dahua
+-35%
+## Kamera Dahua IPC-HFW7442H-Z4-FR: Inteligentna Ochrona i Analiza Danych w Rozdzielczości 4MP Kamera Dahua IPC-HFW7442H-Z4-FR to więcej niż urządzenie do monitoringu – to strategi...
+5322,89 zł netto 8189,01 zł
+Sprawdź ofertę Wszystkie promocje
+Promocja tygodnia
+Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp
+-50%
+1/2.8 matryca CMOS ze skanowaniem progresywnym; H.265+/H.265/H.264+/H.264/MJPEG; Kolor: 0.005 lux@ F1.6, AGC włączone , 0 lux with IR; 20fps 3200x1800 , 25fps/30fps 2688×1520, 1920...
+661,50 zł netto 1349,99 zł
+Sprawdź ofertę Wszystkie promocje
 Strefa instalatora
 Ceny netto, faktura VAT, doradztwo techniczne.
-Zobacz ofertę montażu → Doradca CTR
+Dołacz do programu Doradca CTR
 Nie wiesz, co wybrać? Zadzwoń lub napisz do doradcy.
-◐ Napisz do doradcy → ✆ 504 500 007
-20+ lat na rynku CCTV od 2003 r.
-Wysyłka 24h gdy zamówisz do
-Doradca techniczny pomoc instalatorom 1-na-1
-Sprawdzone marki Hikvision · Dahua · BCS · Axis
-Darmowa dostawa od 499 zł
-Najlepiej sprzedające
-Bestsellery
-Zobacz wszystkie →
-← Zestaw 1 z 4 →
-Taniej -60 zł Bestseller
-lc-security · ID 8149
-LC-4000 - Rejestrator hybrydowy CCTV / AHD / IP ★ 4.7 · 8 opinii
+504 500 007 Napisz do doradcy
+✓ 20+ lat na rynku CCTV od 2003 r.
+✓ Wysyłka do 24 h od skompletowania zamówienia
+✓ Doradca techniczny pomoc instalatorom 1-na-1
+✓ Sprawdzone marki Hikvision · Dahua · BCS · Axis
+✓ Darmowa dostawa od 499 zł
+Kategorie
+Monitoring IP 5096 produktów
+Kamery IP
+Rejestratory NVR
+Oprogramowanie IP
+Zestawy monitoringu 199 produktów
+Zestawy monitoringu IP
+Zestawy monitoringu analogowego
+Zestawy monitoringu Wi-Fi
+Monitoring analogowy 903 produktów
+Kamery analogowe (4w1 / AHD / TVI / CVI)
+Rejestratory DVR/XVR
+Alarmy 608 produktów
+Czujki alarmowe
+Moduły komunikacyjne
+Alarmy bezprzewodowe
+Wideodomofony i kontrola dostępu 952 produktów
+Kontrola dostępu
+Wideodomofony IP/Wi-Fi
+Elektrozaczepy / zwory
+Akcesoria 2799 produktów
+Montaż (uchwyty / puszki / obudowy)
+Zasilanie CCTV
+Akcesoria pozostałe
+Najczęściej kupowane Nowości
+Wszystkie bestsellery Wszystkie nowości
+← Zestaw 1 z 5 →
+Taniej -19 455 zł Bestseller Rekomendowany
+Axis · ID 44991
+Termowizyjna kamera ip AXIS Q1942-E ★★★★★ 5,0 · 1 opinii
 Dostępny
-Wysyłka 24h
+35 149,00 zł 19 331,95 zł
+netto
+23 778,30 zł brutto
+Do koszyka ♡
+Taniej -3525 zł Bestseller Rekomendowany
+Dahua · ID 45006
+IPC-HFW7442H-Z4-FR Kamera Dahua Dostępny
+8189,00 zł 5322,89 zł
+netto
+6547,15 zł brutto
+Do koszyka ♡
+Taniej -847 zł Bestseller Rekomendowany
+Hikvision · ID 56469
+Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★★★★★ 4,5 · 2 opinii
+Dostępny
+1350,00 zł 661,50 zł
+netto
+813,65 zł brutto
+Do koszyka ♡
+Taniej -7485 zł Bestseller Rekomendowany
+Hikvision · ID 61345
+DS-9632NI-M8 rejestrator NVR 32ch Hikvision ★★★★★ 4,6 · 5 opinii
+Dostępny
+11 932,00 zł 5846,68 zł
+netto
+7191,42 zł brutto
+Do koszyka ♡
+Taniej -60 zł Bestseller
+Lc-Security · ID 8149
+LC-4000 - Rejestrator hybrydowy CCTV / AHD / IP ★★★★★ 4,7 · 8 opinii
+Dostępny
 322,61 zł 274,22 zł
 netto
 337,29 zł brutto
 Najniższa cena z 30 dni przed obniżką: 322,61 zł netto (396,81 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-Taniej -69 zł Bestseller
-lc-security · ID 8700
-LC-501 AHD PREMIUM - Kamera przemysłowa zewnętrzna ★ 4.9 · 25 opinii
-Dostępny
-Wysyłka 24h
-373,80 zł 317,73 zł
+Satel · ID 68840
+STAM-2 SIA Dostępny
+4665,00 zł
 netto
-390,80 zł brutto
-Najniższa cena z 30 dni przed obniżką: 373,80 zł netto (459,77 zł brutto)
+5737,95 zł brutto
 Do koszyka ♡
-Dodaj do porównania
-Taniej -113 zł Bestseller
-lc-security · ID 8820
-LC-8002 - 8 kanałowy rejestrator hybrydowy ★ 0.0 · 26 opinii
-Dostępny
-Wysyłka 24h
-615,05 zł 522,79 zł
+Satel · ID 68841
+STAM-2 SIA-R Dostępny
+1807,00 zł
 netto
-643,03 zł brutto
-Najniższa cena z 30 dni przed obniżką: 615,05 zł netto (756,51 zł brutto)
+2222,61 zł brutto
 Do koszyka ♡
-Dodaj do porównania
-Taniej -52 zł Bestseller
-lc-security · ID 9208
-LC-4000-AHD v1 / LC-400 - Rejestrator hybrydowy dla 4 kamer ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-280,54 zł 238,46 zł
+Satel · ID 68838
+HOOD C DG Dostępny
+31,00 zł
 netto
-293,30 zł brutto
-Najniższa cena z 30 dni przed obniżką: 280,54 zł netto (345,06 zł brutto)
+38,13 zł brutto
 Do koszyka ♡
-Dodaj do porównania
-Wyprzedaż Promocje i obniżki
-Wszystkie promocje →
-← Zestaw 1 z 4 →
+Satel · ID 68839
+OPC-3 DG (6 sztuk) Dostępny
+280,00 zł
+netto
+344,40 zł brutto
+Do koszyka ♡
+Satel · ID 68833
+SLIM-S-PIR-AC Dostępny
+89,00 zł
+netto
+109,47 zł brutto
+Do koszyka ♡
+Promocje i obniżki
+Wszystkie promocje
+← Zestaw 1 z 5 →
 Taniej -67 zł Bestseller
-lc-security · ID 10694
-LC-2400-NVR POE 1HDD ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
+Lc-Security · ID 10694
+LC-2400-NVR POE 1HDD Dostępny
 272,00 zł 217,60 zł
 netto
 267,65 zł brutto
 Najniższa cena z 30 dni przed obniżką: 272,00 zł netto (334,56 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
 Taniej -489 zł Bestseller
-hikvision · ID 28400
-hikvision-DS-2CD2T63G2-2LI(4mm) ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
+Hikvision · ID 28400
+hikvision-DS-2CD2T63G2-2LI(4mm) Dostępny
 1136,00 zł 738,41 zł
 netto
 908,25 zł brutto
 Najniższa cena z 30 dni przed obniżką: 1136,00 zł netto (1397,28 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
 Taniej -19 455 zł Bestseller Rekomendowany
-axis · ID 44991
-Termowizyjna kamera ip AXIS Q1942-E ★ 5.0 · 1 opinii
+Axis · ID 44991
+Termowizyjna kamera ip AXIS Q1942-E ★★★★★ 5,0 · 1 opinii
 Dostępny
-Wysyłka 24h
 35 149,00 zł 19 331,95 zł
 netto
 23 778,30 zł brutto
 Najniższa cena z 30 dni przed obniżką: 35 149,00 zł netto (43 233,27 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
 Taniej -847 zł Bestseller Rekomendowany
-hikvision · ID 56469
-Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★ 4.5 · 2 opinii
+Hikvision · ID 56469
+Kamera ip DS-2CD2T63G2-2LI(4mm) Hikvision 6mp ★★★★★ 4,5 · 2 opinii
 Dostępny
-Wysyłka 24h
 1350,00 zł 661,50 zł
 netto
 813,65 zł brutto
 Najniższa cena z 30 dni przed obniżką: 1350,00 zł netto (1660,50 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-Wybierz po kategorii
-Kategorie monitoringu
-Monitoring IP
-5104 produktów
-→ Zestawy monitoringu
-200 produktów
-→ Monitoring analogowy
-903 produktów
-→ Alarmy
-608 produktów
-→ Wideodomofony i kontrola dostępu
-952 produktów
-→ Akcesoria
-2796 produktów
-→ Marki
-→
-Świeżo na półkach
-Nowości
-Wszystkie nowości →
-satel · ID 68840
-STAM-2 SIA ★ 0.0 · 0 opinii
+Taniej -7485 zł Bestseller Rekomendowany
+Hikvision · ID 61345
+DS-9632NI-M8 rejestrator NVR 32ch Hikvision ★★★★★ 4,6 · 5 opinii
 Dostępny
-Wysyłka 24h
-4665,00 zł
+11 932,00 zł 5846,68 zł
 netto
-5737,95 zł brutto
+7191,42 zł brutto
+Najniższa cena z 30 dni przed obniżką: 11 932,00 zł netto (14 676,36 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-satel · ID 68841
-STAM-2 SIA-R ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-1807,00 zł
+Gotowe zestawy
+Wszystkie zestawy
+Kamery, rejestrator i akcesoria dobrane do siebie — wszystko do uruchomienia monitoringu w jednym zamówieniu.
+Taniej -526 zł
+Lc-Security · ID 501
+Kamering hali Dostępny
+2853,20 zł 2425,22 zł
 netto
-2222,61 zł brutto
+2983,02 zł brutto
+Najniższa cena z 30 dni przed obniżką: 2853,20 zł netto (3509,43 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-satel · ID 68838
-HOOD C DG ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-31,00 zł
+Taniej -173 zł
+Camsat · ID 1130
+CAM5816h (zestaw zewnętrzny IP66) Dostępny
+939,60 zł 798,66 zł
 netto
-38,13 zł brutto
+982,35 zł brutto
+Najniższa cena z 30 dni przed obniżką: 939,60 zł netto (1155,71 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-satel · ID 68839
-OPC-3 DG (6 sztuk) ★ 0.0 · 0 opinii
-Dostępny
-Wysyłka 24h
-280,00 zł
+Taniej -722 zł
+Lc-Security · ID 1165
+Montaż kameringu sklepu Dostępny
+3912,35 zł 3325,50 zł
 netto
-344,40 zł brutto
+4090,36 zł brutto
+Najniższa cena z 30 dni przed obniżką: 3912,35 zł netto (4812,19 zł brutto)
 Do koszyka ♡
-Dodaj do porównania
-◆ Doradca CTR
+Taniej -2122 zł
+Lc-Security · ID 1169
+Montaż kamer CCTV - firma i biuro Dostępny
+11 500,05 zł 9775,04 zł
+netto
+12 023,30 zł brutto
+Najniższa cena z 30 dni przed obniżką: 11 500,05 zł netto (14 145,06 zł brutto)
+Do koszyka ♡
 Dobierzemy zestaw monitoringu pod Twój obiekt.
 Dobierzemy kompletny zestaw monitoringu — rejestrator, kamery i okablowanie — pod Twój obiekt. Bez zobowiązań. Zadzwoń albo zostaw kontakt, oddzwonimy.
-Zamów bezpłatną wycenę → Zobacz usługi montażu →
-20+ lat
-na rynku CCTV
-24h
-wysyłka i wycena
-Hik · Dahua · BCS
-w ofercie
-1 000+
-wdrożeń rocznie
-◆ Strefa instalatora & B2B
+504 500 007 Pn–Pt –
+Albo zacznij sam
+Dobierz zestaw w konfiguratorze albo zamów wycenę i montaż.
+Konfigurator zestawu → Zamów bezpłatną wycenę → Zobacz usługi montażu →
+Zamontujemy i uruchomimy
+Kompleksowe instalacje telewizji przemysłowej dla firm, instytucji, sklepów, zakładów produkcyjnych, biur, magazynów oraz osób prywatnych. Projektowanie, montaż, serwis i konserwacja — plus doradztwo techniczne.
+Projekt systemu CCTV dopasowany do obiektu i budżetu
+Montaż i konfiguracja kamer, rejestratorów oraz okablowania
+Rozbudowa i modyfikacja istniejących systemów telewizji przemysłowej
+Usługi serwisowe i konserwacja istniejących instalacji
+Zapytaj o montaż Wszystkie usługi montażu
+Dostawa i płatność
+Pytania o dostawę
+Kurier DPD 1–2 dni robocze, wysyłka do 24 h od skompletowania zamówienia 20,00 zł
+Odbiór osobisty w Warszawie ul. Górczewska 129, po potwierdzeniu dostępności 0,00 zł
+Zamówienia od 499 zł kurier DPD gratis 0,00 zł
+Jak możesz zapłacić
+BLIK
+Karta płatnicza
+Szybki przelew online
+Przelew tradycyjny
+Firmy z kontem B2B mogą po weryfikacji płacić z odroczonym terminem — oferta dla firm .
+Opinie klientów
+★★★★★ 5 / 5
+Kamera dobrze sprawdza się przy obserwacji terenu wokół budynku. Najbardziej doceniam to, że na obrazie termowizyjnym widać sylwetkę człowieka także w ciemności, bez dodatkowego oświetlenia.
+Tomasz , zakup zweryfikowany · 12 listopada 2026
+Opinia o produkcie Termowizyjna kamera ip AXIS Q1942-E
+★★★★★ 5 / 5
+Kamera działa stabilnie, a zasilanie PoE znacznie ułatwia jej podłączenie.
+Zofia · 19 sierpnia 2026
+Opinia o produkcie LC-141-IP 2,8 mm
+★★★★★ 5 / 5
+Moduł działa bardzo stabilnie i bezproblemowo integruje się z centralą alarmową. Montaż na szynie DIN przebiegł błyskawicznie, a konfiguracja przez Ethernet jest przejrzysta i intuicyjna.
+Joanna · 20 kwietnia 2026
+Opinia o produkcie Satel INT-FI
 Jesteś instalatorem? Pracuj z nami inaczej.
 Od ponad 20 lat zaopatrujemy firmy montażowe i działy techniczne — bez pośredników, z dedykowanym opiekunem.
-Skontaktuj się → Usługi i montaż →
-01
+Skontaktuj się Usługi i montaż
 Ceny netto
 Wszystkie ceny netto, faktura VAT do każdego zamówienia.
-02
 Rabaty progowe
 Im więcej kupujesz, tym taniej. Stawki rosną kwartalnie.
-03
 Doradztwo techniczne
 Bezpośredni kontakt do inżyniera. Wycena projektu w 24h.
-04
-Wysyłka 24h
-Towar z magazynu wysyłamy tego samego dnia (do ).
-Marki CCTV w ofercie
-Pracujemy z markami, którym ufają instalatorzy.
-Acar ACTi Axis Axon BCS Bosch Camsat Cisco Computar Dahua Edimax FLIR
-Wszystkie marki →
-Wiedza
-Z bazy wiedzy
-Wszystkie poradniki →
-Technologie i Sprzęt 6 min czytania
+Wysyłka do 24 h
+Wysyłamy do 24 godzin od skompletowania całego zamówienia.
+Marki
+Wszystkie marki
+LC Security Hikvision Dahua Bosch Hanwha Techwin GeoVision Satel ACTi Axis Axon Camsat Mirasys
+Poradnik
+Wszystkie artykuły
 Jaki wideodomofon wybrać? Poradnik 2027 dla domu i mieszkania
-26.11.2025
-Technologie i Sprzęt 15 min czytania
+Zastanawiasz się, jaki wideodomofon kupić w 2027? Sprawdź nasz poradnik! Porównujemy systemy IP, bezprzewodowe, do domu i mieszkania. Poznaj najlepsze modele.
+Technologie i Sprzęt 6 min czytania 26.11.2025
 Rozpoznawanie tablic rejestracyjnych przez kamery IP
-07.11.2025
-Technologie i Sprzęt 4 min czytania
+Kompleksowy przewodnik po systemach rozpoznawania tablic LPR/ANPR. Dowiedz się, jak działają, jak je instalować i jakie kamery wybrać. Porady eksperta.
+Technologie i Sprzęt 15 min czytania 07.11.2025
 Nowa kamera GeoVision GV-GBLN4800 – Kamera IP Bullet 4MP z Full Color AI - co musisz wiedzieć
-02.11.2025
-Instalacja i Praktyczne Porady 15 min czytania
-Instalacja kamer kopułkowych Hanwha Vision: Przewodnik krok po kroku
-01.11.2025
-◆ O sklepie CTR
-Sklep z monitoringiem CCTV — kamery IP, rejestratory, alarmy i akcesoria
-CTR to sklep internetowy i dystrybutor systemów zabezpieczeń, który od 2003 roku zaopatruje instalatorów, firmy i klientów indywidualnych w sprawdzony sprzęt do monitoringu. W jednym miejscu skompletujesz cały system wizyjny: kamery IP do domu, firmy i na zewnątrz (w tym kamery obrotowe PTZ ), rejestratory sieciowe NVR i rejestratory DVR/XVR do instalacji analogowych, dyski do monitoringu przystosowane do pracy ciągłej oraz switche PoE i osprzęt sieciowy .
-Nie musisz dobierać elementów pojedynczo. Gotowe zestawy monitoringu IP , zestawy Wi-Fi i zestawy analogowe zawierają dopasowane do siebie kamery, rejestrator i dysk — wystarczy je zamontować i uruchomić. Poza monitoringiem w ofercie są systemy alarmowe (centrale, czujki, sygnalizatory), kontrola dostępu , wideodomofony oraz akcesoria montażowe , zasilanie i okablowanie. W ofercie mamy m.in. marki Hikvision , Dahua, BCS i Axis — pełną listę producentów znajdziesz na stronie marki . Sprzedajemy oryginalny sprzęt z gwarancją producenta i wsparciem serwisowym.
-Przy wyborze sprzętu pomaga doradca techniczny: dobierze kamery, rejestrator i okablowanie do Twojego obiektu i przygotuje wycenę. Możesz też skorzystać z konfiguratora zestawu albo zlecić nam montaż monitoringu . Firmy montażowe i działy techniczne obsługujemy z fakturą VAT do każdego zamówienia i dedykowanym opiekunem. Praktyczne porady — jak dobrać rozdzielczość kamery, ile miejsca na dysku potrzeba na nagrania czy czym różni się NVR od DVR — publikujemy w bazie wiedzy .
+Poznaj kamerę GeoVision GV-GBLN4800. Zobacz, jak technologia Full Color AI i analityka wideo 4MP zmieniają monitoring nocny. Idealna kamera IP zewnętrzna.
+Technologie i Sprzęt 4 min czytania 02.11.2025
 Najczęstsze pytania
-Jak szybko wysyłacie zamówienia? Produkty dostępne w magazynie wysyłamy w ciągu 24 godzin. Zamówienie złożone i opłacone do w dzień roboczy wyjeżdża tego samego dnia.
+Jak szybko wysyłacie zamówienia? Zamówienie wysyłamy do 24 godzin od skompletowania. Produkty zbieramy z naszych magazynów i wysyłamy całe zamówienie razem, gdy wszystko jest na miejscu.
 Od jakiej kwoty dostawa jest darmowa? Zamówienia od 499 zł brutto wysyłamy kurierem bezpłatnie. Przy niższej kwocie koszt dostawy zależy od wybranego przewoźnika i jest widoczny w koszyku przed zapłatą.
 Pomożecie dobrać monitoring do mojego obiektu? Tak. Doradca techniczny dobierze kamery, rejestrator, dysk i okablowanie pod Twój obiekt i przygotuje wycenę. Zadzwoń pod +48 504 500 007 (pn–pt –) lub napisz na info@ctr.pl.
-Porozmawiaj z doradcą → Czy wystawiacie faktury VAT dla firm? Tak, fakturę VAT wystawiamy do każdego zamówienia. Obsługujemy zarówno klientów indywidualnych, jak i firmy instalacyjne oraz działy techniczne.
-Faktura VAT → Czy mogę zwrócić zakupiony sprzęt? Tak. Konsument może odstąpić od umowy w ciągu 14 dni od otrzymania towaru bez podawania przyczyny. Procedurę zwrotu i reklamacji opisujemy na stronie Reklamacje i zwroty.
-Reklamacje i zwroty → Czy zajmujecie się też montażem monitoringu? Tak. Oprócz sprzedaży sprzętu realizujemy instalacje monitoringu dla domów, firm i obiektów — montaż i konfigurację kamer, rejestratorów oraz okablowania, a także systemów alarmowych i kontroli dostępu.
-Instalacje monitoringu →
-Od 2003 r. wyposażamy instalatorów, firmy i klientów indywidualnych w sprawdzony sprzęt CCTV wiodących marek.
-Sklep
-Promocje
-Nowości
-Bestsellery
-Wszystkie marki
-Cenniki producentów
-Konfigurator monitoringu
-Akcesoria
-Popularne
-Kamery IP
-Kamery IP zewnętrzne
-Kamery obrotowe PTZ
-Rejestratory NVR
-Zestawy monitoringu IP
-Switche PoE
-Dyski do monitoringu
-Alarmy bezprzewodowe
-Wideodomofony IP
-Kontrola dostępu
-Pomoc
-Kontakt
-Reklamacje i zwroty
-Status zamówienia
-FAQ
-Wsparcie techniczne
-Doradca
-Dla firm
-Strefa instalatora
-Oferta B2B
-Szkolenia
-Projekty inwestycyjne
+Porozmawiaj z doradcą
+Czy wystawiacie faktury VAT dla firm? Tak, fakturę VAT wystawiamy do każdego zamówienia. Obsługujemy zarówno klientów indywidualnych, jak i firmy instalacyjne oraz działy techniczne.
 Faktura VAT
-O CTR
-O nas
-Marki które sprzedajemy
+Czy mogę zwrócić zakupiony sprzęt? Tak. Konsument może odstąpić od umowy w ciągu 14 dni od otrzymania towaru bez podawania przyczyny. Procedurę zwrotu i reklamacji opisujemy na stronie Reklamacje i zwroty.
+Reklamacje i zwroty
+Czy zajmujecie się też montażem monitoringu? Tak. Oprócz sprzedaży sprzętu realizujemy instalacje monitoringu dla domów, firm i obiektów — montaż i konfigurację kamer, rejestratorów oraz okablowania, a także systemów alarmowych i kontroli dostępu.
 Instalacje monitoringu
-Baza wiedzy
-Kariera
-© 2003–2026 Electron E-commerce Partners Sp. z o.o. · NIP 5273052174 · REGON 525059580 · ul. Górczewska 129, 01-109 Warszawa Regulamin Polityka prywatności Ustawienia cookies
-⌬
+Sklep z monitoringiem CCTV — kamery IP, rejestratory, alarmy i akcesoria
+Od 2003 roku pomagamy instalatorom, firmom i klientom prywatnym budować monitoring, który naprawdę działa. W CTR skompletujesz cały system w jednym miejscu: kamery IP (w tym zewnętrzne i obrotowe PTZ ), rejestratory sieciowe NVR oraz analogowe DVR/XVR , dyski do pracy ciągłej , switche PoE i niezbędny osprzęt .
+Jak możemy Ci pomóc? Dobierzemy i wycenimy – nasz doradca techniczny sprawdzi Twój obiekt i zaproponuje najl

@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -19,15 +19,15 @@ All Categories
 Back Antennas
 Back Omni Antennas (87) Directional Antennas (398) Sector Antennas (92) Antenna Accessories (277)
 Wireless
-Back Point-to-Point (227) Point-to-Multipoint (211)
+Back Point-to-Point (227) Point-to-Multipoint (210)
 Wi-Fi
-Back Indoor Access Points (175) Outdoor Access Points (43) Wi-Fi Accessories (24)
+Back Indoor Access Points (176) Outdoor Access Points (43) Wi-Fi Accessories (24)
 Networking
 Back Switches (350) Routers & Gateways (170) SFP & Transceivers (123) Controllers (7) Remote Management (4) Extenders & Converters (38) Network Attached Storage (8) Fiber & PON (14)
 Cellular & LTE
 Back LTE/5G Routers & Gateways (215) Cellular Modems & Cards (21) Cellular Accessories (175)
 Power & PoE
-Back PoE Injectors & Midspans (310) Solar & Remote Power (147) Surge & Lightning Protection (435) Power Management (71)
+Back PoE Injectors & Midspans (310) Solar & Remote Power (148) Surge & Lightning Protection (435) Power Management (71)
 Cables & Connectors
 Back Ethernet Cables (101) Coaxial Cables & Jumpers (110) Fiber Optic Cables (78) Connectors & Adapters (189) Cable Management (81)
 Mounting & Enclosures
@@ -41,7 +41,7 @@ Back Speakers (34) Amplifiers & Controllers (4) Audio Accessories (16)
 Tools & Testers
 Back Cable Tools (60) Testing & Diagnostics (20) Spectrum Analyzers (74)
 Accessories
-Back Licenses & Software (680) Warranties & Support Plans (359) Power Supplies & Adapters (135)
+Back Licenses & Software (679) Warranties & Support Plans (356) Power Supplies & Adapters (134)
 Wireless
 Your Premier Spot for UniFi Enterprise Products
 View the Full Collection

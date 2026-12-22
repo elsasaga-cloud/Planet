@@ -1,2 +1,2 @@
-# SB-060 bargas.ru · intel_news_ru · https://news.google.com/rss/search?q=%22Bargas%22&hl=ru&gl=RU&ceid=RU:ru · fetched 2026-12-21T09:13:38Z · HTTP 200
-Wed, 16 Dec 2026 06:50:07 GMT	Погода в Камино-Баргас-А-Масаррасине на месяц - www.gismeteo.ru	https://news.google.com/rss/articles/CBMifEFVX3lxTFBHM29QUmhFZTBPNUU5RlJDNWV3VHliUDZLZWVhM0EtWVY4eHBNZktFeGV5aTl3Vmd6RXZPM3NicG5fT2dkM3hUbkNfU19FZUhFdzNwaTUwbmt1Ylo4Wjk5VzVpNjRBQXl0WG5PM0I5bXZwc2RfYkhqaVU4cjI?oc=5
+# SB-060 bargas.ru · intel_news_ru · https://news.google.com/rss/search?q=%22Bargas%22&hl=ru&gl=RU&ceid=RU:ru · fetched 2026-12-22T09:13:55Z · HTTP 200
+

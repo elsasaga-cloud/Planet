@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-22T09:13:55Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,10 +546,38 @@ See all
 
 -35%
 New
-Hikvision Value DS-2CE60KF0T-PTLXTS(2.8MM) - Cámara PT exterior HDTVI Gama Value ColorVu, Lente…
-€106.84
-€164.37
-Analog cameras
+Dahua DHI-ISC-EAR6-E108-S Dahua MONO 8.2 MHz RF EAS anti-theft…
+€352.38
+€542.13
+Access Controls
+More information
+-35%
+New
+Dahua DH-SD4A425DB-HNY-R Dahua WizSense 4MP@25/30fps outdoor IP…
+€515.30
+€792.77
+Domes PTZ/Motorized
+More information
+-35%
+New
+Dahua DH-SD8A840FA-HNT Dahua WizMind 8MP@25/30 fps IP PTZ dome…
+€3,280.05
+€5,046.23
+Domes PTZ/Motorized
+More information
+-35%
+New
+Dahua MD02 1.54" Dahua alarm display for mobile video…
+€79.85
+€122.84
+Accessories
+More information
+-35%
+New
+BANDIT 240 DB R60 HY3 BANDIT 240 Fog Generator + HY3-Pack, anthracite housing, standard nozzle Serie BANDIT 240…
+€2,913.68
+€4,482.58
+Fog Generators
 
 
 
@@ -558,10 +586,10 @@ Analog cameras
 Add to cart
 -35%
 New
-Hikvision Pro DS-2CD23167G3P-LIS2UY/SRB(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
-€430.21
-€661.86
-Domo
+TVT TD-9441S4L-KT(D/WF/AW2) TVT, 4 MP Wi-Fi IP bullet camera with fixed 2.8 mm lens, IR illumination up to 30 m and LED…
+€1,182.60
+€1,819.38
+Bullet
 
 
 
@@ -570,10 +598,10 @@ Domo
 Add to cart
 -35%
 New
-Hikvision Pro DS-2CD23167G3P-LIS2UY/SRB(180°) - Cámara IP Turret Panorámica 180º gama PRO,…
-€430.21
-€661.86
-Domo
+TVT TD-A310-MTC-E TVT, compact Mini NVMS server for centralized management of video surveillance systems, supporting up…
+€1,697.88
+€2,612.12
+Control Centers
 
 
 
@@ -582,10 +610,10 @@ Domo
 Add to cart
 -35%
 New
-Hikvision Pro DS-2CD23167G3P-LIS2UY/SL(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
-€430.21
-€661.86
-Domo
+TVT TD-L1301 TVT, IP speaker PoE/DC15V with built-in 30W amplifier
+€563.67
+€867.18
+Sound
 
 
 
@@ -594,10 +622,10 @@ Domo
 Add to cart
 -35%
 New
-Hikvision Pro DS-2CD23127G3P-LIS2UY/SRB(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
-€402.15
-€618.69
-Domo
+TVT TD-7482AE1(D/AZ/SW/AR3)CR24D TVT, 8 MP 4-in-1 analog bullet camera with motorized 2.8–12 mm varifocal lens,…
+€178.72
+€274.96
+Bullet
 
 
 
@@ -606,58 +634,10 @@ Domo
 Add to cart
 -35%
 New
-Hikvision Pro DS-2CD23127G3P-LIS2UY/SRB(180°) - Cámara IP Turret Panorámica 180º gama PRO,…
-€402.15
-€618.69
-Domo
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-2CD23127G3P-LIS2UY/SL(180°)BLACK - Cámara IP Turret Panorámica 180º gama PRO,…
-€402.15
-€618.69
-Domo
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-2CD23123G2-LIS2UY/SL(4MM) - Cámara IP Turret gama PRO, Resolución 12 Mpx…
-€308.25
-€474.22
-Domo
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-2CD23123G2-LIS2UY/SL(2.8MM)BLACK - Cámara IP Turret gama PRO, Resolución 12 Mpx…
-€308.25
-€474.22
-Domo
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-2CD23123G2-LIS2UY/SL(2.8MM) - Cámara IP Turret gama PRO, Resolución 12 Mpx…
-€308.25
-€474.22
-Domo
+TVT TD-9481S4-D(D/PE/AW2) TVT, 8 MP dual-illumination IP bullet camera with 2.8 mm lens, IR and white light up to 30 m,…
+€261.21
+€401.87
+Bullet
 
 
 
@@ -668,44 +648,9 @@ Featured products
 See all
 
 
--35%
-HIKVISION Hiwatch HW-HWD-5108MH/T DVR 5 in 1 Hikvision HiWatch…
-€107.20
-€164.92
-XVR/DVR Recorders
-
-
-
-
-
-Add to cart
--35%
-Paradox SD360 Smoke detector via radio 868MHz for ceiling mount
-€112.57
-€173.19
-Detectors
-
-
-
-
-
-Add to cart
--35%
-X-Sense FS61 - X-Sense stand-alone fire detection kit, Includes 6…
-€104.92
-€161.41
-Fire
-
-
-
-
-
-Add to cart
--35%
-Dahua DH-IPC-HDW1439VP-A-IL-0280B-S6-QH Dahua Entry Series IP…
-€55.64
-€85.60
-Domo
+Golmar Spare T-540 PLUS SE phone
+€39.49
+Spare parts
 
 
 
@@ -713,10 +658,19 @@ Domo
 
 Add to cart
 -32%
-Comelit 33436 MODULE 6 IKALL SIMPLEBUS AND VIP BUTTONS
-€88.36
-€129.94
-Video intercoms/intercoms
+Comelit 3323/6 POWERCOM SERIES SIMPLEBUS SYSTEM MODULE
+€124.00
+€182.36
+Accessories plates
+
+
+
+
+
+Add to cart
+Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
+€179.95
+Satellite
 
 
 
@@ -724,53 +678,77 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Dahua OEM IPC-K42P WiFi IP compact camera
-€84.19
-€129.52
-Consumer IP Cameras
+Queclink QL-GL320MG - People and Asset Tracker, 4G LTE Cat M1/NB2 con…
+€90.45
+€139.15
+GPS/Trackers
+
+
+
+
+
+Add to cart
+-35%
+Paradox PMD85 Outdoor Digital Dual-Optic High-Performance PIR…
+€57.78
+€88.90
+Magellan
+
+
+
+
+
+Add to cart
+-40%
+Fermax 2984 LOCK RELEASE MOD.8000N WITH CHAIN
+€39.93
+€66.55
+Locks/door openers
+
+
+
+
+
+Add to cart
+-35%
+Anker - Eufy EUFY-ALARM-SMOKE-E10 - Eufy Smoke Detector E10, Wireless 868 MHz, Compatible…
+€46.13
+€70.97
+SmartHome / home automation
+
+
+
+
+
+Add to cart
+-35%
+Paradox IP180-IPW IP module with MQTT technology
+€47.58
+€73.19
+Paradox
+
+
+
+
+
+Add to cart
+-35%
+Safire Smart SF-IPSD4015IT-2E1 - Safire Smart, IP PTZ gamma camera E1 Artificial…
+€313.40
+€482.16
+Domes PTZ/Motorized
+
+
+
+
+
+Add to cart
+-35%
+Kidde commercial DP721RTA 700 series conventional multidetector…
+€52.55
+€80.84
+Detectors
 More information
--35%
-Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
-€153.76
-€236.56
-Terminals
-
-
-
-
-
-Add to cart
-Edision Mini HDMI Modulator 3in1 to DVB-T DVB-C ISDB-T
-€99.90
-Digital
-
-
-
-
-
-Add to cart
--35%
-Pyronix Hikvision KX15DTAM Pyronix dual technology detector with…
-€47.10
-€72.47
-Barriers
-
-
-
-
-
-Add to cart
--35%
-Hikvision Value Limited DS-2CD1343G2-LIU(2.8MM) - Hikvision Turret IP Camera Value range, Resolution 4…
-€95.26
-€146.56
-Domo
-
-
-
-
-
-Add to cart
 Worldwide shipping
 Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
@@ -897,4 +875,4 @@ Browse the website and use its features.
 Allow
 Personalization
 PrestaShop
-Personalize the content of the website 
+Personalize the content of the website based o
