@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,47 +39,42 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-MEAN WELL SCP-50-12 Spínaný zdroj s funkcí nabíječky (UPS) 50W 13,8 V, box
-587 Kč bez DPH
-710 Kč s DPH
-SanDisk Micro SDXC Extreme GO 256GB
-1 701 Kč bez DPH
-2 059 Kč s DPH
-MikroTik Cloud Router Switch CRS306-6S
-2 310 Kč bez DPH
-2 795 Kč s DPH
-Dataway FTTx box na DIN lištu, 6x SC duplex
-379 Kč bez DPH
-459 Kč s DPH
-Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 5m kabelem, 7.4kW, 1 fáze, GSM, bez krytu
-16 751 Kč bez DPH
-20 268 Kč s DPH
-SanDisk Nintendo Switch Micro SDXC 64GB (GN6ZN)
-867 Kč bez DPH
-1 050 Kč s DPH
-Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 10m
-119 Kč bez DPH
-144 Kč s DPH
-DEYE hybridní měnič 125 kW, 3 fázový, HV
-160 992 Kč bez DPH
-194 800 Kč s DPH
-DEYE měnič 6 kW, 3 fázový, G06
-10 858 Kč bez DPH
-13 139 Kč s DPH
-Conexpro GNT-ES20GDH2-P, PoE switch, 18x LAN, 16x PoE, 2x 1/2.5G SFP
-2 310 Kč bez DPH
-2 795 Kč s DPH
-Teltonika Security S32GE, Hybridní zabezpečovací ústředna s 2G/LTE Cat 1 a eSIM, 32 zón + 10let eSIM
-3 823 Kč bez DPH
-4 626 Kč s DPH
-Hikvision IP turret hybrid kamera DS-2CD1343G3-LIU(2.8mm), 4Mpx, 2.8mm
-Dahua IP turret kamera IPC-HDW3649H-AS-PV-0360B-PRO, 6Mpx, 3.6mm, WizColor, SMD4
-12 458 Kč bez DPH
-15 075 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2043G2-LI2U(2.8mm)(BLACK), 4Mpx, 2.8mm, AcuSense, Černá
+Ubiquiti UniFi patch kabel, 1m, Cat5e, bílý, 10 pack
+847 Kč bez DPH
+1 025 Kč s DPH
+DEYE GB-W60 Bateriový set, 60.1 kWh, 5 baterií, HV
+214 803 Kč bez DPH
+259 911 Kč s DPH
+Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 7.5m kabelem, 22kW, 3 fáze, GSM, bez krytu
+19 652 Kč bez DPH
+23 779 Kč s DPH
+Hikvision IP bullet kamera DS-2CD2T83G2-4LI(2.8mm), 8Mpx, 2.8mm, 80m LED/IR, AcuSense
+Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 5m kabelem, 11kW, 3 fáze, GSM, bez krytu
+17 750 Kč bez DPH
+21 478 Kč s DPH
+Ubiquiti UniFi patch kabel, 1m, Cat5e, černý, 10 pack
+847 Kč bez DPH
+1 025 Kč s DPH
+Seagate HDD Exos 7E10, 3.5", 8TB, 512e/4KN, SATA
+8 251 Kč bez DPH
+9 984 Kč s DPH
+Samsung 990 NVMe SSD, M.2, 1TB
+4 135 Kč bez DPH
+5 003 Kč s DPH
 Samsung Micro SDXC 256GB PRO Endurance + USB adaptér
 2 511 Kč bez DPH
 3 039 Kč s DPH
+Hikvision IP panoramatická turret kamera DS-2CD2387G3P-LIS2UY/SL(180°), 8Mpx, 2.8mm, ColorVu 3.0
+Hikvision IP dome hybrid kamera DS-2CD2183G2-LIS2U(4mm), 8Mpx, 4mm, AcuSense
+Teltonika Security GSV1pgE, Univerzální komunikační rozhraní pro EZS s 4G Cat 1 a eSIM + 10let eSIM
+3 317 Kč bez DPH
+4 013 Kč s DPH
+MEAN WELL HDR-60-5 Průmyslový zdroj na DIN lištu, 32,5W, 5V
+419 Kč bez DPH
+507 Kč s DPH
+D-F13G Držák do racku pro TP-Link Fusion G+
+380 Kč bez DPH
+460 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

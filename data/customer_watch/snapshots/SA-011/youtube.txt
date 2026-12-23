@@ -1,4 +1,4 @@
-# SA-011 CXR · youtube · https://www.youtube.com/@cxrnetworks · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SA-011 CXR · youtube · https://www.youtube.com/@cxrnetworks · fetched 2026-12-23T08:55:30Z · HTTP 200
 2026-12-21T11:30:32+00:00	Una oferta integral de soluciones para redes de misión crítica	https://www.youtube.com/watch?v=Vv1NizeXYIk
 2026-12-21T11:27:13+00:00	A global communication solutions for mission critical networks	https://www.youtube.com/watch?v=4MffBGMYB4U
 2026-12-21T11:26:06+00:00	Une offre globale de solutions pour réseaux à mission critiques	https://www.youtube.com/watch?v=0pAGggvKz_I

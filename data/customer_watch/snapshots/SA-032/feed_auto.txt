@@ -1,4 +1,4 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Tue, 22 Dec 2026 06:24:14 +0000	Embedded Fanless Computer for EDM Machines	https://sundartechno.com/2026/12/22/embedded-computer-for-edm-machine/
 Tue, 22 Dec 2026 06:05:07 +0000	WHEN EVERY SECOND COUNTS – TECHNOLOGY CAN SAVE LIVES	https://sundartechno.com/2026/12/22/ip67-rugged-tablet-for-fire-engines/
 Tue, 22 Dec 2026 05:52:15 +0000	Transmit Relay Signals Up To 20KM Over Fiber	https://sundartechno.com/2026/12/22/transmit-relay-signals-20km-over-fiber-ifc-ccf40a/

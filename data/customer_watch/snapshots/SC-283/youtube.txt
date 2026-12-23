@@ -1,4 +1,5 @@
-# SC-283 comonyx.com · youtube · https://www.youtube.com/@cctv_onyx · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-283 comonyx.com · youtube · https://www.youtube.com/@cctv_onyx · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-22T11:49:18+00:00	Один день из жизни суперкоманды СОУЭ Тромбон😎	https://www.youtube.com/watch?v=9FNn8O_-M98
 2026-09-09T14:17:35+00:00	Тромбон РС: масштабируемая СОУЭ. От одного здания до комплекса объектов с единым центром управления	https://www.youtube.com/watch?v=33mz5bT3VjA
 2026-08-28T10:08:36+00:00	Передаём RS-485 на 20 км без магии: обзор "Тромбон SFP-LC"	https://www.youtube.com/watch?v=f_thi3mzi8A
 2026-08-21T19:53:46+00:00	Почему обычное переговорное устройство не подходит для МГН?	https://www.youtube.com/watch?v=Rc4In2mF3Dk
@@ -13,4 +14,3 @@
 2025-12-26T12:15:58+00:00	🚀 Коммутатор, который тянет всё — Тромбон IP-К16 🔥	https://www.youtube.com/watch?v=qeVd0RzpwwA
 2025-12-11T12:48:42+00:00	🏀Товарищеский матч за кубок Тромбон между командами Москвы и Рязани состоялся! 🏆#Баскетбол	https://www.youtube.com/shorts/D72tOPUjRfM
 2025-12-05T12:46:48+00:00	IP вызывные панели: посмотрите это видео, прежде чем купить	https://www.youtube.com/watch?v=bbplD2x7OKM
-2025-11-28T11:55:10+00:00	Чёрный или белый? Обзор IP оповещателя Глагол Н3-10IP	https://www.youtube.com/watch?v=OZlfr261NGI

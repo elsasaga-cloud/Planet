@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,46 +291,44 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-WYPRZEDAŻ
-Teltonika TAP200 z zasilaczem 15W (TAP200000300)
+TotoLink P100
+6,15 zł z VAT
+12,00 zł
+5,00 zł netto
+szt
+Najniższa cena z 30 dni: 12,00 zł
+Switch przemysłowy LNK-GY008
 244,77 zł z VAT
-380,93 zł
+383,58 zł
 199,00 zł netto
 szt
-Najniższa cena z 30 dni: 380,93 zł
-Szafkowy zasilacz buforowy ZBF-R35E
-183,27 zł z VAT
-232,47 zł
-149,00 zł netto
-szt
-Najniższa cena z 30 dni: 232,47 zł
+Najniższa cena z 30 dni: 383,58 zł
 WYPRZEDAŻ
-USR-W660
+USR-M300-EW (Ethernet+WiFi)
 490,77 zł z VAT
-915,30 zł
+635,42 zł
 399,00 zł netto
 szt
-Najniższa cena z 30 dni: 915,30 zł
+Najniższa cena z 30 dni: 635,42 zł
+MikroTik wAP R ac (RBwAPGR-5HacD2HnD)
+244,77 zł z VAT
+326,05 zł
+199,00 zł netto
+szt
+Najniższa cena z 30 dni: 326,05 zł
 WYPRZEDAŻ
-Przetwornica 24V-48V 200W 4.2A, SD-200B-48
-246,00 zł z VAT
-335,79 zł
-200,00 zł netto
+MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
+564,57 zł z VAT
+629,98 zł
+459,00 zł netto
 szt
-Najniższa cena z 30 dni: 335,79 zł
-WYPRZEDAŻ
-MikroTik R11e-4G (R11e-4G)
-184,50 zł z VAT
-216,48 zł
-150,00 zł netto
+Najniższa cena z 30 dni: 629,98 zł
+Sektor Tornado Pro 18 SH
+129,15 zł z VAT
+221,40 zł
+105,00 zł netto
 szt
-Najniższa cena z 30 dni: 216,48 zł
-MikroTik Cloud Router Switch CRS305-1G-4S+OUT (FiberBox Plus)
-725,70 zł z VAT
-867,81 zł
-590,00 zł netto
-szt
-Najniższa cena z 30 dni: 867,81 zł
+Najniższa cena z 30 dni: 221,40 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -384,10 +382,13 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 046,71 zł z VAT
-6 542,04 zł netto
+8 568,84 zł z VAT
+6 966,54 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
 16 625,85 zł z VAT
-13 516,9
+13 516,95 zł netto
+szt
+Porównywarka
+Wybierz produkty do po

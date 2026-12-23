@@ -1,4 +1,5 @@
-# SB-663 hstn.co.th · youtube · https://www.youtube.com/c/hstnofficial · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-663 hstn.co.th · youtube · https://www.youtube.com/c/hstnofficial · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-23T03:51:25+00:00	เสียงจากลูกค้า จอ LED ห้องประชุมโรงแรม Centre Point Sukhumvit 10	https://www.youtube.com/shorts/jpI7RtDys9g
 2026-11-19T07:00:17+00:00	จอในห้องประชุมมองไม่ชัด ส่งผลต่อการนำเสนออย่างไร?	https://www.youtube.com/shorts/7IRKTSzecRk
 2026-11-06T01:53:21+00:00	JJSATs รับติดตั้งระบบอะไรบ้าง?	https://www.youtube.com/shorts/vaweOCHZFEY
 2026-10-09T02:38:57+00:00	จอ LED ขนาดใหญ่ประกอบขึ้นมาได้อย่างไร? ทำไมภาพถึงต่อเนื่องแทบไม่มีรอยต่อ?	https://www.youtube.com/shorts/_pMuVlbO_NA
@@ -13,4 +14,3 @@
 2026-08-28T02:58:50+00:00	ผลงานติดตั้งจอ LED Indoor สภาสถาปนิก โดย HSTN	https://www.youtube.com/shorts/B1_GBiho1vQ
 2026-08-27T04:38:53+00:00	Mr. Simone จาก Fracarro ได้เผยอนาคต จาก SMATV สู่ IPTV และ IP-Based | HSTN	https://www.youtube.com/shorts/eswxwbLd_3A
 2026-08-26T07:15:06+00:00	ผลงานติดตั้งจอ LED Indoor ศูนย์บิการสาธารณสุข 31 เอิบ จิตร หังสุบุตร	https://www.youtube.com/shorts/DXl2lbtoWEo
-2026-08-25T07:42:47+00:00	HSTN ขอบพระคุณโรงเรียนอนุบาลราชบุรีที่ไว้วางใจให้เราดูแล	https://www.youtube.com/shorts/ggp4u2ZpHS4

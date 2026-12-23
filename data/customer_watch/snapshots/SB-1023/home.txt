@@ -1,4 +1,4 @@
-# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1023 dipol.pt · home · https://www.dipol.pt/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 IP CCTV, LAN, WLAN, TV, SAT TV, Antenas, Cabos - DIPOL
 Esse website utiliza cookies
 Usamos cookies , o que torna nossa loja fiável e adaptada a si. Os cookies permitem que combine o conteúdo e a promoção com seus interesses.
@@ -548,70 +548,71 @@ Preço mais baixo anterior: €511.47
 €312.00
 €253.66 s/IVA
 Ver todos
-Código: E1015_500
-Visualização
-Cabo Coaxial (75 ohm, Classe A): TRISET-113 1.13/4.8/6.8 100 dB [500m]
-€444.67
-Preço mais baixo anterior: €377.98
-€364.63
-€296.45 s/IVA
-Código: E1016_500
+Código: L1416
 Ao carrinho
 Visualização
-Cabo Coaxial (75 ohm, classe A+): TRISET PLUS Dca LSZH
-1.13/4.8/6.8, 110 dB [500m]
-€493.69
-Preço mais baixo anterior: €419.63
-€404.82
-€329.12 s/IVA
-Código: E1017_500
-Visualização
-Cabo Coaxial (75 ohm, Classe A): TRISET-113 PE (com gel) Fca 1,13/4,8/6,8 100 dB [500m]
-€479.16
-Preço mais baixo anterior: €407.29
-€392.91
-€319.44 s/IVA
-Código: E1020_500
+SFP Transceiver: ULTIMODE SFP-203/5G (fibra de monomodo, 20 km)
+€10.16
+Preço mais baixo anterior: €10.16
+€9.66
+€7.85 s/IVA
+Código: L1417
 Ao carrinho
 Visualização
-Cabo Coaxial (75 ohm, Classe A++): TRISET B2CA 1.05/4.6/6.9 120dB [500m]
-€818.57
-Preço mais baixo anterior: €695.79
-€671.22
-€545.71 s/IVA
-Código: E1910
+SFP Transceiver: ULTIMODE SFP-203/3G (fibra monomodo até 20 km)
+€13.06
+Preço mais baixo anterior: €13.06
+€12.41
+€10.09 s/IVA
+Código: L5936
 Ao carrinho
 Visualização
-Suporte Dobrável (para desenrolar cabos de bobinas)
-€49.00
-Preço mais baixo anterior: €49.00
-€46.56
-€37.85 s/IVA
-Código: E80070
+Localizador Visual de Falhas VFL ULTIMODE VFL-V1-10
+€21.41
+Preço mais baixo anterior: €21.41
+€20.34
+€16.54 s/IVA
+Código: L5939
 Ao carrinho
 Visualização
-Alicate de cravação universal ZZ-070 MASTER
-€49.00
-Preço mais baixo anterior: €49.00
-€47.05
-€38.25 s/IVA
-Código: E80078
+Localizador Visual de Falhas VFL (LED, testador RJ45) ULTIMODE VFL-V3-15
+€29.40
+Preço mais baixo anterior: €22.05
+€20.58
+€16.73 s/IVA
+Código: M3211
 Ao carrinho
 Visualização
-Ferramenta de Compressão Universal MASTER (para conectores normais e angulares BNC, F, IEC, RCA)
-€30.86
-Preço mais baixo anterior: €30.86
-€29.32
-€23.84 s/IVA
-Código: E8050
+Testador multifunções CCTV Signal MT-11 (5,4", IP, HD-CVI/AHD/HD-TVI/CVBS, HDMI, PoE)
+€363.00
+Preço mais baixo anterior: €272.25
+€254.09
+€206.58 s/IVA
+Código: R694100
 Ao carrinho
 Visualização
-Decapador de isolamento MM-412 MASTER para cabos: RG-59, RG-6, RG-11, TRISET e cabos telefónicos.
-€9.08
-Preço mais baixo anterior: €9.08
-€8.71
-€7.08 s/IVA
+Tomada Terminal: Signal R-TV-SAT
+€4.72
+Preço mais baixo anterior: €4.72
+€4.49
+€3.65 s/IVA
+Código: R694130
+Ao carrinho
+Visualização
+Tomada de terminal: Signal RTV
+€5.01
+Preço mais baixo anterior: €5.01
+€4.76
+€3.87 s/IVA
+Código: R86301
+Ao carrinho
+Visualização
+Modulador HDMI Signal – 1xCOFDM (DVB-T)
+€141.57
+Preço mais baixo anterior: €141.57
+€134.50
+€109.35 s/IVA
 Ver todos
 Na última Revisão Semanal
 Wi-Fi 8 – ligações mais estáveis ​​em redes congestionadas.
-O Wi-Fi 8 é a próxima geração de redes sem fios, estando a ser desenvolvido n
+O Wi-Fi 8 é a próxima geração de redes sem fios, estando a ser desenvolvido no âmbito do projeto da norma IEEE 802.11bn. Um dos seus principais objetivos é melhorar a fiabilidade da ligação em situações em que muitos dispositivos utilizam a re

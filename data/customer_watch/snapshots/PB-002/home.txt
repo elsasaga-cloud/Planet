@@ -1,4 +1,4 @@
-# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 W3CAM : caméras de surveillance, alarmes et interphones
 Aller au contenu
 Spécialiste en vidéosurveillance, caméra de surveillance, alarme et contrôle d’accès
@@ -162,7 +162,7 @@ Interrupteurs d'éclairage & Prises AJAX Interrupteurs d'éclairage & Prises
 Incendie AJAX Incendie
 Accessoires Alarme AJAX Accessoires Alarme
 Alarmes Hikvision
-Kits alarme HIKVISION AX PRO Kits alarme AX PRO
+Kits alarme HIKVISION AX PRO Kits Alarme AX PRO
 Centrales Alarme HIKVISION Centrales Alarme
 Détecteurs Alarmes HIKVISION Détecteurs Alarmes
 Sirènes Alarmes HIKVISION Sirènes Alarmes
@@ -231,8 +231,8 @@ Kits Vidéosurveillance IA (AcuSense) IA (AcuSense)
 Kits Vidéosurveillance 4K 4K
 Kits Vidéosurveillance 4MP 4MP
 Kits Vidéosurveillance Full HD Full HD
-Kits Vidéosurveillance WIFI WIFI
-Kits Vidéosurveillance sur Batterie sur Batterie
+Kits Vidéosurveillance WIFI WiFi
+Kits Vidéosurveillance sur Batterie Sur batterie
 Kits Vidéosurveillance PoE PoE
 Kits Vidéosurveillance Bullet Bullet
 Kits Vidéosurveillance Dôme Dôme

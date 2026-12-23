@@ -1,4 +1,4 @@
-# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 PCG Bilgisayar | GIGABYTE Enterprise Türkiye Distribütörü İçeriğe atla Satış ve ön satış +90 216 441 0 724 · Pzt–Cum –Garanti sorgula ↗ (yeni sekmede açılır) Teknik servis Bayimiz olun Müşteri girişi ↗ (yeni sekmede açılır) TR EN
 Ürünler Ürün ara
 GPU sunucular 37
@@ -19,16 +19,16 @@ Yeni modeller W793-ZU0-LA71 Tower · GPU İş İstasyonu W773-W80-AAF1 Tower · 
 Sunucu anakartları 18
 Hızlı seçim Intel Xeon 11 AMD EPYC 7 Tek işlemci 11 Çift işlemci 7
 Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı
-NVIDIA GPU ve ağ ürünleri 14
-Alt kategoriler İş İstasyonu GPU Kartları 4 Network Kartları 5 Sunucu GPU Kartları 5
-Yeni modeller ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA ConnectX-6 Dx NVIDIA
+NVIDIA GPU ve ağ ürünleri 15
+Alt kategoriler İş İstasyonu GPU Kartları 5 Network Kartları 5 Sunucu GPU Kartları 5
+Yeni modeller RTX 4000 SFF Ada Generation NVIDIA ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA
 E-View 8
 Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
 Yeni modeller EVB-PB760N Mini PC · Mini PC EVS-7U-12B4N-2A 7U · 7U AMD EPYC Sunucu EVN-1U4S 1U · Network Appliance
 Endüstriyel ve edge AI 5
 Alt kategoriler Edge AI Çözümleri 4 Endüstriyel Çözümler 2
 Yeni modeller AIP-CR68 Box PC · Mega Edge M.2 Serisi Aetina AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi Box PC · AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi AEX-2UA1 2U · NVIDIA MGX Kısa Derinlikli Edge Sunucu
-Tüm GIGABYTE sunucular 92 Tüm ürünler 151
+Tüm GIGABYTE sunucular 92 Tüm ürünler 152
 Çözümler Tüm çözümler Yapay zeka altyapısı Sıvı ve daldırma soğutma HPC ve bilimsel hesaplama Sanallaştırma ve kurumsal altyapı Tasarım, simülasyon ve AI geliştirme Edge ve endüstriyel yapay zeka
 Markalar Tüm markalar ve yetkiler GIGABYTE NVIDIA E-View Aetina
 Bilgi Merkezi Tüm yazılar Yapay Zeka GIGABYTE Haberleri Ürün Duyuruları Teknoloji Makaleleri Veri Merkezi
@@ -38,8 +38,8 @@ Kurumsal Şirket Hakkımızda Hizmetlerimiz Kalite politikası Kariyer Destek ve
 Teklif listesi 0
 Ürün ara Ara
 Tüm ürünlerde ara
-Aileyi seçin, ihtiyacı işaretleyin Tüm ürünler (151) →
-Sunucular GPU sunucular 37 Rack ve HPC sunucular 64 Edge sunucular 14 Depolama sistemleri 16 Tüm GIGABYTE sunucular 92 İş istasyonu ve bileşenler İş istasyonları 9 Sunucu anakartları 18 NVIDIA GPU ve ağ ürünleri 14 E-View ve endüstriyel E-View 8 Endüstriyel ve edge AI 5 GPU sunucular → Yapay zeka eğitimi ve çıkarımı için 8 GPU taban kartlı HGX/OAM sistemler ve PCIe GPU sunucular.
+Aileyi seçin, ihtiyacı işaretleyin Tüm ürünler (152) →
+Sunucular GPU sunucular 37 Rack ve HPC sunucular 64 Edge sunucular 14 Depolama sistemleri 16 Tüm GIGABYTE sunucular 92 İş istasyonu ve bileşenler İş istasyonları 9 Sunucu anakartları 18 NVIDIA GPU ve ağ ürünleri 15 E-View ve endüstriyel E-View 8 Endüstriyel ve edge AI 5 GPU sunucular → Yapay zeka eğitimi ve çıkarımı için 8 GPU taban kartlı HGX/OAM sistemler ve PCIe GPU sunucular.
 GPU adedi 2 GPU 4 4 GPU 6 8 GPU 22 10 GPU 2
 İşlemci platformu Intel Xeon 19 AMD EPYC 13 NVIDIA Grace 1 AMD Instinct 1
 Kasa 2U 14 3U 1 4U 8 5U 5 8U 5 8OU 1
@@ -76,12 +76,12 @@ Sunucu anakartları → AMD, Intel ve Ampere platformları için GIGABYTE sunucu
 18 model Seçimi temizle Tüm modelleri listele
 Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı MZ73-LM0 Sunucu Anakartı
 NVIDIA GPU ve ağ ürünleri → Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
-Alt kategoriler İş İstasyonu GPU Kartları 4 Network Kartları 5 Sunucu GPU Kartları 5
-GPU mimarisi NVIDIA Ada Lovelace 4 NVIDIA Blackwell 2 NVIDIA Hopper 1
-GPU belleği 20 GB 1 24 GB 1 32 GB 2 48 GB 1 96 GB 1 141 GB 1
-Soğutma Aktif (fanlı) 4 Pasif (fansız) 3
-14 model Seçimi temizle Tüm modelleri listele
-Yeni modeller ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA ConnectX-6 Dx NVIDIA ConnectX-6 Lx NVIDIA
+Alt kategoriler İş İstasyonu GPU Kartları 5 Network Kartları 5 Sunucu GPU Kartları 5
+GPU mimarisi NVIDIA Ada Lovelace 5 NVIDIA Blackwell 2 NVIDIA Hopper 1
+GPU belleği 20 GB 2 24 GB 1 32 GB 2 48 GB 1 96 GB 1 141 GB 1
+Soğutma Aktif (fanlı) 5 Pasif (fansız) 3
+15 model Seçimi temizle Tüm modelleri listele
+Yeni modeller RTX 4000 SFF Ada Generation NVIDIA ConnectX-8 SuperNIC NVIDIA ConnectX-7 NVIDIA ConnectX-6 Dx NVIDIA
 E-View → E-View iş istasyonları, mini PC, sunucu ve ağ cihazları.
 Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
 Kasa Mini PC 3 1U 2 7U 1 Tower 1 4U 1
@@ -133,7 +133,7 @@ Tüm markalar ve yetkiler →
 Enterprise Türkiye Distribütörü Sunucu, iş istasyonu, anakart ve raf ölçeğinde GIGAPOD çözümleri.
 Ürünler 117 → Marka ve yetki bilgisi →
 Preferred Partner · Compute Partner Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
-Ürünler 14 → Marka ve yetki bilgisi →
+Ürünler 15 → Marka ve yetki bilgisi →
 Intel Intel Partner – Solution Integrator Intel Xeon işlemcili sunucu ve iş istasyonu çözümlerinin projelere entegrasyonu.
 Intel Xeon işlemcili ürünler 64 → Marka ve yetki bilgisi →
 PCG markası PCG markası iş istasyonları, mini PC, sunucu ve ağ cihazları.
@@ -149,7 +149,7 @@ Yazıyı okuyun · 9 dk
 Kurumsal
 1998'den beri kurumsal donanımda tercih edilen teknoloji PCG Bilgisayar; GIGABYTE Enterprise Türkiye distribütörü, NVIDIA Preferred Partner ve Compute Partner olarak yapay zeka, HPC ve veri merkezi projelerinde kurumlarla çalışır.
 1998 Kuruluş
-151 Katalogdaki model
+152 Katalogdaki model
 5 Marka ve iş ortağı
 Şirket Hakkımızda 1998'den bugüne PCG Hizmetlerimiz Ön satış, kurulum ve entegrasyon Kalite politikası Süreçlerimiz ve taahhütlerimiz Kariyer Bizimle çalışın
 Destek ve iş ortaklığı Teknik servis Servis başvurusu ve süreç Garanti sorgula ↗ Seri numarasıyla, servis portalında Müşteri girişi ↗ Sözleşmeli müşteri portalı Bayimiz olun Bayi ve sistem entegratörleri
@@ -157,4 +157,4 @@ KVKK aydınlatma metni
 İletişim PCG Bilgisayar Moment İstanbul B Blok D:77
 Soğanlık, Kartal / İstanbul Yol tarifi al ↗ +90 216 441 0 724 +90 546 292 0 724 [email protected] Pazartesi – Cuma  –
 İletişim sayfası
-GIGABYTE Enterprise · Türkiye distribütörü
+GIGABYTE Enter

@@ -1,9 +1,2 @@
-# SB-175 mbtc.com.sa · home · https://mbtc.com.sa/ · fetched 2026-12-21T09:13:38Z · HTTP 200
-Our website is coming soon
-mbtc.com.sa
-Manage Website:
-Login to your server Control Panel
-Click "Sahara Net Website Builder"
-Choose Template. Edit Website
-Publish
-Powered by
+# SB-175 mbtc.com.sa · home · https://mbtc.com.sa/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+Welcome

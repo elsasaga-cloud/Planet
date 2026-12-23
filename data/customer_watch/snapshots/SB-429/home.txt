@@ -1,4 +1,4 @@
-# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-429 murrelektronik.de · home · https://my.murrelektronik.com/home/de · fetched 2026-12-23T08:55:30Z · HTTP 200
 Wir sind Experte für Automatisierungslösungen | Murrelektronik
 Kundenportal
 Start
@@ -125,21 +125,6 @@ Länder
 Lernen Sie uns kennen
 Messen und Events
 News Neuigkeiten rund um Automatisierung mit Murrelektronik
-03.12.2026
-Video: uKonn-X bei Herding Filtertechnik
-Um der steigenden Komplexität von Anlagen gerecht zu werden, setzt Herding Filtertechnik bei der dezentralen Automatisierung auf die Installationstechnik von Murr. Zum Einsatz kommt uKonn-X. Das digitale Assistenzsystem für die Maschineninstallation lässt Monteure Bauteile per Scan direkt an der Maschine identifizieren. Sie werden dann per Tablet visuell durch alle Schritte der Installation geführt.
-Unser Co-Creation-Video zeigt, wie Murr und Herding die digitale Navigation für Installationen geplant und gestartet haben – von der ersten Pilotbaugruppe bis zur Gesamtmaschine:
-Erfahren Sie mehr
-28.11.2026
-Elektroplanung neu gedacht: Dr. Ulrich Viethen im Interview
-Effizent, flexibel und wirtschaftlich: uKonn-X Creaited bringt die Elektroplanung mit regelbasierten Installationskonzepten auf das nächste Level. Im Gespräch mit open automation erklärt der Murr-CEO, wie die „Navi für die elektrische Automatisierung“ arbeitet und wie Maschinenbauer damit ihren Planungsaufwand drastisch reduzieren.
-Erfahren Sie mehr
-26.11.2026
-Das war die SPS 2026: MURR macht dezentrale Automatisierung erlebbar
-Dezentrale Automatisierung erleben und gemeinsam Ideen für die Zukunft entwickeln: Unter dem Motto „Decentralized Automation“ präsentierte Murrelektronik auf der SPS 2026 in Nürnberg, wie sich Automatisierungskonzepte für den Maschinen- und Anlagenbau ganzheitlich gestalten lassen
-Erfahren Sie mehr
-Murrelektronik weltweit Unsere Standorte
-Wählen Sie ein Land in der Liste, um die Kontaktdaten für den Ansprechpartner in ihrer Region zu finden.
 Adresse:
 Grabenstraße 29
 71570 Oppenweiler

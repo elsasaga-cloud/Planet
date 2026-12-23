@@ -1,4 +1,4 @@
-# SB-124 telconet.net · news_2 · https://telconet.net/noticias/noticias · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-124 telconet.net · news_2 · https://telconet.net/noticias/noticias · fetched 2026-12-23T08:55:30Z · HTTP 200
 Noticias | Telconet Latam
 Saltar al contenido
 Nosotros
@@ -54,12 +54,12 @@ Noticias
 Sala de prensa · Telconet Latam
 Noticias
 Lanzamientos, eventos, reconocimientos y proyectos que conectan Ecuador y Latinoamérica.
+Premios y reconocimientos 22 de diciembre de 2026 Telconet Latam recibe un Reconocimiento Especial en la Gala del Mercado de Valores 2026
+La Bolsa de Valores de Guayaquil distinguió a Telconet Latam por casi dos décadas de confianza en el mercado de valores ecuatoriano y por su trayectoria en el…
 Premios y reconocimientos 8 de diciembre de 2026 Telconet Latam recibe el reconocimiento Ekos Power Digital Brands 2026
 Grupo EKOS distinguió a la compañía en la categoría “Proveedores de Internet” por su presencia digital en Facebook.
 Premios y reconocimientos 3 de diciembre de 2026 Telconet Latam, nuevamente entre las 100 empresas con mejor reputación del Ecuador
 Telconet Latam vuelve a integrar el Ranking de las 100 Empresas con Mejor Reputación del Ecuador 2026, elaborado por Merco Empresas Ecuador.
-Premios y reconocimientos 27 de noviembre de 2026 Telconet Latam es la primera empresa de telecomunicaciones del Ecuador con un Sistema de Gestión de la Energía certificado ISO 50001
-La certificación, otorgada por SGS del Ecuador, reconoce la gestión energética de los data centers de la compañía y la convierte en la primera del sector de las…
 Todos los años
 2026
 2025
@@ -78,7 +78,9 @@ Septiembre
 Octubre
 Noviembre
 Diciembre
-Todas 108 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 34 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 108 noticias
+Todas 109 Comunicados oficiales 28 Eventos 16 Premios y reconocimientos 35 Responsabilidad social 8 Telcoinnova 13 Casa adentro 9 109 noticias
+Premios y reconocimientos 22 de diciembre de 2026 Telconet Latam recibe un Reconocimiento Especial en la Gala del Mercado de Valores 2026
+La Bolsa de Valores de Guayaquil distinguió a Telconet Latam por casi dos décadas de confianza en el mercado de valores ecuatoriano y por su trayectoria en el…
 Premios y reconocimientos 8 de diciembre de 2026 Telconet Latam recibe el reconocimiento Ekos Power Digital Brands 2026
 Grupo EKOS distinguió a la compañía en la categoría “Proveedores de Internet” por su presencia digital en Facebook.
 Premios y reconocimientos 3 de diciembre de 2026 Telconet Latam, nuevamente entre las 100 empresas con mejor reputación del Ecuador
@@ -134,6 +136,4 @@ Telconet Latam participó en la Kumbre Sostenibilidad 2026, uno de los espacios 
 Responsabilidad social 15 de abril de 2026 Telconet Latam fortalece su compromiso social con apoyo solidario al GAD de Babahoyo
 Como parte de su compromiso con el desarrollo social del país, Telconet Latam, a través de su programa de Responsabilidad Social Empresarial (RSE), realizó una entrega…
 Comunicados oficiales 10 de abril de 2026 Holding Telconet anuncia una inversión de USD 550 millones hasta el 2027 para acelerar infraestructura crítica y estratégica en Ecuador y la región
-La compañía impulsa una nueva etapa de conectividad internacional, centros de datos de borde, capacidad soberana de inteligencia artificial y un nuevo polo de…
-Responsabilidad social 1 de abril de 2026 Telconet Latam fortalece su posicionamiento en país dentro del “Ranking Merco Responsabilidad ESG 2025”
-Telconet Latam fortalece su co
+La compañía impulsa una nueva etapa de conectividad internacional, centros de datos d

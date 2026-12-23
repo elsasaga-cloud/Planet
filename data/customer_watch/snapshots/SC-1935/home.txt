@@ -1,4 +1,4 @@
-# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1935 leunig.de · home · https://leunig.de/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 ADDER KVM, AKCP & HW group, Moxa, Delta USV - Leunig
 sales@leunig.de
 0800 40 77 88 1 ( +49 8631 986000 )
@@ -191,16 +191,6 @@ Lieferzeit:
 Lieferzeit:
 > 4 Wochen
 TOP
--26%
-RARITAN Dominion KX4 101 single port KVM...
-Dominion KX4-101, IP-Switch, 1 IP-Port 1 Server-Port, opt. lokale Console Kabel f. USB und PS/2, incl. RMK
-Lieferzeit:
-1-3 Tage
-Nur 649,00 EUR
-Lieferzeit:
-1-3 Tage
-Dominion KX4-101, IP-Switch, 1 IP-Port 1 Server-Port, opt. lokale Console Kabel f. USB und PS/2, incl. RMK
-TOP
 -19%
 NPORT 5410, 4 Port Device Server, RS-232,...
 MOXA NPort 5410, 4Port Geräte Server, RS-232, DB9 Stecker, LCD Anzeige für IP Konfig
@@ -220,6 +210,16 @@ Nur 295,00 EUR
 Lieferzeit:
 1-3 Tage
 1-Port USB 2.0, bis 100 m über Cat.5e. Netzteil am LEX oder REX, 1 A am Gerät. USB-Kabel im Lieferumfang.
+TOP
+-8%
+STE2 Plus, 600832, SNMP-Thermometer, PoE,...
+SNMP-Thermometer fürs RZ. PoE, SNMPv3, Traps, IPv6, bis 15 Werte, Fühler 3 m dabei. Lagernd.
+Lieferzeit:
+1-3 Tage
+Nur 319,00 EUR
+Lieferzeit:
+1-3 Tage
+SNMP-Thermometer fürs RZ. PoE, SNMPv3, Traps, IPv6, bis 15 Werte, Fühler 3 m dabei. Lagernd.
 {
 window.gambio.widgets.init($(swiperElement));
 window.gambio.widgets.init($(hoverElement));
@@ -364,4 +364,4 @@ Remote I/O & Controller
 I/O-Controller für SCADA und HMI, Modbus, wireless I/O, Fieldbus.
 Moxa und mehr
 Industrie-Komponenten
-Emb
+Embedded Computer, Industrial D

@@ -1,4 +1,4 @@
-# SB-861 bimel.com.tr · home · http://www.bimel.com.tr/tr · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-861 bimel.com.tr · home · http://www.bimel.com.tr/tr · fetched 2026-12-23T08:55:30Z · HTTP 200
 bimel :: Anasayfa
 Aten Distribitörü
 Aten ToptancısıBimel
@@ -123,9 +123,9 @@ IP30 Endüstriyel 1-Port RS232/RS422/RS485 Serial Device Sunucu (IP30 Industrial
 1 x 100FX SC, SM/30km
 -40~75 derece C
 Ürünü İncele
-Digitus - DA-70173
-Digitus USB 2.0 RJ45 Konsol Adaptör Kablosu, FTDI FT232RNL chipset, 1.8 metre, açık mavi
-Digitus USB 2.0 to RJ45 Console Adapter Cable, FTDI FT232RNL chipset, 1.8 metre, light blue
+Digitus - DN-96207-BL-QL
+Digitus DN-96200-QL Fiber Optik Sonlandırma Kutusu için Ön Panel, Kilit Mekanizmalı, 24 x LC Duplex SC Simplex, E2000 Simplex Dikey, Siyah Renk (RAL 7035)
+Digitus Fiber Optic Splice Box Front Panel for DN-96200-QL, Quick Lock, 24 x LC Duplex SC Simplex, E2000 Simplex Vertically, 1U, Varnished Steel Sheet, Color Black (RAL 7035)
 Ürünü İncele
 Ürünler
 Bilgisayar Yan Ürünleri

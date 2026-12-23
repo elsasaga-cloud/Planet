@@ -1,4 +1,5 @@
-# SB-888 stordis.com · feed_auto · https://stordis.com/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-888 stordis.com · feed_auto · https://stordis.com/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+Tue, 22 Dec 2026 12:48:31 +0000	OcNOS 7.1: What’s New for Data Center, WAN and AI Fabrics	https://stordis.com/ocnos-7-1-whats-new/
 Tue, 22 Dec 2026 09:07:50 +0000	Open Networking for AI: 7 Takeaways from Our ScaleUp Workshop	https://stordis.com/open-networking-for-ai-scaleup/
 Fri, 13 Nov 2026 13:52:03 +0000	LPO Transceivers: New Switch2Open 800G and 1.6T Modules	https://stordis.com/lpo-transceivers/
 Tue, 10 Nov 2026 13:48:04 +0000	Enterprise SONiC by Broadcom: 7 Essential Facts	https://stordis.com/enterprise-sonic-by-broadcom/
@@ -8,4 +9,3 @@ Mon, 21 Sep 2026 13:28:39 +0000	How to Configure and Debug Layer 1 in SONiC	http
 Thu, 17 Sep 2026 13:35:41 +0000	How EVPN Multi-Site Can Extend SONiC Data Centers	https://stordis.com/evpn-multi-site/
 Mon, 24 Aug 2026 08:59:26 +0000	Leaf-Spine Architecture: A Design Guide for Modern Data Centers	https://stordis.com/leaf-spine-architecture/
 Tue, 18 Aug 2026 08:45:54 +0000	SandWork by PANTHEON.tech: Intent-Based Orchestration for SONiC Fabrics	https://stordis.com/sandwork-by-pantheon-tech/
-Wed, 29 Jul 2026 10:49:48 +0000	SONiC Switches: How Broadcom Deployed 10,000 at Scale	https://stordis.com/sonic-switches-deployment/

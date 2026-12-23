@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · home · https://digital-watchdog.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-2598 digital-watchdog.com · home · https://digital-watchdog.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Digital Watchdog | NDAA-Compliant IP Cameras, VMS & Recorders
 Products
 DW Ai
@@ -352,6 +352,12 @@ Book a Demo
 Portal
 Demo
 Search Keywords
+Scalable Surveillance,
+Simplified
+• Serverless Recording Solution
+• Al-Based Video Analytics
+• Cloud Storage Expansion
+Learn More
 Thermal detection.
 Verify in 5MP color.
 • Bispectral video security.
@@ -499,14 +505,4 @@ Product Calculator
 Accessories
 Product Selector
 Product Demos
-PRODUCTS
-IP Cameras
-IP Recorders
-UHDoC Cameras
-UHDoC Recorders
-Network Devices
-Software
-Mobile Apps
-View Catalog
-News & Events
-Events
+PRO

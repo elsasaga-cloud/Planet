@@ -1,4 +1,4 @@
-# SB-762 groundcontrol.com · home · https://www.groundcontrol.com:443/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-762 groundcontrol.com · home · https://www.groundcontrol.com:443/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Satellite IoT & Tracking | Iridium & Viasat Airtime | Ground Control
 Skip to content
 About
@@ -137,13 +137,12 @@ Taking USVs Beyond Cellular Reach
 Oshen uses satellite IoT to keep compact USVs connected far offshore, gathering data for weather forecasting, marine research and wildlife monitoring.
 Find Out More
 Latest News
+Proving Your Ship’s Position: Voyage Evidence for PSC, Sanctions and Insurance
+December 22, 2026
+GNSS spoofing can flag an innocent ship for sanctions breaches. Here are nine tests your voyage evidence must pass for insurers, sanctions investigators and PSC.
+Read More
 Ground Control Joins MDA Space
 December 15, 2026
 Ground Control and parent company CLS have joined MDA Space. Your contacts, contracts and services stay the same, now backed by more satellite expertise.
 Read More
-Where in the World is Santa?
-December 9, 2026
-From North Pole take-off to jamming over the ocean, follow Santa's sleigh as satellite IoT, LTE-M and Iridium PNT keep it connected and on course.
-Read More
-Iridium NTN Direct for Cellular IoT: Gains and Trade-offs
-November 26
+Whe

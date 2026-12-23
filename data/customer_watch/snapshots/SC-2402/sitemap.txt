@@ -1,4 +1,4 @@
-# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
 2024-10-02	https://www.sisegusa.com/catalogo
 2026-12-11	https://www.sisegusa.com/contactus
 2026-12-15	https://www.sisegusa.com/home
@@ -77,8 +77,8 @@
 	https://www.sisegusa.com/shop/hw-ap266-access-point-wifi-6-de-pared-ax3000-huawei-10062
 	https://www.sisegusa.com/shop/hw-ap361h-access-point-wifi-6-de-techo-ax1800-huawei-10627
 	https://www.sisegusa.com/shop/hw-ap361-access-point-wifi-6-de-techo-ax1800-huawei-10063
-	https://www.sisegusa.com/shop/hw-ap362e-access-point-wifi-6-de-techo-ax3000-huawei-10065
 	https://www.sisegusa.com/shop/hw-ap362h-access-point-wifi-6-de-techo-ax3000-huawei-10464
+	https://www.sisegusa.com/shop/hw-ap362e-access-point-wifi-6-de-techo-ax3000-huawei-10065
 	https://www.sisegusa.com/shop/hw-ap761-access-point-wifi-6-exterior-ax1800-huawei-10070
 	https://www.sisegusa.com/shop/hw-ap673-access-point-wifi-7-alta-densidad-de-techo-13-66gbps-doble-banda-huawei-10466
 	https://www.sisegusa.com/shop/hw-ap371-access-point-wifi-7-de-techo-3-57gbps-doble-banda-huawei-10465

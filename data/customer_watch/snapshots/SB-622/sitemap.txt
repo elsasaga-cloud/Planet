@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-22	https://market-telecom.kz/blog
+2026-12-23	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -65,10 +65,12 @@
 2026-11-09	https://market-telecom.kz/airc
 2026-12-15	https://market-telecom.kz/equip
 2026-11-09	https://market-telecom.kz/pc-config
-2026-11-09	https://market-telecom.kz/entry-control
+2026-12-22	https://market-telecom.kz/entry-control
 2026-11-09	https://market-telecom.kz/fire-alarm
 2026-11-09	https://market-telecom.kz/video-for-shop
 2026-12-21	https://market-telecom.kz/call-records
+2026-12-23	https://market-telecom.kz/conference
+2026-12-23	https://market-telecom.kz/telefoniya-dlya-klinik
 2026-12-18	https://market-telecom.kz/blog/raschet-turniketov
 2026-12-17	https://market-telecom.kz/blog/kak-pravilno-prolozhit-vituyu-paru-na-ulitse-po-fasadu-vozduhu-i-v-zemle
 2026-12-02	https://market-telecom.kz/blog/antivirus-dlya-ofisa-chem-otlichaetsya-zaschita-otdelnyh-pk-ot-korporativnogo-resheniya
@@ -186,7 +188,7 @@
 2025-11-27	https://market-telecom.kz/blog/racii-building
 2026-12-10	https://market-telecom.kz/blog/switch-100-1000
 2026-12-12	https://market-telecom.kz/blog/rabota-ups
-2025-09-09	https://market-telecom.kz/blog/softwareucm
+2026-12-23	https://market-telecom.kz/blog/softwareucm
 2025-11-20	https://market-telecom.kz/blog/4k-switch-poe
 2025-08-29	https://market-telecom.kz/news/grandstream-com
 2025-09-09	https://market-telecom.kz/blog/mikrotik-hex-2024
@@ -199,17 +201,16 @@
 2025-09-09	https://market-telecom.kz/blog/extension-ats
 2026-12-03	https://market-telecom.kz/blog/wi-fi-7-2
 2026-04-25	https://market-telecom.kz/blog/mark-mikrotik
-2025-09-09	https://market-telecom.kz/blog/conference-business
+2026-12-23	https://market-telecom.kz/blog/conference-business
 2025-01-06	https://market-telecom.kz/news/avantage-huawei
 2025-09-09	https://market-telecom.kz/blog/vybor-camery
 2026-11-09	https://market-telecom.kz/news/avantage-hikvision
 2026-12-02	https://market-telecom.kz/blog/openvpn
 2026-12-04	https://market-telecom.kz/news/wp816-hotel
-2025-09-02	https://market-telecom.kz/blog/virt-number
+2026-12-23	https://market-telecom.kz/blog/virt-number
 2025-09-03	https://market-telecom.kz/blog/quality-voice
 2025-01-27	https://market-telecom.kz/news/gcc6000-grandstream
 2024-12-12	https://market-telecom.kz/blog/jabra-evolve2-buds-tx
 2024-11-08	https://market-telecom.kz/news/jabra-ai
 2025-12-08	https://market-telecom.kz/news/grandstream-ghp630w-i-ghp631w
-2025-09-04	https://market-telecom.kz/blog/data-storage-systems
-2025-09-09	https://market-telecom.kz/blog/vid
+

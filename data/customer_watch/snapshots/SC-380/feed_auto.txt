@@ -1,4 +1,12 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+Wed, 23 Dec 2026 08:41:40 GMT	AI 감지부터 무료 클라우드까지… 구독료 부담 낮춘 ipTIME 홈캠 6종	https://iptime.com/notices/28140
+Wed, 23 Dec 2026 08:41:36 GMT	'Wi-Fi 7 대중화' 앞당긴 ipTIME...증폭기부터 10Gbps 최상위까지 라인업 확대	https://iptime.com/notices/28139
+Wed, 23 Dec 2026 08:41:32 GMT	"2만 원대로 우리 집 지킴이"…아이피타임 스마트 홈캠 'C300E' 써보니	https://iptime.com/notices/28138
+Wed, 23 Dec 2026 08:35:28 GMT	2.5G WAN 탑재한 실속형 Wi-Fi 7 유무선 공유기, 이에프엠네트웍스 ipTIME BE5100plus [연중기획-IT트렌드 캐처]	https://iptime.com/notices/28137
+Wed, 23 Dec 2026 08:35:24 GMT	아이피타임 UC2HDMI-8K [써보니] 노트북, 큰 화면으로 쓰는 방법	https://iptime.com/notices/28136
+Wed, 23 Dec 2026 08:35:20 GMT	300만 화소 아이피타임 C300E 홈캠 [써보니] 지켜보는 카메라, 믿고 설치할 수 있을까?	https://iptime.com/notices/28135
+Wed, 23 Dec 2026 08:35:16 GMT	[리뷰] 넓게 보고 부담 줄인 실속형 IP 카메라, ipTIME C300E	https://iptime.com/notices/28134
+Wed, 23 Dec 2026 08:35:12 GMT	[프리뷰] 스마트홈 시대 실속형 와이파이 확장기, ipTIME Extender-N300E	https://iptime.com/notices/28133
 Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/notices/28102
 Fri, 18 Dec 2026 00:43:14 GMT	[펌웨어] ipTIME Extender BE3600Q/Ring BE3600/Ring BE3600+ 펌웨어 16.02.0 배포	https://iptime.com/support/downloads/28101
 Thu, 17 Dec 2026 00:51:55 GMT	[펌웨어] ipTIME NAS400plus/ NAS200plus/ NAS400/ NAS200 펌웨어 1.1.22 배포	https://iptime.com/notices/28060
@@ -41,11 +49,3 @@ Wed, 25 Nov 2026 02:03:51 GMT	[ipTIME 공유기] 전원이 켜지지 않거나 L
 Wed, 25 Nov 2026 01:55:00 GMT	[ipTIME 공유기] 인터넷 전화(070)·POS·카드단말기가 안 되거나 끊길 때	https://iptime.com/support/faq/28021
 Wed, 25 Nov 2026 01:42:56 GMT	[ipTIME 공유기] 케이블 인터넷에 공유기를 새로 연결했는데 인터넷이 안 될 때	https://iptime.com/support/faq/28020
 Wed, 25 Nov 2026 01:42:56 GMT	[ipTIME 공유기] 유선 인터넷이 자주 끊길 때	https://iptime.com/support/faq/28019
-Wed, 25 Nov 2026 01:42:56 GMT	[ipTIME 공유기] 와이파이 이름(SSID)이 검색되지 않을 때	https://iptime.com/support/faq/28018
-Tue, 24 Nov 2026 04:50:52 GMT	2만 원대에 300만 화소·무료 클라우드까지…ipTIME, 가성비 홈캠 ‘C300E’ 출시	https://iptime.com/notices/28017
-Tue, 24 Nov 2026 01:58:31 GMT	ipTIME, 이지 메시(Easy Mesh) 지원 기가비트 4포트 유선 공유기 ‘ipTIME T6004’ 출시	https://iptime.com/notices/28016
-Tue, 24 Nov 2026 01:56:25 GMT	이에프엠네트웍스, N300급 보급형 와이파이 확장기 'ipTIME Extender-N300E' 출시	https://iptime.com/notices/28015
-Tue, 24 Nov 2026 01:54:40 GMT	USB-A/C 겸용으로 활용성 높인 USB 허브 ipTIME U1003CA	https://iptime.com/notices/28014
-Tue, 24 Nov 2026 01:52:21 GMT	새로운 플랫형 디자인의 BE5100 지원 와이파이7 유무선 공유기, EFM 아이피타임 BE5100plus	https://iptime.com/notices/28013
-Tue, 24 Nov 2026 01:38:01 GMT	ipTIME C300E 공식몰 특가 이벤트!	https://iptime.com/notices/28012
-Tue, 24 Nov 2026 00:59:39 GMT	[IP 카메라] C300E 사용설명서	https://iptime.com/support/downloads/28011

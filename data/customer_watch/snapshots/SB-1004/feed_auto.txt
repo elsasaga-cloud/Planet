@@ -1,4 +1,6 @@
-# SB-1004 arpeo.pl · feed_auto · https://arpeo.pl/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1004 arpeo.pl · feed_auto · https://arpeo.pl/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+Wed, 23 Dec 2026 07:29:34 +0000	IP54, IP65, IP66 czy IP68 – jak dobrać stopień ochrony przepustów kablowych?	https://arpeo.pl/ip54-ip65-ip66-czy-ip68-jak-dobrac-stopien-ochrony-przepustow-kablowych/
+Wed, 23 Dec 2026 07:23:54 +0000	Jak chronić przewody elektryczne w maszynach narażonych na drgania?	https://arpeo.pl/jak-chronic-przewody-elektryczne-w-maszynach-narazonych-na-drgania/
 Thu, 29 Oct 2026 09:19:33 +0000	Jak dobrać dławnicę kablową? Najważniejsze parametry i rodzaje	https://arpeo.pl/jak-dobrac-dlawnice-kablowa-najwazniejsze-parametry-i-rodzaje/
 Thu, 29 Oct 2026 09:18:08 +0000	Filtr przeciwzakłóceniowy EMC – jak działa i kiedy należy go stosować?	https://arpeo.pl/filtr-przeciwzakloceniowy-emc-jak-dziala-i-kiedy-nalezy-go-stosowac/
 Thu, 06 Aug 2026 13:08:36 +0000	Jak chronić przewody w automatyce?	https://arpeo.pl/jak-chronic-przewody-w-automatyce/
@@ -7,5 +9,3 @@ Thu, 06 Aug 2026 12:41:19 +0000	Zastosowania zacisków ekranujących EMC	https:/
 Thu, 06 Aug 2026 12:26:27 +0000	Jak poprawnie łączyć stalowe rury elektroinstalacyjne?	https://arpeo.pl/jak-poprawnie-laczyc-stalowe-rury-elektroinstalacyjne/
 Tue, 07 Jul 2026 07:10:42 +0000	Kiedy stosować rury karbowane?	https://arpeo.pl/kiedy-stosowac-rury-karbowane/
 Tue, 07 Jul 2026 07:06:06 +0000	Jaki peszel wybrać do istniejących instalacji elektrycznych?	https://arpeo.pl/jaki-peszel-wybrac-do-istniejacych-instalacji-elektrycznych/
-Fri, 03 Apr 2026 14:25:46 +0000	Peszle metalowe – zastosowania	https://arpeo.pl/peszle-metalowe-zastosowania/
-Fri, 03 Apr 2026 14:17:56 +0000	Złącza miedziane elastyczne – jakie wybrać?	https://arpeo.pl/zlacza-miedziane-elastyczne-jakie-wybrac/

@@ -1,4 +1,4 @@
-# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-22T09:13:55Z · HTTP 200
+# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-23T08:55:30Z · HTTP 200
 Alarmsysteem kopen? 20+ Jaar expertise in Premium Beveiliging
 Enable or disable accessibility mode (a)
 Go to the homepage (h)
@@ -251,7 +251,7 @@ Outside
 Inside
 21
 years of experience
-233,772
+233,822
 homes and businesses secured
 4.57 / 5
 on Trusted Shops
@@ -325,15 +325,15 @@ Product finder
 Our recommendation
 Ajax Systems Alarm System Kit 1 Wireless (White)
 The keypad lets you arm and disarm the system without a phone. The hub needs a power socket and a network cable.
-$446.00 USD
+$445.00 USD
 View product
 Dahua Airshield ART-ARC3800H-03-W2(868) Wireless Alarm Kit Hub 2 with Wi-Fi/LAN
 Use the remote to arm and disarm your alarm. Connect the hub via Wi-Fi or a network cable.
-$289.00 USD
+$288.00 USD
 View product
 Hikvision DS-PWA96-KIT-WE AxPro starter kit 4G LAN Wifi
 Use the app or the remote to control your alarm. With a compatible SIM card, the hub can also connect over 4G.
-$542.00 USD
+$541.00 USD
 View product
 Let’s find another option
 We can’t show a matching product right now. Ask our team for an alternative.
@@ -343,7 +343,7 @@ $76.00 USD
 View product
 Hikvision DS-2CD2387G3-LI2UY, 8MP 4K Turret, ColorVu 3.0, Anti-corrosion and Dual-Mic
 One network cable can carry power and video. You’ll need a powered network port at the other end, also called PoE.
-$307.00 USD
+$306.00 USD
 View product
 Eufy SoloCam S340 WiFi camera with PTZ and Dual Lens + Solar
 The solar panel charges the battery. Pick a sunny spot with a reliable 2.4 GHz Wi-Fi signal.
@@ -351,7 +351,7 @@ $181.00 USD
 View product
 Hikvision Set 2x Turret 8MP + Recorder & Cabling
 Connect both cameras to one recorder. You’ll need a separate compatible hard drive to store recordings.
-$763.00 USD
+$762.00 USD
 View product
 Reolink D340W Smart 2K+ WiFi Video doorbell with separate bell
 The doorbell uses existing wiring for power and Wi-Fi for video. Check that the transformer supplies 12 to 24 volts AC.
@@ -397,33 +397,33 @@ Hikvision
 DS-2CD2387G2H-LIU ColorVu Hybrid Turret 8MP/4K Black
 4.78 (9)
 Delivery time 1-2 working days
-$289.00 $289.00 -16%
+$288.00 $288.00 -16%
 -16%
 $243.00 $243.00 Incl. VAT Excl. VAT
 The DS-2CD2387G2H-LIU hybrid ColorVu black AcuSense infrared camera from Hikvision - the epitome of advanced surveillance technology that brings a new dimension to security. Combining the power of color imaging, intelligent detection and infrared capabilities, this advanced camera delivers unparalleled...
 Add to Cart
 Sale
--39%
+-38%
 Add to Cart
 Ajax Systems
 DoorProtect Magnetic Contact Wireless
 4.97 (36)
 Delivery time 1-2 working days
-$56.00 $56.00 -39%
--39%
+$55.00 $55.00 -38%
+-38%
 $34.00 $34.00 Incl. VAT Excl. VAT
 The AJAX door/window sensor is perfect as an addition to your alarm system, a few of these detectors in the right places are a perfect addition to the base of motion detectors!The contact can be placed on most doors and...
 Add to Cart
 Sale
--39%
+-40%
 Add to Cart
 Ajax Systems
 FireProtect 2 RB (Heat/Fire) replaceable batteries, White
 4.78 (9)
 Delivery time 1-2 working days
-$123.00 $123.00 -39%
--39%
-$75.00 $75.00 Incl. VAT Excl. VAT
+$123.00 $123.00 -40%
+-40%
+$74.00 $74.00 Incl. VAT Excl. VAT
 FireProtect 2 is a new detector for fire detection. Externally, the sensor has two thermistors that detect a temperature rise as well as smoke. The AJAX FireProtect 2 RB (Heat/Fire) - Advanced dual-mode fire detection Ensure the utmost safety of...
 Add to Cart
 Sale

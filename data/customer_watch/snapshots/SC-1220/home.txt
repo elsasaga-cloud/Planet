@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Tilaa viimeistään 18.12. klo 12 mennessä, niin tilauksesi ehtii jouluksi perille. Koskee noutovarastossa olevia tuotteita. Pikkupaketilla viimeinen tilauspäivä on 16.12.
 Soita meille
@@ -50,17 +50,19 @@ Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittare
 Uusimmat tuotteet
 Tee löytöjä uutuuksissa
 Katso kaikki
-Uni-Trend UT-C05A – Hauenleukaliitinpari (M4)
-SKU: UT-C05A Tilattavissa, toimitusaika-arvio 4-10 päivää
-6,14 € ALV. 25.5%
+Tecnoware S.r.l.
+Tecnoware UPS EXA PLUS 1600 – 1600 VA / 1120 W siniaalto-UPS
+SKU: UPS-EXA1600 Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
+800,63 € ALV. 25.5%
 Suositut brändit
 Tuotemerkit
 Viikon suosituimmat
 Eniten ostetut tuotteet
 Katso kaikki
-Digitaalinen termostaatti / paneelimittari 230Vac NTC
-SKU: STC-1000-230V (1-4 arkipäivässä)
-12,05 € ALV. 25.5%
+Velleman
+Stereokuuntelulaite *
+SKU: MK136 (1-4 arkipäivässä)
+16,00 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja

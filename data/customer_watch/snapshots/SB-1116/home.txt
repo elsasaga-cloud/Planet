@@ -1,4 +1,4 @@
-# SB-1116 Litech (Pvt) Ltd · home · https://litech.com.pk/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1116 Litech (Pvt) Ltd · home · https://litech.com.pk/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Litech Pakistan | Fibre Optic Cables & Accessories
 Skip to content
 Fibre optic and networking products in Pakistan. Orders and enquiries: WhatsApp +92 313 7776766
@@ -78,31 +78,21 @@ Cart
 0 items
 Litech optical fibre cables, made in Pakistan
 Engineered layer by layer .
-Pick a cable. Drag to turn it, tap a numbered point to look inside, or tap the cable to fire the laser.
-1 CLT
-2 Duct
-3 Aerial Fig-8
-4 Direct Buried
-5 ADSS Single Jacket
-6 ADSS Double Jacket
-7 Round Drop
-8 Flat Drop
-9 G.657 Drop
-Loading 3D view
-The 3D view could not load on this device. The layer guide still works.
+Pick a cable. Drag to turn it all the way round, tap a numbered point to look closely at a layer, or fire the laser.
+Duct Direct Buried Aerial Fig-8 Armoured Fig-8 ADSS Single Jacket ADSS Double Jacket Micro Duct Triple Jacket Anti-Rodent CLT Round Drop Flat Drop G.657 FTTH Drop Cat 6
+Loading the cable
+The 360° view could not load on this device. Please choose a cable above.
+← Whole cable
 Fire the laser
-Explode view
-Illustration based on the datasheet cross-section · not to scale
-Cable 1 of 9
-Single Mode G.652.D CLT Type Optical Fiber Cable
-Central loose tube with 12 fibres, as drawn in the datasheet
+Turn 360°
+Illustration based on the data sheet cross-section · not to scale
+Litech cables
+14 cables, one standard of quality
 Pick a layer to see what it is made of and what it does.
-2F–24F Fibre count
-1000 N Maximum tensile load
-500 N/100 mm Crush resistance
-−20 to +70 °C Temperature range
+Cut face
 Shop this cable →
 Get a quote on WhatsApp
+Data sheet (PDF)
 Litech Pakistan (Private) Limited · Made in Pakistan · ISO 9001:2015 certified · Free delivery across Pakistan
 Free delivery across Pakistan 5–7 working days
 14-day returns Unused, original packaging
@@ -112,6 +102,9 @@ Mon–Fri 10 AM–5 PM
 Shop by category
 New Arrivals
 View All
+Litech
+Single Mode Armoured Fig-8 Aerial Optical Fiber Cable
+Price on request
 Litech
 Cat 6 23 AWG Litech 305 Meters
 Price on request

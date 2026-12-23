@@ -1,4 +1,5 @@
-# SC-493 idisglobal.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCouA4so9vuye0_zx5EL6hag · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-493 idisglobal.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCouA4so9vuye0_zx5EL6hag · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-23T06:17:29+00:00	2026 Merry Christmas from IDIS	https://www.youtube.com/shorts/hRnP1SNIBzc
 2026-12-22T08:09:49+00:00	How IDIS Elevates Casino Surveillance | BEGE Expo 2026 Interview	https://www.youtube.com/watch?v=as6c-yqjG18
 2026-10-18T16:33:22+00:00	APTA 2026 Day 3 | Thank You from IDIS Americas Transit	https://www.youtube.com/watch?v=STTmgqf_8ew
 2026-10-18T16:30:11+00:00	APTA 2026 Day 2 | Connecting with the Transit Industry	https://www.youtube.com/watch?v=RqtJynw6BYo
@@ -13,4 +14,3 @@
 2026-05-12T01:17:57+00:00	IDIS 20MP AI Multi-directional Camera	https://www.youtube.com/watch?v=G7vGMc4Z2os
 2026-05-12T00:58:49+00:00	IDIS EDGE AI PLUS PTZ Camera	https://www.youtube.com/watch?v=plhOlm-g-so
 2026-05-06T21:18:14+00:00	IDIS Retail Solutions ISC West 2026	https://www.youtube.com/watch?v=U32vpyeLFQU
-2026-05-06T20:43:44+00:00	IDIS Education Solutions ISC West 2026	https://www.youtube.com/watch?v=L1MLTO4_N3w

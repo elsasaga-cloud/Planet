@@ -1,4 +1,4 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 oeMarket.com
 Top
 My products
@@ -72,11 +72,11 @@ Welcome Guest! Would you like to log yourself in ? Or would you prefer to create
 Additional Price Break Discount at Checkout
 5% instant price break discount is offered automatically during your checkout, if your order amount is greater than USD1000. This discount increases to 6% and 7% , if your order amount is greater than USD5000 or USD10,000 respectively.
 Please proceed to the last page of online checkout process and you will see the discount applied to your total amount. These discounts are in-addtion to any price discount or special prices offered on our website. Higher discount is available for special large orders. Please enquire direclty (sales@oemarket.com).
-Special Prices from now to June 1st, 2026 :
-1. Visual Fiber Fault Finder - 10mW, 650nm , USD69.99 per unit
-2. Handheld Optical Power Meter - General Model , USD168.00 per unit
+Special Prices from now to June 1st, 2027 :
+1. Optical Fiber Circulator - 1310,1550nm , USD109.00 per unit
+2. Polarization Beam Combiner or Splitter - 1310/1480/1550/1064nm , from USD269.00 per unit
 3. Single Mode Optical Couplers - 5W CW Power Handling , from USD63.99 per unit
-4. Polarization Maintaining Optical Couplers - fused fiber or filter type , from USD239.00 per unit
+4. Polarization Maintaining Optical Couplers - fused fiber or filter type , from USD229.00 per unit
 New
 Featured
 Popular
@@ -94,71 +94,69 @@ Single Mode Optical Fiber Patch Cord - G657 Fiber
 ITU.T G 657 fibers are co...
 Price: US$7.59
 Add to Cart Details
--11%
-1550nm DFB MQW Laser Diode - Butterfly Package
-This multi-quantum well (MQW) DFB laser diode is a high performan...
-Price: US$560.00 US$499.00
+-18%
+Polarization Maintaining (PM) Optical Coupler
+Polarization maintaining couplers (PMC) combine or split the inco...
+Price: US$279.00 US$229.00
 Add to Cart Details
-DWDM Single Channel Add/Drop Device
-This single channel DWDM add/drop device is a three-port multiple...
-Price: US$99.00
+-18%
+APD-TIA InGaAs Detector Module - 1.25Gbps, 2.5Gbps or 10Gbps, Pigtailed or Receptacle
+This photodetector module integrates an InGaAs avalanche photodio...
+Price: US$79.00 US$64.90
 Add to Cart Details
--11%
-1x3 1x4 3x3 Single Mode Wideband Optical Coupler
-1x3 and 1x4 single mode monolithic star couplers have compact pac...
-Price: US$44.99 US$39.99
+GaAs PIN Photodiode - 850nm
+This GaAs PIN photodiode is for detection of optical signal at 85...
+Price: US$48.99
 Add to Cart Details
-Polarization Maintaining PM Optical Circulator - 4 Ports
--11%
-Price: US$539.00 US$479.00
+Optical Power Monitor with Integrated Tap Coupler
+Price: US$105.90
 Add to Cart Details
-Triplexer Transceiver Assembly - 1.25Gbps
-Price: US$249.00
+1x4 Fiber Optical Switch
+Price: US$790.00
 Add to Cart Details
-10GHz or 20Ghz InGaAs PIN Photodiode - Coaxial Pigtailed or Receptacle
--10%
-Price: US$59.90 US$53.95
+635 or 650nm Laser Diode
+-14%
+Price: US$48.90 US$41.95
 Add to Cart Details
 See all Popular
 Single Mode Optical Fiber Patch Cord - HI1060 or HI780 Fiber
 -12%
 Price: US$25.00 US$21.90
 Add to Cart Details
-Polarization Maintaining Isolator - 1064nm
+Optical Fiber Circulator - Multimode Fiber
 -16%
-Price: US$309.00 US$259.00
+Price: US$549.00 US$459.00
 Add to Cart Details
-WDM coupler for Raman Amplification - 1445/1550nm
--8%
-Price: US$119.00 US$109.00
+Optical Fiber Isolators - 2 in 1
+-15%
+Price: US$129.00 US$109.99
 Add to Cart Details
 See all Specials
-Opto-Mechanical Optical Fiber Switch Module - 1xN
--18%
-MEMS stands for Micro-Electro-Mechanical Systems.
-MEMS techno ...
-1310nm or 1550nm FP Laser - Coaxial Pigtail
--7%
-The \"FP\" stands for Fabry-Perot.
-Fabry-Perot laser diode has ...
-1310nm or 1550nm DFB Laser - Coaxial Pigtail
--20%
-\"DFB\" here means distributed feedback.
-DFB laser diode is an ...
+10Gb/s Surface-Mount PIN/TIA Detector
+10Gbps PIN-TIA has important role in today\'s ever growing fast o ...
+ASE Light Source - C+L Bands
+This instrument is a solid-built and very robust bench top produc ...
+Fiber Optical Mux Demux Module - DWDM 100GHz
+-9%
+DWDM stands for dense wavelength division multiplexing.
+WDM is ...
+980nm Pump Laser Diode Protection Filter
+-12%
+980nm laser diode is probably the most expensive component in an ...
 Multimode Optical Fiber - 62.5/125 or 50/125
 Compared to single mode optical fiber, multimode optical fiber ha ...
+1x2/2x2 Single Mode Wideband Optical Couplers
+-18%
+Fused fiber couplers
+Fused fiber coupler is one of the lowest- ...
 10GHz Bandwidth PIN Photodetector
 High speed PIN photodiodes
 To reduce the response time of a ph ...
+Optical Fiber Bragg Gratings
+-23%
+Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
 Silicon Photodiode - 650nm
 Silicon photodiode is made from a single crystal Si wafer. The ba ...
-1610nm Laser and 1550nm PIN Diode Assembly for PON
-1550nm PIN photodiode and 1610nm laser diode assembly is often us ...
-WDM Coupler 980/1550nm - Fused Fiber
--6%
-Corning's HI 1060 Flex fiber was specially designed to make fused ...
-ASE Light Source - C+L Bands
-This instrument is a solid-built and very robust bench top produc ...
 1310nm DFB MQW Laser - High Power Analog Module
 -7%
 MQW stands for Multi-Quantum Well.

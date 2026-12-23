@@ -1,4 +1,4 @@
-# SB-689 tiscontrol.com · home · https://www.tiscontrol.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-689 tiscontrol.com · home · https://www.tiscontrol.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Smart Home Automation | Hotel Automation System | TIS
 Products
 TIS Dehumidifier
@@ -597,5 +597,6 @@ Design your project
 Blogs
 Copyright © 2026 TIS All Rights Reserved
 Top
-We use cookies to personalize content, customize and analyze advertising and ensure the safe use of the site. By clicking or navigating this site, you consent to the collection of information at www.tiscontrol.com and beyond using cookies. More information is available in our Privacy Policy
-OK
+We use cookies to personalize content, measure advertising, analyze site traffic and ensure the safe use of the site. Essential cookies are always active. With your consent we also use analytics and advertising cookies (such as Google Analytics and Meta Pixel). More information is available in our Privacy Policy
+Accept
+Reject

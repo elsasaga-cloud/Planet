@@ -1,6 +1,6 @@
-# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
-2026-12-22	https://www.streakwave.com/
-2026-12-22	https://www.streakwave.com/contact
+# SC-2418 streakwave.com · sitemap · https://www.streakwave.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-23	https://www.streakwave.com/
+2026-12-23	https://www.streakwave.com/contact
 2026-08-06	https://www.streakwave.com/promotions
 2026-11-19	https://www.streakwave.com/all-products
 2026-07-28	https://www.streakwave.com/ubiquiti-enterprise
@@ -136,10 +136,12 @@
 2026-09-02	https://www.streakwave.com/yealink
 2026-01-20	https://www.streakwave.com/yeastar
 2026-09-23	https://www.streakwave.com/zyxel
+2026-12-22	https://www.streakwave.com/10-line-professional-cordless-carrier-grade-ip-phone
 2026-12-21	https://www.streakwave.com/gwn7671-wall-mounted-dual-band-wi-fi-7-access-point
 2026-12-16	https://www.streakwave.com/mimosa-b-mount-mounting-bracket-for-b5-and-b6x
 2026-12-16	https://www.streakwave.com/mimosa-100-00130-j-mount-xl-28in-j-mount-xl-w-2-supporting-arms
 2026-12-21	https://www.streakwave.com/g3-elevator-starter-kit
+2026-12-22	https://www.streakwave.com/ecw560-wi-fi-7-cloud-managed-outdoor-ap
 2026-12-21	https://www.streakwave.com/remotepro-off-grid-solar-power-system-1224v-400w
 2026-12-10	https://www.streakwave.com/rs232-db9-to-screw-lock-usb-type-a-extensibitliy-cable
 2026-12-09	https://www.streakwave.com/grandstream-gra-gwn7674lr-lite-2x4x4-tri-band-wifi-7-outdoor-ap-1x10-gbe-1x10gig-sfp
@@ -187,5 +189,4 @@
 2026-12-04	https://www.streakwave.com/airspan-ar-450v4x4bhsm-1-6ghz-450v-4x4-bh-sm-all-risks-adv-replacement-1yr
 2026-12-04	https://www.streakwave.com/airspan-ar-450v4x4iap-1-6ghz-pmp-450v-integrated-ap-all-risks-adv-replacement-1yr
 2026-12-05	https://www.streakwave.com/airspan-c000000l190a-cnwave-alignment-tube
-2026-12-04	https://www.streakwave.com/airspan-ar-450v4x4bhsm-0-6ghz-450v-4x4-bh-sm-upgrade-all-risks-adv
-2026-12-04	https://www.streakwave.com/airspan-ew-e2cnwv3000-ww-cnwave-v3000-exte
+2026-12-04	https

@@ -1,4 +1,5 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-22T16:37:21+00:00	WECON PLC Editor2 | Compact vs Platform PLC เขียนโปรแกรมต่างกันยังไง?	https://www.youtube.com/watch?v=qIwm9MinVHU
 2026-12-19T10:03:59+00:00	HMI WECON Tutorial EP33 | สร้าง Dropdown List เลือกสูตรและส่งค่าให้ PLC ใน PI Studio	https://www.youtube.com/watch?v=TYsSsbeMJFg
 2026-12-19T09:48:09+00:00	HMI WECON Tutorial EP32 | สร้าง Pie Chart แสดงสัดส่วนข้อมูลเป็นเปอร์เซ็นต์ใน PI Studio	https://www.youtube.com/watch?v=8HtCfiAn-DE
 2026-12-19T09:25:49+00:00	HMI WECON Tutorial EP31 | สร้าง Bar Chart แสดงระดับน้ำและอุณหภูมิใน PI Studio	https://www.youtube.com/watch?v=nGK2zQhfV2w
@@ -13,4 +14,3 @@
 2026-11-27T14:32:30+00:00	UNBOX WECON WS2105 | Touch Monitor ที่ออกแบบมาใช้งานคู่กับ V-Box RH Series	https://www.youtube.com/watch?v=OhDvpEVW2cA
 2026-11-23T17:19:35+00:00	METALEX 2026 Highlights | 4 Days with ESO TECH × WECON	https://www.youtube.com/shorts/R84p5mNItoI
 2026-11-18T14:54:12+00:00	METALEX 2026 | บูธ ESO TECH อยู่ตรงไหน? พาเดินไป Booth 9E44 ใกล้ EH99	https://www.youtube.com/shorts/ForpiG7bYRY
-2026-11-11T13:04:30+00:00	แกะกล่อง WECON INVERTER VC SERIES | รีวิวตัวเครื่องและฟังก์ชันควบคุมมอเตอร์	https://www.youtube.com/watch?v=FYpdBsSP0pc

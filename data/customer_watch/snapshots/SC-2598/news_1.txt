@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-2598 digital-watchdog.com · news_1 · https://digital-watchdog.com/dw-blog/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Digital Watchdog Blog | Video Surveillance Insights
 Products
 DW Ai
@@ -359,6 +359,10 @@ Blogs
 2025
 2024
 2023
+12/22/2026
+The Case of the Missing Cookies: A DW Christmas Crossword
+The plate is empty. The cameras were rolling. Solve eight Digital Watchdog clues and use the circled letters to identify the cookie culprit.Open the printable crossword (PDF) Merry Christmas from all of us at Digital Watchdog! We’ll close at 12 noon Pacific on Christmas Eve, and be back in ou [...]
+Posted by: Mark Espenschied in Promotional
 12/21/2026
 When a Camera Goes Offline, Who Knows?
 A documented response plan helps teams investigate camera outages and confirm that video has been restored.A camera can stop sending video at the worst possible time, but the failure may not be obvious to the people who rely on it. A loose cable, a network interruption, maintenance or a power [...]
@@ -386,8 +390,4 @@ Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vert
 11/30/2026
 Could Your Airport Team Hand Off the Right Video?
 A useful video handoff starts with clear camera names, aligned timestamps and a tested way to share the relevant clip.A traveler reports that a bag went missing somewhere between the ticketing hall and the curb. They remember roughly when, but not where they last saw it. The first officer can [...]
-Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Markets
-11/25/2026
-What Should You Recheck When a Construction Site Changes?
-When the delivery gate moves, reframe the camera and verify the new lane in playback.The delivery gate moves on Friday. On Monday, the camera still shows the old entrance, while trucks are coming in through a lane just outside the frame. The system is working. It’s watching the wrong place.A [...]
-Posted by: Mark Espenschied in Education
+Posted by: Mark Espenschied in Educational, Technology, Thought Leadership, Vertical Mark

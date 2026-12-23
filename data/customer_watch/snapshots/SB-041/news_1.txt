@@ -1,4 +1,4 @@
-# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-041 Telcam Fire&securoty Ltd · news_1 · https://telcam.co.uk/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
 Security guides for fire and CCTV | Telcam
 0208 840 2111 Open 24 hours, 365 days a year
 Home
@@ -170,41 +170,41 @@ Security Gates & Automation
 When to Install Security Gates for Your Home or Business
 Security gates can provide an effective barrier against unauthorised access, protecting people, property and assets. Installing security gates can be a worthwhile investment for homeowners and businesses alike, but when is the right time to do so?
 Read More →
-Security Doors & Windows
-Fitting Security Doors for Enhanced Protection
-Learn how to install security doors to protect your home or business from potential threats. Our expert guide covers the key considerations and best practices for a secure installation.
-Read More →
 Security Bollards
 What are Security Bollards and How Do They Work?
 Security bollards are a type of physical barrier used to control vehicle access and protect driveways, premises and pedestrians. They can be fixed, telescopic or automatic and are an effective way to prevent unauthorised access to a property.
+Read More →
+Security Doors & Windows
+Fitting Security Doors for Enhanced Protection
+Learn how to install security doors to protect your home or business from potential threats. Our expert guide covers the key considerations and best practices for a secure installation.
 Read More →
 PAT Testing
 Understanding PAT Testing Requirements for Your Business
 Portable appliance testing is a crucial aspect of maintaining a safe working environment. It involves checking electrical equipment to ensure it is safe to use and complies with UK regulations.
 Read More →
-Network Cabling
-Why Office Network Cabling Matters
-A reliable office network cabling system is essential for businesses to operate efficiently. It provides a fast and secure connection to the internet, allowing employees to communicate and share data effectively. In this article, we will explore the importance of office network cabling and how to choose the right system for your business.
-Read More →
 Mesh Networking
 Why Mesh WiFi for Offices?
 Mesh WiFi provides reliable and fast internet connectivity for offices, ensuring seamless communication and productivity. Learn how to choose and install a mesh WiFi system for your business.
+Read More →
+Network Cabling
+Why Office Network Cabling Matters
+A reliable office network cabling system is essential for businesses to operate efficiently. It provides a fast and secure connection to the internet, allowing employees to communicate and share data effectively. In this article, we will explore the importance of office network cabling and how to choose the right system for your business.
 Read More →
 Intruder Alarms
 A Guide to Fitting an Intruder Alarm
 Intruder alarm systems can provide peace of mind and protection for your home or business. This guide will walk you through the process of fitting an intruder alarm, including choosing the right system, installation, and maintenance.
 Read More →
-Home Security
-Reviewing Home Security Checklists
-Reviewing your home security is essential to ensure your property and loved ones are protected. Find out when to review your home security and how to improve it with comprehensive checklists.
+Fire Protection
+Conducting Fire Protection Surveys for Businesses
+Learn how to conduct a fire protection survey to ensure your business premises are safe and compliant with UK fire safety regulations.
 Read More →
 Guest WiFi Solutions
 Giving Guests Secure WiFi: A Guide for Hospitality Operators
 Providing secure and reliable WiFi for guests is essential for hotels, offices, and retail venues. This guide explains how to set up a secure guest WiFi network, including network isolation and portal options.
 Read More →
-Fire Protection
-Conducting Fire Protection Surveys for Businesses
-Learn how to conduct a fire protection survey to ensure your business premises are safe and compliant with UK fire safety regulations.
+Home Security
+Reviewing Home Security Checklists
+Reviewing your home security is essential to ensure your property and loved ones are protected. Find out when to review your home security and how to improve it with comprehensive checklists.
 Read More →
 Fire Extinguishers
 Why Choose The Right Fire Extinguisher
@@ -214,25 +214,25 @@ Fire Alarm Solutions
 A Guide to Fire Alarm Installation
 Fire alarm systems are a crucial part of any building's safety features, providing early warning of a fire and helping to prevent damage and loss of life. In this article, we will explore the key considerations for fire alarm installation, including the different types of systems available, how to choose the right system for your building, and what to expect from the installation process.
 Read More →
-EV Charging Installation
-Why Workplace EV Charging Matters
-Workplace EV charging is becoming increasingly important for businesses, with many employees and visitors expecting to be able to charge their electric vehicles on site. Installing EV charge points can have numerous benefits for businesses, including improved employee satisfaction and attracting customers who own electric vehicles.
-Read More →
 Emergency Alarms & CCTV Installs
 Fitting Emergency Alarms with CCTV for Enhanced Security
 Discover how combining emergency alarms with CCTV can provide an additional layer of security and protection for your home or business. Learn about the benefits and installation process of these systems.
 Read More →
-Electrical Fault Finding
-Effective Electrical Fault Finding for Businesses
-Learn how to identify and respond to electrical faults in your commercial property, minimising downtime and ensuring safety.
+EV Charging Installation
+Why Workplace EV Charging Matters
+Workplace EV charging is becoming increasingly important for businesses, with many employees and visitors expecting to be able to charge their electric vehicles on site. Installing EV charge points can have numerous benefits for businesses, including improved employee satisfaction and attracting customers who own electric vehicles.
+Read More →
+Commercial Electrics
+A Guide to Fitting Commercial Electrical Systems
+Fitting commercial electrical systems requires careful planning and execution to ensure safety and efficiency. This guide provides an overview of the key considerations and steps involved in the process.
 Read More →
 Data Cabling Installation
 Why Structured Data Cabling Is Important For Your Business
 A well-designed and installed structured data cabling system is crucial for the smooth operation of your business. It provides a reliable and efficient way to transfer data, voice, and video signals across your premises.
 Read More →
-Commercial Electrics
-A Guide to Fitting Commercial Electrical Systems
-Fitting commercial electrical systems requires careful planning and execution to ensure safety and efficiency. This guide provides an overview of the key considerations and steps involved in the process.
+Electrical Fault Finding
+Effective Electrical Fault Finding for Businesses
+Learn how to identify and respond to electrical faults in your commercial property, minimising downtime and ensuring safety.
 Read More →
 Business WiFi Solutions
 Fitting Office WiFi for Business Premises

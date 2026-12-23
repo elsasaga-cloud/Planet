@@ -1,5 +1,5 @@
-# SB-761 getscw.com · sitemap · https://www.getscw.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
-2026-12-22T08:47:15.328Z	https://www.getscw.com
+# SB-761 getscw.com · sitemap · https://www.getscw.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-23T08:40:34.668Z	https://www.getscw.com
 	https://www.getscw.com/4-port-5amp-power-box-ptc
 	https://www.getscw.com/dc-12v-5amp-power-adapter
 	https://www.getscw.com/dc-12v-1-amp-power-adapter
@@ -153,7 +153,6 @@
 	https://www.getscw.com/metalmax-housing-for-door-window-sensor-74mmh
 	https://www.getscw.com/electrical-box-mount-for-the-lookout-the-laser-the-spotlight-and-the-scope-ebm26zv
 	https://www.getscw.com/custom-product-2256
-	https://www.getscw.com/ppe-gowns-lot-of-25
 	https://www.getscw.com/replacement-fan-for-admiral-4-admiral-8-admiral-16-corporal-16
 	https://www.getscw.com/replacement-fan-for-admiral-pro-16-admiral-pro-32-imperial-32-imperial-64
 	https://www.getscw.com/replacement-power-supply-unit-for-admiral-8-standard
@@ -162,12 +161,10 @@
 	https://www.getscw.com/replacement-power-supply-unit-for-imperial-32-imperial-64
 	https://www.getscw.com/replacement-power-supply-adapter-for-corporal-8-corporal-16
 	https://www.getscw.com/waterproof-connector-kit-rj45
-	https://www.getscw.com/the-apollo-in-motion-thermal-fever-detection-system
 	https://www.getscw.com/replacement-pigtail-cable-for-the-warrior-v1-2-0-4-0
 	https://www.getscw.com/replacement-pigtail-cable-for-the-warrior-v1-8-0
 	https://www.getscw.com/replacement-pigtail-cable-for-the-deputy
 	https://www.getscw.com/replacement-pigtail-cable-for-the-detective-4-0
-	https://www.getscw.com/test-product
 	https://www.getscw.com/replacement-pigtail-cable-for-the-warrior-v2
 	https://www.getscw.com/4-port-gigabit-poe-switch
 	https://www.getscw.com/open-path-4-door-controller
@@ -176,7 +173,6 @@
 	https://www.getscw.com/openpath-10-pack-keycards
 	https://www.getscw.com/rsr-imp128
 	https://www.getscw.com/scw-c111
-	https://www.getscw.com/unicorn
 	https://www.getscw.com/eufy-smart-wi-fi-add-on-video-doorbell-requires-eufy-homebase2
 	https://www.getscw.com/eufy-smart-lock-touch-wi-fi
 	https://www.getscw.com/12tb-surveillance-grade-hard-drive
@@ -192,4 +188,7 @@
 	https://www.getscw.com/conference-room-camera-white
 	https://www.getscw.com/conference-room-camera-black
 	https://www.getscw.com/replacement-dome-cover-for-the-sheriff-and-guardian
-	https://www.getscw.com/the-archer-2-0-v2-26bv2m-l-2mp-long-range-low-light-bullet-camera-with-motorized-zoom-an
+	https://www.getscw.com/the-archer-2-0-v2-26bv2m-l-2mp-long-range-low-light-bullet-camera-with-motorized-zoom-and-focus
+	https://www.getscw.com/the-beacon-40x-4k-ptz
+	https://www.getscw.com/the-garrison-5-mini-indoor-wifi-ptz-with-4x-zoom
+	https://www.getscw.com/ubiquiti-inline-surge-protection-kit-2

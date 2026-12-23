@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -425,39 +425,50 @@ Zapytaj o cenę
 Nowości w ofercie
 Nowy
 Dostępne
-Kable USB i Thunderbolt
-Przedłużacz aktywny USB-C LINDY Slim, USB 3.2 Gen 2, 10 Gbit/s, wtyk – gniazdo, 8 m
-LINDY
-L43420
-300,27 zł
+Bezprzewodowe czujki PIR
+BEZPRZEWODOWA CZUJKA PIR AX PRO DS-PDP15P-EG2-WE(B) BLACK Hikvision
+Hikvision
+DS-PDP15P-EG2-WE(B) BLACK
+501,84 zł
 Dostawa:
-do poniedziałku, 04.01
-227 szt.
-Maksymalna dostępna ilość: 227 szt. Większą ilość możemy sprowadzić na zapytanie.
-Aktywny przedłużacz USB-C wydłużający połączenie o 8 mPełna przepustowość USB 3.2 / 3.1 Gen 2 – do 10 Gbit/sSzeregowo można połączyć 2 przedłużacze (także z wersją 5 m 43419)Zasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play; kabel zasilający USB-C/A 1 m w zestawie
+do środy, 30.12
+10 szt.
+Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
+Współpraca: Bezprzewodowe systemy alarmowe HIKVISION AX PRO ; Żywotność baterii: ~ 5 lat ; Zakres częstotliwości: 868 MHz ; Zasięg komunikacji radiowej (w terenie otwartym): max. 1600 m ; Kąt detekcji / zasięg detekcji: 15 m / 85.9 ° ; Odporność na zwierzęta: ≤ 30 kg ;
 Dodaj do koszyka
 Nowy
 Dostępne
-Kable USB i Thunderbolt
-Przedłużacz aktywny USB-C LINDY Slim, USB 3.2 Gen 2, 10 Gbit/s, wtyk – gniazdo, 5 m
-LINDY
-L43419
-198,98 zł
+Kamery IP
+KAMERA IP DS-2CD2387G3-LIS2UY/SL(2.8MM) Smart Hybrid Light ColorVu 3.0 - 8.3 Mpx 4K UHD...
+Hikvision
+DS-2CD2387G3-LIS2UY/SL(2.8MM)
+1 902,10 zł
 Dostawa:
-do poniedziałku, 04.01
-287 szt.
-Maksymalna dostępna ilość: 287 szt. Większą ilość możemy sprowadzić na zapytanie.
-Aktywny przedłużacz USB-C wydłużający połączenie o 5 mPełna przepustowość USB 3.2 / 3.1 Gen 2 – do 10 Gbit/sSzeregowo można połączyć do 5 przedłużaczy, łącznie do 25 mZasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Plug and Play; kabel zasilający USB-C/A 1 m w zestawie
+do środy, 30.12
+4 szt.
+Maksymalna dostępna ilość: 4 szt. Większą ilość możemy sprowadzić na zapytanie.
+Rozdzielczość: 3840 x 2160, 3200 x 1800, 2688 x 1520, 1920 x 1080 ; Przetwornik: 1/1.8 " ; Kąt widzenia: 109 ° ; Zasięg oświetlacza światła białego (LED): 30 m ; Zasięg oświetlacza IR: 30 m ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ; Metoda kompresji obrazu: H.265+ ; Wejścia / wyjścia alarmowe: 1 / 1 ; Audio: Wbudowany mikrofon, Wbudowany...
 Dodaj do koszyka
 Nowy
-Dostępne
-Kable USB i Thunderbolt
-Przedłużacz aktywny USB-C LINDY Slim, USB 3.2 Gen 1, 5 Gbit/s, wtyk – gniazdo, 15 m
-LINDY
-L43418
-397,88 zł
+Ostatnie sztuki w magazynie
+Akcesoria
+DASZEK OCHRONNY SIP-D-S8 ACO
+ACO
+SIP-D-S8
+274,44 zł
 Dostawa:
-do poniedziałku, 04.01
-195 szt.
-Maksymalna dostępna ilość: 195 szt. Większą ilość możemy sprowadzić na zapytanie.
-Aktywny przedłużacz USB-C wydłużający połączenie o 15 mPełna przepustowość USB 3.2 / 3.1 Gen 1 – do 5 Gbit/sSzeregowo można połączyć do 2 przedłużaczy, łącznie do 30 mZasilanie z magistrali USB, gniazdo USB-C do opcjonalnego zasilaczaSmukła konstrukcja, Pl
+do środy, 30.12
+1 szt.
+Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
+Kompatybilność: SIPIO-S8 ; Liczba montowanych modułów: 1 szt. ; Materiał wykonania: Aluminium ;
+Dodaj do koszyka
+Nowy
+Ostatnie sztuki w magazynie
+Kontrola dostępu
+KONTROLER DOSTĘPU Z ROZPOZNAWANIEM TWARZY DS-K1T344MBWX-QRE1 Hikvision
+Hikvision
+DS-K1T344MBWX-QRE1
+2 317,23 zł
+Dostawa:
+do środy, 30.12
+1 sz

@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 SensoGuard: Underground Seismic Perimeter Security
 Home
 Products
@@ -78,7 +78,7 @@ Vibration Analysis
 Adjustable Detection
 Circular Detection
 Underground Installation
-Read More →
+Sensor-level DSP processing
 Wireless Sensor
 Choose between wireless or wired deployment options to match your security needs and site requirements.
 Wireless

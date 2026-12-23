@@ -1,4 +1,4 @@
-# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-382 securitywarehouse.co.za · home · https://securitywarehouse.co.za/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Security Equipment Suppliers South Africa | CCTV, Access Control & Alarms
 Skip to content
 Kindly note that Security Warehouse will be closed from 24 December and reopen on the 4th of January 2027.
@@ -322,10 +322,10 @@ Security Warehouse
 Search for:
 Search
 Featured Solutions
-IDS 8 ZONE LCD K/PAD WIRELESS 15W SIREN PIR’S PS BAT
-IDS 8 ZONE LCD K/PAD WIRED 15W SIREN PIR’S PS BAT
-IDS ONYYX WIRELESS 20 DEVICE SECURITY SYSTEM
-IDS X64 8 ZONE, CURVE LCD KEYPAD, 15W SIREN, 40VA PSU, 12V BATTERY
+DAHUA WIRELESS ALARM KIT WIFI
+DAHUA KEYFOB 4 BUTTON REMOTE
+DAHUA WIRELESS ALARM KEYPAD 15 BUTTON TOUCH
+DAHUA WIRELESS INDOOR 2MP CAM PIR PET IMMUNITY 18KG – 12M RANGE
 Trade
 Over the past years, Security Warehouse has grown into one of South Africa’s leading imports and distributors of electronic security equipment. We are committed to delivering exceptional customer service by providing personalised, high-quality, and cost-efficient solutions to meet our client’s needs.
 Our continuous research and development ensure that our customers receive proven solutions and products that meet our stringent application and operational standards.
@@ -353,6 +353,10 @@ LEARN MORE
 Our Brands
 News and Events
 Archive
+December 23, 2026
+Provision-ISR Price Increase in January 2027
+PROVISION-ISR PRICE INCREASE Effective 1 January 2027, Provision-ISR prices will increase by approximately 11%, excluding hard drives. Beat the price increase and secure your stock today! Contact your Security Warehouse
+Read more
 December 17, 2026
 Our December Trading Hours
 🎄 Festive Season Trading Hours! 🔴 Closing: 24 December 2026 at 🟢 Reopening: 4 January 2027 Get your orders and enquiries in before we close! Wishing all our valued clients
@@ -361,12 +365,8 @@ December 9, 2026
 Important Notice about Repairs
 ⚠️ IMPORTANT NOTICE: Repairs Due to our suppliers’ festive season closures, all external repairs will close at the end of this week, with new repair jobs only being actioned in
 Read more
-December 2, 2026
-Our December Trading Hours
-🎄 Festive Season Trading Hours! 🔴 Closing: 24 December 2026 at 🟢 Reopening: 4 January 2027 Get your orders and enquiries in before we close! Wishing all our valued clients
-Read more
 Weekly Mailer / WhatsApp
-Phone
+URL
 This field is for validation purposes and should be left unchanged.
 Name & Surname (Required)
 Company (Required)
@@ -438,7 +438,7 @@ Copyright © 2021 Security & Communication Warehouse, All Rights Reserved | Priv
 Powered by
 Request the Security Warehouse Retail Price List
 Complete the form below and one of our representatives will email you the latest retail price list.
-Instagram
+URL
 This field is for validation purposes and should be left unchanged.
 Full Name
 Company

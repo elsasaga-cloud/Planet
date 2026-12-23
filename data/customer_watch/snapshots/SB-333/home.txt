@@ -1,4 +1,4 @@
-# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 YLI Control Acces
 HOME
 PRODUSE
@@ -150,21 +150,21 @@ suport
 Customer Service
 Formular Retur/Service
 contact
-EC33P - Centrala IP pentru controlul accesului la lift, 32 de etaje, extensibila pana la 128 de etaje, montaj pe sina DIN
-S563-DESKTOP.STAND - Suport montare pe birou pentru postul de videointerfonie S563
-XK2-BLE+WIFI - Controler de acces standalone cu tastatura mecanica, cititor RFID 13,56 MHz, Bluetooth, Wi-Fi, aplicatie TTLock, IP67
-IPC-HFW1439TC1-A-LED-0280B-PRO - Camera supraveghere IP exterior Dahua WizColor, 4MP, 2.8mm, lumina alba 20m, microfon, POE
-GL-QM6-219 - Bolard auto hidraulic din Inox cu diametru de 219mm si inaltime utila de 600mm cu iluminare LED, IP68
-S532(BRAK.S.RAIN) - Carcasa protectie ploaie pentru videointerfonul S532(IP), montaj aparent
-SA-AC01 - Amortizor de usa cu arc pentru usi de 20-55 kg
-EK60EM-W - Controler stand-alone de exterior, antivandal, RFID EM 125kHz, IP68, montare incastrata
-SCP-211 - Buton iesire de urgenta cu 3 comutatoare NC-COM-NO, semnalizare acustica si luminoasa, IP54
-DLK-6200TG-F(TUYA) - Incuietoare smart cu amprenta, cod PIN, cheie electronica si cheie mecanica, aplicatie Tuya, BLE, IP65
-CY-SOFT-3RDTERM - Taxa universala integrare echipament 3RD party (EX. POS), se plateste o data, pe fiecare echipament integrat
-R20A(RC.SURFACE) - Carcasa protectie ploaie pentru videointerfoanele IP R20A, montaj aparent
-YP-902-24-3 - Sursa de alimentare neintreruptibila, pentru control acces, 24Vcc/3A
-SCP-200 - Buton iesire de urgenta resetabil, cu 3 comutatoare NC-COM-NO, IP54
 CPK-865G-WP - Buton de urgenta resetabil, verde, 2 × NO/NC/COM, IP65
+EC33P - Centrala IP pentru controlul accesului la lift, 32 de etaje, extensibila pana la 128 de etaje, montaj pe sina DIN
+DLK-6200TG-F(TUYA) - Incuietoare smart cu amprenta, cod PIN, cheie electronica si cheie mecanica, aplicatie Tuya, BLE, IP65
+SMB-T025 - Telecomanda cu un buton, cod saritor, IP54, destinata receptoarelor radio PF009007A, SMR-W004 si SMR-W007
+YE-302A(V2) - Incuietoare electromecanica cu limba, pentru usi de vestiare
+M006EM-W - Controler stand-alone EM 125kHz, cu design compact si latime de 30mm
+WR01-L - Modul de comanda IP cu 2 relee, 2 intrari digitale, comunicatie 4G LTE, Bluetooth si alimentare PoE
+EC33 - Centrala IP pentru controlul accesului la lift, cu 32 de iesiri releu, extensibila
+CY-SOFT-ONPREM|UPGRADE - Upgrade software On-Premise, la cerere
+CY-SOFT-ONPREM|SUBSCRIPTION - Abonament anual On-Premise: acces la upgrade-uri software
+S532(BRAK.F.RAIN) - Carcasa protectie ploaie pentru videointerfonul S532(IP), montaj incastrat
+SMR-W007 - Receptor radio cu un releu, cod saritor, memorie detasabila, software PC
+CY-SL-INT-EEC - Terminal intrare/iesire parcare interfon, scaner QR, ecran LCD 10", controler EEC, RJ45 10/100MBPS; IP54
+PFM920I-5EU-C - Cablu UTP CAT5e, cupru, AWG24, rola 305m
+BXB-S18NDZ04-VF-OR-L - Corp bariera de acces auto cu motor BRUSHLESS pe 24Vcc, viteza reglabila 1.5–6 secunde, brat de pana la 6 metri, reversibila
 Noutati
 Supraveghere video Dahua
 YLI CONTROL ACCES anunță cu plăcere parteneriatul de distribuție cu Zhejiang Dahua Technology Co., Ltd. (Dahua Technology), unul din liderii mondiali furnizor de serv....

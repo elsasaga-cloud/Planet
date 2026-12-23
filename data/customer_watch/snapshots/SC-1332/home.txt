@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -205,18 +205,18 @@ Ruijie/Reyee
 e-Lighten Fibre 5
 Tenda
 xPON Fibre Products 1
-IP Surveillance Shop all IP Surveillance 63
-WiFi & 4G Cameras 17
+IP Surveillance Shop all IP Surveillance 61
+WiFi & 4G Cameras 16
 PoE Cameras 22 New
 Security Camera Kits 2
-NVR & Home Hubs 6 New
+NVR & Home Hubs 5 New
 Camera Brackets & Enclosures 11
 Camera Accessories 1
 Doorbells & Intercoms 4
 Shop by brand
 Reolink
 PoE Cameras 20
-WiFi Cameras 18
+WiFi Cameras 17
 Accessories 13
 Ubiquiti
 UniFi Protect 6
@@ -252,7 +252,7 @@ Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
 Desk IP Phones 6
-Cordless & DECT Phones 5
+Cordless & DECT Phones 5 New
 Doorbells & Intercoms 4
 Shop by brand
 Fanvil
@@ -298,8 +298,8 @@ MikroTik
 Brackets & Accessories 7
 Ruijie/Reyee
 Accessories 2
-Deals & New Arrivals Shop all Deals & New Arrivals 42
-New Arrivals 14
+Deals & New Arrivals Shop all Deals & New Arrivals 43
+New Arrivals 15
 Deals and Clearance Items 24
 Software 4
 Brands
@@ -541,4 +541,4 @@ UltraLAN
 Antennas 5
 Structured Cabling Shop all Structured Cabling 139
 Network Cable 24
-Network Cabinets &
+Network Cabine

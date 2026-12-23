@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
 2026-01-21	https://www.hattelandtechnology.com/events-blog/milestone-technical-level-1-mcit-kurs-februar-2026-lysa
 2024-08-23	https://www.hattelandtechnology.com/blog/what-is-color-calibration-for-ecdis
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488
@@ -11,7 +11,6 @@
 2026-11-17	https://www.hattelandtechnology.com/view_product/ht-sdr-480-48_accessory_452
 2026-11-10	https://www.hattelandtechnology.com/view_product/hd-13t30-scm_monitor_466
 2026-12-07	https://www.hattelandtechnology.com/markets/transportation
-2019-09-09	https://www.hattelandtechnology.com/news/merger-announcement
 2023-06-29	https://www.hattelandtechnology.com/news/leading-maritime-display-manufacturer-expands-popular-maritime-stand-alone-computer-range
 2026-02-03	https://www.hattelandtechnology.com/blog/maritime-surveillance-expert-helps-you-see-at-sea
 2023-06-29	https://www.hattelandtechnology.com/news/the-compact-fanless-computers
@@ -130,4 +129,5 @@
 2022-02-17	https://www.hattelandtechnology.com/news/hatteland-display-will-be-exhibiting-at-euronaval-2010.-october-25-29-paris.-booth-number-a26
 2026-12-17	https://www.hattelandtechnology.com/about/team
 2026-10-12	https://www.hattelandtechnology.com/view_product/jh-21t27-mmd_monitor_560
-2026-11-17	https
+2026-11-17	https://www.hattelandtechnology.com/view_product/hd-cmb-sx2_accessory_41
+2023

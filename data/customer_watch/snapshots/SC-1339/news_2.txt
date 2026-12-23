@@ -1,4 +1,4 @@
-# SC-1339 econtroldevices.com · news_2 · https://econtroldevices.com/pages/technical-articles · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1339 econtroldevices.com · news_2 · https://econtroldevices.com/pages/technical-articles · fetched 2026-12-23T08:55:30Z · HTTP 200
 Technical Articles
 – Econtroldevices
 Support Center : +91-98106 11573
@@ -310,28 +310,28 @@ Quantity or application (optional)
 Get a quote by email → Review and send the request in your email app.
 PRODUCT RANGE
 Choose your fluid
-TMC-40
 Electronic Fluid
-1 KG, 5 KG
+TMC-40
+1 KG 5 KG
 Get price for TMC-40 →
-TMC-40E
 Electronic Liquid
-1 KG, 5 KG
+TMC-40E
+1 KG 5 KG
 Get price for TMC-40E →
-TMC-7100
 Engineered Fluid
+TMC-7100
 5 KG
 Get price for TMC-7100 →
-TMC-3283
 Electronic Liquid
+TMC-3283
 1 KG
 Get price for TMC-3283 →
-TMC-649
 Engineered Fluid
+TMC-649
 5.4 KG
 Get price for TMC-649 →
-FLUTEC PP1
 Cooling Fluid
+FLUTEC PP1
 2.5 KG
 Get price for FLUTEC PP1 →
 CATEGORIES

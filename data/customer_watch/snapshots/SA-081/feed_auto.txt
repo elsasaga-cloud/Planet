@@ -1,4 +1,4 @@
-# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SA-081 4power.it · feed_auto · https://www.4power.it/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Tue, 15 Dec 2026 16:51:54 +0000	Patch cord Cat 6A U/UTP 3 m LSZH verde | 4Net	https://www.4power.it/patch-cord-cat-6a-u-utp-3-m-lszh-verde-cp6auutp30v/
 Tue, 15 Dec 2026 16:51:16 +0000	Patch cord Cat 6A U/UTP 2 m LSZH giallo | 4Net	https://www.4power.it/patch-cord-cat-6a-u-utp-2-m-lszh-giallo-cp6auutp20y/
 Tue, 15 Dec 2026 16:50:59 +0000	Patch cord Cat 6 U/UTP 20 cm LSZH giallo | 4Net	https://www.4power.it/patch-cord-cat-6-u-utp-20-cm-lszh-giallo-cp06utp02y/

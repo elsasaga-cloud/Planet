@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-23T08:55:30Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -201,6 +201,11 @@ Ultrasonic CLEAR LABEL Sensor Connector M12, 5-Pin. Estándar M12 Connector
 (0)
 $624.59
 In stock.
+K109PT
+K109PT is a converter for Thermoresistance PT100 with 2,3,4 wires and provides a mA/V standard output signal.
+(0)
+$168.86
+In stock.
 6069-410-041
 Dynamic Signal Analyzer Model DT9837A. USB-powered Dynamic Signal Analyzer Model DT9837A; 24-bit, 52.7 kHz, 4 IEPE AI, 1 AO, 1 Tach, AO Readback
 (0)
@@ -306,11 +311,6 @@ Module with 4 independent and isolated input channels for platinum or nickel RTD
 (0)
 $325.21
 Check availability in chat.
-K109PT
-K109PT is a converter for Thermoresistance PT100 with 2,3,4 wires and provides a mA/V standard output signal.
-(0)
-$168.86
-Check availability in chat.
 6069-410-032
 USB-DIO96H with 96 high-current channels, logic-level, bidirectional digital I/O and counter operation designed with a heavy-duty chassis
 (1)
@@ -352,4 +352,4 @@ Terminal block Kit, break out DB37 connectors to screw terminals
 $78.00
 Check availability in chat.
 MICROTEMP
-Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure
+Rugged/ Submersible/ Miniature Temperature Recorder/ temperature range -40~80°C/ stainless steel enclosure (food graded)/ me

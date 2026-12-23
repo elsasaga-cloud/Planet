@@ -1,4 +1,4 @@
-# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-21T09:13:38Z · HTTP 200
+# PA-013 Leteng AS · feed_auto · https://www.leteng.no/WebPages/produkt/rss.aspx · fetched 2026-12-23T08:55:30Z · HTTP 200
 18.12.2026 14:34:50	Smartkeeper Pro USB Låsbar Minnepenn	https://www.leteng.no/smartkeeper/csk-om30-128gb/smartkeeper-pro-usb-l%c3%a5sbar-minnepenn-link-on-3-128gb
 16.12.2026 17:46:39	ACT Industrial Sensor kab M12-RJ45, 20m	https://www.leteng.no/act/sc4404/act-industrial-sensor-kab-m12-rj45-20m-d-coded-superflex-xtreme-tpe
 16.12.2026 10:03:59	SFTP Patch Cat.6A TPE/ LSZH - 5,0 m Sort	https://www.leteng.no/efb-elektronik/k5538sw-dot-5/sftp-patch-cat-dot-6a-tpe-lszh-5-0-m-sort-10gbit-500mhz-lszh

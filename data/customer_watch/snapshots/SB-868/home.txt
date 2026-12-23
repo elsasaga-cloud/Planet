@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Fiberden
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
@@ -94,8 +94,8 @@ FTTx projeleriniz için ihtiyacınız olan her şey
 GPON OLT GPON ONT/ONU PLC Splitter Fiber Optik Kablolar Fast Konnektörler Patchcord ve Pigtail Dağıtım Kutuları Fiber Switch Ölçüm ve Test Cihazları Sonlandırma Ekipmanları
 Kampanyalı ürünler
 OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 74.995,00 ₺
-KDV hariç · KDV dahil 89.994,00 ₺
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 Son 7 adet
 − +
 Sepete ekle
@@ -106,14 +106,14 @@ KDV hariç · KDV dahil 290,65 ₺
 − +
 Sepete ekle
 ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.710,00 ₺
-KDV hariç · KDV dahil 4.452,00 ₺
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 Son 5 adet
 − +
 Sepete ekle
 ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.339,00 ₺
-KDV hariç · KDV dahil 4.006,80 ₺
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 10+ stokta
 − +
 Sepete ekle
@@ -309,8 +309,8 @@ Stokta yok
 Size Özel
 Yeni Ürünler
 OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 74.995,00 ₺
-KDV hariç · KDV dahil 89.994,00 ₺
+V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 Son 7 adet
 − +
 Sepete ekle
@@ -321,14 +321,14 @@ KDV hariç · KDV dahil 290,65 ₺
 − +
 Sepete ekle
 ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 3.710,00 ₺
-KDV hariç · KDV dahil 4.452,00 ₺
+V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 Son 5 adet
 − +
 Sepete ekle
 ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 3.339,00 ₺
-KDV hariç · KDV dahil 4.006,80 ₺
+GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 0 ₺
+KDV hariç · KDV dahil 0,00 ₺
 10+ stokta
 − +
 Sepete ekle

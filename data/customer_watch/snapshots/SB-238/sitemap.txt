@@ -1,6 +1,6 @@
-# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
-2026-12-22T09:25:43+00:00	https://www.digimax.it/it/sitemap.xml
-2026-12-22T09:25:43+00:00	https://www.digimax.it/en/sitemap.xml
+# SB-238 digimax.it · sitemap · https://www.digimax.it/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-23T09:04:31+00:00	https://www.digimax.it/it/sitemap.xml
+2026-12-23T09:04:31+00:00	https://www.digimax.it/en/sitemap.xml
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/en/product/14D-12D05NNL
 2025-09-17T00:06:23+00:00	https://www.digimax.it/it/product/19D-24D15NNL
@@ -135,8 +135,8 @@
 2025-07-07T10:35:40+00:00	https://www.digimax.it/en/product/HLG-120H-48A
 2026-02-17T00:06:27+00:00	https://www.digimax.it/it/product/HLG-150H-12
 2026-02-17T00:06:27+00:00	https://www.digimax.it/en/product/HLG-150H-12
-2025-06-19T10:26:23+00:00	https://www.digimax.it/it/product/HLG-150H-12B
-2025-06-19T10:26:23+00:00	https://www.digimax.it/en/product/HLG-150H-12B
+2026-12-18T10:06:58+00:00	https://www.digimax.it/it/product/HLG-150H-12B
+2026-12-18T10:06:58+00:00	https://www.digimax.it/en/product/HLG-150H-12B
 2025-06-16T14:03:39+00:00	https://www.digimax.it/it/product/HLG-150H-24B
 2025-06-16T14:03:39+00:00	https://www.digimax.it/en/product/HLG-150H-24B
 2026-10-23T13:57:51+00:00	https://www.digimax.it/it/product/HLG-150H-48A

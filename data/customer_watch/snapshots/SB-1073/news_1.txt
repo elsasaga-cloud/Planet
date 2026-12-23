@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
 Blog - SensoGuard Security Insights
 Home
 Products
@@ -45,6 +45,16 @@ Contact Us
 Blog
 Articles, case studies, use cases, and announcements on perimeter security, seismic detection, and critical infrastructure protection.
 All posts
+Articles
+What Is an Unattended Ground Sensor (UGS)?
+How UGS classify footsteps, vehicles and digging, how sensing types compare, and how to size a real deployment, with a worked 1 km example.
+December 22, 2026
+14 min read
+Articles
+Copper Cable Theft Prevention: Detect Digging Before the Cable Is Cut
+How to protect buried copper cable from theft: where runs are exposed, why digging is the signal to catch, and how buried seismic sensors detect it early.
+December 15, 2026
+8 min read
 Articles
 DAS vs Seismic Sensors for Pipeline Protection: How to Choose
 Fiber optic DAS or buried seismic sensors for pipeline third-party interference? Compare cable cuts, repairs, phased rollout and cost by route length.
@@ -309,28 +319,4 @@ SG-PPS
 Solutions
 All Use Cases
 Perimeter Intrusion Detection (PIDS)
-Border Protection
-Critical Infrastructure
-Residential Protection
-Remote Sites
-Pipeline Protection
-Prison Protection
-Solar Farm Protection
-Support
-Support Center
-Seismic Sensors FAQ
-Integrations
-Site Design
-Company
-About Us
-Blog
-Contact
-Headquarters: Haharuv 4, Modi'in Region Industrial Park, Shoham, Israel
-© 2026 SensoGuard Ltd. All rights reserved
-Legal
-|
-Privacy Policy
-|
-Cookie Policy
-|
-Manage Cookies
+Border Protect

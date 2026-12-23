@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,15 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1848 result(s)
+1850 result(s)
 Loading...
-1848 result(s)
+1850 result(s)
+Business Hacks
+Issue eFaktur Directly from Odoo
+December 22, 2026
+Business Hacks
+Can Odoo Scale With Your Business?
+December 22, 2026
 Customer Reviews
 Gaither Modernizes Tire Service Tool Manufacturing with Odoo
 December 21, 2026
@@ -210,18 +216,12 @@ December 17, 2026
 Odoo News
 Bridging the Graduate Skills Gap: How ANZ Educators Can Teach Real-World ERP in 2027
 December 16, 2026
-Customer Reviews
-The German Chamber of Commerce for Spain celebrates 12 years growing with Odoo
-December 15, 2026
-Business Hacks
-How to prevent sensitive data leaks when connecting external apps, portals, and AI tools to your business system
-December 15, 2026
 1
 2
 3
 4
 …
-154
+155
 About us
 Write a small text here to describe your blog or company.
 Tags

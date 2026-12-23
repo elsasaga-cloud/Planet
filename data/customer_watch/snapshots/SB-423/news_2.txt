@@ -1,4 +1,4 @@
-# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-423 es-france.com · news_2 · https://www.es-france.com/blog/category/14-catalogues · fetched 2026-12-23T08:55:30Z · HTTP 200
 Ressources d'ES France : Livres Blancs, Notes d'application, Etudes de cas, Catalogues
 Close
 Menu
@@ -39,6 +39,7 @@ Promotions
 01 47 95 99 00
 | CONSEIL D'EXPERTS TECHNIQUES | DISTRIBUTEUR DEPUIS 1963
 Contactez-nous
+ES France sera fermée du 25 décembre au 3 janvier inclus . Réouverture le lundi 4 janvier . Bonnes fêtes !
 01 47 95 99 00
 | CONSEIL D'EXPERTS TECHNIQUES | DISTRIBUTEUR DEPUIS 1963
 Contactez-nous
@@ -321,12 +322,12 @@ Compteur & Industrie
 IOT & Smart Home
 Consommation en veille ultra-faible
 Dernières Actualités
+SMP3 Wavecontrol : standardisez vos mesures de champs électromagnétiques
+Configurez, partagez et réutilisez vos paramètres de mesure EMF avec le SMP3 Wavecontrol pour obtenir des résultats...
 Catalogue HIOKI : Instruments de Mesure
 Télécharger le catalogue
 NI Aerospace & Defence Tech Forum 2027 | Les inscriptions sont ouvertes
 Réservez votre 1er avril 2027 pour une journée technique au Parc des Princes à Paris.
-Tests des câbles sous-marins à fibre optique
-Découvrez les solutions de test EXFO pour fiabiliser vos câbles sous-marins : caractérisation optique, localisation...
 Ressources
 Il y a 414 Actualités.
 Catalogue HIOKI : Instruments de Mesure

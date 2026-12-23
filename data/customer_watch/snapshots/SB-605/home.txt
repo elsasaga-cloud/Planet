@@ -1,6 +1,7 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
+Upozorňujeme na upravenou otevírací dobu během vánočních svátků. Podrobnosti najdete zde: https://www.elkov.cz/vanocni-otviraci-doba
 Přihlášení
 Vítejte v ELKOV
 Přihlašovací e-mail
@@ -47,7 +48,7 @@ Otevřeno do
 Hustopeče
 Otevřeno do
 Chotěboř
-Zavíráme za 50 minut
+Otevřeno do
 Jevíčko
 Otevřeno do
 Kladno
@@ -67,7 +68,7 @@ Otevřeno do
 Prostějov
 Otevřeno do
 Rychnov nad Kněžnou
-Zavíráme za 50 minut
+Otevřeno do
 Sokolov
 Otevřeno do
 Svitavy
@@ -87,7 +88,7 @@ Otevřeno do
 Velké Meziříčí
 Otevřeno do
 Vysoké Mýto
-Zavíráme za 50 minut
+Otevřeno do
 Zábřeh
 Otevřeno do
 Zastávka u Brna
@@ -317,11 +318,13 @@ Zásuvky jiných systémů ABB
 Rozvody ve zdravotnictví
 Ostatní komponenty ABB
 ELKO EP spínače a zásuvky
+BJC spínače a zásuvky
 Bezdrátové sety ELKO EP
 Ovladače a klíčenky
 Zásuvky ELKO EP
 Audio ELKO EP
 RF prvky
+Další kategorie
 LOGUS90
 Hager spínače a zásuvky
 Berker WG UP IP44 Hager
@@ -577,13 +580,4 @@ Ochranné oplety
 Sady koncovek a konektorů
 Cupalové podložky a plechy
 Teplem smrštitelné trubice
-Izolační trubičky
-Kabelové dutinky
-Kabelové kolíky
-Kabelové konektory a fastony
-Kabely USB, audio a video
-Kabely CINCH
-Kabely JACK
-Kabely SCART
-Kabely USB
-Ka
+Izolační trub

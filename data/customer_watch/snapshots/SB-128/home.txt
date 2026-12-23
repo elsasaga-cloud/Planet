@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,38 +546,22 @@ See all
 
 -35%
 New
-Dahua DHI-ISC-EAR6-E108-S Dahua MONO 8.2 MHz RF EAS anti-theft…
-€352.38
-€542.13
-Access Controls
-More information
+IIYAMA TE6513A-B3AG iiyama TE6513A-B2AG Signage Display 163.8 cm (64.5") Wi-Fi
+€1,772.77
+€2,727.34
+Monitors / audiovisual
+
+
+
+
+
+Add to cart
 -35%
 New
-Dahua DH-SD4A425DB-HNY-R Dahua WizSense 4MP@25/30fps outdoor IP…
-€515.30
-€792.77
-Domes PTZ/Motorized
-More information
--35%
-New
-Dahua DH-SD8A840FA-HNT Dahua WizMind 8MP@25/30 fps IP PTZ dome…
-€3,280.05
-€5,046.23
-Domes PTZ/Motorized
-More information
--35%
-New
-Dahua MD02 1.54" Dahua alarm display for mobile video…
-€79.85
-€122.84
+Zkteco ZK-ACC-USBR-CR100 - Lector de tarjetas USB, Tarjetas EM y MF, Indicador…
+€86.83
+€133.58
 Accessories
-More information
--35%
-New
-BANDIT 240 DB R60 HY3 BANDIT 240 Fog Generator + HY3-Pack, anthracite housing, standard nozzle Serie BANDIT 240…
-€2,913.68
-€4,482.58
-Fog Generators
 
 
 
@@ -586,10 +570,10 @@ Fog Generators
 Add to cart
 -35%
 New
-TVT TD-9441S4L-KT(D/WF/AW2) TVT, 4 MP Wi-Fi IP bullet camera with fixed 2.8 mm lens, IR illumination up to 30 m and LED…
-€1,182.60
-€1,819.38
-Bullet
+Teltonika TK-TAT240 - Detecta la manipulación por sensor magnético, Se…
+€153.76
+€236.56
+GPS/Trackers
 
 
 
@@ -598,10 +582,10 @@ Bullet
 Add to cart
 -35%
 New
-TVT TD-A310-MTC-E TVT, compact Mini NVMS server for centralized management of video surveillance systems, supporting up…
-€1,697.88
-€2,612.12
-Control Centers
+Teltonika TK-FMC920 - 4G Cat 1 con fallback a 2G: cobertura total, Bluetooth…
+€68.74
+€105.75
+GPS/Trackers
 
 
 
@@ -610,10 +594,10 @@ Control Centers
 Add to cart
 -35%
 New
-TVT TD-L1301 TVT, IP speaker PoE/DC15V with built-in 30W amplifier
-€563.67
-€867.18
-Sound
+Hikvision Pro NK44W0H(E)/EU - Kit CCTV WiFi Hikvision gama VALUE, NVR 4 canales, 4…
+€390.37
+€600.57
+IP Cameras
 
 
 
@@ -622,10 +606,10 @@ Sound
 Add to cart
 -35%
 New
-TVT TD-7482AE1(D/AZ/SW/AR3)CR24D TVT, 8 MP 4-in-1 analog bullet camera with motorized 2.8–12 mm varifocal lens,…
-€178.72
-€274.96
-Bullet
+Hikvision DS-KIS711 - Kit de videoportero, Tecnología 2 hilos HD, Placa y…
+€380.46
+€585.33
+Monitors
 
 
 
@@ -634,10 +618,46 @@ Bullet
 Add to cart
 -35%
 New
-TVT TD-9481S4-D(D/PE/AW2) TVT, 8 MP dual-illumination IP bullet camera with 2.8 mm lens, IR and white light up to 30 m,…
-€261.21
-€401.87
-Bullet
+Hikvision Pro DS-7216HQHI-S2/XT - DVR 5n1 gama PRO, 16 CH HDTVI / HDCVI / AHD / CVBS,…
+€435.71
+€670.32
+XVR/DVR Recorders
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-7216HQHI-S1/XT - DVR 5n1 gama PRO, 16 CH HDTVI / HDCVI / AHD / CVBS,…
+€376.39
+€579.06
+XVR/DVR Recorders
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-7208HUHI-S2/XT - DVR 5n1 gama PRO, 8 CH HDTVI / HDCVI / AHD / CVBS,…
+€413.78
+€636.58
+XVR/DVR Recorders
+
+
+
+
+
+Add to cart
+-35%
+New
+Hikvision Pro DS-7208HUHI-S1/XT - DVR 5n1 gama PRO, 8 CH HDTVI / HDCVI / AHD / CVBS,…
+€371.42
+€571.41
+XVR/DVR Recorders
 
 
 
@@ -648,29 +668,86 @@ Featured products
 See all
 
 
-Golmar Spare T-540 PLUS SE phone
-€39.49
-Spare parts
+-35%
+Paradox IP180-IPW IP module with MQTT technology
+€47.58
+€73.19
+Paradox
 
 
 
 
 
 Add to cart
--32%
-Comelit 3323/6 POWERCOM SERIES SIMPLEBUS SYSTEM MODULE
-€124.00
-€182.36
-Accessories plates
+-40%
+Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
+€80.59
+€134.31
+Accessories
 
 
 
 
 
 Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
-Satellite
+Comelit CR7701 CHRONOS MONITOR HANDSET 4.3. 2 WIRE
+€123.00
+Video intercoms/intercoms
+
+
+
+
+
+Add to cart
+-35%
+Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
+€153.76
+€236.56
+Terminals
+
+
+
+
+
+Add to cart
+-35%
+Paradox TM70 7" touch screen keyboard with built-in temperature…
+€169.99
+€261.52
+Keyboards
+
+
+
+
+
+Add to cart
+-45%
+Shelly SH-PRO-EM-50 - Shelly PRO EM, 50, Measures 2 channels / 2 x 50A clamp…
+€85.00
+€154.54
+SmartHome / home automation
+
+
+
+
+
+Add to cart
+-35%
+Hikvision Value DS-2CD1123G0E-I(2.8mm)(C) - Hikvision, Value range IP camera, Resolution 1080p,…
+€74.49
+€114.60
+Domo
+
+
+
+
+
+Add to cart
+-35%
+Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
+€41.15
+€63.31
+Magellan
 
 
 
@@ -688,67 +765,15 @@ GPS/Trackers
 
 
 Add to cart
--35%
-Paradox PMD85 Outdoor Digital Dual-Optic High-Performance PIR…
-€57.78
-€88.90
-Magellan
+Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
+€179.95
+Satellite
 
 
 
 
 
 Add to cart
--40%
-Fermax 2984 LOCK RELEASE MOD.8000N WITH CHAIN
-€39.93
-€66.55
-Locks/door openers
-
-
-
-
-
-Add to cart
--35%
-Anker - Eufy EUFY-ALARM-SMOKE-E10 - Eufy Smoke Detector E10, Wireless 868 MHz, Compatible…
-€46.13
-€70.97
-SmartHome / home automation
-
-
-
-
-
-Add to cart
--35%
-Paradox IP180-IPW IP module with MQTT technology
-€47.58
-€73.19
-Paradox
-
-
-
-
-
-Add to cart
--35%
-Safire Smart SF-IPSD4015IT-2E1 - Safire Smart, IP PTZ gamma camera E1 Artificial…
-€313.40
-€482.16
-Domes PTZ/Motorized
-
-
-
-
-
-Add to cart
--35%
-Kidde commercial DP721RTA 700 series conventional multidetector…
-€52.55
-€80.84
-Detectors
-More information
 Worldwide shipping
 Free for Spain & Portugal on orders >€50
 Satisfaction guarantee
@@ -875,4 +900,7 @@ Browse the website and use its features.
 Allow
 Personalization
 PrestaShop
-Personalize the content of the website based o
+Personalize the content of the website based on your browsing.
+30 days
+Allow
+Preferenc

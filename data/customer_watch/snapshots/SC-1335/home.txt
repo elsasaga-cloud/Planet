@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,71 +8,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Ubiquiti UACC-Cable-Patch-0.2M-BL, UniFi patch cable, 0.2m, blue
-2.16 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-5M-BL, UniFi patch cable, 5m, blue
-6.37 EUR excl. VAT
-Huawei IdeaHub B3 Base, Interactive display, 98"
-5 366.68 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-BL, UniFi patch cable, 3m, blue
+5.28 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BK-50, UniFi patch cable, 0.4m, black, 50-pack
+90.61 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-BL-10, UniFi patch cable, 2m, blue, 10-pack
+39.90 EUR excl. VAT
 Ubiquiti UACC-Cable-USB-100W-2M-BK, USB-C cable with display, 2m
-26.38 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-W-10, UniFi patch cable, 0.4m, white, 10-pack
-22.62 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, white, 10-pack
-85.10 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-BK-24, UniFi patch cable, 1m, black, 24-pack
-74.36 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 3m, white
-15.52 EUR excl. VAT
-MikroTik IAQM-THC2PV-G, CLAIRÉ air quality monitor, grey
-72.64 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL, UniFi patch cable, 0.4m, blue
+26.44 EUR excl. VAT
+Huawei OPS W022 D, Computer module for IdeaHub, 16GB RAM
+2 272.97 EUR excl. VAT
+Ubiquiti UACC-Cable-USB-100W-1M-BK, USB-C cable with display, 1m
+21.57 EUR excl. VAT
+Huawei IdeaHub B3 Base, Interactive display, 98"
+5 366.48 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.2M-BL-24, UniFi patch cable, 0.2m, blue, 24-pack
+42.07 EUR excl. VAT
+Ubiquiti U7-Industrial, Outdoor UniFi Wi-Fi 7 AP
+345.20 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-W-50, UniFi patch cable, 0.4m, white, 50-pack
+90.61 EUR excl. VAT
+Huawei Aura10, Dual-Band Wi-Fi 7 router
+138.00 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BK, UniFi patch cable, 0.4m, black
 2.37 EUR excl. VAT
-Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
-1 391.59 EUR excl. VAT
-Ubiquiti UACC-AOC-QSFP28-5M, QSFP28 AOC cable, 5m
-148.67 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-5M-W, UniFi patch cable, 5m, white
-6.37 EUR excl. VAT
-Teltonika WANplex, Bonding-only license for 1 device, 3 years
-20.33 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch cable, 2m, white
-4.33 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-15M-W, UniFi patch cable, 15m, white
-18.33 EUR excl. VAT
-Ubiquiti USL-Entry-3, UniFi Protect magnetic door contact, 3-pack
-85.10 EUR excl. VAT
+Teltonika WANplex, Bonding-only license for 1 device, 1 year
+16.25 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-BK-24, UniFi patch cable, 1m, black, 24-pack
+74.44 EUR excl. VAT
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, white
+9.49 EUR excl. VAT
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 15m, black
+47.47 EUR excl. VAT
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, black
+6.88 EUR excl. VAT
 Show next news
-Ubiquiti UniFi Premium Patch Cable, Etherlighting, Cat6a, 0,15m
-4.33 EUR excl. VAT
-Ubiquiti UniFi Etherlighting Patch Cable 1m, white
-5.19 EUR excl. VAT
-Ubiquiti U-Cable-Patch-0.3M-RJ45, UniFi Ethernet Patch Cable, 0.3m, Cat6, white
-1.99 EUR excl. VAT
-Masterlan conector UTP RJ45, Cat.6, 8p8c, cable, golded, pleated
-0.19 EUR excl. VAT
-Solarix universal EASY connector RJ45 CAT5E UTP 8p8c, pass-through
-0.22 EUR excl. VAT
-Ubiquiti UniFi Switch USW-Flex-Mini
-26.95 EUR excl. VAT
+Masterlan patch cable FTP, Cat5e, 0,5m, gray
+0.95 EUR excl. VAT
+Huawei AP673 - WiFi7 indoor Tri Band AP, smart antenna, USB, BLE
+161.33 EUR excl. VAT
+MikroTik RouterBOARD E50UG, hEX (2024 version)
+43.59 EUR excl. VAT
+Protective cap for RJ45 with latch protection, grey color
+0.09 EUR excl. VAT
+MaxLink Passive Gigabit PoE adapter with LED
+2.99 EUR excl. VAT
+TP-Link Archer C64 Dual-Band Wi-Fi Router
+30.33 EUR excl. VAT
 Masterlan comfort patch cable UTP, Cat6, 0,5m, gray
 1.07 EUR excl. VAT
-MikroTik Power Adapter 24V 1A
-4.61 EUR excl. VAT
-TP-Link Archer AX53 Wi-Fi 6 Router
-53.94 EUR excl. VAT
-Ubiquiti U7-LR - UniFi 7 Long-Range Access Point
-155.74 EUR excl. VAT
-TP-Link Archer C6 V3.2 Wi-Fi Router
-32.05 EUR excl. VAT
-Masterlan patch cable UTP, Cat5e, 0,25m, gray
-0.51 EUR excl. VAT
-Frame for TANGO single white
-1.56 EUR excl. VAT
-MaxLink 10G SFP+ optical module, WDM(BiDi), SM, Tx 1270/Rx1330nm, 10km, 1x LC connector, DDM
-18.86 EUR excl. VAT
+MikroTik RouterBOARD RBSXTsq5nD, SXTsq Lite5, L3
+33.23 EUR excl. VAT
 Masterlan conector FTP RJ45, Cat.6, 8p8c, wire, golded, pleated
 0.27 EUR excl. VAT
+Masterlan conector FTP RJ45, Cat.5e, 8p8c, wire, golded
+0.17 EUR excl. VAT
+Ubiquiti UniFi Etherlighting Patch Cable 0,3m, white
+4.30 EUR excl. VAT
+Ubiquiti UCG-Max, UniFi Cloud Gateway Max
+277.47 EUR excl. VAT
+MaxLink 10G SFP+ optical module, WDM(BiDi), SM, Tx 1330/Rx1270nm, 10KM, 1x LC connector, DDM
+18.91 EUR excl. VAT
+Huawei eKitOptiX FS600D, GPON ONT Gateway, Wi-Fi 6
+27.83 EUR excl. VAT
+MikroTik Power Adapter 24V 1A
+4.62 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -119,10 +119,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
-Extension cords
-CnPilot
-Lattice masts
-Antennas with TwistPort
+3G/LTE Routers
+Tubular poles
+Routers and Firewalls
+Pasive PoE
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -237,4 +237,4 @@ LCD monitor HDMI, Displayport cables
 Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
 Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapters
 PoE power
-Thermocamera Bullet , Dome and Turret , Cube , Speed dome (PTZ) , Handheld , Body tempe
+Thermocamera Bullet , Dome and Turret , Cube , Speed dome (P

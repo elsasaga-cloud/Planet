@@ -1,6 +1,6 @@
-# SC-2609 partizanstore.eu · home · https://www.partizanstore.eu/ · fetched 2026-12-22T09:13:55Z · HTTP 403
+# SC-2609 partizanstore.eu · home · https://www.partizanstore.eu/ · fetched 2026-12-23T08:55:30Z · HTTP 403
 Access temporarily blocked
 has been temporarily blocked because of suspicious activity that looked like an attack. The block will be lifted automatically within a few hours.
 If you think this is a mistake, please contact support at info@shoptet.cz and include the details below.
 Details for support :
-IP 3.42.157.65 · ·
+IP 3.42.157.95 · ·

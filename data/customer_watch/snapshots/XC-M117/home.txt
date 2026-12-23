@@ -1,4 +1,4 @@
-# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Sphinx France, solutions M2M et IIoT
 Connexion
 ou
@@ -250,11 +250,6 @@ Extender KVM
 Je découvre
 Nos produits vedettes
 Repoussez les limites de l’Industrie 4.0 avec nos solutions IIoT de pointe.
-Moxa NPort 5650-8 – Serveur de port série 8 ports
-1 184,00 €*
-Moxa EDS-P206A-4PoE - Switch non manageable
-Moxa NPort 5000AI-M12 - Serveur de port série à 4 ports
-Moxa PT-G7728 - Switch Ethernet manageable
 Moxa NPort 5450 – Serveur de port série
 Conseil
 Moxa EDS-518E - Switch Gigabit manageable
@@ -262,6 +257,10 @@ Moxa IKS-6726A/IKS-6728A - Switches Ethernet manageables
 Moxa IKS-6728A-8Po - Switch Ethernet manageable
 Moxa Nport 5600 - Convertisseur série vers Ethernet
 Moxa EDS-2008-ELP - Switch non manageable 8 ports
+Moxa PWR-300 - Alimentation pour les Switches Moxa MRX-G4000/Q4000
+Moxa TN-5510A-8PoE - Switch Ethernet PoE
+Moxa NPort 6100/6200 - Serveur de terminaux
+Moxa EDS-G4014- Switch Gigabit manageable 14 ports
 Votre partenaire unique pour
 l'Internet Industriel des Objets
 Plus de 24 ans d'expérience
@@ -272,41 +271,48 @@ Headphones
 Shop now
 Nos best-sellers
 Découvrez notre sélection de produits les plus vendus.
+Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
+0,00 €*
+Semtech AirLink® XR60 - Routeur 5G industriel
+ADDERLink XDIP-POE - Extender KVM sur IP
+Icron Ranger 2301 - Extendeur USB 2.0
+370,00 €*
 Moxa MGate MB3170 Passerelle Modbus Série vers Ethernet 1 port
 Moxa EDS-408A - Switch Ethernet manageable
 Moxa EDS-316 - Switch industriel 16 ports
-Icron Ranger 2301 - Extendeur USB 2.0
-370,00 €*
-ADDERLink XDIP-POE - Extender KVM sur IP
-Semtech AirLink® XR60 - Routeur 5G industriel
-Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
-0,00 €*
 Je découvre
-Icron Raven 3104 - Extendeur USB 3.1 4 ports
-1 165,00 €*
-Icron Raven 3301 - Extendeur USB à 1 Port
 Icron Arbutus 63301 - Extender USB 1 port
-ADDERLink X-USB PRO - Extender KVM USB
-ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
-Icron Starling 3251C - Extendeur USB 3.2 Type-C
-774,00 €*
 Icron Raven 3104 Pro - Extendeur USB 3.2 4 ports
 1 802,00 €*
-ADDERLINK X-USB PRO MS - Extender KVM à double écran
+Extension pour 4 ports USB 3. 1 jusqu'à 200 mètres via une fibre optique - Icron Raven 3124
+1 398,00 €*
+Extension pour un port USB 3.0 jusqu'à 15 m - Icron Spectra 3001-15
+317,00 €*
+ADDERLink X-USB PRO - Extender KVM USB
+Icron Spectra 3022 - Extendeur USB 3.0 par fibre optique
+847,00 €*
 Icron Ranger 2304PoE - Extendeur USB 2.0 4 ports
 445,00 €*
-Icron Ranger 2324 - Extendeur USB 2.0 4 ports
-948,00 €*
-Premio VIO-117C - Panel PC
-Premio VIO-115R - Panel PC
-Advantech TPC-1840WP 18,5" WXGA TFT LCD Multi-Touch Panel Computer avec processeur AMD Dual-core
-Panel PC Advantech PPC-324W-P7 23,8" sans ventilateur avec processeur Intel® Core™ i
-Panneau de commande Advantech WOP-212K 12" XGA installé avec le logiciel HMINavi
-Advantech TPC-2181W Terminal client léger modulaire Intel® Celeron®
-Advantech TPC-651T 5,7" TFT LED LCD Intel® Atom™ Terminal client léger
-Advantech TPC-650H / TPC-1250H / TPC-1550H / TPC-1750H 5.7&#8243; VGA / 12.1&#8243; SVGA / 15&#8243; XGA/17&#8243; Ordinateurs clients légers Intel® Atom™ LCD TFT SXGA
-Advantech SPC-2140WP 21,5" Full HD TFT LCD Stationnaire Multi-Touch Panel Ordinateur avec processeur AMD double cœur
-Advantech TPC-8100TR - Panel PC 10,4"
+Extension pour 4 ports USB2.0 jusqu'à 10 km via la fibre - Icron Ranger 2344
+1 054,00 €*
+ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
+ADDER C-USB-LAN-R - Récepteur USB 2.0 sur LAN GbE
+MACTRON GROUP WAM1707 - Panel PC Windows 17"
+0,00 €*
+Moxa MPC-2120 Series Ordinateurs industriels sans ventilateur 12 pouces
+MACTRON GROUP WCP2157 - Panel PC Windows 21.5″
+0,00 €*
+MACTRON GROUP WCP1567 - Panel PC Windows 15.6″
+0,00 €*
+MACTRON GROUP WAM2157 - Panel PC Windows 21.5"
+MACTRON GROUP WAM2152 - Panel PC Android 21.5"
+MACTRON GROUP WAM1702 - Panel PC Android 17"
+MACTRON GROUP WAM1700 - Panel PC Windows 17"
+0,00 €*
+MACTRON GROUP WAM1202 - Panel PC Android 12"
+0,00 €*
+MACTRON GROUP WAM1162 - Panel PC Android 11.6"
+0,00 €*
 Je découvre
 Colonne 1
 Pionnier depuis plus de 25 ans , SPHINX France offre des solutions innovantes en cybersécurité OT , IA et IoT pour connecter et optimiser les ressources industrielles dans des secteurs clés comme l’énergie, le transport et l’industrie 4.0 .

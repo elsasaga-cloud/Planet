@@ -1,4 +1,4 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Uwaga! To nie jest oficjalna strona CTR.
 Nasz sklep działa wyłącznie pod adresem . Ta strona się pod nas podszywa.
@@ -53,8 +53,8 @@ Ilość kanałów: 16-kanałowy 105
 Ilość kanałów: 32-kanałowy 28
 Ilość kanałów: 4-kanałowy 89
 Ilość kanałów: 8-kanałowy 79
-Alarmy 608 › Alarmy
-Zobacz wszystko (608)
+Alarmy 606 › Alarmy
+Zobacz wszystko (606)
 Alarmy bezprzewodowe Zestawy alarmowe bezprzewodowe 6
 Centrale bezprzewodowe 12
 Czujki bezprzewodowe 50
@@ -62,7 +62,7 @@ Sygnalizatory bezprzewodowe 6
 Piloty / breloki 29
 Centrale alarmowe Centrale do domu 35
 Centrale do firmy 24
-Czujki alarmowe Czujki PIR 80
+Czujki alarmowe Czujki PIR 78
 Czujki dualne 31
 Czujki dymu 17
 Czujki czadu 1
@@ -246,7 +246,7 @@ Zestawy monitoringu Wi-Fi
 Monitoring analogowy 903 produktów
 Kamery analogowe (4w1 / AHD / TVI / CVI)
 Rejestratory DVR/XVR
-Alarmy 608 produktów
+Alarmy 606 produktów
 Czujki alarmowe
 Moduły komunikacyjne
 Alarmy bezprzewodowe

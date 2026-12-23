@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-12-23T08:55:30Z · HTTP 200
 404
 Visiotech | Mayorista CCTV y Seguridad
 Productos CCTV IP
@@ -321,7 +321,6 @@ Pulsadores
 Relés
 Alimentación
 X-Security Lectores
-Autónomos
 Hysoon Autónomos
 ZKTeco Terminales
 Software
@@ -392,6 +391,7 @@ Soy distribuidor
 Pequeña Oficina / Oficina en casa
 Enterprise / Datacenter Switching
 Wireless
+Storage
 Trackers Teltonika
 Queclink
 Magnitracking

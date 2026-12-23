@@ -1,4 +1,5 @@
-# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-864 dacelsolutions.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCs4ygVVJksvG3FTj7K_mZYw · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-22T14:00:21+00:00	Sabit IP Yoksa PLC'ye Uzaktan Erişilir mi? Port Neden İşe Yaramaz?	https://www.youtube.com/shorts/RuU9O8CT55Y
 2026-12-20T14:00:28+00:00	İnternete Açık PLC Bulunabilir mi? Açık Port Nasıl Bulunur?	https://www.youtube.com/shorts/wEHtDyiRYUA
 2026-12-18T14:00:21+00:00	V-BOX Nedir? V-BOX Kapanınca Makine Durur mu?	https://www.youtube.com/shorts/aaENm0Z2OyA
 2026-12-16T14:00:35+00:00	PLC'ye Uzaktan Erişim Nedir? Program Evden Açılabilir mi?	https://www.youtube.com/shorts/V7c22Ozxxcs
@@ -13,4 +14,3 @@
 2026-11-27T14:00:07+00:00	PLC Analog Giriş Nedir? PLC Basıncın Ne Kadar Olduğunu Nasıl Bilir?	https://www.youtube.com/shorts/CAqQzH7MqTw
 2026-11-25T14:00:31+00:00	PLC Counter Nedir? Sayı Neden Yalnız Bir Artıyor?	https://www.youtube.com/shorts/TJPgqdQSZMI
 2026-11-23T14:00:34+00:00	PLC Timer Nedir? Valf Üç Saniye Dolunca Nasıl Açılır?	https://www.youtube.com/shorts/VbbqxIFGS7g
-2026-11-21T14:00:35+00:00	Ladder Diyagram Nasıl Okunur? Kontak ve Bobin Ne İşe Yarar?	https://www.youtube.com/shorts/ablKYHdRnJo

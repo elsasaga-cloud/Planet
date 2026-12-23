@@ -1,7 +1,20 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-22T09:13:55Z · HTTP 200
-21.12.2026 11.44.28	Snor MM DPX Armert LC/PC-LC/PC 25 m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-25/snor-mm-dpx-armert-lc-pc-lc-pc-25-m-50-om1-bif-%c3%b83mm-oransje-lszh-lc-uniboot
-21.12.2026 11.43.34	Snor MM DPX Armert LC/PC-LC/PC 20 m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-20/snor-mm-dpx-armert-lc-pc-lc-pc-20-m-50-om1-bif-%c3%b83mm-oransje-lszh-lc-uniboot
-21.12.2026 11.22.06	Snor MM DPX Armert LC/PC-LC/PC xx m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-xx/snor-mm-dpx-armert-lc-pc-lc-pc-xx-m-50-om1-bif-%c3%b83mm-oransje-lszh-lc-uniboot
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-23T08:55:30Z · HTTP 200
+23.12.2026 09.12.48	Patch MM MPO/PC8(f)/(f), pol. B, 50 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-50/patch-mm-mpo-pc8f-f-pol-dot--b-50-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.12.01	Patch MM MPO/PC8(f)/(f), pol. B, 40 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-40/patch-mm-mpo-pc8f-f-pol-dot--b-40-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.11.15	Patch MM MPO/PC8(f)/(f), pol. B, 35 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-35/patch-mm-mpo-pc8f-f-pol-dot--b-35-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.10.29	Patch MM MPO/PC8(f)/(f), pol. B, 30 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-30/patch-mm-mpo-pc8f-f-pol-dot--b-30-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.09.41	Patch MM MPO/PC8(f)/(f), pol. B, 25 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-25/patch-mm-mpo-pc8f-f-pol-dot--b-25-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.08.59	Patch MM MPO/PC8(f)/(f), pol. B, 20 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-20/patch-mm-mpo-pc8f-f-pol-dot--b-20-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.08.07	Patch MM MPO/PC8(f)/(f), pol. B, 15 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-15/patch-mm-mpo-pc8f-f-pol-dot--b-15-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.07.25	Patch MM MPO/PC8(f)/(f), pol. B, 10 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-10/patch-mm-mpo-pc8f-f-pol-dot--b-10-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.06.34	Patch MM MPO/PC8(f)/(f), pol. B, 7 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-07/patch-mm-mpo-pc8f-f-pol-dot--b-7-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.05.45	Patch MM MPO/PC8(f)/(f), pol. B, 5 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-05/patch-mm-mpo-pc8f-f-pol-dot--b-5-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 09.04.41	Patch MM MPO/PC8(f)/(f), pol. B, 3 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-03/patch-mm-mpo-pc8f-f-pol-dot--b-3-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+23.12.2026 08.37.19	Patch MM MPO/APC8 Hunn-Hunn pol B, xx m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-xx/patch-mm-mpo-apc8-hunn-hunn-pol-b-xx-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
+22.12.2026 11.27.12	Y-SPLIT MPO/APC12(f)-2xMPO/APC4(f), 5 m	https://www.fiberworks.no/multimodus-50-125-10g-plus--(om4)/p-om4-m3m-m1fbm4f-05/y-split-mpo-apc12f-2xmpo-apc4f-5-m-50-om4-bif-%c3%b83mm-e-dot-fiolett-pol-dot--b-elite
+21.12.2026 11.44.28	Snor MM DPX Armert LC/PC-LC/PC 25 m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-25/snor-mm-dpx-armert-lc-pc-lc-pc-25-m-62-5-om1-%c3%b83mm-oransje-lszh-lc-uniboot
+21.12.2026 11.43.34	Snor MM DPX Armert LC/PC-LC/PC 20 m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-20/snor-mm-dpx-armert-lc-pc-lc-pc-20-m-62-5-om1-%c3%b83mm-oransje-lszh-lc-uniboot
+21.12.2026 11.22.06	Snor MM DPX Armert LC/PC-LC/PC xx m	https://www.fiberworks.no/fiberworks-as/p-om1-uao-lcp-lcp-xx/snor-mm-dpx-armert-lc-pc-lc-pc-xx-m-62-5-om1-%c3%b83mm-oransje-lszh-lc-uniboot
 18.12.2026 16.02.16	QSFP28, 100GBASE-ER4L, 4x25.8 Gbps, 40km	https://www.fiberworks.no/fiberworks-as/qsfp28-er4l-h/qsfp28-100gbase-er4l-4x25-dot-8-gbps-40km-1310nm-14-18db-sm-lc-hp
 18.12.2026 16.00.49	QSFP28, 100GBASE-CWDM4, 2 km	https://www.fiberworks.no/fiberworks-as/qsfp28-cwdm4-h/qsfp28-100gbase-cwdm4-2-km-cwdm-1270-1330nm-3-dot-5db-sm-hp
 18.12.2026 11.25.44	Preterm SM G48 QXAI SC/UPC-Åpen 100 m	https://www.fiberworks.no/fiberworks-as/pk-y48lt-scu-pig-100/preterm-sm-g48-qxai-sc-upc-%c3%a5pen-100-m-9-os2-g-dot-657-dot-a1-900%c2%b5m-haler-l1-8m
@@ -48,18 +61,4 @@
 04.12.2026 09.27.30	Preterm SM G2 SUPRA LC/UPC-LC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-lcu-lcu270/preterm-sm-g2-supra-lc-upc-lc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 02.12.2026 09.41.12	Adapter hybrid SM/MM LC(F)-FC(F)	https://www.fiberworks.no/fiberworks-as/ada-lcufcuff/adapter-hybrid-sm-mm-lcf-fcf-lc-hunn-til-fc-hunn-sc-spx-footprint
 01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-pm-high-plus-/veex-fx82-opm-high-power-800-1700nm-50-til--plus-26dbm-lc-sc-st
-01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-ols--plus-26-50dbm-mm-850-1300nm-og-sm-1310-1550nm
-01.12.2026 12.53.25	SFP, 100/155Mbps FE, 40km	https://www.fiberworks.no/fiberworks-as/sfp-100base-ex-s/sfp-100-155mbps-fe-40km-1310nm-27db-sm-siemens
-01.12.2026 12.27.01	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-10m-mei/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-10m-nvidia-infiniband
-01.12.2026 12.26.11	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-10m-me/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-10-meter-nvidia
-01.12.2026 12.22.18	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-5m-mei/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-5m-nvidia-infiniband
-01.12.2026 12.21.17	QSFP28, 100G Active Optical Cable (AOC)	https://www.fiberworks.no/fiberworks-as/qsfp28-aoc-5m-me/qsfp28-100g-active-optical-cable-aoc-100gbase-sr4-aoc-5-meter-nvidia
-01.12.2026 10.53.21	Trunk SM 8xMPO12/APC(f)/(f) Pol B 17 m	https://www.fiberworks.no/fiberworks-as/p-a1-m1y-8m1fbm1f-17/trunk-sm-8xmpo12-apcf-f-pol-b-17-m-9-os2-g-dot-657-dot-a1-8x-base-12-gul-elite
-01.12.2026 10.43.47	Trunk SM 4xMPO12/APC(f)/(f) Pol. B, 24 m	https://www.fiberworks.no/fiberworks-as/p-a1-m9y-4m1fbm1f-24/trunk-sm-4xmpo12-apcf-f-pol-dot--b-24-m-9-os2-g-dot-657-dot-a1-4x-base-12-gul-elite
-01.12.2026 10.39.21	Trunk SM 4xMPO12/APC(f)/(f) Pol. B, 16 m	https://www.fiberworks.no/fiberworks-as/p-a1-m9y-4m1fbm1f-16/trunk-sm-4xmpo12-apcf-f-pol-dot--b-16-m-9-os2-g-dot-657-dot-a1-4x-base-12-gul-elite
-30.11.2026 14.24.37	Battery Pack, 75Whr 10.8V	https://www.fiberworks.no/veex/vx-b02-06-008g/battery-pack-75whr-10-dot-8v-erstatningsbatteri-til-fx120-mtx150-wx15
-27.11.2026 10.32.05	DIN-boks Mini preterm G8 LCU-Åpen 13 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-13/din-boks-mini-preterm-g8-lcu-%c3%a5pen-13-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
-27.11.2026 10.30.25	DIN-boks Mini preterm G8 LCU-Åpen 12 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-12/din-boks-mini-preterm-g8-lcu-%c3%a5pen-12-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
-27.11.2026 10.25.40	DIN-boks Mini preterm G8 LCU-Åpen 11 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-11/din-boks-mini-preterm-g8-lcu-%c3%a5pen-11-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
-27.11.2026 10.17.36	DIN-boks Mini preterm G8 LCU-Åpen 10 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-10/din-boks-mini-preterm-g8-lcu-%c3%a5pen-10-m-lc-upc-i-din-boks-%c3%a5pen-ende-b
-27.11.2026 10.11.52	DIN-boks Mini preterm G8 LCU-Åpen 9 m	https://www.fiberworks.no/fiberworks-as/pd2-y08ms-lcu-pig-09/din-bok
+01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-o

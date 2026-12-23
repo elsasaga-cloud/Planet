@@ -1,4 +1,4 @@
-# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-311 dipolnet.cz · home · https://www.dipolnet.cz/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Monitorování IP, LAN, WLAN, TV, SAT, Antény, Vodiče - DIPOL
 Přizpůsobíme se vám
 Používáme cookies , aby náš obchod fungoval spolehlivě a přizpůsobil se vám. Cookies nám umožňují přizpůsobit obsah a propagační akce vašim zájmům.
@@ -463,13 +463,13 @@ Data firmy
 Přihlaste se
 Zaregistrujte se
 Pomoc
-Signal Fire Welding Machines
-Signal Fire Welding Machines – which model is right for you?
-Which model is right for you?
-Dozvědět se více
 Signal Pro
 Multiswitche Signal Pro
 nová řada multiswitchů
+Dozvědět se více
+Signal Fire Welding Machines
+Signal Fire Welding Machines – which model is right for you?
+Which model is right for you?
 Dozvědět se více
 Doporučené produkty
 Nové produkty Novinky
@@ -549,73 +549,76 @@ Předchozí nejnižší cena: 11081,79 Kč
 6759,89 Kč
 5586,69 Kč bez DPH
 Zobrazit všechny
-Kód: E1015_500
-Náhled
-Coaxial Cable (75 ohm): TRISET-113 1.13/4.8/6.8 [500m]
-9634,63 Kč
-Předchozí nejnižší cena: 8189,44 Kč
-7900,39 Kč
-6529,25 Kč bez DPH
-Kód: E1016_500
+Kód: L1416
 Do košíku
 Náhled
-Koaxiální kabel 75 Ohm TRISET PLUS Dca LSZH
-třída A+ 1,13/4,8/6,8 110 dB [500m]
-10696,40 Kč
-Předchozí nejnižší cena: 9091,94 Kč
-8771,05 Kč
-7248,80 Kč bez DPH
-Kód: E1017_500
-Náhled
-Koaxiální kabel 75ohm: TRISET-113 PE (gelem plněný) Fca 1,13/4,8/6,8 100 dB [500 m]
-10381,80 Kč
-Předchozí nejnižší cena: 8824,53 Kč
-8513,08 Kč
-7035,60 Kč bez DPH
-Kód: E1020_500
+SFP Transceiver: ULTIMODE SFP-203/5G SC (jednomódové vlákno do 20 km)
+220,22 Kč
+Předchozí nejnižší cena: 220,22 Kč
+209,21 Kč
+172,90 Kč bez DPH
+Kód: L1417
 Do košíku
 Náhled
-Koaxiální kabel 75 Om TRISET B2CA LSZH klasa A++ 1,05/4,6/6,9 120 dB [500m]
-17735,58 Kč
-Předchozí nejnižší cena: 15075,24 Kč
-14543,17 Kč
-12019,15 Kč bez DPH
-Kód: E1910
+SFP Transceiver: ULTIMODE SFP-205/3G SC (jednomódové vlákno do 20 km)
+283,14 Kč
+Předchozí nejnižší cena: 283,14 Kč
+268,98 Kč
+222,30 Kč bez DPH
+Kód: L5936
 Do košíku
 Náhled
-Skládací stojan pro odvíjení kabelu na cívkách
-1061,78 Kč
-Předchozí nejnižší cena: 1061,78 Kč
-1008,69 Kč
-833,63 Kč bez DPH
-Kód: E80070
+Vizuální lokátor poruch VFL ULTIMODE VFL-V1-10
+464,04 Kč
+Předchozí nejnižší cena: 464,04 Kč
+440,84 Kč
+364,33 Kč bez DPH
+Kód: L5939
 Do košíku
 Náhled
-Univerzální kleště ZZ-070 MASTER
-1061,78 Kč
-Předchozí nejnižší cena: 1061,78 Kč
-1019,30 Kč
-842,40 Kč bez DPH
-Kód: E80078
+Vizuální vyhledávač poruch VFL (LED, tester RJ45) ULTIMODE VFL-V3-15
+637,07 Kč
+Předchozí nejnižší cena: 477,80 Kč
+445,95 Kč
+368,55 Kč bez DPH
+Kód: M3211
 Do košíku
 Náhled
-Univerzální kompresní kleště MASTER pro přímé a úhlové konektory BNC, F, IEC, RCA
-668,53 Kč
-Předchozí nejnižší cena: 668,53 Kč
-635,10 Kč
-524,88 Kč bez DPH
-Kód: E8050
+Multifunkční tester CCTV Signal MT-11 (5,4", IP, HD-CVI / AHD / HD-TVI / CVBS, HDMI, PoE)
+7865,00 Kč
+Předchozí nejnižší cena: 5898,75 Kč
+5505,50 Kč
+4550,00 Kč bez DPH
+Kód: R694100
 Do košíku
 Náhled
-Odizolovací nástroj MM-412 MASTER pro kabely: RG-59, RG-6, RG-11, TRISET a telefonní kabely
-196,63 Kč
-Předchozí nejnižší cena: 196,63 Kč
-188,76 Kč
-156,00 Kč bez DPH
+TV/R/SAT zásuvka koncová
+102,25 Kč
+Předchozí nejnižší cena: 102,25 Kč
+97,14 Kč
+80,28 Kč bez DPH
+Kód: R694130
+Do košíku
+Náhled
+Účastnická zásuvka Signál RTV koncová
+108,54 Kč
+Předchozí nejnižší cena: 108,54 Kč
+103,12 Kč
+85,22 Kč bez DPH
+Kód: R86301
+Do košíku
+Náhled
+Modulátor Signal HDMI - 1xCOFDM (DVB-T)
+3067,35 Kč
+Předchozí nejnižší cena: 3067,35 Kč
+2913,98 Kč
+2408,25 Kč bez DPH
 Zobrazit všechny
 V posledním zpravodaji
 Wi-Fi 8 – stabilnější připojení v přetížených sítích.
 Wi-Fi 8 je další generace bezdrátových sítí, vyvíjená v rámci projektu standardu IEEE 802.11bn. Jedním z jejích hlavních cílů je zlepšení spolehlivosti připojení v místech, kde síť současně využívá mnoho zařízení a kde se dosahy přístupových bodů překrývají. V kancelářské budově nebo bytovém domě může uživatel tuto změnu pocítit v podobě menších zpoždění a stabilnějšího přenosu v době největšího zatížení....
 Pokračovat ve čtení
 TRISET-302 – praktické balení, snazší přeprava a odvíjení kabelu.
-Koaxiální kabel TRISET-302 Eca o délce 250 m (E1005_250) se dodává v praktickém kartonovém balení s cívkou. Toto řešení představuje pohodlnou alternativu k tradičním velkým cívkám o délce 500 m. Menší množství kabelu znamená nižší hmotnost celého balení, díky čemuž se snáze přenáší, přepravuje a skladuje. Balení bylo navrženo také s ohledem na pohodlí instalatéra. Cívka umístěná v krabici umožňuje plynulé odví
+Koaxiální kabel TRISET-302 Eca o délce 250 m (E1005_250) se dodává v praktickém kartonovém balení s cívkou. Toto řešení představuje pohodlnou alternativu k tradičním velkým cívkám o délce 500 m. Menší množství kabelu znamená nižší hmotnost celého balení, díky čemuž se snáze přenáší, přepravuje a skladuje. Balení bylo navrženo také s ohledem na pohodlí instalatéra. Cívka umístěná v krabici umožňuje plynulé odvíjení kabelu bez nutnosti použití dalších stojanů či odvíječů. Kabel lze pohodlně odebí...
+Pokračovat ve čtení
+DIPOL 

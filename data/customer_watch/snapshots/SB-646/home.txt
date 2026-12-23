@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -57,12 +57,12 @@ Canlı Vitrin ‹ ›
 Bu Hafta En Çok İncelenen Tiwox Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Stokta
 Ürünü İncele
-Yeni Geldi Asus Asus Geforce DUAL-RTX5060-O8G-A 8GB GDDR7 128BIT 1XHDMI 3XDP Ekran Kartı
+Yeni Geldi Beek Beek BS-VSP-HA04 4K 4PORT HDMI Video Çoklayıcı
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Epson
-1.030 ürün
-Epson Ürünleri
+Öne Çıkan Marka Intel
+560 ürün
+Intel Ürünleri
 Son Duyuru Seagate'ten Türkiye Yılın İş Ortağı Ödülü
 16 Aralık 2026
 Duyuruyu Oku
@@ -87,9 +87,9 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-899 ürün
+901 ürün
 Güvenlik Ürünleri
-915 ürün
+914 ürün
 Ağ Ürünleri
 781 ürün
 Baskı Çözümleri
@@ -114,11 +114,10 @@ Dell NB Pro Essentials PV15250 PV15250_RPLU_P_U I5-1334U 16GB 512SSD DOS 15.6
 Görsel Hazırlanıyor
 Beek
 Beek BN-J9283D-DAC-03 / 10G SFP+ 10G Dac Cable 3 Mt
-Görsel Hazırlanıyor
-Kingston
-32 GB Kingston DDR5 6400MHZ CL52 KSM64R52BD8-32MH
-Lenovo
-Lenovo NB E16 ThinkPad 22AY0038TX Ultra 7 258V 32GB 1TB SSD O/B 16 DOS (3 Yıl Garanti)
+Hikvision
+Hikvision DS-PWA64-KIT-WE Axpro 868MHZ 3G/WIFI Kablosuz Alarm Seti
+Hikvision
+Hikvision DS-2CD1643G2-LIZSU 4MP 2.8-12MM Motorize Lens 50 Metre Smart Hybrid Dahili Mikrofon IP Bullet Kamera
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 13 markadan 30 ödül. Tedarik gücümüzün üçüncü taraf onayı.

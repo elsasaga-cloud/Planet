@@ -1,4 +1,4 @@
-# SB-465 Koza · home · https://kozaguvenlik.com.tr/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-465 Koza · home · https://kozaguvenlik.com.tr/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Koza Güvenlik, IP Kamera, AHD Kamera, Teletek Alarm, Akıllı Ev Sistemleri
 Daha Fazla
 Bayi Girişi / Bayi Başvurusu
@@ -279,35 +279,49 @@ Tümünü Göster
 ▼
 Recommend
 Yeni
-AJAX Hub 2
+AJAX 12-24V PSU for Hub 2..
 Yeni
-AJAX Hub 2 4G
+AJAX 12V PSU for Hub/Hub ..
 Yeni
-AJAX Hub 2 Plus
+AJAX 12V PSU for NVR
 Yeni
-AJAX Hub 4G
+AJAX 6V PSU for Hub 2
 Yeni
-AJAX StarterKit 4G
+AJAX Brandplate for Stree..
 Yeni
-StarterKit 4G
-Teletek Eclipse 8 Alarm P..
-Teletek Eclipse 16 Alarm ..
-Teletek Eclipse 32 Alarm ..
-Teletek Eclipse 99 Alarm ..
-Teletek Bravo Kablosuz Al..
-DSC PC1404 Alarm Kontrol ..
-DSC PC1616 LCD Alarm Kont..
-DSC PC1616 Led Alarm Kont..
-DSC PC1832 Alarm Kontrol ..
-DSC PC1864 Alarm Kontrol ..
-Teletek AUMS-12S Manyetik..
-Teletek Eclipse LCD32/PR ..
-Teletek Eclipse LCD32S PR..
-Teletek Eclipse LED16A Tu..
+AJAX BulletCam (5 MP/2.8 ..
+Yeni
+AJAX BulletCam (5 MP/4 mm..
+Yeni
+AJAX BulletCam (8 MP/2.8 ..
+Yeni
+AJAX BulletCam (8 MP/4 mm..
+Yeni
+AJAX BulletCam HL (5 MP/2..
+Yeni
+AJAX BulletCam HL (5 MP/4..
+Yeni
+AJAX BulletCam HL (8 MP/2..
+Yeni
+AJAX BulletCam HL (8 MP/4..
+Yeni
+AJAX BulletCam HLVF (5 MP..
+Yeni
+AJAX BulletCam HLVF (8 MP..
+Yeni
+AJAX Button
+Yeni
+AJAX CombiProtect
+Yeni
+AJAX Curtain Outdoor
+Yeni
+AJAX Curtain Outdoor Mini..
+Yeni
+AJAX CurtainCam Outdoor H..
 Yangın İhbar
-Adresli Sistem
 Konvansiyonel Sistem
 Yangın Acil Çıkış Levhaları..
+Söndürme Sistemleri
 Tümünü Göster
 Yangın Alarm Sisteml..
 Teletek IRIS PRO 1Looplu Adresli Yangın İhbar Pane..
@@ -331,8 +345,8 @@ Teletek SIMPO 2 Loop Adresli Yangın İhbar Paneli
 BENTEL J408-4 4 Zone Konvansiyonel Yangın Alarm Pa..
 BENTEL J408-8 8 Zone Konvansiyonel Yangın Alarm Pa..
 PDKS Sistemleri
-Parmak İzi PDKS Sistemleri..
 Yüz Tanıma PDKS Sistemleri..
+Kartlı PDKS Sistemleri..
 Tümünü Göster
 Key Touch FD-200 Yüz Tanıma Sistemi
 Key Touch FD-780 Yüz Tanıma ve Kartlı Sistem

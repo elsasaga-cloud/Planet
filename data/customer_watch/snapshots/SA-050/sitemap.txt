@@ -1,4 +1,4 @@
-# SA-050 impakt.com.pl · sitemap · https://impakt.com.pl/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SA-050 impakt.com.pl · sitemap · https://impakt.com.pl/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
 	https://impakt.com.pl/
 	https://impakt.com.pl/o-firmie
 	https://impakt.com.pl/o-firmie/odpowiedzialny-biznes
@@ -79,3 +79,4 @@
 	https://impakt.com.pl/o-firmie/aktualnosci/xv-lecie-genesis-wspolne-swietowanie-na-gali
 	https://impakt.com.pl/o-firmie/aktualnosci/podsumowanie-roku-2026-armac
 	https://impakt.com.pl/o-firmie/aktualnosci/podsumowanie-roku-2026-lanberg
+	https://impakt.com.pl/o-firmie/aktualnosci/wesolych-swiat-i-szczesliwego-nowego-roku

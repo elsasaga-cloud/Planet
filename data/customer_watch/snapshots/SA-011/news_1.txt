@@ -1,4 +1,4 @@
-# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SA-011 CXR · news_1 · https://www.cxr.com/en/news/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 News - CXR
 Smart Solutions for Smart Networks
 Toggle navigation
@@ -72,6 +72,12 @@ User manuals
 ×
 Home
 News
+5 GHz wireless connectivity
+22/12/2026
+Discover the CXR radio half-bridge units (WBB-516AC & WBB-519AC) for your point-to-point links and HIPERLAN network access (CPE).
+Designed to last in outdoor environments, they bring together the essentials for establishing reliable connections:
+5 GHz (802.11ac) performance: up to 866 Mbps in the 5.150–5.875 GHz band (and up to ~400 Mbps of actual TCP traffic in half-duplex,...
+Read More
 Should we deploy fiber optics everywhere, or make the most of the networks already in place?
 08/12/2026
 “Should fiber optics be deployed everywhere, or should we make the most of existing networks? How can infrastructure be modernized while keeping costs under control?”
@@ -127,14 +133,6 @@ CXR joins LA FRENCH FAB
 CXR is proud to join La French Fab to showcase French industrial expertise and contribute to the prominence of its region.
 By joining this dynamic network, CXR reaffirms its commitment to a local, innovative, and sustainable industry.
 #FrenchFab
-Read More
-Reduce your infrastructure costs with the SWMDL-H-4GPS-2USF-B switch
-18/08/2026
-Optimize your industrial deployments (video surveillance, IoT, Smart City) with an all-in-one solution designed for cost-effectiveness.
-Key benefits for your budgets:
-Hardware savings: Integrated voltage booster (12/24V to PoE+). No need to purchase expensive 48V power supplies.
-Simplified installation: Compact DIN-rail form factor. Reduces cabinet size and labor time.
-Maximum...
 Read More
 1
 2

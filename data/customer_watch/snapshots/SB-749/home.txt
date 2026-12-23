@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · home · https://www.ecin.ca · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-749 ecin.ca · home · https://www.ecin.ca · fetched 2026-12-23T08:55:30Z · HTTP 200
 Open Networking Systems Integrator | ECIN Canada
 Skip to Content
 Open Solutions
@@ -71,12 +71,12 @@ Contac​​​​t ​​​​​​Us
 Unlock Your Network.
 Open Networking & Connectivity
 Explore Open Connectivity
-Explore Open Visibility
 See Every Packet.
 Open Visibility
-Explore Timing & Sync
-Trust Every Second
+Explore Open Visibility
+Trust Every Second.
 Timing & Synchronization
+Explore Timing & Sync
 All Your Networking Needs. One Shop.
 From optics to switches — everything ships from our Canadian warehouse.
 SONiC Switches

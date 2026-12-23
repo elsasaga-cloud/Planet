@@ -1,8 +1,8 @@
-# SC-1793 axisindia.in · sitemap · https://axisindia.in/sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1793 axisindia.in · sitemap · https://axisindia.in/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
 2026-09-21	http://axisindia.in/
 2025-12-31	http://axisindia.in/about-us/
 2026-05-27	http://axisindia.in/about-us/brand-story/
-2026-12-21	http://axisindia.in/about-us/company-profile/
+2026-12-23	http://axisindia.in/about-us/company-profile/
 2026-05-15	http://axisindia.in/about-us/code-of-conduct/
 2026-03-17	http://axisindia.in/about-us/vision-mission-values/
 2026-05-15	http://axisindia.in/about-us/manufacturing-facilities/

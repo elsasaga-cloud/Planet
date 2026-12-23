@@ -1,12 +1,21 @@
-# SB-402 sfpturkey.com.tr · home · https://www.sfpturkey.com.tr/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-402 sfpturkey.com.tr · home · https://www.sfpturkey.com.tr/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 SFP Turkey - SFP Çözüm Merkeziniz
 0555 090 87 37
 satis@sfpturkey.com.tr
-USD : 51.5178 TL
+USD : 51.5442 TL
 Bayi Girişi
 Ara
 0
 KAMPANYALI ÜRÜNLER
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-SX 850nm 550Mt SR MM LC DDM Industrial Grade
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM
+Sepete Ekle
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM Industrial Grade
+Sepete Ekle
 Favori Ekle
 GENERIC Uyumlu Gigabit SFP Modül - 1000Base-EX 1310nm 40Km ER SM LC DDM
 Sepete Ekle
@@ -56,6 +65,9 @@ Favori Ekle
 GENERIC Uyumlu Gigabit SFP Modül - 1000Base-SX 850nm 550Mt SR MM LC DDM
 Sepete Ekle
 EN ÇOK SATAN ÜRÜNLER
+Favori Ekle
+GENERIC Uyumlu Gigabit SFP Modül - 1000Base-LX 1310nm 20Km LR SM LC DDM
+Sepete Ekle
 Favori Ekle
 GENERIC Uyumlu Gigabit Bi-Di SFP Modül - 1000Base-LX 1550nm TX/1310nm RX 5Km SM LC DDM Bidirectional
 Sepete Ekle

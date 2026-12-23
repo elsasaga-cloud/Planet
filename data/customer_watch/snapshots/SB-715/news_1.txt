@@ -1,4 +1,4 @@
-# SB-715 netsys.com.tw · news_1 · https://netsys.com.tw/news.html · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-715 netsys.com.tw · news_1 · https://netsys.com.tw/news.html · fetched 2026-12-23T08:55:30Z · HTTP 200
 National Enhance Technology Corp.
 Top
 National Enhance Technology Corp.
@@ -156,4 +156,4 @@ sales@netsys.com.tw
 Follow Netsys
 Linkedin
 Facebook
-Copyright © 2021, National Enhance Technology Corp. , All rights reserved.
+Copyright © 2026 , National Enhance Technology Corp. , All rights reserved.

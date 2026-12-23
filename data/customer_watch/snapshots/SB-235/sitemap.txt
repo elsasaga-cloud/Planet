@@ -1,4 +1,4 @@
-# SB-235 bositaly.it · sitemap · https://bositaly.it/wp-sitemap.xml · fetched 2026-12-22T09:13:55Z · HTTP 403
+# SB-235 bositaly.it · sitemap · https://bositaly.it/wp-sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 403
 Access Blocked — IP Not Allowed
 Access Blocked
 has been blocked due to security restrictions or policy rules, check/delist it on TuoIP.eu

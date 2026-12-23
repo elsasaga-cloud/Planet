@@ -1,4 +1,4 @@
-# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-452 espuk.com · news_2 · https://espuk.com/news-page?type=news · fetched 2026-12-23T08:55:30Z · HTTP 200
 ESP | Latest News
 Scolmore Group Sites
 Click
@@ -187,15 +187,16 @@ of
 6
 results
 Scolmore Group
-Unicrimp
 ESP
+Unicrimp
 Ovia
 Elucian
+Technical/Quality
+ESP - Technical
 External Sales
 Customer Service
 Export
 Marketing & Design
-Technical/Quality
 View vacancy's with other Scolmore Group companies or departments
 Prev
 Next
@@ -206,8 +207,12 @@ Showing -
 to
 12
 of
-20
+22
 results
+Quality Control Engineer
+Find out more
+Technical Support Advisor
+Find out more
 Group Specification & Key Account Manager - Scotland
 Find out more
 Customer Service Advisor
@@ -228,10 +233,6 @@ Group Key Account & Specification Manager - Northern Ireland
 Find out more
 Product Design Engineer
 Find out more
-Product Design Engineer
-Find out more
-Design Support Engineer
-Find out more
 Prev
 Next
 1
@@ -241,7 +242,7 @@ Showing -
 to
 12
 of
-20
+22
 results
 Your trusted partner for innovative and advanced fire &
 security solutions, ensuring protection, peace of mind,

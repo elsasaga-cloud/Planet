@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
 Blog Técnico | SYSCOM
 Productos
 0
@@ -13,10 +13,10 @@ Apps
 Blog Buscar artículos
 Todos
 Ventas 835
-Videovigilancia 774
+Videovigilancia 775
 Radiocomunicación 746
 Sistemas de Seguridad 605
-Networking 596
+Networking 597
 Control de acceso 442
 Wireless 372
 Intrusión 308
@@ -33,9 +33,14 @@ Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog Técnico SYSCOM
+Convertidores de Medios PLANET: PoE, 10G e Industrial para Cada Tipo de Red
+Conoce los convertidores de medios PLANET disponibles en SYSCOM: modelos industriales, PoE de alta potencia y 10G para cada tipo de instalación.
+MG
+Misael Grijalva · 22 dic 2026
+Videovigilancia Sistemas de Seguridad
+El fin de configurar equipo por equipo: así están usando agentes AI los integradores
+Jorge Saad · 22 dic 2026
 NAS UGREEN NASync, por qué un NAS y no la nube pública
-Almacenamiento local, respaldo y virtualización, sin cuotas mensuales, desde el DXP2800 de 2 bahías hasta el DXP8800 Plus de 8 bahías con Thunderbolt 4.
-CM
 Cecilia Martinez · 21 dic 2026
 SmartLine 020-4: detección de incendio certificada EN 54 para proyectos pequeños
 Zaira Romero · 21 dic 2026
@@ -60,10 +65,6 @@ Previdia Compact 050: la central de incendio direccionable que cabe en un edific
 Zaira Romero · 16 dic 2026
 NAS con IA embebida de UGREEN: el almacenamiento que procesa en tu propia red
 Cecilia Martinez · 8 dic 2026
-Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
-Zaira Romero · 8 dic 2026
-Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
-Zaira Romero · 7 dic 2026
 Ver todos los artículos por año →
 Blog
 SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM

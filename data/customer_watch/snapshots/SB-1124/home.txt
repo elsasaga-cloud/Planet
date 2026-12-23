@@ -1,4 +1,4 @@
-# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1124 fonex.pl · home · https://www.fonex.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Alarmy, Monitoring i Domofony › Sklep internetowy Fonex.pl
 Szukaj
 Konto
@@ -99,6 +99,7 @@ Obudowy hermetyczne / Dławice
 Obudowy wewnętrzne
 Uchwyty DIN
 Skrzynki mieszkaniowe
+Zasilacze
 Kable i przewody
 Powrót
 Skrętka UTP
@@ -106,11 +107,11 @@ Kable koncentryczne
 Patchcordy
 Osprzęt HDMI
 Osprzęt DisplayPort
-Zasilacze
 Moduły transmisji / extendery
 Powrót
-Transmisja i zabezpieczenie sygnału analogowego po skrętce UTP
-Extendery i transmisja PoE / LAN
+Transmisja analogowego wideo (UTP / koncentryk)
+Zabezpieczenia i separatory torów CCTV
+Transmisja LAN i PoE
 Moduły dystrybucji zasilania
 Przetwornice DC/DC
 Akcesoria CCTV
@@ -470,4 +471,4 @@ Są one niezbędne w wielu budynkach komercyjnych, ale także prywatnych. Produk
 jak czujniki dymu i ciepła, centrale oddymiania albo centrale przeciwpożarowe pozwalają
 szybciej wykryć zagrożenie, poinformować o nim konkretne służby, a co za tym idzie —
 skuteczniej radzić sobie z żywiołem. Kompleksowe rozwiązania przygotowane zostały z
-myślą o wszystkich tych miejscach, gdzie liczy się
+myślą o wszystkich tych miejscach, gdz

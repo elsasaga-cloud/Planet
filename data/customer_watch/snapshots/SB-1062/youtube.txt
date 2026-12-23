@@ -1,4 +1,6 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-23T08:55:30Z · HTTP 200
+2026-12-22T11:07:48+00:00	Webinar - Produzione in Odoo: scopriamola insieme!	https://www.youtube.com/watch?v=Xe2GAstRx_Y
+2026-12-22T11:00:26+00:00	Webinar - Dal caos al controllo totale: gestisci il tuo magazzino con Odoo	https://www.youtube.com/watch?v=rAIVmgtCWBk
 2026-12-21T09:54:03+00:00	Webinaire Industrie - Logistique tierce partie	https://www.youtube.com/watch?v=6j2m63O_fho
 2026-12-21T01:46:53+00:00	Odoo 20 CRM Unlocked for Aussie SMEs	https://www.youtube.com/watch?v=iIs42w2-hA8
 2026-12-18T21:05:37+00:00	Odoo Planning: Schedules, Shifts & Routes in One App	https://www.youtube.com/watch?v=lS0chELne14
@@ -12,5 +14,3 @@
 2026-12-17T16:15:17+00:00	Odoo Quick Tips - Duplicate detection [Accounting]	https://www.youtube.com/watch?v=v0qy0xZZldo
 2026-12-17T14:31:03+00:00	Webinar / Le novità di Odoo 20: Punto vendita	https://www.youtube.com/watch?v=FqGpgOluTFE
 2026-12-17T14:13:46+00:00	The Odoo Christmas Show	https://www.youtube.com/watch?v=Jib1pYGVqqo
-2026-12-17T11:20:39+00:00	Odoo Insider - Live Q&A - Last 2026 session with Antoine🕺🏻	https://www.youtube.com/watch?v=-FItVtcI4ss
-2026-12-16T20:10:29+00:00	Webinar - Reinvent Your Accounting Firm and Manage Your Client Portfolio with Odoo 20	https://www.youtube.com/watch?v=PAqBiRBhRcg

@@ -1,4 +1,4 @@
-# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-23T08:55:30Z · HTTP 200
 Solimedia: The Best Deals on Mikrotik and Grandstream
 Skip to content
 Search ×
@@ -146,17 +146,17 @@ Here to help
 Our latest Products
 Quick View
 GPOE-CON-mini
-$ 40.79 CAD
+$ 40.66 CAD
 Quick View
 Mikrotik G1382-0350WNA
-$ 205.41 CAD
+$ 204.77 CAD
 Quick View
 MaGiC SFP 1G – LOW Freq.
-$ 85.71 CAD
+$ 85.44 CAD
 Out of stock
 Quick View
 hAP be³ Media
-$ 399.00 CAD
+$ 397.76 CAD
 5G & LTE solutions
 no matter if, connecting a remote cabin to the Internet or 5G as Internet back up we have the solution.
 Shop Now
@@ -171,17 +171,17 @@ Register an account
 click here to Register
 Featured Products
 Quick View
-Fibre NIC 40G 2 QSFP
-$ 1,395.01 CAD
-Quick View
-CCR2116-12G-4S+
-$ 1,396.48 CAD
+CRS418-8P-8G-2S+5axQ2axQ-RM
+$ 698.29 CAD
 Quick View
 Optcore 10G pair SFP BIDI Fibre 10KM
-$ 115.27 CAD
+$ 114.91 CAD
 Quick View
-RB4011iGS+RM
-$ 307.37 CAD
+hEX S (2025)
+$ 101.65 CAD
+Quick View
+CSS318-16G-2S+IN
+$ 194.46 CAD
 Customers Reviews
 Always great support by knowledgeable people. A nice change in today's world of offshore support. Personal service is excellent.
 Bruce Sanderson

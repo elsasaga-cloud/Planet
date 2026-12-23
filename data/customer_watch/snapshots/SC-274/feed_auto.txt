@@ -1,4 +1,4 @@
-# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-22T09:13:55Z · HTTP 200
+# SC-274 alcadon.no · feed_auto · https://www.alcadon.no/WebPages/produkt/rss.aspx · fetched 2026-12-23T08:55:30Z · HTTP 200
 15.12.2026 12:24:33	FiberKabel SM Mikro G96 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-96/fiberkabel-sm-mikro-g96-a-dqzn2y-g657a1-6-0mm-eia-tia-598
 15.12.2026 12:21:30	FiberKabel SM Mikro G48 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-48/fiberkabel-sm-mikro-g48-a-dqzn2y-g657a1-5-7mm-eia-tia-598
 15.12.2026 12:18:10	FiberKabel SM Mikro G432 A-DQ(ZN)2Y	https://www.alcadon.no/stl/stl26910-432/fiberkabel-sm-mikro-g432-a-dqzn2y-g657a1-12-5mm-eia-tia-598
