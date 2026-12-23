@@ -2,7 +2,7 @@
  "code": "SB-352",
  "name_official": "",
  "researched_at": "2026-10-21",
- "website_status": "快照失败（fiberdyne.com：HTTP 错误，2026-12-22，第 53 次）",
+ "website_status": "在线（fiberdyne.com，快照 2026-12-23）：Fiber Optic Networking Products, Fiberdyne Labs, Inc.",
  "summary": "美国 Fiberdyne（官网快照 HTTP 错误；表内「光路的 10G MC、SFP、商业 FS，少部分工业 FS 自己的 logo」；KP Jeremy Nulty（International Sales Director）、Ken Misterka（VP Purchasing）、Peter Polus）；群发 18 次无回复。",
  "type": "光纤产品品牌商（美国，自有标 FS/MC）",
  "size": "",
@@ -50,10 +50,11 @@
  ],
  "grade_override": null,
  "override_reason": "",
- "notes": "LT-T03 官网快照加厚（2026-12-22）：website_status/fail#53。\nLT-T03 官网快照加厚（2026-12-21）：website_status/fail#52。\nLT-T03 官网快照加厚（2026-12-20）：website_status/fail#51。\nLT-T03 官网快照加厚（2026-12-19）：website_status/fail#50。\nLT-T03 官网快照加厚（2026-12-18）：website_status/fail#49。\nLT-T03 官网快照加厚（2026-12-17）：website_status/fail#48。\nLT-T03 官网快照加厚（2026-12-16）：website_status/fail#47。\nLT-T03 官网快照加厚（2026-12-15）：website_status/fail#46。\nLT-T03 官网快照加厚（2026-12-14）：website_status/fail#45。\nLT-T03 官网快照加厚（2026-12-13）：website_status/fail#44。\nLT-T03 官网快照加厚（2026-12-12）：website_status/fail#43。\nLT-T03 官网快照加厚（2026-12-11）：website_status/fail#42。\nLT-T03 官网快照加厚（2026-12-10）：website_status/fail#41。\nLT-T03 官网快照加厚（2026-12-09）：website_status/fail#40。\nLT-T03 官网快照加厚（2026-12-08）：website_status/fail#39。\nLT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
+ "notes": "LT-T03 官网快照加厚（2026-12-23）：website_status/site_contacts/deep/facts。\nLT-T03 官网快照加厚（2026-12-22）：website_status/fail#53。\nLT-T03 官网快照加厚（2026-12-21）：website_status/fail#52。\nLT-T03 官网快照加厚（2026-12-20）：website_status/fail#51。\nLT-T03 官网快照加厚（2026-12-19）：website_status/fail#50。\nLT-T03 官网快照加厚（2026-12-18）：website_status/fail#49。\nLT-T03 官网快照加厚（2026-12-17）：website_status/fail#48。\nLT-T03 官网快照加厚（2026-12-16）：website_status/fail#47。\nLT-T03 官网快照加厚（2026-12-15）：website_status/fail#46。\nLT-T03 官网快照加厚（2026-12-14）：website_status/fail#45。\nLT-T03 官网快照加厚（2026-12-13）：website_status/fail#44。\nLT-T03 官网快照加厚（2026-12-12）：website_status/fail#43。\nLT-T03 官网快照加厚（2026-12-11）：website_status/fail#42。\nLT-T03 官网快照加厚（2026-12-10）：website_status/fail#41。\nLT-T03 官网快照加厚（2026-12-09）：website_status/fail#40。\nLT-T03 官网快照加厚（2026-12-08）：website_status/fail#39。\nLT-T03 官网快照加厚（2026-12-07）：website_status/fail#38。\nLT-T03 官网快照加厚（2026-12-06）：website_status/fail#37。\nLT-T03 官网快照加厚（2026-12-05）：website_status/fail#36。\nLT-T03 官网快照加厚（2026-12-04）：website_status/fail#35。\nLT-T03 官网快照加厚（2026-12-03）：website_status/fail#34。\nLT-T03 官网快照加厚（2026-12-01）：website_status/fail#33。\nLT-T03 官网快照加厚（2026-11-30）：website_status/fail#32。\nLT-T03 官网快照加厚（2026-11-29）：website_status/fail#31。\nLT-T03 官网快照加厚（2026-11-28）：website_status/fail#30。\nLT-T03 官网快照加厚（2026-11-27）：website_status/fail#29。\nLT-T03 官网快照加厚（2026-11-26）：website_status/fail#28。\nLT-T03 官网快照加厚（2026-11-25）：website_status/fail#27。\nLT-T03 官网快照加厚（2026-11-24）：website_status/fail#26。\nLT-T03 官网快照加厚（2026-11-23）：website_status/fail#25。\nLT-T03 官网快照加厚（2026-11-22）：website_status/fail#24。\nLT-T03 官网快照加厚（2026-11-21）：website_status/fail#23。\nLT-T03 官网快照加厚（2026-11-20）：website_status/fail#22。\nLT-T03 官网快照加厚（2026-11-19）：website_status/fail#21。\nLT-T03 官网快照加厚（2026-11-18）：website_status/fail#20。\nLT-T03 官网快照加厚（2026-11-17）：website_status/fail#19。\nLT-T03 官网快照加厚（2026-11-16）：website_status/fail#18。\nLT-T03 官网快照加厚（2026-11-15）：website_status/fail#17。\nLT-T03 官网快照加厚（2026-11-14）：website_status/fail#16。\nLT-T03 官网快照加厚（2026-11-13）：website_status/fail#15。\nLT-T03 官网快照加厚（2026-11-12）：website_status/fail#14。\nLT-T03 官网快照加厚（2026-11-11）：website_status/fail#13。\nLT-T03 官网快照加厚（2026-11-10）：website_status/fail#12。\nLT-T03 官网快照加厚（2026-11-09）：website_status/fail#11。\nLT-T03 官网快照加厚（2026-11-08）：website_status/fail#10。\nLT-T03 官网快照加厚（2026-11-07）：website_status/fail#9。\nLT-T03 官网快照加厚（2026-11-06）：website_status/fail#8。\nLT-T03 官网快照加厚（2026-11-05）：website_status/fail#7。\nLT-T03 官网快照加厚（2026-11-04）：website_status/fail#6。\nLT-T03 官网快照加厚（2026-11-03）：website_status/fail#5。\nLT-T03 官网快照加厚（2026-11-02）：website_status/fail#4。\nLT-T03 官网快照加厚（2026-11-01）：website_status/fail#3。\nLT-T03 官网快照加厚（2026-10-29）：website_status/fail#2。\nLT-T03 官网快照加厚（2026-10-21）：website_status/fail#1。\n（无首轮调研；由 deepen.py 建档） ｜ 规则加厚 2026-10-21（autodeep.py；T 档 T4）",
  "deep": {
   "done_at": "2026-10-21",
-  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先）"
+  "level": "B 级加厚 v1（人工复核：官网快照逐家核对 + 表内；T4/T5 信号优先） + 官网快照（LT-T03 2026-12-23）",
+  "snapshot_at": "2026-12-23"
  },
  "company_facts": {
   "hq": "Frankfort, New York（Utica 东）（第 89 批 官方登记核实 2026-10-27）",
@@ -137,6 +138,14 @@
     "quote": "DNS 2026-10-29 16:2xZ：fiberdyne.com MX fiberdyne-com.mail.protection.outlook.com.；A 209.17.116.160；NS ns2-04.azure-dns.net. / ns3-04.azure-dns.org.",
     "why": "长期客户群复核证据（非邮件事实，不计真回）",
     "url": ""
+   },
+   {
+    "date": "2026-12-23",
+    "dir": "查",
+    "who": "Agent 官网快照 LT-T03",
+    "quote": "Fiber Optic Networking Products, Fiberdyne Labs, Inc. — Fiber Optic Networking Products, Fiber Termination Boxes, Multi-Fiber Assemblies, Data Centers",
+    "why": "官网快照（Actions 抓取）：在线 / 业务线 / 在卖品牌证据（非邮件事实，不计真回）",
+    "url": "https://www.fiberdyne.com/"
    }
   ],
   "proof_gaps": [],
@@ -200,7 +209,8 @@
    "2026-12-19T09:01:15Z",
    "2026-12-20T08:58:48Z",
    "2026-12-21T09:45:03Z",
-   "2026-12-22T10:05:17Z"
+   "2026-12-22T10:05:17Z",
+   "2026-12-23T09:29:30Z"
   ],
   "fails": [
    "2026-10-21",
@@ -257,7 +267,8 @@
    "2026-12-21",
    "2026-12-22"
   ],
-  "batch": "LT-T03"
+  "batch": "LT-T03",
+  "last_ok": "2026-12-23"
  },
  "lt_review": {
   "status": "留 B",
@@ -293,5 +304,20 @@
     "added": "2026-10-30"
    }
   ]
+ },
+ "site_contacts": {
+  "emails": [
+   "sales@fiberdyne.com"
+  ],
+  "phones": [],
+  "social": [],
+  "models_on_site": [
+   "DB-15",
+   "RJ-45",
+   "FTX-250"
+  ],
+  "url": "https://www.fiberdyne.com/",
+  "date": "2026-12-23",
+  "note": "官网公开页抓取（全量见 site_digest.json）；只作证据 / 路径备选，未写入群发邮箱"
  }
 }
