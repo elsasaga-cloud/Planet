@@ -1,8 +1,8 @@
-# SB-718 teksarf.com · home · https://techsarf.com/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-718 teksarf.com · home · https://techsarf.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 DÜZGÜN TOPTAN TİCARET
 ÖDEME YAP
-$: 51.40 TL
-€: 55.11 TL
+$: 51.57 TL
+€: 55.09 TL
 Ödeme İşlemleri
 Ödeme Sayfası
 Kart Oranlarımız
@@ -272,12 +272,12 @@ GAME MASTER ATX RGB KASA
 Sepete Ekle
 Çok Satılanlar
 Son Gezilen Ürünler
-Powerdex pd-612 Hesap Makinesi
-SH-4626 TERMAL AKIM KORUMALI PRİZ (3 PRİZ + 2 USB + 1 TYPE-C)
-16 GB Subzero Usb Bellek Çift Taraflı Micro
-GAME MASTER ATX RGB KASA
-32 GB Link Tech Usb Bellek Fit Metal 3.0 F-332
 32 GB Link Tech Usb Bellek Otg Type-C USB 3.0 C232
+32 GB Link Tech Usb Bellek Fit Metal 3.0 F-332
+16 GB Subzero Usb Bellek Çift Taraflı Micro
+Powerdex pd-612 Hesap Makinesi
+GAME MASTER ATX RGB KASA
+SH-4626 TERMAL AKIM KORUMALI PRİZ (3 PRİZ + 2 USB + 1 TYPE-C)
 Yeni Gelen Ürünler
 QPART ATX OFİS KASA SİYAH 250WATT
 GAME MASTER ATX RGB KASA

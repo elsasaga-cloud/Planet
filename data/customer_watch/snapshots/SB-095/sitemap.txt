@@ -1,4 +1,4 @@
-# SB-095 mtechnology.it · sitemap · https://www.mtechnology.it/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-095 mtechnology.it · sitemap · https://www.mtechnology.it/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
 	https://www.mtechnology.it/
 	https://www.mtechnology.it/app-mobile.1.99.uw
 	https://www.mtechnology.it/download.1.87.uw
@@ -113,7 +113,7 @@
 	https://www.mtechnology.it/scatole-di-giunzione-per-telecamere-junction-box-in-alluminio-ip66.1.83.98.gp.17135.uw
 	https://www.mtechnology.it/scatole-di-giunzione-per-telecamere-junction-box-in-alluminio-ip66.1.83.98.gp.21969.uw
 	https://www.mtechnology.it/scatole-di-giunzione-per-telecamere-junction-box-in-alluminio-ip66.1.83.98.gp.21980.uw
-	https://www.mtechnology.it/scatole-di-giunzione-per-telecamere-junction-box-in-alluminio-ip66-per-speeddome.1.83.98.gp.8822.uw
+	https://www.mtechnology.it/scatole-di-giunzione-per-telecamere-junction-box-in-alluminio-ip66-per-speed-dome.1.83.98.gp.8822.uw
 	https://www.mtechnology.it/nvr-kit-nvr-ai-32-canali-448mbps-fino-a-32mp-con-hd-4tb-installato.1.83.510.gp.22554.uw
 	https://www.mtechnology.it/speed-dome-mini-network-ptz-dome-camera.1.83.506.gp.8982.uw
 	https://www.mtechnology.it/tastiere-e-controller-modulo-i-o-16-ingressi.1.83.512.gp.10817.uw
@@ -123,4 +123,4 @@
 	https://www.mtechnology.it/monitor-monitor-led-full-hd-43-16-9-vga-hdmi.1.83.417.gp.8956.uw
 	https://www.mtechnology.it/accessori-monitor-tester-professionale-ip-video-e-hd-ahd-cvi-tvi.1.83.98.gp.8587.uw
 	https://www.mtechnology.it/monitor-tvcc-monitor-tvcc-bnc-10-.1.83.417.gp.8834.uw
-	https://www.mtechnology.it/accessori-mt-hd
+	https://www.mtechnology.it/accessori-mt-h

@@ -1,4 +1,4 @@
-# SC-491 hisharp.com · news_2 · https://www.hisharp.com/en/news.php?act=list&cid=2 · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-491 hisharp.com · news_2 · https://www.hisharp.com/en/news.php?act=list&cid=2 · fetched 2026-12-24T09:00:42Z · HTTP 200
 Press Center - News | HI SHARP INTELLIGENCE
 Press Center Press Center
 主選單
@@ -6,9 +6,10 @@ ABOUT US Company Profile
 Milestone
 Inquiry
 Career
-NEWS Industry Coverage
+NEWS Industry News
 Press Center
 Company Activity
+Knowledge Sharing
 Product Policy
 PRODUCT NDAA Compliant Products Camera
 NVR/DVR
@@ -39,9 +40,10 @@ HOME
 News
 Press Center
 All
-Industry Coverage
+Industry News
 Press Center
 Company Activity
+Knowledge Sharing
 Product Policy
 All
 09 MAY
@@ -62,9 +64,10 @@ Product NDAA Compliant Products
 Analog Products
 Network Products
 Accessories
-News Industry Coverage
+News Industry News
 Press Center
 Company Activity
+Knowledge Sharing
 Product Policy
 About Us Support Site Map
 Copyright © HI SHARP INTELLIGENCE TECHNOLOGY Co., Ltd

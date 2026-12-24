@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -177,9 +177,12 @@ Partner Stories
 Success Stories
 Security & Engineering
 Loading...
-1850 result(s)
+1851 result(s)
 Loading...
-1850 result(s)
+1851 result(s)
+Business Hacks
+eInvoicing in Spain
+December 23, 2026
 Business Hacks
 Issue eFaktur Directly from Odoo
 December 22, 2026
@@ -213,9 +216,6 @@ December 17, 2026
 Customer Reviews
 Intarcon and Odoo: Reducing 80% of Manual Processes
 December 17, 2026
-Odoo News
-Bridging the Graduate Skills Gap: How ANZ Educators Can Teach Real-World ERP in 2027
-December 16, 2026
 1
 2
 3

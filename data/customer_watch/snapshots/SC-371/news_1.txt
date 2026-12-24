@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-371 Visiotech · news_1 · https://www.visiotechsecurity.com/en/news · fetched 2026-12-24T09:00:42Z · HTTP 200
 Security Camera News
 Visiotech | Security Systems Supplier
 Products IP
@@ -141,6 +141,7 @@ Servicios Ajax Cloud Storage
 Cameras
 XVRs
 Encoders
+Accessories
 Xtralis Hardware
 Licenses
 Accessories
@@ -359,8 +360,10 @@ Power supply
 Cables
 Safire Smart Panels
 Monitors
+Accessories
 Nivian
-X-Security Panels
+X-Security Kits
+Panels
 Accessories
 TOA
 Routers Cloud Routers

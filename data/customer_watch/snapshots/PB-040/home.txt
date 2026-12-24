@@ -1,4 +1,4 @@
-# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-23T08:55:30Z · HTTP 200
+# PB-040 H&V Security B.V.（Alarmsysteemexpert） · home · https://www.alarmsysteemexpert.nl/en · fetched 2026-12-24T09:00:42Z · HTTP 200
 Alarmsysteem kopen? 20+ Jaar expertise in Premium Beveiliging
 Enable or disable accessibility mode (a)
 Go to the homepage (h)
@@ -251,7 +251,7 @@ Outside
 Inside
 21
 years of experience
-233,822
+233,872
 homes and businesses secured
 4.57 / 5
 on Trusted Shops
@@ -325,7 +325,7 @@ Product finder
 Our recommendation
 Ajax Systems Alarm System Kit 1 Wireless (White)
 The keypad lets you arm and disarm the system without a phone. The hub needs a power socket and a network cable.
-$445.00 USD
+$444.00 USD
 View product
 Dahua Airshield ART-ARC3800H-03-W2(868) Wireless Alarm Kit Hub 2 with Wi-Fi/LAN
 Use the remote to arm and disarm your alarm. Connect the hub via Wi-Fi or a network cable.
@@ -333,7 +333,7 @@ $288.00 USD
 View product
 Hikvision DS-PWA96-KIT-WE AxPro starter kit 4G LAN Wifi
 Use the app or the remote to control your alarm. With a compatible SIM card, the hub can also connect over 4G.
-$541.00 USD
+$540.00 USD
 View product
 Let’s find another option
 We can’t show a matching product right now. Ask our team for an alternative.
@@ -347,11 +347,11 @@ $306.00 USD
 View product
 Eufy SoloCam S340 WiFi camera with PTZ and Dual Lens + Solar
 The solar panel charges the battery. Pick a sunny spot with a reliable 2.4 GHz Wi-Fi signal.
-$181.00 USD
+$180.00 USD
 View product
 Hikvision Set 2x Turret 8MP + Recorder & Cabling
 Connect both cameras to one recorder. You’ll need a separate compatible hard drive to store recordings.
-$762.00 USD
+$761.00 USD
 View product
 Reolink D340W Smart 2K+ WiFi Video doorbell with separate bell
 The doorbell uses existing wiring for power and Wi-Fi for video. Check that the transformer supplies 12 to 24 volts AC.
@@ -363,7 +363,7 @@ $123.00 USD
 View product
 Eufy Video Doorbell E340 including Chime
 With a rechargeable battery, you won’t need doorbell wiring. Check your 2.4 GHz Wi-Fi signal at the front door.
-$181.00 USD
+$180.00 USD
 View product
 X-Sense XS01-WX Wi-Fi Smoke Detector with App
 As well as hearing the alarm on site, you can get alerts in the app. You’ll need 2.4 GHz Wi-Fi and internet access.

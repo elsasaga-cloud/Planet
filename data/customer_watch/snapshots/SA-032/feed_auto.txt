@@ -1,4 +1,5 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · feed_auto · https://sundartechno.com/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Thu, 24 Dec 2026 08:20:35 +0000	INDUSTRIAL POWERLINE ETHERNET BRIDGE	https://sundartechno.com/2026/12/24/industrial-powerline-ethernet-bridge-sts-1r4p/
 Tue, 22 Dec 2026 06:24:14 +0000	Embedded Fanless Computer for EDM Machines	https://sundartechno.com/2026/12/22/embedded-computer-for-edm-machine/
 Tue, 22 Dec 2026 06:05:07 +0000	WHEN EVERY SECOND COUNTS – TECHNOLOGY CAN SAVE LIVES	https://sundartechno.com/2026/12/22/ip67-rugged-tablet-for-fire-engines/
 Tue, 22 Dec 2026 05:52:15 +0000	Transmit Relay Signals Up To 20KM Over Fiber	https://sundartechno.com/2026/12/22/transmit-relay-signals-20km-over-fiber-ifc-ccf40a/
@@ -8,4 +9,3 @@ Tue, 22 Dec 2026 05:22:07 +0000	SMART CONTROL. PRECISE PLATING. GLOBAL PERFORMAN
 Tue, 22 Dec 2026 05:02:58 +0000	BUILDING SMART CITY TRAFFIC INFRASTRUCTURE WITH STS INDUSTRIAL NETWORKING SOLUTIONS	https://sundartechno.com/2026/12/22/smart-city-traffic-infrastructure-sts-ethernet-switches-smps/
 Tue, 22 Dec 2026 04:26:53 +0000	Make in India 5G Industrial Gateways	https://sundartechno.com/2026/12/22/make-in-india-5g-industrial-gateways/
 Mon, 21 Dec 2026 13:01:32 +0000	AMD PROCESSOR BASED INDUSTRIAL MOTHERBOARDS + SBCs	https://sundartechno.com/2026/12/21/sts-amd-industrial-motherboards-sbc/
-Mon, 21 Dec 2026 12:53:27 +0000	Backlit Silicone Keyboards for Pharma Cleanrooms	https://sundartechno.com/2026/12/21/backlit-silicone-keyboards-pharma-cleanrooms/

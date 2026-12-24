@@ -1,4 +1,4 @@
-# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-1215 router.lv · home · https://router.lv/products.php · fetched 2026-12-24T09:00:42Z · HTTP 200
 www.router.lv - Mikrotik Distributor
 lietuviškai
 latviski
@@ -13,41 +13,41 @@ Pierakstīties
 Izvēlne
 Produkti Iegādes noteikumi Privātums TEHNISKAIS ATBALSTS RouterOS programmatūra Apmācības Kontakti
 Akcija!
-(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
-€ 396.80
-€ 299.00 + PVN
+(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
+€ 1555.74
+€ 1359.00 + PVN
 ⇄
 Jaunums
 (EC25-EU&SXTsq) MikroTik SXTsq Embedded LTE4
 € 75.90 + PVN
 ⇄
 Akcija!
-(FTC11XG) Smart Fiber-to-Copper Converter (EU)
-€ 116.00
-€ 100.00 + PVN
+(CRS418-8P-8G-2S+RM) Cloud Router Switch 418-8P-8G-2S+RM with RouterOS L5, rackmount case
+€ 396.80
+€ 299.00 + PVN
 ⇄
 Jaunums
 (D53G-5HacD2HnD-TC&R11e-LTE7) MikroTik Chateau LTE7
 € 119.90 + PVN
+⇄
+Karsts
+(E60iUGS) MikroTik hEX S
+€ 57.60 + PVN
 ⇄
 Akcija!
 wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
 € 118.80
 € 102.00 + PVN
 ⇄
-Karsts
-(RB5009UPr+S+OUT) Mikrotik RB5009UPr+S+ maršrutētājs ārtelpu korpusā ar RouterOS L5 licenci
-€ 274.80 + PVN
-⇄
-Akcija!
-(RDS2216-2XG-4S+4XS-2XQ) ROSE Data server
-€ 1555.74
-€ 1359.00 + PVN
-⇄
 Akcija!
 (FTC21) Fiber-to-Copper converter
 € 49.20
 € 42.20 + PVN
+⇄
+Akcija!
+(FTC11XG) Smart Fiber-to-Copper Converter (EU)
+€ 116.00
+€ 100.00 + PVN
 ⇄
 ‹
 ›
@@ -1684,15 +1684,16 @@ Cena on-line :
 Noliktavā 2
 −
 +
-Karsts (ATLGM&RG520F-EU) ATL 5G R16
+Akcija! wAP LR8G kit (RBwAPR-2nD-R11e-LR8G)
 ⇄
-Mūsu pirmā āra 5G ierīce ar iebūvētu eSIM atbalstu, jaudīgām virziena antenām un modernu Release 16 modemu – ideāli piemērota lauku, pilsētu un IoT izvietošanai. Ar Gigabit Ethernet, PoE-in un tūlītēju MikroTik savienojumu no kastes, tā ir gudra, izturīga izvēle ātrai un elastīgai internetam jebkurā vietā. IP66 sertificēts.
-Karsts
+Kompakta, pret laika apstākļiem izturīga vārteja ar 2,4 GHz Wireless, 868 MHz LoRa® un iebūvētu GPS .
+Akcija!
 Papildus informācija
+Mazumcena: € 118.80 + PVN
 Cena on-line :
-€ 328.90
+€ 102.00
 + PVN
-Noliktavā 18
+Noliktavā 17
 −
 +
 (CRS518-16XS-2XQ-RM) Cloud Router Switch 518-16XS-2XQ-RM with RouterOS L5 license, rackmount case
@@ -1710,6 +1711,20 @@ Vārds:
 E-pasts:
 Tālrunis:
 Pierakstīties
-Jaunums (IAQM-THC2V-G) Claire lite, Air Quality Monitor device with CO2, Temp, RH and VOC sensors, Gray
+Karsts (RB5009UPr+S+OUT) Mikrotik RB5009UPr+S+ maršrutētājs ārtelpu korpusā ar RouterOS L5 licenci
 ⇄
-Pēc sajūtām vien ir grūti novērtēt, vai telpa ir pietiekami izvēdināta. Paverot logu, gaiss var šķist svaigāks, taču sajūtas nepasaka, cik daudz CO₂ vēl ir telpā. CLAIRÉ Lite parāda mērījumu skaitļos. Atver logu, vēro, kā CO₂ līmenis pazeminās, un aizver to, kad rādījums sasniedz 
+Karsts
+Cena on-line :
+€ 274.80
++ PVN
+Noliktavā 6
+E2 Noliktavā 28
+Lūdzu zvaniet +371 67724000
+−
++
+(RBD53iG-5HacD2HnD) MikroTik RouterBoard hAP ac³
+⇄
+Bezvadu divjoslu maršrutētājs ar 5 Gigabit Ethernet portiem un ārējām augstas pastiprinājuma antenām lielākam pārklājumam.
+Aizmirstiet par nebeidzamu ideāla maršrutētāja meklēšanu un ritināšanu caur atsauksmju un specifikāciju mūžību! Mēs esam izveidojuši vienu pieejamu mājas piekļuves punktu, kurā ir visas funkcijas, kas jums varētu būt nepieciešamas gadiem.
+Īsa rokasgrāmata
+Lietotāja rokasg

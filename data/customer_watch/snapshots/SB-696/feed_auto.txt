@@ -1,4 +1,4 @@
-# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Sun, 20 Dec 2026 10:52:00 +0000	Aironix Sales VP Shiri Amzaleg: Powering Israel’s Defense and Infrastructure	https://aironix.co.il/articles/aironix-sales-vp-shiri-amzaleg-israel-defense-infrastructure/
 Thu, 17 Dec 2026 11:33:17 +0000	Drones and Autonomous Vehicles in Israel: How Aironix Helps	https://aironix.co.il/articles/drones-autonomous-vehicles-israel-aironix-helps/
 Mon, 14 Dec 2026 13:34:46 +0000	Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing	https://aironix.co.il/articles/vecow-hec-2000-a-technological-jewel-for-the-new-generation-of-defense-and-military-computing/

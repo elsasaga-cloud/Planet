@@ -1,4 +1,4 @@
-# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-131 DE secure · news_1 · https://desecuretechnology.com/kaynaklar/blog/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Blog | Desecure Technology
 İçeriğe geç 7/24 Alarm İzleme Merkezi · canlı görüntüyle doğrulama
 444 76 49
@@ -72,47 +72,47 @@ Tesis yöneticileri ve satın alma ekipleri için yazıyoruz. Teknik yazılarda 
 Yazılar
 Mevzuat ve rehber · 27 Kasım 2026
 Tesis güvenliği keşfi: sorulacak sorular ve teklifte aranacaklar
-Güvenlik keşfine tesis yönetimi üç listeyle hazırlanabilir: firmanın keşifte soracağı yedi başlığa karşı hazırlanacak belgeler, tesisin firmaya yazılı soracağı on soru ve keşif sonunda teklifte aranacak dokuz bölüm. Mevzuat keşfin nasıl yapılacağını yazmıyor; bu listeler sahada kullandığımız yöntemden geliyor.
+Güvenlik keşfine tesis yönetimi üç listeyle hazırlanabilir. Listeler firmanın keşifte soracağı yedi başlığa karşı hazırlanacak belgeleri, tesisin firmaya yazılı soracağı on soruyu ve keşif sonunda teklifte aranacak dokuz bölümü içerir. Mevzuat keşfin nasıl yapılacağını yazmıyor. Bu listeler sahada kullandığımız yöntemden geliyor.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 7/24 güvenlik noktasında kadro planlaması ve çalışma süresi sınırı
-7/24 tutulan tek bir nöbet noktası haftada 168 saat eder. 4857 sayılı İş Kanununun 63. maddesindeki haftalık 45 saatle bölündüğünde sonuç 3,73 çıkar; izin, rapor ve eğitim günleri hiç sayılmadan dört görevli eder. Dört, hesabın alt sınırıdır; mevzuatta yazılı bir asgari sayı değildir. Yıllık izin ve devamsızlık eklendiğinde sonuç dördün üstüne çıkabilir.
+7/24 tutulan tek bir nöbet noktası haftada 168 saat eder. 4857 sayılı İş Kanununun 63. maddesindeki haftalık 45 saatle bölündüğünde sonuç 3,73 çıkar. İzin, rapor ve eğitim günleri hiç sayılmadan sonuç dört görevli eder. Dört, hesabın alt sınırıdır. Mevzuatta yazılı bir asgari sayı değildir. Yıllık izin ve devamsızlık eklendiğinde sonuç dördün üstüne çıkabilir.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 Enerji santrallerinde özel güvenlik: mevzuat ve izin süreci
-5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun metninde "enerji" ve "santral" kelimeleri geçmiyor. Kanun özel güvenliği bir izin olarak düzenliyor: özel güvenlik birimi kurmak ya da hizmeti bir şirkete gördürmek, metnin ifadesiyle "özel güvenlik komisyonunun kararı üzerine valinin iznine bağlıdır" (m.3). Enerji santralini adıyla sayan metin 1988 tarihli Sabotajlara Karşı Koruma Yönetmeliğidir. O metin bir koruma planından söz eder ve kapsama girecek kuruluşların tespitini bir komisyona bırakır.
+5188 sayılı Özel Güvenlik Hizmetlerine Dair Kanunun metninde "enerji" ve "santral" kelimeleri geçmiyor. Kanun özel güvenliği bir izin olarak düzenliyor. Özel güvenlik birimi kurmak ya da hizmeti bir şirkete gördürmek, metnin ifadesiyle "özel güvenlik komisyonunun kararı üzerine valinin iznine bağlıdır" (m.3). Enerji santralini adıyla sayan metin 1988 tarihli Sabotajlara Karşı Koruma Yönetmeliğidir. O metin bir koruma planından söz eder ve kapsama girecek kuruluşların tespitini bir komisyona bırakır.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 Güvenlik hizmeti alımında belge ve izin kontrolü
-Güvenlik firmasından teklifle birlikte üç belgenin sureti istenebilir: İçişleri Bakanlığının verdiği faaliyet izin belgesi, izleme hizmeti varsa valiliğin verdiği alarm izleme merkezi yeterlilik belgesi ve özel güvenlik mali sorumluluk sigortası poliçesi. İlk ikisinin dayanağı 5188 sayılı Kanunun 5. maddesi, üçüncüsünün dayanağı 21. maddesidir. Faaliyet izni alan şirketlerin listesini Emniyet Genel Müdürlüğü kendi sitesinde yayımlıyor; şirket adı oradan kontrol edilebilir.
+Güvenlik firmasından teklifle birlikte üç belgenin sureti istenebilir. Bunlar İçişleri Bakanlığının verdiği faaliyet izin belgesi, izleme hizmeti varsa valiliğin verdiği alarm izleme merkezi yeterlilik belgesi ve özel güvenlik mali sorumluluk sigortası poliçesidir. İlk ikisinin dayanağı 5188 sayılı Kanunun 5. maddesi, üçüncüsünün dayanağı 21. maddesidir. Faaliyet izni alan şirketlerin listesini Emniyet Genel Müdürlüğü kendi sitesinde yayımlıyor; şirket adı oradan kontrol edilebilir.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 Sözleşme yenileme döneminde güvenlik hizmetini değerlendirme rehberi
-Güvenlik hizmeti, yenileme döneminde biten dönemin kayıtları üzerinden değerlendirilir. Bakılacak beş başlık var: olay kayıtları, nöbet sürekliliği, mülki idare denetimi (5188 sayılı Kanun m.6), sağlayıcının izin ve sigorta belgeleri (m.5, m.21), kamera kayıtlarına erişim. Bu liste bizim yöntem önerimizdir; alıntıladığımız maddeler değerlendirmenin nasıl yapılacağını anlatmaz.
+Güvenlik hizmeti, yenileme döneminde biten dönemin kayıtları üzerinden değerlendirilir. Bakılacak beş başlık olay kayıtları, nöbet sürekliliği, mülki idare denetimi (5188 sayılı Kanun m.6), sağlayıcının izin ve sigorta belgeleri (m.5, m.21) ve kamera kayıtlarına erişimdir. Bu liste bizim yöntem önerimizdir. Alıntıladığımız maddeler değerlendirmenin nasıl yapılacağını anlatmaz.
 -> Yazıyı oku
 Teknik sözlük · 18 Kasım 2026
 Güvenlik standartları sözlüğü: EN 50518, BS 8418, CLC/TS 50131-9 ve AVS-01
-EN 50518 ve CLC/TS 50131-9 Avrupa belgeleridir: ilki alarm alma merkezlerinin asgari şartlarını belirleyen bir standart, ikincisi alarm doğrulama için öneriler sunan bir teknik şartnamedir. BS 8418'i Birleşik Krallık'ta BSI dedektörle tetiklenen kamera sistemleri için, AVS-01'i ABD'de The Monitoring Association alarm seviyeleri için yayımlar. Türkiye'de alarm izleme merkezini düzenleyen Uygulama Yönetmeliğinin 23. maddesi bu belgelerin hiçbirinin adını saymaz; başvuruda teknik teçhizat için bir taahhütname ister.
+EN 50518 ve CLC/TS 50131-9 Avrupa belgeleridir. İlki alarm alma merkezlerinin asgari şartlarını belirleyen bir standart, ikincisi alarm doğrulama için öneriler sunan bir teknik şartnamedir. BS 8418'i Birleşik Krallık'ta BSI dedektörle tetiklenen kamera sistemleri için, AVS-01'i ABD'de The Monitoring Association alarm seviyeleri için yayımlar. Türkiye'de alarm izleme merkezini düzenleyen Uygulama Yönetmeliğinin 23. maddesi bu belgelerin hiçbirinin adını saymaz. Başvuruda teknik teçhizat için bir taahhütname ister.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 Uluslararası finansmanlı projelerde IFC ve EBRD güvenlik gereklilikleri
-IFC Performans Standardı 4 (2012) ve EBRD'nin Çevresel ve Sosyal Gereklilik 4'ü (2024), güvenlik yükümlülüğünü güvenlik firmasına yazmaz. Muhatap, metinlerdeki adıyla "client"tır: IFC'nin tanımıyla, finanse edilen projeyi uygulayan ve işleten ya da finansmanı alan taraf. Biz o tarafa kısaca yatırımcı diyoruz. Yatırımcı, güvenlik düzeninin saha içindekiler ve dışındakiler için doğurduğu riski değerlendirir, görevlilerin geçmişini araştırır, eğitimlerini sağlar, şikayet mekanizması kurar ve iddiaları inceler.
+IFC Performans Standardı 4 (2012) ve EBRD'nin Çevresel ve Sosyal Gereklilik 4'ü (2024), güvenlik yükümlülüğünü güvenlik firmasına yazmaz. Muhatap, metinlerdeki adıyla "client"tır. IFC'nin tanımıyla bu, finanse edilen projeyi uygulayan ve işleten ya da finansmanı alan taraftır. Biz o tarafa kısaca yatırımcı diyoruz. Yatırımcı, güvenlik düzeninin saha içindekiler ve dışındakiler için doğurduğu riski değerlendirir, görevlilerin geçmişini araştırır, eğitimlerini sağlar, şikayet mekanizması kurar ve iddiaları inceler.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 İş yerinde güvenlik kamerası: KVKK yükümlülükleri ve kayıt saklama
-Kişisel Verileri Koruma Kurumunun 8 Haziran 2026 tarihli kamuoyu duyurusu, iş yerinde güvenlik kamerası için amacın baştan belirlenmesini, çalışanların bilgilendirilmesini ve kayıtlara yalnız yetkili kişilerin erişmesini ister. Saklama süresi için gün sayısı vermez; metindeki ifade "mümkün olan en kısa süre yeterli görülmeli, sistemde otomatik imha mekanizması bulunmalıdır" cümlesidir. Kameranın devam ve performans izleme için kullanılmasından kaçınılması gerektiğini de yazar. Duyurunun saydığı koşullar bunlarla sınırlı değildir; hepsi aşağıda, metnin kendi cümleleriyle duruyor.
+Kişisel Verileri Koruma Kurumunun 8 Haziran 2026 tarihli kamuoyu duyurusu, iş yerinde güvenlik kamerası için amacın baştan belirlenmesini, çalışanların bilgilendirilmesini ve kayıtlara yalnız yetkili kişilerin erişmesini ister. Saklama süresi için gün sayısı vermez. Metindeki ifade "mümkün olan en kısa süre yeterli görülmeli, sistemde otomatik imha mekanizması bulunmalıdır" cümlesidir. Kameranın devam ve performans izleme için kullanılmasından kaçınılması gerektiğini de yazar. Duyurunun saydığı koşullar bunlarla sınırlı değildir. Hepsi aşağıda, metnin kendi cümleleriyle duruyor.
 -> Yazıyı oku
 Enerji · 18 Kasım 2026
 Rüzgar santralinde güvenlik: giriş yolu, şalt sahası ve türbin girişi
-Uluslararası Finans Kurumunun (IFC) rüzgar enerjisi kılavuzu, halkın erişimi başlığında üç yeri adıyla sayar: erişim yolu, şalt sahası ve kule merdiveni. Yola kapı, şalt sahasının çevresine tırmanmayı önleyici boyalı ve uyarı levhalı çit yazar; kule merdivenine erişimin engellenmesini ister. Sahanın tamamının ya da tek tek türbinlerin çitlenmesi koşula bağlı bir seçenektir (7 Ağustos 2015 tarihli kılavuz, par. 74-75) [1].
+Uluslararası Finans Kurumunun (IFC) rüzgar enerjisi kılavuzu, halkın erişimi başlığında erişim yolunu, şalt sahasını ve kule merdivenini adıyla sayar. Yola kapı, şalt sahasının çevresine tırmanmayı önleyici boyalı ve uyarı levhalı çit yazar. Kule merdivenine erişimin engellenmesini de ister. Sahanın tamamının ya da tek tek türbinlerin çitlenmesi koşula bağlı bir seçenektir (7 Ağustos 2015 tarihli kılavuz, par. 74-75) [1].
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 Enerji ve sanayi sahasında güvenlik mevzuatı dizini
-Enerji ve sanayi sahasının güvenliğine dair kurallar tek bir metinde değil, birden çok metinde duruyor. Özel güvenlik izni 5188 sayılı Kanunda, alarm izleme merkezi Uygulama Yönetmeliğinde, iş sağlığı ve güvenliği 6331 sayılı Kanunda, kamera kaydı 6698 sayılı Kanunda ve Kurum duyurusunda, YEKA sahası yarışma şartnamesinde yazılı. Dizin her metnin ilgili maddesini, ne düzenlediğini ve resmi bağlantısını bir arada veriyor; kapsamadığı metinler sonda.
+Enerji ve sanayi sahasının güvenliğine dair kurallar tek bir metinde değil, birden çok metinde duruyor. Özel güvenlik izni 5188 sayılı Kanunda, alarm izleme merkezi Uygulama Yönetmeliğinde, iş sağlığı ve güvenliği 6331 sayılı Kanunda, kamera kaydı 6698 sayılı Kanunda ve Kurum duyurusunda, YEKA sahası yarışma şartnamesinde yazılı. Dizin her metnin ilgili maddesini, ne düzenlediğini ve resmi bağlantısını bir arada veriyor. Kapsamadığı metinler sonda yer alıyor.
 -> Yazıyı oku
 Enerji · 18 Kasım 2026
 YEKA sahasında güvenlik planlaması: tahsisten işletmeye takvim
-YEKA şartnamesi güvenlik için ayrı bir tarih vermez; verdiği tarih iş programının tarihidir. YEKA GES-2026 ve YEKA RES-2026 şartnamelerinin 4.1 maddesine göre sözleşmeyi imzalayan şirket (şartnamedeki adıyla "Yarışmayı Kazanan"), imzadan sonraki 30 gün içinde iş programını Enerji İşleri Genel Müdürlüğüne sunar [1][2]. 2025 ihalelerinde ihale günü ile sözleşme imzası arasında 42 ve 38 gün geçti.
+YEKA şartnamesi güvenlik için ayrı bir tarih vermez. Verdiği tarih iş programının tarihidir. YEKA GES-2026 ve YEKA RES-2026 şartnamelerinin 4.1 maddesine göre sözleşmeyi imzalayan şirket (şartnamedeki adıyla "Yarışmayı Kazanan"), imzadan sonraki 30 gün içinde iş programını Enerji İşleri Genel Müdürlüğüne sunar [1][2]. 2025 ihalelerinde ihale günü ile sözleşme imzası arasında 42 ve 38 gün geçti.
 -> Yazıyı oku
 Mevzuat ve rehber · 18 Kasım 2026
 YEKA projelerinde saha güvenliğinden kim sorumlu? Şartnamenin 7.5 maddesi
@@ -120,7 +120,7 @@ YEKA GES-2026 ve YEKA RES-2026 şartnamelerinin 7.5 maddesi, can, mal ve çevre 
 -> Yazıyı oku
 Enerji · 4 Ekim 2026
 EIF 2026 Antalya enerji fuarında Desecure Technology standında neler var?
-EIF Energy Expo 2026, 5-7 Kasım 2026'da ANFAŞ Antalya'da yapıldı; 2025'te İstanbul'da düzenlenen fuar bu yıl Antalya'ya taşındı. Altın Sponsor olarak katıldığımız fuarda standımızda iki Mobil İzleme Kulesi, bir Mobil Alarm Standı, Desecure Vision V10 ve Desecure One vardı. Standı ürünleri tek tek göstermek yerine kısa bir senaryo üzerine kurduk: sahada bir risk oluşuyor, sistem algılıyor, alarm merkeze düşüyor, operatör canlı görüntüyle doğruluyor ve sahaya sesli anons yapıyor.
+EIF Energy Expo 2026, 5-7 Kasım 2026'da ANFAŞ Antalya'da yapıldı. 2025'te İstanbul'da düzenlenen fuar bu yıl Antalya'ya taşındı. Altın Sponsor olarak katıldığımız fuarda standımızda iki Mobil İzleme Kulesi, bir Mobil Alarm Standı, Desecure Vision V10 ve Desecure One vardı. Standı ürünleri tek tek göstermek yerine kısa bir senaryo üzerine kurduk. Senaryoda sahada bir risk oluşuyor, sistem algılıyor, alarm merkeze düşüyor, operatör canlı görüntüyle doğruluyor ve sahaya sesli anons yapıyor.
 -> Yazıyı oku
 Enerji · 17 Eylül 2026
 Enerji santrallerinde görüntü analizi hangi olayı nasıl yakalar?
@@ -136,7 +136,7 @@ Rüzgâr ve güneş santrallerinde çevre hattı kilometrelerce uzar, aydınlatm
 -> Yazıyı oku
 Alarm ve izleme · 30 Temmuz 2025
 Uzaktan izleme, CCTV, alarm ve fiziki koruma nasıl karşılaştırılır?
-Uzaktan izleme kamerayı, yapay zeka destekli analizi ve 7/24 canlı operatör izlemesini tek hizmette birleştiriyor. Tesis güvenliği için genellikle beş seçenek konuşulur: yalnız kayıt yapan kamera, telefondan izleme, hırsız alarmı, sahadaki görevli ve uzaktan izleme. Hangisinin neyi karşıladığını ve nerede yetmediğini aynı dokuz ölçütle yan yana koyduk.
+Uzaktan izleme kamerayı, yapay zeka destekli analizi ve 7/24 canlı operatör izlemesini tek hizmette birleştiriyor. Tesis güvenliği için genellikle yalnız kayıt yapan kamera, telefondan izleme, hırsız alarmı, sahadaki görevli ve uzaktan izleme olmak üzere beş seçenek konuşulur. Hangisinin neyi karşıladığını ve nerede yetmediğini aynı dokuz ölçütle yan yana koyduk.
 -> Yazıyı oku
 Yangın · 17 Mart 2025
 Yangın alarm sistemi nasıl test edilir, bakımı ne sıklıkla yapılır?
@@ -144,15 +144,15 @@ Yangın alarm sisteminin gerçek bir yangında çalışması düzenli bakım ve 
 -> Yazıyı oku
 Teknik sözlük · 29 Ocak 2025
 ONVIF nedir, güvenlik sistemlerinde neden önemlidir?
-ONVIF (Open Network Video Interface Forum), IP tabanlı güvenlik cihazlarının birbiriyle konuşabilmesi için ortak arayüz tanımları yayımlayan bir forum. Amacı, farklı üreticilerin kamera, kayıt cihazı ve video yönetim yazılımlarının aynı platformda çalışabilmesi.
+ONVIF (Open Network Video Interface Forum), IP tabanlı güvenlik cihazlarının birbiriyle konuşabilmesi için ortak arayüz tanımları yayımlayan bir forum. Amacı, farklı üreticilerin kamera, kayıt cihazı ve video yönetim yazılımlarının aynı platformda çalışabilmesidir.
 -> Yazıyı oku
 Alarm ve izleme · 3 Eylül 2024
 Alarm sistemleri nelerdir ve tesislerde nasıl çalışır?
-Alarm sistemleri izinsiz giriş, yangın, gaz kaçağı ve acil durum gibi tehlikeleri sensörlerle algılayıp uyarı üretir. Tesislerde en sık kurulan altı türün her biri farklı bir riske karşı, farklı bir sensörle çalışır. Türler arasındaki asıl fark ise alarm çaldıktan sonra ortaya çıkıyor: uyarıyı kimin karşıladığı ve nasıl doğruladığı.
+Alarm sistemleri izinsiz giriş, yangın, gaz kaçağı ve acil durum gibi tehlikeleri sensörlerle algılayıp uyarı üretir. Tesislerde en sık kurulan altı türün her biri farklı bir riske karşı, farklı bir sensörle çalışır. Türler arasındaki asıl fark, alarm çaldıktan sonra uyarıyı kimin karşıladığı ve nasıl doğruladığıdır.
 -> Yazıyı oku
 Kamera ve video analiz · 26 Ağustos 2024
 Güvenlik kamerası seçerken nelere dikkat edilmeli?
-Bir tesise güvenlik kamerası seçerken sahanın koşullarına göre on ölçüte birlikte bakılır: kamera tipi, çözünürlük, gece görüşü, görüş açısı, kayıt altyapısı, hareket algılama, dış ortam dayanıklılığı, bağlantı türü, mobil erişim ve yatırım kapsamı. Ev için kamera seçmekle bir fabrika ya da santral için seçmek arasındaki fark çoğu zaman kameranın neyi ve ne kadar uzaktan göreceğinde ortaya çıkıyor.
+Bir tesise güvenlik kamerası seçerken sahanın koşullarına göre on ölçüte birlikte bakılır. Bu ölçütler kamera tipi, çözünürlük, gece görüşü, görüş açısı, kayıt altyapısı, hareket algılama, dış ortam dayanıklılığı, bağlantı türü, mobil erişim ve yatırım kapsamıdır. Ev için kamera seçmekle bir fabrika ya da santral için seçmek arasındaki fark çoğu zaman kameranın neyi ve ne kadar uzaktan göreceğinde ortaya çıkıyor.
 -> Yazıyı oku
 Teknik sözlük · 26 Ağustos 2024
 Güvenlik kamerasında fiber kablo kullanmanın avantajı nedir?
@@ -160,28 +160,26 @@ Fiber optik kablo, güvenlik kamerasından gelen görüntüyü ışık sinyaliyl
 -> Yazıyı oku
 Yangın · 23 Ağustos 2024
 Hangi sektörler yangın algılama sistemine ihtiyaç duyar?
-Yangın riskinin kaynağı sektörden sektöre değişir: depoda yanıcı malzeme yoğunluğu, santralde kritik ekipman, hastanede binadaki insan sayısı. Erken uyarının neyi koruduğu da buna göre değişiyor.
+Yangın riskinin kaynağı sektörden sektöre değişir. Depoda yanıcı malzeme yoğunluğu, santralde kritik ekipman, hastanede binadaki insan sayısı öne çıkar. Erken uyarının neyi koruduğu da buna göre değişiyor.
 -> Yazıyı oku
 Sektör ve çözüm · 21 Ağustos 2024
 Kritik altyapı güvenliğinde hangi yeni teknolojiler kullanılıyor?
-Enerji santralinde, su arıtma tesisinde ya da hastanede yaşanan bir olayın etkisi tesisin çitinin çok ötesine uzanır. Bu tesislerin çoğu geniş, şehir dışında ve gece büyük ölçüde personelsiz. Bu sahalarda LiDAR, radar, termal kamera, video analizi ve sensörlerin verisini tek merkezde topluyoruz; uyarı Alarm İzleme Merkezi'nde canlı görüntüyle doğrulanıyor.
+Enerji santralinde, su arıtma tesisinde ya da hastanede yaşanan bir olayın etkisi tesisin çitinin çok ötesine uzanır. Bu tesislerin çoğu geniş alana yayılır, şehir dışında bulunur ve gece büyük ölçüde personelsiz kalır. Bu sahalarda LiDAR, radar, termal kamera, video analizi ve sensörlerin verisini tek merkezde topluyoruz. Uyarı Alarm İzleme Merkezi'nde canlı görüntüyle doğrulanıyor.
 -> Yazıyı oku
 Teknik sözlük · 21 Ağustos 2024
 Wi-Fi kamera nedir, nasıl çalışır?
-Wi-Fi kamera görüntüyü kablosuz ağ üzerinden iletir; kablo çekilemeyen noktada işe yarar. Kurumsal bir tesiste ise sinyalin duvar ve metal raflardan nasıl etkilendiği, ağ kesildiğinde kaydın nereye düştüğü ve kameranın merkezi izlemeye nasıl bağlanacağı kurulumdan önce netleşmeli. Yazıda bu soruları sırayla ele alıyoruz.
+Wi-Fi kamera görüntüyü kablosuz ağ üzerinden iletir. Kablo çekilemeyen noktada işe yarar. Kurumsal bir tesiste ise sinyalin duvar ve metal raflardan nasıl etkilendiği, ağ kesildiğinde kaydın nereye düştüğü ve kameranın merkezi izlemeye nasıl bağlanacağı kurulumdan önce netleşmeli. Aşağıda bu soruları sırayla yanıtlıyoruz.
 -> Yazıyı oku
 Teknik sözlük · 20 Ağustos 2024
 Ağ yönetim merkezi (NMC) nedir, ne işe yarar?
-Ağ yönetim merkezi (Network Management Center, NMC), bir kurumun ağ altyapısını tek bir noktadan izler ve yönetir. Güvenlik sistemleri açısından önemi şurada: kamera ve alarm ne kadar iyi olursa olsun, görüntüyü merkeze taşıyan ağ çalışmıyorsa merkez sahayı göremez.
+Ağ yönetim merkezi (Network Management Center, NMC), bir kurumun ağ altyapısını tek bir noktadan izler ve yönetir. Güvenlik sistemleri açısından da önem taşır. Kamera ve alarm ne kadar iyi olursa olsun, görüntüyü merkeze taşıyan ağ çalışmıyorsa merkez sahayı göremez.
 -> Yazıyı oku
 Teknik sözlük · 20 Ağustos 2024
 DVR kayıt cihazı nedir ve analog kameralarla nasıl çalışır?
-DVR (Digital Video Recorder), güvenlik kameralarından gelen görüntüyü dijital formatta kaydedip saklar ve analog kameraların sinyalini dijitale çevirir. Tesisinizde yıllardır çalışan analog kameralar varsa, dijital kayda geçmek için hepsini sökmeniz gerekmez; DVR bu geçişin cihazı.
+DVR (Digital Video Recorder), güvenlik kameralarından gelen görüntüyü dijital formatta kaydedip saklar ve analog kameraların sinyalini dijitale çevirir. Tesisinizde yıllardır çalışan analog kameralar varsa, dijital kayda geçmek için hepsini sökmeniz gerekmez. DVR bu geçişi sağlar.
 -> Yazıyı oku
 Teknik sözlük · 20 Ağustos 2024
 NVR kayıt cihazı nedir ve IP kameralarla nasıl çalışır?
-NVR (Network Video Recorder), IP kameralardan gelen görüntüyü ağ üzerinden alıp dijital olarak kaydeder; analog sinyali dönüştüren DVR'den farklı olarak görüntü kameradan kayda kadar dijital kalır. Birden fazla sahası olan kurumlar için asıl farkı, görüntüyü ağ üzerinden aldığı için farklı sahaların kaydını tek merkezde toplayabilmesi.
+NVR (Network Video Recorder), IP kameralardan gelen görüntüyü ağ üzerinden alıp dijital olarak kaydeder. Analog sinyali dönüştüren DVR'den farklı olarak görüntü kameradan kayda kadar dijital kalır. Birden fazla sahası olan kurumlar için asıl farkı, görüntüyü ağ üzerinden aldığı için farklı sahaların kaydını tek merkezde toplayabilmesidir.
 -> Yazıyı oku
-Sektör ve çözüm · 31 Temmuz 2024
-Video analiz güvenlik sistemleri nasıl çalışır?
-Video analiz, kamera görüntüsünü yapay zeka
+Sektör

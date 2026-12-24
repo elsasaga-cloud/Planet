@@ -1,4 +1,4 @@
-# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# PB-002 W3CAM SAS · home · https://www.w3cam.fr/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 W3CAM : caméras de surveillance, alarmes et interphones
 Aller au contenu
 Spécialiste en vidéosurveillance, caméra de surveillance, alarme et contrôle d’accès
@@ -319,11 +319,11 @@ Accès Pro
 Menu
 Mon compte
 0
+Créez votre système vidéo facilement, étape par étape
+NOUVEAU CONFIGURATEUR VIDÉOSURVEILLANCE
 Placez vos caméras sur le plan de votre site
 NOUVEAU SITE DESIGNER
 Concevoir mon projet
-Créez votre système vidéo facilement, étape par étape
-NOUVEAU CONFIGURATEUR VIDÉOSURVEILLANCE
 Système d'alarme sans fil
 HIKVISION AX PRO
 Caméra professionnel de 8 MP avec IA et IR

@@ -1,4 +1,5 @@
-# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-761 getscw.com · youtube · https://www.youtube.com/c/SCWcameras · fetched 2026-12-24T09:00:42Z · HTTP 200
+2026-12-23T18:30:25+00:00	How Security Cameras Help Monitor Production Lines	https://www.youtube.com/shorts/bOrECUfgB6I
 2026-12-18T18:15:27+00:00	Don't Lose Your Security Camera System Knowledge	https://www.youtube.com/shorts/moSHqyHpE5g
 2026-12-16T18:00:02+00:00	Stop Training Everyone on Your Security Camera System	https://www.youtube.com/shorts/EbIdhldGyH0
 2026-12-15T19:24:15+00:00	Security Camera Storage: How to Retain Months or Years of Video Footage [webinar]	https://www.youtube.com/watch?v=kyDqjrd0ugs
@@ -13,4 +14,3 @@
 2026-10-01T23:25:49+00:00	PTZ Cameras Explained: Are Pan-Tilt-Zoom Cameras Right for Your Business?	https://www.youtube.com/watch?v=3IplKhYjyPY
 2026-09-17T17:54:37+00:00	Night Footage iPhone vs Viking	https://www.youtube.com/watch?v=Uvw34iKwScQ
 2026-09-09T19:00:39+00:00	Mobile Access Control: Unlock Doors With Your Phone	https://www.youtube.com/shorts/lvYMmHRQ3Dw
-2026-09-02T19:00:26+00:00	Avigilon Alta Video Reader: Access Control With Built-In Video	https://www.youtube.com/shorts/sRRfi0h-h6o

@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1073 sensoguard.com · home · https://sensoguard.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 SensoGuard: Underground Seismic Perimeter Security
 Home
 Products
@@ -33,6 +33,7 @@ Remote Sites
 Pipeline Protection
 Prison Protection
 Solar Farm Protection
+Substation Protection
 Perimeter Intrusion Detection
 Blog
 Support
@@ -84,7 +85,7 @@ Choose between wireless or wired deployment options to match your security needs
 Wireless
 Wired
 Extra Layer of Protection
-Seismic sensors buried underground - invisible to intruders, impossible to disable.
+Seismic sensors buried underground - invisible to intruders, with nothing above ground to disable.
 Hard to Defeat
 Buried underground and completely isolated, no visible cables to cut, no hardware to vandalize, no way for an intruder to know it's even there.
 Plug & Play
@@ -144,6 +145,7 @@ Remote Sites
 Pipeline Protection
 Prison Protection
 Solar Farm Protection
+Substation Protection
 Support
 Support Center
 Seismic Sensors FAQ

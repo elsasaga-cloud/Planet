@@ -1,4 +1,4 @@
-# SB-777 proplex.com · home · https://www.proplex.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-777 proplex.com · home · https://www.proplex.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 ProPlex — High-Performance Data Distribution—Rock Solid Blue
 Products
 Support
@@ -50,9 +50,9 @@ High-performance data distribution
 Rugged. Intuitive. Reliable.
 IP-RATED PORTABLE
 DATA DISTRIBUTION
-THE NEW PROPLEX IP RANGE IS A GAME-CHANGER
-IN PORTABLE DATA DISTRIBUTION
-DESIGNED FOR DEMANDING OUTDOOR ENVIRONMENTS, INCLUDING LIVE PRODUCTIONS, MOVIE SETS, AND TEMPORARY INSTALLATIONS OF ALL KINDS. BUILT AROUND STATE-OF-THE-ART PROPLEX ELECTRONICS, THESE DEVICES ENSURE LONG-TERM PERFORMANCE IN EVEN THE WORST RAINY OR DUSTY CONDITIONS.
+A GAME-CHANGER
+THE NEW PROPLEX IP RANGE IS A GAME-CHANGER IN PORTABLE DATA DISTRIBUTION
+DESIGNED FOR DEMANDING OUTDOOR ENVIRONMENTS, INCLUDING LIVE PRODUCTIONS, MOVIE SETS, AND TEMPORARY INSTALLATIONS OF ALL KINDS. BUILT AROUND STATE-OF-THE-ART PROPLEX ELECTRONICS, THESE DEVICES ENSURE LONG-TERM PERFORMANCE EVEN IN THE WORST RAINY OR DUSTY CONDITIONS.
 more
 GBS Network Switches
 IQ Ethernet-DMX Nodes
@@ -82,7 +82,7 @@ Rugged
 24/7 Tech Support
 No results found
 Worldwide Exclusive Distribution
-Los Angeles | New York | London | Toronto | Beijing | Riga
-Copyright © 2020–2026 ProPlex® TMB All rights reserved.
+Los Angeles | New York | London | Toronto | Riga
+Copyright © 2020–2027 ProPlex® TMB All rights reserved.
 Specifications are subject to change without notice.
 This information supersedes all previously supplied information.

@@ -1,37 +1,31 @@
-# SB-359 larch-networks.com · home · https://larch-networks.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-359 larch-networks.com · home · https://larch-networks.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Larch Networks — Tailor-made Network Software and Hardware Development
 Home
-About Us
-10 switches running Larch Hardened SONiC and Dorado Cruz orchestrating and monitoring solution allow creation of accessible AI systems.
+About Us 10 switches running Larch Hardened SONiC and Dorado Cruz orchestrating and monitoring solution allow creation of accessible AI systems.
 Larch networks At a Glance
 News and Events
 Larch Networks Team
 Career at Larch Networks
 Contacts
-Business
-Latest Case :
+Business Latest Case :
 Hardware-Accelerated BFD+ for SONiC
 Clients
 Case Studies
 Partners
-SONIC/SAI Development
-Hardened SONiC NOS
+SONIC/SAI Development Hardened SONiC NOS
 SONiC Based Product Development
 SONiC Adoption
 OpenLAN Switching/OLS
-Software Development
-Marvell ROS Franchise and OpenROS Initiative
+Software Development Marvell ROS Franchise and OpenROS Initiative
 Marvell Systems Consulting
 Fastboot for Marvell Prestera Family
 NOS Integration and Porting
 Embedded Software Development
-Hardware Development
-Larch Networks Hardware Development
+Hardware Development Larch Networks Hardware Development
 Hardware Production Localisation
 Ready-to-use Designs
 Switching Modules
-Larch Networks Devices
-Industrial Switches
+Larch Networks Devices Industrial Switches
 Data Center Switches
 Network Packet Brokers
 OpenLAN Switches

@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -12,10 +12,10 @@ de
 en
 cs
 sk
-Prices in zł (1 € = 4.343zł)
+Prices in zł (1 € = 4.35zł)
 €
-Kč (1 € = 24.4263Kč)
-$ (1 € = 1.0828$)
+Kč (1 € = 24.4519Kč)
+$ (1 € = 1.0795$)
 Country of collecting the order Austria
 Belgium
 Bułgaria
@@ -368,4 +368,4 @@ View all
 Vacuum cleaner with LED lighting and floor washing in one – how does it work and is it worth it?
 2026-12-17
 Corner desk vs. straight desk: Which solution should you choose for a small room, and which for a spacious office?
-2026-
+2026-1

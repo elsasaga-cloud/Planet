@@ -1,4 +1,4 @@
-# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 BCS - telewizja przemysłowa, cctv, monitoring, kamery przemysłowe
 x
 Ładowanie ...
@@ -52,12 +52,12 @@ Obrotowe (2)
 Kompaktowe (1)
 Puszki i uchwyty (147)
 Obiektywy megapikselowe (6)
-Rejestratory Rejestratory (193)
-Rejestratory IP (166) 4-kanałowe (23)
+Rejestratory Rejestratory (194)
+Rejestratory IP (167) 4-kanałowe (23)
 8-kanałowe (35)
 9-kanałowe (2)
 16-kanałowe (35)
-32-kanałowe (31)
+32-kanałowe (32)
 Wszystkie kategorie ›
 Rejestratory analogowe HD 5w1 (19) 4-kanałowe (4)
 8-kanałowe (3)
@@ -123,7 +123,7 @@ Licencje BCS Manager
 BCS (75)
 BCS Basic (42)
 BCS Flex (35)
-BCS Line (557)
+BCS Line (558)
 BCS Point (276)
 BCS Ultra (74)
 BCS Universal (118)
@@ -134,7 +134,7 @@ Western Digital (8)
 KONFIGURATOR
 Konfigurator zestawów monitoringu Oferta w 5 min Skomponuj zestaw dostosowany do Twoich potrzeb. Zyskasz darmowe wsparcie techniczne i atrakcyjny rabat na całe zamówienie.
 OK
-WYPRZEDAŻ (31)
+WYPRZEDAŻ (30)
 NOWOŚCI (8)
 PROMOCJE (91)
 Informacje
@@ -201,45 +201,41 @@ BCS-L-NVR1601-4KE(2) BCS Line rejestrator jednodyskowy 16 kanałowy ...
 1 894,00 zł
 Do koszyka
 1 325,94 zł
-BCS-L-PTHOME01 BCS Line kamera wewnętrzna obrotowa 5Mpx oświetlacz ...
-206,00 zł
+BCS-L-PTHOME02 BCS Line kamera wewnętrzna obrotowa 5Mpx oświetlacz ...
+146,00 zł
 Do koszyka
-175,64 zł
+124,41 zł
 pokaż więcej
-BCS-L-TIP25FSR5-AI1 BCS Line kamera tubowa 5Mpx IR 50M
+BCS-P-NVR0401-4KE-4P-III BCS Point sieciowy rejestrator 4 kanałowy ...
+Do koszyka
+731,00 zł
+Przewód NETSET BOX UTP PE 5e czarny, skrętka zewnętrzna [305m]...
+Do koszyka
+676,00 zł
+BCS-P-NVR1601-4K(3) BCS Point rejestrator 16 kanałowy IP 8mpx...
+Do koszyka
+1 044,00 zł
+BCS-P-TIP24FSR4-AI2-G BCS Point kamera tubowa IP 4Mpx IR 40M ...
 Zobacz warianty
-BCS-B-SP1602G-1SFP BCS Basic 16 portowy switch PoE 16xRJ45 2x ...
-879,00 zł
+BCS-L-TIP16FCR3L3 BCS Line kamera tubowa IP NightColor 6Mpx LED ...
 Do koszyka
-659,59 zł
-BCS-MON7400W-S BCS Line wideomonitor głośnomówiący 7"
+921,00 zł
+BCS-IP8/Z/E-S System zasilania do 8 kamer IP ze switchem PoE ...
 Do koszyka
-1 519,00 zł
-BCS-L-EIP16FCR3L3-AI kamera kopułowa IP 6Mpx NightColor mikrofon ...
-1 014,00 zł
+1 209,00 zł
+BCS-L-TIP46VCR6L6-Ai1 BCS Line kamera tubowa 6Mpx LED 60M NightColo...
+Zobacz warianty
+BCS-PAN1320B-S BCS Line Jednorodzinny panel zewnętrzny TCP IP ...
 Do koszyka
-710,33 zł
-BCS-P-TIP14FSR5-AI BCS Point kamera tubowa IP z mikrofonem 4Mpx ...
-547,00 zł
-Do koszyka
-269,00 zł
-BCS-P-NVR1601-4KE-III BCS Point sieciowy rejestrator 16 kanałowy ...
-Do koszyka
-626,00 zł
-BCS-P-TIP28FCL3-Ai1 BCS Point kamera tubowa IP 8Mpx WDR LED 30m ...
-Do koszyka
-1 150,00 zł
-BCS-L-TIP12FSR3-AI1 BCS Line kamera tubowa IP 2Mpx IR 30M
-Do koszyka
-879,00 zł
-BCS-L-EIP14FSR3L3-AI BCS Line kamera kopułowa IP 4Mpx LED 30M ...
-904,00 zł
-Do koszyka
-349,00 zł
+1 100,00 zł
 BCS-L-TIP14FSR3L3-AI(2) BCS Line kamera tubowa IP 4Mpx LED 30M ...
 904,00 zł
 Do koszyka
 449,00 zł
+BCS-L-EIP14FSR3L3-AI BCS Line kamera kopułowa IP 4Mpx LED 30M ...
+904,00 zł
+Do koszyka
+349,00 zł
 BCS-P-TIP14FSR5-AI BCS Point kamera tubowa IP z mikrofonem 4Mpx ...
 547,00 zł
 Do koszyka

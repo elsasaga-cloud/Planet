@@ -1,4 +1,4 @@
-# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-112 opax.com · home · https://www.opax.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Opax Alarm Sistemleri | Kablolu, Kablosuz, WiFi ve GSM Alarm Çözümleri - Kablosuz Yangın Sistemleri
 Alışveriş Sepetim ×
 Sepeti Boşalt Alışverişe Devam Et Sepete Git Kapat
@@ -135,8 +135,8 @@ Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
 OPAX-WF868-4G-LAN Adresli Kablosuz Yangın Alarm Kontrol Paneli (868mhz) EN-54 Sertifikalı Stok Kodu: 2370
-$1.300,00 (67.145,00 TL) +KDV
-$1.560,00 (80.574,00 TL)
+$1.000,00 (51.650,00 TL) +KDV
+$1.200,00 (61.980,00 TL)
 Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle
@@ -295,8 +295,8 @@ Sepete Ekle Ürünü İncele
 Sepete Ekle
 Günün Ürünleri
 OPAX-WF868-4G-LAN Adresli Kablosuz Yangın Alarm Kontrol Paneli (868mhz) EN-54 Sertifikalı Stok Kodu: 2370
-$1.300,00 (67.145,00 TL) +KDV
-$1.560,00 (80.574,00 TL)
+$1.000,00 (51.650,00 TL) +KDV
+$1.200,00 (61.980,00 TL)
 Sepete Ekle Ürünü İncele
 - + ADET
 Sepete Ekle

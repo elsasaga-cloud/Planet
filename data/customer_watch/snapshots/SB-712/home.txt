@@ -1,5 +1,6 @@
-# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-712 maplesystems.com · home · https://maplesystems.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 HMIs, PLCs, Industrial PCs & More | Maple Systems
+Maple Systems will be closed December 24–25 and will reopen Monday, December 28. Happy Holidays! Dismiss
 Skip to content
 Login/Register
 0
@@ -434,9 +435,3 @@ Linux OS
 Digital Signage Media Players
 Compare PC Models
 Rugged Tablets
-Windows Rugged Tablets
-Android Rugged Tablets
-PLCs & Control
-Fixed I/O PLCs
-Expandable I/O PLCs
-Remote I

@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -193,20 +193,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-13932
-Qolsys PowerG Kit: 1x PM Hub, 1x 4 Button Remote, 2x Pet PIRs
+47891
+Wi-Tek Replacement Key for the WI-IOTBOX01/02/03 Range
 POA
 More Info
-19110
-DAVINCI Globo: Wireless Indoor PIR, 915MHz, 20Kg PET Friendly, 12m 90°
+27282
+Vanderbilt GM730 Seismic: Detector Mounting Plate
 POA
 More Info
-31311
-Watchman: 2 x Trade Packs: 5x Smokes + 1 x Controller + Bluetooth Speaker
+48280
+Wi-Tek WI-PS206GF-I V2:4x 100Mbps PoE Ports + 1x 1000Mbps RJ45+SFP, 55W Hardened
 POA
 More Info
-51240
-Watchman WM-ND4300-4K: 43" LED Monitor, TFT, Steel Case, VESA 400 x 400mm
+48460
+Wi-Tek WI-LTE113-O V2: 4G CAT6 Router, 1x 1000Mbps, RJ45, 24V PoE
 POA
 More Info
 Products

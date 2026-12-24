@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1052 lan.hu · news_2 · https://lan.hu/hirek_1/viharok-es-aramszunetek-ups-blog · fetched 2026-12-24T09:00:42Z · HTTP 200
 UPS áramszünet ellen – Védd eszközeidet a viharok idején
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -10,7 +10,6 @@ Ezek a cookie-k segítenek abban, hogy a webáruház használható és működő
 Marketing cookie-k
 Ezeket a cookie-k segítenek abban, hogy az Ön érdeklődési körének megfelelő reklámokat és termékeket jelenítsük meg a webáruházban.
 ×
-LAN Kft. 35 éves - Pörgesd meg a szerencsekereket! KATT
 DECEMBERI NYITVATRATÁS!!! KATT
 2026.11.16-tól változnak kiszállítási feltételeink.
 A megjelenített árak és AKCIÓK, kizárólag webshopon keresztűl történő vásárláskor érvényesek!!!!

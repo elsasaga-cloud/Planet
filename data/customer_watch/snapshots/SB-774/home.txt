@@ -1,5 +1,5 @@
-# SB-774 netwerkproducten.com · home · https://www.netwerkproducten.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
-Welkom bij MP2 Netwerkproducten | MP2 Netwerkproducten Naar de inhoud
+# SB-774 netwerkproducten.com · home · https://www.netwerkproducten.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Netwerkkabels, patchkasten en glasvezel | MP2 Netwerkproducten Naar de inhoud
 Favorieten 0
 Winkelwagen 0
 PRODUCTEN
@@ -502,4 +502,4 @@ SC-SC extra mantel / Aangevraagde lengte
 SC-ST
 ST-ST mantel dikte 3mm
 ST-ST extra mantel
-MMF 50-125 -OM4- patchkabels L
+MMF 50-125 -OM4- patch

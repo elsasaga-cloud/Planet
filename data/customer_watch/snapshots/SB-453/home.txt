@@ -1,163 +1,145 @@
-# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 GMT Endüstriyel Elektronik - GMTCNT - Yerli PLC Üreticisi
-Skip to content Skip to footer
-Anasayfa
-Hakkımızda
-Ürünler PLC (CPU ve Genişleme Modülleri)
-Ekranlı Mini PLC
-Üniversal PID Kontrol Cihazları
-HMI (Operatör Paneller)
-Endüstriyel Panel PC
-Endüstriyel Monitör
-AC Drive
-Solar Pompa Sürücüler
-SD6 Serisi Servo Motor ve Sürücüler
-SD7 Serisi Servo Motor ve Sürücüler
-Endüstriyel Robotlar
-Step Motor ve Sürücüler
-Endüstriyel Haberleşme
-Güç Kaynakları
-Destek Forum
-Eğitim
-Yazılımlar
-Kullanım Klavuzları
-GMTPort
-Dağıtım Kanalları Yurtiçi Temsilcilikler
-Yurtdışı Temsilcilikler
-Uygulama Partnerlerimiz
-Dağıtım Kanalları Portalı
-İletişim
-Anasayfa
-Hakkımızda
-Ürünler PLC (CPU ve Genişleme Modülleri)
-Ekranlı Mini PLC
-Üniversal PID Kontrol Cihazları
-HMI (Operatör Paneller)
-Endüstriyel Panel PC
-Endüstriyel Monitör
-AC Drive
-Solar Pompa Sürücüler
-SD6 Serisi Servo Motor ve Sürücüler
-SD7 Serisi Servo Motor ve Sürücüler
-Endüstriyel Robotlar
-Step Motor ve Sürücüler
-Endüstriyel Haberleşme
-Güç Kaynakları
-Destek Forum
-Eğitim
-Yazılımlar
-Kullanım Klavuzları
-GMTPort
-Dağıtım Kanalları Yurtiçi Temsilcilikler
-Yurtdışı Temsilcilikler
-Uygulama Partnerlerimiz
-Dağıtım Kanalları Portalı
-İletişim
-Close
-Anasayfa
-Hakkımızda
-Ürünler PLC (CPU ve Genişleme Modülleri)
-Ekranlı Mini PLC
-Üniversal PID Kontrol Cihazları
-HMI (Operatör Paneller)
-Endüstriyel Panel PC
-Endüstriyel Monitör
-AC Drive
-Solar Pompa Sürücüler
-SD6 Serisi Servo Motor ve Sürücüler
-SD7 Serisi Servo Motor ve Sürücüler
-Endüstriyel Robotlar
-Step Motor ve Sürücüler
-Endüstriyel Haberleşme
-Güç Kaynakları
-Destek Forum
-Eğitim
-Yazılımlar
-Kullanım Klavuzları
-GMTPort
-Dağıtım Kanalları Yurtiçi Temsilcilikler
-Yurtdışı Temsilcilikler
-Uygulama Partnerlerimiz
-Dağıtım Kanalları Portalı
-İletişim
-Endüstriyel PLC
-Ar-Ge’ye yaptığı yatırımlarla çalışmalarına hız kesmeden devam eden GMT, pazara sunduğu fabrika otomasyonu ve Endüstri 4.0 kapsamında özellikle veri toplama konusunda çözümler sunuyor.
-Ürünleri incele
-Operatör Panelleri
-Endüstriyel uygulamalarda kullanılmak için geliştirilmiş 16,77M renkli TFT dokunmatik operatör panelidir.Bu üründe gerçek zaman saati (RTC) standart olarak mevcuttur. Kullanıcı dostu yazılımı geniş bir kütüphaneye sahiptir ve bilinen tüm PLC’leri desteklemektedir.
-Ürünleri incele
+İçeriğe geç Ürünler Destek Dağıtım Kanalları Hakkımızda İletişim Bayi Bul EN
+Endüstriyel PLC Ar-Ge’ye yaptığı yatırımlarla çalışmalarına hız kesmeden devam eden GMT, pazara sunduğu fabrika otomasyonu ve Endüstri 4.0 kapsamında özellikle veri toplama konusunda çözümler sunuyor. Ürünleri incele Operatör Panelleri Endüstriyel uygulamalarda kullanılmak için geliştirilmiş 16,77M renkli TFT dokunmatik operatör panelidir. Bu üründe gerçek zaman saati (RTC) standart olarak mevcuttur. Kullanıcı dostu yazılımı geniş bir kütüphaneye sahiptir ve bilinen tüm PLC’leri desteklemektedir. Ürünleri incele SD7 Serisi Servo Sürücüler Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunmaktadır. Ürünleri incele Hız Kontrol Cihazları MICNO Hız Kontrol Cihazı; PID kontrolü, Modbus RTU haberleşmesi ve sökülebilir operatör paneli sayesinde kolay entegrasyon ve pratik kullanım sağlar. Fan ve pompa uygulamaları için ekonomik, güçlü ve esnek bir invertör çözümüdür. Ürünleri incele
+Bu Coğrafya’dan Bir Dünya Markası
+Endüstriyel otomasyon ürünlerini Türkiye’de tasarlıyor ve üretiyoruz.
+Ürünleri keşfedin
+Öne çıkanlar
 SD7 Serisi Servo Sürücüler
-Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunmaktadır.
-Ürünleri incele
-Hız Kontrol Cihazları
-MICNO Hız Kontrol Cihazı; PID kontrolü, Modbus RTU haberleşmesi ve sökülebilir operatör paneli sayesinde kolay entegrasyon ve pratik kullanım sağlar. Fan ve pompa uygulamaları için ekonomik, güçlü ve esnek bir invertör çözümüdür.
-ÜRÜNLERİ İNCELE
-Katalog
-İzleyin
-Detaylı Bilgi
+Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunar.
+Seriyi inceleyin
+GSR-276TC Ekranlı Mini PLC
+Yerli üretim. 7 dijital giriş, 2 termokupl girişi, 2 röle ve 4 transistör çıkış, 1.8 inç renkli ekran.
+Ürünü inceleyin
+GPC8-156-J6412-8-128 Endüstriyel Panel PC
+15.6 inç kapasitif ekran, Intel Celeron J6412 işlemci, 8 GB RAM, 128 GB SSD. IP65 ön panel, fansız soğutma.
+Ürünü inceleyin
+SD7 Serisi Servo Sürücüler GSR-276TC Ekranlı Mini PLC GPC8-156-J6412-8-128 Endüstriyel Panel PC
+Çözümler
+Kapak Sıkma Makineleri
+Paketleme Çözümleri
+Streçleme Makineleri
+Tanıtım ve eğitim videoları
+YouTube kanalımız
+Kurumsal tanıtım filmi
 WIN EURASIA 2026
-Endüstriyel PLC
-Ekranlı Mini PLC
-PID Kontrol Cihazları
-Operatör Panellerİ
-Endüstriyel Panel PC
-Endüstriyel Monitör
-AC Drive
-Solar Sürücüler
-SD6 Servo Sürücüler
-SD7 Servo Sürücüler
-Step Sürücüler
-Endüstriyel Robotlar
-Güç Kaynakları
-Haberleşme Ürünleri
-Endüstriyel PLC
-Ekranlı Mini PLC
-PID Kontrol Cihazları
-Operatör Panelleri
-Endüstriyel Panel PC
-Endüstriyel Monitör
-AC Drive
-Solar Pompa Sürücüler
-SD6 Servo Sürücüler
-SD7 Servo Sürücüler
-Step Sürücüler
-Endüstriyel Robotlar
-Güç Kaynakları
-Endüstriyel Haberleşme
-Çözümlerimiz
-Bu Coğrafya'dan Bir Dünya Markası GMTCNT
-GMT, bu coğrafyadan bir dünya markası çıkarmak için yola çıkmıştır. Ülkemizde ürettiği, katma değeri ve teknolojisi yüksek, birbiriyle konuşabilen ürünler, zamanla sınırlarımızı aşmış ve dünyanın birçok ülkesine Türk endüstrisinin bayrağını taşımıştır. GMT’nin ürünleri, başta Yunanistan, İspanya, Hollanda, Amerika Birleşik Devletleri, Azerbaycan, Tunus, Mısır, Hindistan, Vietnam, Libya ve Cezayir olmak üzere onlarca ülkeye ihraç edilmektedir.
-0
-Ürün Kategorisi
-0
-Yurtiçi Temsilcilikler
-0
-Yurtdışı Temsilcilikler
-0
-Yıllık Tecrübe
+GMTSuite PLC eğitimi, bölüm 1
+HMI eğitimi, bölüm 1
+GLC-396T’nin içine bakın
+9 dijital giriş, 6 dijital çıkış, analog giriş ve çıkış, Ethernet, RS232, RS485 ve USB tek gövdede.
+GLC-396T’yi inceleyin
+GLC-396T’nin içine bakın
+9 dijital giriş, 6 dijital çıkış, analog giriş ve çıkış, Ethernet, RS232, RS485 ve USB tek gövdede.
+Kaydırın, parçalarına ayrılsın
+Gövde ikiye ayrılır
+Tırnaklarla kapanan iki parça, uzun pinlerle birbirine bağlanan iki kartı taşır.
+CPU kartı
+İşlemci, besleme girişi ve bütün haberleşme portları soldaki kartta toplanır.
+IO kartı
+Dijital girişler, analog giriş ve çıkış ile altı dijital çıkış sağdaki kartta toplanır.
+Son parçasına kadar
+Konnektörler, entegreler ve en küçük dirençler kartlardaki yerlerinden ayrılır.
+GLC-396T’yi inceleyin
+Haberlere geç
 Haberler
-GMTCNT, TÜBİTAK 1501 Destekli FPGA I/O Yapılı CANBUS Tabanlı PLC Projesiyle Yerli Teknolojide Yeni Bir Adım Attı
-GMTScada Sistemine Genel Bakış
-PLC Nedir? Endüstriyel Otomasyonda PLC Seçim Rehberi ve Yerli Çözümler
-Tüm Haberlerimiz
-GMTCNT
+Tüm haberlerimiz
+1 Ekim 2026 GMTCNT, TÜBİTAK 1501 Destekli FPGA I/O Yapılı CANBUS Tabanlı PLC Projesiyle Yerli Teknolojide Yeni Bir Adım Attı
+8 Eylül 2026 GMTScada Sistemine Genel Bakış
+3 Eylül 2026 PLC Nedir? Endüstriyel Otomasyonda PLC Seçim Rehberi ve Yerli Çözümler
+Fuar Takvimi 2026
+Sektördeki yenilikleri takip etmek ve iş ortaklarımızla bir araya gelmek üzere farklı illerde düzenlenen fuarlarda sizlerle buluşuyoruz.
+Fuar ayrıntıları
+Denizli FIA-TECH 12–13 Mayıs 2026 (tamamlandı)
+İstanbul WIN EURASIA 10–13 Haziran 2026 (tamamlandı)
+Gaziantep FIA-TECH 24–25 Eylül 2026 (tamamlandı)
+Ankara FIA-TECH 12–13 Kasım 2026 (tamamlandı)
+İstanbul Fabrika Otomasyon Çözümleri 17–19 Kasım 2026 (tamamlandı)
+İzmir FIA-TECH 1–3 Aralık 2026 (tamamlandı)
+PLC’yi sadece satan değil, üreten bir firma
+GMT, üretim ve tasarım teknolojisinin yüzde yüzüne sahiptir. Üretimini Türkiye’de yapar.
+30 + 30 + yıllık tecrübe
+14 14 ürün grubu
+31 31 Yurtiçi temsilcilik
+14 14 Yurtdışı temsilcilik
 Hakkımızda
-Katalog
+Eğitim ve destek
+Kullanım Kılavuzları Yazılımlar Eğitim PLC Eğitim HMI Eğitim Forum GMTPort Katalog 2026
+Bayi Bul
+Haritada koyu renkli bir ile dokunun veya listeden seçin, o bölgedeki GMT bayilerini görün.
+Bölge Seçin
+Adana
+Ankara
+Bursa
+Çorum
+Eskişehir
+Gaziantep
+İstanbul
+İzmir
+Karaman
+Kayseri
+Konya
+Ordu
+Sakarya
+Samsun
+Trakya
+Uşak
+31 Yurtiçi temsilcilik , 14 Yurtdışı temsilcilik
+Tüm bayiler
+Bize ulaşın
+Müşteri İletişim Merkezi ekipleri doğru kişiye bağlanmanızı sağlayacaktır.
+info@gmtcontrol.com +90 (216) 668 00 06 Mesaj yazın
+GMT Endüstriyel Elektronik San. ve Tic. A.Ş.
+Çubuklu Mahallesi Boğaziçi Caddesi No:6/B
+34805 Beykoz / İstanbul
++90 (216) 668 00 06
+info@gmtcontrol.com
+Kurumsal
+Hakkımızda
 Haberler
+Katalog
 İnsan Kaynakları
-Yardım
-Bayi Girişi
-Forum
+İletişim
+Destek
+Kullanım Kılavuzları
+Yazılımlar
+Eğitim
 PLC Eğitim
 HMI Eğitim
-Gizlilik ve Kullanım
-Kişisel Veri Aydınlatma Metni
-Çevre Politikası
-Kullanım Şartları
-2025 © Tüm hakları saklıdır. GMTCNT – Created by KCAN Co.
+Forum
+GMTPort
+Katalog 2026
+Dağıtım Kanalları
+Yurtiçi Temsilcilikler
+Yurtdışı Temsilcilikler
+Uygulama Partnerlerimiz
+Bayi Girişi
+Bizi izleyin
 Linkedin
 Facebook
 Youtube
 Instagram
-English ( İngilizce )
-Türkçe
+© 2026 GMTCNT Kişisel Veri Aydınlatma Metni Çevre Politikası Kullanım Şartları Çerez ayarları
+Çerez ayarları
+Hangi çerezlere izin verdiğinizi buradan seçin. Kararınızı sayfanın altındaki “Çerez ayarları” bağlantısından istediğiniz zaman değiştirebilirsiniz. Sitede reklam çerezi yoktur.
+Gerekli
+Her zaman açık
+Sitenin çalışması için kullanılır, kapatılamaz.
+Çerez tercihiniz
+Bu ekrandaki seçiminizi hatırlar. 6 ay saklanır.
+Destek asistanı
+Yazışmanız sayfa değiştirince kaybolmasın diye tarayıcınızda tutulur, sekme kapanınca oradan silinir. Sorular ve cevaplar ayrıca sunucumuzda 90 gün saklanır.
+Yönetim girişi
+Yalnızca GMT çalışanları yönetim paneline girdiğinde oluşur.
+Ziyaret istatistiği
+İzin verirseniz hangi sayfaların kaç kez açıldığını Google Analytics ile ölçeriz. Google tarayıcınıza “_ga” ile başlayan ve en çok 2 yıl kalan çerezler bırakır, IP adresiniz ve cihaz türünüz gibi bilgileri alır. Reklam için kullanılmaz.
+Google gizlilik politikası
+YouTube videoları
+İzin verirseniz sitedeki videolar YouTube oynatıcısıyla açılır. YouTube (Google) bu sırada tarayıcınıza çerez bırakabilir ve IP adresiniz gibi bilgileri alır.
+Google gizlilik politikası
+Kişisel Veri Aydınlatma Metni
+Yalnızca gerekli Tümüne izin ver Seçimi kaydet
+Soru sorun GMT destek asistanı
+Merhaba. Ürünler, arıza kodları ve kullanım kılavuzları hakkında soru sorabilirsiniz. Ürünün modelini yazarsanız daha doğru cevap veririm.
+SPIN2 E-05 hatası ne demek? GSR-276TC kaç dijital girişe sahip? En yakın bayiyi nasıl bulurum?
+Cevapları yapay zekâ hazırlar, hata yapabilir. İşlem yapmadan önce kılavuzdan doğrulayın. Kişisel bilgi yazmayın: sorunuz dış bir yapay zekâ hizmetine iletilir, soru ve cevaplar 90 gün saklanır. Aydınlatma metni

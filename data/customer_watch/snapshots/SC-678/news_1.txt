@@ -1,4 +1,4 @@
-# SC-678 QVIS · news_1 · https://qvis.co.uk/case-studies · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-678 QVIS · news_1 · https://qvis.co.uk/case-studies · fetched 2026-12-24T09:00:42Z · HTTP 200
 Case Studies |
 { scrolled = window.scrollY > 100 })"
 :class="scrolled ? 'bg-brand-light-blue shadow-md' : 'bg-transparent shadow-0'">

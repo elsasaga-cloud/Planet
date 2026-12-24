@@ -1,9 +1,12 @@
-# SA-081 4power.it · news_1 · https://www.4power.it/blog/ · fetched 2026-12-23T08:55:30Z · HTTP 200
-Blog 4Power | Guide su UPS, Networking e Cablaggio Skip to content Assistenza Clienti: +39 081 819 3441
+# SA-081 4power.it · news_1 · https://www.4power.it/blog/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Blog 4Power | Guide su UPS, Networking e Cablaggio
+Skip to content
+Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
 Chi Siamo
-Tutti i Prodotti Gruppi di Continuità
+Tutti i Prodotti
+Gruppi di Continuità
 Stabilizzatori
 Armadi Rack
 Networking
@@ -63,14 +66,17 @@ Verificatori
 Richiesta R.M.A
 Blog
 Configuratore Armadi
-I Nostri Brand Eurogroup
+I Nostri Brand
+Eurogroup
 4Net Networking
 4Net Cablaggio Strutturato
 Planet
 Cataloghi Prodotti
-Contatti Rivenditori
+Contatti
+Rivenditori
 Agenzie
-Account Accedi
+Account
+Accedi
 Registrati
 Nessun prodotto nel carrello.
 Carrello
@@ -86,7 +92,8 @@ Inserito in Blog
 Blog
 Armadi rack da esterno IP55 e IP66: come scegliere la protezione giusta
 Pubblicato il 1 Ottobre 2026 6 Novembre 2026 da rvosa
-Un armadio rack installato in una sala server climatizzata e un cabinet destinato a un impianto industriale, a un nodo di rete periferico o a un’installazione su palo non affrontano le stesse condizioni ambientali. Polvere, acqua, umidità e maggiore esposizione agli agenti esterni richiedono involucri progettati specificamente per proteggere gli apparati di rete. Per queste […] Continua a leggere →
+Un armadio rack installato in una sala server climatizzata e un cabinet destinato a un impianto industriale, a un nodo di rete periferico o a un’installazione su palo non affrontano le stesse condizioni ambientali. Polvere, acqua, umidità e maggiore esposizione agli agenti esterni richiedono involucri progettati specificamente per proteggere gli apparati di rete. Per queste […]
+Continua a leggere →
 Inserito in Blog
 Blog
 Cat.8: il nuovo standard di cablaggio
@@ -103,17 +110,20 @@ Inserito in Blog | Taggato 4Net , CPR , fibra ottica , Fire Protect , FTTH , GPO
 Blog
 4Power presenta la sua nuova linea di Alimentatori industriali 4Net
 Pubblicato il 13 Aprile 2026 18 Settembre 2026 da admin
-La gestione dello spazio all’interno dei quadri elettrici (Control Cabinet) e la dissipazione del calore sono due delle sfide più critiche per installatori e quadristi moderni. L’alimentatore è il cuore pulsante dell’impianto: se si ferma lui, si ferma l’intera linea di produzione o il sistema di rete. Per rispondere a queste esigenze, 4Power introduce la […] Continua a leggere →
+La gestione dello spazio all’interno dei quadri elettrici (Control Cabinet) e la dissipazione del calore sono due delle sfide più critiche per installatori e quadristi moderni. L’alimentatore è il cuore pulsante dell’impianto: se si ferma lui, si ferma l’intera linea di produzione o il sistema di rete. Per rispondere a queste esigenze, 4Power introduce la […]
+Continua a leggere →
 Inserito in Blog
 Blog
 Fibra Ottica: 4POWER presenta gli strumenti 4NET per test e misure professionali
 Pubblicato il 13 Aprile 2026 da admin
-4Power presenta una guida passo-passo per testare e certificare la fibra ottica misurando la perdita in dB con strumenti OLS e OPM 4Net. La diffusione della fibra ottica in ambito aziendale, industriale e infrastrutturale rende sempre più centrale il tema della verifica e certificazione delle tratte installate. Misurare correttamente l’attenuazione del segnale e poter documentare […] Continua a leggere →
+4Power presenta una guida passo-passo per testare e certificare la fibra ottica misurando la perdita in dB con strumenti OLS e OPM 4Net. La diffusione della fibra ottica in ambito aziendale, industriale e infrastrutturale rende sempre più centrale il tema della verifica e certificazione delle tratte installate. Misurare correttamente l’attenuazione del segnale e poter documentare […]
+Continua a leggere →
 Inserito in Blog
 Blog
 Nuovi Cavi Fibra Ottica 4Net CPR Cca s1a,d0,a1 | Prestazioni e Sicurezza
 Pubblicato il 13 Aprile 2026 11 Ottobre 2026 da admin
-L’evoluzione normativa in materia di sicurezza antincendio negli edifici impone standard sempre più rigorosi per i materiali da costruzione, inclusi i componenti passivi di rete. In questo contesto, 4Power ha integrato la propria offerta di cablaggio strutturato a marchio 4Net rendendo disponibili i nuovi cavi in fibra ottica certificati Euroclass Cca-s1a,d0,a1. L’ampliamento del catalogo risponde […] Continua a leggere →
+L’evoluzione normativa in materia di sicurezza antincendio negli edifici impone standard sempre più rigorosi per i materiali da costruzione, inclusi i componenti passivi di rete. In questo contesto, 4Power ha integrato la propria offerta di cablaggio strutturato a marchio 4Net rendendo disponibili i nuovi cavi in fibra ottica certificati Euroclass Cca-s1a,d0,a1. L’ampliamento del catalogo risponde […]
+Continua a leggere →
 Inserito in Blog
 Blog
 I nuovi Switch Managed Layer 3 4Net
@@ -123,7 +133,8 @@ Inserito in Blog
 Blog
 Switch Gigabit PoE 4NET serie 4N-GxxP
 Pubblicato il 21 Marzo 2025 27 Novembre 2026 da admin
-La serie di switch 4Net PoE Gigabit 4N-GxxP (4,8,16,24 + 2 uplink ethernet + 2 uplink SFP) caratteristiche da fascia superiore a prezzi imbattibili; massima flessibilità nella scelta Fibra o rame; alimentazione PoE fino a 250 metri; Throughput quintuplicato per assicurare massima velocità su ogni porta. Velocità e larghezza di banda: elementi critici. Il periodo […] Continua a leggere →
+La serie di switch 4Net PoE Gigabit 4N-GxxP (4,8,16,24 + 2 uplink ethernet + 2 uplink SFP) caratteristiche da fascia superiore a prezzi imbattibili; massima flessibilità nella scelta Fibra o rame; alimentazione PoE fino a 250 metri; Throughput quintuplicato per assicurare massima velocità su ogni porta. Velocità e larghezza di banda: elementi critici. Il periodo […]
+Continua a leggere →
 Inserito in Blog
 Blog
 La Fibra ottica per monitorare i terremoti?
@@ -160,7 +171,8 @@ Copyright 2026 © 4POWER | CF e Partita Iva: 04527921219
 Cerca:
 Home
 Chi Siamo
-Tutti i Prodotti Gruppi Di Continuità
+Tutti i Prodotti
+Gruppi Di Continuità
 Stabilizzatori
 Batterie
 Armadi Rack
@@ -170,10 +182,12 @@ Strumenti
 Richiesta R.M.A
 Blog
 Configuratore Armadi
-I Nostri Brand Eurogroup
+I Nostri Brand
+Eurogroup
 Planet
 4Net Switch PoE e Apparati Networking Professionali
 4Net Cablaggio Strutturato e Armadi Rack Professionali
-Contatti Rivenditori
+Contatti
+Rivenditori
 Agenzie
 ×

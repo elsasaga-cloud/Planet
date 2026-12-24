@@ -1,4 +1,5 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-24T09:00:42Z · HTTP 200
+23.12.2026 10.16.50	VeEX FX150+ OTDR QUAD SM/MM 27-38dB	https://www.fiberworks.no/veex/vx-fx150-quad-38db-3/veex-fx150-plus--otdr-quad-sm-mm-27-38db-wifi-bluetooth-v-scout-sc-upc-froc
 23.12.2026 09.12.48	Patch MM MPO/PC8(f)/(f), pol. B, 50 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-50/patch-mm-mpo-pc8f-f-pol-dot--b-50-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
 23.12.2026 09.12.01	Patch MM MPO/PC8(f)/(f), pol. B, 40 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-40/patch-mm-mpo-pc8f-f-pol-dot--b-40-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
 23.12.2026 09.11.15	Patch MM MPO/PC8(f)/(f), pol. B, 35 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-35/patch-mm-mpo-pc8f-f-pol-dot--b-35-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
@@ -60,5 +61,4 @@
 04.12.2026 09.38.34	Preterm SM G2 SUPRA SC/UPC-SC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-scu-scu-270/preterm-sm-g2-supra-sc-upc-sc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 04.12.2026 09.27.30	Preterm SM G2 SUPRA LC/UPC-LC/UPC 270 m	https://www.fiberworks.no/fiberworks-as/pk-s02tb-lcu-lcu270/preterm-sm-g2-supra-lc-upc-lc-upc-270-m-9-os2-g-dot-657-dot-a2-dca-%c3%b82-0mm-haler-0-5-m
 02.12.2026 09.41.12	Adapter hybrid SM/MM LC(F)-FC(F)	https://www.fiberworks.no/fiberworks-as/ada-lcufcuff/adapter-hybrid-sm-mm-lcf-fcf-lc-hunn-til-fc-hunn-sc-spx-footprint
-01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-pm-high-plus-/veex-fx82-opm-high-power-800-1700nm-50-til--plus-26dbm-lc-sc-st
-01.12.2026 15.34.55	VeEX FX84 OLS +26/-50dBm	https://www.fiberworks.no/veex/vx-fx84-olts-8335hp/veex-fx84-o
+01.12.2026 15.47.34	VeEX FX82 OPM High Power	https://www.fiberworks.no/veex/vx-fx82-p

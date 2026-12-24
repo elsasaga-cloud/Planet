@@ -1,9 +1,12 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-23T08:55:30Z · HTTP 200
-4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack Skip to content Assistenza Clienti: +39 081 819 3441
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack
+Skip to content
+Assistenza Clienti: +39 081 819 3441
 Cerca:
 Assistenza Clienti: +39 081 819 3441
 Chi Siamo
-Tutti i Prodotti Gruppi di Continuità
+Tutti i Prodotti
+Gruppi di Continuità
 Stabilizzatori
 Armadi Rack
 Networking
@@ -63,14 +66,17 @@ Verificatori
 Richiesta R.M.A
 Blog
 Configuratore Armadi
-I Nostri Brand Eurogroup
+I Nostri Brand
+Eurogroup
 4Net Networking
 4Net Cablaggio Strutturato
 Planet
 Cataloghi Prodotti
-Contatti Rivenditori
+Contatti
+Rivenditori
 Agenzie
-Account Accedi
+Account
+Accedi
 Registrati
 Nessun prodotto nel carrello.
 Carrello
@@ -150,37 +156,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Bretelle Multimodali Zip Duplex 50/125 OM4
-Bretella Fibra OM4 LC-SC 30m | 4Net
+UPS Micro LED / Micro LCD
+Eurogroup Micro LCD 1500: UPS 1500 VA / 900 W | MCLMM150010T
 Esegui l'accesso per visualizzare i prezzi
 +
-Zoccoli per armadi
-4Net Zoccoli Rack 703500U810 RAL 7035 | ZO703500U810
+Armadi 600x800
+Armadio Rack a Pavimento 32U 600×800 Porta Grigliata Alta Densità RAL 9004 | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Armadi Rack a pavimento
-Armadio rack 19″ IP55 a pavimento 26U 600×800 | 4Net
+10 GB
+PLANET MTB-LB40: transceiver SFP+ 10GBASE-BX 40 km, TX 1330 / RX 1270 nm
 Esegui l'accesso per visualizzare i prezzi
 +
-Stabilizzatori OROY 5/230
-Eurogroup OROY 15 kVA: stabilizzatore di tensione trifase ±15% | ORYTT015K15T
+Cassetti Ottici
+Cassetto ottico estraibile rack 19” 1U 24 SC Duplex/LC Quad | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Esaurito
-Armadi 800x800
-Armadio Rack a Pavimento 22U 800×800 Porta Grigliata Alta Densità Doppia Anta | 4Net
+10GB
+PLANET MTB-RJ: transceiver SFP+ 10GBASE-T RJ45, 30 m
 Esegui l'accesso per visualizzare i prezzi
 +
-10/100
-Transceiver Fibra Sfp (40 Km) 100Mbps Monomodale
+Bretelle Multimodali Zip Duplex 62,5/125 OM1
+Bretella Fibra OM1 ST-ST 1m | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Injector
-PLANET POE-2400G: Injector Hub managed 24 porte Gigabit PoE+ 440 W
+1 GB
+Planet MGB-TSX-10PCS: Transceiver SFP Multi-Mode 850nm, 550m – Confezione da 10 pezzi
 Esegui l'accesso per visualizzare i prezzi
 +
-Passacavi, Pannelli ciechi, Barra di alimentazione
-Pannello passacavi con spazzola 1U per rack 19″ RAL 7035 | 4Net
+Patch Cord Cat 6
+4Net Patch Cord Cat 6 U/UTP 2 m LSZH rosso | CP06UTP20R
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta
@@ -256,7 +261,8 @@ Copyright 2026 © 4POWER | CF e Partita Iva: 04527921219
 Cerca:
 Home
 Chi Siamo
-Tutti i Prodotti Gruppi Di Continuità
+Tutti i Prodotti
+Gruppi Di Continuità
 Stabilizzatori
 Batterie
 Armadi Rack
@@ -266,10 +272,12 @@ Strumenti
 Richiesta R.M.A
 Blog
 Configuratore Armadi
-I Nostri Brand Eurogroup
+I Nostri Brand
+Eurogroup
 Planet
 4Net Switch PoE e Apparati Networking Professionali
 4Net Cablaggio Strutturato e Armadi Rack Professionali
-Contatti Rivenditori
+Contatti
+Rivenditori
 Agenzie
 ×

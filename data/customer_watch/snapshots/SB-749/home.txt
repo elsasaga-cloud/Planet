@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · home · https://www.ecin.ca · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-749 ecin.ca · home · https://www.ecin.ca · fetched 2026-12-24T09:00:42Z · HTTP 200
 Open Networking Systems Integrator | ECIN Canada
 Skip to Content
 Open Solutions
@@ -44,13 +44,13 @@ Blogs
 Success Stories & Use Cases
 Datasheets & Whitepapers
 Videos & Demos
-Support
 About Us
 our Company
 Who We Are
 our partners
 Open Networking Partners
 Technology Partners Channel Partners
+Support
 Shop
 0
 EN
@@ -62,21 +62,32 @@ Open Solutions
 Industries
 Products
 Resources
-Support
 About Us
+Support
 EN
 FR
 Sign in
 Contac​​​​t ​​​​​​Us
-Unlock Your Network.
-Open Networking & Connectivity
-Explore Open Connectivity
-See Every Packet.
-Open Visibility
-Explore Open Visibility
-Trust Every Second.
-Timing & Synchronization
-Explore Timing & Sync
+FOR TELECOM OPERATORS, DATA CENTRES & AI NETWORKS
+Open Networking. No Lock-In.
+Your Canadian open networking systems integrator — we don't just supply equipment, we make it work together.
+SHOP TALK TO AN EXPERT
+01 — Unlock Your Network
+AI-ready open switches and compatible optics, 100G–800G, SONiC fabrics with RoCEv2.
+Tested optics, DACs and AOCs at a fraction of OEM cost; NOS selection and interoperability validation
+EXPLORE CONNECTIVITY →
+02 — See Every Packet
+TAPstack and PacketMaestro deliver the right traffic to your tools.
+Passive TAPs, aggregation, filtering and distribution
+EXPLORE VISIBILITY →
+03 — Trust Every Second
+Microchip-based PTP and GNSS synchronization.
+Microchip's official Canadian partner for precision timing and synchronization
+EXPLORE TIMING →
+One Partner. Open Choices. Complete Integration. 25+ years in networking.
+Ready to build your next-generation AI network?
+Tell us what you run. We reply within one business day.
+TALK TO AN EXPERT
 All Your Networking Needs. One Shop.
 From optics to switches — everything ships from our Canadian warehouse.
 SONiC Switches

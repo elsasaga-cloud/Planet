@@ -1,4 +1,37 @@
-# SB-071 nkstech.net · home · https://nkstech.net/ · fetched 2026-12-23T08:55:30Z · HTTP 403
-Checking your browser before accessing. Just a moment...
-Checking your browser before accessing
-Please wait for up to 5 seconds...
+# SB-071 nkstech.net · home · https://nkstech.net/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Nayon Kontrol Systems
+Home
+About
+Our Company
+Our Businesses
+Business Map
+Solutions
+Services
+Integration
+Projects
+Events & News
+Careers
+Nayon Kontrol Systems — Automating the future, today.
+Contact Us
+SCADA
+With 30 years of expertise, NKS specializes in SCADA integrated solutions that allow clients to monitor and control complex operations while maintaining full grid compliance.
+Telecom
+NKS provides robust telecommunication systems, including fiber optic networks, microwave radios, and wireless links to ensure reliable data transmission for mission-critical utility and industrial environments.
+Automation
+We deliver world-class integrated automation solutions for energy management and power utilities, specializing in substation automation and engineered packages for oil, gas, water, and railway systems.
+Protection
+NKS provides advanced power system protection, including protection relays and management systems designed to safeguard substations and infrastructure through reliable fault detection and isolation.
+Corporate business
+Established in 1996, Nayon Kontrol Systems is a technology-driven company specializing in smart SCADA and automation solutions for electric utilities and various industrial sectors. Since its founding, the company has grown into a full-fledged corporation while remaining committed to innovation, quality, and customer satisfaction. Throughout its 30 years of operation, Nayon Kontrol Systems has proudly retained its original name, reflecting its stability, strong reputation, and enduring presence in the industry.
+More Info
+SCADA & Automation
+The company focuses on system design, integration, and engineered automation solutions; utilizing value engineering concepts such as rational logic and functional analysis, in preserving or improving basic functions, and/or reducing cost.
+More Info
+Utilities
+The company is geared towards system integration and engineered automation solution packages not only for local electric utilities, but as well as instrumentation, control and automation requirements for oil, gas, water, railway systems and Building Management Systems.
+More Info
+Our Customers
+Our Partners
+Our Main Office
+© 2026 Nayon Kontrol Systems Corp. All rights reserved.
+Follow us

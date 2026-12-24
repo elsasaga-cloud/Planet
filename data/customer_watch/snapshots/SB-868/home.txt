@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Fiberden
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
@@ -93,75 +93,74 @@ Kategoriler
 FTTx projeleriniz için ihtiyacınız olan her şey
 GPON OLT GPON ONT/ONU PLC Splitter Fiber Optik Kablolar Fast Konnektörler Patchcord ve Pigtail Dağıtım Kutuları Fiber Switch Ölçüm ve Test Cihazları Sonlandırma Ekipmanları
 Kampanyalı ürünler
-OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
-Son 7 adet
-− +
-Sepete ekle
-KTSU-0003
-PLC Splitter Kaset Tipi-1/8-SC/UPC 242,21 ₺
-KDV hariç · KDV dahil 290,65 ₺
-1000+ stokta
-− +
-Sepete ekle
-ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+EVSET-01
+EV TİPİ KOLAY SONLANDIRMA SETİ 10MT (KEPKEP APC) 2.006,58 ₺
+KDV hariç · KDV dahil 2.407,90 ₺
 Son 5 adet
 − +
 Sepete ekle
-ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+4PSET01
+4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET 461,10 ₺
+KDV hariç · KDV dahil 553,32 ₺
+Stokta
+Seçenek seç
+PROFSET0001
+FİBERDEN PROFESYONEL FİBER OPTİK SET (ÇANTA HEDİYELİ) 19.080,00 ₺
+KDV hariç · KDV dahil 22.896,00 ₺
+Son 3 adet
+− +
+Sepete ekle
+FO-MULTİ1
+FİBERDEN FİBER OPTİK MULTİ TOOLS SET 8.745,00 ₺
+KDV hariç · KDV dahil 10.494,00 ₺
+Son 3 adet
+− +
+Sepete ekle
+FO-SET0001
+FİBERDEN 4'LÜ FİBER OPTİK SET 4.134,00 ₺
+KDV hariç · KDV dahil 4.960,80 ₺
+Son 4 adet
+− +
+Sepete ekle
+ATK-GRİ-0002
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 5.753,68 ₺
+KDV hariç · KDV dahil 6.904,42 ₺
+Son 1 adet
+− +
+Sepete ekle
+KİT-0001
+FİBERDEN FİBER CORE TEMİZLEME KİTİ 2'Lİ SET 424,00 ₺
+KDV hariç · KDV dahil 508,80 ₺
+Son 7 adet
+− +
+Sepete ekle
+PPANEL-0001-1
+Fiber Patch Panel 12 Port Duplex Ek Kaseti Dahil 1.325,00 ₺
+KDV hariç · KDV dahil 1.590,00 ₺
 10+ stokta
 − +
 Sepete ekle
-T31
-GPON SFP C++++ Çıkış Gücü 9dB 1.802,00 ₺
-KDV hariç · KDV dahil 2.162,40 ₺
-10+ stokta
-− +
-Sepete ekle
-KTSU-0004
-PLC Splitter Kaset Tipi-1/16-SC/UPC 454,21 ₺
-KDV hariç · KDV dahil 545,05 ₺
-100+ stokta
-− +
-Sepete ekle
-KTSU-0005
-PLC Splitter Kaset Tipi-1/32-SC/UPC 1.135,79 ₺
-KDV hariç · KDV dahil 1.362,95 ₺
-10+ stokta
-− +
-Sepete ekle
-KTSA-0002
-PLC Splitter Kaset Tipi-1/4-SC/APC 208,29 ₺
-KDV hariç · KDV dahil 249,95 ₺
+T167
+DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (BEYAZ) 408,63 ₺
+KDV hariç · KDV dahil 490,36 ₺
 1000+ stokta
 − +
 Sepete ekle
-KTSA-0001
-PLC Splitter Kaset Tipi-1/2-SC/APC 173,84 ₺
-KDV hariç · KDV dahil 208,61 ₺
-100+ stokta
-− +
-Sepete ekle
-KTSA-0003
-PLC Splitter Kaset Tipi-1/8-SC/APC 250,16 ₺
+MKSA-0004
+MİNİ SPLİTTER 1/4 APC (YEŞİL) 250,16 ₺
 KDV hariç · KDV dahil 300,19 ₺
-1000+ stokta
+100+ stokta
 − +
 Sepete ekle
-KTSA-0004
-PLC Splitter Kaset Tipi-1/16-SC/APC 427,71 ₺
-KDV hariç · KDV dahil 513,25 ₺
-1000+ stokta
+ONT-00010
+GPON ONT 1 GE V2801SG (XPON) 795,00 ₺
+KDV hariç · KDV dahil 954,00 ₺
+10+ stokta
 − +
 Sepete ekle
-KTSA-0005
-PLC Splitter Kaset Tipi-1/32-SC/APC 1.135,79 ₺
-KDV hariç · KDV dahil 1.362,95 ₺
+POF-ONUWİFİ6-01
+V-SOL AX3000 TAVANA MONTE EDİLEBİLİR Wi-Fi 6 ONT (POF) 4.467,37 ₺
+KDV hariç · KDV dahil 5.360,84 ₺
 10+ stokta
 − +
 Sepete ekle
@@ -308,75 +307,74 @@ Stokta yok
 Çok Satanlar
 Size Özel
 Yeni Ürünler
-OLT-0004
-V-SOL 8 PON OLT (V1600G1-R) C++++ SFPLERİ DAHİL 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
-Son 7 adet
-− +
-Sepete ekle
-KTSU-0003
-PLC Splitter Kaset Tipi-1/8-SC/UPC 242,21 ₺
-KDV hariç · KDV dahil 290,65 ₺
-1000+ stokta
-− +
-Sepete ekle
-ONT-0003
-V-SOL 4 PORT POE XPON ONT (V2820D-1G3FPS) 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+EVSET-01
+EV TİPİ KOLAY SONLANDIRMA SETİ 10MT (KEPKEP APC) 2.006,58 ₺
+KDV hariç · KDV dahil 2.407,90 ₺
 Son 5 adet
 − +
 Sepete ekle
-ONT-0002
-GPON ONT 8 PORT Ters Poe (V2808PD-ZG) 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+4PSET01
+4 PORT DUVAR PRİZİ KEPKEP KONNEKTÖRLÜ SET 461,10 ₺
+KDV hariç · KDV dahil 553,32 ₺
+Stokta
+Seçenek seç
+PROFSET0001
+FİBERDEN PROFESYONEL FİBER OPTİK SET (ÇANTA HEDİYELİ) 19.080,00 ₺
+KDV hariç · KDV dahil 22.896,00 ₺
+Son 3 adet
+− +
+Sepete ekle
+FO-MULTİ1
+FİBERDEN FİBER OPTİK MULTİ TOOLS SET 8.745,00 ₺
+KDV hariç · KDV dahil 10.494,00 ₺
+Son 3 adet
+− +
+Sepete ekle
+FO-SET0001
+FİBERDEN 4'LÜ FİBER OPTİK SET 4.134,00 ₺
+KDV hariç · KDV dahil 4.960,80 ₺
+Son 4 adet
+− +
+Sepete ekle
+ATK-GRİ-0002
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 5.753,68 ₺
+KDV hariç · KDV dahil 6.904,42 ₺
+Son 1 adet
+− +
+Sepete ekle
+KİT-0001
+FİBERDEN FİBER CORE TEMİZLEME KİTİ 2'Lİ SET 424,00 ₺
+KDV hariç · KDV dahil 508,80 ₺
+Son 7 adet
+− +
+Sepete ekle
+PPANEL-0001-1
+Fiber Patch Panel 12 Port Duplex Ek Kaseti Dahil 1.325,00 ₺
+KDV hariç · KDV dahil 1.590,00 ₺
 10+ stokta
 − +
 Sepete ekle
-T31
-GPON SFP C++++ Çıkış Gücü 9dB 1.802,00 ₺
-KDV hariç · KDV dahil 2.162,40 ₺
-10+ stokta
-− +
-Sepete ekle
-KTSU-0004
-PLC Splitter Kaset Tipi-1/16-SC/UPC 454,21 ₺
-KDV hariç · KDV dahil 545,05 ₺
-100+ stokta
-− +
-Sepete ekle
-KTSU-0005
-PLC Splitter Kaset Tipi-1/32-SC/UPC 1.135,79 ₺
-KDV hariç · KDV dahil 1.362,95 ₺
-10+ stokta
-− +
-Sepete ekle
-KTSA-0002
-PLC Splitter Kaset Tipi-1/4-SC/APC 208,29 ₺
-KDV hariç · KDV dahil 249,95 ₺
+T167
+DİSTRİBUTİON BOX (DAĞITIM KUTUSU) 1/16 SPLİTTER UYUMLU (BEYAZ) 408,63 ₺
+KDV hariç · KDV dahil 490,36 ₺
 1000+ stokta
 − +
 Sepete ekle
-KTSA-0001
-PLC Splitter Kaset Tipi-1/2-SC/APC 173,84 ₺
-KDV hariç · KDV dahil 208,61 ₺
-100+ stokta
-− +
-Sepete ekle
-KTSA-0003
-PLC Splitter Kaset Tipi-1/8-SC/APC 250,16 ₺
+MKSA-0004
+MİNİ SPLİTTER 1/4 APC (YEŞİL) 250,16 ₺
 KDV hariç · KDV dahil 300,19 ₺
-1000+ stokta
+100+ stokta
 − +
 Sepete ekle
-KTSA-0004
-PLC Splitter Kaset Tipi-1/16-SC/APC 427,71 ₺
-KDV hariç · KDV dahil 513,25 ₺
-1000+ stokta
+ONT-00010
+GPON ONT 1 GE V2801SG (XPON) 795,00 ₺
+KDV hariç · KDV dahil 954,00 ₺
+10+ stokta
 − +
 Sepete ekle
-KTSA-0005
-PLC Splitter Kaset Tipi-1/32-SC/APC 1.135,79 ₺
-KDV hariç · KDV dahil 1.362,95 ₺
+POF-ONUWİFİ6-01
+V-SOL AX3000 TAVANA MONTE EDİLEBİLİR Wi-Fi 6 ONT (POF) 4.467,37 ₺
+KDV hariç · KDV dahil 5.360,84 ₺
 10+ stokta
 − +
 Sepete ekle

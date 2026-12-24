@@ -1,4 +1,4 @@
-# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-3130 tvc.mx · home · https://tvc.mx/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 TVCenLínea.com Mayorista Soluciones de Seguridad Electrónica
 Ingresa a
 tu cuenta
@@ -11,11 +11,6 @@ Menú de navegación
 ⭐ Recomendados
 Eventos y certificaciones
 Ver todas
-27 de diciembre
--
-AJAX | Servicio de datos y sus procesos
-Capacitación Técnico - Comercial
-En línea
 28 de diciembre
 -
 UNIARCH | SOLUCIONES ANALÓGICAS
@@ -23,12 +18,12 @@ Capacitación Comercial
 En línea
 4 de enero
 -
-IMOU | ONVIF E INTEGRACIÓN CON SISTEMAS DE TERCEROS
+UNV | APLICACIONES MÓVILES Y FUNCIONALIDADES
 Capacitación Comercial
 En línea
 5 de enero
 -
-UNV | APLICACIONES MÓVILES Y FUNCIONALIDADES
+IMOU | ONVIF E INTEGRACIÓN CON SISTEMAS DE TERCEROS
 Capacitación Comercial
 En línea
 6 de enero
@@ -63,8 +58,8 @@ Capacitación Comercial
 En línea
 14 de enero
 -
-UNV | PORTAFOLIO DE VIDEO PORTEROS Y CONTROL DE ACCESO
-Capacitación Comercial
+GRANDSTREAM | Redes desde cero para instaladores de CCTV
+Capacitación Técnico - Comercial
 En línea
 15 de enero
 -
@@ -81,19 +76,14 @@ En línea
 DSC | LE4050M y HUB de video
 Capacitación Técnico - Comercial
 En línea
-20 de enero
--
-UBIQUITI | UniFi WiFi 7: Nueva generación de conectividad, rendimiento y soluciones para cada proyecto
-Capacitación Técnico - Comercial
-En línea
 21 de enero
 -
 TP-LINK | Lanzamiento VIGI: videovigilancia profesional TP-Link
 Capacitación Técnico - Comercial
 En línea
-21 de enero
+22 de enero
 -
-WEJOIN | barreras vehiculares de alto rendimiento
+AJAX | Servicio de datos y sus procesos
 Capacitación Técnico - Comercial
 En línea
 No hay eventos que coincidan con los filtros seleccionados.

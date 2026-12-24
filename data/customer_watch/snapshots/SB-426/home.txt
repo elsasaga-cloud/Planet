@@ -1,4 +1,4 @@
-# SB-426 helmholz.de · home · https://www.helmholz.de/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-426 helmholz.de · home · https://www.helmholz.de/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Home
 Zum Hauptinhalt springen
 Zur Suche springen
@@ -213,15 +213,15 @@ Details
 Tipp
 Neuheit
 FLEXtra SLIM PROFINET-Switch, managed 6x RJ45, 2x SFP, 1GBit
-Varianten ab 365,00 €
+Varianten ab 383,25 €
 Regulärer Preis:
-595,00 €
+624,75 €
 Preise zzgl. MwSt. & Versandkosten*.
 Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um die Anzahl zu erhöhen oder zu reduzieren.
 Variante wählen
 Details
 WALL IE - Industrial NAT Gateway/Firewall
-Varianten ab 464,00 €
+Varianten ab 496,48 €
 Regulärer Preis:
 441,62 €
 Preise zzgl. MwSt. & Versandkosten*.
@@ -243,7 +243,7 @@ Produkt Anzahl: Gib den gewünschten Wert ein oder benutze die Schaltflächen um
 Variante wählen
 Details
 PROFINET Koppler
-Varianten ab 530,00 €
+Varianten ab 556,50 €
 Regulärer Preis:
 583,00 €
 Preise zzgl. MwSt. & Versandkosten*.

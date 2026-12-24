@@ -1,4 +1,4 @@
-# SC-2598 digital-watchdog.com · news_2 · https://digital-watchdog.com/case-studies/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-2598 digital-watchdog.com · news_2 · https://digital-watchdog.com/case-studies/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Digital Watchdog Case Studies | Security Success Stories
 Products
 DW Ai
@@ -61,11 +61,11 @@ View DW’s software, recorders and cameras in action.
 DW ® Warranty
 Learn more about our product warranty.
 Network Devices
-Blackjack® Workstations
-Compressor™ Encoders
-DW® Spot™ Monitoring Stations
-SITEWATCH™ PERIMETER PROTECTION
-SITEWATCH™ SPEAKER
+Blackjack Workstations
+Compressor Encoders
+DW Spot Monitoring Stations
+SiteWatch Perimeter Protection
+SiteWatch Speakers
 DW Active Deterrent Solutions
 PoE Extender Splitter
 Product Calculator
@@ -264,11 +264,11 @@ Blackjack Servers
 COVA
 VMAX IP G4 NVRs
 Network Devices
-Blackjack® Workstations
-Compressor™ Encoders
-DW® Spot™ Monitoring Stations
-SITEWATCH™ PERIMETER PROTECTION
-SITEWATCH™ SPEAKER
+Blackjack Workstations
+Compressor Encoders
+DW Spot Monitoring Stations
+SiteWatch Perimeter Protection
+SiteWatch Speakers
 DW Active Deterrent Solutions
 PoE Extender Splitter
 Software

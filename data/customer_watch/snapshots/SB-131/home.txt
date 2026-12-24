@@ -1,4 +1,4 @@
-# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-131 DE secure · home · https://desecuretechnology.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Desecure Technology | Kritik Tesis Güvenlik Teknolojileri
 İçeriğe geç Geç
 Çözümler AI Güvenlik Teknolojileri Kamerada insanı, aracı ve hayvanı ayıran analiz
@@ -84,7 +84,7 @@ Alarm geldiğinde Alarm İzleme Merkezi'ndeki operatör önce canlı görüntüy
 0 3 Proaktif güvenlik
 Kayıt, olay olduktan sonra ne olduğunu gösterir. Biz alarmı olay sürerken görüyor, operatörün sesiyle sahaya o anda müdahale ediyoruz.
 Hibrit model nasıl çalışır
-Alarm geldiğinde beş adımda çalışıyoruz. Yapay zeka analizi olayı algılıyor, Alarm İzleme Merkezi'ndeki operatör canlı görüntüyle teyit ediyor, müdahaleyi başlatıyor ve sonunda olayı raporluyor.
+Proaktif güvenlik anlayışımızla alarm geldiğinde beş adımda çalışıyoruz. Yapay zeka analizi olayı algılıyor, Alarm İzleme Merkezi'ndeki operatör canlı görüntüyle teyit ediyor, müdahaleyi başlatıyor ve sonunda olayı raporluyor.
 01
 Tespit Et
 Yapay zeka analizi

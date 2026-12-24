@@ -1,4 +1,4 @@
-# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-143 broadstar.com · home · https://www.broadstar.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Bulk Fiber Internet, TV and Phone for Florida Communities | Broadstar
 Skip to content
 Menu
@@ -170,7 +170,6 @@ Proposal Request
 Please enable JavaScript in your browser to complete this form.
 Your Name * First
 Last
-Your should Name
 Email *
 Phone *
 Community or Property Name *
@@ -180,6 +179,7 @@ Property Manager
 Owner or Developer
 Other
 Number of Units *
+(if of Current
 Property Location * --- Select Choice ---
 West Palm Beach area
 Fort Lauderdale area

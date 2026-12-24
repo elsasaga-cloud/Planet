@@ -1,7 +1,10 @@
-# SB-211 een.com · home · https://www.een.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-211 een.com · home · https://www.een.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 AI Video Surveillance & Proactive security | Eagle Eye Networks
 Skip to content
 Search for:
+Eagle Eye Networks is now part of Brivo.
+You can still find technical documentation on Eagle Eye Video products under the “Resources" tab. For everything else, visit Brivo.com .
+Explore Brivo.com
 Login
 Cloud VMS
 CameraManager
@@ -11,7 +14,7 @@ Français
 Deutsch
 日本語
 Español
-1 458 200 4833
+1 415 909 5707
 Products
 AI Video Surveillance
 Eagle Eye Cloud VMS
@@ -90,7 +93,6 @@ Tech Specs
 Better Together
 Brivo and Eagle Eye Networks have merged to create the world's largest AI-cloud native physical security company.
 While we work to update our website, you can go to Brivo.com to learn more about the Brivo Security Suite.
-See our vision for the future
 AI-powered surveillance video. Proactive security. Smarter business operations.
 Smart surveillance is so much more than cameras.
 1
@@ -123,6 +125,13 @@ Use natural language to find what you’re looking for in seconds.
 Get custom alerts and automate actions to streamline operations.
 24/7 global support to speak with a real person immediately.
 Learn More
+Eagle Eye Gun Detection
+Respond to potential threats before they escalate with the world’s most advanced AI-powered firearm detection system.
+Triple-layer Verification combines AI and human review
+Human-initiated emergency response to assess and respond
+Works with existing cameras to minimize equipment costs
+Natively integrated into the Eagle Eye Cloud VMS
+Learn more
 Eagle Eye Updates
 Using AI and machine learning to push the limits of security
 and surveillance.

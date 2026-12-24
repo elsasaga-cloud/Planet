@@ -1,4 +1,4 @@
-# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-795 yachtgurus.us · news_1 · https://yachtgurus.us/blogs/news · fetched 2026-12-24T09:00:42Z · HTTP 200
 News
 – Yacht Gurus, inc
 Skip to content
@@ -1503,6 +1503,10 @@ View cart
 Check out
 Continue shopping
 News
+NMEA 0183 Sentences and NMEA 2000 PGNs: What Th...
+NMEA 0183 sentences and NMEA 2000 PGNs in one list: what each message includes, how often it is sent, and which sentence matches which PGN.
+NMEA 0183 Sentences and NMEA 2000 PGNs: What Th...
+NMEA 0183 sentences and NMEA 2000 PGNs in one list: what each message includes, how often it is sent, and which sentence matches which PGN.
 AC or DC? Single, Split or Three Phase? How to ...
 AC or DC? Single, split or three phase? Tell them apart on a boat by nameplate, wire colour, panel and shore power plug, and see why mixing them up is...
 AC or DC? Single, Split or Three Phase? How to ...
@@ -1523,10 +1527,6 @@ Anchor Windlass Clicks but Won't Turn? What to ...
 Windlass clicks but won't turn? Safe first checks for 12V and 24V windlasses, what the click means, and how to match your solenoid control box.
 Anchor Windlass Clicks but Won't Turn? What to ...
 Windlass clicks but won't turn? Safe first checks for 12V and 24V windlasses, what the click means, and how to match your solenoid control box.
-Oceanic Systems Circuit Stopped Working? Safe F...
-One circuit dead on your Oceanic Systems digital switching? Identify the module, read the lights and check breakers safely before you call a tech.
-Oceanic Systems Circuit Stopped Working? Safe F...
-One circuit dead on your Oceanic Systems digital switching? Identify the module, read the lights and check breakers safely before you call a tech.
 1
 2
 3
@@ -1580,4 +1580,5 @@ AMD
 Aruba
 AWG
 ƒ
-Asce
+Ascension Island
+S

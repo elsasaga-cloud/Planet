@@ -1,4 +1,6 @@
-# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-714 avant.by · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCxIpyIu2NIr4HetIhYR70pw · fetched 2026-12-24T09:00:42Z · HTTP 200
+2026-12-24T09:20:39+00:00	Купили камеру на Wildberries. А кто поможет с настройкой?	https://www.youtube.com/shorts/kRyle6HjAfQ
+2026-12-23T10:10:14+00:00	Как использовать старые EM-Marine карты, если переходите на карты Mifare?	https://www.youtube.com/shorts/Npo1bjy3gbM
 2026-12-22T10:45:45+00:00	AI-кодирование Hikvision и iFLOW: как сократить видеоархив до 90%?	https://www.youtube.com/shorts/tWl2OTYxn8o
 2026-12-21T11:06:38+00:00	Камера для кафе, ресторана и офиса — Hikvision DS-2CD2443G2-I	https://www.youtube.com/shorts/EpgUN-ksTUA
 2026-12-18T10:54:28+00:00	Системы безопасности в кинематографе ЧАСТЬ 1 | «Бегущий по лезвию» 🎬	https://www.youtube.com/shorts/42DBh00GuSw
@@ -12,5 +14,3 @@
 2026-12-08T10:08:13+00:00	Не можете найти событие в архиве? Проверьте время на камерах ⏱️	https://www.youtube.com/shorts/mjcqrm_zfWM
 2026-12-07T10:47:25+00:00	Модульная домофония Hikvision: подключение и монтаж	https://www.youtube.com/shorts/I0omio3jcyY
 2026-12-04T10:32:24+00:00	Вечный спор монтажников: за кем правда? 😏	https://www.youtube.com/shorts/qCQ5fSZpjUE
-2026-12-03T12:56:14+00:00	🚨 Тревогу нашли | А что было за несколько секунд до неё?	https://www.youtube.com/shorts/3EUBh4wWNr8
-2026-12-02T09:53:00+00:00	🔐 Два реле в вызывной панели: какие возможности они дают?	https://www.youtube.com/shorts/Vc3r_0VMJA8

@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Vážení zákazníci, během vánočního období budeme Vaše objednávky expedovat 23. a 28. 12. 2026. Běžný provoz obnovíme 4. 1. 2027.
 Individuální přístup
@@ -76,22 +76,6 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-MikroTik IAQM-THC2V-G, CLAIRÉ Lite monitor kvality vzduchu, šedý
-Šedý monitor kvality vnitřního vzduchu s měřením CO2, VOC, teploty a vlhkosti. CO2 senzor pracuje v rozsahu 400–2000 ppm. Barevný 2” displej s automatickým jasem, Matter přes Thread a Bluetooth pro párování. Napájení USB-C či 5 V DC.
-1 576 Kč bez DPH
-1 907 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-SOLARFAM AST-H6 Sodium-Ion autobaterie 12V 45Ah Start-Stop
-Sodíko-iontová startovací autobaterie 12 V / 45 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 850 A, rozměry 278 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
-3 900 Kč bez DPH
-4 719 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
 MHPower střešní kabelová průchodka pro solární kabely, 2× MC4, kabel 0,25 m, černá
 Černá střešní průchodka pro dva solární kabely s konektory kompatibilními s MC4 a vývody délky 0,25 m s volnými konci. UV a povětrnostní odolnost pro karavany, obytné vozy či lodě. Rozměry přibližně 181 × 95 × 38 mm.
 319 Kč bez DPH
@@ -100,61 +84,77 @@ Novinka
 Porovnat
 skladem
 Přidat do košíku
-TINKO bateriový článek 18650, Li-Ion 3,7 V, 3000 mAh
-Nabíjecí Li-Ion článek 18650 s napětím 3,7 V a kapacitou 3000 mAh pro akupacky, ruční nářadí a powerbanky. Rozměry 18 × 65 mm, vybíjecí proud 10 A trvale a až 20 A krátkodobě.
-134 Kč bez DPH
-162 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-3M-BL-10, UniFi patch kabel, 3m, modrý, 10-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 3 m, modrý. Balení 10 ks.
-1 245 Kč bez DPH
-1 506 Kč s DPH
+SOLARFAM AST-H7 Sodium-Ion autobaterie 12V 60Ah Start-Stop
+Sodíko-iontová startovací autobaterie 12 V / 60 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 1050 A, rozměry 315 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
+4 688 Kč bez DPH
+5 672 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-8M-BK, UniFi patch kabel, 8m, černý
-Ultratenký síťový patch kabel Cat5e v délce 8 m pro vnitřní instalace. Podporuje 10 GbE a PoE+++, má konstrukci U/UTP, měděné vodiče, 34 AWG a průměr 2,5 mm. Dodává se v černé barvě.
-211 Kč bez DPH
-255 Kč s DPH
+Cudy R700 Gigabit Multi-WAN VPN Router
+Gigabitový VPN router pro menší firmy a kanceláře s až 4 WAN porty rozděluje provoz mezi více internetových linek a podporuje záložní připojení. Nabízí VPN protokoly PPTP, L2TP, OpenVPN, WireGuard a IPsec a správu přes webové rozhraní.
+769 Kč bez DPH
+930 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+MHPower L150-12-OUT-IP67 LiFePO4 baterie 12V 150Ah, Outdoor, Bluetooth, IP67
+Lithiová LiFePO4 baterie 12,8 V / 150 Ah s energií 1,92 kWh, Bluetooth a integrovanou BMS 150 A. Krytí IP67, pouzdro z ABS a více než 6 000 nabíjecích cyklů. Pro elektrické lodní pohony a další venkovní použití.
+13 160 Kč bez DPH
+15 924 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-USB-100W-1M-BK, USB-C kabel s displejem, 1m
+USB-C kabel délky 1 m s podporou Power Delivery až 100 W pro nabíjení telefonů, notebooků a powerbank. Integrovaný displej zobrazuje aktuální nabíjecí výkon, opletený plášť kombinuje materiály PP a PET.
+540 Kč bez DPH
+653 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Teltonika PR5MEC00 kit na DIN lištu
+Ocelový montážní držák pro upevnění routerů Teltonika na DIN lištu. Stříbrné provedení, hmotnost 57 g, určený pro vnitřní instalace.
+143 Kč bez DPH
+173 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-0.4M-BK-24, UniFi patch kabel, 0.4m, černý, 24-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, černý. Balení 24 ks.
+1 221 Kč bez DPH
+1 477 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-5M-BK, UniFi patch kabel, 5m, černý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, černý.
+164 Kč bez DPH
+198 Kč s DPH
 Novinka
 Porovnat
 Není skladem
 Přidat do košíku
-Huawei Aura10, Dual-Band Wi-Fi 7 router
-Dvoupásmový Wi-Fi 7 mesh router s rychlostí až 3,6 Gb/s v pásmech 2,4 a 5 GHz. Má 2,5Gb/s LAN/WAN port, další gigabitové porty a podporu MLO, 4K-QAM i Smart Mesh pro propojení až 8 jednotek. Správa přes Huawei eKit.
-2 994 Kč bez DPH
-3 623 Kč s DPH
+Ubiquiti UACC-Cable-Patch-1M-BL-10, UniFi patch kabel, 1m, modrý, 10-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, modrý. Balení 10 ks.
+805 Kč bez DPH
+974 Kč s DPH
 Novinka
 Porovnat
 skladem
 Přidat do košíku
-MikroTik LtAP-5HaxT2HaxD&EG120K-EA, LtAP LTE12 ax
-LTE Cat 12 router s Wi-Fi 6 pro vozidla a venkovní instalace. Podporuje mobilní přenos až 600/150 Mb/s, dvoupásmovou Wi-Fi, GPS, eSIM a dva sloty Nano SIM. Nabízí tři gigabitové porty, RouterOS a krytí IP66.
-6 201 Kč bez DPH
-7 503 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-W-24, UniFi patch kabel, 0.4m, bílý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, bílý. Balení 24 ks.
-1 218 Kč bez DPH
-1 474 Kč s DPH
+Ubiquiti UACC-Cable-Patch-1M-W-24, UniFi patch kabel, 1m, bílý, 24-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, bílý. Balení 24 ks.
+1 915 Kč bez DPH
+2 317 Kč s DPH
 Novinka
 Porovnat
 Není skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-BK, UniFi patch kabel, 0.4m, černý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, černý.
-61 Kč bez DPH
-74 Kč s DPH
-Novinka
-Porovnat
-skladem
 Přidat do košíku
 Přejít do poradny
 Aktuality

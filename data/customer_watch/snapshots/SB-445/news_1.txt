@@ -1,4 +1,4 @@
-# SB-445 aicom.pl · news_1 · https://aicom.pl/informacje,article-list · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-445 aicom.pl · news_1 · https://aicom.pl/informacje,article-list · fetched 2026-12-24T09:00:42Z · HTTP 200
 AICOM
 Kontakt +48 724 999 900 ">b2b@aicom.pl
 Kontakt
@@ -26,6 +26,9 @@ Ilość
 Cena
 Przejdź do koszyka
 Podgląd koszyka
+×
+Firma nieczynna
+Uprzejmie informujemy, że w dniu 31 grudnia 2026 roku firma będzie nieczynna, wszystkie zamówienia zostaną zrealizowane najwcześniej kolejnego dnia roboczego. Za utrudnienia serdecznie przepraszamy. W związku z planowaną inwentaryzacją firma będzie nieczynna w dniach 4–7 stycznia 2027 r. W tym czasie realizacja zamówień oraz wysyłek będzie wstrzymana, a wszystkie zamówienia złożone w tym okresie zostaną zrealizowane najwcześniej w pierwszym dniu roboczym po zakończeniu przerwy. Za wszelkie utrudnienia serdecznie przepraszamy i dziękujemy za wyrozumiałość.
 Kategorie
 NOWOŚĆ
 Strefa B2ca
@@ -122,8 +125,4 @@ Sieci komputerowe, okablowanie sieciowe czy to jest okablowanie strukturalne? Ok
 Czytaj więcej »
 Pon 26 lutego 2018
 Zarządzanie warstwą fizyczną i monitoring parametrów środowiskowych w szafach teleinformatycznych - rozwiązania AIM - ALANTEC RFID
-Systemy zautomatyzowanego zarządzania infrastrukturą AIM (Automated Infrastructure Management) to rozwiązanie udostępniające funkcje ilustrowania, zarządzania, analizy i planowania okablowania szafach dystrybucyjnych, serwerowniach a także w całych obiektach, nawet tak dużych jak DATA CENTER. Systemy te poprawiają efektywność operacyjną i ułatwiają bieżące zarządzanie infrastrukturą pasywną. Automatycznie wykrywają wetknięcia i wypięcia kabla krosowego, a także dokumentują infrastrukturę okablow...
-Czytaj więcej »
-Czw 22 lutego 2018
-PoE vs. PoE+ w rozwiązaniach systemów kablowych ALANTEC
-W 2003 roku organizacja IEEE (Institute of Electrical and Electronics Engineers) wprowadziła specyfikację IEEE 802.3af, powszechnie znaną jako PoE (Power over Ethernet), dotyczącą możliwości zasilania urządzeń sieciowych z wykorzystaniem kabla symetrycznego (skrętki miedzianej). Tym samym rozpoczęła się nowa era w zakresie podejścia do zasilania urządzeń tak
+Systemy zautomatyzowanego zarządzania infrastrukturą AIM (Automated Infrastructure Management) to rozwiązanie udostępniające funkcje ilustrowania, zarządzania, analizy i planowania okablowania szafach dystrybucyjnych, serwerowniach a także w całych obiektach, nawet tak dużych jak DATA CENTER. Systemy te poprawiają efektywność operacyjną i ułatwiają bieżące zarządzanie infr

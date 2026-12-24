@@ -1,2 +1,2 @@
-# SB-1122 comtinu.ru · sitemap · https://www.comtinu.ru/sitemap_index.xml · fetched 2026-12-23T08:55:30Z · HTTP 500
-{"code":"internal_server_error","message":" \u041d\u0430 \u0441\u0430\u0439\u0442\u0435 \u0432\u043e\u0437\u043d\u0438\u043a\u043b\u0430 \u043a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043e\u0448\u0438\u0431\u043a\u0430. \u0423\u0437\u043d\u0430\u0439\u0442\u0435 \u0431\u043e\u043b\u044c\u0448\u0435 \u043f\u0440\u043e \u0440\u0435\u0448\u0435\u043d\u0438\u0435 \u043f\u0440\u043e\u0431\u043b\u0435\u043c \u0441 WordPress. ","data":{"status":500,"error":{"type":1,"message":"Allowed memory size of 134217728 bytes exhausted (tried to allocate 6291456 bytes)","file":"\/home\/u412433\/comtinu.ru\/www\/wp-content\/plugins\/wordfence\/vendor\/wordfence\/wf-waf\/src\/lib\/waf.php","line":511}},"additional_errors":[]}
+# SB-1122 comtinu.ru · sitemap · https://www.comtinu.ru/sitemap_index.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+

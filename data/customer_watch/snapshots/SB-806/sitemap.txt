@@ -1,4 +1,2 @@
-# SB-806 datageneral.co · sitemap · https://datageneral.co/sitemap_index.xml · fetched 2026-12-23T08:55:30Z · HTTP 403
-Checking your browser before accessing. Just a moment...
-Checking your browser before accessing
-Please wait for up to 5 seconds...
+# SB-806 datageneral.co · sitemap · https://datageneral.co/sitemap_index.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+

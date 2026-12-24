@@ -1,4 +1,4 @@
-# SB-1004 arpeo.pl · feed_auto · https://arpeo.pl/feed/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1004 arpeo.pl · feed_auto · https://arpeo.pl/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Wed, 23 Dec 2026 07:29:34 +0000	IP54, IP65, IP66 czy IP68 – jak dobrać stopień ochrony przepustów kablowych?	https://arpeo.pl/ip54-ip65-ip66-czy-ip68-jak-dobrac-stopien-ochrony-przepustow-kablowych/
 Wed, 23 Dec 2026 07:23:54 +0000	Jak chronić przewody elektryczne w maszynach narażonych na drgania?	https://arpeo.pl/jak-chronic-przewody-elektryczne-w-maszynach-narazonych-na-drgania/
 Thu, 29 Oct 2026 09:19:33 +0000	Jak dobrać dławnicę kablową? Najważniejsze parametry i rodzaje	https://arpeo.pl/jak-dobrac-dlawnice-kablowa-najwazniejsze-parametry-i-rodzaje/

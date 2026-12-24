@@ -1,4 +1,5 @@
-# SB-170 balter.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCw_8poOyVQk-TM00gLFRTsA · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-170 balter.de · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCw_8poOyVQk-TM00gLFRTsA · fetched 2026-12-24T09:00:42Z · HTTP 200
+2026-12-23T15:11:45+00:00	Es klingelt an Heiligabend – Frohe Weihnachten von Balter #Shorts #Weihnachten	https://www.youtube.com/shorts/GbAMIj8tqIw
 2026-12-16T15:24:39+00:00	Fingerabdrücke verraten Ihre PIN – nicht bei der EVO HD Touch	https://www.youtube.com/shorts/UHuDY3_IzlY
 2026-11-20T10:26:59+00:00	Standrundgang GET Nord 2026 – Teil 1 von 2 #Shorts	https://www.youtube.com/shorts/ecz0coEQlsw
 2026-11-20T10:20:04+00:00	Standrundgang GET Nord 2026 – Teil 2 von 2 #Shorts	https://www.youtube.com/shorts/wpPV9TnvefI
@@ -13,4 +14,3 @@
 2026-07-15T11:03:02+00:00	Balter EVO HD Touch 7	https://www.youtube.com/shorts/dx18fQMfQoE
 2026-06-16T12:23:54+00:00	Balter EVO HD PRO Monitor	https://www.youtube.com/shorts/aEL8XVe0otk
 2026-06-15T15:50:19+00:00	EVO HD Fingerprint	https://www.youtube.com/shorts/uMgLybU8ymU
-2026-01-14T14:32:39+00:00	EVO HD PRO	https://www.youtube.com/shorts/HfDIps9o8Yk

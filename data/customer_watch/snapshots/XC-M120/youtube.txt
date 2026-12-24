@@ -1,4 +1,5 @@
-# XC-M120 Tekniska Polska Przemysłowe Systemy Transmisji Danych Sp. z o.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCClCo2PaLk_h_x405b5sIng · fetched 2026-12-23T08:55:30Z · HTTP 200
+# XC-M120 Tekniska Polska Przemysłowe Systemy Transmisji Danych Sp. z o.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCClCo2PaLk_h_x405b5sIng · fetched 2026-12-24T09:00:42Z · HTTP 200
+2026-12-23T11:02:36+00:00	Tekniska Team Wish You a Merry Christmas	https://www.youtube.com/shorts/uS_3pj2jr9I
 2026-11-06T06:35:27+00:00	Cyberodporne miasta i gminy — pełna sala, wspólny cel	https://www.youtube.com/shorts/yRN5EP5xOaw
 2026-10-21T06:56:11+00:00	Network & Security RoadShow Wrocław Recap	https://www.youtube.com/shorts/x-1XGpz73EQ
 2026-10-09T12:02:30+00:00	Kogo szukamy?	https://www.youtube.com/shorts/vV7hrNzgrBw
@@ -13,4 +14,3 @@
 2026-03-24T12:46:58+00:00	Network & Security RoadShow by Tekniska - Bydgoszcz	https://www.youtube.com/shorts/ANSLRPt3im0
 2026-03-16T09:14:39+00:00	Czajniki i szczotki, czyli Tekniska Team umie w curling :)	https://www.youtube.com/shorts/EoJAHoN7PBw
 2026-03-05T07:10:24+00:00	Dzień Kobiet w Tekniska [2026]	https://www.youtube.com/shorts/hNYBGZ5yoW4
-2026-02-02T08:51:48+00:00	Tłusty Czwartek w Tekniska	https://www.youtube.com/shorts/7e3akrnZQRA

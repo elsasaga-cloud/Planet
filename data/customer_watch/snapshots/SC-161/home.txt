@@ -1,4 +1,4 @@
-# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-161 logilink.eu · home · https://www.2direct.de/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 2direct
 UNTERNEHMEN
 DE | EN
@@ -102,7 +102,6 @@ Kabel & Adapter USB
 HDMI
 DisplayPort
 VGA
-DVI
 Klinkenstecker
 Netzkabel
 SATA / eSATA

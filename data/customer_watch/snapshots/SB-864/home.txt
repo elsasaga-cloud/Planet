@@ -1,3 +1,63 @@
-# SB-864 dacelsolutions.com · home · https://www.dacelsolutions.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
-One moment, please...
-Please wait while your request is being verified...
+# SB-864 dacelsolutions.com · home · https://www.dacelsolutions.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Dacel Solutions | Uygulama çözümleri
+İçeriğe geç
+Anasayfa
+Hakkımızda
+Çözümlerimiz
+Markalarımız
+WECON
+FAS
+Autonics
+Hirschmann
+Latcos
+Banner
+Belden
+Tüm markalar
+Blog
+İletişim
+Online alışveriş
+Kurumsal (dacel.com.tr)
+Online alışveriş
+Kurumsal
+Menü
+Dacel uygulama çözümleri
+Yatay paketleme makinesi
+Makineyi her açıdan inceleyin. Film beslemeden döner bıçağa kadar her istasyonda hangi ürünün hangi görevi üstlendiğini görün.
+Simülasyonu açın
+Ayrıntılar
+Makine ve hat simülasyonları
+Yatay paketleme makinesi Makineyi her açıdan inceleyin. Film beslemeden döner bıçağa kadar her istasyonda hangi ürünün hangi görevi üstlendiğini görün.
+Modüler konveyör hattı Tek kabloyla bağlanan konveyör modüllerinin yerini değiştirin. Hattın yeni dizilimi kendiliğinden nasıl tanıdığını izleyin.
+Ahşap panel ebatlama makinesi Bir kesim listesi seçin. Testere, dayama ve penslerin aynı zamanlamayla nasıl birlikte çalıştığını izleyin.
+Dikey torba paketleme makinesi Filmin torbaya dönüşümünü adım adım izleyin. Sensörün film kaymasını nasıl düzelttiğini görün.
+Artımlı enkoder simülatörü Enkoderin iç yapısında diskin ışığı nasıl kestiğini görün. Hız arttığında PLC'nin darbe kaçırmaya başladığı noktayı izleyin.
+IO-Link master istasyonu Sensörden IO-Link master'a giden veri paketlerini kablo içinde izleyin. Bağlantıyı kesip yeniden kurun, sensörü değiştirin.
+Beş marka, tek hat Latcos, WECON, Autonics, Hirschmann ve FAS ürünleri aynı konveyör hattında çalışır. Bir cihazı seçerek ilgili markanın sahnesine geçin.
+Markalarımız
+WECON Servo titreşiyorsa ilk adım, taşıdığı yükü sürücüye tanıtmaktır. Panel, PLC ve servo aynı test tezgâhında.
+Latcos Uzak I/O ağda görünmüyorsa önce cihaz adını kontrol edin. Saha sinyalleri tek kabloyla panoya taşınır.
+Autonics Sayımda kayma varsa önce kablo bağlantısını kontrol edin. Banda temas eden tekerlekli enkoder ve sayıcı uygulaması.
+Hirschmann Halka şeklinde kurulan ağda bir bağlantı koptuğunda veri trafiğinin yedek yola nasıl geçtiğini izleyin.
+FAS Aynı standart kablo üzerinden sensörle dijital haberleşme. IO-Link master sensörün ayarlarını saklar.
+Uygulama çözümlerimiz
+Tank seviye izleme Altı tankın içini inceleyin. Radar sensörün seviyeyi nasıl ölçtüğünü ve ölçümün izleme ekranına nasıl ulaştığını izleyin.
+Veri merkezi Veri merkezini içeriden inceleyin: fiberin binaya girişi, ısının rafta yakalanması ve bağlantı koptuğunda ağın yedek yola geçişi.
+Kampüs veri merkezi kablolaması Kampüsün fiber ve bakır kablolamasını sunucudan çalışanın ekranına kadar izleyin; panel ve kaset montajını adım adım görün.
+Karayolu tüneli ağı İki tüplü tünelin ağını 3B gezin, 5 dakikalık filmi izleyin; sunumda halka koptuğunda MRP ve RSTP'nin nasıl toparlandığını görün.
+Ambar palet doluluk izleme Raf gözlerinin doluluğunu sensörlerle izleyin. Forkliftin bıraktığı paletin kapıdaki ekrana nasıl yansıdığını görün.
+Aradığınız uygulamayı bulamadınız mı? Bizimle iletişime geçin, simülasyonunu birlikte tasarlayalım.
+Teknik uzman ile görüşün
+0212 210 76 46
+info@dacel.com.tr
+DAC-EL Elektrik, Elektronik, Müh. Sis. San. ve Tic. Ltd. Şti.
+Oruçreis Mah. Tekstilkent Cd. Tekstilkent Sanayi Sit. A-08 Apt. No:10 AM/Z08-9 Esenler / İstanbul
+Anasayfa
+Hakkımızda
+Çözümlerimiz
+Markalarımız
+Dokümanlar
+İletişim
+Blog
+dacel.com.tr Ürünler ve kurum
+elektroshop.com.tr Online satış
+© 2026 Dacel · KVKK aydınlatma metni

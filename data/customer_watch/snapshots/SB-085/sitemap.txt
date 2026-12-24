@@ -1,4 +1,4 @@
-# SB-085 DIGI Group · sitemap · https://thorbroadcast.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-085 DIGI Group · sitemap · https://thorbroadcast.com/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
 	https://thorbroadcast.com/
 	https://thorbroadcast.com/products
 	https://thorbroadcast.com/posts
@@ -76,7 +76,7 @@
 	https://thorbroadcast.com/product/8-channel-3g-sdi-iptv-encoder-h-264-h-265-hevc-srt-udp-multicast-rtp-8230.html
 	https://thorbroadcast.com/product/4-channel-12g-sdi-4k-uhd-with-gigabit-ethernet-over-single-8230.html
 	https://thorbroadcast.com/product/8x16-hdmi-4k60-matrix-switcher-and-extender-over-cat6-rj45-8230.html
-	https://thorbroadcast.com/product/thoriumip-cmc-central-iptv-management-controller-with-automatic-device-discovery-8230.html
+	https://thorbroadcast.com/product/thoriumip-cmc-central-iptv-management-controller-with-dhcp-server-encoder-monitoring-8230.html
 	https://thorbroadcast.com/product/thoriumip-tv-free-android-tv-google-tv-iptv-player.html
 	https://thorbroadcast.com/product/thoriumip-box-plug-and-play-iptv-set-top-box.html
 	https://thorbroadcast.com/product/thoriumip-4k-4k60-hdmi-iptv-encoder-atsc-qam-rf-modulator-8230.html
@@ -198,4 +198,4 @@
 	https://thorbroadcast.com/product/ptz-20x-zoom-streaming-hd-camera-with-sdi-hdmi-usb-outputs-8230.html
 	https://thorbroadcast.com/product/ptz-20x-zoom-live-streaming-hd-1080p-camera-with-sdi-hdmi-usb-8230-2.html
 	https://thorbroadcast.com/product/ptz-30-x-zoom-live-streaming-hd-1080p-60-59-94-camera-with-8230.html
-	https://thorbroadcast.com/product
+	https://thorbroadcast.com/pro

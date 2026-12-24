@@ -1,4 +1,4 @@
-# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-371 Visiotech · news_2 · https://www.visiotechsecurity.com/en/latest-updates · fetched 2026-12-24T09:00:42Z · HTTP 200
 404
 Visiotech | Mayorista CCTV y Seguridad
 Productos CCTV IP
@@ -142,6 +142,7 @@ Servicios Almacenamiento Nube Ajax
 Cámaras
 XVRs
 Encoders
+Accesorios IoT
 Xtralis Hardware
 Licencias
 Accesorios
@@ -360,8 +361,10 @@ Alimentación
 Cables
 Safire Smart Placas
 Monitores
+Accesorios
 Nivian
-X-Security Placas
+X-Security Kits
+Placas
 Accesorios
 TOA
 Routing Cloud Routers

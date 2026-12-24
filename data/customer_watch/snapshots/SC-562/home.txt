@@ -1,7 +1,8 @@
-# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-562 balticnetworks.com · home · https://www.balticnetworks.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 MikroTik & Ubiquiti Network Equipment | Baltic Networks
 Skip to content
 MikroTik Network Equipment | Baltic Networks
+In observance of Christmas, we’ll be closed December 24 and 25. Order processing and support will resume Monday, December 28. Happy Holidays from our team!
 In-stock gear ready to ship • Free ground shipping on MikroTik orders $150+
 Menu
 Search
@@ -595,16 +596,4 @@ $189.00
 Current price
 $189.00
 | /
-The Ubiquiti U7 Pro Access Point [U7-Pro-US] is a ceiling-mounted WiFi 7 AP with 6 spatial streams and 6 GHz support for interference-free WiFi in ...
-View full details
-Ubiquiti UniFi U7 Lite Access Point US [U7-Lite-US]
-Original price
-$99.00
--
-Original price
-$99.00
-Original price
-$99.00
--
-$99.00
-Current
+The Ubiquiti U7 Pro Access Point [U7-Pro-US] is a ceiling-mounted WiFi 7 AP with 6 spatial streams and 6 GHz support for interference-free WiFi in ..

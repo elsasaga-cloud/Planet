@@ -1,4 +1,4 @@
-# SC-1339 econtroldevices.com · news_1 · https://econtroldevices.com/pages/case-studies · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-1339 econtroldevices.com · news_1 · https://econtroldevices.com/pages/case-studies · fetched 2026-12-24T09:00:42Z · HTTP 200
 Case Studies
 – Econtroldevices
 Support Center : +91-98106 11573
@@ -289,25 +289,20 @@ Videos
 Technical Articles
 Product Catalogues
 Dielectric &
-Heat Transfer
-Fluids
+Heat Transfer Fluids
 Get pricing and availability for TMC and FLUTEC fluids for electronics cooling, semiconductor manufacturing and precision cleaning.
 Explore all 0 fluids ↓
 Request a quote
-Full name
+Name *
 Company
-Phone number
-Work email
-Product Help me choose
-TMC-40
-TMC-40E
-TMC-7100
-TMC-3283
-TMC-649
-FLUTEC PP1
-Pack size To discuss
-Quantity or application (optional)
-Get a quote by email → Review and send the request in your email app.
+Work email *
+Phone number *
+Product Select product
+Quantity Requirement Select quantity
+Other quantity
+Enter your quantity *
+Message
+Submit enquiry
 PRODUCT RANGE
 Choose your fluid
 Electronic Fluid

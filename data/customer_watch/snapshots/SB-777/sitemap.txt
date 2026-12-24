@@ -1,4 +1,4 @@
-# SB-777 proplex.com · sitemap · https://www.proplex.com/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-777 proplex.com · sitemap · https://www.proplex.com/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
 2026-10-27	https://www.proplex.com/proplex
 2025-07-10	https://www.proplex.com/news
 2025-07-10	https://www.proplex.com/news/tmb-proplex-partners-with-backup-tech
@@ -76,7 +76,7 @@
 2025-08-06	https://www.proplex.com/din-rail-drives
 2025-06-20	https://www.proplex.com/testers
 2026-06-16	https://www.proplex.com/sgbs-10-port-rackmount-switch
-2026-08-05	https://www.proplex.com/buckboost-drive-system
+2026-12-24	https://www.proplex.com/buckboost-drive-system
 2026-05-19	https://www.proplex.com/simple-gbs-28port-rackmount-switch
 2026-11-12	https://www.proplex.com/gbs-5port-gigabit-poe-switch-din-rail-mount
 2026-06-30	https://www.proplex.com/codebridge
@@ -99,3 +99,4 @@
 2026-10-29	https://www.proplex.com/codebridge-plus
 2026-03-05	https://www.proplex.com/ims-universe-drives
 2026-10-27	https://www.proplex.com/codebridge-micro
+2026-12-24	https://www.proplex.com/downloads

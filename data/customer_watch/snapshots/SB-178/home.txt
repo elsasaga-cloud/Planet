@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -27,7 +27,7 @@ Access Pointy (660)
 Akcesoria (445)
 Akcesoria GSM/LTE (388)
 Anteny (386)
-Automatyka i Przemysł (460)
+Automatyka i Przemysł (463)
 Części serwisowe (161)
 Elektryka (13)
 Inteligentny dom (92)
@@ -42,7 +42,7 @@ Radiolinie (85)
 Routery (186)
 Routery ADSL (5)
 Światłowody (1714)
-Switche (692)
+Switche (697)
 Szafy rack 10/19 cali (523)
 Telewizja cyfrowa DVB-T (70)
 VoIP (78)
@@ -51,10 +51,10 @@ Zdrowie (10)
 Złącza (248)
 MikroTik (409)
 Solarix (142)
-Teltonika (417)
+Teltonika (420)
 Tenda (175)
 TP-Link (489)
-Ubiquiti (809)
+Ubiquiti (811)
 ♻️ Towary refurbished (2)
 Wybierz producenta
 Wybierz
@@ -191,7 +191,7 @@ StalFlex (290)
 TechnicLan (23)
 Telcoline (98)
 Telcom (8)
-Teltonika (327)
+Teltonika (330)
 Tenda (222)
 Tinycontrol (71)
 Tonze (1)
@@ -204,7 +204,7 @@ TrendNet (3)
 TriBrer (6)
 Triset (4)
 TVIP (1)
-Ubiquiti (869)
+Ubiquiti (871)
 UltiPulse (4)
 UNI-T (4)
 UPLink (27)
@@ -291,44 +291,45 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-TotoLink P100
-6,15 zł z VAT
-12,00 zł
-5,00 zł netto
-szt
-Najniższa cena z 30 dni: 12,00 zł
-Switch przemysłowy LNK-GY008
-244,77 zł z VAT
-383,58 zł
-199,00 zł netto
-szt
-Najniższa cena z 30 dni: 383,58 zł
 WYPRZEDAŻ
-USR-M300-EW (Ethernet+WiFi)
-490,77 zł z VAT
-635,42 zł
-399,00 zł netto
+USR-IO4040
+97,17 zł z VAT
+124,56 zł
+79,00 zł netto
 szt
-Najniższa cena z 30 dni: 635,42 zł
-MikroTik wAP R ac (RBwAPGR-5HacD2HnD)
-244,77 zł z VAT
-326,05 zł
-199,00 zł netto
+Najniższa cena z 30 dni: 124,56 zł
+DishEter PRO 28 HV
+613,77 zł z VAT
+1 159,89 zł
+499,00 zł netto
 szt
-Najniższa cena z 30 dni: 326,05 zł
+Najniższa cena z 30 dni: 1 159,89 zł
 WYPRZEDAŻ
-MikroTik Cloud Router Switch CRS318-1Fi-15Fr-2S-OUT (netPower 15FR)
+IP-COM Pro-S8-150W
 564,57 zł z VAT
-629,98 zł
+629,70 zł
 459,00 zł netto
 szt
-Najniższa cena z 30 dni: 629,98 zł
-Sektor Tornado Pro 18 SH
-129,15 zł z VAT
-221,40 zł
-105,00 zł netto
+Najniższa cena z 30 dni: 629,70 zł
+Interline SECTOR HP
+92,25 zł z VAT
+202,95 zł
+75,00 zł netto
 szt
-Najniższa cena z 30 dni: 221,40 zł
+Najniższa cena z 30 dni: 202,95 zł
+WYPRZEDAŻ
+USR-IO0440
+97,17 zł z VAT
+124,56 zł
+79,00 zł netto
+szt
+Najniższa cena z 30 dni: 124,56 zł
+Mufa światłowodowa Tracom FOSC G-D v3.0 Typ-B (48/96J 4xP010)
+153,75 zł z VAT
+184,32 zł
+125,00 zł netto
+szt
+Najniższa cena z 30 dni: 184,32 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -336,14 +337,14 @@ MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
 1 070,12 zł netto
 szt
 NOWOŚĆ
+MikroTik RMK10-009 Uchwyt montażowy rackmount kit 10"
+16,89 zł z VAT
+13,73 zł netto
+szt
+NOWOŚĆ
 Przedłużacz bębnowy Tracer ED25, 4 gniazda, IP44, 25m
 197,00 zł z VAT
 160,16 zł netto
-szt
-NOWOŚĆ
-QuickFlex Cage Installer do szybkiego montażu koszyczków w szafach Rack (QFCI-1)
-16,90 zł z VAT
-13,74 zł netto
 szt
 NOWOŚĆ
 Szafa wisząca Opti 19" 4U, 350mm, drzwi metalowe, szara
@@ -382,13 +383,19 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 568,84 zł z VAT
-6 966,54 zł netto
+8 554,10 zł z VAT
+6 954,55 zł netto
 szt
 NOWOŚĆ
-Ubiquiti UniFi Switch Enterprise Campus 24S PoE (ECS-24S-PoE)
-16 625,85 zł z VAT
-13 516,95 zł netto
+Ubiquiti UniFi Switch Enterprise Campus 48S PoE (ECS-48S-PoE)
+21 966,24 zł z VAT
+17 858,73 zł netto
 szt
 Porównywarka
-Wybierz produkty do po
+Wybierz produkty do porównania
+Towar dnia
+Cudy BU530
+14,76 zł z VAT
+16,87 zł
+12,00 zł netto
+mor

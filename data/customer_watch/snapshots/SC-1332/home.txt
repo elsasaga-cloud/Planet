@@ -1,23 +1,23 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
+Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Wired Routers & Gateways
-Ceiling Access Points
 Routers & Firewalls
 Core Routers
-Wireless Networking (ISP)
+Ceiling Access Points
 Wall & In-Wall Access Points
 Firewalls
+Wireless Networking (ISP)
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
+Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-Fibre Networking
 WiFi Range Extenders
 IP Surveillance
 Alarms & Security
@@ -32,22 +32,22 @@ Search Login/Register
 0
 Login/Register
 Product category All categories
+Wired Routers & Gateways
 WiFi Routers
 WiFi & Home Networking
-Wired Routers & Gateways
-Ceiling Access Points
 Routers & Firewalls
 Core Routers
-Wireless Networking (ISP)
+Ceiling Access Points
 Wall & In-Wall Access Points
 Firewalls
+Wireless Networking (ISP)
 Outdoor Access Points
 Structured Cabling
 LTE Routers
 Switching
+Fibre Networking
 WiFi Mesh Systems
 Dash Cameras & Displays
-Fibre Networking
 WiFi Range Extenders
 IP Surveillance
 Alarms & Security
@@ -243,11 +243,11 @@ UltraLAN
 Multi Plugs 10
 PoE Splitters 8
 Mini UPS Series (MUPS) 6
+MikroTik
+Brackets & Accessories 7
 Ubiquiti
 PoE injectors 6
 Accessories 1
-MikroTik
-Brackets & Accessories 7
 Mimosa
 Accessories 1
 VoIP Shop all VoIP 14
@@ -380,10 +380,10 @@ DACs 5 products
 SFP Modules 11 products
 Shop All Optcore Products
 Shop All Patchbox Products
-Reolink WiFi Cameras 18 products
+Reolink WiFi Cameras 17 products
 Reolink PoE Cameras 20 products
-Reolink Home Hub 1 products
-Reolink NVR 7 products
+Reolink Home Hub 0 products
+Reolink NVR 6 products
 Reolink Accessories 13 products
 Shop All Reolink Products
 Ruijie Reyee Home Routers (EW Series) 7 products

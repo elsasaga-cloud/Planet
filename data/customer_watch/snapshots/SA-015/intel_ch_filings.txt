@@ -1,4 +1,4 @@
-# SA-015 megnet.co.uk · intel_ch_filings · https://find-and-update.company-information.service.gov.uk/company/04748999/filing-history · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SA-015 megnet.co.uk · intel_ch_filings · https://find-and-update.company-information.service.gov.uk/company/04748999/filing-history · fetched 2026-12-24T09:00:42Z · HTTP 200
 MEGNET LTD. filing history - Find and update company information - GOV.UK
 Cookies on Companies House services
 We use some essential cookies to make our services work.
@@ -43,6 +43,14 @@ Date (document was filed at Companies House)
 Type
 Description (of the document filed at Companies House)
 View / Download (PDF file, link opens in new window)
+24 Dec 2026
+AA
+Total exemption full accounts made up to 30 April 2026
+View PDF
+Total exemption full accounts made up to 30 April 2026
+- link opens in a new window - 8 pages
+(8 pages)
+Download iXBRL
 01 May 2026
 CS01
 Confirmation statement made on 30 April 2026 with updates
@@ -226,13 +234,6 @@ Total exemption small company accounts made up to 30 April 2015
 - link opens in a new window - 5 pages
 (5 pages)
 Download iXBRL
-17 Sep 2015
-AD01
-Registered office address changed from 1 Bridgeman Road Teddington Middlesex TW11 9AJ to Mortlake Business Centre, 20 Mortlake High Street London SW14 8JN on 17 September 2015
-View PDF
-Registered office address changed from 1 Bridgeman Road Teddington Middlesex TW11 9AJ to Mortlake Business Centre, 20 Mortlake High Street London SW14 8JN on 17 September 2015
-- link opens in a new window - 1 page
-(1 page)
 1
 2
 3

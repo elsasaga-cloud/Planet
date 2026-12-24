@@ -1,4 +1,4 @@
-# SB-524 armadi-rack.it · home · https://www.armadi-rack.it/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-524 armadi-rack.it · home · https://www.armadi-rack.it/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Armadi Rack
 Accedi
 Carrello
@@ -7,7 +7,6 @@ chiamaci
 051.592119
 orario ufficio
 9.00 - 18.00
-dal 19/12 al 03/01 chiusura di fine anno - Buone Feste
 Accedi
 Registrati
 Rack 19''
@@ -364,7 +363,6 @@ Supporti PC computer laptop
 Supporti schermi monitor TV
 Supporti video proiettori
 Ups gruppi di continuità
-dal 19/12 al 03/01 chiusura di fine anno - Buone Feste
 Armadi e Contenitori Rack 19"
 Armadi rack 19" per installazione in esterno ed in ambienti con polveri o agenti corrosivi, realizzati in poliestere con grado di protezione IP66, in acciaio IP65.
 Armadi rack 19 pollici con tetto spiovente, struttura portante in profili di alluminio uniti da giunti a tre vie. Nel telaio realizzato in profili di alluminiò estruso è integrata l'aletta di battuta per le coperture le quali, assieme al telaio, garantiscono un grado di protezione IP55
@@ -385,4 +383,5 @@ I subracks alti 3U accettano schede Eurocard alte 100 mm (CEI-IEC 297-3) mentre 
 Le subunits a cassetto (moduli per subrack) sono realizzate per l'utilizzo di componenti da proteggere meccanicamente (sostenere pesi gravosi) o elettricamente (EMC). La protezione superficiale delle parti in alluminio è di serie cromata schermante alodine 1000. A richiesta si realizza il trattamento di anodizzazione naturale o colorato.
 Maniglie a ponte per cassetti e subrack , in alluminio monoblocco, estruse, ricavate dal pieno, in acciaio o plastica. Per cassetti e contenitori da 1 a 12 unità rack ed oltre.
 Maniglie ed impugnature in alluminio anodizzato naturale o colorato, in acciaio inox o veniciato.
-Pannelli frontali per schede elettroniche , in alluminio con differenti possibili
+Pannelli frontali per schede elettroniche , in alluminio con differenti possibili trattamenti superficiali.
+Ampiamente personalizzabili in base alle diverse esigenze dei settori ferroviario, 

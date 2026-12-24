@@ -1,4 +1,4 @@
-# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-888 stordis.com · home · https://stordis.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 STORDIS - Network People · Open By Design
 Test SONiC Download GNS3 VM
 Test OcNOS® Download VM
@@ -311,6 +311,31 @@ Explore support options
 Partnership & Training
 Open networking hardware, software, and services delivered to partners across Europe and beyond — with the training, certification, and hands-on labs your team needs to deploy and run it confidently.
 Partner with us
+SONiC, made deployable
+SONiC your way, up to full sovereignty
+One open network operating system, three ways to run it. Each one is supported by STORDIS under open2support.
+Option 01
+Enterprise SONiC
+by Broadcom · supported by STORDIS
+Hardened distribution for Broadcom Tomahawk and Trident ASICs
+Tested and released by Broadcom
+Covered by the route2open Enterprise SONiC course
+Best fit Enterprise data centre, campus and AI fabrics
+Option 02
+Hardened Community SONiC
+by STORDIS
+Community release with hardened platform code and native features
+Community SAI by default
+European 24×7 support, QA and bug fixes
+Best fit Teams that want open source with a safety net
+Option 03
+Sovereign SONiC
+your build · full-stack control
+Customer-specific build from your own SONiC repository
+Feature development, SAI and ASIC SDK work by STORDIS
+You own code, hardware choice and release cadence
+Best fit Public administration, defence and telco at volume
+With STORDIS, you don’t just adopt SONiC. You get it pre-installed on the switch, designed into your fabric, rolled out by automation and backed by one support contract.
 Support that goes beyond the warranty
 Manufacturer warranties make you wait. Open2Support doesn’t — one contract covers your entire stack. Hardware, software, multivendor.
 Hardware
@@ -340,39 +365,24 @@ One contract, full coverage across the open networking stack.
 Need help choosing?
 Compare all three tiers side by side or talk to an engineer.
 Read more
-SONiC, made deployable
-SONiC has moved from hyperscale to enterprise, telecom, and AI — a multi-billion-dollar market growing 25% + year over year. STORDIS makes it production-ready.
-01 Hardware
-SONiC Linux Switch
-Open networking switches preloaded and licensed with SONiC Enterprise NOS. From 1G to 800G — ready to deploy, multi-silicon, no installation steps. Turnkey hardware that arrives running.
-Browse SONiC switches
-02 Support
-Enterprise SONiC support
-Full Enterprise SONiC Distribution by Broadcom support. SmartCare or PremiumCare 24×7×365. Bug escalation handled for you.
-Explore support
-03 Architecture
-New
+Your way into SONiC
+Everything for your first steps: switches, training, two eBooks and two free tools.
+SONiC switches
+Preloaded and licensed,
+from 1G to 800G.
+Courses & bootcamps
+Courses with hands-on labs, plus a live 4-day bootcamp.
 Reference eBooks
-Two original architecture guides written by STORDIS engineers. Real designs, used in real deployments.
-Download eBooks
-04 Training
-SONiC training & bootcamps
-4-day SONiC bootcamps, certified courses, and hands-on labs through the route2open Academy.
-Browse training
-05 Productivity
-Free
-SmartCLAI - SONiC CLI
-Configure SONiC switches faster. Natural-language prompts turn into validated SONiC CLI commands — for engineers who’d rather solve problems than memorize syntax.
-Try SmartCLAI free
-06 Evaluation
-Free
-SONiC Linux GNS3 VM
-Test SONiC without buying hardware. Build topologies, validate configurations, and learn the NOS in your own lab.
-Download the VM
-With STORDIS, you don't just adopt SONiC
-You deploy it faster, scale it smarter, and run it with confidence.
-Build a Quote
-Contact Sales
+SONiC for AI Networks
+Validated Network Design
+FREE
+SmartCLAI
+Plain-language prompts
+become SONiC CLI commands.
+FREE
+GNS3 lab VM
+Test SONiC in your own lab,
+without buying hardware.
 Open networking, built for scale
 Delivering enterprise-grade infrastructure solutions with proven deployment expertise, open networking innovation, and global reach.
 Years in networking
@@ -395,6 +405,4 @@ We are engineers, architects, and open networking advocates who have been helpin
 Learn more about us
 Trust and compilance
 Networks we've built, results that speak for themselves
-Real deployments, real teams, real outcomes. See how operators across Europe run production networks on open technology.
-Customer stories
-Flow Swiss runs one of Switzerland’s
+Real deployments, real teams, real outcomes. See how operat

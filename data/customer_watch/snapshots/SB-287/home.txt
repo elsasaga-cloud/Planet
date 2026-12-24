@@ -1,4 +1,4 @@
-# SB-287 sea-srl.it · home · https://www.sea-srl.it/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-287 sea-srl.it · home · https://www.sea-srl.it/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 S&A - Distribuzione all'ingrosso di prodotti elettronici per la sicurezza
 Vai al contenuto
 Accedi
@@ -161,7 +161,7 @@ CONNETTORI STAGNI
 Networking
 Tutti i prodotti Networking
 ARMADI RACK
-Armadi Ripiani fissi Cassetti estraibili Pannelli ciechi Pannelli patch precaricati Pannelli patch vuoti Passacavo Multiprese Ventole di raffreddamento Accessori Contenitori universali
+Armadi Ripiani fissi Cassetti estraibili Pannelli ciechi Pannelli patch precaricati Pannelli patch vuoti Passacavo Multiprese Accessori Contenitori universali
 SWITCH
 MODULI OTTICI
 ACCESSORI

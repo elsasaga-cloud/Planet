@@ -1,4 +1,5 @@
-# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-380 iptime.com · feed_auto · https://iptime.com/rss.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+Thu, 24 Dec 2026 03:58:36 GMT	12월 24일(목) 기술지원 업무마감시간 임시변경 안내	https://iptime.com/notices/28141
 Wed, 23 Dec 2026 08:41:40 GMT	AI 감지부터 무료 클라우드까지… 구독료 부담 낮춘 ipTIME 홈캠 6종	https://iptime.com/notices/28140
 Wed, 23 Dec 2026 08:41:36 GMT	'Wi-Fi 7 대중화' 앞당긴 ipTIME...증폭기부터 10Gbps 최상위까지 라인업 확대	https://iptime.com/notices/28139
 Wed, 23 Dec 2026 08:41:32 GMT	"2만 원대로 우리 집 지킴이"…아이피타임 스마트 홈캠 'C300E' 써보니	https://iptime.com/notices/28138
@@ -48,4 +49,3 @@ Wed, 25 Nov 2026 02:08:00 GMT	[ipTIME 공유기] VPN(WireGuard·L2TP)이 연결�
 Wed, 25 Nov 2026 02:03:51 GMT	[ipTIME 공유기] 전원이 켜지지 않거나 LED가 모두 꺼졌을 때	https://iptime.com/support/faq/28022
 Wed, 25 Nov 2026 01:55:00 GMT	[ipTIME 공유기] 인터넷 전화(070)·POS·카드단말기가 안 되거나 끊길 때	https://iptime.com/support/faq/28021
 Wed, 25 Nov 2026 01:42:56 GMT	[ipTIME 공유기] 케이블 인터넷에 공유기를 새로 연결했는데 인터넷이 안 될 때	https://iptime.com/support/faq/28020
-Wed, 25 Nov 2026 01:42:56 GMT	[ipTIME 공유기] 유선 인터넷이 자주 끊길 때	https://iptime.com/support/faq/28019

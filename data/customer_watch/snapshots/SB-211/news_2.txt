@@ -1,7 +1,10 @@
-# SB-211 een.com · news_2 · https://www.een.com/blog-categories/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-211 een.com · news_2 · https://www.een.com/blog-categories/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Video Surveillance & AI Analytics Blog - Eagle Eye Networks
 Skip to content
 Search for:
+Eagle Eye Networks is now part of Brivo.
+You can still find technical documentation on Eagle Eye Video products under the “Resources" tab. For everything else, visit Brivo.com .
+Explore Brivo.com
 Login
 Cloud VMS
 CameraManager
@@ -14,7 +17,7 @@ Italiano
 Polski
 Español
 Português
-1 458 200 4833
+1 415 909 5707
 Products
 AI Video Surveillance
 Eagle Eye Cloud VMS
@@ -93,7 +96,6 @@ Tech Specs
 Better Together
 Brivo and Eagle Eye Networks have merged to create the world's largest AI-cloud native physical security company.
 While we work to update our website, you can go to Brivo.com to learn more about the Brivo Security Suite.
-See our vision for the future
 Eagle Eye Networks Blog
 Security
 Trends 2026: Video Surveillance is no longer just recording

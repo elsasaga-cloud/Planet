@@ -1,4 +1,4 @@
-# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-960 steren.com.mx · home · https://www.steren.com.mx/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Steren La Mejor Tienda de Electrónica en México
 La tienda no funciona correctamente con las cookies desactivadas.
 Ir al contenido Desde
@@ -18,7 +18,7 @@ Recoge en tienda 60 min · GRATIS Envío GRATIS En compras desde $499
 SterenCard El 10% de tus compras, de vuelta
 Garantía propia Soporte y refacciones desde 1956
 Lo mejor valorado en Los mas virales 2026
-4.7 ★ de 22 opiniones verificadas
+4.7 ★ de 19 opiniones verificadas
 Serie LED Wi-Fi* multicolor RGB+CW de 18 m para exterior
 SKU: SHOME-1300D
 $1,290 00 $129.00 abonado a tu SterenCard
@@ -28,12 +28,6 @@ Adaptador inalámbrico Carplay*/Android auto*
 SKU: CAR-150
 4.6 (5)
 $595 00 $59.50 abonado a tu SterenCard
-En stock
-Agregar al carrito Agregar
-Espejo retrovisor para auto (Dash Cam) con grabador, cámara frontal 4K, cámara de reversa 2.5K y visualización por App
-SKU: CCTV-9690
-4.7 (3)
-$2,490 00 $249.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Cámara de seguridad Wi-Fi 6* 4 Mpx robotizada con pantalla para video llamada, doble banda
@@ -92,7 +86,7 @@ En stock
 Agregar al carrito Agregar
 Míralo en video
 Lo mejor valorado en Arma tu posada
-4.7 ★ de 73 opiniones verificadas Ver todas
+4.8 ★ de 77 opiniones verificadas Ver todas
 Bafle de 8" profesional Bluetooth* True Wireless Stereo con batería recargable
 SKU: BAF-0890R
 4.8 (33)
@@ -171,6 +165,12 @@ Cable USB a DMX 512 para control de iluminación
 SKU: USB-DMX
 5.0 (1)
 $399 00 $39.90 abonado a tu SterenCard
+En stock
+Agregar al carrito Agregar
+Mini bocina Bluetooth* para Karaoke
+SKU: BOC-KR
+5.0 (4)
+$499 00 $49.90 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Máquina de burbujas de humo
@@ -273,7 +273,7 @@ En stock
 Elige color Negro (agotado) Plata Plata
 Agregar al carrito Agregar
 Lo mejor valorado en Regalos que sorprenden
-4.5 ★ de 91 opiniones verificadas Ver todas
+4.5 ★ de 88 opiniones verificadas Ver todas
 Portarretratos digital Wi-Fi* de 10 pulgadas
 SKU: DFR-101
 4.5 (11)
@@ -303,12 +303,6 @@ Proyector multimedia Home Theater Full HD de 1100 ANSI lm con función espejo, a
 SKU: PRO-8000
 4.8 (9)
 $7,490 00 $749.00 abonado a tu SterenCard
-En stock
-Agregar al carrito Agregar
-Espejo retrovisor para auto (Dash Cam) con grabador, cámara frontal 4K, cámara de reversa 2.5K y visualización por App
-SKU: CCTV-9690
-4.7 (3)
-$2,490 00 $249.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Cámara de seguridad Wi-Fi 6* 4 Mpx robotizada con pantalla para video llamada, doble banda
@@ -346,22 +340,22 @@ $1,290 00 $129.00 abonado a tu SterenCard
 En stock
 Agregar al carrito Agregar
 Compra por departamento
-Promociones 177 productos Promoción Aplazo
+Promociones 174 productos Promoción Aplazo
 Promoción Mercado Pago
 Regalos desde $99.00
-Movilidad (tecnología portátil) 251 productos
-Audio 235 productos
+Movilidad (tecnología portátil) 245 productos
+Audio 231 productos
 Smart Home 141 productos
-Casa y oficina 170 productos
+Casa y oficina 167 productos
 Seguridad 110
-TV y video 267
-Energía 359
-Computación 255
-Iluminación 63
-Automotriz 56
-Herramientas 164
-Proyectos de electrónica 324
-Cables 262
+TV y video 266
+Energía 356
+Computación 253
+Iluminación 61
+Automotriz 55
+Herramientas 163
+Proyectos de electrónica 320
+Cables 259
 Trayectoria y experiencia en tecnología y electrónica desde 1956
 70 años mejorando la vida de las personas con soluciones en tecnología
 700+ tiendas con miles de soluciones para conectar con la tecnología
@@ -369,9 +363,6 @@ Trayectoria y experiencia en tecnología y electrónica desde 1956
 1956 → 2026
 Aprende con Steren
 70 años formando técnicos y makers en México: kits para armar, guías de compra reales y respuestas de nuestros ingenieros.
-Arma tu primer robot
-El Kit para armar SmartBot (K-720) enseña bases de mecatrónica armando tu primer robot. Nivel básico: para mayores de 7 años · 2 modos: Explorador y sígueme.
-Ver el kit — $795 00
 Guía: ¿qué bocina necesito?
 La guía de la familia de bafles, en el propio listado: qué mirar antes de elegir.
 Leer la guía
@@ -385,4 +376,9 @@ Si compras, por ejemplo…
 Recibes $100.00
 de saldo en tu SterenCard
 Suscríbete y gana un cupón de $50
-Ofertas y proyectos, una vez por semana. Sin
+Ofertas y proyectos, una vez por semana. Sin spam.
+Tu correo electrónico Suscribirme Al suscribirte aceptas el Aviso de privacidad · Cupón de $50 en compras desde $500, un solo uso por correo. No aplica en asistentes de voz ni en promociones especiales.
+Compra
+Departamentos Ofertas Outlet Lo nuevo Ayuda
+WhatsApp 55 9107 8080 Llámanos 55 1516 6000 L-V 8am-10pm · S-D 9am-10pm Rastrear pedido Devoluciones Envíos y pickup Garantías Facturación Steren
+Nosotros — desde 1956 Tiendas (700+) Tech Services Política del Sistema de Gestión del Negocio Blog y 

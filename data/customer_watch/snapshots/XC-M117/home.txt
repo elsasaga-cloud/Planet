@@ -1,4 +1,4 @@
-# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# XC-M117 SPHINX CONNECT FRANCE（Sphinx France） · home · https://sphinxfrance.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Sphinx France, solutions M2M et IIoT
 Connexion
 ou
@@ -250,17 +250,22 @@ Extender KVM
 Je découvre
 Nos produits vedettes
 Repoussez les limites de l’Industrie 4.0 avec nos solutions IIoT de pointe.
-Moxa NPort 5450 – Serveur de port série
-Conseil
-Moxa EDS-518E - Switch Gigabit manageable
-Moxa IKS-6726A/IKS-6728A - Switches Ethernet manageables
-Moxa IKS-6728A-8Po - Switch Ethernet manageable
-Moxa Nport 5600 - Convertisseur série vers Ethernet
-Moxa EDS-2008-ELP - Switch non manageable 8 ports
-Moxa PWR-300 - Alimentation pour les Switches Moxa MRX-G4000/Q4000
-Moxa TN-5510A-8PoE - Switch Ethernet PoE
-Moxa NPort 6100/6200 - Serveur de terminaux
-Moxa EDS-G4014- Switch Gigabit manageable 14 ports
+Sierra Wireless AirLink MP70 - Routeur 4G industriel
+0,00 €*
+Sierra Wireless AirLink LX60 - Routeurs commerciaux double Ethernet LTE ou LTE-M/NB IoT pour les parcs de vente au détail, de points de vente, d'IoT et commerciaux
+0,00 €*
+Semetch AirLink XR90 - Routeur 5G industriel à double radio
+0,00 €*
+$ Sierra Wireless - MP70 LTE-A PRO WiFi
+0,00 €*
+Semtech AirLink® Complete – Plateforme de gestion des équipements connectés
+0,00 €*
+Sierra Wireless AirLink LX60 - Routeur 4G industriel
+569,00 €*
+Semtech AirLink® XR60 - Routeur 5G industriel
+Semtech AirLink EX400 - Routeur 5G RedCap
+Semtech AirLink RX400 - Routeur 5G RedCap industriel
+Semtech FX86E - Modem 5G RedCap
 Votre partenaire unique pour
 l'Internet Industriel des Objets
 Plus de 24 ans d'expérience
@@ -271,48 +276,41 @@ Headphones
 Shop now
 Nos best-sellers
 Découvrez notre sélection de produits les plus vendus.
-Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
-0,00 €*
 Semtech AirLink® XR60 - Routeur 5G industriel
 ADDERLink XDIP-POE - Extender KVM sur IP
+Moxa MGate MB3170 Passerelle Modbus Série vers Ethernet 1 port
 Icron Ranger 2301 - Extendeur USB 2.0
 370,00 €*
-Moxa MGate MB3170 Passerelle Modbus Série vers Ethernet 1 port
 Moxa EDS-408A - Switch Ethernet manageable
+Kerlink Wirnet iFemtoCell - Gateway LoRaWAN indoor
+0,00 €*
 Moxa EDS-316 - Switch industriel 16 ports
 Je découvre
+Icron Raven 3104 - Extendeur USB 3.1 4 ports
+1 165,00 €*
+Icron Raven 3301 - Extendeur USB à 1 Port
 Icron Arbutus 63301 - Extender USB 1 port
+ADDERLink X-USB PRO - Extender KVM USB
+ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
+Icron Starling 3251C - Extendeur USB 3.2 Type-C
+774,00 €*
 Icron Raven 3104 Pro - Extendeur USB 3.2 4 ports
 1 802,00 €*
-Extension pour 4 ports USB 3. 1 jusqu'à 200 mètres via une fibre optique - Icron Raven 3124
-1 398,00 €*
-Extension pour un port USB 3.0 jusqu'à 15 m - Icron Spectra 3001-15
-317,00 €*
-ADDERLink X-USB PRO - Extender KVM USB
-Icron Spectra 3022 - Extendeur USB 3.0 par fibre optique
-847,00 €*
+ADDERLINK X-USB PRO MS - Extender KVM à double écran
 Icron Ranger 2304PoE - Extendeur USB 2.0 4 ports
 445,00 €*
-Extension pour 4 ports USB2.0 jusqu'à 10 km via la fibre - Icron Ranger 2344
-1 054,00 €*
-ADDERLink CUSBEXT100 - Extendeur C-USB 2.0 sur câble CATx
-ADDER C-USB-LAN-R - Récepteur USB 2.0 sur LAN GbE
-MACTRON GROUP WAM1707 - Panel PC Windows 17"
-0,00 €*
-Moxa MPC-2120 Series Ordinateurs industriels sans ventilateur 12 pouces
-MACTRON GROUP WCP2157 - Panel PC Windows 21.5″
-0,00 €*
-MACTRON GROUP WCP1567 - Panel PC Windows 15.6″
-0,00 €*
-MACTRON GROUP WAM2157 - Panel PC Windows 21.5"
-MACTRON GROUP WAM2152 - Panel PC Android 21.5"
-MACTRON GROUP WAM1702 - Panel PC Android 17"
-MACTRON GROUP WAM1700 - Panel PC Windows 17"
-0,00 €*
-MACTRON GROUP WAM1202 - Panel PC Android 12"
-0,00 €*
-MACTRON GROUP WAM1162 - Panel PC Android 11.6"
-0,00 €*
+Icron Ranger 2324 - Extendeur USB 2.0 4 ports
+948,00 €*
+Premio AIO-W215-ASL-3L - Panel PC 15.6"
+Premio AIO-W221-ASL-3L - Panel PC 21.5"
+Premio AIO-W210-MTL - Panel PC 10.1"
+Premio AIO-W215-MTL - Panel PC 15.6"
+Premio SIO-315-ASL - Panel PC 15"
+Premio AIO-W221-MTL - Panel PC 21.5"
+Premio SIO-W315-ASL - Panel PC 15.6"
+Premio AIO-W210-RK3568J - Panel PC 10.1"
+Premio SIO-W321-ASL - Panel PC 21.5"
+Premio AIO-W215-RK3568J - Panel PC 15.6"
 Je découvre
 Colonne 1
 Pionnier depuis plus de 25 ans , SPHINX France offre des solutions innovantes en cybersécurité OT , IA et IoT pour connecter et optimiser les ressources industrielles dans des secteurs clés comme l’énergie, le transport et l’industrie 4.0 .

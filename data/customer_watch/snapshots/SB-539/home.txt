@@ -1,4 +1,4 @@
-# SB-539 ipcomm.de · home · https://www.ipcomm.de/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-539 ipcomm.de · home · https://www.ipcomm.de/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 IPCOMM, Welcome at IPCOMM
 The perfect gateway in a snap!
 "> Product Wizard
@@ -55,6 +55,11 @@ VDE FNN/ETG TUTORIAL Schutz- und Leittechnik 2026
 11/08/2025 Available now
 MEC3: The next generation of the Midrange Embedded Controller
 News Archive
+Dear Customers!
+Our office is closed from 24. Dec 2026 up to and including 06. Jan 2027.
+In urgent cases, please contact us by email.
+We wish you a Merry Christmas and a Happy New Year!
+Team
 Product Wizard
 To the Gateway in a snap
 Get in touch!

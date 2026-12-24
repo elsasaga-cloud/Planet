@@ -1,4 +1,4 @@
-# PA-007 ALARM ABSOLON, spol. s r.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCMpySI8O84FARv_bSq4VuHg · fetched 2026-12-23T08:55:30Z · HTTP 200
+# PA-007 ALARM ABSOLON, spol. s r.o. · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCMpySI8O84FARv_bSq4VuHg · fetched 2026-12-24T09:00:42Z · HTTP 200
 2026-12-21T11:00:01+00:00	V dnešním unboxingu se podíváme na venkovní 4Mpx IP kameru Hikvision DS-2CV2041G2-IDW(W)	https://www.youtube.com/shorts/SXOslsIJAoE
 2026-12-15T10:00:10+00:00	Jak přenést obraz z IP kamery tam, kam nelze natáhnout síťový kabel?	https://www.youtube.com/shorts/7b2c2DZLtLc
 2026-12-10T09:00:17+00:00	Klávesnice Hikvision DS-PK670W/White	https://www.youtube.com/shorts/amsZqEeAa3A

@@ -1,4 +1,6 @@
-# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · feed_auto · https://worldstarsecuritycameras.com/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+Thu, 24 Dec 2026 02:12:57 +0000	Access Credentials: Choosing the Right Fit	https://worldstarsecuritycameras.com/access-credentials-choosing-the-right-fit/
+Tue, 22 Dec 2026 02:13:27 +0000	Physical Security Guide for Better Site Protection	https://worldstarsecuritycameras.com/physical-security-guide/
 Sun, 20 Dec 2026 02:13:48 +0000	How to Size Camera Power Supply for CCTV	https://worldstarsecuritycameras.com/how-to-size-camera-power-supply/
 Fri, 18 Dec 2026 02:20:31 +0000	Secure Wireless Access Points for Security Networks	https://worldstarsecuritycameras.com/secure-wireless-access-points-security-networks/
 Wed, 16 Dec 2026 02:14:27 +0000	How to Configure Camera Motion Zones Right	https://worldstarsecuritycameras.com/configure-camera-motion-zones/
@@ -7,5 +9,3 @@ Mon, 14 Dec 2026 02:13:12 +0000	Office Security Example for a Safer Workplace	ht
 Sat, 12 Dec 2026 03:12:39 +0000	HikCentral Professional Advisory HSRC-202612-01: Four Flaws, Three Critical	https://worldstarsecuritycameras.com/hikcentral-professional-security-advisory/
 Sat, 12 Dec 2026 02:13:55 +0000	Security Camera Placement Guide for Better Coverage	https://worldstarsecuritycameras.com/security-camera-placement-guide/
 Thu, 10 Dec 2026 02:13:00 +0000	9 Essential Access Control Features That Matter	https://worldstarsecuritycameras.com/essential-access-control-features/
-Tue, 08 Dec 2026 02:13:24 +0000	How Many Cameras Per Switch? Size It Right	https://worldstarsecuritycameras.com/how-many-cameras-per-switch/
-Sun, 06 Dec 2026 02:20:41 +0000	Camera Installation Permits: What to Check	https://worldstarsecuritycameras.com/camera-installation-permits/

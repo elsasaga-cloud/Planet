@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · sitemap · https://www.poznan.pl/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1065 poznan.pl · sitemap · https://www.poznan.pl/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
 	https://www.poznan.pl
 	https://www.poznan.pl/kontakt/
 	https://www.poznan.pl/mim/forms/sm_zgloszenia.html

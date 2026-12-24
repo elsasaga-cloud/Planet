@@ -1,4 +1,4 @@
-# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-538 infinitecables.com · home · https://www.infinitecables.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Infinite Cables | Your Online Source for Connectivity Solutions
 Skip to content
 Home
@@ -101,6 +101,9 @@ Special prices on selected items. Limited quantity
 CLICK HERE
 New Products
 View all
+SFP+ / QSFP+ Transceivers Cisco® SFP+ 2.5G/5G/10G Compatible 10GBASE-T SFP+ Copper RJ45 Transceiver
+TR-SFP-10G-T-80I
+Sale price $84.55 CAD
 Phantom IP Cameras & Recorders Outdoor IP Speaker for Security Systems, 2-Way Audio - 30W, 8 Ohm, IP66 - White
 SC-IPS302030-S
 Sale price $822.85 CAD
@@ -134,9 +137,6 @@ Sale price $32.80 CAD
 QSFP+ Cables 100G QSFP28 Direct Attach (DAC) Cisco Compatible Cable - Passive
 MS-511-0.5M
 Sale price From $44.25 CAD
-Power Strips & Surge Protectors 6 Outlet Power Tap (15A 125V) - White
-PBS-001-WH
-Sale price $4.90 CAD
 Distributors
 Resellers
 Installers

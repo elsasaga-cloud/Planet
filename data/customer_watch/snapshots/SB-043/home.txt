@@ -1,4 +1,4 @@
-# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-043 Euro Technology · home · https://www.netontechnologies.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 IT Solutions & Business Phone Systems Dubai | NETON
 Home
 About Us
@@ -72,6 +72,16 @@ ASK FOR A QUOTE More About Audio Video
 We Work on Products
 Latest Articles
 Practical guides on business phone systems, Teams and IT in the UAE
+IT Support
+PDF-XChange vs Adobe Acrobat: A UAE Business Guide
+PDF-XChange vs Adobe Acrobat for UAE businesses: licence model, features, Arabic PDFs, devices, deployment and e-signatures…
+24 Dec 2026 · 8 min read
+Read more →
+IT Support
+How to Edit and OCR Arabic PDFs in the UAE
+How to edit Arabic PDFs and run Arabic OCR on scanned documents with PDF-XChange Editor Plus, including right-to-left text, fonts…
+24 Dec 2026 · 8 min read
+Read more →
 Telephony
 What Is CPaaS? CPaaS vs UCaaS vs CCaaS for UAE Businesses
 What is CPaaS, and how is it different from UCaaS and CCaaS? Who buys each, how each is billed, and what UAE rules change for…
@@ -91,16 +101,6 @@ Telephony
 What Is CTI? Connecting Your Phone System to Your CRM in the UAE
 What is CTI? Computer telephony integration links your phone system to your CRM. How it works, which CRMs Wildix lists, and what…
 19 Nov 2026 · 9 min read
-Read more →
-IT Support
-How to Plan Reliable Office Wi-Fi in Dubai
-How to plan office Wi-Fi in Dubai: site survey, access points per user, 6 GHz rules in the UAE, PoE cabling, guest VLANs, WPA3…
-17 Nov 2026 · 9 min read
-Read more →
-IT Support
-The IT AMC Contract Checklist: What to Check Before You Sign
-An IT AMC contract checklist for UAE businesses: scope, response times, on-site rules, backups, patching, Microsoft 365, phones…
-17 Nov 2026 · 10 min read
 Read more →
 View all articles → View Our Case Studies →
 Contact Us

@@ -1,4 +1,4 @@
-# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-2418 streakwave.com · home · https://www.streakwave.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Streakwave Wireless
 Skip to main content
 Menu
@@ -17,7 +17,7 @@ All Categories
 Menu Close
 All Categories
 Back Antennas
-Back Omni Antennas (87) Directional Antennas (398) Sector Antennas (92) Antenna Accessories (277)
+Back Omni Antennas (87) Directional Antennas (397) Sector Antennas (92) Antenna Accessories (277)
 Wireless
 Back Point-to-Point (227) Point-to-Multipoint (210)
 Wi-Fi

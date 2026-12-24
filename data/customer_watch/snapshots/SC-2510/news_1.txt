@@ -1,4 +1,4 @@
-# SC-2510 getfort.com · news_1 · https://getfort.com/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-2510 getfort.com · news_1 · https://getfort.com/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
 Aktualności | Getfort
 O marce
 Aktualności
@@ -21,6 +21,8 @@ Sortuj według
 Najnowsze
 Najstarsze
 Alfabetycznie
+Szafy wiszące rack GetFort
+Szafy wiszące RACK GetFort – profesjonalne obudowy do sieci domowych, biurowych i instalacji niskoprądowych Szafy wiszące RACK marki GetFort zostały zaprojektowane z myślą o sprawnym i bezpiecznym organizowaniu infrastruktury teletechnicznej. Coraz częściej znajdują zastosowanie w nowoczesnych domach jednorodzinnych i mieszkaniach, a także w sieciach biurowych, instalacjach małych firm oraz systemach niskoprądowych (CCTV, SSWiN, teletechnika). Wykonane […]
 Szafy stojące RACK GetFort
 Drzwi perforowane czy szklane? Szerokość 600 czy 800 mm? Sprawdź, jak dobrać szafę stojącą RACK GetFort do swojej serwerowni, a przy okazji dowiedz się, jak działa jej system chłodzenia i dlaczego montaż z płaskich paczek jest tak szybki.
 Nowe 16-portowe switche GetFort

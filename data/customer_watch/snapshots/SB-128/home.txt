@@ -1,4 +1,4 @@
-# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-128 orbitadigital.com · home · https://www.orbitadigital.com/en/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Orbita Digital | Security, CCTV, alarms & networks
 Skip to main content
 
@@ -546,21 +546,37 @@ See all
 
 -35%
 New
-IIYAMA TE6513A-B3AG iiyama TE6513A-B2AG Signage Display 163.8 cm (64.5") Wi-Fi
-€1,772.77
-€2,727.34
-Monitors / audiovisual
-
-
-
-
-
-Add to cart
+Dahua DHI-LDV55-HAI400L-M 55-inch Dahua HAI Series digital…
+€1,439.30
+€2,214.30
+Signage
+More information
 -35%
 New
-Zkteco ZK-ACC-USBR-CR100 - Lector de tarjetas USB, Tarjetas EM y MF, Indicador…
-€86.83
-€133.58
+Honeywell C005-E1-K0-KPD9 Honeywell Galaxy Flex 20 intrusion kit…
+€396.07
+€609.34
+Honeywell
+More information
+-35%
+New
+Dahua DHI-ICS-ME-CT-1L Dahua D-Volt module for dynamic load…
+€18.18
+€27.98
+Accessories
+More information
+-35%
+New
+Dahua DHI-ICS-A110E-H4J Dahua D-Volt Compact 11 kW smart charger…
+€432.50
+€665.38
+Accessories
+More information
+-35%
+New
+Dahua DHI-ICS-A220E-H4J Dahua D-Volt Compact 22 kW smart charger…
+€470.01
+€723.10
 Accessories
 
 
@@ -570,10 +586,31 @@ Accessories
 Add to cart
 -35%
 New
-Teltonika TK-TAT240 - Detecta la manipulación por sensor magnético, Se…
-€153.76
-€236.56
-GPS/Trackers
+Dahua DHI-ICS-ME-CT-3L Dahua D-Volt module for dynamic load…
+€27.65
+€42.54
+Accessories
+More information
+-35%
+New
+Dahua DHI-ARK30T-W2(868)-B Dahua wireless keypad in black for…
+€52.79
+€81.22
+Accessories
+More information
+-35%
+New
+Dahua IPC-HUM8241E-L4-0280B-S3-8M Dahua WizMind 2MP pinhole lens…
+€133.22
+€204.95
+Mini cameras
+More information
+-35%
+New
+Ubiquiti UACC-CABLE-PATCH-EL-C6A-0.3M-W-24 UniFi Premium Patch Cable, Cat6A, 0.3 m, white, 24-pack,…
+€188.85
+€290.55
+Cables and connectors
 
 
 
@@ -582,82 +619,10 @@ GPS/Trackers
 Add to cart
 -35%
 New
-Teltonika TK-FMC920 - 4G Cat 1 con fallback a 2G: cobertura total, Bluetooth…
-€68.74
-€105.75
-GPS/Trackers
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro NK44W0H(E)/EU - Kit CCTV WiFi Hikvision gama VALUE, NVR 4 canales, 4…
-€390.37
-€600.57
-IP Cameras
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision DS-KIS711 - Kit de videoportero, Tecnología 2 hilos HD, Placa y…
-€380.46
-€585.33
-Monitors
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-7216HQHI-S2/XT - DVR 5n1 gama PRO, 16 CH HDTVI / HDCVI / AHD / CVBS,…
-€435.71
-€670.32
-XVR/DVR Recorders
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-7216HQHI-S1/XT - DVR 5n1 gama PRO, 16 CH HDTVI / HDCVI / AHD / CVBS,…
-€376.39
-€579.06
-XVR/DVR Recorders
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-7208HUHI-S2/XT - DVR 5n1 gama PRO, 8 CH HDTVI / HDCVI / AHD / CVBS,…
-€413.78
-€636.58
-XVR/DVR Recorders
-
-
-
-
-
-Add to cart
--35%
-New
-Hikvision Pro DS-7208HUHI-S1/XT - DVR 5n1 gama PRO, 8 CH HDTVI / HDCVI / AHD / CVBS,…
-€371.42
-€571.41
-XVR/DVR Recorders
+Ubiquiti UACC-CABLE-PATCH-EL-C6A-0.3M-W-50 UniFi Premium Patch Cable, Cat6A, 0.3 m, white, 50-pack,…
+€363.78
+€559.66
+Cables and connectors
 
 
 
@@ -669,21 +634,21 @@ See all
 
 
 -35%
-Paradox IP180-IPW IP module with MQTT technology
-€47.58
-€73.19
-Paradox
+Hikvision alarms DS-PDSMK-E-WE Wireless Photoelectric Smoke Detector 868MHz Indoor Range 1.6km
+€96.96
+€149.17
+Detectors
 
 
 
 
 
 Add to cart
--40%
-Fermax 9986 AUXILIARY IP CAMERA WITH WIFI
-€80.59
-€134.31
-Accessories
+-35%
+Alcad MVC-141 Hands-free 4.3'' enara monitor captur
+€144.36
+€222.10
+Video intercoms/intercoms
 
 
 
@@ -700,10 +665,39 @@ Video intercoms/intercoms
 
 Add to cart
 -35%
-Anviz W1-PRO - ANVIZ Time & Attendance Terminal, Fingerprints,…
-€153.76
-€236.56
-Terminals
+Johansson 6700 Profiler Revolution Programmable terrestrial amplifier 5 inputs 4G 5G LTE
+€267.80
+€412.01
+Digital headends
+
+
+
+
+
+Add to cart
+Suprema Secure I/O 2 Input/Output Controller
+€98.01
+Controllers
+
+
+
+
+
+Add to cart
+Golmar Spare TEKNA-S PLUS Monitor with earpiece
+€154.28
+Spare parts
+
+
+
+
+
+Add to cart
+-32%
+Comelit UT9200 MODULE FOR UT9211, UT9212 ULTRA BUTTONS
+€77.85
+€114.48
+Video intercoms/intercoms
 
 
 
@@ -711,21 +705,10 @@ Terminals
 
 Add to cart
 -35%
-Paradox TM70 7" touch screen keyboard with built-in temperature…
-€169.99
-€261.52
-Keyboards
-
-
-
-
-
-Add to cart
--45%
-Shelly SH-PRO-EM-50 - Shelly PRO EM, 50, Measures 2 channels / 2 x 50A clamp…
-€85.00
-€154.54
-SmartHome / home automation
+Hikvision DS-PDSMK-S-WE Photoelectric smoke detector via radio…
+€65.23
+€100.36
+Detectors
 
 
 
@@ -744,30 +727,10 @@ Domo
 
 Add to cart
 -35%
-Paradox PMD2P Wireless PIR Motion Detector with Built-in Pet…
-€41.15
-€63.31
-Magellan
-
-
-
-
-
-Add to cart
--35%
-Queclink QL-GL320MG - People and Asset Tracker, 4G LTE Cat M1/NB2 con…
-€90.45
-€139.15
-GPS/Trackers
-
-
-
-
-
-Add to cart
-Viark SAT 4K Satellite Receiver DVB-S2X H.265 HEVC
-€179.95
-Satellite
+Notifier SD-851EA SD-851E A Detector óptico de humo
+€45.15
+€69.47
+Detectors
 
 
 
@@ -903,4 +866,5 @@ PrestaShop
 Personalize the content of the website based on your browsing.
 30 days
 Allow
-Preferenc
+Preferences
+Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferr

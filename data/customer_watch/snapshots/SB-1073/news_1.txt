@@ -1,4 +1,4 @@
-# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1073 sensoguard.com · news_1 · https://sensoguard.com/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
 Blog - SensoGuard Security Insights
 Home
 Products
@@ -33,6 +33,7 @@ Remote Sites
 Pipeline Protection
 Prison Protection
 Solar Farm Protection
+Substation Protection
 Perimeter Intrusion Detection
 Blog
 Support
@@ -318,5 +319,4 @@ OutWatch
 SG-PPS
 Solutions
 All Use Cases
-Perimeter Intrusion Detection (PIDS)
-Border Protect
+Perimeter Intrusion Detection

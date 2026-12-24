@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -166,6 +166,7 @@ Wiertła SDS-PLUS
 Opaski metalowe
 Skrzynki montażowe
 Sondy do przeciągania przewodów (piloty)
+Narzędzia ręczne
 Konfiguratory
 Nie wiesz, co do siebie pasuje? Konfigurator dobierze zgodny komplet – z cenami i dostępnością na żywo.
 Konfigurator szafy rack Szafa, panele krosowe, organizery, listwy zasilające i patchcordy – zgodne ze sobą. Skompletuj szafę → Konfigurator połączeń światłowodowych Kabel, przełącznice, pigtaile, adaptery, patchcordy i moduły SFP – ten sam rodzaj włókna w całym torze. Dobierz połączenie → Konfigurator monitoringu IP Kamery i rejestrator jednej marki, dysk na wybrany czas nagrań, switch PoE, skrętka i UPS. Zaplanuj monitoring →
@@ -345,6 +346,7 @@ Zabezpieczenia mechaniczne
 Zamki szyfrowe
 Bez klawiatury
 Z klawiaturą
+Lokalizatory GPS
 Oświetlenie i elektroinstalacja
 Oświetlenie
 Materiały instalacyjne
@@ -385,6 +387,7 @@ Skrzynki montażowe
 Do zastosowań wewnętrznych
 Hermetyczne
 Sondy do przeciągania przewodów (piloty)
+Narzędzia ręczne
 Zaloguj się
 Menu
 Zaloguj się
@@ -431,7 +434,7 @@ Hikvision
 DS-PDP15P-EG2-WE(B) BLACK
 501,84 zł
 Dostawa:
-do środy, 30.12
+do czwartku, 31.12
 10 szt.
 Maksymalna dostępna ilość: 10 szt. Większą ilość możemy sprowadzić na zapytanie.
 Współpraca: Bezprzewodowe systemy alarmowe HIKVISION AX PRO ; Żywotność baterii: ~ 5 lat ; Zakres częstotliwości: 868 MHz ; Zasięg komunikacji radiowej (w terenie otwartym): max. 1600 m ; Kąt detekcji / zasięg detekcji: 15 m / 85.9 ° ; Odporność na zwierzęta: ≤ 30 kg ;
@@ -444,7 +447,7 @@ Hikvision
 DS-2CD2387G3-LIS2UY/SL(2.8MM)
 1 902,10 zł
 Dostawa:
-do środy, 30.12
+do czwartku, 31.12
 4 szt.
 Maksymalna dostępna ilość: 4 szt. Większą ilość możemy sprowadzić na zapytanie.
 Rozdzielczość: 3840 x 2160, 3200 x 1800, 2688 x 1520, 1920 x 1080 ; Przetwornik: 1/1.8 " ; Kąt widzenia: 109 ° ; Zasięg oświetlacza światła białego (LED): 30 m ; Zasięg oświetlacza IR: 30 m ; Gniazdo karty pamięci: Obsługa kart Micro SD do 512GB ; Metoda kompresji obrazu: H.265+ ; Wejścia / wyjścia alarmowe: 1 / 1 ; Audio: Wbudowany mikrofon, Wbudowany...
@@ -457,7 +460,7 @@ ACO
 SIP-D-S8
 274,44 zł
 Dostawa:
-do środy, 30.12
+do czwartku, 31.12
 1 szt.
 Maksymalna dostępna ilość: 1 szt. Większą ilość możemy sprowadzić na zapytanie.
 Kompatybilność: SIPIO-S8 ; Liczba montowanych modułów: 1 szt. ; Materiał wykonania: Aluminium ;
@@ -467,8 +470,4 @@ Ostatnie sztuki w magazynie
 Kontrola dostępu
 KONTROLER DOSTĘPU Z ROZPOZNAWANIEM TWARZY DS-K1T344MBWX-QRE1 Hikvision
 Hikvision
-DS-K1T344MBWX-QRE1
-2 317,23 zł
-Dostawa:
-do środy, 30.12
-1 sz
+

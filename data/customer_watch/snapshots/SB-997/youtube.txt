@@ -1,4 +1,9 @@
-# SB-997 agmultivision.it · youtube · https://www.youtube.com/user/AGMULTIVISION · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-997 agmultivision.it · youtube · https://www.youtube.com/user/AGMULTIVISION · fetched 2026-12-24T09:00:42Z · HTTP 200
+2026-12-23T10:42:25+00:00	05 - PureLink Control DS - Vista Testo Input Selezione Immagini	https://www.youtube.com/watch?v=Cw8UtSfSK8w
+2026-12-23T10:42:21+00:00	04 - PureLink Control DS - Design Logico Connetti Tasti a Comandi	https://www.youtube.com/watch?v=qxo0gWkmY_Q
+2026-12-23T10:42:17+00:00	03 - PureLink Control DS - Generazione e Design Interfaccia Utente	https://www.youtube.com/watch?v=OJjiAp2jqz8
+2026-12-23T10:42:13+00:00	02 - PureLink Control DS - Menu Start e Creazione di un Nuovo Progetto	https://www.youtube.com/watch?v=Rh1GSgLXhBM
+2026-12-23T10:42:08+00:00	01 - PureLink Control DS - Tutorial Installazione Software	https://www.youtube.com/watch?v=uU0Ubeldurw
 2026-11-30T16:41:08+00:00	OLMeet 2026 Roma - PureLink e Loop24 Product Show	https://www.youtube.com/watch?v=NlAulChX-Y8
 2026-11-06T14:37:37+00:00	Datapath diventa VITEC dal 2027	https://www.youtube.com/watch?v=PxA9I2V1bPQ
 2026-09-25T10:47:02+00:00	Optoma BX CTA28 ITA	https://www.youtube.com/watch?v=oa-zK6RmNgk
@@ -9,8 +14,3 @@
 2026-09-11T11:45:57+00:00	Telecamera Laia Broadcaster Pro 25X NDI 3G	https://www.youtube.com/watch?v=9o6pQdKw2mg
 2026-09-11T11:02:41+00:00	Laia spiega i benefici del protocollo NDI per le produzioni AV moderne	https://www.youtube.com/watch?v=7DpyGcg8a_o
 2026-09-11T10:56:14+00:00	Laia C-Pro UP Infinity 10X - la videobar a doppia lente potenziata con IA	https://www.youtube.com/watch?v=nsK6x0bnuKg
-2026-09-02T12:26:15+00:00	Controllo Tastiera, Touchscreen e Mouse KVM per i tuoi Sistemi AV	https://www.youtube.com/watch?v=msp19XPRoUA
-2026-09-02T12:01:23+00:00	Warp Engine Tutorial in Italiano	https://www.youtube.com/watch?v=X9rOsy4b6J0
-2026-08-30T11:39:42+00:00	Video Conferencing Test Drive … Stand per Open Space ITA	https://www.youtube.com/watch?v=CbZ5LRdnhJk
-2026-08-30T11:39:36+00:00	Video Conferencing Test Drive – Sorprendi gli Utenti con un Carrello ITA	https://www.youtube.com/watch?v=jHGl9rmguJs
-2026-08-30T11:39:30+00:00	Video Conferencing Test Drive … Easy Speedy Vince ITA	https://www.youtube.com/watch?v=R2a4d6fs05k

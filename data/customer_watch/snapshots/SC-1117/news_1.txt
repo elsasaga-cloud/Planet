@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
 Blog Técnico | SYSCOM
 Productos
 0
@@ -10,10 +10,11 @@ Iniciar Sesión Carrito
 Productos
 Nuevos Demos Para Ti Lo más vendido Caja Abierta Eventos Soporte
 Apps
-Blog Buscar artículos
+Blog técnico
+Artículos Archivo Catálogo Buscar artículos
 Todos
 Ventas 835
-Videovigilancia 775
+Videovigilancia 776
 Radiocomunicación 746
 Sistemas de Seguridad 605
 Networking 597
@@ -23,7 +24,7 @@ Intrusión 308
 Acceso 300
 Wi-Fi 221
 Centros de Control 218
-Energía Solar 190
+Energía Solar 191
 Cableado Estructurado 185
 Radios Digitales 173
 Sistemas de Protección 157
@@ -33,41 +34,58 @@ Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog Técnico SYSCOM
+22 dic 2026
 Convertidores de Medios PLANET: PoE, 10G e Industrial para Cada Tipo de Red
 Conoce los convertidores de medios PLANET disponibles en SYSCOM: modelos industriales, PoE de alta potencia y 10G para cada tipo de instalación.
-MG
-Misael Grijalva · 22 dic 2026
-Videovigilancia Sistemas de Seguridad
+Misael Grijalva
+Videovigilancia · 22 dic 2026
 El fin de configurar equipo por equipo: así están usando agentes AI los integradores
-Jorge Saad · 22 dic 2026
+Todo empezó preguntándole a chatbots como ChatGPT o Gemini cómo hacer algo; hoy un agente AI ya entra a los equipos y lo hace por ti. Conoce qué agentes usan los integradores, cómo empezar sin riesgo y cómo conectar el MCP de SYSCOM.
+Jorge Saad
+21 dic 2026
 NAS UGREEN NASync, por qué un NAS y no la nube pública
-Cecilia Martinez · 21 dic 2026
+Almacenamiento local, respaldo y virtualización, sin cuotas mensuales, desde el DXP2800 de 2 bahías hasta el DXP8800 Plus de 8 bahías con Thunderbolt 4.
+Cecilia Martinez
+21 dic 2026
 SmartLine 020-4: detección de incendio certificada EN 54 para proyectos pequeños
-Zaira Romero · 21 dic 2026
+Zaira Romero
+21 dic 2026
 Alarmas vehiculares Teltonika: inmovilizador CAN bus y protección multisensor
-Zaira Romero · 21 dic 2026
+Zaira Romero
+21 dic 2026
 Inicia tu central de monitoreo: qué resuelve el kit KITMCDIDXC de MCDI
-Zaira Romero · 21 dic 2026
-Videovigilancia Control de acceso
+Zaira Romero
+Videovigilancia · 19 dic 2026
 Hikvision Diciembre 2026: accesos inteligentes, audio IP y desarmado automático
-Ingeniería SYSCOM · 19 dic 2026
-Videovigilancia TP-Link
+Ingeniería SYSCOM
+Videovigilancia · 17 dic 2026
 Adopción de cámaras Tapo mediante ONVIF: cómo integrarlas a proyectos de videovigilancia centralizada
-Víctor Villarreal · 17 dic 2026
+Víctor Villarreal
+17 dic 2026
 Navidad y Reyes con UGREEN: 189 ideas para regalar tecnología y potenciar tus ventas
-Zaira Romero · 17 dic 2026
-Radiocomunicación #TASSTA
+Zaira Romero
+Radiocomunicación · 16 dic 2026
 Comunicación profesional sin límites: TASSTA sobre LTE, con demo gratis
-JORGE ALI RUBIO LOYA · 16 dic 2026
+JORGE ALI RUBIO LOYA
+16 dic 2026
 Detección de humo por aspiración: encontrar el incendio antes de que se vea
-Zaira Romero · 16 dic 2026
+Zaira Romero
+16 dic 2026
 Previdia Compact 050: la central de incendio direccionable que cabe en un edificio mediano
-Zaira Romero · 16 dic 2026
+Zaira Romero
+8 dic 2026
 NAS con IA embebida de UGREEN: el almacenamiento que procesa en tu propia red
-Cecilia Martinez · 8 dic 2026
-Ver todos los artículos por año →
-Blog
-SYSCOM Blog Todos los artículos Soporte Contacto © 2026 SYSCOM
+Cecilia Martinez
+8 dic 2026
+Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
+Zaira Romero
+7 dic 2026
+Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
+Zaira Romero
+Consulta el archivo cronológico completo desde 2015
+Ver archivo por año
+Blog técnico
+Catálogo Artículos Archivo Calculadoras Soporte Contacto RSS © 2026 SYSCOM
 Quiénes somos
 Acerca de SYSCOM Certificación ISO 9001:2015 Afiliación ANATEL Código de ética Bolsa de trabajo Política de venta Política de garantía Clasificación de equipos Devoluciones Aviso de privacidad Contacto Términos y condiciones
 Ver más Acerca de SYSCOM Certificación ISO 9001:2015 Afiliación ANATEL Código de ética Bolsa de trabajo Política de venta Política de garantía Clasificación de equipos Devoluciones Aviso de privacidad Contacto Términos y condiciones
@@ -91,3 +109,4 @@ Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
 Te estaremos atendiendo con mucho gusto este 24 de diciembre hasta las  ¡Felices Fiestas! 🎄❤️
+Buscar artículos /

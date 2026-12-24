@@ -1,4 +1,4 @@
-# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-149 klasnet.com.tr · sitemap · https://klasnet.com.tr/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
 	https://klasnet.com.tr
 	https://klasnet.com.tr/en
 	https://klasnet.com.tr/hakkimizda

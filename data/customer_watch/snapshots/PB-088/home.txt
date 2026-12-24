@@ -1,4 +1,4 @@
-# PB-088 Mills Limited · home · https://www.millsltd.com/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# PB-088 Mills Limited · home · https://www.millsltd.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Mills Ltd - Leading Supplier of Tooling and Site Equipment
 Cookie Privacy Preferences
 We utilize essential cookies to ensure our website operates effectively and remains secure. Additionally, we'd like to request your permission to use optional cookies. These are intended to enhance your browsing experience by offering personalized content, displaying advertisements that are relevant to you, and helping us to further refine our website.
@@ -328,9 +328,9 @@ Panels
 PDUs
 Power Poles & Posts
 Cable Preparation & Termination
-Cable Cutters
 Cable & Wire Strippers
 Compression Tools
+Copper Cable Cutters
 Extraction Tools
 F-Connector Wrenches & Tools
 Punch Down & Insertion Tools
@@ -368,8 +368,8 @@ Tweezers, Picks & Scissors
 Wipes & Paper Towels
 Marker Materials
 Chalk Marking
-Marking & Demarcation
 Marker Crayons
+Marking & Demarcation
 Marker Paint
 Marker Pens
 Sealants & Adhesives
@@ -664,4 +664,4 @@ Trowels, Floats & Hawks
 Watering Cans
 Wheelbarrows
 Air Compressors & Accessories
-Breakers &
+Bre

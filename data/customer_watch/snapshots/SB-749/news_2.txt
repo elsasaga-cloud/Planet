@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · news_2 · https://www.ecin.ca/success-stories-hydro-quebec · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SB-749 ecin.ca · news_2 · https://www.ecin.ca/success-stories-hydro-quebec · fetched 2026-12-24T09:00:42Z · HTTP 200
 Success Stories - Hydro-Québec | E.C.I. NETWORKS INC.
 Skip to Content
 Open Solutions
@@ -44,13 +44,13 @@ Blogs
 Success Stories & Use Cases
 Datasheets & Whitepapers
 Videos & Demos
-Support
 About Us
 our Company
 Who We Are
 our partners
 Open Networking Partners
 Technology Partners Channel Partners
+Support
 Shop
 0
 EN
@@ -62,8 +62,8 @@ Open Solutions
 Industries
 Products
 Resources
-Support
 About Us
+Support
 EN
 FR
 Sign in

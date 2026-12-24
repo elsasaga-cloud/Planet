@@ -1,4 +1,4 @@
-# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SB-167 ONSIS ELEKTRONIK · home · https://onsis.com.tr/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 ONSİS | Security systems supply, installation and integration
 Skip to content
 0312 435 67 53
@@ -17,7 +17,6 @@ Menu
 Search by model code or product name
 Search
 Products
-Fire detection
 Solutions
 Build a specification ( 0 )
 Knowledge base
@@ -50,18 +49,16 @@ Part of the model code is enough: IPC2324LB , HFW2441 , DS-2CD2043
 Request a quote for a project
 Product categories
 All products
-Camera systems 349 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
-Recorders 131 products NVR 4–256 channels, DVR and XVR, video analytics
+Camera systems 480 products IP, PTZ, analogue HD, Wi-Fi and 4G, thermal
 Network and fibre 128 products PoE switches, managed switches, wireless bridges, SFP
 Fire detection 95 products Fire alarm panels, detectors, call points, sounders, extinguishing
-Alarm systems 48 products Intrusion alarm panels, detectors, sirens, communication modules
+Intruder alarm systems 190 products Intrusion alarm panels, detectors, sirens, communication modules
 Access control Catalogue in preparation
 Intercom systems 6 products IP intercom units, intercom PoE switches
 Audio and public address Catalogue in preparation
 Featured products
 IP camera, PTZ camera and recorder with PoE ports.
 All camera systems
-Uniview
 IPC2324LB-ADEZK-H
 4 MP Motorize Lensli Bullet IP Kamera
 4 MP
@@ -70,7 +67,6 @@ Motorised lens
 256,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Dahua
 IPC-HFW2441T-ZAS-27135
 4 MP WizSense Motorize Lensli Bullet IP Kamera
 4 MP
@@ -79,7 +75,6 @@ Motorised lens
 312,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Hikvision
 DS-2CD2047G3-LI2UY/SL
 4 MP ColorVu Smart Hybrid Light Sabit Lensli Bullet IP Kamera
 4 MP
@@ -88,21 +83,18 @@ Fixed lens
 353,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Uniview
 NVR301-08S3-P8
 8 Kanal PoE Portlu NVR Kayıt Cihazı
 NVR 8 channels
 397,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Dahua
 NVR4216-16P-4KS3
 16 Kanal 16 PoE Portlu NVR Kayıt Cihazı
 NVR 16 channels
 633,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Uniview
 IPC6412LR-X16-VG
 2 MP LightHunter 16x Optik Zoomlu PTZ IP Kamera
 2 MP
@@ -111,7 +103,6 @@ Optical zoom lens
 595,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Dahua
 IPC-HDW2449T-S-IL
 4 MP WizSense Akıllı Çift Işıklı Sabit Lensli Turret IP Kamera
 4 MP
@@ -120,7 +111,6 @@ Fixed lens
 177,00 USD + VAT
 Add to cart Request a quote
 Add to specification
-Uniview
 IPC3614LB-AF28K-DL2
 4 MP ColorHunter Sabit Lensli Turret IP Kamera
 4 MP
@@ -183,10 +173,9 @@ ONSİS trademark, Turkish Patent and Trademark Office, classes 07 and 35.
 18.12.2029
 Products
 Camera systems
-Recorders
 Network and fibre
 Fire detection
-Alarm systems
+Intruder alarm systems
 Intercom systems
 Tools
 Build a specification

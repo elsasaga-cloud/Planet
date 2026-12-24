@@ -1,4 +1,4 @@
-# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-23T08:55:30Z · HTTP 200
+# SC-2718 mercasat.es · home · https://www.mercasat.es/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 Distribuidor de Seguridad y Telecomunicaciones | Mercasat
 952 10 57 37
 
@@ -387,6 +387,48 @@ Precio
 Añadir al carrito
 Nuevo
  Vista rápida
+RG-ES207GS-AC-OD
+Switch PoE+ exterior Gigabit 7 puertos SFP IP65 Ruijie Reyee
+Switch PoE para exterior Ruijie Reyee
+5 p. Gb RJ45 y 2 ranuras SFP de subida
+4 p.s PoE/PoE+ con presupuesto 60W
+Alimenta. directa por corriente alterna
+Protección IP65 contra agua y polvo
+Inmunidad contra sobre. extremas 8kV
+Precio
+189,66 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+IPC-HDW2849TMP-S-IL-0280B-S2
+Cámara IP Minidomo 8Mpx WizSense 2 con Smart Dual Light
+Minidomo IP 8Mpx WizSense 2 Dahua
+Smart Dual Light IR y luz cálida 30m
+Óptica fija de 2,8 mm F1.6
+Clasificación de personas y vehículos
+SMD Plus | WDR de 120 dB | Micrófono
+Ranura MicroSD hasta 256 GB
+Precio
+289,42 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
+IPC-HFW2849SP-S-IL-0280B-S2
+Cámara IP Bullet 8Mpx WizSense 2 con Smart Dual Light
+Cámara IP 8Mpx WizSense 2 Dahua
+Óptica fija de 2,8 mm
+Smart Dual Light IR y luz cálida 30m
+WDR de 120 dB
+SMD Plus | Micrófono integrado
+Ranura MicroSD hasta 512 GB
+Precio
+274,30 €
+
+Añadir al carrito
+Nuevo
+ Vista rápida
 ABE-200W
 Barrera infrarroja inalámbrica de 3 haces 200m exterior a pilas
 Detector de barrera por infrarrojos
@@ -439,48 +481,6 @@ Extraíble en caliente, redundancia 1+1
 Para switches CS65 y router CR5016XS
 Precio
 432,56 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-PA1000I-P-FC
-Módulo de alimentación PoE 1000 W para switch Ruijie Cybrey
-Ruijie Cybrey
-Módulo de alimentación AC de 1000W
-Presupuesto PoE 800 W con una fuente
-Doble entrada AC: 100-130V / 200-240V
-Hasta 90 W por puerto PoE++ (802.3bt)
-Hot-swap y redundancia 1+1
-Precio
-958,87 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS65-24XS8VS2QXS-D
-Switch gestionable 24 SFP+ 10G, 8 SFP28 y 2 QSFP+ Ruijie Cybrey
-Ruijie Cybrey
-Switch de núcleo/agregación capa 3
-24x SFP+ (1/2,5/10G), 8x SFP28
-2 QSFP+ 40G y hasta 1040 Gbps
-Alimen. y ventilación redundantes N+1
-Cybrey Cloud, eWeb y CLI
-Precio
-7.155,54 €
-
-Añadir al carrito
-Nuevo
- Vista rápida
-RG-CS63-24MG4XS-UPD
-Switch gestionable 24 puertos 2,5G PoE++ y 4 SFP+ 10G Ruijie Cybrey
-Ruijie Cybrey
-Switch de acceso gestionable capa 3
-24 p. multi-gigabit 2,5G con PoE++
-PoE++ Clase 8 de 90W por puerto
-4 uplinks SFP+ de 1G/10G
-Alimen. modular y redundante 1+1
-Precio
-5.415,46 €
 
 Añadir al carrito
 Nuevo

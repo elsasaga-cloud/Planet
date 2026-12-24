@@ -1,4 +1,4 @@
-# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-21T09:13:38Z · HTTP 200
+# SC-3302 niveoprofessional.com · news_1 · https://www.niveoprofessional.com/news/ · fetched 2026-12-24T09:00:42Z · HTTP 200
 News & Blog | Niveo Professional
 Skip to content
 Menu
@@ -14,6 +14,9 @@ Home / News & Blog FIELD NOTES News & Blog
 Niveo news, technical articles, and design evidence for AV and broadcast projects.
 All Field Notes News News archive Design Guide Troubleshooting Design Evidence Historical article
 Subscribe via RSS
+December 23, 2026 · Field Notes · Issue 04 Train your next AV installer
+Run one bench test before site, then bring a commissioning question to ISE.
+Read this issue
 December 17, 2026 · Field Notes · Issue 03 Build your AV switch config off-site
 See a real Niveo Configurator export, get three checks before loading it, and bring your port list to ISE.
 Read this issue
