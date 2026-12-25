@@ -1,4 +1,5 @@
-# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-696 aironix.co.il · feed_auto · https://aironix.co.il/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+Thu, 24 Dec 2026 13:32:08 +0000	Military-Grade Equipment: Which MIL-STD Standards Matter?	https://aironix.co.il/articles/military-grade-equipment-which-mil-std-standards-matter/
 Sun, 20 Dec 2026 10:52:00 +0000	Aironix Sales VP Shiri Amzaleg: Powering Israel’s Defense and Infrastructure	https://aironix.co.il/articles/aironix-sales-vp-shiri-amzaleg-israel-defense-infrastructure/
 Thu, 17 Dec 2026 11:33:17 +0000	Drones and Autonomous Vehicles in Israel: How Aironix Helps	https://aironix.co.il/articles/drones-autonomous-vehicles-israel-aironix-helps/
 Mon, 14 Dec 2026 13:34:46 +0000	Vecow HEC-2000: A Technological Jewel for the New Generation of Defense and Military Computing	https://aironix.co.il/articles/vecow-hec-2000-a-technological-jewel-for-the-new-generation-of-defense-and-military-computing/
@@ -8,4 +9,3 @@ Mon, 23 Nov 2026 08:36:33 +0000	CTC Union: Building Reliable Networks for Demand
 Tue, 17 Nov 2026 11:22:00 +0000	NEW!!!! VECOW SPC-8000	https://aironix.co.il/articles/new-vecow-spc-8000-ultra-compact-fanless-computing-for-edge-ai-and-industrial-applications/
 Mon, 16 Nov 2026 13:49:58 +0000	MOXA EDS-4000/G4000 Series: Secure and Resilient Industrial Networking	https://aironix.co.il/articles/moxa-eds-4000-g4000-series-secure-and-resilient-industrial-networking/
 Sun, 15 Nov 2026 07:57:28 +0000	NEW Winmate L156MT – 15.6″ Ultra-Rugged Laptop	https://aironix.co.il/articles/new-winmate-l156mt-15-6-ultra-rugged-laptop/
-Thu, 12 Nov 2026 08:14:28 +0000	Embedded Computing: 8 Trends Shaping the Industry in 2026–2030	https://aironix.co.il/articles/embedded-computing-8-trends-shaping-the-industry-in-2026-2030/

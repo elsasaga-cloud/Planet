@@ -1,4 +1,4 @@
-# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 GMT Endüstriyel Elektronik - GMTCNT - Yerli PLC Üreticisi
 İçeriğe geç Ürünler Destek Dağıtım Kanalları Hakkımızda İletişim Bayi Bul EN
 Endüstriyel PLC Ar-Ge’ye yaptığı yatırımlarla çalışmalarına hız kesmeden devam eden GMT, pazara sunduğu fabrika otomasyonu ve Endüstri 4.0 kapsamında özellikle veri toplama konusunda çözümler sunuyor. Ürünleri incele Operatör Panelleri Endüstriyel uygulamalarda kullanılmak için geliştirilmiş 16,77M renkli TFT dokunmatik operatör panelidir. Bu üründe gerçek zaman saati (RTC) standart olarak mevcuttur. Kullanıcı dostu yazılımı geniş bir kütüphaneye sahiptir ve bilinen tüm PLC’leri desteklemektedir. Ürünleri incele SD7 Serisi Servo Sürücüler Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunmaktadır. Ürünleri incele Hız Kontrol Cihazları MICNO Hız Kontrol Cihazı; PID kontrolü, Modbus RTU haberleşmesi ve sökülebilir operatör paneli sayesinde kolay entegrasyon ve pratik kullanım sağlar. Fan ve pompa uygulamaları için ekonomik, güçlü ve esnek bir invertör çözümüdür. Ürünleri incele
@@ -59,7 +59,7 @@ Ankara FIA-TECH 12–13 Kasım 2026 (tamamlandı)
 PLC’yi sadece satan değil, üreten bir firma
 GMT, üretim ve tasarım teknolojisinin yüzde yüzüne sahiptir. Üretimini Türkiye’de yapar.
 30 + 30 + yıllık tecrübe
-14 14 ürün grubu
+13 13 ürün grubu
 31 31 Yurtiçi temsilcilik
 14 14 Yurtdışı temsilcilik
 Hakkımızda
@@ -88,12 +88,12 @@ Uşak
 Tüm bayiler
 Bize ulaşın
 Müşteri İletişim Merkezi ekipleri doğru kişiye bağlanmanızı sağlayacaktır.
-info@gmtcontrol.com +90 (216) 668 00 06 Mesaj yazın
+gmt@gmtcontrol.com +90 (216) 668 00 06 Mesaj yazın
 GMT Endüstriyel Elektronik San. ve Tic. A.Ş.
 Çubuklu Mahallesi Boğaziçi Caddesi No:6/B
 34805 Beykoz / İstanbul
 +90 (216) 668 00 06
-info@gmtcontrol.com
+gmt@gmtcontrol.com
 Kurumsal
 Hakkımızda
 Haberler
@@ -129,6 +129,8 @@ Sitenin çalışması için kullanılır, kapatılamaz.
 Bu ekrandaki seçiminizi hatırlar. 6 ay saklanır.
 Destek asistanı
 Yazışmanız sayfa değiştirince kaybolmasın diye tarayıcınızda tutulur, sekme kapanınca oradan silinir. Sorular ve cevaplar ayrıca sunucumuzda 90 gün saklanır.
+Asistanın kötüye kullanımını önleme
+Asistana soru sorduğunuzda “gmt-soru” adlı bir çerez bırakılır. İçinde yalnızca rastgele bir numara vardır, günlük soru sayısını saymaya yarar ve gece yarısı silinir.
 Yönetim girişi
 Yalnızca GMT çalışanları yönetim paneline girdiğinde oluşur.
 Ziyaret istatistiği
@@ -139,7 +141,3 @@ YouTube videoları
 Google gizlilik politikası
 Kişisel Veri Aydınlatma Metni
 Yalnızca gerekli Tümüne izin ver Seçimi kaydet
-Soru sorun GMT destek asistanı
-Merhaba. Ürünler, arıza kodları ve kullanım kılavuzları hakkında soru sorabilirsiniz. Ürünün modelini yazarsanız daha doğru cevap veririm.
-SPIN2 E-05 hatası ne demek? GSR-276TC kaç dijital girişe sahip? En yakın bayiyi nasıl bulurum?
-Cevapları yapay zekâ hazırlar, hata yapabilir. İşlem yapmadan önce kılavuzdan doğrulayın. Kişisel bilgi yazmayın: sorunuz dış bir yapay zekâ hizmetine iletilir, soru ve cevaplar 90 gün saklanır. Aydınlatma metni

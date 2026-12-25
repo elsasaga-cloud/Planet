@@ -1,4 +1,4 @@
-# SB-043 Euro Technology · news_1 · https://www.netontechnologies.com/blog.html · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-043 Euro Technology · news_1 · https://www.netontechnologies.com/blog.html · fetched 2026-12-25T09:14:02Z · HTTP 200
 IT and Telecom Blog for Dubai and UAE Businesses | NETON
 Home
 About Us
@@ -95,5 +95,6 @@ Privacy Policy
 Sangoma PBX
 Cybersecurity
 Copyright - 2026. All rights reserved. www.netontechnologies.com
+In the UK: NETON Technologies UK Ltd
 Call Now
 WhatsApp

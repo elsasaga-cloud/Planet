@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-1117 syscom.mx · news_1 · https://www.syscom.mx/blog · fetched 2026-12-25T09:14:02Z · HTTP 200
 Blog Técnico | SYSCOM
 Productos
 0
@@ -15,11 +15,11 @@ Artículos Archivo Catálogo Buscar artículos
 Todos
 Ventas 835
 Videovigilancia 776
-Radiocomunicación 746
+Radiocomunicación 747
 Sistemas de Seguridad 605
 Networking 597
 Control de acceso 442
-Wireless 372
+Wireless 373
 Intrusión 308
 Acceso 300
 Wi-Fi 221
@@ -34,6 +34,10 @@ Automatización 145
 #telefonía #networking #CallCenter 138
 Incendio 114
 Blog Técnico SYSCOM
+Radiocomunicación · 24 dic 2026
+Sombra de señal: por qué el amplificador celular para vehículo ya no es solo de carretera
+Sombra de señal en la ciudad: sótanos, bodegas y edificios tiran la red a 3G o 2G. Cinco kits weBoost tribanda para vehículo devuelven 4G LTE y llamadas firmes, en carretera y en la mancha urbana.
+Alberto Márquez
 22 dic 2026
 Convertidores de Medios PLANET: PoE, 10G e Industrial para Cada Tipo de Red
 Conoce los convertidores de medios PLANET disponibles en SYSCOM: modelos industriales, PoE de alta potencia y 10G para cada tipo de instalación.
@@ -44,7 +48,6 @@ Todo empezó preguntándole a chatbots como ChatGPT o Gemini cómo hacer algo; h
 Jorge Saad
 21 dic 2026
 NAS UGREEN NASync, por qué un NAS y no la nube pública
-Almacenamiento local, respaldo y virtualización, sin cuotas mensuales, desde el DXP2800 de 2 bahías hasta el DXP8800 Plus de 8 bahías con Thunderbolt 4.
 Cecilia Martinez
 21 dic 2026
 SmartLine 020-4: detección de incendio certificada EN 54 para proyectos pequeños
@@ -79,9 +82,6 @@ Cecilia Martinez
 8 dic 2026
 Registros de concreto polimérico: la base subterránea de las redes eléctricas, de datos y de fibra óptica
 Zaira Romero
-7 dic 2026
-Detección lineal de calor con SafeCable: cómo funciona y cuándo conviene instalarla
-Zaira Romero
 Consulta el archivo cronológico completo desde 2015
 Ver archivo por año
 Blog técnico
@@ -108,5 +108,4 @@ Contacto Pre-registro WhatsApp Messenger Ventas Ayuda MCP - Agentes AI SYSCOM M�
 Contacto
 México: +52 (614) 415-2525 Estados Unidos: +1 (915) 533-5119 Colombia: +57 (601) 744-3650
 Contacto WhatsApp Messenger ventas@syscom.mx ayuda@syscom.mx
-Te estaremos atendiendo con mucho gusto este 24 de diciembre hasta las  ¡Felices Fiestas! 🎄❤️
 Buscar artículos /

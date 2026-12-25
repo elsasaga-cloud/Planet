@@ -1,4 +1,4 @@
-# SC-969 trueview.co.in · feed_auto · https://trueview.co.in/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-969 trueview.co.in · feed_auto · https://trueview.co.in/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Fri, 27 Nov 2026 11:30:17 +0000	All in One Computer for Education – What Schools Should Evaluate Beyond Processor and RAM	https://trueview.co.in/all-in-one-computer-for-education-schools/
 Wed, 25 Nov 2026 11:30:05 +0000	Trueview Video Wall Display vs Multiple Standalone Screens – Which Setup Suits a Large Monitoring Room?	https://trueview.co.in/video-wall-display-vs-multiple-standalone-screens/
 Mon, 23 Nov 2026 11:30:54 +0000	Trueview Digital Signage for Gyms and Fitness Centers – Managing Class Timetables, Membership Offers and Announcements	https://trueview.co.in/digital-signage-for-gyms-and-fitness-centers/

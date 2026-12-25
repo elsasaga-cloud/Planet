@@ -1,4 +1,4 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 oeMarket.com
 Top
 My products
@@ -94,76 +94,74 @@ Single Mode Optical Fiber Patch Cord - G657 Fiber
 ITU.T G 657 fibers are co...
 Price: US$7.59
 Add to Cart Details
--26%
-Optical Fiber Isolator - 980nm or 850nm
-This is a specially designed optical fiber isolator for 980nm or ...
-Price: US$1,290.00 US$950.00
+GaAs PIN Photodiode - 850nm
+This GaAs PIN photodiode is for detection of optical signal at 85...
+Price: US$48.99
 Add to Cart Details
-Optical Fiber In-line Polarizer
-Features
-High extinction ratio
-Low insertion loss
-High ...
-Price: US$169.00
+Optical Isolator 1064nm High Power - PM or SM
+Polarization maintaining optical isolators provide high optical i...
+Price: US$1,490.00
 Add to Cart Details
-CWDM DFB Laser Diode - Coaxial Pigtailed 2mW to 16mW
-This DFB laser diode is especially designed for CWDM (coarse wave...
-Price: US$189.00
-Add to Cart Details
-EPON ONU Optical Transceiver - 1.25Gbps 10km
-Price: US$64.90
-Add to Cart Details
-Polarization Maintaining (PM) Optical Patch Cord
--19%
-Price: US$59.00 US$48.00
-Add to Cart Details
-Optical Fiber Collimator - GRIN Lens or C Lens
--13%
-Price: US$39.90 US$34.90
-Add to Cart Details
-See all Popular
-1x3 Triplexer WDM Couplers for FTTH
--5%
-Price: US$124.90 US$119.00
-Add to Cart Details
-Optical Fiber Bragg Gratings
 -23%
+Optical Fiber Bragg Gratings
+Features
+High accuracy on center wavelength and reflectivit...
 Price: US$115.00 US$89.00
 Add to Cart Details
-Optical Fiber Polarization Controller
--8%
-Price: US$195.00 US$179.00
+Polarization Maintaining Isolator - 1064nm
+-16%
+Price: US$309.00 US$259.00
 Add to Cart Details
-See all Specials
-Mini Broadband ASE Light Source
--14%
-ASE stands for amplified spontaneous emission. When a gain medium ...
-Optical Fiber Bragg Gratings
--23%
-Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
+Gain Flattening Filter for Optical Amplifiers
+Price: US$350.00
+Add to Cart Details
+EPON OLT Optical Transceiver - 1.25Gbps SFF Module
+Price: US$295.00
+Add to Cart Details
+See all Popular
+WDM Coupler 980/1550nm 980/1064nm - PM or SM
+-15%
+Price: US$399.00 US$339.00
+Add to Cart Details
+1x8, 1x16 Fiber Optical Switches
+-7%
+Price: US$1,390.00 US$1,290.00
+Add to Cart Details
 980nm Pump Laser Diode Protection Filter
 -12%
-980nm laser diode is probably the most expensive component in an ...
-1x2/2x2 Single Mode Wideband Optical Couplers
--18%
-Fused fiber couplers
-Fused fiber coupler is one of the lowest- ...
-1610nm Laser and 1550nm PIN Diode Assembly for PON
-1550nm PIN photodiode and 1610nm laser diode assembly is often us ...
-Multimode Optical Fiber - 62.5/125 or 50/125
-Compared to single mode optical fiber, multimode optical fiber ha ...
+Price: US$169.00 US$149.00
+Add to Cart Details
+See all Specials
 Silicon Photodiode - 650nm
 Silicon photodiode is made from a single crystal Si wafer. The ba ...
-Optical Fiber Mirror - Faraday Rotator - Polarization Insensitive or PM
--9%
-Faraday rotator is a device that exploits the magnetic optical ef ...
+1310nm or 1550nm DFB Laser - Coaxial Pigtail
+-20%
+\"DFB\" here means distributed feedback.
+DFB laser diode is an ...
 1310nm or 1550nm FP Laser - Coaxial Pigtail
 -7%
 The \"FP\" stands for Fabry-Perot.
 Fabry-Perot laser diode has ...
+10Gb/s Surface-Mount PIN/TIA Detector
+10Gbps PIN-TIA has important role in today\'s ever growing fast o ...
 10GHz Bandwidth PIN Photodetector
 High speed PIN photodiodes
 To reduce the response time of a ph ...
+1310nm DFB MQW Laser - High Power Analog Module
+-7%
+MQW stands for Multi-Quantum Well.
+Quantum well laser diode is ...
+Erbium Doped Fiber Amplifier - Mini Module
+Erbium Doped Fiber Amplifier - EDFA
+Optical fiber amplifier is ...
+Mini Broadband ASE Light Source
+-14%
+ASE stands for amplified spontaneous emission. When a gain medium ...
+Multimode Optical Fiber - 62.5/125 or 50/125
+Compared to single mode optical fiber, multimode optical fiber ha ...
+Optical Fiber Bragg Gratings
+-23%
+Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
 See all Reviews
 Extra Discount
 Instant 5% off (orders>USD1000)

@@ -1,4 +1,5 @@
-# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-625 ipmatika.ru · youtube · https://www.youtube.com/user/IPmatika · fetched 2026-12-25T09:14:02Z · HTTP 200
+2026-12-24T11:58:50+00:00	Если нужно скачать региональную прошивку... 👀	https://www.youtube.com/shorts/U8OpsuSkx4k
 2026-12-22T12:58:09+00:00	Прежде чем звонить в техподдержку… 👀	https://www.youtube.com/shorts/6ays-dBVQxY
 2026-12-15T14:28:17+00:00	Обзор на видеотерминал со встроенным интерактивным экраном Yealink PVB750	https://www.youtube.com/watch?v=ICvuC2bvPx0
 2026-12-14T11:59:38+00:00	Новые возможности ПО T-Mate: Navigator и Connect Launcher	https://www.youtube.com/watch?v=wWKr29dSTI0
@@ -13,4 +14,3 @@
 2026-09-29T14:59:33+00:00	HUAIN: Конференц-системы и ProAV-решения от победителя Red Dot 2025	https://www.youtube.com/watch?v=g_pExkAF8ZA
 2026-09-29T12:02:58+00:00	Новые USB гарнитуры VT с улучшенным шумоподавлением и ANC: Nexus 34, Nexus 65, VT FLOW Link	https://www.youtube.com/watch?v=Y9fJc7An190
 2026-08-02T14:23:07+00:00	XII Кубок Связи 2026	https://www.youtube.com/watch?v=apaEjixEj_c
-2026-07-31T11:37:51+00:00	Вебинар "Новые возможности ПО для управления переговорными T-Mate"	https://www.youtube.com/watch?v=uFaqVxMdGjw

@@ -1,7 +1,2 @@
-# SA-024 Cable Distribution Services · intel_news_en · https://news.google.com/rss/search?q=%22Cable%20Distribution%20Services%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-24T09:00:42Z · HTTP 429
-Sorry... G o o g l e
-Sorry...
-We're sorry...
-... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
-See Google Help for more information.
-Google Home
+# SA-024 Cable Distribution Services · intel_news_en · https://news.google.com/rss/search?q=%22Cable%20Distribution%20Services%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-25T09:14:02Z · HTTP 200
+Tue, 14 Jul 2026 07:00:00 GMT	Bill 10: What You Need to Know About the New Rules Applicable to Online Subscriptions and Ticket Resale in Québec - Fasken	https://news.google.com/rss/articles/CBMimAFBVV95cUxQN01sYVkzYTB0Y1M3bGdpVk1GWG5zQ0J5M0RGOWhDUm5oSUFIS1JkZEdxeTU3NXVWYW1qaDN0cXFES0NaZHJvNGwzbmgzbUNLM2FhamF6b2FqTGYyWXZhY3Jsc1EtaUZ4aE1zZUVGZmRQemNkV09QLUpzUlJTZ1lYelhVUWk5aUdlb3BSeG4td2gwR3l5dTdnNA?oc=5

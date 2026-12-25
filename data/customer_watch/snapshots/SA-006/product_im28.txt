@@ -1,4 +1,4 @@
-# SA-006 Vi-Link / Vilink Communications（加州 Irvine，交通/工业光纤设备） · product_im28 · https://vilink.us/product/im28/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SA-006 Vi-Link / Vilink Communications（加州 Irvine，交通/工业光纤设备） · product_im28 · https://vilink.us/product/im28/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 IM28 -
 Skip to content
 About Vi-Link
@@ -60,14 +60,14 @@ Add to cart
 IM18
 $ 345.00
 Add to cart
-40G4-DAC-1M
-$ 95.00
+40G-AOC-1M
+$ 145.00
 Add to cart
-EN24
-$ 275.00
+40G-DAC-1M
+$ 50.00
 Add to cart
-EN12
-$ 235.00
+EN44
+$ 345.00
 Add to cart
 Our company
 About Vi-Link

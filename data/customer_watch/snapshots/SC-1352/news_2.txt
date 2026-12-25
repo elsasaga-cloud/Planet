@@ -1,4 +1,4 @@
-# SC-1352 globusinfocom.com · news_2 · https://www.globusinfocom.com/projects · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-1352 globusinfocom.com · news_2 · https://www.globusinfocom.com/projects · fetched 2026-12-25T09:14:02Z · HTTP 200
 Projects
 Partner with Us
 Service Support
@@ -111,6 +111,7 @@ IMPACT-LWV
 IMPACT-LHDV5
 IMPACT-LWV
 LED DISPLAY WALL
+IMPACT IL19US-U2
 IMPACT IL26US-U
 IL39US-U
 IMPACT OL10US3-U

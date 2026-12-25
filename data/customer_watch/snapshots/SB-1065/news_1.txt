@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1065 poznan.pl · news_1 · https://www.poznan.pl/mim/info/news/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Aktualności | Info | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -419,12 +419,12 @@ Newsletter
 kanały RSS
 Komunikaty wychodzące
 Aplikacje
-23.12.2026
-Świąteczne życzenia prezydenta Poznania
+24.12.2026
+Wigilia Caritas w Poznaniu
 - czytaj więcej
-Jacek Jaśkowiak, prezydent Poznania, składa świąteczne życzenia wszystkim Poznaniankom i Poznaniakom.
+24 grudnia na Międzynarodowych Targach Poznańskich jak zwykle stanęły stoły pełne świątecznych potraw. W organizowanej przez Caritas Wigilii wzięło udział ok. 1300 osób - wśród nich był również Jacek Jaśkowiak, prezydent Poznania.
 Czytaj artykuł
-23.12.2026
-Darmowe parkowanie i tańsze przejazdy w święta
+25.12.2026
+Co zrobić z jedzeniem po świętach?
 - czytaj więcej
-Od ubiegłego roku Wigilia Bożego Narodzenia (24 grudnia) jest dniem ustawowo wolnym od pracy, w dniach 24-27 grudnia będzie można w dłuższym okresie korzystać
+Karp, sałatka warzywna czy śledzie w śmietanie to trad

@@ -1,4 +1,4 @@
-# SB-428 media-konwertery.pl · home · https://www.media-konwertery.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-428 media-konwertery.pl · home · https://www.media-konwertery.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Mediakonwertery, konwertery światłowodowe, konwerter, mediakonwerter • www.media-konwertery.pl
 kamery-ip.com
 | routery.sklep.pl
@@ -70,20 +70,8 @@ Akcesoria
 (17)
 Login
 Hasło
-Obudowa FIBRAIN FR-16C-AC
-1 226,06 zł
-zoom
-Gwarancja: 2 lata
-Ilość:
-Kup teraz
 Fibrain FGMS-S31L-020-E
 261,74 zł
-zoom
-Gwarancja: 2 lata
-Ilość:
-Kup teraz
-TP-Link MC210CS
-222,94 zł
 zoom
 Gwarancja: 2 lata
 Ilość:
@@ -94,29 +82,31 @@ zoom
 Gwarancja: 2 lata
 Ilość:
 Kup teraz
+TP-Link MC210CS
+222,94 zł
+zoom
+Gwarancja: 2 lata
+Ilość:
+Kup teraz
+Obudowa FIBRAIN FR-16C-AC
+1 226,06 zł
+zoom
+Gwarancja: 2 lata
+Ilość:
+Kup teraz
 TP-Link MC112CS
 152,21 zł
 zoom
 Gwarancja: 2 lata
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT SC/UPC-SC/UPC OS2 (9/125um) duplex 5m
-18,70 zł
+Zdalne wsparcie techniczne - pakiet brązowy
+79,00 zł
 zoom
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT FC/APC-SC/UPC OS2 (9/125um) duplex 2m
-66,97 zł
-zoom
-Ilość:
-Kup teraz
-Patchcord światłowodowy BKT LC/PC-SC/PC OM4 (50/125 um) duplex 2m
-21,65 zł
-zoom
-Ilość:
-Kup teraz
-Patchcord światłowodowy BKT LC/APC-LC/UPC OS2 (9/125um) duplex 1m
-54,12 zł
+Patchcord światłowodowy BKT SC/PC-ST/PC OM4 (50/125 um) duplex 5m
+93,91 zł
 zoom
 Ilość:
 Kup teraz
@@ -125,30 +115,41 @@ Patchcord światłowodowy BKT FC/APC-ST/UPC OS2 (9/125um) duplex 5m
 zoom
 Ilość:
 Kup teraz
-Konwerter Digitus Professional DN-82124 (gigabit - MM na SM, SC/SC)
-309,96 zł
+PLANET IGUP-2205AT (2xSFP, 2xRJ45, 802.3bt PoE++)
+1 165,15 zł
 zoom
 Gwarancja: 2 lata
 Ilość:
 Kup teraz
-Patchcord światłowodowy BKT ST/PC-ST/PC OM3 (50/125 um) duplex 2m
-66,05 zł
+PLANET GST-802S (zarządzalny, 10/100/1000Base-T do 1000Base-LX)
+493,53 zł
+zoom
+Gwarancja: 2 lata
+Ilość:
+Kup teraz
+Patchcord światłowodowy BKT LC/PC-ST/PC OM3 (50/125 um) duplex 1m
+60,05 zł
+zoom
+Ilość:
+Kup teraz
+Patchcord światłowodowy BKT LC/UPC-LC/UPC OS2 (9/125um) duplex 3m
+45,26 zł
 zoom
 Ilość:
 Kup teraz
 Ostatnio dodane produkty
 Producenci
 Ostatnio szukane
-MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 20KM 1GB/S 1310NM/1550NM GIGABIT ...
-26,21 zł
+MODUŁ ŚWIATŁOWODOWY SFP DO 2KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
+28,34 zł
 MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 3KM 1GB/S 1550NM/1310NM GIGABIT ...
+26,21 zł
+MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 20KM 1GB/S 1310NM/1550NM GIGABIT ...
 26,21 zł
 MODUŁ ŚWIATŁOWODOWY SFP DO 20KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
 31,17 zł
-MODUŁ ŚWIATŁOWODOWY SFP DO 10KM 1GB/S 1310NM LC/UPC GIGABIT SINGLE ...
-29,75 zł
-MODUŁ ŚWIATŁOWODOWY SFP BIDI DO 3KM 1GB/S 1310NM/1550NM GIGABIT ...
-24,80 zł
+MODUŁ SFP RJ45 ETH 1GB/S MIEDŹ GIGABIT 100M LANBERG
+55,26 zł
 Allied Telesis
 ATTE
 BKT-ELEKTRONIK
@@ -248,11 +249,11 @@ Kontakt
 Praca
 Statystyki:
 Ostatnia aktualizacja:
-2026-12-24
+2026-12-25
 W ofercie:
 - 602 produktów,
 - 18 producentów.
-Użytkownicy on-line: 12
+Użytkownicy on-line: 4
 Obserwuj produkty
 Najczęściej sprzedawane
 Najczęściej oglądane

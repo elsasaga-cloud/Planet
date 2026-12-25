@@ -1,4 +1,4 @@
-# SB-831 actelis.com · feed_auto · https://actelis.com/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-831 actelis.com · feed_auto · https://actelis.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Thu, 17 Dec 2026 13:29:00 +0000	Thank you for a great year together	https://actelis.com/thank-you-for-a-great-year-together/
 Thu, 17 Dec 2026 08:43:15 +0000	Major North American Railway Renews Software License and Support Agreement with Actelis Networks for Three Years	https://actelis.com/major-north-american-railway-renews-software-license-and-support-agreement/
 Thu, 03 Dec 2026 12:51:58 +0000	Actelis Networks Secures Two-Year Hardware and Software Support Contract for UK Motorways Network	https://actelis.com/actelis-networks-secures-two-year-contract-for-uk-motorways-network/

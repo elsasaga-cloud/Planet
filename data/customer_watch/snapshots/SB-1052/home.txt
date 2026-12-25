@@ -1,4 +1,4 @@
-# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1052 lan.hu · home · https://lan.hu/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 LAN Számítástecnikai Szolgáltató Kft.
 Ugrás a fő tartalomhoz
 Visszajelzés a kisegítő lehetőségekről
@@ -149,6 +149,17 @@ Előrendelhető _
 db
 Kosárba
 Részletek
+SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
+ÚJDONSÁG!
+Villámnézet
+Cikkszám: TA-PFTP010C6APU
+Ár:
+1.160 Ft + ÁFA
+(1.473 Ft)
+Előrendelhető _
+db
+Kosárba
+Részletek
 SFTP Cat6A patch kábel 5 m PUR DK-1644-A-PUR-050
 ÚJDONSÁG!
 Villámnézet
@@ -167,17 +178,6 @@ Cikkszám: TA-PFTP030C6APU
 Ár:
 2.710 Ft + ÁFA
 (3.442 Ft)
-Előrendelhető _
-db
-Kosárba
-Részletek
-SFTP Cat6A patch kábel 1 m PUR DK-1644-A-PUR-010
-ÚJDONSÁG!
-Villámnézet
-Cikkszám: TA-PFTP010C6APU
-Ár:
-1.160 Ft + ÁFA
-(1.473 Ft)
 Előrendelhető _
 db
 Kosárba

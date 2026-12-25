@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-11-22	https://www.ceragon.com/case-studies/partnering-with-codipro-to-bring-high-power-e-band-to-spain
 2026-11-25	https://www.ceragon.com/ip-50-platform
 2026-11-26	https://www.ceragon.com/blog/building-resilient-utility-networks-from-smart-grids-to-intelligent-operations
@@ -61,6 +61,7 @@
 2024-08-28	https://www.ceragon.com/blog/powered-up-solutions-connectivity-for-energy
 2025-12-07	https://www.ceragon.com/news/ceragon-wins-2.7m-managed-services-contract-with-colombian-mobile-operator-leveraging-network-digital-twin
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20n-assured-ww
+2026-12-25	https://www.ceragon.com/about-ceragon/careers/team-lead-rf-systems-46-37a
 2026-11-25	https://www.ceragon.com/blog/offshore-stabilized-connectivity
 2026-05-17	https://www.ceragon.com/blog/future-of-water-navigating-obstacles-with-utility-digital-transformation
 2026-06-04	https://www.ceragon.com/news/ceragon-networks-to-acquire-siklu-expanding-presence-with-private-networks-and-small-service-providers-in-north-america
@@ -74,7 +75,6 @@
 2025-12-07	https://www.ceragon.com/blog/covid-19-as-a-5g-test-case
 2022-05-10	https://www.ceragon.com/news/ceragon-selected-by-tim-brazil-to-participate-in-tip-5g-openran-trials
 2026-04-30	https://www.ceragon.com/blog/20gbps-wireless-connectivity-today
-2026-12-24	https://www.ceragon.com/about-ceragon/careers/sales-engineer-telecommunications-f5-f67
 2023-09-20	https://www.ceragon.com/blog/what-to-do-with-an-obsolete-network
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20lh-assured-ww
 2026-04-30	https://www.ceragon.com/blog/how-to-gain-1-2gps-capacity-with-existing-mw-spectrum
@@ -123,6 +123,6 @@
 2024-10-30	https://www.ceragon.com/blog/revolutionizing-broadcasting-with-private-5g-networks
 2026-05-04	https://www.ceragon.com/emea_partner_event26_agenda
 2026-04-16	https://www.ceragon.com/network-services/advisory-planning
-2026-12-24	https://www.ceragon.com/about-ceragon/careers/hw-board-design-engineer-6e-575
 2026-05-05	https://www.ceragon.com/news/ceragon-receives-approximately-86-million-in-orders-from-operators-in-india-year-to-date-reinforcing-2026-outlook
-2024-06-26	https://www
+2024-06-26	https://www.ceragon.com/blog/disaggregated-open-router-adoption-a-comprehensive-study
+2026-04-30	https://www.cera

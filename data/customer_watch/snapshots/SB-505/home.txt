@@ -1,4 +1,4 @@
-# SB-505 eso.co.th · home · https://www.eso.co.th/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-505 eso.co.th · home · https://www.eso.co.th/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 บริษัท อีเอสโอ เทค จำหน่ายและนำเข้าเซนเซอร์สำหรับอุตสาหกรรม
 เข้าสู่ระบบ
 สมัครสมาชิก
@@ -258,6 +258,10 @@ Sensors for cleanroom solutions | เซนเซอร์สำหรับห�
 ยกระดับประสิทธิภาพศูนย์ข้อมูลด้วยระบบปรับอากาศและเซนเซอร์อัจฉริยะ (Optimizing Air Conditioning Systems to Enhance Data Center Efficiency)
 ดูเพิ่มเติม
 กิจกรรมข่าวสาร
+อบรม PLC และ HMI WECON ฟรี รุ่นที่ 1 ชลบุรี | ESO TECH
+24 ธ.ค. 2569
+สมัครอบรม PLC และ HMI WECON ฟรี รุ่นที่ 1 วันที่ 28 มกราคม 2570 ที่ชลบุรี ฝึกเขียนโปรแกรม ออกแบบหน้าจอ HMI และสื่อสารผ่าน Modbus RTU บนชุดฝึกจริง รับ 4 กลุ่ม
+ดูเพิ่มเติม
 ESO TECH × WECON ประมวลภาพบรรยากาศงาน METALEX 2026
 24 พ.ย. 2569
 ประมวลภาพงาน METALEX 2026 จาก ESO TECH × WECON พร้อมไฮไลต์เทคโนโลยี PLC, HMI, Servo, Inverter และ Industrial IoT ณ BITEC บางนา
@@ -285,10 +289,6 @@ ESO TECH ร่วมกับ EASTWATER ถ่ายทอดความรู
 ESO TECH ร่วมงาน SMART MANUFACTURING 2026 ศรีราชา | Booth A09-A10
 13 ก.ย. 2569
 พบ ESO TECH ในงาน SMART MANUFACTURING 2026 วันที่ 2425 ก.ย. 2569 ณ Central Si Racha บูธ A09-A10 ชม Automation, Industrial IoT, Utility Monitoring, Sensors และ WECON Technology พร้อม Demo และกิจกรรมภายในงาน
-ดูเพิ่มเติม
-WECON Qualified Demo Program | สมัครทดลองใช้งาน WECON HMI ฟรี
-31 ก.ค. 2569
-สมัครเข้าร่วม WECON Qualified Demo Program เพื่อรับ WECON HMI รุ่น IN1073 ไปทดลองใช้งานในโครงการจริง พร้อมการสนับสนุนด้านเทคนิคจากทีมวิศวกร ESO TECH
 ดูเพิ่มเติม
 SITE LINKS
 หน้าหลัก
@@ -318,11 +318,11 @@ Tel : 097-253-2728 , 097-279-5125 , 097-275-2279
 E-mail : info@eso.co.th , chonburi@eso.co.th , sales@eso.co.th
 © Copyright 2021 eso.co.th All Rights Reserved.
 ผู้เข้าชมทั้งหมด
-2,781,224
+2,785,406
 ผู้เข้าชมวันนี้
-3,095
+1,953
 ผู้เข้าชมขณะนี้
-130
+258
 Powered by
 MakeWebEasy.com
 เว็บไซต์นี้มีการใช้งานคุกกี้ เพื่อเพิ่มประสิทธิภาพและประสบการณ์ที่ดีในการใช้งานเว็บไซต์ของท่าน ท่านสามารถอ่านรายละเอียดเพิ่มเติมได้ที่ นโยบายความเป็นส่วนตัว

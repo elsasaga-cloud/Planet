@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1062 odoo.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCkQPikELWZFLgQNHd73jkdg · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-22T11:07:48+00:00	Webinar - Produzione in Odoo: scopriamola insieme!	https://www.youtube.com/watch?v=Xe2GAstRx_Y
 2026-12-22T11:00:26+00:00	Webinar - Dal caos al controllo totale: gestisci il tuo magazzino con Odoo	https://www.youtube.com/watch?v=rAIVmgtCWBk
 2026-12-21T09:54:03+00:00	Webinaire Industrie - Logistique tierce partie	https://www.youtube.com/watch?v=6j2m63O_fho

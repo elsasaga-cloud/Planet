@@ -1,4 +1,4 @@
-# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-836 fiberworks.no · feed_auto · https://www.fiberworks.no/WebPages/produkt/rss.aspx · fetched 2026-12-25T09:14:02Z · HTTP 200
 23.12.2026 10.16.50	VeEX FX150+ OTDR QUAD SM/MM 27-38dB	https://www.fiberworks.no/veex/vx-fx150-quad-38db-3/veex-fx150-plus--otdr-quad-sm-mm-27-38db-wifi-bluetooth-v-scout-sc-upc-froc
 23.12.2026 09.12.48	Patch MM MPO/PC8(f)/(f), pol. B, 50 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-50/patch-mm-mpo-pc8f-f-pol-dot--b-50-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite
 23.12.2026 09.12.01	Patch MM MPO/PC8(f)/(f), pol. B, 40 m	https://www.fiberworks.no/fiberworks-as/p-om4-m3m-a8fbm8f-40/patch-mm-mpo-pc8f-f-pol-dot--b-40-m-50-om4-bif-base-8-%c3%b83mm-e-dot-fiolett-elite

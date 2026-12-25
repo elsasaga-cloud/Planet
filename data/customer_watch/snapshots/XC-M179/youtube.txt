@@ -1,4 +1,4 @@
-# XC-M179 LC Automation Ltd · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCY83DodreUgnq_VXuSgCsIA · fetched 2026-12-24T09:00:42Z · HTTP 200
+# XC-M179 LC Automation Ltd · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCY83DodreUgnq_VXuSgCsIA · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-15T10:01:33+00:00	Automating the Aerospace Supply Chain | Directors Cut Event 2026	https://www.youtube.com/watch?v=rc9V2Mwx-8o
 2026-03-24T11:52:52+00:00	Build Better Machines - Technical Deep Dive Event with Mitsubishi Electric	https://www.youtube.com/watch?v=tQzPldB6dfE
 2026-03-03T08:57:05+00:00	Build Better Machines Exclusive Technical Deep Dive Event - 17th March	https://www.youtube.com/watch?v=UorituIhy5s

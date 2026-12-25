@@ -1,9 +1,9 @@
-# SB-782 simpleuk.com · sitemap · https://www.simpleuk.com/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
-2026-12-23	https://www.simpleuk.com/
-2026-12-23	https://www.simpleuk.com/search
-2026-12-23	https://www.simpleuk.com/contactus
-2026-12-23	https://www.simpleuk.com/news
-2026-12-23	https://www.simpleuk.com/blog
+# SB-782 simpleuk.com · sitemap · https://www.simpleuk.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+2026-12-25	https://www.simpleuk.com/
+2026-12-25	https://www.simpleuk.com/search
+2026-12-25	https://www.simpleuk.com/contactus
+2026-12-25	https://www.simpleuk.com/news
+2026-12-25	https://www.simpleuk.com/blog
 2024-10-02	https://www.simpleuk.com/cables
 2024-10-02	https://www.simpleuk.com/active-optical-cables
 2025-04-07	https://www.simpleuk.com/sfp-10g-dac

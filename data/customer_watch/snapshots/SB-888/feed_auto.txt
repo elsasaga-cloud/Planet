@@ -1,4 +1,4 @@
-# SB-888 stordis.com · feed_auto · https://stordis.com/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-888 stordis.com · feed_auto · https://stordis.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Tue, 22 Dec 2026 12:48:31 +0000	OcNOS 7.1: What’s New for Data Center, WAN and AI Fabrics	https://stordis.com/ocnos-7-1-whats-new/
 Tue, 22 Dec 2026 09:07:50 +0000	Open Networking for AI: 7 Takeaways from Our ScaleUp Workshop	https://stordis.com/open-networking-for-ai-scaleup/
 Fri, 13 Nov 2026 13:52:03 +0000	LPO Transceivers: New Switch2Open 800G and 1.6T Modules	https://stordis.com/lpo-transceivers/

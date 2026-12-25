@@ -1,4 +1,4 @@
-# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# PB-061 Elctron E-commerce Partners Sp. z o.o.（CTR / ctr.pl） · home · https://ctr.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 CTR — sklep internetowy z monitoringiem CCTV: kamery IP, rejestratory, alarmy
 Uwaga! To nie jest oficjalna strona CTR.
 Nasz sklep działa wyłącznie pod adresem . Ta strona się pod nas podszywa.
@@ -6,33 +6,33 @@ Nie loguj się, nie podawaj danych i nie płać na tej stronie. Przejdź do praw
 Darmowa dostawa od 499 zł · wysyłka do 24 h od skompletowania zamówienia Kontakt Pomoc i FAQ O nas
 Szukaj 504 500 007 Pn–Pt –Zaloguj się Ulubione Porównaj 0 Koszyk 0
 Wszystkie kategorie
-Monitoring IP 5099 › Monitoring IP
-Zobacz wszystko (5099)
-Kamery IP Kamery IP zewnętrzne 2636
+Monitoring IP 4609 › Monitoring IP
+Zobacz wszystko (4609)
+Kamery IP Kamery IP zewnętrzne 2620
 Kamery IP PTZ 488
-Kamery samochodowe 70
+Kamery samochodowe 67
 Kamery IP fisheye 46
-Kamery IP mini/ukryte 93
+Kamery IP mini/ukryte 94
 Kamery IP wewnętrzne 740
-Kamery IP wandaloodporne 1033
-Rejestratory NVR AI 233
-PoE: tak 264
-PoE: Bez PoE 917
-Kanały: 4 107
-Kanały: 8 150
-Kanały: 16 195
+Kamery IP wandaloodporne 1024
+Rejestratory NVR AI 227
+PoE: tak 253
+PoE: Bez PoE 250
+Kanały: 4 83
+Kanały: 8 114
+Kanały: 16 134
 Switche PoE / Sieć Typ: zarządzalny 145
 Typ: niezarządzalny 142
 Typ: przemysłowe 77
 Prędkość: Fast Ethernet 97
 Prędkość: Gigabit 221
 Porty: 4 44
-Oprogramowanie IP Dahua software 30
-BOSCH software 578
-Hanwha Vision software 17
-Mirasys software 37
-Zestawy monitoringu 198 › Zestawy monitoringu
-Zobacz wszystko (198)
+Oprogramowanie IP Dahua software 20
+BOSCH software 224
+Hanwha Vision software 21
+Mirasys software 18
+Zestawy monitoringu 182 › Zestawy monitoringu
+Zobacz wszystko (182)
 Zestawy monitoringu IP Ilość kamer: 4 36
 Ilość kamer: 8 23
 Ilość kamer: 16 20
@@ -43,8 +43,8 @@ Zestawy monitoringu analogowego Standard: AHD 32
 Ilość kamer: 4 22
 Ilość kamer: 8 24
 Zestawy monitoringu Wi-Fi 3 produktów
-Monitoring analogowy 902 › Monitoring analogowy
-Zobacz wszystko (902)
+Monitoring analogowy 899 › Monitoring analogowy
+Zobacz wszystko (899)
 Rejestratory DVR/XVR Hybryda: analog+IP 177
 Ilość kanałów: 16-kanałowy 105
 Ilość kanałów: 32-kanałowy 28
@@ -53,9 +53,9 @@ Ilość kanałów: 8-kanałowy 79
 Kamery analogowe (4w1 / AHD / TVI / CVI) Kamery analogowe zewnętrzne 594
 Kamery analogowe wewnętrzne 79
 Kamery analogowe PTZ 47
-Alarmy 629 › Alarmy
-Zobacz wszystko (629)
-Czujki alarmowe Czujki PIR 78
+Alarmy 626 › Alarmy
+Zobacz wszystko (626)
+Czujki alarmowe Czujki PIR 77
 Czujki dualne 31
 Czujki dymu 17
 Czujki czadu 1
@@ -71,28 +71,28 @@ Czujki bezprzewodowe 50
 Sygnalizatory bezprzewodowe 6
 Piloty / breloki 29
 Sygnalizatory Sygnalizatory wewnętrzne 15
-Sygnalizatory zewnętrzne 38
-Sygnalizatory optyczno-akustyczne 41
+Sygnalizatory zewnętrzne 37
+Sygnalizatory optyczno-akustyczne 40
 Sygnalizatory optyczne 1
 Sygnalizatory akustyczne 6
 Moduły komunikacyjne Moduły GSM/LTE 36
 Moduły Ethernet 34
 Moduły Wi-Fi 34
-Powiadamianie / monitoring alarmów 79
-Manipulatory / klawiatury Manipulatory LCD 58
+Powiadamianie / monitoring alarmów 77
+Manipulatory / klawiatury Manipulatory LCD 57
 Manipulatory LED 31
 Manipulatory dotykowe 34
 Centrale alarmowe Centrale do domu 35
 Centrale do firmy 24
 Moduły i akcesoria do central alarmowych 27 produktów
-Wideodomofony i kontrola dostępu 967 › Wideodomofony i kontrola dostępu
-Zobacz wszystko (967)
-Kontrola dostępu Kontrolery dostępu 322
-Czytniki kart / breloków 240
-Karty / breloki / identyfikatory 101
+Wideodomofony i kontrola dostępu 934 › Wideodomofony i kontrola dostępu
+Zobacz wszystko (934)
+Kontrola dostępu Kontrolery dostępu 289
+Czytniki kart / breloków 224
+Karty / breloki / identyfikatory 100
 Przyciski wyjścia 21
 Zamki i zwory 51
-Akcesoria SKD 253
+Akcesoria SKD 237
 Wideodomofony IP/Wi-Fi Stacje bramowe 93
 Monitory wewnętrzne 55
 Zestawy wideodomofonowe IP 25
@@ -103,8 +103,8 @@ Wideodomofony 2-żyłowe Zestawy 2-żyłowe 23
 Monitory 2-żyłowe 26
 Stacje bramowe 2-żyłowe 16
 Akcesoria do wideodomofonów 17 produktów
-Akcesoria 2921 › Akcesoria
-Zobacz wszystko (2921)
+Akcesoria 2929 › Akcesoria
+Zobacz wszystko (2929)
 Okablowanie Kable HDMI i VGA 11
 Kable światłowodowe 10
 Przedłużacze do kamer mobilnych 7
@@ -141,26 +141,26 @@ Monitory CCTV 24/7 62
 Monitory HDMI/VGA 112
 Dyski do monitoringu Dyski HDD CCTV 51
 Dyski HDD do NVR/DVR 119
-Dyski do NAS / archiwizacji 72
+Dyski do NAS / archiwizacji 79
 Karty pamięci microSD 18
 Szafy RACK Szafy RACK wiszące 103
 Szafy RACK stojące 157
 Półki / organizery / patch panele 106
 Systemy konferencyjne 86 produktów
 Transmisja bezprzewodowa wideo 64 produktów
-Obiektywy 59 produktów
+Obiektywy 60 produktów
 Oświetlacze podczerwieni 42 produktów
 Rozszerzenia gwarancji i usługi serwisowe 24 produktów
 Głośniki i nagłośnienie IP 23 produktów
 Konwertery światłowodowe 19 produktów
 Routery i punkty dostępowe 18 produktów
+Klawiatury sterujące 16 produktów
 Moduły i akcesoria do rejestratorów 15 produktów
-Klawiatury sterujące 15 produktów
 Akcesoria do szlabanów 14 produktów
 Moduły SFP 12 produktów
 Atrapy kamer 10 produktów
 Testery CCTV 8 produktów
-Akcesoria pozostałe 377 produktów
+Akcesoria pozostałe 378 produktów
 Marki › Marki
 Zobacz wszystkich producentów
 A
@@ -255,26 +255,26 @@ Nie wiesz, co wybrać? Zadzwoń lub napisz do doradcy.
 ✓ Sprawdzone marki Hikvision · Dahua · BCS · Axis
 ✓ Darmowa dostawa od 499 zł
 Kategorie
-Monitoring IP 5099 produktów
+Monitoring IP 4609 produktów
 Kamery IP
 Rejestratory NVR
 Oprogramowanie IP
-Zestawy monitoringu 198 produktów
+Zestawy monitoringu 182 produktów
 Zestawy monitoringu IP
 Zestawy monitoringu analogowego
 Zestawy monitoringu Wi-Fi
-Monitoring analogowy 902 produktów
+Monitoring analogowy 899 produktów
 Kamery analogowe (4w1 / AHD / TVI / CVI)
 Rejestratory DVR/XVR
-Alarmy 629 produktów
+Alarmy 626 produktów
 Czujki alarmowe
 Moduły komunikacyjne
 Alarmy bezprzewodowe
-Wideodomofony i kontrola dostępu 967 produktów
+Wideodomofony i kontrola dostępu 934 produktów
 Kontrola dostępu
 Wideodomofony IP/Wi-Fi
 Elektrozaczepy / zwory
-Akcesoria 2921 produktów
+Akcesoria 2929 produktów
 Montaż (uchwyty / puszki / obudowy)
 Zasilanie CCTV
 Akcesoria pozostałe
@@ -503,4 +503,4 @@ Czy wystawiacie faktury VAT dla firm? Tak, fakturę VAT wystawiamy do każdego z
 Faktura VAT
 Czy mogę zwrócić zakupiony sprzęt? Tak. Konsument może odstąpić od umowy w ciągu 14 dni od otrzymania towaru bez podawania przyczyny. Procedurę zwrotu i reklamacji opisujemy na stronie Reklamacje i zwroty.
 Reklamacje i zwroty
-Czy zajmujecie się 
+Czy zajmujecie się t

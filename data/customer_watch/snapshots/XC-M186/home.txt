@@ -1,4 +1,4 @@
-# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-24T09:00:42Z · HTTP 200
+# XC-M186 SmartSD B.V. · home · https://smartsd.com/en · fetched 2026-12-25T09:14:02Z · HTTP 200
 SmartSD is a Security distributor - SmartSD
 My SmartSD
 Menu
@@ -1124,6 +1124,7 @@ Cabinets & brackets
 Ajax
 Aritech
 Axis Communications
+Bosch Fire
 Bysecur
 ComNet
 Digitus

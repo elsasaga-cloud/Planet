@@ -1,12 +1,12 @@
-# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-744 commandonetworks.com · telegram · https://t.me/s/commandonetworks · fetched 2026-12-25T09:14:02Z · HTTP 200
 COMMANDO Networks – Telegram
 COMMANDO Networks
 @commandonetworks
-308 subscribers
+307 subscribers
 1.11K photos
 23 videos
 17 files
-373 links
+374 links
 New Launches, Offers, Promos, Discounts, Videos, Real Images, Marketing Materials and more...
 Download Telegram
 About
@@ -15,32 +15,7 @@ Apps
 Platform
 Join
 COMMANDO Networks
-308 subscribers
-COMMANDO Networks
-COMMANDO AIRY WIRELESS 🛜
-Powerful. Stable. Longer Wireless Transmission.
-INDOOR AP
-AIRY-AP1200
-AIRY-AP1500AX
-AIRY-AP3000AX
-AIRY-AP5000MB
-https://www.commandonetworks.com/catalog/wireless_indoor-ap
-OUTDOOR AP
-AIRY-APO1200
-AIRY-APO3000AX
-AIRY-APO3600MB
-AIRY-APO3000MAX
-https://www.commandonetworks.com/catalog/wireless_outdoor-ap
-WIRELESS BRIDGE
-AIRY-WB300-1K
-AIRY-WB900-3K
-AIRY-WB900-5K
-AIRY-WB900P-5K
-AIRY-WB900-8K
-https://www.commandonetworks.com/catalog/wireless_wireless-bridge
-Please open Telegram to view this post
-VIEW IN TELEGRAM
-65 views
+307 subscribers
 COMMANDO Networks
 AIRY-AP1200
 COMMANDO AirY 1200Mbps, 802.11ac Wave 2 MU-MIMO, Access Point
@@ -168,7 +143,7 @@ HIGHLIGHTS:
 • High-Gain External Dual-Band Waterproof Antennas (5dBi)
 • Industrial-Grade Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-APO3600MB
-27 views
+29 views
 COMMANDO Networks
 AIRY-WB300-1K
 COMMANDO AirY 300Mbps, 2.4GHz, 6dBi, 802.11n, P2P/P2MP, 1KM Wireless Bridge
@@ -248,7 +223,7 @@ HIGHLIGHTS:
 • Intelligent Channel Analysis with Automatic Optimal Channel Selection
 • IP65-Rated Outdoor Design with ESD & Surge Protection
 https://www.commandonetworks.com/wireless/AIRY-WB900-8K
-96 views
+97 views
 COMMANDO Networks
 COMMANDO IS TEC/MTCTE CERTIFIED! 🏆
 COMMANDO is TEC/MTCTE Certified — _ Compliant with Indian Telecom Regulatory Requirements _ — headquartered in Mumbai, INDIA and distribution centers in multiple countries.
@@ -287,4 +262,13 @@ COMMANDO Marshall C3500 24x10G SFP+, 2x40G QSFP+, AC+DC, L3+ Fiber Routing Switc
 C3500-24X-2C
 COMMANDO Marshall C3500 24x10G SFP+, 2x100G QSFP28, AC+DC, L3+ Fiber Routing Switch
 Explore:
-https://www.commandonetworks.com/catalog/swi
+https://www.commandonetworks.com/catalog/switches
+Channel Partners:
+https://www.commandonetworks.com/partners/partner_locator
+71 views
+COMMANDO Networks
+YOUR NETWORK. ONE PLATFORM. TOTAL CONTROL. 🥇
+Meet SoldierX AI NMS by COMMANDO — AI-powered, on-premises network management that turns complex infrastructure into actionable insights, helping your IT team detect issues sooner, troubleshoot faster, and stay in control.
+AI INTELLIGENCE — Predict. Detect. Diagnose.
+Establish network baselines, uncover anomalies, identify link issues, and accelerate failure analysis.
+DEVICE VISIBILITY — Every Device. Every

@@ -1,4 +1,4 @@
-# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-2078 zebeye.com · home · https://zebronics.com/collections/cctv · fetched 2026-12-25T09:14:02Z · HTTP 200
 CCTV & Surveillance
 Skip to content
 Menu
@@ -152,6 +152,7 @@ View all
 Laptop Accessories
 AC Adapter
 Cooling Pads / Stands / Table
+Laptop Display Screens
 Type C Multiport Adapter
 USB Device
 USB Hubs
@@ -410,6 +411,7 @@ View all
 Laptop Accessories
 AC Adapter
 Cooling Pads / Stands / Table
+Laptop Display Screens
 Type C Multiport Adapter
 USB Device
 USB Hubs
@@ -508,7 +510,7 @@ Electric Rim Lock (1)
 EM Lock (1)
 Exit Button (3)
 Fish Eye Camera (1)
-HD Bullet (2)
+HD Bullet (4)
 HD Dome (8)
 Indoor Power Supply (11)
 IP Bullet (1)
@@ -555,7 +557,7 @@ Electric Rim Lock (1)
 EM Lock (1)
 Exit Button (3)
 Fish Eye Camera (1)
-HD Bullet (2)
+HD Bullet (4)
 HD Dome (8)
 Indoor Power Supply (11)
 IP Bullet (1)
@@ -579,11 +581,18 @@ Black
 Gray
 White
 Yellow
-97 products
+99 products
 *">
 Zeb Smart Cam 100
 Sale price ₹ 2,499.00
 Smart WiFi Cameras Smart WiFi | 2-way audio | Night Vision | 5 Meter IR Range
+ZIPC-3BN32-WF
+Sale price ₹ 10,499.00
+HD Bullet 3MP | Up to 30 meter* | Dual Light (IR + White) | 256GB (Max.)
+New
+ZIPC-3BN32-4G
+Sale price ₹ 11,799.00
+HD Bullet 3MP | Up to 30 meter* | Dual Light (IR + White) | 256GB (Max.)
 Zeb PA125A
 Sale price ₹ 1,699.00
 CCTV Power Adapter DC 12V | 55W | Barrel pin | Overload protection
@@ -654,12 +663,6 @@ HD Dome 2MP | Night Vision | Flicker Adjust | Upto 15M range
 Zeb HDTVI MSB2
 Sale price ₹ 3,899.00
 HD Dome 30M IR Range(Max.) | IP67 | Low Illumination | 5 Mega pixels
-Zeb C4PCAT6CCA-305M1-(Prime)
-Sale price ₹ 6,299.00
-CAT 6 Cables CAT 6 | 305 meter | PVC Insulation | CCA
-Zeb C4PCAT6CCA-100M1-Prime
-Sale price ₹ 2,199.00
-CAT 6 Cables CAT 6 | 100 meter | UTP | PVC Insulation
 1 / 5
 Explore Collections
 Speakers

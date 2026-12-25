@@ -1,4 +1,4 @@
-# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1078 solimedia.net · home · https://solimedia.net/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Solimedia: The Best Deals on Mikrotik and Grandstream
 Skip to content
 Search ×
@@ -171,15 +171,15 @@ Register an account
 click here to Register
 Featured Products
 Quick View
-RB4011iGS+RM
-$ 307.42 CAD
-Sale!
-Quick View
-CRS309-1G-8S+IN
-$ 397.58 Original price was: $397.58. $ 339.93 Current price is: $339.93. CAD
-Quick View
 hEX S (2025)
 $ 101.98 CAD
+Quick View
+GWN7661
+$ 130.06 CAD
+Out of stock
+Quick View
+Chateau 5G R17 ax
+$ 721.25 CAD
 Quick View
 ROSE Data server (RDS)
 $ 2,882.06 CAD

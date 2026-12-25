@@ -1,4 +1,4 @@
-# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1068 rbline.pl · home · https://rbline.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Komponenty sieciowe, systemy UPS, kamery IP - rbline.pl
 Realizacja zamówień: 796 224 537
 Oferty i wyceny: 502 177 440 / 571 033 282 (pn–pt 8–16)
@@ -150,6 +150,7 @@ Przyciski otwarcia drzwi
 Tagi
 Zabezpieczenia mechaniczne
 Zamki szyfrowe
+Lokalizatory GPS
 Oświetlenie i elektroinstalacja
 Oświetlenie
 Materiały instalacyjne
@@ -468,6 +469,4 @@ Dodaj do koszyka
 Nowy
 Ostatnie sztuki w magazynie
 Kontrola dostępu
-KONTROLER DOSTĘPU Z ROZPOZNAWANIEM TWARZY DS-K1T344MBWX-QRE1 Hikvision
-Hikvision
-
+KONTROLER DOSTĘPU Z ROZPOZNAWANIEM TWARZY DS-K1T344MBWX-QRE1 Hik

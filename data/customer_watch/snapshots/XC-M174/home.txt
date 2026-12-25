@@ -1,4 +1,4 @@
-# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# XC-M174 Control Technologies UK Ltd · home · https://controltech.uk.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Control Technologies UK | Webshop
 Skip to content 🎓 The CT-UK Academy is LIVE! Our first specialist course, CAN Physical Layer, is now available. Develop your CAN expertise. Explore now →
 Menu
@@ -635,23 +635,23 @@ Training & knowledge CT-UK Academy
 View More Brands
 Explore all PEAK products
 PCAN-USB XL
-Regular price $684.00 (Excl VAT)
+Regular price $683.00 (Excl VAT)
 PCAN-MicroMod FD
 Regular price $171.00 (Excl VAT)
 PCAN-USB Adapter
 From $275.00 (Excl VAT)
 Explore all Teltonika products
 FMC650
-Regular price $214.00 (Excl VAT)
+Regular price $213.00 (Excl VAT)
 FMC225
 Regular price $138.00 (Excl VAT)
 FMB204
 Regular price $89.00 (Excl VAT)
 Explore all CSS Electronics products
 CANsub
-From $541.00 (Excl VAT)
+From $540.00 (Excl VAT)
 CANedge3: 2x CAN Bus Data Logger (SD + 3G/4G + GPS/IMU)
-From $930.00 (Excl VAT)
+From $929.00 (Excl VAT)
 CANedge2: 2x CAN Bus Data Logger (SD + WiFi + GPS/IMU)
 From $906.00 (Excl VAT)
 Explore all Topcon products
@@ -663,7 +663,7 @@ Explore all
 PCAN-USB Adapter
 From $275.00 (Excl VAT)
 PCAN-Explorer 6
-Regular price $740.00 (Excl VAT)
+Regular price $739.00 (Excl VAT)
 PCAN Repeater DR
 Regular price $340.00 (Excl VAT)
 PCAN-Explorer 7

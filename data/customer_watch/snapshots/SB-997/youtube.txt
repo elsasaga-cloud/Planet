@@ -1,4 +1,4 @@
-# SB-997 agmultivision.it · youtube · https://www.youtube.com/user/AGMULTIVISION · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-997 agmultivision.it · youtube · https://www.youtube.com/user/AGMULTIVISION · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-23T10:42:25+00:00	05 - PureLink Control DS - Vista Testo Input Selezione Immagini	https://www.youtube.com/watch?v=Cw8UtSfSK8w
 2026-12-23T10:42:21+00:00	04 - PureLink Control DS - Design Logico Connetti Tasti a Comandi	https://www.youtube.com/watch?v=qxo0gWkmY_Q
 2026-12-23T10:42:17+00:00	03 - PureLink Control DS - Generazione e Design Interfaccia Utente	https://www.youtube.com/watch?v=OJjiAp2jqz8

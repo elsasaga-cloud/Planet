@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -14,59 +14,54 @@ SYSCOM — Mayorista Tecnológico B2B en México: Videovigilancia, Redes IT, Rad
 Para Ti Lo más vendido Nuevos Demos Noticias Especiales Eventos Blog Caja Abierta Soporte
 Noticias
 Ver todas
-Rafael Ceniceros @ rafael.ceniceros · 12h
+Yohana Valenzuela @ yohana.valenzuela · 8h
+El jardín ya tiene su pinito de Navidad y nadie nota que también es una bocina.
+La DS-QAE0730G1-V/G de Hikvision va en verde para perderse entre la hojarasca: 30 W sobre línea de 100 V, altavoz de 5", 108 dB de SPL y 50 Hz a 16 kHz. Suena en todo el jardín sin romper el paisaje.
+Conoce la bocina de jardín verde syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 10h
+El audio de una cámara no sirve si solo graba el viento del patio. La DS-2CD2047G3-LI2UY de Hikvision lleva dos micrófonos integrados y detección de audio inteligente, sin micrófono externo ni canal aparte.
+Bala IP 4 MP ColorVu 3.0, lente 2.8 mm F1.0, Dual Light 40 m IR + 40 m luz blanca, AcuSense 3.0, WDR 130 dB, IP67.
+Conoce la bala ColorVu con audio dual syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 14h
+Llega el paquete y no estás. Desde Hik-Connect aprietas el botón y hablas con quien está en la puerta: la DS-2CE78K0T-LTS de Hikvision trae micrófono y bocina integrados, sin equipo de audio aparte.
+Turret TurboHD 3K (5 MP), lente 2.8 mm, Dual Light 40 m IR EXIR + 40 m luz blanca, IP67.
+Conoce el turret con audio de dos vías syscom.mx
+Alberto Márquez @ amarquez · 14h
+El celular marca cuatro barras en el patio y una en el sótano del estacionamiento. Ahí la red se cae a 3G o 2G y ninguna app de datos aguanta el ritmo.
+Los kits weBoost para vehículo son tribanda, B5 (850 MHz), B2 (1900 MHz) y B4/66 (2100 MHz): devuelven 4G LTE y llamadas firmes en carretera y en la ciudad. Feliz Noche Buena y un próspero 2027 les desea weBoost.
+Lee la nota completa syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 17h
+Dejar luz blanca encendida toda la noche en un perímetro largo no siempre es viable, pero tampoco quieres perder el color cuando alguien entra.
+La DS-2CD2T47G3-LIY de Hikvision (4 MP, lente 4 mm F1.0) opera en IR hasta 60 m y activa luz blanca al detectar personas o vehículos con AcuSense 3.0. Suma WDR 130 dB, PoE 802.3af, IP67 y NEMA 4X.
+Conoce la bala ColorVu 3.0 de 4 MP syscom.mx 2
+Victor Vega @ victor.vega · 17h
+Llevar una lectora hasta una caseta o portón sin abrir zanja es posible con el kit WIE01 de YONUSA.
+Incluye módulo maestro y esclavo con enlace cifrado en 915 MHz hasta 1.6 km. Maneja protocolo Wiegand de 8, 26 y 34 bits, 2 relevadores de contacto seco, función TEST y operación de -40 a 85 °C, con fuentes de 12 Vcc y antenas omnidireccionales incluidas.
+Conoce el kit inalámbrico WIE01 syscom.mx 1
+Leopoldo Barragan @ leopoldo.barragan · 18h
+Cuando un tiro exterior ya supera lo que aguanta el calibre 14, bajar la caída se vuelve prioridad.
+El EP1202EXT/500 de EPCOM ProAudio entrega 152 m (500 ft) en 2x12 AWG 100% cobre, forro negro de 8.6 mm con cinta protectora contra humedad y rip-cord para enterrado directo. Opera de -20 a 75 °C y hasta 300 V, listo para audio, control de acceso y automatización.
+Explora el cable 12 AWG exterior syscom.mx
+Rafael Ceniceros @ rafael.ceniceros · 1d
 Muchos instalan un UCM solo para llamadas y dejan fuera las apps que ya incluye el IP PBX.
 En la GS Live Session "Tu UCM es más que un conmutador: conecta, administra y comunica" veremos cómo aprovecharlas, incluyendo Wave, para conectar y administrar mejor. Jueves 21 de enero de 2027, a hrs (CDMX).
-Regístrate a la GS Live Session us06web.zoom.us
-Gregorio Torres @ alberto.torres · 15h
+Regístrate a la GS Live Session us06web.zoom.us 1
+Gregorio Torres @ alberto.torres · 1d
 Hay una sala de juntas que escucha a 12 metros, sigue a quien habla y no pide una sola caja externa. Acaba de llegar stock.
 MeetingBoard Pro de Yealink (65", 75" y 86") junta triple cámara Sony de 50 MP (zoom híbrido 16X), 16 micrófonos con IA, pizarra 4K de 21 ms y Android 13. Certificada para Teams Rooms, Zoom Rooms y modo general.
 Explora la serie MeetingBoard Pro syscom.mx 1
-Julio Gonzalez @ julio.alejandro.gonzalez · 15h
+Julio Gonzalez @ julio.alejandro.gonzalez · 1d
 Climatización, energía y sensores no tienen por qué vivir en tres sistemas separados.
 Con Honeywell BMS integras el edificio sobre Niagara 4: el controlador IoT JACE 9000 enlaza subredes por doble Ethernet Gigabit y RS-485, y los termostatos TC500A-N suman BACnet IP sobre Wi-Fi, MS/TP y bus Sylk.
 Explora la línea Honeywell BMS syscom.mx 1
-Jorge Saad @ josaad · 16h
-Todo empezó preguntándole a chatbots cómo hacer algo; hoy un agente AI ya entra a los equipos y lo hace por ti.
-Escribí un artículo práctico sobre cómo integradores están usando agentes (Muse en la nube, Hermes por Telegram, OpenCode y Claude Code) para programar y monitorear múltiples sitios vía túneles, plataformas nube y webhooks, y cómo conectarlos hoy mismo al MCP de SYSCOM.
-Leer artículo en el Blog syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 17h
-El proyector cuelga del techo. El HDMI se queda abajo.
-El TP-580R de Kramer recibe 4K@60 (4:2:0) por un solo CAT hasta 40 m (130 ft), y Full HD hasta 70 m (230 ft). RS-232 e IR bidireccionales viajan en el mismo cable, con I-EDIDPro para que la fuente no pierda la señal. Gabinete DigiTOOLS de aluminio, sin ventilador.
-Conoce el receptor TP-580R syscom.mx
-Victor Vega @ victor.vega · 17h
-Tinaco lleno en automático, con la bomba a 1 km y sin tender un cable.
-El EIL1K0V1 de YONUSA enlaza el flotador del tanque con el arranque de la bomba por RF en 915 MHz: inalámbrico, hasta 1 km línea de vista. Relevador de 16 A (50 A inrush) para bombas de hasta 1 HP, respuesta en 1 s, gabinete IP55. Admite panel solar opcional. Requiere flotador eléctrico.
-Conoce el electronivel EIL1K0V1 syscom.mx
-Daniel Carmona @ daniel.carmona · 17h
-El viento mueve la malla toda la noche. El cable aprende a ignorarlo.
-El IRONCLAD IROC-2Z-1000-V2 cubre 610 m (2,000 ft) en 2 zonas independientes con autocalibración climática y triple filtrado algorítmico. Se ajusta por software desde la LPU400: sin potenciómetros ni calibración en campo.
-Conoce el IRONCLAD de 2 zonas syscom.mx 2
-Adrian Chavira @ adrian.chavira · 1d
-El auricular que no te tapa el oído
-El Fanvil DH401B es un auricular open-ear de 13.6 gramos con gancho: deja libre el oído y no aísla del entorno. Bluetooth 5.4 multipunto para alternar entre PC y celular, doble micrófono con cancelación de ruido por IA, 5 horas de conversación y hasta 23 con el estuche de carga USB-C. Alcance de 10 m.
-Conoce el auricular Fanvil DH401B syscom.mx 2
-Leopoldo Barragan @ leopoldo.barragan · 1d
-El HDMI pasivo no llega a 15 metros. Este sí.
-El CA-HM-50 de Kramer es cable HDMI activo de 15.2 m (50 ft): 18 Gbps, 4K@60 (4:4:4), HDR y HDCP 2.2, con ecualización integrada que se alimenta desde la propia fuente HDMI. Conector K-Lock de 15 lbs y UL CL3/FT4 para tendido oculto en pared.
-Conoce el cable HDMI activo de 50 ft syscom.mx 3
-Victor Vega @ victor.vega · 2d
-El panel avisa. La cámara confirma.
-El M2M-HUB-LAN se cuelga del comunicador MN01-LTE-M por Micro-USB y le suma Wi-Fi 2.4 GHz y Ethernet como redundancia donde la señal celular no alcanza. Admite hasta 200 cámaras ONVIF: ligas zonas a cámaras y la central ve el snapshot antes y después de la alarma, en RControl.
-Conoce el hub M2M-HUB-LAN syscom.mx 3
 Ver todas las noticias
 Eventos
 Ver todos
-En línea 52 Presencial 73 Ciudad de México 19 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Telecomunicaciones 84 Videovigilancia y Seguridad 40 Desarrollo Profesional 39
+En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 83 Videovigilancia y Seguridad 40 Desarrollo Profesional 38
 3 y 4 de marzo de 2027
 Centro Banamex, CDMX
 Entrada gratuita
 Regístrate gratis Certificación
-Negociación Estratégica
-24 diciembre
-En Línea
-a  (Hora del Centro GMT-6)
-Certificación
 Documentación de procesos con IA (chatGPT/CLAUDE/Gemini): del flujo al procedimiento escrito de forma rápida y sencilla
 29 diciembre
 En Línea
@@ -111,13 +106,15 @@ Nunca dejes a tus clientes sin Internet: Balanceo de Cargas y Failover con Ruiji
 08 enero
 En Línea
 -  (CDMX)
+Certificación
+De Vendedor a Asesor Estratégico.
+09 enero
+En Línea
+a  (Hora del Centro GMT-6)
 Eventos y Certificaciones
 Ver todos
-En línea 52 Presencial 73 Ciudad de México 19 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Telecomunicaciones 84 Videovigilancia y Seguridad 40 Desarrollo Profesional 39 Energía y Climatización 16 Expos y Eventos 9 Automatización y Domótica 5
+En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 83 Videovigilancia y Seguridad 40 Desarrollo Profesional 38 Energía y Solar 16 Expos y Eventos 7 Automatización y Domótica 5
 3 - 4 marzo 3 - 4 marzo · Centro Banamex, CDMX · Entrada gratuita Regístrate gratis
-24 diciembre
-Negociación Estratégica
-Plática Comercial
 29 diciembre
 Documentación de procesos con IA (chatGPT/CLAUDE/Gemini): del flujo al procedimiento escrito de forma rápida y sencilla
 Plática Comercial
@@ -138,6 +135,9 @@ Plática Comercial
 Clase en línea
 07 enero
 Inteligencia Artificial: Video Marketing
+Plática Comercial
+07 enero
+Consultoría en Sistemas de Calidad ISO 9001
 Plática Comercial
 Videos
 Ver todos
@@ -162,42 +162,42 @@ Ver producto
 Ver producto
 Noticias
 Ver todas
-Rafael Ceniceros @ rafael.ceniceros · 12h
+Yohana Valenzuela @ yohana.valenzuela · 8h
+El jardín ya tiene su pinito de Navidad y nadie nota que también es una bocina.
+La DS-QAE0730G1-V/G de Hikvision va en verde para perderse entre la hojarasca: 30 W sobre línea de 100 V, altavoz de 5", 108 dB de SPL y 50 Hz a 16 kHz. Suena en todo el jardín sin romper el paisaje.
+Conoce la bocina de jardín verde syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 10h
+El audio de una cámara no sirve si solo graba el viento del patio. La DS-2CD2047G3-LI2UY de Hikvision lleva dos micrófonos integrados y detección de audio inteligente, sin micrófono externo ni canal aparte.
+Bala IP 4 MP ColorVu 3.0, lente 2.8 mm F1.0, Dual Light 40 m IR + 40 m luz blanca, AcuSense 3.0, WDR 130 dB, IP67.
+Conoce la bala ColorVu con audio dual syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 14h
+Llega el paquete y no estás. Desde Hik-Connect aprietas el botón y hablas con quien está en la puerta: la DS-2CE78K0T-LTS de Hikvision trae micrófono y bocina integrados, sin equipo de audio aparte.
+Turret TurboHD 3K (5 MP), lente 2.8 mm, Dual Light 40 m IR EXIR + 40 m luz blanca, IP67.
+Conoce el turret con audio de dos vías syscom.mx
+Alberto Márquez @ amarquez · 14h
+El celular marca cuatro barras en el patio y una en el sótano del estacionamiento. Ahí la red se cae a 3G o 2G y ninguna app de datos aguanta el ritmo.
+Los kits weBoost para vehículo son tribanda, B5 (850 MHz), B2 (1900 MHz) y B4/66 (2100 MHz): devuelven 4G LTE y llamadas firmes en carretera y en la ciudad. Feliz Noche Buena y un próspero 2027 les desea weBoost.
+Lee la nota completa syscom.mx
+Nicolas Jimenez @ nicolas.jimenez · 17h
+Dejar luz blanca encendida toda la noche en un perímetro largo no siempre es viable, pero tampoco quieres perder el color cuando alguien entra.
+La DS-2CD2T47G3-LIY de Hikvision (4 MP, lente 4 mm F1.0) opera en IR hasta 60 m y activa luz blanca al detectar personas o vehículos con AcuSense 3.0. Suma WDR 130 dB, PoE 802.3af, IP67 y NEMA 4X.
+Conoce la bala ColorVu 3.0 de 4 MP syscom.mx 2
+Victor Vega @ victor.vega · 17h
+Llevar una lectora hasta una caseta o portón sin abrir zanja es posible con el kit WIE01 de YONUSA.
+Incluye módulo maestro y esclavo con enlace cifrado en 915 MHz hasta 1.6 km. Maneja protocolo Wiegand de 8, 26 y 34 bits, 2 relevadores de contacto seco, función TEST y operación de -40 a 85 °C, con fuentes de 12 Vcc y antenas omnidireccionales incluidas.
+Conoce el kit inalámbrico WIE01 syscom.mx 1
+Leopoldo Barragan @ leopoldo.barragan · 18h
+Cuando un tiro exterior ya supera lo que aguanta el calibre 14, bajar la caída se vuelve prioridad.
+El EP1202EXT/500 de EPCOM ProAudio entrega 152 m (500 ft) en 2x12 AWG 100% cobre, forro negro de 8.6 mm con cinta protectora contra humedad y rip-cord para enterrado directo. Opera de -20 a 75 °C y hasta 300 V, listo para audio, control de acceso y automatización.
+Explora el cable 12 AWG exterior syscom.mx
+Rafael Ceniceros @ rafael.ceniceros · 1d
 Muchos instalan un UCM solo para llamadas y dejan fuera las apps que ya incluye el IP PBX.
 En la GS Live Session "Tu UCM es más que un conmutador: conecta, administra y comunica" veremos cómo aprovecharlas, incluyendo Wave, para conectar y administrar mejor. Jueves 21 de enero de 2027, a hrs (CDMX).
-Regístrate a la GS Live Session us06web.zoom.us
-Gregorio Torres @ alberto.torres · 15h
+Regístrate a la GS Live Session us06web.zoom.us 1
+Gregorio Torres @ alberto.torres · 1d
 Hay una sala de juntas que escucha a 12 metros, sigue a quien habla y no pide una sola caja externa. Acaba de llegar stock.
 MeetingBoard Pro de Yealink (65", 75" y 86") junta triple cámara Sony de 50 MP (zoom híbrido 16X), 16 micrófonos con IA, pizarra 4K de 21 ms y Android 13. Certificada para Teams Rooms, Zoom Rooms y modo general.
 Explora la serie MeetingBoard Pro syscom.mx 1
-Julio Gonzalez @ julio.alejandro.gonzalez · 15h
+Julio Gonzalez @ julio.alejandro.gonzalez · 1d
 Climatización, energía y sensores no tienen por qué vivir en tres sistemas separados.
-Con Honeywell BMS integras el edificio sobre Niagara 4: el controlador IoT JACE 9000 enlaza subredes por doble Ethernet Gigabit y RS-485, y los termostatos TC500A-N suman BACnet IP sobre Wi-Fi, MS/TP y bus Sylk.
-Explora la línea Honeywell BMS syscom.mx 1
-Jorge Saad @ josaad · 16h
-Todo empezó preguntándole a chatbots cómo hacer algo; hoy un agente AI ya entra a los equipos y lo hace por ti.
-Escribí un artículo práctico sobre cómo integradores están usando agentes (Muse en la nube, Hermes por Telegram, OpenCode y Claude Code) para programar y monitorear múltiples sitios vía túneles, plataformas nube y webhooks, y cómo conectarlos hoy mismo al MCP de SYSCOM.
-Leer artículo en el Blog syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 17h
-El proyector cuelga del techo. El HDMI se queda abajo.
-El TP-580R de Kramer recibe 4K@60 (4:2:0) por un solo CAT hasta 40 m (130 ft), y Full HD hasta 70 m (230 ft). RS-232 e IR bidireccionales viajan en el mismo cable, con I-EDIDPro para que la fuente no pierda la señal. Gabinete DigiTOOLS de aluminio, sin ventilador.
-Conoce el receptor TP-580R syscom.mx
-Victor Vega @ victor.vega · 17h
-Tinaco lleno en automático, con la bomba a 1 km y sin tender un cable.
-El EIL1K0V1 de YONUSA enlaza el flotador del tanque con el arranque de la bomba por RF en 915 MHz: inalámbrico, hasta 1 km línea de vista. Relevador de 16 A (50 A inrush) para bombas de hasta 1 HP, respuesta en 1 s, gabinete IP55. Admite panel solar opcional. Requiere flotador eléctrico.
-Conoce el electronivel EIL1K0V1 syscom.mx
-Daniel Carmona @ daniel.carmona · 17h
-El viento mueve la malla toda la noche. El cable aprende a ignorarlo.
-El IRONCLAD IROC-2Z-1000-V2 cubre 610 m (2,000 ft) en 2 zonas independientes con autocalibración climática y triple filtrado algorítmico. Se ajusta por software desde la LPU400: sin potenciómetros ni calibración en campo.
-Conoce el IRONCLAD de 2 zonas syscom.mx 2
-Adrian Chavira @ adrian.chavira · 1d
-El auricular que no te tapa el oído
-El Fanvil DH401B es un auricular open-ear de 13.6 gramos con gancho: deja libre el oído y no aísla del entorno. Bluetooth 5.4 multipunto para alternar entre PC y celular, doble micrófono con cancelación de ruido por IA, 5 horas de conversación y hasta 23 con el estuche de carga USB-C. Alcance de 10 m.
-Conoce el auricular Fanvil DH401B syscom.mx 2
-Leopoldo Barragan @ leopoldo.barragan · 1d
-El HDMI pasivo no llega a 15 metros. Este sí.
-El CA-HM-50 de Kramer es cable HDMI activo de 15.2 m (50 ft): 18 Gbps, 4K@60 (4:4:4), HDR y HDCP 2.2, con ecualización integrada que se alimenta desde la propia fuente HDMI. Conector K-Lock de 15 lbs y UL CL3/FT4 para tendido oculto en pared.
-Conoce el cable HDMI activo de 50 ft syscom.mx 3
-Victor Vega @ victor.vega · 2d
-El panel avisa. La cámara confirma.
-El M2M-HUB-LAN se cuelga del comunicador MN01-LTE-M por Micro-USB y le suma Wi-Fi 2.4 GHz y Ethernet como redundancia donde la señal celular no alcanza. Admite hasta 200 cámaras ONVIF: ligas zonas 
+Con Honeywell BMS integras

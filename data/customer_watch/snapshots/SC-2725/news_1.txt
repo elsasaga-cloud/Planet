@@ -1,4 +1,4 @@
-# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-2725 todotelecom.com · news_1 · https://www.todotelecom.com/blog · fetched 2026-12-25T09:14:02Z · HTTP 200
 Blog de Todo Telecom: novedades del sector, eventos y cursos
 965 784 463
 Envío gratuito*
@@ -142,7 +142,6 @@ CAJAS
 PIGTAILS
 POE
 SOPORTES
-LICENCIAS
 INTERNET POR COAXIAL
 Fibra
 ADAPTADORES / PASAMUROS
@@ -551,7 +550,6 @@ CAJAS
 PIGTAILS
 POE
 SOPORTES
-LICENCIAS
 INTERNET POR COAXIAL
 Fibra
 ADAPTADORES / PASAMUROS
@@ -796,4 +794,6 @@ Tu carrito
 ×
 No hay más artículos en su carrito
 ybc_blog_page
-Me
+Menu
+Buscar
+Iniciar se

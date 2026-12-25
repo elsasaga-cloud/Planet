@@ -1,4 +1,4 @@
-# SC-1623 shopfiber.co.za · home · https://shopfiber.co.za/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-1623 shopfiber.co.za · home · https://shopfiber.co.za/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Home - Southern Elements
 Search
 All Categories
@@ -141,24 +141,68 @@ Featured Products
 Hot
 Add to basket
 Quick View
-Cleaning , Tools , Tools / Toolkits
-Fiber Optic Cleaning Kit
-R 1,183.79 inc VAT
+Fault Detection , Power Meters , Tools , Visual Fault Locators
+Power Meter & VFL (Rechargeable)
+R 783.53 inc VAT
 Buy now
 Hot
 Add to basket
 Quick View
-Cleaning , Splicing , Splicing Consumables , Tools , Wipes
-Fiber Optic Kimwipes (280 Wipes)
-R 69.06 inc VAT
+Active Equipment , Media Converters , Network
+Media Converter – 10/100/1000Base-T RJ45 to 1000Base-X SFP
+R 189.27 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Splicing , Splicing Machines , Tools
+Fiber Fusion Splicer – Signal Fire – AI-9 Power Meter VFL
+R 22,235.12 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Fiber Adapters , Midcoupler Adapters
+Fiber Midcoupler Adapter – SC to SC Single Mode APC Duplex
+R 12.86 inc VAT
 Buy now
 Hot
 Select options
 This product has multiple variants. The options may be chosen on the product page
 Quick View
-Label Cartridges , Labelling , Tools
-Label Cartridge – Brady
-R 359.38 – R 828.00 Price range: R359.38 through R828.00 inc VAT
+Cabinets , Enclosures , Enclosures
+Wall Mount Cabinet – Glass Door
+R 1,142.42 – R 1,347.66 Price range: R1,142.42 through R1,347.66 inc VAT
+Buy now
+Hot
+Select options
+This product has multiple variants. The options may be chosen on the product page
+Quick View
+Duplex , Fiber Patch Cables , Single Mode Patch Cables , UPC Single Mode Patch Cable
+Fiber Patch Cable – Single Mode – LC/UPC to LC/UPC – Duplex
+R 51.76 – R 97.53 Price range: R51.76 through R97.53 inc VAT
+Buy now
+Hot
+Select options
+This product has multiple variants. The options may be chosen on the product page
+Quick View
+1G , 1G , Multi Mode , SFP Transceivers , Single Mode
+SFP Module – 1310nm 1Gbps – LC – Single Mode & Multi Mode Compatible
+R 143.03 – R 321.84 Price range: R143.03 through R321.84 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Enclosures , Enclosures , Indoor Termination
+Fiber Indoor Termination Box – Dual Port
+R 7.54 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Enclosures , Enclosures , Man Holes
+Man Hole – Medium – (0.60 x 0.47 x 0.45m)
+R 1,702.62 inc VAT
 Buy now
 Hot
 Select options
@@ -172,53 +216,9 @@ Hot
 Select options
 This product has multiple variants. The options may be chosen on the product page
 Quick View
-1G , 1G , Multi Mode , SFP Transceivers , Single Mode
-SFP Module – 1310nm 1Gbps – LC – Single Mode & Multi Mode Compatible
-R 143.03 – R 321.84 Price range: R143.03 through R321.84 inc VAT
-Buy now
-Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
-Quick View
 Label Accessories , Labelling , Tools
 Laminate Carrier & Tag 128×15
 R 112.45 – R 2,248.47 Price range: R112.45 through R2,248.47 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Boundary boxes , Enclosures , Enclosures
-Fiber Micro Loop Joint Enclosure – 4 Core Buddy Box
-R 97.78 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Label Machines , Labelling , Tools
-Labelling Machine – Brady M210
-R 2,499.17 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Splicing , Splicing Machines , Tools
-Fiber Fusion Splicer – Signal Fire – AI-9 Power Meter VFL
-R 22,235.12 inc VAT
-Buy now
-Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
-Quick View
-Enclosures , Enclosures , Indoor Termination
-Fiber Indoor Termination Box – 8 Port
-R 64.64 – R 76.89 Price range: R64.64 through R76.89 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Active Equipment , Audio / Video , Event / Military Fiber Equipment , Media Converters
-Media Converter – 1080P HDMI to Fiber (Single Mode, SC Simplex) (Pair)
-R 1,313.88 inc VAT
 Buy now
 Hot
 Select options

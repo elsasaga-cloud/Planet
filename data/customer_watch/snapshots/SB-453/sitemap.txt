@@ -1,10 +1,10 @@
-# SB-453 gmtcontrol.com · sitemap · https://gmtcontrol.com/sitemap_index.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-453 gmtcontrol.com · sitemap · https://gmtcontrol.com/sitemap_index.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
 	https://gmtcontrol.com/
 	https://gmtcontrol.com/en/
 	https://gmtcontrol.com/urunler/
 	https://gmtcontrol.com/en/urunler/
-2026-12-23T09:15:20.623Z	https://gmtcontrol.com/plc-cpu-ve-genisleme-modulleri/
-2026-12-23T09:15:20.623Z	https://gmtcontrol.com/en/plc-cpu-and-expansion-modules/
+2026-12-25T06:39:50.499Z	https://gmtcontrol.com/plc-cpu-ve-genisleme-modulleri/
+2026-12-25T06:39:50.499Z	https://gmtcontrol.com/en/plc-cpu-and-expansion-modules/
 2026-12-23T16:23:06.570Z	https://gmtcontrol.com/plc-cpu-modulleri/
 2026-12-23T16:23:06.570Z	https://gmtcontrol.com/en/plc-cpu-modules/
 2026-12-23T16:23:06.622Z	https://gmtcontrol.com/plc-dijital-moduller/
@@ -17,8 +17,8 @@
 2026-12-23T16:23:06.799Z	https://gmtcontrol.com/en/plc-load-cell-modules/
 2026-12-23T09:15:20.932Z	https://gmtcontrol.com/ekranli-mini-plc/
 2026-12-23T09:15:20.932Z	https://gmtcontrol.com/en/mini-plc-with-display/
-2026-12-23T09:15:21.049Z	https://gmtcontrol.com/universal-pid-kontrol-cihazlari/
-2026-12-23T09:15:21.049Z	https://gmtcontrol.com/en/universal-pid-control-devices/
+2026-12-25T09:15:53.274Z	https://gmtcontrol.com/universal-pid-kontrol-cihazlari/
+2026-12-25T09:15:53.274Z	https://gmtcontrol.com/en/universal-pid-control-devices/
 2026-12-23T09:15:21.131Z	https://gmtcontrol.com/hmi-operator-paneller/
 2026-12-23T09:15:21.131Z	https://gmtcontrol.com/en/hmi-operator-panels/
 2026-12-23T16:23:06.849Z	https://gmtcontrol.com/hmi-ghs-serisi/
@@ -37,8 +37,8 @@
 2026-12-23T09:15:21.467Z	https://gmtcontrol.com/en/industrial-panel-pc/
 2026-12-23T16:23:07.108Z	https://gmtcontrol.com/endustriyel-panel-pc-10-1-inc/
 2026-12-23T16:23:07.108Z	https://gmtcontrol.com/en/industrial-panel-pc-10-1-inch/
-2026-12-23T16:23:07.147Z	https://gmtcontrol.com/endustriyel-panel-pc-15-6-inc/
-2026-12-23T16:23:07.147Z	https://gmtcontrol.com/en/industrial-panel-pc-15-6-inch/
+2026-12-25T06:22:51.758Z	https://gmtcontrol.com/endustriyel-panel-pc-15-6-inc/
+2026-12-25T06:22:51.758Z	https://gmtcontrol.com/en/industrial-panel-pc-15-6-inch/
 2026-12-23T16:23:07.186Z	https://gmtcontrol.com/endustriyel-panel-pc-21-5-inc/
 2026-12-23T16:23:07.186Z	https://gmtcontrol.com/en/industrial-panel-pc-21-5-inch/
 2026-12-23T16:23:07.228Z	https://gmtcontrol.com/endustriyel-monitor/
@@ -81,8 +81,6 @@
 2026-12-23T16:23:08.220Z	https://gmtcontrol.com/en/sd7-130-flange-motors/
 2026-12-23T16:23:08.340Z	https://gmtcontrol.com/sd7-180-flans-motorlar/
 2026-12-23T16:23:08.340Z	https://gmtcontrol.com/en/sd7-180-flange-motors/
-2026-12-23T09:15:22.517Z	https://gmtcontrol.com/endustriyel-robotlar/
-2026-12-23T09:15:22.517Z	https://gmtcontrol.com/en/industrial-robots/
 2026-12-23T09:15:22.587Z	https://gmtcontrol.com/step-motor-ve-suruculer/
 2026-12-23T09:15:22.587Z	https://gmtcontrol.com/en/stepper-motors-and-drives/
 2026-12-23T16:23:08.427Z	https://gmtcontrol.com/step-motor-nema-17/
@@ -101,8 +99,8 @@
 2026-12-23T16:23:08.946Z	https://gmtcontrol.com/en/stepper-motor-transformers/
 2026-12-23T09:15:22.887Z	https://gmtcontrol.com/endustriyel-haberlesme/
 2026-12-23T09:15:22.887Z	https://gmtcontrol.com/en/industrial-communication/
-2026-12-23T09:15:22.952Z	https://gmtcontrol.com/guc-kaynaklari/
-2026-12-23T09:15:22.952Z	https://gmtcontrol.com/en/power-supplies/
+2026-12-25T06:39:52.710Z	https://gmtcontrol.com/guc-kaynaklari/
+2026-12-25T06:39:52.710Z	https://gmtcontrol.com/en/power-supplies/
 2026-12-23T09:15:34.799Z	https://gmtcontrol.com/urunler/plc-cpu-modulleri-glc-196r/
 2026-12-23T09:15:34.799Z	https://gmtcontrol.com/en/urunler/plc-cpu-modules-glc-196r/
 2026-12-23T09:15:34.966Z	https://gmtcontrol.com/urunler/plc-cpu-modulleri-glc-196t/
@@ -157,4 +155,5 @@
 2026-12-23T09:15:39.294Z	https://gmtcontrol.com/en/urunler/mini-plc-with-display-gsr-164r/
 2026-12-23T09:15:39.435Z	https://gmtcontrol.com/urunler/gsr-244l4di-4ro/
 2026-12-23T09:15:39.435Z	https://gmtcontrol.com/en/urunler/gsr-244l4di-4ro/
-2026-12-23T16:
+2026-12-23T16:23:10.521Z	https://gmtcontrol.com/urunler/ekranli-mini-plc-gsr-276tc/
+2026-12-23T16:23:10.521Z	https://gmtcontrol.com/en/urunler/mini-plc-wi

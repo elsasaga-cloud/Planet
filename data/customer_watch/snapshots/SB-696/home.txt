@@ -1,8 +1,8 @@
-# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-696 aironix.co.il · home · https://aironix.co.il/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Home - Aironix Systems Accessibility menu Accessibility
 × Close the accessibility menu
 A- Smaller text 100% A+ Larger text
-High contrast Light background Grayscale Highlight links Readable font Stop animations Reset settings Accessibility statement Accessibility menu by DreamFast Studio (Opens in a new tab)
+High contrast Light background Grayscale Highlight links Readable font Text spacing Stop animations Reset settings Accessibility statement Accessibility menu by DreamFast Studio (Opens in a new tab)
 Skip to content
 Home
 Blog
@@ -165,28 +165,28 @@ At Aironix, innovation drives everything we do. We continuously pursue ambitious
 Customer Service
 Aironix combines personalized attention with deep technical expertise. Our hands-on approach ensures direct access to our team, responsive support, and tailored solutions built around each customer’s unique needs.
 Featured Products
-JBOD Storage Enclosure Series
-The Supermicro JBOD Storage Enclosure Series is a family of 2U, 3U and 4U rackmount drive
-Read more : JBOD Storage Enclosure Series
-PCIe Multi-GPU & MGX AI Server Series
-The Supermicro PCIe Multi-GPU & MGX AI Server Series is a family of rackmount GPU servers for
-Read more : PCIe Multi-GPU & MGX AI Server Series
-Enterprise Storage Server Series
-The Supermicro Enterprise Storage Server Series is a family of 1U to 4U SuperStorage servers with
-Read more : Enterprise Storage Server Series
-All-Flash NVMe Petascale Storage Series
-The Supermicro All-Flash NVMe Petascale Storage Series is a family of 1U and 2U all-flash storage
-Read more : All-Flash NVMe Petascale Storage Series
+G101G7
+The Winmate G101G7 is a 10.1-inch rugged handheld robotic controller for operating robots, UAVs and
+Read more : G101G7
+NVIS Display Series
+The Winmate NVIS Display Series offers rugged G-WIN displays with Day and NVIS (night vision)
+Read more : NVIS Display Series
+RUS-1000 Series
+The Vecow RUS-1000 Series is a rugged 1U rackmount server with Intel® Xeon® 6500/6700 processors,
+Read more : RUS-1000 Series
+HEC-2000
+The Vecow HEC-2000 is a portable, fanless military-grade tactical edge AI computer for defense and
+Read more : HEC-2000
 All Products
 Partners
 We provide system solutions for ground, airborne, naval, medical, test, telecom and industrial requirements.
 Diagnostic testing is performed on integrated products and test reports issued.
 Our Blog
+Military-Grade Equipment: Which MIL-STD Standards Matter?
+"Military grade" is not a specification. This guide explains which standards apply to rugged computers, displays and switches, and what to ask a supplier.
+Read More »
 Aironix Sales VP Shiri Amzaleg: Powering Israel’s Defense and Infrastructure
 At the 14th Israel Infrastructure and Industry Conference, Aironix VP of Sales and Business Development Shiri Amzaleg spoke with SUPERLIFE about rugged computing, defense projects, the AI-driven memory shortage and the sense of mission behind her work.
-Read More »
-Drones and Autonomous Vehicles in Israel: How Aironix Helps
-Israel is one of the world's leading centers for drones and autonomous vehicles. This article looks at how the sector grew, where it is heading, and how Aironix supports it with rugged computing, control and networking from leading vendors.
 Read More »
 More Articles
 About

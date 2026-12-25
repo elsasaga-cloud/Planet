@@ -1,4 +1,4 @@
-# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-929 SOLTECH · home · https://fibermart.co.kr/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 파이버마트 - 통신 네트워크 전문 쇼핑몰
 {#text_1}
 {#imgTag_1}
@@ -154,9 +154,14 @@ SFC310C 산업용 광컨버터
 판매가 : 202,400원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC4000C 10G 관리형 L2 스위치 (1Gbps TP 8포트/1G SFP 24슬롯/10G SFP 4슬롯)
-상품요약정보 : 1Gbps TP 8포트(콤보 1~8) / 4k VLAN entries / 440(W) x 280(D) x 44(H)mm
-판매가 : 801,900원
+광 패치코드 LC-SC-SM-2C-03M
+상품요약정보 : 광장비와 광장비간, 광장비와 분배함 간 연결 케이블
+판매가 : 9,900원
+LIKE IT ! 0
+Sold Out
+솔텍 SFC400HP 1G L2 관리형 스위칭허브 (1Gbps PoE 8포트/1G SFP 2슬롯)
+상품요약정보 : 웹기반 매니지먼트/ PoE 120W / 331(W) x 153(D) x 44(H)mm
+판매가 : 341,000원
 LIKE IT ! 0
 Sold Out
 가온전선 광케이블 SM-12C 커팅 옥외용
@@ -165,9 +170,9 @@ Sold Out
 판매가 : 1,160원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC400HP 1G L2 관리형 스위칭허브 (1Gbps PoE 8포트/1G SFP 2슬롯)
-상품요약정보 : 웹기반 매니지먼트/ PoE 120W / 331(W) x 153(D) x 44(H)mm
-판매가 : 341,000원
+솔텍 SFC8000S 산업용 관리형 L2 스위치 (1Gbps TP 4포트 + 2.5G SFP 2슬롯) (전원공급장치 포함)
+상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / S-Ring(복구타임
+판매가 : 553,300원
 LIKE IT ! 0
 Sold Out
 SFP-SMWA20/SMWB20 (WDM , 1코어 , 싱글모드) 광모듈
@@ -175,24 +180,20 @@ SFP-SMWA20/SMWB20 (WDM , 1코어 , 싱글모드) 광모듈
 판매가 : 35,100원
 LIKE IT ! 0
 Sold Out
-솔텍 SFC8000S 산업용 관리형 L2 스위치 (1Gbps TP 4포트 + 2.5G SFP 2슬롯) (전원공급장치 포함)
-상품요약정보 : 웹기반 매니지먼트/ 동작온도: -40°C ~ 80°C / S-Ring(복구타임
-판매가 : 553,300원
+광피그테일 PIGTAIL SC-SM 1.5M
+상품요약정보 : 광접속시 사용. 균일한 광특성 및 저손실. 전속손실 최소화. 마이크로밴딩에 강함.
+판매가 : 2,200원
+LIKE IT ! 0
+Sold Out
+(솔메이트 SOLmate 전용) 900μm 패치코드용 SC 광커넥터 100개 Single
+상품요약정보 : SOL-SCU-24(UPC) / SOL-SCA-24(APC)
+소비자가 : 264,000원
+판매가 : 206,250원
 LIKE IT ! 0
 Sold Out
 [TP-Link] 티피링크 EAP613 WiFi6 AX1800 듀얼밴드 무선 AP
 상품요약정보 : IEEE 802.11a/b/g/n/ac/ax | 듀얼 밴드 | 최대 1.8Gbps 지원 | MIMO | 1 x 1G PoE+ 포트 | 2 x 4/5dBi 내장 Omni 안테나 | PoE+ 용량 : 11W | Mesh, Omada SDN 통합 관리 | 전원 어댑터 미포함
 판매가 : 129,000원
-LIKE IT ! 0
-Sold Out
-솔텍 SFC400GM 1G L2 스위칭허브 (1Gbps TP 8포트/1G SFP 2슬롯)
-상품요약정보 : ERPS/ 217(W) x 155(D) x 44(H)mm
-판매가 : 194,700원
-LIKE IT ! 0
-Sold Out
-SFP-SM20 광모듈 미니지빅 싱글모드
-상품요약정보 : 100Mbps, Single-mode, 20km,1310nm, LC
-판매가 : 19,300원
 FiberMart 특가
 더보기
 LIKE IT ! 0
@@ -529,4 +530,9 @@ APC UPS 정품 교체 배터리 (RBC6)
 임시비밀번호 로그인 안내
 SOLTECH 전 회원 10% 할인 EVENT
 2026 추석 연휴 배송 안내
-8월 14일 택배 없는 날 배송
+8월 14일 택배 없는 날 배송안내
+파이버마트 리뉴얼 오픈! 모든 회원 10% 할인 EVENT !
+더보기
+고객센터
+:
+070-462

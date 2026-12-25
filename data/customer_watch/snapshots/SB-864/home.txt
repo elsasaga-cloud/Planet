@@ -1,4 +1,4 @@
-# SB-864 dacelsolutions.com · home · https://www.dacelsolutions.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-864 dacelsolutions.com · home · https://www.dacelsolutions.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Dacel Solutions | Uygulama çözümleri
 İçeriğe geç
 Anasayfa
@@ -44,7 +44,7 @@ Tank seviye izleme Altı tankın içini inceleyin. Radar sensörün seviyeyi nas
 Veri merkezi Veri merkezini içeriden inceleyin: fiberin binaya girişi, ısının rafta yakalanması ve bağlantı koptuğunda ağın yedek yola geçişi.
 Kampüs veri merkezi kablolaması Kampüsün fiber ve bakır kablolamasını sunucudan çalışanın ekranına kadar izleyin; panel ve kaset montajını adım adım görün.
 Karayolu tüneli ağı İki tüplü tünelin ağını 3B gezin, 5 dakikalık filmi izleyin; sunumda halka koptuğunda MRP ve RSTP'nin nasıl toparlandığını görün.
-Ambar palet doluluk izleme Raf gözlerinin doluluğunu sensörlerle izleyin. Forkliftin bıraktığı paletin kapıdaki ekrana nasıl yansıdığını görün.
+Ambar palet doluluk izleme Raf önündeki boş yeri sensörlerle izleyin. Forkliftin bıraktığı paletin kapıdaki ekrana nasıl yansıdığını görün.
 Aradığınız uygulamayı bulamadınız mı? Bizimle iletişime geçin, simülasyonunu birlikte tasarlayalım.
 Teknik uzman ile görüşün
 0212 210 76 46

@@ -1,4 +1,5 @@
-# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1056 mikrodev.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC-67KqN9lzKKQUuZaMt3Zhg · fetched 2026-12-25T09:14:02Z · HTTP 200
+2026-12-24T12:58:30+00:00	RTU projesi ve Signal Tree kurulumu | AeroDiagram RTU 01	https://www.youtube.com/watch?v=n0UIbSt2xmI
 2026-12-23T10:59:15+00:00	IEC 104 adreslerini tek tek mi giriyorsunuz? | AeroDiagram	https://www.youtube.com/shorts/cyuCuzOwy7U
 2026-12-22T08:00:44+00:00	Ladder: SET, RESET ve kenar kontakları | AeroDiagram PLC 04	https://www.youtube.com/watch?v=NOxxjjncJUQ
 2026-12-18T07:56:38+00:00	Terfi merkezi yarın devrede. Program nerede? | AeroDiagram	https://www.youtube.com/shorts/r69NGtM6JZE
@@ -13,4 +14,3 @@
 2025-09-24T11:49:26+00:00	DNP3 Slave Protokol Tanımlamaları (Firmware versiyon 19.05 ve üzeri için)	https://www.youtube.com/watch?v=2eCD7ejVBhk
 2025-09-24T11:49:04+00:00	DNP3 Slave Protocol Definitions (for firmware version 19.05 and above)	https://www.youtube.com/watch?v=UB9DqjramDU
 2024-06-07T12:25:29+00:00	IEC 60870 5 104 Protocol Definitions	https://www.youtube.com/watch?v=_7Hetxe5vp0
-2024-06-07T12:24:51+00:00	DNP3 Slave Protocol Definitions (for old version)	https://www.youtube.com/watch?v=nhqJrA4KkAY

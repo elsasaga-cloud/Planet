@@ -1,10 +1,9 @@
-# SA-028 entasource.co.th · sitemap · https://www.entasource.co.th/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SA-028 entasource.co.th · sitemap · https://www.entasource.co.th/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-09-22T22:44:05+07:00	https://www.entasource.co.th
 2026-09-17T16:30:09+07:00	https://www.entasource.co.th/ordertracking
 2026-12-22T15:56:14+07:00	https://www.entasource.co.th/contact
 2026-12-21T16:42:46+07:00	https://www.entasource.co.th/fiber-optic-odf
-2026-12-21T17:33:49+07:00	https://www.entasource.co.th/fiber-optic-installation-service
-2026-12-21T17:33:49+07:00	https://www.entasource.co.th/service
+2026-12-24T11:28:12+07:00	https://www.entasource.co.th/service
 	https://www.entasource.co.th/category
 2025-05-23T13:13:09+07:00	https://www.entasource.co.th/category/1984/appliances
 2025-05-23T13:13:09+07:00	https://www.entasource.co.th/category/1985/sfp-transceivers
@@ -151,4 +150,5 @@
 2026-12-02T20:40:11+07:00	https://www.entasource.co.th/product/39065-60918/etn9065-5tx-industrial-unmanaged-switch-5-port-10-100-din-rail
 2026-12-02T20:39:53+07:00	https://www.entasource.co.th/product/39066-60919/etn9065-1gx4gt-industrial-unmanaged-switch-4-port-gigabit-1-sfp
 2026-12-02T20:39:31+07:00	https://www.entasource.co.th/product/39067-60920/etn9065-1gx8gt-industrial-unmanaged-switch-8-port-gigabit-1-sfp
-2026-12-02T20:39:08+07:00	https://www.entasource.co.th/product/39077-60930/etn9085-4xg16gx-8gc-industrial-ma
+2026-12-02T20:39:08+07:00	https://www.entasource.co.th/product/39077-60930/etn9085-4xg16gx-8gc-industrial-managed-switch-4-10g-sfp-plus-16-sfp-8-combo
+2026-12-02T19:59:44+07:00	https://www.entasou

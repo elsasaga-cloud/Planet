@@ -1,4 +1,4 @@
-# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-511 rivershop.co.kr · home · https://rivershop.co.kr/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 리버샵 - Rivershop
 {#item} {#html}
 {#item}
@@ -106,9 +106,9 @@ CAT7 S-FTP 10G 기가 인터넷선 이더넷 랜 케이블 랜선 공유기선 �
 넥시 USB 2.0 AM-AF 연장 케이블
 상품요약정보 : 0.6M, 1.2M, 1.8M. 2.2M, 3M, 5M / 480Mbps / USB 2.0 / AM-AF / 연장 케이블
 판매가 : 580원
-넥시 HDMI 일반형 케이블 V1.4
-상품요약정보 : 1M, 1.5M, 1.8M, 2M, 3M, 5M, 10M
-판매가 : 910원
+넥시 HDMI 샤이닝 블랙 케이블 V2.0
+상품요약정보 : 1M, 1.5M, 2M, 3M, 5M, 7M, 10M
+판매가 : 2,600원
 1 / 2
 SHORTS
 흥미로운 쇼츠와 소식을 한눈에 확인하세요.

@@ -1,4 +1,4 @@
-# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-770 elmark.com.pl · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCsTJBN7fUCaJvaL_dtlsoUA · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-23T08:00:00+00:00	Ciepłownictwo. Jak zmodernizować i zabezpieczyć sieć OT bez rewolucji?	https://www.youtube.com/watch?v=UJ7Ob-3iDkw
 2026-12-22T20:09:45+00:00	Oczyszczalnia ścieków od środka: projekt i automatyka Techsan	https://www.youtube.com/shorts/NOZeAX4mmq4
 2026-12-22T10:59:41+00:00	Konfiguracja robota MiR: pierwsze połączenie i sieć Wi-Fi	https://www.youtube.com/watch?v=XBtCK8bKBKY

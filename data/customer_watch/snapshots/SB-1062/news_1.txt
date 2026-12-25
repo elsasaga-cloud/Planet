@@ -1,4 +1,4 @@
-# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-1062 odoo.com · news_1 · https://www.odoo.com/blog · fetched 2026-12-25T09:14:02Z · HTTP 200
 Blog Posts | Odoo
 Skip to Content
 Odoo
@@ -169,17 +169,20 @@ Pricing
 Help
 All blog posts
 All
-Business Hacks
-Odoo News
-Customer Reviews
 Employee Testimonials
 Partner Stories
+Business Hacks
+Customer Reviews
+Odoo News
 Success Stories
 Security & Engineering
 Loading...
-1851 result(s)
+1852 result(s)
 Loading...
-1851 result(s)
+1852 result(s)
+Customer Reviews
+Utleys Integrates Project Management, Time Tracking, and Job Costing with Odoo
+December 24, 2026
 Business Hacks
 eInvoicing in Spain
 December 23, 2026
@@ -212,9 +215,6 @@ Odoo Fiduciaries Program: The Digital Partner to Grow Your Accounting
 December 18, 2026
 Business Hacks
 Which Financial & Management Reports Can Businesses in Vietnam Use Out of the Box in Odoo? Comparing Standard, Configurable, and Custom Reporting
-December 17, 2026
-Customer Reviews
-Intarcon and Odoo: Reducing 80% of Manual Processes
 December 17, 2026
 1
 2

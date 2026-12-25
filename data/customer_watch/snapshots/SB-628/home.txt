@@ -1,4 +1,4 @@
-# SB-628 BRIGHTNET SERVICES SDN BHD · home · https://bright.net.my/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-628 BRIGHTNET SERVICES SDN BHD · home · https://bright.net.my/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 IT Hardware Supplier & System Integrator, KL | BrightNet
 Skip to content
 www.bright.net.my
@@ -255,6 +255,62 @@ In stock
 Order on WhatsApp Order
 Huawei S5735-L24P4XE-A-V2 24-port Gigabit PoE+ switch (400 W), 4 x 10G SFP+, 2 stack ports
 RM 4,900 / unit
+In stock
+Order on WhatsApp Order
+Huawei eSFP-GE-SX-MM850 1G SFP multi-mode module, 850 nm, 550 m, LC
+RM 180 / unit
+In stock
+Order on WhatsApp Order
+Huawei OMXD30000 10G SFP+ multi-mode module, 850 nm, 300 m, LC
+RM 640 / unit
+In stock
+Order on WhatsApp Order
+Huawei SFP-GE-LX-SM1310 1G SFP single-mode module, 1310 nm, 10 km, LC
+RM 360 / unit
+In stock
+Order on WhatsApp Order
+Huawei OSX010000 10G SFP+ single-mode module, 1310 nm, 10 km, LC
+RM 1,636 / unit
+In stock
+Order on WhatsApp Order
+Huawei SFP-25G-SR 25G SFP28 multi-mode module, 850 nm, 100 m, LC
+RM 1,360 / unit
+Only 2 left
+Order on WhatsApp Order
+Huawei SFP-25G-LR 25G SFP28 single-mode module, 1310 nm, 10 km, LC
+RM 4,946 / unit
+Only 2 left
+Order on WhatsApp Order
+Huawei QSFP-40G-LX4-MM 40G QSFP+ multi-mode module, 150 m, duplex LC
+RM 2,696 / unit
+Only 2 left
+Order on WhatsApp Order
+Huawei QSFP-40G-LR4 40G QSFP+ single-mode module, 10 km, LC
+RM 11,381 / unit
+Only 2 left
+Order on WhatsApp Order
+Huawei QSFP28-100G-SR4 100G QSFP28 multi-mode module, 850 nm, 100 m, MPO
+RM 3,318 / unit
+Only 2 left
+Order on WhatsApp Order
+Huawei QSFP-100G-LR1 100G QSFP28 single-mode module, 1310 nm, 10 km, LC
+RM 10,180 / unit
+Only 2 left
+Order on WhatsApp Order
+H3C SFP-GE-LX-SM1310-A 1G SFP single-mode module, 1310 nm, 10 km, LC
+RM 299 / unit
+In stock
+Order on WhatsApp Order
+H3C SFP-GE-SX-MM850-A 1G SFP multi-mode module, 850 nm, 550 m, LC
+RM 199 / unit
+In stock
+Order on WhatsApp Order
+H3C SFP-XG-LX-SM1310 10G SFP+ single-mode module, 1310 nm, 10 km, LC
+RM 499 / unit
+In stock
+Order on WhatsApp Order
+H3C SFP-XG-SX-MM850-E 10G SFP+ multi-mode module, 850 nm, 300 m, LC
+RM 299 / unit
 In stock
 Order on WhatsApp Order
 See all promotions No thanks

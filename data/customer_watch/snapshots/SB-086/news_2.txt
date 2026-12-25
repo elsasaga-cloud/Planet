@@ -1,4 +1,5 @@
-# SB-086 TAILYN · news_2 · https://www.tailyn.com.tw/en/investor/Announcements/ · fetched 2026-12-24T09:00:42Z · HTTP 403
-403 Forbidden
-Forbidden
-You don't have permission to access this resource.
+# SB-086 TAILYN · news_2 · https://www.tailyn.com.tw/en/investor/Announcements/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+503 Service Temporarily Unavailable
+Service Temporarily Unavailable
+您的網站目前發生異常，請參考智邦小幫手「 Service Temporarily Unavailable說明 」
+若您還有使用上之任何疑問，請洽詢 客服人員 。

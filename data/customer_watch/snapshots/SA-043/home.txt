@@ -1,4 +1,4 @@
-# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SA-043 direktronik.se · home · https://www.direktronik.se/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Direktronik - dataprodukter utöver det vanliga
 Varukorg
 Summa produkter:
@@ -591,13 +591,11 @@ Varukorg
 Mina sidor
 Logga ut
 Sök
-Julkalender 2026
-Var med och tävla i vår populära julkalender.
-Fina priser varje dag!
+Direktronik firar 40 år
+Samma drivkraft som från dag ett. Vi hjälper företag att hitta rätt lösning inom nätverk, kommunikation och infrastruktur. Din partner sedan 1986.
 Läs mer!
-Julkalender 2026
-Var med och tävla i vår populära julkalender.
-Fina priser varje dag!
+Direktronik firar 40 år
+Samma drivkraft som från dag ett. Vi hjälper företag att hitta rätt lösning inom nätverk, kommunikation och infrastruktur. Din partner sedan 1986.
 Läs mer!
 Produktkatalogen
 Hitta dina produktfavoriter
@@ -649,8 +647,4 @@ Best.nr 188-1999
 SFP Koppar RJ45, 10/100/1000 Autonegotiation NO RX_LOS, Pref
 SFP RJ45 utan RX_LOS med SERDES
 688 SEK
-exkl. moms
-Ange konfiguration
-Best.nr 133-0770
-Omanagerad switch för DIN-skena, 5× 1 GbE Rj45
-EX42000 serien från Etherwan är ett ekonomiskt och utrymmesbesparande alternati
+exk

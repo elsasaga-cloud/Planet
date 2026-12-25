@@ -1,4 +1,4 @@
-# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-884 novicam.ru · sitemap · https://www.novicam.ru/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
 	https://www.novicam.ru/doorphones/doorphones_accessories/2-pin-wire-v-4042
 	https://www.novicam.ru/doorphones/doorphones_accessories/4-pin-wire-v-4043
 	https://www.novicam.ru/doorphones/videodomofony-i-komplekty/impulse-7-ip-wifi-black-v-4552
@@ -14,8 +14,12 @@
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/buttons/b70sl-black-v-4677
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/buttons/b70sl-black-v-4676
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-32-v-1536
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-32-v-1550
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-33-v-1551
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-33-v-1537
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-52-v-1555
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-52-v-1521
+	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-53-v-1556
 	https://www.novicam.ru/basic-53q
 	https://www.novicam.ru/sistemy-videonablyudeniya/ip/basic-58-v-1524
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/box-03-v-5001s
@@ -123,8 +127,8 @@
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01gb-pv-link-poe-inzhektor-v-2141-52sht-v-2141
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe01ms-pv-link-splitter-v-2140-250sht-v-2140
 	https://www.novicam.ru/setevoe-oborudovanie/poe-ustrojstva/pv-poe02fe-pv-link-udlinitel-v-2071-200-sht-v-2071
-	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2234
 	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2056
+	https://www.novicam.ru/setevoe-oborudovanie/aksessuary-dlya-setevogo-oborudovaniya/pv-rj45-v-2234
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-s2bnc-v-2235
 	https://www.novicam.ru/sistemy-videonablyudeniya/accessories/pv-t2bnc-v-2239
 	https://www.novicam.ru/power-supplies/aksessuary-dlya-blokov-pitaniya/pv-t2f-v-2237
@@ -150,8 +154,4 @@
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/controllers/se120w-v-4025
 	https://www.novicam.ru/tmp4114
 	https://www.novicam.ru/sistemy-kontrolya-dostupa/locks/novicam-uh280-ver-4164
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-48lpr-v-1014v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1002v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-52m-v-1006v
-	https://www.novicam.ru/sistemy-videonablyudeniya/ip/ultra-53s-v-1001v
-	https://www.novicam.ru/sis
+	https://www.novicam.ru/sistemy-video

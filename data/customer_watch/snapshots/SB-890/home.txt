@@ -1,4 +1,4 @@
-# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-890 technopc.com.tr · home · https://technopc.com.tr/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Technopc
 Destek
 Teknik Destek Talep Formu
@@ -73,6 +73,10 @@ Her Ölçekte Yapay Zeka
 Tek Bir
 Çözümde
 Detaylı Bilgi
+NVIDIA DGX Station GB300
+Veri
+Merkezi Teknolojisi Masaüstünüzde
+Detaylı Bilgi
 NVIDIA DGX Spark
 Yapay
 Zekanın
@@ -88,27 +92,21 @@ Boyutundan Büyük
 Teknoloji
 Detaylı Bilgi
 NVIDIA Profesyonel Ekran Kartları
-Tasarlayın
-İşleyin
-Etkileyin
+Sınırları
+Değil Olasılıkları Hesapla
 Detaylı Bilgi
 Technopc Signtech 12NS 11.97
 Dijital
 Dünyaya
 Dokunun
 Detaylı Bilgi
-Technopc Notebook TB154 15.6
-Çalışmanın Yerini Seçin
-Technopc All In One M24-L250B
-İşinize Yeni Perspektif
 NVIDIA DGX B300
+NVIDIA DGX Station GB300
 NVIDIA DGX Spark
 Technopc Notebook Magna Air 14N550
 Technopc Mini PC M736
 NVIDIA Profesyonel Ekran Kartları
 Technopc Signtech 12NS 11.97
-Technopc Notebook TB154 15.6
-Technopc All In One M24-L250B
 Technopc
 Hakkımızda
 Geleceği Şekillendiren Misyonumuz
@@ -412,4 +410,4 @@ Ferhatpaşa Mah. 53. Sk. Technopc Plaza No:41, 34764 Ataşehir/İstanbul
 Ankara Bölge Müdürlüğü
 +90 549 737 11 70
 [email protected]
-Mustafa Kemal Mah. 
+Mustafa Kemal Mah. 2140. Sk. Gökçen Life Plaza A Blok Daire:2, No:17, 0651

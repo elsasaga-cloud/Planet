@@ -1,4 +1,4 @@
-# SC-1042 adityagroup.com · home · https://adityagroup.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-1042 adityagroup.com · home · https://adityagroup.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Aditya Infotech Limited | CP PLUS CCTV & Security
 Skip to main content
 Home
@@ -19,7 +19,6 @@ Advertisements
 Videos
 Mailers
 Newsletter
-Blog
 Partner Connect
 CP Partner
 IntelliServe
@@ -146,4 +145,4 @@ Yet the need for visibility remains.
 Solutions such as EZ-S35T with solar power demonstrate how surveillance can be adapted to these environments by bringing together the core requirements of remote deployment, camera technology and independent power in a more self-contained architecture.
 This can make surveillance more accessible across locations where installing traditional infrastructure would otherwise delay deployment or increase complexity.
 The last mile will demand a different design philosophy
-As surveillance expands, the industry will increasingly have to design for the edge of infrastructure rather than the centre
+As surveillance expands, the industry will increasingly have to design for the edge of infrastructure rather than the centre of i

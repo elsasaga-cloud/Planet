@@ -1,10 +1,7 @@
-# SB-1063 pc-industriali.it · intel_news_it · https://news.google.com/rss/search?q=%22HARDWARE%20SOLUTIONS%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-24T09:00:42Z · HTTP 200
-Wed, 09 Dec 2026 14:21:11 GMT	Secondo bando del progetto europeo AMALTEA - LazioInnova	https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGl4ZnNsTjNTYi1vQllCU1lkdW9za084Qy1nRnoyakJlU3J5b0ktRk9ZQUFSRER2N2M4aDNIV3dDUllYTWtfSmVvZW5tTWsxSTIxU1QzUkFrVUR6UXNhQ2RON0RFc0tWdmxFT3ZOOEl0Z0sydGdEZl81aWtjd183bA?oc=5
-Wed, 23 Dec 2026 06:15:00 GMT	Quanex. A BAU 2027 con quattro brand e 100 anni di storia - Archiproducts	https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ3YteHd4ZlpZVFV0eE0tREhMRl8zYlJDUnFXNFF0ZTZNREFfb3RVTk9DTnBCOFFtOEJXVGRMNGh6X0V3cl80U1laMVBodU1jVlZVQnBOTjh6bWEwLXZQR3Nxdll2ZXhhMFhYWjB2S0NMRFZaV0xZWkM4MUpKSE9WYlphN2lzbEJVMktpNW44MFhjbnhoZ2xLYVZNOUNEWGZS?oc=5
-Fri, 20 Nov 2026 08:00:00 GMT	Quanex celebra l’inizio del suo centesimo anno a BAU 2027 - Guidafinestra	https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkpVOFV2bDFDM0oyU2ZieVRBakpuZUVJYWNUX01wV2VGTlBjSGFMb3NyUWQ4S0RfTGFCRWl4YmlWWHhnX1lneWdrNHFfU3ZLZ2s3UVAxRl9ka2Itc1A1STFqc19INkdxMFgxOWIyTXVQUXYyUlJnbDg5aFpXbVFfTFVMSGJqeGxlZkFHUlh2WQ?oc=5
-Wed, 31 Dec 2025 08:00:00 GMT	Profilo della società Axon Enterprise, Inc. (AXON) e relativi dati - Yahoo Finanza	https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQWXFGdjhuSjA3ZThYUldSOHVfcTVsSHprOWIwUlVCYWtLUFpIUVEzMjRwT3E4ZHdTam1mSTI2dlhJeWNGdDNya3k2QlVDazVGa1dTUTBmWkx3aVdM?oc=5
-Tue, 16 Jun 2020 07:00:00 GMT	NZXT lancia il nuovo case H510 dedicato a Rainbow Six Siege - 4news.it	https://news.google.com/rss/articles/CBMigwFBVV95cUxONU01UE1Cek9PLTdJY3VhOTVZVGRPc3l2NUpCUGxVeFhYQTBsV1h4SER3SW4tS2pGdG1SUnlHZkVsZlBiemVyVzZuSlNpTHd6RUozX2E3dEZSZ1VCV3dZVUFpMkZYRDk3TVJLMUl2c05aekRMSTZfcU83eDlZcVFJVHNCSQ?oc=5
-Wed, 31 Dec 2025 08:00:00 GMT	Profilo della società Verra Mobility Corporation (VRRM) e relativi dati - Yahoo Finanza	https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OdVE5aW40N2NSbHp6MklFS1FBSWQtR19oVXJHd053VjJCbm4zWUVmVFBFbFJhTVJWTDBBY2dFTU55LTFxd1hEMEFybXdseGZNMnNpblR1UWRjTTJC?oc=5
-Wed, 21 Apr 2021 20:27:53 GMT	Prezzo dei titoli, notizie, quotazioni e cronologia di Solutions 30 SE (S30.PA) - Yahoo Finanza	https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XYk5YTWRfcm80S05YLUVvZnpyVUthT1h3ZXpFMjRTaWQ5OGlyWkttTzZEMEc4RXY1Y3laeTVCLXBSYlVnUUhFWkpLWjJjdElkZmtueA?oc=5
-Sat, 01 Sep 2018 11:11:05 GMT	Prezzo dei titoli, notizie, quotazioni e cronologia di Fujitsu Limited (FJTSF) - Yahoo Finanza	https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Va29DSEVLQkpSbm83YkpyaVlYeEtCMXhGMm41cmQwMkNuS3VEQWtMLTZuLXRPaUo1Vk5GNlBkVExhRXk0Y0VkeUtBUFZkdDVmUWlN?oc=5
-Wed, 30 May 2018 21:31:07 GMT	Prezzo dei titoli, notizie, quotazioni e cronologia di Quanex Building Products Corporation (NX) - Yahoo Finanza	https://news.google.com/rss/articles/CBMiT0FVX3lxTE8za3RibzZia0hqMFFNbURiTVlPbmVCVFVCYjM1YmZ6T0hhSXA5NWdiWGRJN2RraXUzdUw1MW1LcWZPTG9XdEJJV0g2VlgtcUk?oc=5
+# SB-1063 pc-industriali.it · intel_news_it · https://news.google.com/rss/search?q=%22HARDWARE%20SOLUTIONS%22&hl=it&gl=IT&ceid=IT:it · fetched 2026-12-25T09:14:02Z · HTTP 503
+Sorry... G o o g l e
+Sorry...
+We're sorry...
+... but your computer or network may be sending automated queries. To protect our users, we can't process your request right now.
+See Google Help for more information.
+Google Home

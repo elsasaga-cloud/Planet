@@ -1,4 +1,4 @@
-# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-092 spacetronik.pl · home · https://spacetronik.pl/en/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Spacetronik.pl - Official Brand Store | Electronics & Technology.
 Ergoline Smartline
 Log in
@@ -262,9 +262,6 @@ Menu
 Account
 Settings
 Log in Register Check order status
-A new deal every day.
-A new discount every day.
-Check it out
 New Year, New Level of Comfort
 Offer valid from 18.12.2026 () to 17.01.2027 ()
 Explore Deals
@@ -368,4 +365,5 @@ View all
 Vacuum cleaner with LED lighting and floor washing in one – how does it work and is it worth it?
 2026-12-17
 Corner desk vs. straight desk: Which solution should you choose for a small room, and which for a spacious office?
-2026-1
+2026-12-10
+Orthopedic pillow for the cervical spine: the ideal holi

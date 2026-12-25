@@ -1,4 +1,4 @@
-# SB-607 JTOPTICS · home · https://jtoptics.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-607 JTOPTICS · home · https://jtoptics.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 JAYANI TECHNOLOGIES LLP l WWW.JTOPTICS.COM
 Menu
 Your Cart
@@ -61,6 +61,59 @@ Data Com
 FTTx
 JTOPTICS®
 High-Performance Data Center Connectivity Products
+OEM
+Cisco
+Cisco DAC
+Cisco AOC
+Cisco Modules
+HPE Aruba
+HPE DAC
+HPE AOC
+HPE Modules
+Juniper
+Juniper DAC
+Juniper AOC
+Juniper Modules
+Ciena
+Ciena DAC
+Ciena AOC
+Ciena Modules
+Huawei
+Huawei DAC
+Huawei AOC
+Huawei Modules
+Nvidia
+Nvidia DAC
+Nvidia AOC
+Nvidia Modules
+Arista
+Arista DAC
+Arista AOC
+Arista Modules
+Broadcom
+Broadcom DAC
+Broadcom AOC
+Broadcom Modules
+Intel
+Intel DAC
+Intel AOC
+Intel Modules
+Dell
+Dell DAC
+Dell AOC
+Dell Modules
+H3C
+H3C DAC
+H3C AOC
+H3C Modules
+Nokia
+Nokia DAC
+Nokia AOC
+Nokia Modules
+Extreme Networks
+Extreme Networks DAC
+Extreme Networks AOC
+Extreme Networks Modules
 About Us
 Product Guide
 Data Center Architecture & Applications
@@ -112,6 +165,59 @@ Optical Aadaptors
 OFC Media Converter
 EV Products
 About Us
+OEM Compatible
+Cisco
+Cisco DAC
+Cisco AOC
+Cisco Modules
+HPE Aruba
+HPE DAC
+HPE AOC
+HPE Modules
+Juniper
+Juniper DAC
+Juniper AOC
+Juniper Modules
+Ciena
+Ciena DAC
+Ciena AOC
+Ciena Modules
+Huawei
+Huawei DAC
+Huawei AOC
+Huawei Modules
+Nvidia
+Nvidia DAC
+Nvidia AOC
+Nvidia Modules
+Arista
+Arista DAC
+Arista AOC
+Arista Modules
+Broadcom
+Broadcom DAC
+Broadcom AOC
+Broadcom Modules
+Intel
+Intel DAC
+Intel AOC
+Intel Modules
+Dell
+Dell DAC
+Dell AOC
+Dell Modules
+H3C
+H3C DAC
+H3C AOC
+H3C Modules
+Nokia
+Nokia DAC
+Nokia AOC
+Nokia Modules
+Extreme Networks
+Extreme Networks DAC
+Extreme Networks AOC
+Extreme Networks Modules
 Support
 Guide
 Data Center Architecture & Applications
@@ -193,7 +299,7 @@ Latest Posts
 01 Jul
 Vijay
 0
-1176
+1292
 Complete Guide to 100G Optical Transceivers: Architecture, Standards, Module Types, Compatibility, Applications & Selection Guide
 The
 transition from 10 Gigabit and 40 Gigabit Ethernet to 100 Gigabit Ethernet
@@ -202,14 +308,14 @@ Read More
 21 Jun
 Vijay
 0
-9599
+9725
 The Role of High-Density MPO MTP Cabling in Data Centers
 Data centre cabling environments are rapidly evolving to meet the increasing demand for higher capac..
 Read More
 21 Jun
 Vijay
 0
-12127
+12253
 Types of Optical Lasers and Photo diode
 What is TOSA and ROSA?
 TOSA is responsible for converti..
@@ -217,21 +323,21 @@ Read More
 19 Jun
 Vijay
 0
-7708
+7799
 Data Center Airflow Management
 Data center managers have two primary objectives: meeting scalability requirements and minimizing op..
 Read More
 18 Jun
 Vijay
 0
-7787
+7879
 Challenges Through Data Center Migration
 Whether it's due to geographical changes, resource consolidation, or expanding cloud services for be..
 Read More
 15 Jun
 Vijay
 0
-7048
+7140
 How to Manage Outdated Data Center Hardware
 All good things must come to an end, and data center hardware is no different. As technology advance..
 Read More
@@ -245,7 +351,7 @@ Read More
 12 May
 Vijay
 0
-7716
+7812
 Cloud and On-Premises Data Centres Comparison
 Nearly all businesses depend on data for their operations. In any industry, access to real-time data..
 Read More

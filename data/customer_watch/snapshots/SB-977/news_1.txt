@@ -1,4 +1,4 @@
-# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-977 eltrox.cz · news_1 · https://www.eltrox.cz/blog/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Blog - eltrox.cz
 Cookie consent
 Používáme cookies, abychom Vám umožnili pohodlné prohlížení webu a díky analýze provozu webu neustále zlepšovali jeho funkce, výkon a použitelnost. Více informací
@@ -446,18 +446,18 @@ Dvoukanálové dálkové ovládání NICE ERA INTI2
 331,06 Kč
 Záložní zdroj Volt Polska SINUSPRO-800E 12V 500/800W
 2 849 Kč
-ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
-249,38 Kč
 Baterie LR03 / AAA Energizer Industrial (balení 10 ks)
 60,42 Kč
+ENGO Controls E30NC-24 - Termoelektrický pohon M30x1,5 pro rozdělovač podlahového vytápění, 24 V, normálně uzavřený
+249,38 Kč
 Adata Flash disk UV250 32GB USB2.0 Metal
-150,29 Kč
+200,70 Kč
 Pojistková vložka gPV 10x38 20A DC VCX CF 10PV 20A
 35,94 Kč
-KOAXIÁLNÍ KABEL NS100 S GELOVOU NÁPLNÍ ČERNÝ
-12,87 Kč
 MIKROTIK INJEKTOR (RBGPOE)
 124,30 Kč
+Baterie LR6 / AA Energizer Industrial (balení 10 ks)
+61,56 Kč
 Blog
 Výpis článků
 Jak zabránit vytopení domácnosti? Detektory úniku vody a automatické uzavření přívodu
@@ -483,4 +483,4 @@ Detektory plynu do domu, bytu i karavanu: jak vybrat správný typ a kam ho umí
 Pod označením „detektor plynu“ se skrývá několik různých zařízení. Jiný senzor potřebujete pro únik zemního plynu, jiný může být určený pro propan-but...
 Jak vybrat detektor oxidu uhelnatého: kam ho umístit a na co si dát pozor
 6.8.2026
-Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může při ned
+Oxid uhelnatý neboli CO člověk nevidí, necítí ani nerozezná podle chuti. Vzniknout přitom může

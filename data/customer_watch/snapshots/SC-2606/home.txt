@@ -1,4 +1,4 @@
-# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-2606 logicbus.com · home · https://www.logicbus.com · fetched 2026-12-25T09:14:02Z · HTTP 200
 Logicbus | Industrial Automation, Sensors, PLCs & Test Equipment
 Skip to content
 Tienda en español
@@ -161,11 +161,6 @@ USB printer or barcode scanner to AB PLC. Does not include power supply
 (0)
 $941.28
 In stock.
-SPD3303X-E
-Linear programmable DC power supply, model SPD3000X, has 3 isolated outputs: 2 adjustable channels of 32V/3.2A and a selectable channel of 2.5/3.5/5V/3.2A, LCD TFT-LCD screen. Output modes: independent, series , parallel. USB and LAN interface.
-(0)
-$459.00
-In stock.
 435NBX-N700-D
 Gateway ASCII to Allen-Bradley PLC. Move ASCII serial data to and from a MicroLogix, ControlLogix, CompactLogix, PLC-5, and SLC5/05 Allen Bradley PLC over EtherNet/IP. Din Rail Mount. Requieres 12 to 24 VDC power supply (power supply not included)
 (0)
@@ -205,6 +200,11 @@ K109PT
 K109PT is a converter for Thermoresistance PT100 with 2,3,4 wires and provides a mA/V standard output signal.
 (0)
 $168.86
+In stock.
+SPD3303X-E
+Linear programmable DC power supply, model SPD3000X, has 3 isolated outputs: 2 adjustable channels of 32V/3.2A and a selectable channel of 2.5/3.5/5V/3.2A, LCD TFT-LCD screen. Output modes: independent, series , parallel. USB and LAN interface.
+(0)
+$459.00
 In stock.
 6069-410-041
 Dynamic Signal Analyzer Model DT9837A. USB-powered Dynamic Signal Analyzer Model DT9837A; 24-bit, 52.7 kHz, 4 IEPE AI, 1 AO, 1 Tach, AO Readback

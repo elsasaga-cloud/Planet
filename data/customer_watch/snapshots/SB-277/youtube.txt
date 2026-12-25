@@ -1,4 +1,4 @@
-# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-277 instantbyte.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UC_yWaJtmKy9dwFjqV4JT7uA · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-22T17:00:39+00:00	Cómo conectar dos edificios sin desplegar fibra | Grandstream GWN7302	https://www.youtube.com/shorts/O3EzDMEwopY
 2026-12-19T16:29:20+00:00	UniFi Remote de Ubiquiti: accede a la BIOS a distancia con un KVM	https://www.youtube.com/watch?v=htWEK8qD-CQ
 2026-12-19T14:25:14+00:00	MikroTik CRS306-6S: seis puertos SFP de hasta 2,5 Gb/s en un switch compacto	https://www.youtube.com/watch?v=IH1csT08cL8

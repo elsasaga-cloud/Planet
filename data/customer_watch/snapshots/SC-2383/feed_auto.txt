@@ -1,4 +1,4 @@
-# SC-2383 3grouterstore.co.uk · feed_auto · https://routerstore.com/feed/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-2383 3grouterstore.co.uk · feed_auto · https://routerstore.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Wed, 23 Dec 2026 12:16:30 +0000	Milesight part numbers have changed: L04EU is now L0GEU	https://routerstore.com/milesight-part-numbers-l04eu-l0geu/
 Wed, 09 Dec 2026 10:20:44 +0000	New Teltonika Industrial Switches: TSW213, TSW223 and the TSW4 Series	https://routerstore.com/teltonika-tsw213-tsw223-tsw4-series-industrial-switches/
 Mon, 19 Oct 2026 10:44:27 +0000	IoT SIM cards for vending machines: multi-network 4G for cashless and telemetry	https://routerstore.com/iot-sim-cards-for-vending-machines/

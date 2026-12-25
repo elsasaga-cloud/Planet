@@ -1,5 +1,5 @@
-# PA-008 Aspectis Informatikai és Biztonságtechnikai Kft. · sitemap · https://aspectis.hu/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
-2026-12-24T10:27:50+01:00	https://aspectis.hu/
+# PA-008 Aspectis Informatikai és Biztonságtechnikai Kft. · sitemap · https://aspectis.hu/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+2026-12-25T10:40:45+01:00	https://aspectis.hu/
 2025-09-15T14:42:17+02:00	https://aspectis.hu/markaink
 2021-09-02T11:01:01+02:00	https://aspectis.hu/megoldasaink
 2018-12-06T09:07:29+01:00	https://aspectis.hu/szolgaltatasaink

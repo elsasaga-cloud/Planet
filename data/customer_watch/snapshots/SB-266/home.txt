@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,47 +39,44 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Ubiquiti Singlemode simplex optický patch cord SC APC/SC APC, 1m, 50 pack
-2 746 Kč bez DPH
-3 323 Kč s DPH
-MEAN WELL DDR-15L-5 Step-down měnič napětí DC/DC, 15W
-436 Kč bez DPH
-527 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2023G2-LI2U(2.8mm), 2Mpx, 2.8mm, AcuSense
-Hikvision IP dome hybrid kamera DS-2CD2123G2-LIS2U(2.8mm), 2Mpx, 2.8mm, AcuSense
-Seagate HDD Barracuda, 3.5", 24TB, 512e, SATA
-23 251 Kč bez DPH
-28 134 Kč s DPH
-Ubiquiti UniFi Premium Etherlighting patch kabel, 2m, Cat6A, bílý, 10 pack
-1 711 Kč bez DPH
-2 070 Kč s DPH
-Ubiquiti UniFi Access Retrofit Reader Fingerprint G3, černý
-4 165 Kč bez DPH
-5 039 Kč s DPH
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, černý, 10 pack
-516 Kč bez DPH
-624 Kč s DPH
-Dahua LM24-C201P - LED monitor, 24"
-1 654 Kč bez DPH
-2 001 Kč s DPH
-Teltonika WANPLEX, RMS + SD-WAN bonding licence na 10 let
-1 400 Kč bez DPH
-1 694 Kč s DPH
-Ubiquiti UniFi Etherlighting patch kabel, 15cm, Cat6, bílý, 10 pack
-3 Kč bez DPH
-4 Kč s DPH
-TP-Link Tapo T150 Smart senzor lidské přítomnosti
-977 Kč bez DPH
-1 183 Kč s DPH
-DEYE mikroinvertor 500W, 1 MPPT
-2 622 Kč bez DPH
-3 173 Kč s DPH
-Teltonika TeltoCharge Montážní stojan pro 4 elektronabíječky EVC2 a EVC3
-14 462 Kč bez DPH
-17 499 Kč s DPH
-Dataway Datová CAT5E UTP zásuvka na zeď 2x RJ45
-88 Kč bez DPH
-106 Kč s DPH
+Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 5m kabelem, 22kW, 3 fáze, GSM, bez krytu
+18 816 Kč bez DPH
+22 768 Kč s DPH
+Školení na montáže a nastavení měničů Deye, Plzeň, 17.2. a 18.2.2027
+8 000 Kč bez DPH
+9 680 Kč s DPH
+DEYE GB-W-Pack12-2-A3 Bateriový modul, 12.03 kWh, HV
+38 130 Kč bez DPH
+46 137 Kč s DPH
+Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1330/Rx1270nm, 40km, 1x LC, DDM
+464 Kč bez DPH
+561 Kč s DPH
+SanDisk Dash Cam High Endurance Micro SDXC 512GB
+3 833 Kč bez DPH
+4 638 Kč s DPH
+MEAN WELL DDR-15G-24 Step-down měnič napětí DC/DC, 15W
+534 Kč bez DPH
+646 Kč s DPH
+TP-Link M7400 Kapesní 4G LTE Router
+3 475 Kč bez DPH
+4 205 Kč s DPH
+Kingston Micro SDXC Canvas Select Plus Gen3 512GB + SD adaptér
+1 975 Kč bez DPH
+2 390 Kč s DPH
+Goodram Micro SDXC karta 256GB + SD adaptér
+1 042 Kč bez DPH
+1 261 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2683G2-LIZS2U(2.8-12mm), 8Mpx, 2.8-12mm, AcuSense
+Teltonika TeltoCharge Eastron MID Smart meter 3 phase - SDM72D-M V2
+2 171 Kč bez DPH
+2 626 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD2T23G2-4LI(2.8mm), 2Mpx, 2.8mm, 80m LED/IR, AcuSense
+Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý, 50 pack
+2 266 Kč bez DPH
+2 742 Kč s DPH
+Ubiquiti Easy Cable venkovní prodlužovací spojka
+281 Kč bez DPH
+340 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

@@ -1,4 +1,4 @@
-# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-520 abctech.cz · home · https://www.abctech.cz/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 ABCTECH - výpočetní technika a elektronika
 Vážení zákazníci, během vánočního období budeme Vaše objednávky expedovat 23. a 28. 12. 2026. Běžný provoz obnovíme 4. 1. 2027.
 Individuální přístup
@@ -76,69 +76,13 @@ CZK
 abc tech MAG
 Přejít do poradny
 Produktové novinky
-MHPower střešní kabelová průchodka pro solární kabely, 2× MC4, kabel 0,25 m, černá
-Černá střešní průchodka pro dva solární kabely s konektory kompatibilními s MC4 a vývody délky 0,25 m s volnými konci. UV a povětrnostní odolnost pro karavany, obytné vozy či lodě. Rozměry přibližně 181 × 95 × 38 mm.
-319 Kč bez DPH
-386 Kč s DPH
+Huawei OptiXstar EG8041X6-10, GPON ONT Gateway, WiFi 6
+Optická GPON ONT brána s dvoupásmovou Wi-Fi 6 pro optické internetové připojení. Čtyři gigabitové LAN porty, rychlost Wi-Fi až 2402 Mb/s v pásmu 5 GHz a 574 Mb/s v pásmu 2,4 GHz. Napájecí adaptér 12 V / 1 A.
+953 Kč bez DPH
+1 153 Kč s DPH
 Novinka
 Porovnat
 skladem
-Přidat do košíku
-SOLARFAM AST-H7 Sodium-Ion autobaterie 12V 60Ah Start-Stop
-Sodíko-iontová startovací autobaterie 12 V / 60 Ah pro vozidla se systémem Start-Stop. Startovací proud CCA 1050 A, rozměry 315 × 175 × 190 mm. Technologie Na-ion odolává hlubokému vybití; nabíjení při 0 až +60 °C.
-4 688 Kč bez DPH
-5 672 Kč s DPH
-Novinka
-Porovnat
-Není skladem
-Přidat do košíku
-Cudy R700 Gigabit Multi-WAN VPN Router
-Gigabitový VPN router pro menší firmy a kanceláře s až 4 WAN porty rozděluje provoz mezi více internetových linek a podporuje záložní připojení. Nabízí VPN protokoly PPTP, L2TP, OpenVPN, WireGuard a IPsec a správu přes webové rozhraní.
-769 Kč bez DPH
-930 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-MHPower L150-12-OUT-IP67 LiFePO4 baterie 12V 150Ah, Outdoor, Bluetooth, IP67
-Lithiová LiFePO4 baterie 12,8 V / 150 Ah s energií 1,92 kWh, Bluetooth a integrovanou BMS 150 A. Krytí IP67, pouzdro z ABS a více než 6 000 nabíjecích cyklů. Pro elektrické lodní pohony a další venkovní použití.
-13 160 Kč bez DPH
-15 924 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-USB-100W-1M-BK, USB-C kabel s displejem, 1m
-USB-C kabel délky 1 m s podporou Power Delivery až 100 W pro nabíjení telefonů, notebooků a powerbank. Integrovaný displej zobrazuje aktuální nabíjecí výkon, opletený plášť kombinuje materiály PP a PET.
-540 Kč bez DPH
-653 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Teltonika PR5MEC00 kit na DIN lištu
-Ocelový montážní držák pro upevnění routerů Teltonika na DIN lištu. Stříbrné provedení, hmotnost 57 g, určený pro vnitřní instalace.
-143 Kč bez DPH
-173 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-0.4M-BK-24, UniFi patch kabel, 0.4m, černý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,4 m, černý. Balení 24 ks.
-1 221 Kč bez DPH
-1 477 Kč s DPH
-Novinka
-Porovnat
-skladem
-Přidat do košíku
-Ubiquiti UACC-Cable-Patch-5M-BK, UniFi patch kabel, 5m, černý
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 5 m, černý.
-164 Kč bez DPH
-198 Kč s DPH
-Novinka
-Porovnat
-Není skladem
 Přidat do košíku
 Ubiquiti UACC-Cable-Patch-1M-BL-10, UniFi patch kabel, 1m, modrý, 10-pack
 Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, modrý. Balení 10 ks.
@@ -148,10 +92,66 @@ Novinka
 Porovnat
 skladem
 Přidat do košíku
-Ubiquiti UACC-Cable-Patch-1M-W-24, UniFi patch kabel, 1m, bílý, 24-pack
-Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 1 m, bílý. Balení 24 ks.
-1 915 Kč bez DPH
-2 317 Kč s DPH
+MikroTik G1317-0600W - Hot Swap 600W napájecí DC zdroj pro CRS320
+Výměnný DC/DC napájecí zdroj 600 W pro switch MikroTik CRS320-8P-8B-4S+RM. Přijímá vstup 36–72 V DC a poskytuje výstup 54,5 V / 10,35 A. Funkce Hot Swap umožňuje výměnu za provozu při dostatečném výkonu druhého zdroje.
+4 215 Kč bez DPH
+5 100 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Solární panel Victron Energy 40Wp/12V Mono
+Monokrystalický fotovoltaický panel 40 Wp pro malé 12V solární systémy. Konstrukce s 36 články, bypass diodami, tvrzeným sklem a rámem z eloxovaného hliníku. Rozměry 540 × 450 × 25 mm, hmotnost 2,2 kg.
+806 Kč bez DPH
+975 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Cudy WR3600H 2.5G Wi-Fi 7 Mesh Router, BE3600
+Dvoupásmový mesh router s Wi-Fi 7 dosahuje až 688 Mb/s na 2,4 GHz a 2880 Mb/s na 5 GHz. Má 2,5Gb/s WAN a 4 gigabitové LAN porty, 4 pevné antény a podporu OFDMA a MU-MIMO. Pracuje jako router, přístupový bod či opakovač a podporuje VPN.
+1 158 Kč bez DPH
+1 401 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Victron Energy EV Charging station V2, Wallbox
+Nabíjecí stanice pro elektromobily s výkonem až 22 kW (3 fáze) nebo 7,3 kW (1 fáze), proudem 6–32 A a konektorem Type 2 s motorickým zámkem. Dotykový LCD 4,3”, nabíjení z přebytků FVE, časové plánování, Bluetooth, Wi-Fi a Ethernet.
+14 630 Kč bez DPH
+17 702 Kč s DPH
+Novinka
+Porovnat
+Není skladem
+Přidat do košíku
+Solární panel Victron Energy 30Wp/12V Mono
+Monokrystalický solární panel 30 Wp pro menší 12V fotovoltaické systémy. Konstrukce s 36 články, eloxovaným hliníkovým rámem a tvrzeným sklem; bypass diody omezují pokles výkonu při zastínění. Rozměry 380 × 450 × 25 mm.
+638 Kč bez DPH
+772 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-3M-W, UniFi patch kabel, 3m, bílý
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 3 m, bílý.
+136 Kč bez DPH
+165 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+MHPower konektor MC4 s integrovaným pojistkovým pouzdrem, pojistka 32 A
+Solární pojistkový konektor MC4 pro jištění fotovoltaických DC obvodů do 1000 V. Integrované pouzdro obsahuje pojistku 32 A o rozměru 10 × 38 mm. Zapojuje se přímo do solárního vedení, krytí IP67 platí při správně provedeném spojení.
+130 Kč bez DPH
+157 Kč s DPH
+Novinka
+Porovnat
+skladem
+Přidat do košíku
+Ubiquiti UACC-Cable-Patch-0.2M-W-24, UniFi patch kabel, 0.2m, bílý, 24-pack
+Ultratenký síťový patch kabel Cat5e U/UTP pro vnitřní instalace s podporou 10 GbE a PoE+++. Měděné vodiče 34 AWG, průměr kabelu 2,5 mm, délka 0,2 m, bílý. Balení 24 ks.
+1 083 Kč bez DPH
+1 310 Kč s DPH
 Novinka
 Porovnat
 Není skladem

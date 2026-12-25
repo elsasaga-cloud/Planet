@@ -1,10 +1,9 @@
-# SC-1220 starelec.fi · sitemap · https://starelec.fi/sitemap.xml · fetched 2026-12-24T09:00:42Z · HTTP 200
-2026-12-24	https://starelec.fi
+# SC-1220 starelec.fi · sitemap · https://starelec.fi/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+2026-12-25	https://starelec.fi
 2026-12-06	https://starelec.fi/sivu/kaupallinen-yhteistyö
 2026-10-27	https://starelec.fi/sivu/yrityksille
 2026-10-25	https://starelec.fi/sivu/myymala
 2026-08-12	https://starelec.fi/sivu/palautusoikeus
-2026-05-07	https://starelec.fi/sivu/oppaat
 2026-05-06	https://starelec.fi/sivu/rekry
 2026-04-14	https://starelec.fi/sivu/tietosuojaseloste
 2026-03-20	https://starelec.fi/sivu/yhteystiedot
@@ -201,3 +200,4 @@
 2026-01-31	https://starelec.fi/tuotemerkki/molveno-oem-s-r-l
 2026-01-31	https://starelec.fi/tuotemerkki/qoltec
 2026-01-31	https://starelec.fi/tuotemerkki/labfacility-ltd
+2026-01-31	https://starelec.fi/tuotemerkki

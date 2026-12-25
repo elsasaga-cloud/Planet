@@ -1,4 +1,4 @@
-# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-959 silarius.com · home · https://silarius.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Security Cameras, Surveillance, IT and Access Control Superstore – Silarius
 Skip to content
 Store notice
@@ -57,12 +57,12 @@ From $129.99
 View all drives
 2TB Silarius by Hitachi $129.99 Add to cart
 4TB Silarius by Hitachi $172.99 Add to cart
-8TB Silarius by Hitachi $349.99 Add to cart
+8TB Silarius by Hitachi $435.99 Add to cart
 10TB Silarius by Hitachi $479.99 Add to cart
 12TB Silarius by Hitachi $549.99 Add to cart
 18TB Silarius by Hitachi $839.99 Add to cart
-22TB Silarius by Hitachi $939.99 Add to cart
-24TB Silarius by Hitachi $1,109.99 Add to cart
+22TB Silarius by Hitachi $1,093.99 Add to cart
+24TB Silarius by Hitachi $1,111.99 Add to cart
 Free Silarius Site Planner
 Design your security system in minutes. We pick every part.
 Find your address on the satellite map or upload a floor plan, drop your cameras where you want them, and the planner builds the complete system: cameras matched to each spot, a recorder with drives for the days you keep video, PoE switches, cable and door access. Live prices, one click to cart.
@@ -381,4 +381,4 @@ New: Silarius Fleet Video, Wi-Fi, GPS and 4G/LTE for every truck, bus and van Mo
 From the Silarius blog
 Guides and news on security cameras, Silarius Cloud and smart surveillance.
 All articles →
-Dec 21, 2026 How High Should You Mount a Security Camera? Height, Angle and Distance for C
+Dec 24, 2026 Caught on Camera, Now What? How to Save and Hand Over Security Footage Afte

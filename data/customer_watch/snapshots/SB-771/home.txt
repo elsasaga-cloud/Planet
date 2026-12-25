@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,8 +52,8 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Contacto magnetico Slim inalambrico AX PRO, HIKVISION DS-PDMCS-EG2-WB(O-STD)
-$ 17 + IVA
+Camara PIR para interiores, 85.9°,12m, imagen a color 24/7 (GIF) AX PRO, HIKVISION DS-PDPC12PF-EG2-WB(O-STD)
+$ 83 + IVA
 Receptor inalambrico a salida cableada, compatib otras marc 868 MHZ, LANTEK SEN.008R
 $ 38 + IVA
 OTROS
@@ -204,37 +204,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-CCTV , ACCESORIOS CCTV
-Cable HDMI 4K Ultra HD 5 mts cobre macho a macho, ...
-$ 11 + IVA
+ESTRUCTURADO , GABINETES Y RACKS
+DIN RAIL in para Gabiente, LANTEK LTK-DINRAIL (ACC...
+$ 3 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+ESTRUCTURADO , FIBRA OPTICA
+Patch cord fibra optica SC-SC OM3 multimodo aqua 3...
+$ 6 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+ACCESORIOS CCTV , ENERGIA
+Fuente de poder 12vdc 1amp, LANTEK LTK-PS01V2
+$ 3 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+SEGURIDAD , CONTROL DE ACCESO
+Kit Videoportero IP WIFI 4MP Audio Bidireccional M...
+$ 241 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 CONTROL DE ACCESO
-Soporte en L para chapas magn?ticas con zumbador N...
+Soporte U para chapas en puerta de vidrio s/marco,...
 $ 7 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Caja modular(Roseta) para fibra optica de 1 puerto...
-$ 1 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ESTRUCTURADO , FIBRA OPTICA
-Patch cord fibra optica SC/LC Multimodo OM4 3 metr...
-$ 7 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-ESTRUCTURADO , CANALIZACION
-Tapas ciegas placas pared faceplate por unidad, LA...
-$ 1 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -268,36 +268,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Inyector POE 30W 802.3at, LANTEK LTK-4805G-AT
-$ 13 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch Distribución L3/ 8 X 2.5GE/ PoE++/ Max 370...
-$ 679 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
-Switch Smart WEB administrable 8 puertos PoE 2.5G ...
-$ 250 + IVA
+Switch 24 GE PoE+ L2 / 4SFP uplink, 370W 6KV Cloud...
+$ 385 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 SWITCHES
-Switch Acceso L2 / 24 GE / 4 SFP+, REYEE RG-NBS320...
-$ 365 + IVA
+Protector voltaje Gigabit PoE Surge Protector Leve...
+$ 20 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch L3 NeverDie / 48 GE PoE / 4 x SFP+ / NO inc...
-$ 1,415 + IVA
+Switch Acceso L2 / 8 GE / 2 SFP, REYEE RG-NBS3100-...
+$ 125 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch 8 GE Administrable / Vlan, Loop prevention,...
+$ 36 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch Industrial PoE administrable 10 GE / 1 PoE+...
+$ 170 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

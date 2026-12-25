@@ -1,4 +1,4 @@
-# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-208 delock.com · home · https://www.triosoft.fi/index.html · fetched 2026-12-25T09:14:02Z · HTTP 200
 Tietokoneet, tietokonehuolto ja tarvikkeet | Triosoft verkkokauppa
 Omat tiedot
 Kirjaudu sisään Yhteystiedot Tilaushistoria Rekisteröidy asiakkaaksi Unohditko tunnukset? Aktivoi kuponki tai lahjakortti
@@ -66,44 +66,38 @@ Merkkiriippumaton tietotekniikkahuolto tietokonehuollossamme.
 Isosta valikoimasta tietotekniikan lisälaitteet, luotettavat ympäristöä säästävat tehdaskunnostetut uusiotietokoneet 2 ja 3 vuoden takuulla. Ethernetkaapelit sisä- ja ulkokäyttöön, PUR ja M12-kaapelit, audiokaapelit (Toslink, XLR, DIN, RCA jne.), tietotekniikka- ja audioadapterit sekä kiinnnitystuotteet kaapeleille, Delock ja Navilock gps- ja antennituotteet , Keystone- ja DIN-kiinnitystuotteet, RS232-kaapelit ja adapterit, Xerox Colotech+ erikoispaperit, Herma tarratetiketit ja tulostustarvikkeet. Tuotteiden nopeat toimitukset ja kilpailukykyiset hinnat. Valikoimastamme laadukkaat Delock, Logilink ja Equip-tuotteet.
 Kuinka voimme auttaa teitä? Jos ei löytynyt muualta, niin meiltä löytyy. Mikäli mielestänne jotain vielä olisi hyvä olla valikoimassamme, vinkatkaa palautelomakkeella .
 Lue yrityksestämme.. Lue tuotteistamme..
-Colotech+ A3 tulostinpaperi 100 g/m2 500 kpl
-Laadukas Colotech paperi väri- ja mustavalkotulostukseen sekä kopiointiin.
-Tee...
-54,90 €
-Saatavilla 1 kpl
-Kytkentäkaapeli USB 2.0 Type-A uros - 5 pin kamera liitin V5 1.5m
-Tätä Delockin liitäntäkaapelia voidaan käyttää liittämään...
-6,50 €
-Saatavilla 0 kpl
-Riviliitin 2-pin - BNC-uros ruuvikiinnityksellä
-BNC-liitinsovitin kuorittujen kaapelipäiden nopeaan johdotukseen
-Riviliitin ruuvikiinnityksellä, sopii...
-2,40 €
-Saatavilla 19 kpl
-BROTHER TN-241M magenta laserkasetti
-Alkuperäinen BROTHER TN-241M magenta laserkasetti
-väriainekasetti malleihin Brother DCP-9015CDW, DCP-9020CDW, HL-3140CW, HL-3150CDW, HL-3170CDW, MFC-9140CDN, MFC-9330CDW, MFC-9340CDW...
-93,00 €
-Delock painonappi 12 mm 4 x juotosliitäntä LED punainen virta symboli
-Tämä Delockin painike on ihanteellinen asennettavaksi ohjauspaneeleihin...
+Tarranauhanippuside lenkillä ja kiinnitysreiällä P 280 x L 38 mm keltainen, 3 kpl
+Tarranauhanippuside lenkillä ja kiinnitysreiällä P...
+5,50 €
+Ethernetkaapeli Cat6 , 90 asteen kulmalla alas, S/FTP, harmaa 0,5m
+Ethernet kaapeli Cat 6 S/FTP (suojattu), LSOH (halogeenivapaa). 26...
 6,90 €
-Delock 10 mm² punottu maadoituskaapeli rengasliittimillä, pituus 300 mm
-Tämä Delockin punottu maadoituskaapeli on suunniteltu...
-13,90 €
-Ethernetkaapeli taittumissuojalla Cat.6A UTP 2m
-Tietoliikennekaapeli Cat6A UTP taittumissuojalla
-Taittumissuojaspiraalin ansiosta...
-10,45 €
-TP-Link TL-SG1008P Gigabit 8-port (4x PoE) kytkin
-Laitteen tyyppi: Kytkin - 8 porttia - hallitsematon
-Kotelon tyyppi: Työpöytä
-Alatyyppi: Gigabit...
-66,00 €
-Saatavilla 0 kpl
-Tarvikelaserkasetti KonicaMinolta TN324 musta
-Yhteensopiva Tarvikelaserkasetti KonicaMinolta TN324 musta
-Yhteensopivuus
-Konica...
+Saatavilla 1 kpl
+Ethernetkaapeli Ultraflex, Cat.6A, S/FTP, keltainen, 0,25 m
+Taipuisa Ethernetkaapeli Ultraflex, Cat.6A, S/FTP, keltainen,
+Pituus...
+3,90 €
+Delock Keystone-pidike koteloille ja paneeliasennukselle, kartiomainen, musta
+Tämä Delockin Keystone-pidike voidaan asentaa...
+2,30 €
+Delock Riser -kortti PCI Express x1 > 2 x PCI 9cm kaapeli, vasemmalle
+Delockin PCI Express riser -kortti mahdollistaa jopa...
+85,00 €
+Canon PFI-102C cyan kasetti
+Kuvaus: Canon PFI-102 C - 130 ml - sinivihreä - original - mustesäiliö
+Mustekapasiteetti: 130...
+105,00 €
+USB Type-C™ 2.0 naaras ja riviliitinsovitin painikkeella
+Tällä Delockin...
+15,90 €
+Antennikaapeli, kullatut liittimet 135dB, 3m
+Ihanteellinen korkean resoluution lähetyksiin (HDTV, Full HD, Ultra HD (UHD / 4K ja korkeampi)) digitaalisignaaleille, kuten...
+15,80 €
+Saatavilla 2 kpl
+AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
+Yhteensopiva AGFAPHOTO CANON CRG-729M MAGENTA LASERKASETTI
+Tulostimille:
+Canon i-SENSYS...
 39,90 €
 Saatavilla 0 kpl
 Triosoft kivijalkamyymälä

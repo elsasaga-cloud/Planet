@@ -1,4 +1,4 @@
-# SC-343 optilinknetwork.com · home · https://optilinknetwork.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-343 optilinknetwork.com · home · https://optilinknetwork.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Optilink Networks
 Optilink Networks Celebrates 20+ Years of Powering Broadband Connectivity
 ×
@@ -57,6 +57,7 @@ Support
 Career
 Blog
 Contact Us
+Technical Support
 X
 High-Speed Network Solutions
 FTTH • GPON/GEPON • OLT/ONT • WDM • SFP • Fiber
@@ -136,7 +137,7 @@ Dedicated Support
 Expert technical assistance and reliable after-sales support
 Innovative Solutions
 Future-ready networking solutions for smarter, faster and scalable connectivity
-— Our Products
+Our Products
 Made in India
 Built to Power India’s Networks
 Optilink Network manufactures GPON OLTs, ONTs, SFP modules, switches, fibre cables, WDM solutions and more to help you build and expand safe & reliable networks
@@ -182,23 +183,17 @@ Your browser does not support the video tag.
 Industries
 We Serve
 Data Centres & Cloud Infrastructure
-High-speed fibre connectivity, switching and optical transceivers for interconnected
-IT infrastructure.
+High-speed fibre connectivity, switching and optical transceivers for interconnected IT infrastructure.
 Cable & Broadband Operators
-Complete FTTH infrastructure for local cable operators, broadband providers and network
-expansion projects.
+Complete FTTH infrastructure for local cable operators, broadband providers and network expansion projects.
 Government & Public Sector
-Networking infrastructure for government buildings, public institutions, digital connectivity
-programmes and tender-based projects.
+Networking infrastructure for government buildings, public institutions, digital connectivity programmes and tender-based projects.
 Telecom & Internet Service Providers
-Access, aggregation and fibre connectivity solutions for ISP networks, telecom infrastructure
-and service delivery.
+Access, aggregation and fibre connectivity solutions for ISP networks, telecom infrastructure and service delivery.
 Enterprises & Corporate Offices
-Reliable connectivity for offices, multi-building workplaces, business parks and enterprise
-IT networks.
+Reliable connectivity for offices, multi-building workplaces, business parks and enterprise IT networks.
 Education & Campus Networks
-Scalable networking for schools, universities, colleges, research institutions and
-connected campuses.
+Scalable networking for schools, universities, colleges, research institutions and connected campuses.
 Why Optilink
 Built on 20+ years of expertise
 With 20+ years of expertise ,

@@ -1,4 +1,4 @@
-# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-276 hanelektronik.com · news_2 · https://hanelektronik.com/blog/duyurular · fetched 2026-12-25T09:14:02Z · HTTP 200
 DUYURULAR
 ANA SAYFA
 KURUMSAL HAKKIMIZDA
@@ -62,25 +62,25 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
+BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
+Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
+ISAF 2017'NİN ALTIN SPONSORUYUZ!
 7-8-9 Mart 2017 ISAF Exclusive’deyiz
 2020 ISAF Exclusive Ankara Güvenlik Fuarı
-MILESIGHT 2018 ÖDÜLLERİ
-ISAF 2017'NİN ALTIN SPONSORUYUZ!
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
 ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
-Bültenimizin İlk Sayısı Yayınlandı
-2018 Yılına Çok Hızlı Giriyoruz
-2021 ISAF Fuarını Başarıyla Tamamladık
-HABERLER Solar Panel Destekli Wifi Kamera
-Güvenlik Kamera Sisteminiz Proaktif mi?
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Akıllı Video Gözetim Sistemleri IVMS
-PTS Hakkında Önemli Bilgiler
-LoRaWAN ve IOT Teknolojileri
+MILESIGHT 2018 ÖDÜLLERİ
+HABERLER Ticari Araçlar İçin Yeni Düzenleme
 Güvenlik Kameraları için Bulut Rehberi
+Akıllı Video Gözetim Sistemleri IVMS
 Axxonsoft Video Gözetim ve Güvenlik Çözümleri
-Ticari Araçlar İçin Yeni Düzenleme
+LoRaWAN ve IOT Teknolojileri
+PTS Hakkında Önemli Bilgiler
+Solar Panel Destekli Wifi Kamera
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+Güvenlik Kamera Sisteminiz Proaktif mi?
 AxxonSoft Video Gözetim ve Güvenlik Çözümleri
 DESTEK DESTEK BOT
 TEKNİK DESTEK
@@ -186,37 +186,37 @@ AVERFIRE
 AVERGUARD
 AVERCLOUD
 TNA
-BLOG DUYURULAR HEDEFİNİZİ TUTTURUN SİZ DE KAZANIN
+BLOG DUYURULAR Bültenimizin İlk Sayısı Yayınlandı
+Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+A-TECH Akıllı Bina Teknolojileri Fuarını Başarıyla Tamamladık
+ISAF 2025 FUARINI BAŞARIYLA TAMAMLADIK
+ISAF 2017'NİN ALTIN SPONSORUYUZ!
 7-8-9 Mart 2017 ISAF Exclusive’deyiz
 2020 ISAF Exclusive Ankara Güvenlik Fuarı
-MILESIGHT 2018 ÖDÜLLERİ
-ISAF 2017'NİN ALTIN SPONSORUYUZ!
-Han Elektronik, 2025 Grundig Security Türkiye Distribütörlüğünü Duyurdu.
+Han Elektronik’ten Önemli Duyuru; Panasonic ile Distribütörlük Anlaşması İmzalandı!
 ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
-Bültenimizin İlk Sayısı Yayınlandı
-2018 Yılına Çok Hızlı Giriyoruz
-2021 ISAF Fuarını Başarıyla Tamamladık
-HABERLER Solar Panel Destekli Wifi Kamera
-Güvenlik Kamera Sisteminiz Proaktif mi?
-Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
-Akıllı Video Gözetim Sistemleri IVMS
-PTS Hakkında Önemli Bilgiler
-LoRaWAN ve IOT Teknolojileri
+MILESIGHT 2018 ÖDÜLLERİ
+HABERLER Ticari Araçlar İçin Yeni Düzenleme
 Güvenlik Kameraları için Bulut Rehberi
+Akıllı Video Gözetim Sistemleri IVMS
 Axxonsoft Video Gözetim ve Güvenlik Çözümleri
-Ticari Araçlar İçin Yeni Düzenleme
+LoRaWAN ve IOT Teknolojileri
+PTS Hakkında Önemli Bilgiler
+Solar Panel Destekli Wifi Kamera
+Panasonic Hava Örneklemeli Yangın Algılama Sistemleri: Erken Uyarıda Akıllı Çözüm
+Güvenlik Kamera Sisteminiz Proaktif mi?
 AxxonSoft Video Gözetim ve Güvenlik Çözümleri
 ÖNE ÇIKAN HABERLER
-LoRaWAN ve IOT Teknolojileri
-3 Temmuz '23
 Akıllı Video Gözetim Sistemleri IVMS
 3 Temmuz '23
-ISAF 2019 İSTANBUL FUARINI BAŞARI İLE TAMAMLADIK
-17 Ekim '19
-Ticari Araçlar İçin Yeni Düzenleme
-8 Eylül '25
-Yeni Mobil Uygulamamız Yayında!
-18 Şubat '18
+ISAF EXCLUSIVE 2019 ANKARA FUARINI BAŞARI İLE TAMAMLADIK
+13 Mart '19
+LoRaWAN ve IOT Teknolojileri
+3 Temmuz '23
+Solar Panel Destekli Wifi Kamera
+3 Temmuz '23
+PTS Hakkında Önemli Bilgiler
+3 Temmuz '23
 DESTEK DESTEK BOT
 TEKNİK DESTEK
 CANLI YAYIN DEMOLARI

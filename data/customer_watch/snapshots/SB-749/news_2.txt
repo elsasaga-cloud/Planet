@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · news_2 · https://www.ecin.ca/success-stories-hydro-quebec · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-749 ecin.ca · news_2 · https://www.ecin.ca/success-stories-hydro-quebec · fetched 2026-12-25T09:14:02Z · HTTP 200
 Success Stories - Hydro-Québec | E.C.I. NETWORKS INC.
 Skip to Content
 Open Solutions
@@ -36,13 +36,10 @@ Synchronization Systems
 GNSS Timing
 CLICK HERE TO SHOP 400g TRANSCEIVERS
 Resources
-SUPPORT
-Create a Ticket
-FAQ
 resources
 Blogs
 Success Stories & Use Cases
-Datasheets & Whitepapers
+Datasheets & Literature
 Videos & Demos
 About Us
 our Company
@@ -51,6 +48,9 @@ our partners
 Open Networking Partners
 Technology Partners Channel Partners
 Support
+Create a Ticket
+Support Portal
+FAQ
 Shop
 0
 EN
@@ -64,6 +64,9 @@ Products
 Resources
 About Us
 Support
+Create a Ticket
+Support Portal
+FAQ
 EN
 FR
 Sign in
@@ -130,7 +133,7 @@ Blog
 FAQ
 Success Stories
 Videos
-Whitepapers
+Datasheets & Literature
 Company
 Support
 About Us

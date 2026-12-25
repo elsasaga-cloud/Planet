@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -193,20 +193,20 @@ Activor Wireless
 Inovonics Wireless
 Sherlotronics Wireless
 Featured Products
-47891
-Wi-Tek Replacement Key for the WI-IOTBOX01/02/03 Range
+48350
+Wi-Tek WI-CPE110-KIT V2:100Mbps PoE Ports, 2.4GHz, 1Km, 24V PoE, Bridge
 POA
 More Info
-27282
-Vanderbilt GM730 Seismic: Detector Mounting Plate
+48295
+Wi-Tek WI-PCES310GF-F: 8x 1000Mbps PoE Ports + 2x 1000Mbps SFP, 145W, Industrial
 POA
 More Info
-48280
-Wi-Tek WI-PS206GF-I V2:4x 100Mbps PoE Ports + 1x 1000Mbps RJ45+SFP, 55W Hardened
+56955
+STP Replacement Protective Cover For 56953
 POA
 More Info
-48460
-Wi-Tek WI-LTE113-O V2: 4G CAT6 Router, 1x 1000Mbps, RJ45, 24V PoE
+31311
+Watchman: 2 x Trade Packs: 5x Smokes + 1 x Controller + Bluetooth Speaker
 POA
 More Info
 Products

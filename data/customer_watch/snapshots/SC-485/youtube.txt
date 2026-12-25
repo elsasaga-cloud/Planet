@@ -1,4 +1,4 @@
-# SC-485 fxc.jp · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCSeFIJnPa22B2ovSxz_pxUQ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SC-485 fxc.jp · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCSeFIJnPa22B2ovSxz_pxUQ · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-21T02:28:02+00:00	【2026/12/21】8ポートマルチギガビット L2+PoEスイッチ「FXCX5512PE」	https://www.youtube.com/watch?v=ZdE2TWeig9I
 2026-10-29T00:44:22+00:00	【2026/10/28】セキュリティと応答性能を両立！「Progress KEMP LoadMaster」WAF実践解説セミナー	https://www.youtube.com/watch?v=bAOfn9JvV5s
 2026-10-16T03:05:17+00:00	【2026/8/26】ネットワーク管理システムFSV-MGR01実践セミナー	https://www.youtube.com/watch?v=FWZDIU7FD_0

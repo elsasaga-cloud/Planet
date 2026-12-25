@@ -1,4 +1,4 @@
-# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-505 eso.co.th · youtube · https://www.youtube.com/@ESOTECHOFFICIAL · fetched 2026-12-25T09:14:02Z · HTTP 200
 2026-12-22T16:37:21+00:00	WECON PLC Editor2 | Compact vs Platform PLC เขียนโปรแกรมต่างกันยังไง?	https://www.youtube.com/watch?v=qIwm9MinVHU
 2026-12-19T10:03:59+00:00	HMI WECON Tutorial EP33 | สร้าง Dropdown List เลือกสูตรและส่งค่าให้ PLC ใน PI Studio	https://www.youtube.com/watch?v=TYsSsbeMJFg
 2026-12-19T09:48:09+00:00	HMI WECON Tutorial EP32 | สร้าง Pie Chart แสดงสัดส่วนข้อมูลเป็นเปอร์เซ็นต์ใน PI Studio	https://www.youtube.com/watch?v=8HtCfiAn-DE

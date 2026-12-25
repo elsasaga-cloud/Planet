@@ -1,4 +1,4 @@
-# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-793 worldstarsecuritycameras.com · home · https://worldstarsecuritycameras.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Wholesale Security Cameras & Installation | Worldstar
 Free shipping on retail (MSRP) orders over $150. Lifetime Support & Software Upgrades Dismiss
 Skip to content
@@ -152,6 +152,7 @@ Articles
 Videos
 Warranty and Returns
 Get a Quote
+Get a free box of Cat6 cable with purchase of $2,000 or more of equipment from the online store Blue or white. Add the Cat6 box to your cart and enter the code. Retail online orders only. Use code FREECAT6
 Wholesale Security Cameras for Dealers & Installers
 Wholesale security cameras & CCTV systems — Worldstar is your #1 source for IP cameras, coax, PTZ & more.
 Explore our diverse range of security cameras and video surveillance systems at dealer wholesale prices.
@@ -279,8 +280,4 @@ HDMI Out CCTV
 Discover the ultimate in surveillance technology with the IPC3515SS-ADF28K-I1-HI, a high-performance 5MP IR dome network camera designed for superior image quality and intelligent security features. Ideal for businesses, homes, and public spaces, this WDR fixed lens camera delivers crystal-clear footage even in challenging lighting conditions.
 Learn More
 Our new Dual Lens Door bell
-Advanced motion, human, and package detection alarms report to Guard Live App and Worldstar NVR for live view, playback, and alarm search. Human detection reduces false alerts by identifying people, while package detection ensures delivery safety and theft prevention.
-Learn More
-IP SPeaker
-High-Performance IPS302015-S Network Speaker for Superior Audio Solutions
-Elevate your audio experience with the IPS302015-S Net
+Advanced motion, human, and package detection alarms report to Guard Live App and Worldstar NVR for live view, playback, and alarm search. Human detection reduces false alerts by identifying people, while package 

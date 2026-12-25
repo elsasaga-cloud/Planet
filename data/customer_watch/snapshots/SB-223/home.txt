@@ -1,4 +1,4 @@
-# SB-223 2mtechnology.net · home · https://www.2mtechnology.net/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-223 2mtechnology.net · home · https://www.2mtechnology.net/ · fetched 2026-12-25T09:14:02Z · HTTP 200
 Advanced Security for High-Risk Environments | 2M Technology
 Skip to content
 Get a Free Quote →
@@ -223,7 +223,7 @@ Fully operational within minutes of arrival
 Stream video remotely using cellular connectivity
 24/7 power via solar panels and battery backups
 Customize with cameras, active deterrents, AI software, and lighting
-Learn More →
+Learn More → about Mobile Surveillance Trailers
 Surveillance for Hazardous Environments
 Explosion-Proof Systems
 Monitor high-risk areas with compliant explosion-proof camera systems designed for oil, gas, chemical, and industrial facilities.
@@ -231,7 +231,7 @@ Designed for safe operation in explosive and high-risk environments
 Heavy-duty camera housings prevent external ignition by containing internal sparks
 Made from 304/316L stainless steel for maximum resistance against corrosion
 Protect any camera from any brand using our custom housings
-Learn More
+Learn More about Explosion-Proof Systems
 High-Throughput Security Screening for Entry Points
 X-Ray Screening Systems
 Detect threats and control access with advanced X-ray scanners and screening systems for buildings, venues, and secure sites.
@@ -239,7 +239,7 @@ Identify threats by distinguishing between organic and inorganic substances
 High-power generators reveal concealed objects through dense materials
 Check high volumes of bags and parcels without creating bottlenecks
 AI threat detection software highlights prohibited items automatically
-Learn More
+Learn More about X-Ray Screening Systems
 Vehicle Monitoring & Access Control for High-Traffic Areas
 License Plate Recognition (LPR)
 Automatically capture, log, and analyze license plates to improve security across parking facilities, gated properties, and campuses.
@@ -247,7 +247,7 @@ Scan license plates on vehicles moving at high speeds
 AI-powered recognition reads plates accurately in various weather conditions
 Integrate with gate barrier systems to automate site entry
 Get alerts when unauthorized vehicles or blacklisted plates are detected
-Learn More
+Learn More about License Plate Recognition (LPR)
 Entry Management for Secure Facilities
 Access Control Systems
 Control and monitor access with integrated systems, including turnstiles, biometric readers, and credential-based entry solutions.
@@ -255,7 +255,7 @@ Regulate physical access to sensitive areas
 Grant access using credentials like biometrics, PIN codes, RFID cards, and fobs
 Manage permissions and review detailed activity logs from a unified dashboard
 Sync with video surveillance and alarm systems
-Learn More
+Learn More about Access Control Systems
 The Best in Security
 2M Technology is dedicated to providing our clients with effective security solutions against potential risks. Contact us for a solution today and protect your business with the best in security from 2M Technology.
 20+ Years of Expertise
@@ -304,26 +304,23 @@ What We Specialize In
 2M Technology specializes in delivering advanced security systems for commercial and industrial environments with unique challenges, including hazardous locations, remote sites and high-security facilities.
 Oil & Gas
 Ensure safety in hazardous areas with explosion-proof monitoring systems made for ATEX, IECEx, & UL compliance.
-Learn More
+Learn More about Oil & Gas
 Construction
 Secure high-value assets and monitor projects with rapidly deployable, solar-powered surveillance trailers.
-Learn More
+Learn More about Construction
 Education
 Protect students and staff while streamlining operations with AI-driven monitoring and threat detection.
-Learn More
+Learn More about Education
 Logistics
 Automate gate entry and protect high-value inventory using high-speed LPR and perimeter surveillance.
-Learn More
+Learn More about Logistics
 Healthcare
 Ensure patient safety and secure restricted areas with touchless access control and high-definition monitoring.
-Learn More
+Learn More about Healthcare
 Trusted By Commercial & Industrial Clients Across the U.S.
 From small businesses to industrial leaders, organizations nationwide scale their security with 2M Technology.
 Remington Park Racing & Casino: Mobile Solar Surveillance Trailer
 Discover how a mobile solar trailer from 2M Technology delivered turnkey casino parking lot surveillance at Remington Park without trenching or grid power.
 Read Case Study
 Petrochemical Integrator: Custom Explosion-Proof Hanwha Dome Camera Housing
-2M Technology engineered 3 custom hazardous area camera housings rated NEC Class II, Division 1 to fit the Hanwha PNV-A9081RLP dome camera for an integrator.
-Read Case Study
-DrSnip Vasectomy Clinic: Ubiquiti UniFi Camera System Installation
-2M Technology installed a
+2M Technology engine
