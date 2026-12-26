@@ -1,5 +1,11 @@
-# SB-086 TAILYN · news_1 · https://www.tailyn.com.tw/en/newsall/ · fetched 2026-12-25T09:14:02Z · HTTP 200
-503 Service Temporarily Unavailable
-Service Temporarily Unavailable
-您的網站目前發生異常，請參考智邦小幫手「 Service Temporarily Unavailable說明 」
-若您還有使用上之任何疑問，請洽詢 客服人員 。
+# SB-086 TAILYN · news_1 · https://www.tailyn.com.tw/en/newsall/ · fetched 2026-12-26T08:49:42Z · HTTP 500
+500 Internal Server Error
+Internal Server Error
+The server encountered an internal error or
+misconfiguration and was unable to complete
+your request.
+Please contact the server administrator at
+mymailer@corp.url.com.tw to inform them of the time this error occurred,
+and the actions you performed just before this error.
+More information about this error may be available
+in the server error log.

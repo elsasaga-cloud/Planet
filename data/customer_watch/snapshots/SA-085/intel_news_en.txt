@@ -1,2 +1,2 @@
-# SA-085 HCS · intel_news_en · https://news.google.com/rss/search?q=%22HCS%20Kablolama%20Sistemleri%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SA-085 HCS · intel_news_en · https://news.google.com/rss/search?q=%22HCS%20Kablolama%20Sistemleri%22&hl=en-US&gl=US&ceid=US:en · fetched 2026-12-26T08:49:42Z · HTTP 200
 

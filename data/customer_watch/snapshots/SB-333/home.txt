@@ -1,4 +1,4 @@
-# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-24T09:00:42Z · HTTP 200
+# SB-333 yli.ro · home · https://yli.ro/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 YLI Control Acces
 HOME
 PRODUSE
@@ -150,21 +150,21 @@ suport
 Customer Service
 Formular Retur/Service
 contact
-SA-AC01 - Amortizor de usa cu arc pentru usi de 20-55 kg
-XK2-BLE+WIFI - Controler de acces standalone cu tastatura mecanica, cititor RFID 13,56 MHz, Bluetooth, Wi-Fi, aplicatie TTLock, IP67
-R20A(RC.SURFACE) - Carcasa protectie ploaie pentru videointerfoanele IP R20A, montaj aparent
-DLK-6200TG-F(TUYA) - Incuietoare smart cu amprenta, cod PIN, cheie electronica si cheie mecanica, aplicatie Tuya, BLE, IP65
-CY-SOFT-ONPREM|SUBSCRIPTION - Abonament anual On-Premise: acces la upgrade-uri software
-SCP-200 - Buton iesire de urgenta resetabil, cu 3 comutatoare NC-COM-NO, IP54
-EC33 - Centrala IP pentru controlul accesului la lift, cu 32 de iesiri releu, extensibila
-SCP-211 - Buton iesire de urgenta cu 3 comutatoare NC-COM-NO, semnalizare acustica si luminoasa, IP54
-M006EM-W - Controler stand-alone EM 125kHz, cu design compact si latime de 30mm
-IPC-HFW1439TC1-A-LED-0280B-PRO - Camera supraveghere IP exterior Dahua WizColor, 4MP, 2.8mm, lumina alba 20m, microfon, POE
-CY-SOFT-3RDTERM - Taxa universala integrare echipament 3RD party (EX. POS), se plateste o data, pe fiecare echipament integrat
-CPK-865G-WP - Buton de urgenta resetabil, verde, 2 × NO/NC/COM, IP65
-YP-902-24-3 - Sursa de alimentare neintreruptibila, pentru control acces, 24Vcc/3A
-WR01-L - Modul de comanda IP cu 2 relee, 2 intrari digitale, comunicatie 4G LTE, Bluetooth si alimentare PoE
+BXB-S18NDZ04-VF-OR-L - Corp bariera de acces auto cu motor BRUSHLESS pe 24Vcc, viteza reglabila 1.5–6 secunde, brat de pana la 6 metri, reversibila
 SFP-10G-1270/1330-20A/B(K+) - Module SFP+ 10GBase-LR, 10Gbps, BiDi, 1270/1330nm, fibra singlemode, distanta pana la 20km
+CY-SUNV3-4G-6100077 - Terminal portabil parcare, taxare parcare, ecran touch 5.5", Android, imprimanta termica 58mm inclusa, scanner QR inclus, POS MYPos NFC
+EC33 - Centrala IP pentru controlul accesului la lift, cu 32 de iesiri releu, extensibila
+R20A(RC.SURFACE) - Carcasa protectie ploaie pentru videointerfoanele IP R20A, montaj aparent
+M006EM-W - Controler stand-alone EM 125kHz, cu design compact si latime de 30mm
+GNT-6FP62E6 - Extender PoE cu 4 porturi PoE 10/100Mbps, 2 porturi uplink PoE IN 60W, functie AI Watchdog
+YP-902-24-3 - Sursa de alimentare neintreruptibila, pentru control acces, 24Vcc/3A
+SMR-W004 - Receptor radio cu trei relee, cod saritor criptat, canale independente si temporizare reglabila
+WR01 - Modul de comanda IP cu 2 relee, 2 intrari digitale, Bluetooth 5.0 si alimentare PoE
+SCP-211 - Buton iesire de urgenta cu 3 comutatoare NC-COM-NO, semnalizare acustica si luminoasa, IP54
+DLK-6200TG-F(TUYA) - Incuietoare smart cu amprenta, cod PIN, cheie electronica si cheie mecanica, aplicatie Tuya, BLE, IP65
+S532(BRAK.F.RAIN) - Carcasa protectie ploaie pentru videointerfonul S532(IP), montaj incastrat
+SMB-T025 - Telecomanda cu un buton, cod saritor, IP54, destinata receptoarelor radio PF009007A, SMR-W004 si SMR-W007
+BXB-S45CB01VF-H-wh-L - Corp bariera cu servomotor 24V, ciclu de utilizare industrial intensiv 100%, brat maxim 4.5m, 1-4 SECUNDE, MTBF 6 milioane
 Noutati
 Supraveghere video Dahua
 YLI CONTROL ACCES anunță cu plăcere parteneriatul de distribuție cu Zhejiang Dahua Technology Co., Ltd. (Dahua Technology), unul din liderii mondiali furnizor de serv....

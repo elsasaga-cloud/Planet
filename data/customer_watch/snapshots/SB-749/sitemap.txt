@@ -1,4 +1,4 @@
-# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-749 ecin.ca · sitemap · https://www.ecin.ca/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-09-23	https://www.ecin.ca/about-us
 2026-09-23	https://www.ecin.ca/ai-datacenter
 2026-11-03	https://www.ecin.ca/blog-400g-qsfpdd-to-100g-breakout-all-practical-options-explained
@@ -12,7 +12,7 @@
 2026-09-16	https://www.ecin.ca/blog-from-deployment-to-production-a-step-by-step-guide-to-implementing-optical-connectivity
 2026-09-16	https://www.ecin.ca/blog-how-microchips-bluesky-gnss-timing-solutions-are-powering-the-next-generation-of-critical-infrastructure
 2026-09-16	https://www.ecin.ca/blog-how-network-engineers-achieve-real-time-visibility-in-high-speed-complex-data-centers
-2026-12-04	https://www.ecin.ca/blog-how-packetmaestro-can-reduce-packet-broker-tco-by-up-to-52
+2026-12-25	https://www.ecin.ca/blog-how-packetmaestro-can-reduce-packet-broker-tco-by-up-to-52
 2026-09-16	https://www.ecin.ca/blog-how-tapstack-and-packetmaestro-fit-together
 2026-09-16	https://www.ecin.ca/blog-how-to-build-a-high-performance-data-center-network-using-connectivity-solutions
 2026-09-16	https://www.ecin.ca/blog-how-to-choose-the-right-optical-transceiver-a-practical-guide-for-data-centers-ai-and-telecom-networks
@@ -46,7 +46,7 @@
 2026-06-23	https://www.ecin.ca/contact-us
 2026-09-15	https://www.ecin.ca/contactus
 2026-12-23	https://www.ecin.ca/cookie-policy
-2026-12-24	https://www.ecin.ca/datasheets
+2026-12-25	https://www.ecin.ca/datasheets
 2026-09-08	https://www.ecin.ca/demo
 2026-09-09	https://www.ecin.ca/faq
 2026-12-19	https://www.ecin.ca/fusion
@@ -65,7 +65,7 @@
 2026-09-08	https://www.ecin.ca/open-solutions
 2026-12-20	https://www.ecin.ca/open-visibility
 2026-05-15	https://www.ecin.ca/packet-broker
-2026-12-21	https://www.ecin.ca/packetmaestro
+2026-12-25	https://www.ecin.ca/packetmaestro
 2026-12-21	https://www.ecin.ca/packetmaestro-pro
 2026-09-23	https://www.ecin.ca/partners
 2026-09-08	https://www.ecin.ca/partners-channel

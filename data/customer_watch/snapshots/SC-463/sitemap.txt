@@ -1,2 +1,4 @@
-# SC-463 atronic.co.in · sitemap · https://atronic.co.in/sitemap_index.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
-
+# SC-463 atronic.co.in · sitemap · https://atronic.co.in/sitemap_index.xml · fetched 2026-12-26T08:49:42Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

@@ -1,4 +1,4 @@
-# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-1072 securame.com · home · https://www.securame.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Securame
 Contacte con nosotros
 Servicio al cliente
@@ -585,7 +585,6 @@ Retenedores
 Cables incendio bobinas
 Contacte con nosotros
 Inicio
-<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Video
 Intrusión
 Accesos
@@ -593,45 +592,46 @@ Software
 kits
 Accesorios
 INCENDIOS
+<p><img src="https://www.securame.com/img/cms/OFERTA (2).png" width="1000" height="563" style="display: block; margin-left: auto; margin-right: auto;" /></p>
 Más vendidos
 Ofertas
 Novedades
-39
+40
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
 0,45 €
 Añadir al carrito
-39
+40
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
 0,45 €
 Añadir al carrito
-39
+40
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
 0,45 €
 Añadir al carrito
-39
+40
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
 0,45 €
 Añadir al carrito
-39
+40
 MF-CARD Tarjeta de proximidad Mifare MF pasivo | Formato CR80
 Precio
 0,45 €
 Añadir al carrito
-34
+35
 CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
 0,20 €
 Añadir al carrito
-34
+35
 CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
 0,20 €
 Añadir al carrito
-34
+35
 CON300-CAT6 Conector RJ45 CAT6 para crimpar
 Precio
 0,20 €

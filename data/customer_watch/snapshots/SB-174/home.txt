@@ -1,4 +1,4 @@
-# SB-174 karerguvenlik.com · home · https://karerguvenlik.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-174 karerguvenlik.com · home · https://karerguvenlik.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Karer Güvenlik Sistemleri | Güvenlik Kamerası Toptan Bayi
 Giriş Yap
 Üye Ol
@@ -140,49 +140,49 @@ KARER
 2+1 0.50 CCTV KABLO 100m
 CCTV50KESİT
 Satış fiyatı
-2.225,11 TL KDV dahil
+2.226,93 TL KDV dahil
 Üye ol, satın al →
 1000+ ADET
 KARER
 BEYAZ KABLOLU BNC KONNEKTÖR
 SP00388
 Satış fiyatı
-64,90 TL KDV dahil
+64,95 TL KDV dahil
 Üye ol, satın al →
 1000+ ADET
 KARER
 KAR BEYAZ BUAT (KAPAKSIZ)
 SP00724
 Satış fiyatı
-55,63 TL KDV dahil
+55,67 TL KDV dahil
 Üye ol, satın al →
 44 ADET
 KARER
 KR-B121-4R-36F2963
 SP01653
 Satış fiyatı
-2.039,69 TL KDV dahil
+2.041,35 TL KDV dahil
 Üye ol, satın al →
 1000+ ADET
 KARER
 POWERJACK
 PWRJACK
 Satış fiyatı
-46,36 TL KDV dahil
+46,39 TL KDV dahil
 Üye ol, satın al →
 Stokta yok
 KARER
 KR-B151-4W6-36F2263
 SP01752
 Satış fiyatı
-2.781,39 TL KDV dahil
+2.783,66 TL KDV dahil
 Üye ol, satın al →
 Stokta yok
 KARER
 KR-D121-4W-28F2963
 SP01643
 Satış fiyatı
-2.039,69 TL KDV dahil
+2.041,35 TL KDV dahil
 Üye ol, satın al →
 Bayilik
 Karer bayisi olun, toptan fiyatlarla çalışın
@@ -192,12 +192,12 @@ Bireysel Üye Ol
 Giriş Yap
 Yeni gelenler Yeni Ürünler
 Tümünü gör →
-871 ADET
+872 ADET
 Diğer
 KR-IPC B151-6W5-36F9508
 SP02301
 Satış fiyatı
-3.337,67 TL KDV dahil
+3.340,39 TL KDV dahil
 Üye ol, satın al →
 52 ADET
 Diğer
@@ -209,18 +209,13 @@ Diğer
 KR-B121-4W6-36F2831
 SP02273
 Fiyat için arayınız
-536 ADET
+534 ADET
 Diğer
 UTP CAT6 KABLO 305MT OUTDOOR 23AWG
 SP02264
 Satış fiyatı
-7.417,04 TL KDV dahil
+7.423,08 TL KDV dahil
 Üye ol, satın al →
-100 ADET
-Diğer
-KR-IPC B151-4W6-36F7953
-SP02263
-Fiyat için arayınız
 11 ADET
 Diğer
 OKAM OK-104EKOW WİFİ MİNİ BATARYALI BALIK GÖZÜ LENS
@@ -235,6 +230,11 @@ Fiyat için arayınız
 Diğer
 O-KAM OK-241PREMİUMW 4 LENS WİFİ PTZ KAMERA
 SP02244
+Fiyat için arayınız
+14 ADET
+Diğer
+OK-231 PREMİUMW WİFİ 4 LENS PTZ CAMERA
+SP02243
 Fiyat için arayınız
 Kampanyalardan ilk siz haberdar olun Yeni ürünler, stok ve fiyat duyuruları e-postanıza gelsin.
 Abone ol
@@ -261,8 +261,8 @@ Garanti şartları
 Yayalar Mahallesi Atasever Caddesi No 44 Pendik İstanbul
 0216 397 33 88 0552 294 72 40
 info@karerguvenlik.com
-$ Alış 51,5072 · Satış 51,5072
-€ Alış 55,0325 · Satış 55,0325
+$ Alış 51,5492 · Satış 51,5492
+€ Alış 55,1722 · Satış 55,1722
 © 2026 Karer Güvenlik Sistemleri · Tüm hakları saklıdır.
 Tasarım & Yazılım:
 ↗

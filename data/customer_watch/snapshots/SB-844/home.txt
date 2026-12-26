@@ -1,4 +1,4 @@
-# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-844 oemarket.com · home · https://oemarket.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 oeMarket.com
 Top
 My products
@@ -94,74 +94,76 @@ Single Mode Optical Fiber Patch Cord - G657 Fiber
 ITU.T G 657 fibers are co...
 Price: US$7.59
 Add to Cart Details
-GaAs PIN Photodiode - 850nm
-This GaAs PIN photodiode is for detection of optical signal at 85...
-Price: US$48.99
+Optical Connector and Adapter Cleaning Pen
+This cleaning pen is a specially designed to clean the connector ...
+Price: US$49.99
 Add to Cart Details
-Optical Isolator 1064nm High Power - PM or SM
-Polarization maintaining optical isolators provide high optical i...
-Price: US$1,490.00
+-10%
+Optical Adapter - Hybrid (male-female)
+Hybrid optical adapters with male to female configuration are ver...
+Price: US$27.00 US$24.20
 Add to Cart Details
--23%
-Optical Fiber Bragg Gratings
-Features
-High accuracy on center wavelength and reflectivit...
-Price: US$115.00 US$89.00
+-6%
+1625nm DFB Laser Diode - Coaxial Pigtailed
+1625nm wavelength has been increasingly becoming an important wav...
+Price: US$339.00 US$319.00
 Add to Cart Details
-Polarization Maintaining Isolator - 1064nm
--16%
-Price: US$309.00 US$259.00
+Polarization Maintaining Fibers for Telecommunications
+Price: US$990.00
 Add to Cart Details
-Gain Flattening Filter for Optical Amplifiers
-Price: US$350.00
+Optical Adapters - LC/MTRJ/MU/E2000
+-19%
+Price: US$4.90 US$3.99
 Add to Cart Details
-EPON OLT Optical Transceiver - 1.25Gbps SFF Module
-Price: US$295.00
+Polarization Maintaining Coupler Module - 1x3, 1x4 or 1x8
+-10%
+Price: US$519.00 US$469.00
 Add to Cart Details
 See all Popular
-WDM Coupler 980/1550nm 980/1064nm - PM or SM
--15%
-Price: US$399.00 US$339.00
+Optical Fiber Isolators - Dual Stages
+-16%
+Price: US$89.00 US$75.00
 Add to Cart Details
-1x8, 1x16 Fiber Optical Switches
--7%
-Price: US$1,390.00 US$1,290.00
+PLC Splitters (Planar Lightwave Circuit)
+-11%
+Price: US$34.90 US$30.99
 Add to Cart Details
-980nm Pump Laser Diode Protection Filter
--12%
-Price: US$169.00 US$149.00
+APD InGaAs Photodiode - 2.0G or 2.5GHz
+-5%
+Price: US$92.99 US$87.90
 Add to Cart Details
 See all Specials
+Multimode Optical Fiber - 62.5/125 or 50/125
+Compared to single mode optical fiber, multimode optical fiber ha ...
+980nm Pump Laser Diode Protection Filter
+-12%
+980nm laser diode is probably the most expensive component in an ...
+Opto-Mechanical Optical Fiber Switch Module - 1xN
+-18%
+MEMS stands for Micro-Electro-Mechanical Systems.
+MEMS techno ...
+10GHz Bandwidth PIN Photodetector
+High speed PIN photodiodes
+To reduce the response time of a ph ...
 Silicon Photodiode - 650nm
 Silicon photodiode is made from a single crystal Si wafer. The ba ...
 1310nm or 1550nm DFB Laser - Coaxial Pigtail
 -20%
 \"DFB\" here means distributed feedback.
 DFB laser diode is an ...
-1310nm or 1550nm FP Laser - Coaxial Pigtail
--7%
-The \"FP\" stands for Fabry-Perot.
-Fabry-Perot laser diode has ...
-10Gb/s Surface-Mount PIN/TIA Detector
-10Gbps PIN-TIA has important role in today\'s ever growing fast o ...
-10GHz Bandwidth PIN Photodetector
-High speed PIN photodiodes
-To reduce the response time of a ph ...
+WDM Coupler 980/1550nm - Fused Fiber
+-6%
+Corning's HI 1060 Flex fiber was specially designed to make fused ...
 1310nm DFB MQW Laser - High Power Analog Module
 -7%
 MQW stands for Multi-Quantum Well.
 Quantum well laser diode is ...
-Erbium Doped Fiber Amplifier - Mini Module
-Erbium Doped Fiber Amplifier - EDFA
-Optical fiber amplifier is ...
-Mini Broadband ASE Light Source
--14%
-ASE stands for amplified spontaneous emission. When a gain medium ...
-Multimode Optical Fiber - 62.5/125 or 50/125
-Compared to single mode optical fiber, multimode optical fiber ha ...
-Optical Fiber Bragg Gratings
--23%
-Optical fiber Bragg grating (FBG) was invented in the late 70's, ...
+ASE Light Source - C+L Bands
+This instrument is a solid-built and very robust bench top produc ...
+Fiber Optical Mux Demux Module - DWDM 100GHz
+-9%
+DWDM stands for dense wavelength division multiplexing.
+WDM is ...
 See all Reviews
 Extra Discount
 Instant 5% off (orders>USD1000)

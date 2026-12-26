@@ -1,4 +1,4 @@
-# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-771 lanprosa.com · home · https://lanprosa.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 lanprosa - Lanprosa
 Skip to navigation
 Skip to main content
@@ -52,10 +52,10 @@ SEGURIDAD
 ALARMAS
 CONTROL DE ACCESO
 VEHICULAR
-Camara PIR para interiores, 85.9°,12m, imagen a color 24/7 (GIF) AX PRO, HIKVISION DS-PDPC12PF-EG2-WB(O-STD)
-$ 83 + IVA
-Receptor inalambrico a salida cableada, compatib otras marc 868 MHZ, LANTEK SEN.008R
-$ 38 + IVA
+HIKVISION DS-PMA-BELL, Sirena 5W 110dB 12VDC (SIRENAS)
+$ 14 + IVA
+Soporte pared sensores inalambricos techo, esquina o cielo, LANTEK SOP.302
+$ 2 + IVA
 OTROS
 ENERGIA
 Search
@@ -204,37 +204,37 @@ Todos los productos
 Compare
 Quick view
 Add to wishlist
-ESTRUCTURADO , GABINETES Y RACKS
-DIN RAIL in para Gabiente, LANTEK LTK-DINRAIL (ACC...
-$ 3 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
 ESTRUCTURADO , FIBRA OPTICA
-Patch cord fibra optica SC-SC OM3 multimodo aqua 3...
-$ 6 + IVA
+Patch cord fibra optica SC/LC Multimodo OM4 3 metr...
+$ 7 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-ACCESORIOS CCTV , ENERGIA
-Fuente de poder 12vdc 1amp, LANTEK LTK-PS01V2
-$ 3 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4k Ultra HD 5 mts Fibra Optica macho a ...
+$ 30 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-SEGURIDAD , CONTROL DE ACCESO
-Kit Videoportero IP WIFI 4MP Audio Bidireccional M...
-$ 241 + IVA
+CCTV , ACCESORIOS CCTV
+Cable HDMI 4K Ultra HD 30 mts Fibra optica macho a...
+$ 51 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 CONTROL DE ACCESO
-Soporte U para chapas en puerta de vidrio s/marco,...
+Soporte en L para chapas magn?ticas con zumbador N...
 $ 7 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+CONTROL DE ACCESO
+Cobertor superior para puertas de vidrio 1 metro, ...
+$ 62 + IVA
 Añadir al carrito
 Ofertas limitadas!
 ¡Aprovecha estos productos con descuento por tiempo limitado!
@@ -268,36 +268,36 @@ Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch 24 GE PoE+ L2 / 4SFP uplink, 370W 6KV Cloud...
-$ 385 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-SWITCHES
-Protector voltaje Gigabit PoE Surge Protector Leve...
-$ 20 + IVA
-Añadir al carrito
-Compare
-Quick view
-Add to wishlist
-REDES , SWITCHES
 Switch Acceso L2 / 8 GE / 2 SFP, REYEE RG-NBS3100-...
 $ 125 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
-REDES , SWITCHES
-Switch 8 GE Administrable / Vlan, Loop prevention,...
-$ 36 + IVA
+SWITCHES
+Switch Acceso L2 / 24 GE / 4 x SFP+ / PoE 370w, RE...
+$ 698 + IVA
 Añadir al carrito
 Compare
 Quick view
 Add to wishlist
 REDES , SWITCHES
-Switch Industrial PoE administrable 10 GE / 1 PoE+...
-$ 170 + IVA
+Switch Distribucion L2+ / 48 GE / 4 x SFP+ / PoE 7...
+$ 1,271 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch industrial POE / NO ADMIN 8 GE / 2 x GE /2 ...
+$ 174 + IVA
+Añadir al carrito
+Compare
+Quick view
+Add to wishlist
+REDES , SWITCHES
+Switch PoE+ 8 GE(2.5GB) 1 uplink SFP+ 10GE, Max 13...
+$ 152 + IVA
 Añadir al carrito
 Accesorios de Fibra Óptica
 Todos los productos

@@ -1,7 +1,7 @@
-# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-453 gmtcontrol.com · home · https://gmtcontrol.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 GMT Endüstriyel Elektronik - GMTCNT - Yerli PLC Üreticisi
 İçeriğe geç Ürünler Destek Dağıtım Kanalları Hakkımızda İletişim Bayi Bul EN
-Endüstriyel PLC Ar-Ge’ye yaptığı yatırımlarla çalışmalarına hız kesmeden devam eden GMT, pazara sunduğu fabrika otomasyonu ve Endüstri 4.0 kapsamında özellikle veri toplama konusunda çözümler sunuyor. Ürünleri incele Operatör Panelleri Endüstriyel uygulamalarda kullanılmak için geliştirilmiş 16,77M renkli TFT dokunmatik operatör panelidir. Bu üründe gerçek zaman saati (RTC) standart olarak mevcuttur. Kullanıcı dostu yazılımı geniş bir kütüphaneye sahiptir ve bilinen tüm PLC’leri desteklemektedir. Ürünleri incele SD7 Serisi Servo Sürücüler Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunmaktadır. Ürünleri incele Hız Kontrol Cihazları MICNO Hız Kontrol Cihazı; PID kontrolü, Modbus RTU haberleşmesi ve sökülebilir operatör paneli sayesinde kolay entegrasyon ve pratik kullanım sağlar. Fan ve pompa uygulamaları için ekonomik, güçlü ve esnek bir invertör çözümüdür. Ürünleri incele
+Endüstriyel PLC Ar-Ge’ye yaptığı yatırımlarla çalışmalarına hız kesmeden devam eden GMT, pazara sunduğu fabrika otomasyonu ve Endüstri 4.0 kapsamında özellikle veri toplama konusunda çözümler sunuyor. Ürünleri incele Operatör Panelleri Endüstriyel uygulamalarda kullanılmak için geliştirilmiş 16,77M renkli TFT dokunmatik operatör panelidir. Bu üründe gerçek zaman saati (RTC) standart olarak mevcuttur. Kullanıcı dostu yazılımı geniş bir kütüphaneye sahiptir ve bilinen tüm PLC’leri desteklemektedir. Ürünleri incele SD7 Serisi Servo Sürücüler Test cihazları, pres, kesim, dolum, paketleme, plastik, gıda vb. makine imalatçılarına çözümler sunmaktadır. Ürünleri incele Hız Kontrol Cihazları MICNO Hız Kontrol Cihazı; PID kontrolü, Modbus RTU haberleşmesi ve sökülebilir operatör paneli sayesinde kolay entegrasyon ve pratik kullanım sağlar. Fan ve pompa uygulamaları için ekonomik, güçlü ve esnek bir invertör çözümüdür. Ürünleri incele Endüstriyel Panel PC Zorlu fabrika şartlarına meydan okuyan donanımı ve güçlü mimarisiyle GMTCNT Endüstriyel Panel PC ve Monitör serisi, üretim hatlarınızda tam kontrol ve maksimum çalışma süresi sunuyor. Ürünleri incele
 Bu Coğrafya’dan Bir Dünya Markası
 Endüstriyel otomasyon ürünlerini Türkiye’de tasarlıyor ve üretiyoruz.
 Ürünleri keşfedin
@@ -15,7 +15,10 @@ Yerli üretim. 7 dijital giriş, 2 termokupl girişi, 2 röle ve 4 transistör �
 GPC8-156-J6412-8-128 Endüstriyel Panel PC
 15.6 inç kapasitif ekran, Intel Celeron J6412 işlemci, 8 GB RAM, 128 GB SSD. IP65 ön panel, fansız soğutma.
 Ürünü inceleyin
-SD7 Serisi Servo Sürücüler GSR-276TC Ekranlı Mini PLC GPC8-156-J6412-8-128 Endüstriyel Panel PC
+GMTCNT Ürün Kataloğu 2026
+PLC, operatör paneli, panel PC, servo sistemler, hız kontrol cihazları ve diğer ürünlerimiz tek katalogda. PDF, 62 sayfa.
+Kataloğu açın
+SD7 Serisi Servo Sürücüler GSR-276TC Ekranlı Mini PLC GPC8-156-J6412-8-128 Endüstriyel Panel PC GMTCNT Ürün Kataloğu 2026
 Çözümler
 Kapak Sıkma Makineleri
 Paketleme Çözümleri

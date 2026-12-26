@@ -1,4 +1,4 @@
-# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-605 Elkov Elektro · home · https://www.elkov.cz/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Elektromateriál a svítidla | ELKOV
 Přejít na obsah
 Upozorňujeme na upravenou otevírací dobu během vánočních svátků. Podrobnosti najdete zde: https://www.elkov.cz/vanocni-otviraci-doba
@@ -143,8 +143,8 @@ Stropní interiérová svítidla
 Užitková svítidla interiérová
 Zápustná, vestavná interiérová svítidla
 Závěsná interiérová svítidla
-Ostatní interiérová svítidla
 Náhradní díly ke svítidlům
+Ostatní interiérová svítidla
 Kancelářská svítidla
 Downlight svítidla
 Přisazená/závěsná svítidla
@@ -178,8 +178,8 @@ Příslušenství k nouzovým svítidlům
 Průmyslová svítidla
 Do prostředí s nebezpečím výbuchu (Ex)
 LED průmyslová svítidla
-Žárovková svítidla
 Zářivková svítidla
+Žárovková svítidla
 Příslušenství a náhradní díly pro průmyslová svítidla
 Přenosná svítidla
 LED reflektory přenosné
@@ -207,10 +207,10 @@ Stožárové výzbroje
 Příslušenství a náhradní díly pro veřejné osvětlení
 Příslušenství a komponenty svítidel
 Ostatní příslušenství a komponenty svítidel
+Předřadníky
 Armatury a skla
 Kondenzátory
 Systémy řízení osvětlení
-Předřadníky
 Objímky a patice
 Další kategorie
 Tlumivky
@@ -228,8 +228,8 @@ Vánoční a dekorativní osvětlení
 Další kategorie
 LED pásky a příslušenství výprodej
 Lištový systém
-Reflektorová svítidla
 Kancelářská svítidla výprodej
+Reflektorová svítidla
 Nouzová svítidla
 Příslušenství a komponenty svítidel
 Lištový systém 3F vč. příslušenství
@@ -509,11 +509,11 @@ Pohony vrat a bran
 Pro dvoukřídlá vrata
 Příslušenství k pohonům vrat
 Pro posuvná vrata
-Chytré zámky Nuki
-Chytré termostaty tado°
 Chytrá domácnost Sonoff
 Inteligentní ovládání
 Chytrá domácnost Homey
+Chytré zámky Nuki
+Chytré termostaty tado°
 iNELS Smart Home
 Chytrá domácnost Shelly
 Chytré jističe

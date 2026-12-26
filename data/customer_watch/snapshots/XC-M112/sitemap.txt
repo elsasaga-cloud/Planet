@@ -1,16 +1,16 @@
-# XC-M112 E.V.D.I. SAS（Environnement Voix Données Image） · sitemap · https://evdi.fr/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
-2026-12-25T07:30:50.572Z	https://evdi.fr
-2026-12-25T07:30:50.572Z	https://evdi.fr/en
-2026-12-25T07:30:50.572Z	https://evdi.fr/products
-2026-12-25T07:30:50.572Z	https://evdi.fr/en/products
-2026-12-25T07:30:50.572Z	https://evdi.fr/cgv
-2026-12-25T07:30:50.572Z	https://evdi.fr/en/cgv
-2026-12-25T07:30:50.572Z	https://evdi.fr/mentions-legales
-2026-12-25T07:30:50.572Z	https://evdi.fr/en/mentions-legales
-2026-12-25T07:30:50.572Z	https://evdi.fr/confidentialite
-2026-12-25T07:30:50.572Z	https://evdi.fr/en/confidentialite
-2026-12-25T07:30:50.572Z	https://evdi.fr/cookies
-2026-12-25T07:30:50.572Z	https://evdi.fr/en/cookies
+# XC-M112 E.V.D.I. SAS（Environnement Voix Données Image） · sitemap · https://evdi.fr/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
+2026-12-26T09:20:38.042Z	https://evdi.fr
+2026-12-26T09:20:38.042Z	https://evdi.fr/en
+2026-12-26T09:20:38.042Z	https://evdi.fr/products
+2026-12-26T09:20:38.042Z	https://evdi.fr/en/products
+2026-12-26T09:20:38.042Z	https://evdi.fr/cgv
+2026-12-26T09:20:38.042Z	https://evdi.fr/en/cgv
+2026-12-26T09:20:38.042Z	https://evdi.fr/mentions-legales
+2026-12-26T09:20:38.042Z	https://evdi.fr/en/mentions-legales
+2026-12-26T09:20:38.042Z	https://evdi.fr/confidentialite
+2026-12-26T09:20:38.042Z	https://evdi.fr/en/confidentialite
+2026-12-26T09:20:38.042Z	https://evdi.fr/cookies
+2026-12-26T09:20:38.042Z	https://evdi.fr/en/cookies
 2026-12-21T20:03:00.210Z	https://evdi.fr/products/amg-amg260m-1f-1s
 2026-12-21T20:03:00.210Z	https://evdi.fr/en/products/amg-amg260m-1f-1s
 2026-12-21T20:03:00.210Z	https://evdi.fr/products/amg-amg260m-1g-1s

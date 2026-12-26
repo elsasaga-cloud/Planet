@@ -1,4 +1,4 @@
-# SB-664 jm.pl · sitemap · https://jm.pl/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-664 jm.pl · sitemap · https://jm.pl/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 	https://jm.pl/pl/baza-wiedzy-7-wip/
 	https://jm.pl/pl/baza-wiedzy-1-wip/
 	https://jm.pl/pl/specjalista-ds-sprzedazy-led-sektor-b2b/

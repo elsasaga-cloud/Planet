@@ -1,4 +1,4 @@
-# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-178 wisp.pl · home · https://www.wisp.pl/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 WISP.PL Dystrybutor sprzętu sieciowego, MikroTik, Ubiquiti, TP-Link, Światłowody
 WISP.PL Sieci bezprzewodowe - Dystrybutor sprzętu sieciowego
 WISP.PL
@@ -291,43 +291,42 @@ MikroTik SXTsq Embedded LTE4 Global (EG25-G&SXTsq) – z rozszerzoną obsługą 
 #MikroTik #SXTsq
 More
 Promocje
-Wisnetworks WIS-L5819S Sector Base Station
-257,07 zł z VAT
-719,55 zł
-209,00 zł netto
+Switch przemysłowy LNK-GY008
+244,77 zł z VAT
+383,58 zł
+199,00 zł netto
 szt
-Najniższa cena z 30 dni: 719,55 zł
-WYPRZEDAŻ
-IP-COM Pro-S8-150W
-564,57 zł z VAT
-629,70 zł
-459,00 zł netto
+Najniższa cena z 30 dni: 383,58 zł
+IP-COM Pro-S24-410W
+1 291,50 zł z VAT
+1 620,53 zł
+1 050,00 zł netto
 szt
-Najniższa cena z 30 dni: 629,70 zł
-Panel Tornado Max 23
-73,80 zł z VAT
-120,54 zł
-60,00 zł netto
+Najniższa cena z 30 dni: 1 620,53 zł
+Uchwyt kablowy KO10, na przewód okrągły ø 10 mm
+4,92 zł z VAT
+9,84 zł
+4,00 zł netto
 szt
-Najniższa cena z 30 dni: 120,54 zł
-TotoLink P100
-6,15 zł z VAT
-12,00 zł
-5,00 zł netto
+Najniższa cena z 30 dni: 9,84 zł
+Tenda TEG1124P-24-250W
+762,60 zł z VAT
+799,50 zł
+620,00 zł netto
 szt
-Najniższa cena z 30 dni: 12,00 zł
-ExtraLink 8F Cable (FRP indoor/ outdoor)
-0,98 zł z VAT
-1,29 zł
-0,80 zł netto
+Najniższa cena z 30 dni: 799,50 zł
+Przejściówka (beczka) N/m - N/m kątowe
+12,18 zł z VAT
+18,08 zł
+9,90 zł netto
 szt
-Najniższa cena z 30 dni: 1,29 zł
-Zasilacz do laptopa Acer, 40W 2.1A 19V, Qoltec, (50058.40W)
-35,67 zł z VAT
-39,98 zł
-29,00 zł netto
+Najniższa cena z 30 dni: 18,08 zł
+DishEter PRO 28 HV
+613,77 zł z VAT
+1 159,89 zł
+499,00 zł netto
 szt
-Najniższa cena z 30 dni: 39,98 zł
+Najniższa cena z 30 dni: 1 159,89 zł
 Najnowsze propozycje
 NOWOŚĆ
 MikroTik LtAP LTE12 ax (LtAP-5HaxT2HaxD&EG120K-EA)
@@ -381,8 +380,8 @@ TP-Link SX3832
 szt
 NOWOŚĆ
 Ubiquiti UniFi Dream Machine Beast (UDM-Beast)
-8 561,23 zł z VAT
-6 960,35 zł netto
+8 046,71 zł z VAT
+6 542,04 zł netto
 szt
 NOWOŚĆ
 Ubiquiti UniFi Switch Enterprise Campus 48S PoE (ECS-48S-PoE)
@@ -392,4 +391,4 @@ szt
 Porównywarka
 Wybierz produkty do porównania
 Towar dnia
-Tenda CP6 obrotowa kamera do monito
+Tenda CP6 obrotowa kamera do monitoringu domow

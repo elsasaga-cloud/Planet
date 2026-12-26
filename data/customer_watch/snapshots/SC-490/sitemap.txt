@@ -1,4 +1,4 @@
-# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-490 hattelandtechnology.com · sitemap · https://www.hattelandtechnology.com/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-01-21	https://www.hattelandtechnology.com/events-blog/milestone-technical-level-1-mcit-kurs-februar-2026-lysa
 2024-08-23	https://www.hattelandtechnology.com/blog/what-is-color-calibration-for-ecdis
 2026-11-12	https://www.hattelandtechnology.com/view_product/p020518_accessory_488

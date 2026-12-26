@@ -1,4 +1,4 @@
-# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-382 securitywarehouse.co.za · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChoogpZ1IldhGhuo1C_6d_A · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-12-21T07:28:41+00:00	Dahua Airshield — Video Verification Accuracy	https://www.youtube.com/watch?v=WIeTI3KWhtU
 2026-12-15T07:36:13+00:00	OPTEX & IDS | Advanced Indoor and Outdoor Security Detection Solutions	https://www.youtube.com/watch?v=aS3D41TvvqQ
 2026-12-08T06:55:55+00:00	Paradox M25 Overview | Connecting Devices, Features & Systems	https://www.youtube.com/watch?v=cRKIdfsp9M8

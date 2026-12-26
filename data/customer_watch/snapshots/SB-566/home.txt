@@ -1,9 +1,9 @@
-# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-566 PCG Bilgisayar LTD.STI. · home · https://pcgbilgisayar.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 PCG Bilgisayar | GIGABYTE Enterprise Türkiye Distribütörü İçeriğe atla Satış ve ön satış +90 216 441 0 724 · Pzt–Cum –Garanti sorgula ↗ (yeni sekmede açılır) Teknik servis Bayimiz olun Müşteri girişi ↗ (yeni sekmede açılır) TR EN
 Ürünler Ürün ara
-GPU sunucular 38
-Hızlı seçim 8 GPU 23 4 GPU 6 Intel Xeon 19 AMD EPYC 14 2U 14 4U 9
-Yeni modeller XL43-ZX0-AAS2 4U · GPU Sunucu AI-AC-POD Intel Gaudi 3 AI-AC-POD NVIDIA HGX B200
+GPU sunucular 40
+Hızlı seçim 8 GPU 24 4 GPU 6 Intel Xeon 19 AMD EPYC 16 2U 14 4U 11
+Yeni modeller G495-DB1-AM1 4U · GPU Sunucu G495-DB2-AM1 4U · GPU Sunucu XL43-ZX0-AAS2 4U · GPU Sunucu
 Rack ve HPC sunucular 64
 Hızlı seçim Intel Xeon 30 AMD EPYC 27 1U 27 2U 27 Çift işlemci 53 Tek işlemci 10
 Yeni modeller R283-Z92-AAV1 2U · Sunucu R283-Z92-AAJ1 2U · Sunucu R283-Z92-AAJ3 2U · Sunucu
@@ -19,16 +19,16 @@ Yeni modeller W793-ZU0-LA71 Tower · GPU İş İstasyonu W773-W80-AAF1 Tower · 
 Sunucu anakartları 18
 Hızlı seçim Intel Xeon 11 AMD EPYC 7 Tek işlemci 11 Çift işlemci 7
 Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı
-NVIDIA GPU ve ağ ürünleri 20
-Alt kategoriler İş İstasyonu GPU Kartları 10 Network Kartları 5 Sunucu GPU Kartları 5
-Yeni modeller RTX PRO 5000 72GB Blackwell NVIDIA RTX PRO 5000 Blackwell NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition NVIDIA
+NVIDIA GPU ve ağ ürünleri 22
+Alt kategoriler İş İstasyonu GPU Kartları 12 Network Kartları 5 Sunucu GPU Kartları 5
+Yeni modeller RTX PRO 4000 Blackwell NVIDIA RTX PRO 4500 Blackwell NVIDIA RTX PRO 5000 72GB Blackwell NVIDIA
 E-View 8
 Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
 Yeni modeller EVB-PB760N Mini PC · Mini PC EVS-7U-12B4N-2A 7U · 7U AMD EPYC Sunucu EVN-1U4S 1U · Network Appliance
 Endüstriyel ve edge AI 5
 Alt kategoriler Edge AI Çözümleri 4 Endüstriyel Çözümler 2
 Yeni modeller AIP-CR68 Box PC · Mega Edge M.2 Serisi Aetina AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi Box PC · AIP-MURE3/5/7-A1 Mega Edge M.2 Serisi AEX-2UA1 2U · NVIDIA MGX Kısa Derinlikli Edge Sunucu
-Tüm GIGABYTE sunucular 93 Tüm ürünler 158
+Tüm GIGABYTE sunucular 95 Tüm ürünler 162
 Çözümler Tüm çözümler Yapay zeka altyapısı Sıvı ve daldırma soğutma HPC ve bilimsel hesaplama Sanallaştırma ve kurumsal altyapı Tasarım, simülasyon ve AI geliştirme Edge ve endüstriyel yapay zeka
 Markalar Tüm markalar ve yetkiler GIGABYTE NVIDIA E-View Aetina
 Bilgi Merkezi Tüm yazılar Yapay Zeka GIGABYTE Haberleri Ürün Duyuruları Teknoloji Makaleleri Veri Merkezi
@@ -38,14 +38,14 @@ Kurumsal Şirket Hakkımızda Hizmetlerimiz Kalite politikası Kariyer Destek ve
 Teklif listesi 0
 Ürün ara Ara
 Tüm ürünlerde ara
-Aileyi seçin, ihtiyacı işaretleyin Tüm ürünler (158) →
-Sunucular GPU sunucular 38 Rack ve HPC sunucular 64 Edge sunucular 14 Depolama sistemleri 16 Tüm GIGABYTE sunucular 93 İş istasyonu ve bileşenler İş istasyonları 9 Sunucu anakartları 18 NVIDIA GPU ve ağ ürünleri 20 E-View ve endüstriyel E-View 8 Endüstriyel ve edge AI 5 GPU sunucular → Yapay zeka eğitimi ve çıkarımı için 8 GPU taban kartlı HGX/OAM sistemler ve PCIe GPU sunucular.
-GPU adedi 2 GPU 4 4 GPU 6 8 GPU 23 10 GPU 2
-İşlemci platformu Intel Xeon 19 AMD EPYC 14 NVIDIA Grace 1 AMD Instinct 1
-Kasa 2U 14 3U 1 4U 9 5U 5 8U 5 8OU 1
-Soğutma Hava soğutma 35 Sıvı soğutma (DLC) 2 Daldırma soğutma 1
-38 model Seçimi temizle Tüm modelleri listele
-Yeni modeller XL43-ZX0-AAS2 4U · GPU Sunucu AI-AC-POD Intel Gaudi 3 AI-AC-POD NVIDIA HGX B200 AI-AC-POD NVIDIA HGX B300
+Aileyi seçin, ihtiyacı işaretleyin Tüm ürünler (162) →
+Sunucular GPU sunucular 40 Rack ve HPC sunucular 64 Edge sunucular 14 Depolama sistemleri 16 Tüm GIGABYTE sunucular 95 İş istasyonu ve bileşenler İş istasyonları 9 Sunucu anakartları 18 NVIDIA GPU ve ağ ürünleri 22 E-View ve endüstriyel E-View 8 Endüstriyel ve edge AI 5 GPU sunucular → Yapay zeka eğitimi ve çıkarımı için 8 GPU taban kartlı HGX/OAM sistemler ve PCIe GPU sunucular.
+GPU adedi 2 GPU 4 4 GPU 6 8 GPU 24 10 GPU 3
+İşlemci platformu Intel Xeon 19 AMD EPYC 16 NVIDIA Grace 1 AMD Instinct 1
+Kasa 2U 14 3U 1 4U 11 5U 5 8U 5 8OU 1
+Soğutma Hava soğutma 37 Sıvı soğutma (DLC) 2 Daldırma soğutma 1
+40 model Seçimi temizle Tüm modelleri listele
+Yeni modeller G495-DB1-AM1 4U · GPU Sunucu G495-DB2-AM1 4U · GPU Sunucu XL43-ZX0-AAS2 4U · GPU Sunucu AI-AC-POD Intel Gaudi 3
 Rack ve HPC sunucular → Sanallaştırma, veritabanı ve HPC kümeleri için 1U ve 2U rack sunucular.
 İşlemci platformu Intel Xeon 30 AMD EPYC 27 AMD Ryzen 3 Ampere 2 NVIDIA Grace 1 AMD Instinct 1
 Kasa 1U 27 2U 27 3U 1 5U 4 8U 5
@@ -76,12 +76,12 @@ Sunucu anakartları → AMD, Intel ve Ampere platformları için GIGABYTE sunucu
 18 model Seçimi temizle Tüm modelleri listele
 Yeni modeller MD25-CG0 Sunucu Anakartı MZ73-LM2 Sunucu Anakartı MZ73-LM1 Sunucu Anakartı MZ73-LM0 Sunucu Anakartı
 NVIDIA GPU ve ağ ürünleri → Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
-Alt kategoriler İş İstasyonu GPU Kartları 10 Network Kartları 5 Sunucu GPU Kartları 5
-GPU mimarisi NVIDIA Blackwell 7 NVIDIA Ada Lovelace 5 NVIDIA Hopper 1
-GPU belleği 16 GB 1 20 GB 2 24 GB 1 32 GB 2 48 GB 2 72 GB 1 96 GB 3 141 GB 1
-Soğutma Aktif (fanlı) 10 Pasif (fansız) 3
-20 model Seçimi temizle Tüm modelleri listele
-Yeni modeller RTX PRO 5000 72GB Blackwell NVIDIA RTX PRO 5000 Blackwell NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition NVIDIA RTX PRO 6000 Blackwell Workstation Edition NVIDIA
+Alt kategoriler İş İstasyonu GPU Kartları 12 Network Kartları 5 Sunucu GPU Kartları 5
+GPU mimarisi NVIDIA Blackwell 9 NVIDIA Ada Lovelace 5 NVIDIA Hopper 1
+GPU belleği 16 GB 1 20 GB 2 24 GB 2 32 GB 3 48 GB 2 72 GB 1 96 GB 3 141 GB 1
+Soğutma Aktif (fanlı) 12 Pasif (fansız) 3
+22 model Seçimi temizle Tüm modelleri listele
+Yeni modeller RTX PRO 4000 Blackwell NVIDIA RTX PRO 4500 Blackwell NVIDIA RTX PRO 5000 72GB Blackwell NVIDIA RTX PRO 5000 Blackwell NVIDIA
 E-View → E-View iş istasyonları, mini PC, sunucu ve ağ cihazları.
 Alt kategoriler E-View İş İstasyonları 2 E-View Mini PC 3 E-View Network & Firewall Çözümleri 4 E-View Sunucular 1
 Kasa Mini PC 3 1U 2 7U 1 Tower 1 4U 1
@@ -131,9 +131,9 @@ Markalar ve yetkiler
 Distribütörü ve iş ortağı olduğumuz markalar
 Tüm markalar ve yetkiler →
 Enterprise Türkiye Distribütörü Sunucu, iş istasyonu, anakart ve raf ölçeğinde GIGAPOD çözümleri.
-Ürünler 118 → Marka ve yetki bilgisi →
+Ürünler 120 → Marka ve yetki bilgisi →
 Compute Partner Veri merkezi ve iş istasyonu GPU kartları, ConnectX ağ kartları ve BlueField DPU.
-Ürünler 20 → Marka ve yetki bilgisi →
+Ürünler 22 → Marka ve yetki bilgisi →
 Intel Intel Partner – Solution Integrator Intel Xeon işlemcili sunucu ve iş istasyonu çözümlerinin projelere entegrasyonu.
 Intel Xeon işlemcili ürünler 64 → Marka ve yetki bilgisi →
 PCG markası PCG markası iş istasyonları, mini PC, sunucu ve ağ cihazları.
@@ -149,10 +149,10 @@ Yazıyı okuyun · 9 dk
 Kurumsal
 1998'den beri kurumsal donanımda tercih edilen teknoloji PCG Bilgisayar; GIGABYTE Enterprise Türkiye distribütörü, NVIDIA Compute Partner olarak yapay zeka, HPC ve veri merkezi projelerinde kurumlarla çalışır.
 1998 Kuruluş
-158 Katalogdaki model
+162 Katalogdaki model
 5 Marka ve iş ortağı
 Şirket Hakkımızda 1998'den bugüne PCG Hizmetlerimiz Ön satış, kurulum ve entegrasyon Kalite politikası Süreçlerimiz ve taahhütlerimiz Kariyer Bizimle çalışın
 Destek ve iş ortaklığı Teknik servis Servis başvurusu ve süreç Garanti sorgula ↗ Seri numarasıyla, servis portalında Müşteri girişi ↗ Sözleşmeli müşteri portalı Bayimiz olun Bayi ve sistem entegratörleri
 KVKK aydınlatma metni
 İletişim PCG Bilgisayar Moment İstanbul B Blok D:77
-Soğanlık, Kartal / İstanbul Yol tarifi al ↗ +90 216 441 
+Soğanlık, Kartal / İstanbul Yol tarifi al ↗ +90 216 441 0 724 +90 546 292 0 724 [email protected] Pazartesi – Cu

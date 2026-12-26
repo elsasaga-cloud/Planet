@@ -1,4 +1,4 @@
-# SB-272 electronikhouse.it · home · https://electronikhouse.it/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-272 electronikhouse.it · home · https://electronikhouse.it/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Home - Electronik House
 Salta al contenuto
 Ricerca per:
@@ -28,11 +28,11 @@ Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – color
 Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
-Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – colore NERO – peso 430 grammi circa – dimensioni STANDARD.
-Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
 Batteria compatibile. 9 celle – 10.8 / 11.1 V – 6600 mAh – 73 Wh – colore NERO – peso 480 grammi circa – dimensioni MAGGIORATE.
+Leggi tutto
+Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – colore NERO – peso 430 grammi circa – dimensioni STANDARD.
 Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
@@ -58,11 +58,11 @@ SISTEMA TELECAMERE UNIVERSALE PER RETROMARCIA CON MONITOR INTEGRABILE NEL PORTAT
 Leggi tutto
 PENNA CON VIDEOCAMERA FULLHD PER REGISTRAZIONI AUDIOVIDEO
 Leggi tutto
+LAMPADA LED PER ESTERMO CON SENSORE DI MOVIMENTO
+Leggi tutto
 LAMPADA LED ESTERNA A BATTERIE CON SENSORE PIR E SUPPORTI
 Leggi tutto
 MINI AURICOLARI BLUETOOTH CON VIVAVOCE CON CUSTODIA PORTATILE
-Leggi tutto
-LAMPADA LED PER ESTERMO CON SENSORE DI MOVIMENTO
 Leggi tutto
 GIRADISCHI BLUETOOTH CON FUNZIONE DIGITALIZZAZIONE DISCHI VINILE E CASSETTE E RIPRODUZIONE SCHEDE SD
 Leggi tutto
@@ -82,27 +82,27 @@ KIT BLUETOOTH 4.0 PER AUTO CON ALTOPARLANTE INCORPORATO
 Leggi tutto
 AURICOLARI BLUETOOTH CON VIVAVOCE E MICROFONO INCORPORATO
 Leggi tutto
+DISPOSITIVO PORTATILE USB PER LA DIGITALIZZAZIONE DI NEGATIVI E PELLICOLE FOTOGRAFICHE CON DISPLAY
+Leggi tutto
 ADATTATORE PER MANGIANASTRI PER USO DI CARD SD CON ATTACCO PER AURICOLARI O CUFFIE
 Leggi tutto
 SUPPORTO SMARTPHONE PER ACCENDISIGARI AUTO CON CARICABATTERIA E 2 PRESE USB 2A
-Leggi tutto
-DISPOSITIVO PORTATILE USB PER LA DIGITALIZZAZIONE DI NEGATIVI E PELLICOLE FOTOGRAFICHE CON DISPLAY
 Leggi tutto
 VIDEO GRABBER USB 2.0
 Leggi tutto
 Batteria compatibile. 4 celle – 7.2 / 7.4 V – 5000 mAh – 35 Wh – colore NERO – peso 210 grammi circa – dimensioni STANDARD.
 Leggi tutto
-Cavo Mini Coassiale + Power RG59 75OHM CU 100MT HD PVC
+IP Camera 5MP Dome Ottica Varifocale POE-H265
 Leggi tutto
-Telecamera Universale 5MPX 4 in 1 AHD Bullet ottica varificale motorizzata 2,8 – 12 mm
+Antenna GSM ANT-MAG Magnetica per Ricezione Segnale
 Leggi tutto
-Universal Video Recorder ibrido 5MP 5 in 1 – 8 canali Analogici + 2 Digitali
+IP Camera 2MPX 1080P Bullet ottica varifocale motorizzata 2,7 – 13,5 mm POE-H265
 Leggi tutto
-Sirena Piezoelettrica da Interno
+Connettore BNC Maschio a compressione per cavo RG59
 Leggi tutto
-Network Video Recorder 4 Canali POE – 5MP- H265
+IP Camera 8MPX Bullet ottica varifocale 3,6 – 11 mm POE WDR
 Leggi tutto
-Telecamera Universale 2MP 1080P 4 In 1 AHD Pinhole Ottica Fissa 3,7mm
+Telecamera Universale 2MP 1080P 4 in 1 AHD Mini Dome ottica fissa 3,6mm
 Leggi tutto
 Ricerca per:
 Ultimi prodotti
@@ -114,11 +114,11 @@ Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – color
 Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
-Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – colore NERO – peso 430 grammi circa – dimensioni STANDARD.
-Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
 Batteria compatibile. 9 celle – 10.8 / 11.1 V – 6600 mAh – 73 Wh – colore NERO – peso 480 grammi circa – dimensioni MAGGIORATE.
+Leggi tutto
+Batteria compatibile. 8 celle – 14.4 / 14.8 V – 4400 mAh – 64 Wh – colore NERO – peso 430 grammi circa – dimensioni STANDARD.
 Leggi tutto
 Batteria compatibile. 6 celle – 10.8 / 11.1 V – 4400 mAh – 48 Wh – colore NERO – peso 320 grammi circa – dimensioni STANDARD.
 Leggi tutto
@@ -144,11 +144,11 @@ SISTEMA TELECAMERE UNIVERSALE PER RETROMARCIA CON MONITOR INTEGRABILE NEL PORTAT
 Leggi tutto
 PENNA CON VIDEOCAMERA FULLHD PER REGISTRAZIONI AUDIOVIDEO
 Leggi tutto
+LAMPADA LED PER ESTERMO CON SENSORE DI MOVIMENTO
+Leggi tutto
 LAMPADA LED ESTERNA A BATTERIE CON SENSORE PIR E SUPPORTI
 Leggi tutto
 MINI AURICOLARI BLUETOOTH CON VIVAVOCE CON CUSTODIA PORTATILE
-Leggi tutto
-LAMPADA LED PER ESTERMO CON SENSORE DI MOVIMENTO
 Leggi tutto
 GIRADISCHI BLUETOOTH CON FUNZIONE DIGITALIZZAZIONE DISCHI VINILE E CASSETTE E RIPRODUZIONE SCHEDE SD
 Leggi tutto
@@ -168,11 +168,11 @@ KIT BLUETOOTH 4.0 PER AUTO CON ALTOPARLANTE INCORPORATO
 Leggi tutto
 AURICOLARI BLUETOOTH CON VIVAVOCE E MICROFONO INCORPORATO
 Leggi tutto
+DISPOSITIVO PORTATILE USB PER LA DIGITALIZZAZIONE DI NEGATIVI E PELLICOLE FOTOGRAFICHE CON DISPLAY
+Leggi tutto
 ADATTATORE PER MANGIANASTRI PER USO DI CARD SD CON ATTACCO PER AURICOLARI O CUFFIE
 Leggi tutto
 SUPPORTO SMARTPHONE PER ACCENDISIGARI AUTO CON CARICABATTERIA E 2 PRESE USB 2A
-Leggi tutto
-DISPOSITIVO PORTATILE USB PER LA DIGITALIZZAZIONE DI NEGATIVI E PELLICOLE FOTOGRAFICHE CON DISPLAY
 Leggi tutto
 VIDEO GRABBER USB 2.0
 Leggi tutto
@@ -198,9 +198,9 @@ Batteria compatibile. 9 celle – 10.8 / 11.1 V – 6600 mAh – 73 Wh – color
 Leggi tutto
 Batteria compatibile. 9 celle – 10.8 / 11.1 V – 6600 mAh – 73 Wh – colore NERO – peso 480 grammi circa – dimensioni MAGGIORATE.
 Leggi tutto
-CARTUCCIA TONER RIGENERATA HP COLOR LASERJET CP3525 CE253A MAGENTA
-Leggi tutto
 CARTUCCIA TONER RIGENERATA HP LASERJET PRO P1506, P1566,1606 CE278A NERO CANON 728
+Leggi tutto
+Batteria compatibile 6 celle 10.8 / 11.1 V 4400 mAh 48 Wh colore NERO dimensioni standard
 Leggi tutto
 Fornitore di Componenti Elettronici
 PANNELLO PATCH 19″ 24 PORTE PER CONNETTORI KEYSTONE (VUOTO) 1/2 UNITA’ SCHERMATO COLORE NERO

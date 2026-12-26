@@ -1,4 +1,4 @@
-# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-2402 sisegusa.com · sitemap · https://www.sisegusa.com/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 2024-10-02	https://www.sisegusa.com/catalogo
 2026-12-11	https://www.sisegusa.com/contactus
 2026-12-15	https://www.sisegusa.com/home
@@ -112,6 +112,7 @@
 	https://www.sisegusa.com/shop/de-ap2012-angulo-plano-20x12-blanco-45
 	https://www.sisegusa.com/shop/de-ap3212-angulo-plano-32x12-blanco-46
 	https://www.sisegusa.com/shop/de-ap4025-angulo-plano-40x25-blanco-2932
+	https://www.sisegusa.com/shop/hy-tqc150fcs-vhf1-antena-150-156-mhz-para-repetidor-portatil-10814
 	https://www.sisegusa.com/shop/hy-gps04-antena-gps-vehicular-3297
 	https://www.sisegusa.com/shop/tp-cpe605-antena-radio-enlace-cpe-5ghz-1x-10-100mbps-23dbi-150mbps-4492
 	https://www.sisegusa.com/shop/tp-cpe710-antena-radio-enlace-cpe-ac-5ghz-1x-10-100-1000mbps-23dbi-867mbps-4485
@@ -129,5 +130,4 @@
 	https://www.sisegusa.com/shop/zk-zkam10a-master-antenas-antihurto-zk-am-principal-acrilico-3775
 	https://www.sisegusa.com/shop/zk-d2180-arco-detector-de-metales-18-zonas-2966
 	https://www.sisegusa.com/shop/ds-isd-smg1118l-arco-detector-de-metales-18-zonas-3883
-	https://www.sisegusa.com/shop/hy-ncn031-arnes-de-pecho-para-bodycam-4228
-	https://www.sisegusa.com/sh
+	htt

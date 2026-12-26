@@ -1,4 +1,5 @@
-# SB-861 bimel.com.tr · youtube · https://www.youtube.com/user/bimelltd · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-861 bimel.com.tr · youtube · https://www.youtube.com/user/bimelltd · fetched 2026-12-26T08:49:42Z · HTTP 200
+2026-12-25T10:00:00+00:00	Huwaei AP673 roma collesium numan numanoglu	https://www.youtube.com/shorts/POEsheLuwoQ
 2026-12-24T10:41:13+00:00	Huawei İdea Hub Christmas 2026	https://www.youtube.com/watch?v=nPZOIyGXeTk
 2026-12-22T14:33:38+00:00	Aten Intelligent audio control	https://www.youtube.com/watch?v=fWyp2YMWFk8
 2026-12-09T09:55:17+00:00	1984'ten 2027'ye: 43 Yıllık Kesintisiz Yüksek Skor! 🕹️🟡	https://www.youtube.com/shorts/uv7RhfZ13hc
@@ -13,4 +14,3 @@
 2026-10-09T13:50:49+00:00	ISAF 30. Uluslararası Güvenlik Akıllı Binalar Yangın ve İSG Fuarı BİMEL Standı Genel Tanıtımı	https://www.youtube.com/watch?v=TOYHcKr3dRM
 2026-10-08T11:10:45+00:00	ATEN Essentials True 4K HDMI Splitter VS5812 VS4812 VS4814	https://www.youtube.com/watch?v=PaE9CVxDncE
 2026-10-05T08:07:55+00:00	Huawei eKit uygulaması internet erişimi için istemci kontrol ilkesi zaman aralığı nasıl ayarlanır?	https://www.youtube.com/shorts/GgLnt-uY8VA
-2026-10-01T06:27:18+00:00	HUAWEI eKit Dijital Platformu ile tanışın	https://www.youtube.com/watch?v=YQwidA3eGKA

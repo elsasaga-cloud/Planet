@@ -1,4 +1,4 @@
-# SB-533 eks-engel.de · home · https://www.eks-engel.de/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-533 eks-engel.de · home · https://www.eks-engel.de/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 fiber optic systems – eks Engel
 Open Menu
 Startseite
@@ -113,6 +113,10 @@ Sie sind hier:
 eks Engel
 DE
 EN
+Wichtige Information: Sicherheitsvorfall bei unserem Newsletter-Dienstleister
+In der Nacht zum 22. Dezember 2026 haben sich Unbefugte Zugriff auf Systeme des E-Mail-Dienstleisters CleverReach verschafft. Dabei wurden auch E-Mail-Adressen aus unserem Newsletter-Verteiler abgegriffen. Namen und Trackingdaten sind nach Angaben von CleverReach nicht betroffen.
+Bitte seien Sie bei E-Mails, die angeblich von eks Engel stammen, besonders aufmerksam. Öffnen Sie keine unerwarteten Links oder Anhänge und geben Sie keine Zugangsdaten ein.
+Fragen beantworten wir Ihnen gerne: Kontakt · Datenschutz
 Das Leben sicherer machen.
 Als inhabergeführtes Familienunternehmen sind wir bekannt für sichere industrielle Vernetzung durch intelligente Produkte und Dienstleistungen. Wir wachsen durch aktive Marktbearbeitung, die Entwicklung von neuen Geschäftsfeldern sowie den Ausbau unserer internationalen Präsenz.
 Unsere Mission – Das Leben sicherer machen.

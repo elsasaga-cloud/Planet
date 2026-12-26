@@ -1,4 +1,4 @@
-# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-323 comptek.ru · home · https://comptek.ru/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 CompTek - Дистрибутор сетевого и телекоммуникационного оборудования
 Дистрибутор серверного, сетевого
 и телекоммуникационного оборудования
@@ -216,11 +216,6 @@ Fanvil
 Компания Fanvil объявила о выходе новой модели беспроводного Wi-Fi IP-телефона Linkvil W626W
 Распродажа складских остатков
 Все предложения
-Dell Precision 7770
-Dell
-17" FHD / i7-12850HX / 32GB / 1TB / RTX A3000 / Win 11 / RUS KB / vPro
-338 000 руб.
-172 500 руб.
 Dell Latitude 5450
 Dell
 14" FHD / Ultra 5 135U / 8GB / 1TB / Ubuntu / Eng KB /
@@ -236,33 +231,39 @@ Dell
 13" FHD Touch / Ultra 5 135U / 16GB / 256GB / Win 11 / RUS KB / vPro
 162 000 руб.
 80 500 руб.
+Dell Vostro 3500
+Dell
+15" FHD / i3-1115G4 / 8GB / 256GB / Win10 (Win11 lic) / RUS KB
+40 000 руб.
+28 750 руб.
 Dell Display 19.5" E2016HV
 Dell
 19.5" / 1600x900 / LED / TN / VGA
 9 550 руб.
 4 025 руб.
-Premium Active Pen PN579X
+NVIDIA Quadro P6000
+24 GB / 1xDVI-D / 4xDisplayPort
+165 000 руб.
+115 000 руб.
+Dell Privacy Filter - 13.3"
 Dell
-5 500 руб.
-2 500 руб.
-Performance Dock WD19DCS, 240W
-Dell
-2xUSB-C 3.1 Gen 2 / USB-A 3.1 Gen 1 / 2xDP / HDMI / USB-C / 2xUSB-A 3.1 Gen1 / RJ45
-77 895 руб.
-13 800 руб.
-WD19 Upgrade Module
-Дополнительный модуль для WD19DC, без адаптера питания
-4 000 руб.
-2 300 руб.
-Logitech Wireless Combo MK270
-Wireless keyboard & mouse ENG+Рус
-3 750 руб.
+3 200 руб.
 1 500 руб.
-Dell Nylon Handle
+Dell Commercial Grade Case
 Dell
-for the Latitude 12 Rugged Tablet
-1 050 руб.
-600 руб.
+Защитный чехол для планшета Latitude 7200 2-in-1
+780 руб.
+575 руб.
+Dell Targus Executive Topload 14"
+Dell
+Сумка-портфель для ноутбука
+4 650 руб.
+2 300 руб.
+Dell Pro Lite 16" Business Case
+Dell
+Сумка-портфель для ноутбука
+1 800 руб.
+1 500 руб.
 Категории
 Все категории
 Российские

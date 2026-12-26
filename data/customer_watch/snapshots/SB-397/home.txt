@@ -1,4 +1,4 @@
-# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-397 netiks.rs · home · http://www.netiks.rs/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Netiks
 NETIKS cenovnik
 POČETNA dobrodošli
@@ -25,7 +25,7 @@ KONTAKT prodajna mesta
 ZAPOSLENJE pridružite nam se
 Skip to content
 Prodavnica
-Svi proizvodi (4040)
+Svi proizvodi (4039)
 Kablovi (485)
 UTP, FTP, SFTP (213)
 Puna žica - solid (24)
@@ -321,12 +321,12 @@ Failover kutije (2)
 PoE svičevi
 PoE komponente
 USB telefoni i gejtveji (4)
-Ethernet svičevi (620)
-Neupravljivi svičevi (68)
+Ethernet svičevi (618)
+Neupravljivi svičevi (66)
 24 porta (1)
 8 portova (4)
 16 portova (1)
-6-8 portova (7)
+6-8 portova (6)
 Upravljivi svičevi (155)
 8 portova
 16 portova (1)

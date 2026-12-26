@@ -1,4 +1,4 @@
-# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-1335 discomp.cz · home · https://www.discomp.cz/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 May we use marketing cookies to let Saleskit (Leady) identify companies that visit this shop and see which pages they visit?
 About Saleskit cookies
@@ -8,71 +8,71 @@ Discomp | dodáváme síťové prvky a bezdrátové řešení pro firmy
 New products
 Best selling
 Reduced price
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 0.15m, white, 10-pack
-59.42 EUR excl. VAT
-Teltonika WANplex, RMS+Bonding license for 1 device, 1 year
-29.83 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, black, 10-pack
-85.33 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 2m, black, 10-pack
-111.24 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-3M-W, UniFi patch cable, 3m, white
-5.31 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL, UniFi patch cable, 0.4m, blue
-2.37 EUR excl. VAT
-Teltonika TSW213, Gigabit AC/DC DIN switch
-184.84 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-BK-10, UniFi patch cable, 0.2m, black, 10-pack
-19.45 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.2M-BL-50, UniFi patch cable, 0.2m, blue, 50-pack
-85.33 EUR excl. VAT
-Ubiquiti UACC-OM-MM-1G-D-I, SFP optical module, Multi-Mode, 550m, 1G, 850nm
-12.95 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 8m, white
-28.52 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-2M-W, UniFi patch cable, 2m, white
-4.33 EUR excl. VAT
-MikroTik L14G-2ax-BT5-HL9&EG800Q, KNOT Gateway HL9
-109.24 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-0.4M-BL-50, UniFi patch cable, 0.4m, blue, 50-pack
-90.72 EUR excl. VAT
 Ubiquiti UACC-Cable-Patch-2M-BL-10, UniFi patch cable, 2m, blue, 10-pack
 39.97 EUR excl. VAT
-Ubiquiti UACC-Cable-Patch-1M-BL-24, UniFi patch cable, 1m, blue, 24-pack
-74.54 EUR excl. VAT
-Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, white
+Ubiquiti Data Center Grade patch cable, Etherlighting, Cat6a, 1m, black
 9.52 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-W, UniFi patch cable, 1m, white
+3.47 EUR excl. VAT
+MikroTik L14G-2ax-BT5-HL9&EG800Q, KNOT Gateway HL9
+109.24 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-W-10, UniFi patch cable, 2m, white, 10-pack
+39.97 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-2M-BL-24, UniFi patch cable, 2m, blue, 24-pack
+86.43 EUR excl. VAT
+MikroTik IAQM-THC2PV-G, CLAIRÉ air quality monitor, grey
+72.82 EUR excl. VAT
+Teltonika TSW420, 2.5G PoE DIN switch, 10G uplink
+250.55 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-1M-BK-24, UniFi patch cable, 1m, black, 24-pack
+74.54 EUR excl. VAT
+Huawei IdeaHub B3 Base, Interactive display, 75"
+2 563.14 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.4M-BL-50, UniFi patch cable, 0.4m, blue, 50-pack
+90.72 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.2M-BK, UniFi patch cable, 0.2m, black
+2.17 EUR excl. VAT
+Ubiquiti USW-Flex-3, UniFi PoE switch, 3-pack
+272.42 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-3M-W-10, UniFi patch cable, 3m, white, 10-pack
+48.59 EUR excl. VAT
+Ubiquiti UACC-Cable-Patch-0.2M-BK-24, UniFi patch cable, 0.2m, black, 24-pack
+42.13 EUR excl. VAT
+Huawei OPS W021 D, Computer module for IdeaHub, 8GB RAM
+1 391.91 EUR excl. VAT
+Huawei OPS A01 D, Android module for IdeaHub, 8GB RAM
+925.21 EUR excl. VAT
 Show next news
-Masterlan conector UTP RJ45, Cat.6, 8p8c, cable, golded, pleated
-0.19 EUR excl. VAT
 Masterlan fiber optic coupler SC-SC, APC, Singlemode, Simplex, without flange
 0.76 EUR excl. VAT
-MaxLink 10G SFP+ optical module, WDM(BiDi), SM, Tx 1270/Rx1330nm, 10km, 1x LC connector, DDM
-18.88 EUR excl. VAT
-MikroTik RouterBOARD E50UG, hEX (2024 version)
-43.65 EUR excl. VAT
-MikroTik RouterBOARD RBSXTsq5nD, SXTsq Lite5, L3
-33.31 EUR excl. VAT
-Ubiquiti UACC-CM-RJ45-MG, 10G Copper Module, SFP+
-59.42 EUR excl. VAT
-Huawei eKitOptiX FG736, Edge ONT & Dual-Band Wi-Fi 7 router
-39.84 EUR excl. VAT
-MaxLink Passive Gigabit PoE adapter with LED
-2.98 EUR excl. VAT
-Masterlan fiber optic pigtail, SCupc, Singlemode 9/125, G.657.A2, 1.5m
-1.54 EUR excl. VAT
-Masterlan comfort patch cable UTP, Cat6, 0,25m, gray
-0.85 EUR excl. VAT
-Solarix connector RJ45 CAT6A a CAT7 STP 8p8c shielded for wire
-1.03 EUR excl. VAT
-TP-Link LS1008G Gigabit switch
-17.86 EUR excl. VAT
-Masterlan conector UTP RJ45, Cat.5e, 8p8c, wire, golded
-0.18 EUR excl. VAT
-Masterlan self-tapping keystone UTP Cat.6a, white, rear terminal block
-1.23 EUR excl. VAT
-MikroTik Passive Gigabit PoE adapter with LED
-4.17 EUR excl. VAT
+Ubiquiti ETH-SP-G2 - Ethernet Surge Protector, max. 10kA
+9.73 EUR excl. VAT
+Protective cap for RJ45 with latch protection, grey color
+0.09 EUR excl. VAT
+TP-Link Archer C64 Dual-Band Wi-Fi Router
+30.28 EUR excl. VAT
+Masterlan DROPX universal fiber optic drop cable - 12F 9/125, SM, LSZH, black, G657A2, 1m
+0.77 EUR excl. VAT
+TP-Link Archer AX53 Wi-Fi 6 Router
+53.98 EUR excl. VAT
+TP-Link TL-SG108 Switch
+25.38 EUR excl. VAT
+Teltonika RMS - Remote administration system for 1 month (Credit)
+3.02 EUR excl. VAT
+Ubiquiti G6 Turret - UniFi Protect camera, 8MP, white
+195.95 EUR excl. VAT
+Masterlan conector FTP RJ45, Cat.6, 8p8c, wire, golded, pleated
+0.27 EUR excl. VAT
+Masterlan outdoor STP coupling, Cat.5e/6/7, IP68, RJ45-RJ45
+6.66 EUR excl. VAT
+Ubiquiti UniFi Etherlighting Patch Cable 1m, white
+5.19 EUR excl. VAT
+Masterlan fiber optic patch cord, LCupc-SCapc, Singlemode 9/125, duplex, 1m
+5.48 EUR excl. VAT
+Huawei AP673 - WiFi7 indoor Tri Band AP, smart antenna, USB, BLE
+161.30 EUR excl. VAT
+Masterlan patch cable UTP, Cat5e, 0,5m, gray
+0.57 EUR excl. VAT
 Sale out
 Unpacked and used
 News
@@ -119,10 +119,10 @@ MikroTik
 WiFi Routers
 60GHz PtP and PtMP
 UniFi UAP
+Industrial powersource
+3G/LTE Routers
+Active PoE
 Extension cords
-Tools
-Wall brackets
-Lattice masts
 About shopping General Terms and Conditions - businessman
 General Terms and Conditions - consumer
 Shipping and payment
@@ -235,4 +235,6 @@ IP camera sets
 Analog Cameras, DVR recorders Analog cameras , DVR - Recording ,
 LCD monitor HDMI, Displayport cables
 Mounting boxes and brackets Mounting boxes , Wallmount , Mast boxes , Ceiling , Corner , Concealed ceiling
-Cameras accessories Ilumination , Lenses , Rackmoun
+Cameras accessories Ilumination , Lenses , Rackmount ears , Solar panels , NVR and PTZ Control Devices , Power adapters
+PoE power
+Thermocamera

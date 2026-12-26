@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-114 Siklu Communication · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UCLj2pBpXDAUR2ASM8ZzxZOg · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-12-21T09:00:04+00:00	mmWave Is the New Microwave: E-band Capacity with Microwave Reach | Ceragon	https://www.youtube.com/watch?v=PCgjuT4-FT8
 2026-12-15T12:00:27+00:00	Telecom 2026 in Review: Hype, Reality and What's Next for 2027	https://www.youtube.com/watch?v=NWRKnzOfZHE
 2026-12-15T12:00:13+00:00	6G Won't Repeat 5G's Mistakes	https://www.youtube.com/shorts/mUhit0paq0g

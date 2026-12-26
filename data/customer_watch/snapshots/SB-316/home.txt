@@ -1,4 +1,4 @@
-# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-316 swl.co.nz · home · https://www.swl.co.nz/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Home Page SWL
 Login
 Email Address
@@ -197,16 +197,16 @@ Featured Products
 Wi-Tek WI-CPE110-KIT V2:100Mbps PoE Ports, 2.4GHz, 1Km, 24V PoE, Bridge
 POA
 More Info
-48295
-Wi-Tek WI-PCES310GF-F: 8x 1000Mbps PoE Ports + 2x 1000Mbps SFP, 145W, Industrial
+66131
+SWL i7 Rack, Intel i7-14700, 32GB Ram, 250Gb SSD, Win11 Pro, 4x HDD Quadro A400
 POA
 More Info
-56955
-STP Replacement Protective Cover For 56953
+07161
+Procell Intense Alkaline: AAA Batteries - Box of 24
 POA
 More Info
-31311
-Watchman: 2 x Trade Packs: 5x Smokes + 1 x Controller + Bluetooth Speaker
+57117
+Sebury STouch2 Keypad & Reader, Wiegand Output/ Input
 POA
 More Info
 Products

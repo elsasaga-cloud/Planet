@@ -1,4 +1,4 @@
-# SB-431 protekna.com · home · https://www.protekna.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-431 protekna.com · home · https://www.protekna.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Protekna - Prodotti e tecnologie per l'automazione
 ita
 eng
@@ -339,6 +339,26 @@ Prezzo
 Oltre 5 pezzi:
 € 162,20
 Offerta
+81.000.6180.0
+WIELAND
+P3 24-20 A ALIMENTATORE TRIFASE 340/575 VAC 20A TEMP. DI LAVORO DA -30°C a+71°C CON DER. A 60°C
+Prezzo
+€ 610,50
+€ 90,00
+Oltre 5 pezzi:
+€ 592,20
+€ 80,00
+Offerta
+VFD037EL43A
+DELTA ELECTRONICS
+Inverter trifase 3x400Vac serie VFD-EL (0-599Hz), IP20 da 3,7Kw H.D. con filtro EMC - completo di tastiera ...
+Prezzo
+€ 312,20
+€ 190,00
+Oltre 5 pezzi:
+€ 301,20
+€ 175,00
+Offerta
 EDS-2008-ELP
 MOXA
 Switch industriale non gestito 5 porte rame 10/100base(x) 12-45vdc -10 +60 C° con contenitore in plastica
@@ -358,26 +378,6 @@ Prezzo
 Oltre 5 pezzi:
 € 377,20
 € 170,00
-Offerta
-VFD037EL43A
-DELTA ELECTRONICS
-Inverter trifase 3x400Vac serie VFD-EL (0-599Hz), IP20 da 3,7Kw H.D. con filtro EMC - completo di tastiera ...
-Prezzo
-€ 312,20
-€ 190,00
-Oltre 5 pezzi:
-€ 301,20
-€ 175,00
-Offerta
-81.000.6180.0
-WIELAND
-P3 24-20 A ALIMENTATORE TRIFASE 340/575 VAC 20A TEMP. DI LAVORO DA -30°C a+71°C CON DER. A 60°C
-Prezzo
-€ 610,50
-€ 90,00
-Oltre 5 pezzi:
-€ 592,20
-€ 80,00
 I nostri marchi
 Saremo chiusi per ferie natalizie dal 23 al 6 gennaio 2027 compresi, riprenderemo le normali attività il 7 dicembre 2027.
 Avvisiamo che dal giorno 18 Dicembre non sarà possibile inviare il materiale.

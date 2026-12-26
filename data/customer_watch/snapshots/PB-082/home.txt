@@ -1,4 +1,4 @@
-# PB-082 Snugfort Limited（ScreenMoove） · home · https://screenmoove.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# PB-082 Snugfort Limited（ScreenMoove） · home · https://screenmoove.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Screen Moove - UK's Leading Digital Signage Company
 We’re on our Christmas break and will be back on 4 January. You can order online as usual. Thank you, and have a Merry Christmas and a Happy New Year!
 Order within for next-business-day delivery.
@@ -628,7 +628,7 @@ All brands
 Featured displays
 ScreenMoove
 Recommended Limited deal
-32" Commercial Monitor - Signage Display
+Screen Moove SM32C 32″ Full HD Commercial Monitor with USB Playback
 SKU SM32C-P
 Portrait
 Landscape

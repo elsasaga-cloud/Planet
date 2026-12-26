@@ -1,4 +1,4 @@
-# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SA-081 4power.it · home · https://www.4power.it/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 4Power | UPS, Networking, Cablaggio Strutturato e Armadi Rack
 Skip to content
 Assistenza Clienti: +39 081 819 3441
@@ -156,36 +156,36 @@ Cataloghi Prodotti
 Scarica ora
 Prodotti in Evidenza
 +
-Armadi con porta cieca
-Armadio Rack a Parete 9U 600×600 Porta Cieca RAL 9004 | 4Net
+Antenne e Cavi
+Antenna Direzionale Flat Panel 5Ghz 18 Dbi
 Esegui l'accesso per visualizzare i prezzi
 +
-Ripiani fissi
-4Net Ripiani fissi Rack 70351U2760 RAL 7035 | RF70351U2760
+L2/ Web Smart
+PLANET AVS-4210-24HP4X: switch AV over IP PoE 24 porte + 4 SFP+ 10G
 Esegui l'accesso per visualizzare i prezzi
 +
-10 GB
-10G Sfp+ Fiber Transceiver (Wdm, Tx:1330Nm, Rx:1270Nm, Ddm) – 70Km
+Bussole
+Bussola ST monomodale con manicotto in zirconia | 4Net
 Esegui l'accesso per visualizzare i prezzi
 +
-Moduli Alimentazione Switch
-Modulo Alimentazione Ridondante Ac 1200W Crps, C16 Socket, 54V Dc Output, 1000-Watt Poe Budget@100-240Vac Per Gs632224P4X
+PoE
+PLANET GT-805A-PD: media converter Gigabit PoE PD RJ45 a SFP
 Esegui l'accesso per visualizzare i prezzi
 +
-Piedini e Staffe di appoggio
-4Net Staffe / supporti Rack 9004XX2760 RAL 9004 | SL9004XX2760
+1 GB
+Modulo Mini Gbic Wdm Tx1550 – 20Km
 Esegui l'accesso per visualizzare i prezzi
 +
-Connettori Keystone RJ45
-Keystone Accoppiatore 2 Connettori Rj45 Utp Cat. 5E – 8P8C Femmi
+Patch Panel 19"
+Pannello Permutazione 24 Porte Ftp Cat. 6 19”
 Esegui l'accesso per visualizzare i prezzi
 +
-Bretelle Monomodali Zip Duplex 9/125 OS2
-Bretella Fibra OS2 LC-SC 30m | 4Net
+Chassis Mount
+Media Converter Gigabit Smart 10/100/1000Base-T A Wdm 1310Nm
 Esegui l'accesso per visualizzare i prezzi
 +
-Bretelle Multimodali Zip Duplex 50/125 OM3
-Bretella Fibra OM3 LC-SC 30m | 4Net
+Managed
+PLANET MC-RPS130: alimentatore ridondante 130 W 100-240 V AC
 Esegui l'accesso per visualizzare i prezzi
 Ultime dal Blog
 Come dimensionare un UPS: differenza tra VA e W, autonomia e criteri di scelta

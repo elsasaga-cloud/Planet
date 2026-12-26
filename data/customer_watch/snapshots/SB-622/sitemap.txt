@@ -1,6 +1,6 @@
-# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-622 market-telecom.kz · sitemap · https://market-telecom.kz/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 	https://market-telecom.kz/
-2026-12-25	https://market-telecom.kz/blog
+2026-12-26	https://market-telecom.kz/blog
 2026-11-09	https://market-telecom.kz/services
 2026-11-09	https://market-telecom.kz/products
 2026-12-07	https://market-telecom.kz/about_shop
@@ -59,7 +59,7 @@
 2026-11-09	https://market-telecom.kz/domophon
 2026-12-18	https://market-telecom.kz/turniket-install
 2026-11-09	https://market-telecom.kz/callfree-8800
-2026-11-09	https://market-telecom.kz/radio
+2026-12-26	https://market-telecom.kz/radio
 2026-11-09	https://market-telecom.kz/smarthome
 2026-11-09	https://market-telecom.kz/raschet-obema-hdd
 2026-11-09	https://market-telecom.kz/airc
@@ -71,6 +71,7 @@
 2026-12-21	https://market-telecom.kz/call-records
 2026-12-23	https://market-telecom.kz/conference
 2026-12-23	https://market-telecom.kz/telefoniya-dlya-klinik
+2026-12-26	https://market-telecom.kz/blog/poc-radio
 2026-12-18	https://market-telecom.kz/blog/raschet-turniketov
 2026-12-17	https://market-telecom.kz/blog/kak-pravilno-prolozhit-vituyu-paru-na-ulitse-po-fasadu-vozduhu-i-v-zemle
 2026-12-02	https://market-telecom.kz/blog/antivirus-dlya-ofisa-chem-otlichaetsya-zaschita-otdelnyh-pk-ot-korporativnogo-resheniya
@@ -171,7 +172,7 @@
 2026-09-26	https://market-telecom.kz/blog/vybor-shkaf
 2026-12-17	https://market-telecom.kz/blog/ups-med
 2025-10-01	https://market-telecom.kz/blog/ucheba-isss
-2025-11-27	https://market-telecom.kz/blog/raciya-pole
+2026-12-26	https://market-telecom.kz/blog/raciya-pole
 2026-11-20	https://market-telecom.kz/blog/business-ups
 2026-12-04	https://market-telecom.kz/blog/speed-internet
 2026-05-28	https://market-telecom.kz/blog/skud-vybor
@@ -212,5 +213,4 @@
 2025-01-27	https://market-telecom.kz/news/gcc6000-grandstream
 2024-12-12	https://market-telecom.kz/blog/jabra-evolve2-buds-tx
 2024-11-08	https://market-telecom.kz/news/jabra-ai
-2025-12-08	https://market-telecom.kz/news/grandstream-ghp630w-i-ghp631w
-
+2025-12-08	https://m

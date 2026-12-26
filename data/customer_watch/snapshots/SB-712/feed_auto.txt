@@ -1,4 +1,4 @@
-# SB-712 maplesystems.com · feed_auto · https://maplesystems.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-712 maplesystems.com · feed_auto · https://maplesystems.com/feed/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Tue, 22 Dec 2026 14:44:24 +0000	Edge AI in Industrial PCs: What NPUs Mean for Predictive Maintenance and Cooling Optimization	https://maplesystems.com/edge-ai-industrial-pcs/
 Tue, 22 Dec 2026 14:43:52 +0000	Industrial PC Digital I/O Explained	https://maplesystems.com/industrial-pc-digital-io-gpio-dio/
 Mon, 07 Dec 2026 15:50:45 +0000	Every Control Layer in a Data Center Build and Why an HMI Is Only the Start	https://maplesystems.com/data-center-control-systems/

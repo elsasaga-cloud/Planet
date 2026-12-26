@@ -1,4 +1,4 @@
-# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-868 fiberden.com · home · https://www.fiberden.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Fiberden
 Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
@@ -18,7 +18,7 @@ Sonlandırma Ekipmanları Tümünü gör ›
 →
 Favorilerim Hesabım
 Giriş Yap
-Kayıt Ol
+Bayi Ol
 Sepetim
 Kategoriler
 Bayi Başvuru
@@ -81,7 +81,7 @@ Siparişlerim/Kargo Takip
 Kredi Kartı Cari Ödeme
 (0212) 875 1522 info@fiberden.com
 Giriş Yap
-Kayıt Ol
+Bayi Ol
 FTTx altyapınız için fiber optik çözümler
 OLT, ONT, PLC splitter, fiber kablo ve konnektörler stoktan, aynı gün kargoda.
 Bayimiz olun › Ürünleri incele ›
@@ -123,8 +123,8 @@ Son 4 adet
 − +
 Sepete ekle
 ATK-GRİ-0002
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 5.753,68 ₺
+KDV hariç · KDV dahil 6.904,42 ₺
 10+ stokta
 − +
 Sepete ekle
@@ -237,71 +237,71 @@ Stokta yok
 İncele
 Kablo ve konnektörler
 ATK-GRİ-0003
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 1 CORE 1000 MT GRİ 4.164,21 ₺
+KDV hariç · KDV dahil 4.997,05 ₺
 Son 10 adet
 − +
 Sepete ekle
 ATK-A2-GRİ-0010
-Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Çelik Askı Telli Drop Kablo (G.657A2) GRİ 2 Core 2000 Metre 15.521,58 ₺
+KDV hariç · KDV dahil 18.625,90 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-A2-SYH-0010
-Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Çelik Askı Telli Drop Kablo (G.567A2) SİYAH 2 Core 1000 Metre 7.798,42 ₺
+KDV hariç · KDV dahil 9.358,10 ₺
 10+ stokta
 − +
 Sepete ekle
 T141
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 2 CORE 1000 MT 5.753,68 ₺
+KDV hariç · KDV dahil 6.904,42 ₺
 100+ stokta
 − +
 Sepete ekle
 ADSS-0004
-Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 8 Core 2000 metre 53.000,00 ₺
+KDV hariç · KDV dahil 63.600,00 ₺
 Son 8 adet
 − +
 Sepete ekle
 ATK-0003
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.567A1) SİYAH 4 CORE 1000 MT 9.085,79 ₺
+KDV hariç · KDV dahil 10.902,95 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-0001
-FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ ÇELİK ASKI TELLİ (G.657A1) SİYAH 1 CORE 1000 MT 4.164,21 ₺
+KDV hariç · KDV dahil 4.997,05 ₺
 10+ stokta
 − +
 Sepete ekle
 T57
-Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Drop Kablo Bina İçi 1 Core 1x1 2.0mmX3.0mm 4.467,37 ₺
+KDV hariç · KDV dahil 5.360,84 ₺
 Stokta
 Seçenek seç
 ATK-0005
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 12 CORE (TÜPLÜ) 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 12 CORE (TÜPLÜ) 1000 MT 26.878,42 ₺
+KDV hariç · KDV dahil 32.254,10 ₺
 10+ stokta
 − +
 Sepete ekle
 ATK-0006
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) 16 CORE (TÜPLÜ) 34.828,42 ₺
+KDV hariç · KDV dahil 41.794,10 ₺
 Stokta
 Seçenek seç
 ADSS-0005
-Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 12 Core 2000 metre 75.714,21 ₺
+KDV hariç · KDV dahil 90.857,05 ₺
 Stokta yok
 İncele
 ADSS-0003
-Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+Fiber Optik Toprak Altı Outdoor Kablo 4 Core 2000 metre 45.426,30 ₺
+KDV hariç · KDV dahil 54.511,56 ₺
 Stokta yok
 İncele
 Çok Satanlar
@@ -337,8 +337,8 @@ Son 4 adet
 − +
 Sepete ekle
 ATK-GRİ-0002
-FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 0 ₺
-KDV hariç · KDV dahil 0,00 ₺
+FİBER OPTİK HAVAİ (ÇELİK ASKI TELLİ) (GRİ A1) 2 CORE 1000 MT 5.753,68 ₺
+KDV hariç · KDV dahil 6.904,42 ₺
 10+ stokta
 − +
 Sepete ekle

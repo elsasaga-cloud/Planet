@@ -1,4 +1,4 @@
-# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-1065 poznan.pl · home · https://www.poznan.pl/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Strona główna | Poznan.pl
 Przejdź do menu głównego
 Przejdź do treści
@@ -393,9 +393,9 @@ Zaakceptuj
 Pominąłeś menu menu
 Aktualności
 Informacje dodatkowe
-piątek, 25 grudnia 2026
-5 o C
-POCHMURNIE
+sobota, 26 grudnia 2026
+3 o C
+DESZCZOWO
 jakość powietrza:
 BARDZO DOBRA
 Pogoda
@@ -407,10 +407,8 @@ VP
 Wigilia Caritas w Poznaniu
 24 grudnia na Międzynarodowych Targach Poznańskich jak zwykle stanęły stoły pełne świątecznych potraw. W organizowanej przez Caritas Wigilii wzięło...
 24.12.2026
+108. rocznica Powstania Wielkopolskiego - jak będzie świętować Poznań?
+W niedzielę, 27 grudnia, obchodzona będzie 108. rocznica wybuchu Powstania Wielkopolskiego. Główne uroczystości powrócą pod pomnik przy skrzyżowaniu...
+26.12.2026
 Co zrobić z jedzeniem po świętach?
-Karp, sałatka warzywna czy śledzie w śmietanie to tradycyjne potrawy, które w święta goszczą na naszych stołach. Czasami jednak jedzenia zostaje za...
-25.12.2026
-Ostatnie pożegnanie Aleksandry Banasiak
-Na Cmentarzu Junikowo pochowano Aleksandrę Banasiak, bohaterkę Poznańskiego Czerwca 1956 r. W ostatniej drodze towarzyszyła jej rodzina, a także...
-23.12.2026
-Świąteczne życzeni
+Karp, sałatka warzywna czy śledzie w śmietanie to tradycyjne potrawy, które w święta goszczą na naszych stołach. Czasami jednak jedzenia zostaje z

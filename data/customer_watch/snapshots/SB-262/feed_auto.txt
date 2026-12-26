@@ -1,4 +1,4 @@
-# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-262 Software Effect Enterprises, Inc · feed_auto · https://www.seei.biz/feed/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Sat, 19 Dec 2026 00:17:47 +0000	Clear All Certificates On A SRX	https://www.seei.biz/clear-all-certificates-on-a-srx/
 Tue, 15 Dec 2026 17:57:00 +0000	ESP32 WROOM 32E Pinout	https://www.seei.biz/esp32-wroom-32e-pinout/
 Sat, 12 Dec 2026 21:01:29 +0000	Disable POE on port on Cisco Switch	https://www.seei.biz/disable-poe-on-port-on-cisco-switch/

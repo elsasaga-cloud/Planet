@@ -1,8 +1,10 @@
-# SB-453 gmtcontrol.com · sitemap · https://gmtcontrol.com/sitemap_index.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-453 gmtcontrol.com · sitemap · https://gmtcontrol.com/sitemap_index.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 	https://gmtcontrol.com/
 	https://gmtcontrol.com/en/
 	https://gmtcontrol.com/urunler/
 	https://gmtcontrol.com/en/urunler/
+	https://gmtcontrol.com/servo-secim-sihirbazi/
+	https://gmtcontrol.com/en/servo-selection-wizard/
 2026-12-25T06:39:50.499Z	https://gmtcontrol.com/plc-cpu-ve-genisleme-modulleri/
 2026-12-25T06:39:50.499Z	https://gmtcontrol.com/en/plc-cpu-and-expansion-modules/
 2026-12-23T16:23:06.570Z	https://gmtcontrol.com/plc-cpu-modulleri/
@@ -65,8 +67,8 @@
 2026-12-23T16:23:07.737Z	https://gmtcontrol.com/en/sd6-60-flange-motors/
 2026-12-23T16:23:07.786Z	https://gmtcontrol.com/sd6-80-flans-motorlar/
 2026-12-23T16:23:07.786Z	https://gmtcontrol.com/en/sd6-80-flange-motors/
-2026-12-23T09:15:22.179Z	https://gmtcontrol.com/sd7-serisi-servo-motor-ve-suruculer/
-2026-12-23T09:15:22.179Z	https://gmtcontrol.com/en/sd7-serisi-servo-motor-ve-suruculer/
+2026-12-25T11:38:24.888Z	https://gmtcontrol.com/sd7-serisi-servo-motor-ve-suruculer/
+2026-12-25T11:38:24.888Z	https://gmtcontrol.com/en/sd7-serisi-servo-motor-ve-suruculer/
 2026-12-23T16:23:07.872Z	https://gmtcontrol.com/sd7-ethercatli-suruculer/
 2026-12-23T16:23:07.872Z	https://gmtcontrol.com/en/sd7-ethercat-drives/
 2026-12-23T16:23:07.951Z	https://gmtcontrol.com/sd7-pulse-analog-rs485-suruculer/
@@ -155,5 +157,4 @@
 2026-12-23T09:15:39.294Z	https://gmtcontrol.com/en/urunler/mini-plc-with-display-gsr-164r/
 2026-12-23T09:15:39.435Z	https://gmtcontrol.com/urunler/gsr-244l4di-4ro/
 2026-12-23T09:15:39.435Z	https://gmtcontrol.com/en/urunler/gsr-244l4di-4ro/
-2026-12-23T16:23:10.521Z	https://gmtcontrol.com/urunler/ekranli-mini-plc-gsr-276tc/
-2026-12-23T16:23:10.521Z	https://gmtcontrol.com/en/urunler/mini-plc-wi
+2026-12-23T16:23:10.521Z	https://gmtcontrol.com/urunler/

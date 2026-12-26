@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · news_2 · https://www.xlrsecurity.com/blog/how-far-can-a-ptz-camera-see/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-409 xlrsecurity.com · news_2 · https://www.xlrsecurity.com/blog/how-far-can-a-ptz-camera-see/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 How Far Can a PTZ Camera See? | XLR Security
 Skip to main content
 Skip to footer
@@ -109,15 +109,15 @@ Be sure to contact us if you have any questions regarding Uniview, especially if
 Jaeden Wiens
 Jaeden has been working in the CCTV industry since 2018. He started with technical support, then quickly moved into sales and marketing. When he’s not writing articles or optimizing the performance of his website, you can find him listening to music or practicing piano at home. You can follow him here on LinkedIn .
 You Might Also Like
-Reyee P2P Wireless Bridge Connects Two Buildings in Toronto
-A Reyee P2P bridge is installed outside an alleyway in the Distillery District. The device is used to bridge to…
-July 28, 2024
-How to Choose the Right Memory Card for Your Security Camera
-When selecting a microSD card for your security camera, it's import to choose one with the right speed, capacity, and…
-May 15, 2023
-Uniview Security Advantages
-As one of the leading manufacturers of security cameras worldwide, Uniview is committed to making its products transparent and secure.…
-February 3, 2022
+Thoughts on the Eufy and Wyze Vulnerabilities
+In November 2022, security researcher Paul Moore discovered a security vulnerability with Eufy cameras. This is a relatively easy vulnerability…
+December 4, 2022
+5 Alternatives to Hikvision with Similar Features & Pricing
+Hikvision is the largest security manufacturer – but what are the alternatives choices? In this article, we cover five brands…
+February 12, 2024
+Uniview 4MP Dual Light Turret Camera Review
+Uniview's new 4MP Dual Light camera has so many features such as two-way audio and ultra motion detection. Additionally, this…
+March 8, 2023
 Our Company
 About Us Contact Us Our Partners Warranty & Returns Uniview Distributor Information
 Blog Gallery FAQ Security Camera Installers My Account

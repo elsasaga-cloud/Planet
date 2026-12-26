@@ -1,4 +1,7 @@
-# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SA-032 Sundar Techno Solutions Pvt. Ltd.（班加罗尔，工业 PC/自动化，Volktek 代理） · auto_youtube · https://www.youtube.com/@SUNDARTECHNOSOLUTIONS · fetched 2026-12-26T08:49:42Z · HTTP 200
+2026-12-26T06:50:39+00:00	THE VEHICLE IS THE COMPUTER | Rugged Fanless Edge AI & Vetronics Computing_Sundar Techno Solutions	https://www.youtube.com/watch?v=l9uzfwOhbJE
+2026-12-25T15:47:16+00:00	STS-BPC14F Fanless Industrial Box PC | Rugged 12th Gen Intel® i5 Computer Smart Factory Automation	https://www.youtube.com/watch?v=vgSCU8eyelc
+2026-12-25T15:40:07+00:00	STS-BPC14F Fanless Industrial Box PC | Rugged 12th Gen Intel® i5 Computer for Industrial Robotics	https://www.youtube.com/watch?v=W3TODeDjW9E
 2026-12-24T12:05:22+00:00	🚀 Transmit High-Speed Industrial Ethernet Over Existing AC/DC Power Lines — With ZERO New Cabling! ⚡	https://www.youtube.com/watch?v=SzoDpWfbEIU
 2026-12-23T15:00:30+00:00	🚀 Transmit High-Speed Industrial Ethernet Over Existing AC/DC Power Lines — With ZERO New Cabling! ⚡	https://www.youtube.com/watch?v=us0SkXAKHfM
 2026-12-23T14:26:17+00:00	🚀 Transmit High-Speed Industrial Ethernet Over Existing AC/DC Power Lines — With ZERO New Cabling! ⚡	https://www.youtube.com/watch?v=S4ICYjFb3Lo
@@ -11,6 +14,3 @@
 2026-12-20T05:26:26+00:00	Backlit Silicone Keyboards for Sugar Mill Packing Stations SUNDAR TECHNO SOLUTIONS, BANGALORE INDIA	https://www.youtube.com/shorts/JyM_CwlyPnM
 2026-12-18T16:37:01+00:00	AMD Ryzen Industrial Motherboards & SBCs | CPU + GPU + NPU | Edge AI & Automation | STS India	https://www.youtube.com/shorts/CpG0X_OoIFA
 2026-12-18T14:21:29+00:00	Windows 11 IoT Enterprise LTSC 2024 | Industrial Panel PC, Rack PC, Rugged Tablet & Laptop | STS	https://www.youtube.com/shorts/S9EzdDBcdpo
-2026-12-11T16:57:44+00:00	3 STS Private AI Servers Explained | Fanless Box PC, STS-680H 4U Rack PC & GPU Server_SUNDAR TECHNO	https://www.youtube.com/shorts/mknvPJE2h6I
-2026-12-10T12:35:47+00:00	STS 6-LAN Industrial Embedded Computer (STS-IMB6LI7) for Medical Robotics and Surgical Automation	https://www.youtube.com/shorts/eoBBjCUtvtc
-2026-12-10T11:17:43+00:00	Liquid Cooled 2U HPC Rackmount Computer | Car Aerodynamics & CFD Simulation | STS India	https://www.youtube.com/shorts/KsP-Z2iHMQ0

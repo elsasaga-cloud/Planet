@@ -1,4 +1,4 @@
-# SB-863 cmd-sec.ru · telegram · https://t.me/s/cmd_cctv · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-863 cmd-sec.ru · telegram · https://t.me/s/cmd_cctv · fetched 2026-12-26T08:49:42Z · HTTP 200
 CMD_CCTV_TEKO – Telegram
 CMD_CCTV_TEKO
 @cmd_cctv
@@ -184,7 +184,7 @@ Forwarded from CMD Техподдержка
 С уважением,
 Команда CMD!
 🎄 5 ❤‍🔥 1 👍 1 🔥 1
-287 views
+288 views
 CMD_CCTV_TEKO
 Каким образом было бы удобно получать оборудование при покупке в ТЕКО?
 Anonymous Poll
@@ -204,7 +204,7 @@ Anonymous Poll
 Самовывоз в Казани из ПВЗ СДЭК, Озон, терминалы Деловых линий, Байкал, ПЭК и т.д.
 27%
 Бесплатная доставка до двери в Казани (до объекта, офиса, вашего склада или дома)
-26 voters 375 views
+26 voters 376 views
 CMD_CCTV_TEKO
 Предпочтительные способы оформления заявки на оборудование при покупке в ТЕКО?
 Anonymous Poll
@@ -216,4 +216,4 @@ Anonymous Poll
 Заявка через сайт
 50%
 Заявка через мессенджеры
-26 voters 390 views
+26 voters 391 views

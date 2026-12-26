@@ -1,4 +1,4 @@
-# SB-427 longlinenetwork.com · feed_auto · https://www.longlinenetwork.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 404
-Not Found
-404
-Not Found
+# SB-427 longlinenetwork.com · feed_auto · https://www.longlinenetwork.com/feed/ · fetched 2026-12-26T08:49:42Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

@@ -1,4 +1,4 @@
-# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-1064 portdepo.ru · home · https://portdepo.ru/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Беспроводное Wi-Fi оборудование Ubiquiti, MikroTik в России
 РЕГИСТРИРУЙСЯ И ПОЛУЧИ СКИДКУ СЕЙЧАС
 ×
@@ -60,17 +60,17 @@ PROFESSIONAL 9
 STANDART 27
 UNIFI SWITCH 14
 UISP SWITCH 2
-ВИДЕОНАБЛЮДЕНИЕ 60
-AI 12
+ВИДЕОНАБЛЮДЕНИЕ 63
+AI 13
 BULLET 8
 COMPACT 8
-DOME 9
+DOME 10
 DOORBELLS 2
 NVR & VIEWPORT 6
 PTZ 5
 SPECIAL DEVICES 6
 THETA 2
-TURRET 5
+TURRET 6
 АКСЕССУАРЫ 11
 ТРАНСИВЕРЫ И КАБЕЛИ 45
 SFP МОДУЛИ 19
@@ -511,4 +511,4 @@ Ubiquiti UniFi Switch Lite 8 PoE (USW-Lite-8-POE) — Управляемый L2-
 В сравнение
 Быстрый просмотр
 MikroTik hAP ax Lite (L41G-2axD)
-MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-CО
+MikroTik hAP ax lite (L41G-2axD) — Компактный Wi-Fi 6 роутер с RouterOS v7, 4 гигабитными портами и питанием USB-C

@@ -1,4 +1,4 @@
-# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-1117 syscom.mx · home · https://www.syscom.mx/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 SYSCOM - Donde los PROs Encuentran TODO | Mayorista Tecnológico México
 Productos
 0
@@ -14,50 +14,49 @@ SYSCOM — Mayorista Tecnológico B2B en México: Videovigilancia, Redes IT, Rad
 Para Ti Lo más vendido Nuevos Demos Noticias Especiales Eventos Blog Caja Abierta Soporte
 Noticias
 Ver todas
-Yohana Valenzuela @ yohana.valenzuela · 8h
+Leopoldo Barragan @ leopoldo.barragan · 17h
+El cobre a 20 metros empieza a fallar: el 4K se cae a 1080p o de plano no sincroniza. El CLS-AOCH/60F-66 de Kramer resuelve el tramo con fibra OM3 híbrida y sostiene 4K@60Hz con 18 Gbps, inmune a EMI y RFI, en un cable de 4.5 mm de diámetro con conectores bañados en oro 24K y K-Lock.
+Conoce el cable óptico HDMI de 20 m syscom.mx
+Yohana Valenzuela @ yohana.valenzuela · 1d
 El jardín ya tiene su pinito de Navidad y nadie nota que también es una bocina.
 La DS-QAE0730G1-V/G de Hikvision va en verde para perderse entre la hojarasca: 30 W sobre línea de 100 V, altavoz de 5", 108 dB de SPL y 50 Hz a 16 kHz. Suena en todo el jardín sin romper el paisaje.
 Conoce la bocina de jardín verde syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 10h
+Nicolas Jimenez @ nicolas.jimenez · 1d
 El audio de una cámara no sirve si solo graba el viento del patio. La DS-2CD2047G3-LI2UY de Hikvision lleva dos micrófonos integrados y detección de audio inteligente, sin micrófono externo ni canal aparte.
 Bala IP 4 MP ColorVu 3.0, lente 2.8 mm F1.0, Dual Light 40 m IR + 40 m luz blanca, AcuSense 3.0, WDR 130 dB, IP67.
-Conoce la bala ColorVu con audio dual syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 14h
+Conoce la bala ColorVu con audio dual syscom.mx 1
+Nicolas Jimenez @ nicolas.jimenez · 1d
 Llega el paquete y no estás. Desde Hik-Connect aprietas el botón y hablas con quien está en la puerta: la DS-2CE78K0T-LTS de Hikvision trae micrófono y bocina integrados, sin equipo de audio aparte.
 Turret TurboHD 3K (5 MP), lente 2.8 mm, Dual Light 40 m IR EXIR + 40 m luz blanca, IP67.
 Conoce el turret con audio de dos vías syscom.mx
-Alberto Márquez @ amarquez · 14h
+Alberto Márquez @ amarquez · 1d
 El celular marca cuatro barras en el patio y una en el sótano del estacionamiento. Ahí la red se cae a 3G o 2G y ninguna app de datos aguanta el ritmo.
 Los kits weBoost para vehículo son tribanda, B5 (850 MHz), B2 (1900 MHz) y B4/66 (2100 MHz): devuelven 4G LTE y llamadas firmes en carretera y en la ciudad. Feliz Noche Buena y un próspero 2027 les desea weBoost.
 Lee la nota completa syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 17h
+Nicolas Jimenez @ nicolas.jimenez · 1d
 Dejar luz blanca encendida toda la noche en un perímetro largo no siempre es viable, pero tampoco quieres perder el color cuando alguien entra.
 La DS-2CD2T47G3-LIY de Hikvision (4 MP, lente 4 mm F1.0) opera en IR hasta 60 m y activa luz blanca al detectar personas o vehículos con AcuSense 3.0. Suma WDR 130 dB, PoE 802.3af, IP67 y NEMA 4X.
 Conoce la bala ColorVu 3.0 de 4 MP syscom.mx 2
-Victor Vega @ victor.vega · 17h
+Victor Vega @ victor.vega · 1d
 Llevar una lectora hasta una caseta o portón sin abrir zanja es posible con el kit WIE01 de YONUSA.
 Incluye módulo maestro y esclavo con enlace cifrado en 915 MHz hasta 1.6 km. Maneja protocolo Wiegand de 8, 26 y 34 bits, 2 relevadores de contacto seco, función TEST y operación de -40 a 85 °C, con fuentes de 12 Vcc y antenas omnidireccionales incluidas.
 Conoce el kit inalámbrico WIE01 syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 18h
+Leopoldo Barragan @ leopoldo.barragan · 1d
 Cuando un tiro exterior ya supera lo que aguanta el calibre 14, bajar la caída se vuelve prioridad.
 El EP1202EXT/500 de EPCOM ProAudio entrega 152 m (500 ft) en 2x12 AWG 100% cobre, forro negro de 8.6 mm con cinta protectora contra humedad y rip-cord para enterrado directo. Opera de -20 a 75 °C y hasta 300 V, listo para audio, control de acceso y automatización.
 Explora el cable 12 AWG exterior syscom.mx
-Rafael Ceniceros @ rafael.ceniceros · 1d
+Rafael Ceniceros @ rafael.ceniceros · 2d
 Muchos instalan un UCM solo para llamadas y dejan fuera las apps que ya incluye el IP PBX.
 En la GS Live Session "Tu UCM es más que un conmutador: conecta, administra y comunica" veremos cómo aprovecharlas, incluyendo Wave, para conectar y administrar mejor. Jueves 21 de enero de 2027, a hrs (CDMX).
 Regístrate a la GS Live Session us06web.zoom.us 1
-Gregorio Torres @ alberto.torres · 1d
+Gregorio Torres @ alberto.torres · 2d
 Hay una sala de juntas que escucha a 12 metros, sigue a quien habla y no pide una sola caja externa. Acaba de llegar stock.
 MeetingBoard Pro de Yealink (65", 75" y 86") junta triple cámara Sony de 50 MP (zoom híbrido 16X), 16 micrófonos con IA, pizarra 4K de 21 ms y Android 13. Certificada para Teams Rooms, Zoom Rooms y modo general.
 Explora la serie MeetingBoard Pro syscom.mx 1
-Julio Gonzalez @ julio.alejandro.gonzalez · 1d
-Climatización, energía y sensores no tienen por qué vivir en tres sistemas separados.
-Con Honeywell BMS integras el edificio sobre Niagara 4: el controlador IoT JACE 9000 enlaza subredes por doble Ethernet Gigabit y RS-485, y los termostatos TC500A-N suman BACnet IP sobre Wi-Fi, MS/TP y bus Sylk.
-Explora la línea Honeywell BMS syscom.mx 1
 Ver todas las noticias
 Eventos
 Ver todos
-En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 83 Videovigilancia y Seguridad 40 Desarrollo Profesional 38
+En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 59 Videovigilancia y Seguridad 42 Desarrollo Profesional 38
 3 y 4 de marzo de 2027
 Centro Banamex, CDMX
 Entrada gratuita
@@ -113,7 +112,7 @@ En Línea
 a  (Hora del Centro GMT-6)
 Eventos y Certificaciones
 Ver todos
-En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 83 Videovigilancia y Seguridad 40 Desarrollo Profesional 38 Energía y Solar 16 Expos y Eventos 7 Automatización y Domótica 5
+En línea 51 Presencial 73 Ciudad de México 17 Monterrey 10 Toluca 9 San Luis Potosí 6 Mérida 6 Oaxaca de Juárez 5 Puebla 4 León 4 Chihuahua 4 Cancún 3 Tijuana 2 Hermosillo 1 Culiacán 1 Querétaro 1 Redes y Conectividad 59 Videovigilancia y Seguridad 42 Desarrollo Profesional 38 Radiocomunicación y Telecom 28 Energía y Alimentación 16 Automatización y Domótica 6
 3 - 4 marzo 3 - 4 marzo · Centro Banamex, CDMX · Entrada gratuita Regístrate gratis
 29 diciembre
 Documentación de procesos con IA (chatGPT/CLAUDE/Gemini): del flujo al procedimiento escrito de forma rápida y sencilla
@@ -162,42 +161,41 @@ Ver producto
 Ver producto
 Noticias
 Ver todas
-Yohana Valenzuela @ yohana.valenzuela · 8h
+Leopoldo Barragan @ leopoldo.barragan · 17h
+El cobre a 20 metros empieza a fallar: el 4K se cae a 1080p o de plano no sincroniza. El CLS-AOCH/60F-66 de Kramer resuelve el tramo con fibra OM3 híbrida y sostiene 4K@60Hz con 18 Gbps, inmune a EMI y RFI, en un cable de 4.5 mm de diámetro con conectores bañados en oro 24K y K-Lock.
+Conoce el cable óptico HDMI de 20 m syscom.mx
+Yohana Valenzuela @ yohana.valenzuela · 1d
 El jardín ya tiene su pinito de Navidad y nadie nota que también es una bocina.
 La DS-QAE0730G1-V/G de Hikvision va en verde para perderse entre la hojarasca: 30 W sobre línea de 100 V, altavoz de 5", 108 dB de SPL y 50 Hz a 16 kHz. Suena en todo el jardín sin romper el paisaje.
 Conoce la bocina de jardín verde syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 10h
+Nicolas Jimenez @ nicolas.jimenez · 1d
 El audio de una cámara no sirve si solo graba el viento del patio. La DS-2CD2047G3-LI2UY de Hikvision lleva dos micrófonos integrados y detección de audio inteligente, sin micrófono externo ni canal aparte.
 Bala IP 4 MP ColorVu 3.0, lente 2.8 mm F1.0, Dual Light 40 m IR + 40 m luz blanca, AcuSense 3.0, WDR 130 dB, IP67.
-Conoce la bala ColorVu con audio dual syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 14h
+Conoce la bala ColorVu con audio dual syscom.mx 1
+Nicolas Jimenez @ nicolas.jimenez · 1d
 Llega el paquete y no estás. Desde Hik-Connect aprietas el botón y hablas con quien está en la puerta: la DS-2CE78K0T-LTS de Hikvision trae micrófono y bocina integrados, sin equipo de audio aparte.
 Turret TurboHD 3K (5 MP), lente 2.8 mm, Dual Light 40 m IR EXIR + 40 m luz blanca, IP67.
 Conoce el turret con audio de dos vías syscom.mx
-Alberto Márquez @ amarquez · 14h
+Alberto Márquez @ amarquez · 1d
 El celular marca cuatro barras en el patio y una en el sótano del estacionamiento. Ahí la red se cae a 3G o 2G y ninguna app de datos aguanta el ritmo.
 Los kits weBoost para vehículo son tribanda, B5 (850 MHz), B2 (1900 MHz) y B4/66 (2100 MHz): devuelven 4G LTE y llamadas firmes en carretera y en la ciudad. Feliz Noche Buena y un próspero 2027 les desea weBoost.
 Lee la nota completa syscom.mx
-Nicolas Jimenez @ nicolas.jimenez · 17h
+Nicolas Jimenez @ nicolas.jimenez · 1d
 Dejar luz blanca encendida toda la noche en un perímetro largo no siempre es viable, pero tampoco quieres perder el color cuando alguien entra.
 La DS-2CD2T47G3-LIY de Hikvision (4 MP, lente 4 mm F1.0) opera en IR hasta 60 m y activa luz blanca al detectar personas o vehículos con AcuSense 3.0. Suma WDR 130 dB, PoE 802.3af, IP67 y NEMA 4X.
 Conoce la bala ColorVu 3.0 de 4 MP syscom.mx 2
-Victor Vega @ victor.vega · 17h
+Victor Vega @ victor.vega · 1d
 Llevar una lectora hasta una caseta o portón sin abrir zanja es posible con el kit WIE01 de YONUSA.
 Incluye módulo maestro y esclavo con enlace cifrado en 915 MHz hasta 1.6 km. Maneja protocolo Wiegand de 8, 26 y 34 bits, 2 relevadores de contacto seco, función TEST y operación de -40 a 85 °C, con fuentes de 12 Vcc y antenas omnidireccionales incluidas.
 Conoce el kit inalámbrico WIE01 syscom.mx 1
-Leopoldo Barragan @ leopoldo.barragan · 18h
+Leopoldo Barragan @ leopoldo.barragan · 1d
 Cuando un tiro exterior ya supera lo que aguanta el calibre 14, bajar la caída se vuelve prioridad.
 El EP1202EXT/500 de EPCOM ProAudio entrega 152 m (500 ft) en 2x12 AWG 100% cobre, forro negro de 8.6 mm con cinta protectora contra humedad y rip-cord para enterrado directo. Opera de -20 a 75 °C y hasta 300 V, listo para audio, control de acceso y automatización.
 Explora el cable 12 AWG exterior syscom.mx
-Rafael Ceniceros @ rafael.ceniceros · 1d
+Rafael Ceniceros @ rafael.ceniceros · 2d
 Muchos instalan un UCM solo para llamadas y dejan fuera las apps que ya incluye el IP PBX.
 En la GS Live Session "Tu UCM es más que un conmutador: conecta, administra y comunica" veremos cómo aprovecharlas, incluyendo Wave, para conectar y administrar mejor. Jueves 21 de enero de 2027, a hrs (CDMX).
 Regístrate a la GS Live Session us06web.zoom.us 1
-Gregorio Torres @ alberto.torres · 1d
+Gregorio Torres @ alberto.torres · 2d
 Hay una sala de juntas que escucha a 12 metros, sigue a quien habla y no pide una sola caja externa. Acaba de llegar stock.
-MeetingBoard Pro de Yealink (65", 75" y 86") junta triple cámara Sony de 50 MP (zoom híbrido 16X), 16 micrófonos con IA, pizarra 4K de 21 ms y Android 13. Certificada para Teams Rooms, Zoom Rooms y modo general.
-Explora la serie MeetingBoard Pro syscom.mx 1
-Julio Gonzalez @ julio.alejandro.gonzalez · 1d
-Climatización, energía y sensores no tienen por qué vivir en tres sistemas separados.
-Con Honeywell BMS integras
+MeetingBoard Pro de Yealink (65", 75" y 86"

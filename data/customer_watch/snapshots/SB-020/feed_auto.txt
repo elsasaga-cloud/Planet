@@ -1,4 +1,4 @@
-# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-020 52 Networks, Inc.（弗吉尼亚 Woodbridge，GSA MAS 47QTCA22D00B3 联邦供应商） · feed_auto · https://52networks.com/feed · fetched 2026-12-26T08:49:42Z · HTTP 200
 Tue, 22 Dec 2026 18:12:57 +0000	Solid Copper vs. CCA Ethernet Cable: Key Differences, PoE Risks & Buying Guide	https://52networks.com/solid-copper-vs-cca-ethernet-cable-2/
 Sat, 12 Dec 2026 16:27:34 +0000	How to Choose Ethernet Cable for PoE Cameras and Wi-Fi Access Points	https://52networks.com/ethernet-cable-for-poe-cameras-and-access-points/
 Fri, 04 Dec 2026 19:41:19 +0000	Bulk Ethernet Cable Buyer’s Guide: A 10-Point Checklist to Avoid Fake, CCA and Non-Listed Cable	https://52networks.com/bulk-ethernet-cable-buyers-guide/

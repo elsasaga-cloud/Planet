@@ -1,10 +1,4 @@
-# SB-612 clouditnetwork.com · feed_auto · https://www.clouditnetwork.com/feed/ · fetched 2026-12-25T09:14:02Z · HTTP 404
-404 Not Found
-Server Error
-404
-Page Not Found
-This page either doesn't exist, or it moved somewhere else.
-That's what you can do
-Reload Page
-Back to Previous Page
-Home Page
+# SB-612 clouditnetwork.com · feed_auto · https://www.clouditnetwork.com/feed/ · fetched 2026-12-26T08:49:42Z · HTTP 403
+{
+"message": "Access denied by Imunify360 bot-protection. IPs used for automation should be whitelisted"
+}

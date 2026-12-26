@@ -1,4 +1,4 @@
-# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-114 Siklu Communication · sitemap · https://www.ceragon.com/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-11-22	https://www.ceragon.com/case-studies/partnering-with-codipro-to-bring-high-power-e-band-to-spain
 2026-11-25	https://www.ceragon.com/ip-50-platform
 2026-11-26	https://www.ceragon.com/blog/building-resilient-utility-networks-from-smart-grids-to-intelligent-operations
@@ -29,6 +29,7 @@
 2022-05-08	https://www.ceragon.com/news/ceragon-networks-announces-date-for-first-quarter-2021-financial-results
 2026-06-03	https://www.ceragon.com/blog/connecting-enterprises-win-big-with-e-band
 2026-11-22	https://www.ceragon.com/case-studies/ayera-doubles-network-capacity-in-california
+2026-12-26	https://www.ceragon.com/about-ceragon/careers/algorithm-engineer-team-lead-70-f65
 2026-02-26	https://www.ceragon.com/news/ceragon-showcases-30-years-of-wireless-innovation-at-mwc-2026-booth-5g51
 2022-03-07	https://www.ceragon.com/blog/how-ceragon-and-ip-infusion-use-disaggregation-to-disrupt-the-5g-market
 2026-05-17	https://www.ceragon.com/blog/the-5g-mission-defense-in-the-digital-age
@@ -61,7 +62,6 @@
 2024-08-28	https://www.ceragon.com/blog/powered-up-solutions-connectivity-for-energy
 2025-12-07	https://www.ceragon.com/news/ceragon-wins-2.7m-managed-services-contract-with-colombian-mobile-operator-leveraging-network-digital-twin
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20n-assured-ww
-2026-12-25	https://www.ceragon.com/about-ceragon/careers/team-lead-rf-systems-46-37a
 2026-11-25	https://www.ceragon.com/blog/offshore-stabilized-connectivity
 2026-05-17	https://www.ceragon.com/blog/future-of-water-navigating-obstacles-with-utility-digital-transformation
 2026-06-04	https://www.ceragon.com/news/ceragon-networks-to-acquire-siklu-expanding-presence-with-private-networks-and-small-service-providers-in-north-america
@@ -108,6 +108,7 @@
 2023-02-01	https://www.ceragon.com/blog/6-take-aways-from-this-year
 2026-07-15	https://www.ceragon.com/products/fibeair-ip-20gx-assured-ww
 2024-08-26	https://www.ceragon.com/blog/see-your-network-blind-spots-with-digital-twin-technology
+2026-12-26	https://www.ceragon.com/about-ceragon/careers/director-of-ai-transformation-10-679
 2022-11-22	https://www.ceragon.com/blog/bridging-island-connectivity-with-high-capacity-communication
 2026-11-22	https://www.ceragon.com/case-studies/modernizing-pipeline-connectivity-for-efficiency
 2024-09-25	https://www.ceragon.com/blog/high-bandwidth-connectivity-for-aerospace-defense
@@ -124,5 +125,4 @@
 2026-05-04	https://www.ceragon.com/emea_partner_event26_agenda
 2026-04-16	https://www.ceragon.com/network-services/advisory-planning
 2026-05-05	https://www.ceragon.com/news/ceragon-receives-approximately-86-million-in-orders-from-operators-in-india-year-to-date-reinforcing-2026-outlook
-2024-06-26	https://www.ceragon.com/blog/disaggregated-open-router-adoption-a-comprehensive-study
-2026-04-30	https://www.cera
+2024-06-26	https://www

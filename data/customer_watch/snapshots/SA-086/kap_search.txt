@@ -1,4 +1,4 @@
-# SA-086 Netaş Telekomünikasyon A.Ş.（伊斯坦布尔，BIST: NETAS，ZTE 控股） · kap_search · https://www.kap.org.tr/tr/sirket-bilgileri/ozet/1061-netas-telekomunikasyon-a-s · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SA-086 Netaş Telekomünikasyon A.Ş.（伊斯坦布尔，BIST: NETAS，ZTE 控股） · kap_search · https://www.kap.org.tr/tr/sirket-bilgileri/ozet/1061-netas-telekomunikasyon-a-s · fetched 2026-12-26T08:49:42Z · HTTP 200
 KAP
 Tüm Kategoriler
 Özel Durum Açıklaması
@@ -22,6 +22,7 @@ Tüm Şirketler
 Diğer KAP Üyeleri ve İşlem Görmeyen Şirketler
 Derecelendirme Şirketleri
 Kripto Varlık Hizmet Sağlayıcı
+Katılım Finans Şirketleri
 KAP Üyeliği Sona Eren Şirketler
 Fonlar Fonlar
 Borsa Yatırım Fonları
@@ -34,6 +35,7 @@ Konut Finansman Fonları
 Gayrimenkul Yatırım Fonları
 Girişim Sermayesi Yatırım Fonları
 Proje Finansman Fonları
+Katılım Fonları
 Tasfiye Olmuş Fonlar
 Tüm Fonlar
 KAP Hakkında KAP Hakkında
@@ -52,6 +54,7 @@ Tüm Şirketler
 Diğer KAP Üyeleri ve İşlem Görmeyen Şirketler
 Derecelendirme Şirketleri
 Kripto Varlık Hizmet Sağlayıcı
+Katılım Finans Şirketleri
 KAP Üyeliği Sona Eren Şirketler
 Fonlar
 Borsa Yatırım Fonları
@@ -64,6 +67,7 @@ Konut Finansman Fonları
 Gayrimenkul Yatırım Fonları
 Girişim Sermayesi Yatırım Fonları
 Proje Finansman Fonları
+Katılım Fonları
 Tasfiye Olmuş Fonlar
 Tüm Fonlar
 KAP Hakkında

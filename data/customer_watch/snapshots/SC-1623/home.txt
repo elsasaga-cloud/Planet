@@ -1,4 +1,4 @@
-# SC-1623 shopfiber.co.za · home · https://shopfiber.co.za/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-1623 shopfiber.co.za · home · https://shopfiber.co.za/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Home - Southern Elements
 Search
 All Categories
@@ -139,25 +139,12 @@ Quick and seamless
 Click here
 Featured Products
 Hot
-Add to basket
+Select options
+This product has multiple variants. The options may be chosen on the product page
 Quick View
-Fault Detection , Power Meters , Tools , Visual Fault Locators
-Power Meter & VFL (Rechargeable)
-R 783.53 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Active Equipment , Media Converters , Network
-Media Converter – 10/100/1000Base-T RJ45 to 1000Base-X SFP
-R 189.27 inc VAT
-Buy now
-Hot
-Add to basket
-Quick View
-Splicing , Splicing Machines , Tools
-Fiber Fusion Splicer – Signal Fire – AI-9 Power Meter VFL
-R 22,235.12 inc VAT
+Fiber Adapters , Midcoupler Adapters
+Fiber Midcoupler Adapter – LC to LC APC Duplex
+R 6.47 – R 6.65 Price range: R6.47 through R6.65 inc VAT
 Buy now
 Hot
 Add to basket
@@ -167,42 +154,40 @@ Fiber Midcoupler Adapter – SC to SC Single Mode APC Duplex
 R 12.86 inc VAT
 Buy now
 Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
+Add to basket
 Quick View
-Cabinets , Enclosures , Enclosures
-Wall Mount Cabinet – Glass Door
-R 1,142.42 – R 1,347.66 Price range: R1,142.42 through R1,347.66 inc VAT
+Cleaning , Tools , Tools / Toolkits
+Fiber Optic Cleaning Kit
+R 1,183.79 inc VAT
 Buy now
 Hot
 Select options
 This product has multiple variants. The options may be chosen on the product page
 Quick View
-Duplex , Fiber Patch Cables , Single Mode Patch Cables , UPC Single Mode Patch Cable
-Fiber Patch Cable – Single Mode – LC/UPC to LC/UPC – Duplex
-R 51.76 – R 97.53 Price range: R51.76 through R97.53 inc VAT
-Buy now
-Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
-Quick View
-1G , 1G , Multi Mode , SFP Transceivers , Single Mode
-SFP Module – 1310nm 1Gbps – LC – Single Mode & Multi Mode Compatible
-R 143.03 – R 321.84 Price range: R143.03 through R321.84 inc VAT
+APC Single Mode Patch Cable , Fiber Patch Cables , Home Fiber Patch Cables , Simplex , Single Mode Patch Cables
+Fiber Patch Cable – Single Mode – LC/APC to SC/APC – Simplex
+R 30.99 – R 47.24 Price range: R30.99 through R47.24 inc VAT
 Buy now
 Hot
 Add to basket
 Quick View
-Enclosures , Enclosures , Indoor Termination
-Fiber Indoor Termination Box – Dual Port
-R 7.54 inc VAT
+Active Equipment , Media Converters , Serial Communication
+Media Converter – RS485/422/232 to FC Single Mode Simplex (Pair)
+R 882.79 inc VAT
 Buy now
 Hot
 Add to basket
 Quick View
-Enclosures , Enclosures , Man Holes
-Man Hole – Medium – (0.60 x 0.47 x 0.45m)
-R 1,702.62 inc VAT
+Fiber Patch Cables , Pigtails , Single Mode Pigtails
+Fiber Pigtail – SC APC Single Mode – 0.9mm 1.5m G657.A1
+R 9.94 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Cleaning , Splicing , Splicing Consumables , Tools , Wipes
+Fiber Optic Kimwipes (280 Wipes)
+R 69.06 inc VAT
 Buy now
 Hot
 Select options
@@ -213,20 +198,32 @@ VFL Visual Fault Locator (Rechargable)
 R 492.13 – R 653.43 Price range: R492.13 through R653.43 inc VAT
 Buy now
 Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
+Add to basket
 Quick View
-Label Accessories , Labelling , Tools
-Laminate Carrier & Tag 128×15
-R 112.45 – R 2,248.47 Price range: R112.45 through R2,248.47 inc VAT
+Splicing , Strippers, Slitters & Prep Tools , Tools
+Utility Knife
+R 231.30 inc VAT
 Buy now
 Hot
-Select options
-This product has multiple variants. The options may be chosen on the product page
+Add to basket
 Quick View
-Fiber Adapters , Midcoupler Adapters
-Fiber Midcoupler Adapter – LC to LC Single Mode UPC Duplex
-R 6.74 – R 6.92 Price range: R6.74 through R6.92 inc VAT
+Fault Detection , OTDRs , Tools
+Mini OTDR – FT-MOT-33 1310/1550nm
+R 5,085.93 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Label Machines , Labelling , Tools
+Labelling Machine – Brady M210
+R 2,499.17 inc VAT
+Buy now
+Hot
+Add to basket
+Quick View
+Enclosures , Enclosures , Man Holes
+Man Hole – Medium – (0.60 x 0.47 x 0.45m)
+R 1,702.62 inc VAT
 Buy now
 Bargain Bin
 Add to basket

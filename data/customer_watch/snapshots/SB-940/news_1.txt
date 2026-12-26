@@ -1,4 +1,4 @@
-# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-940 cominet.co.kr · news_1 · http://cominet.co.kr/bbs/board.php?bo_table=notice · fetched 2026-12-26T08:49:42Z · HTTP 200
 News & Informations 1 페이지 | Cominet
 주메뉴
 Company
@@ -56,7 +56,7 @@ Cominet
 29
 Up-dated “P.Q & Company Introduction”
 Cominet
-1081
+1082
 01-23
 28
 (Norma - Cominet - Mets)_ Distributorship Certificate
@@ -66,7 +66,7 @@ Cominet
 27
 보안뉴스(20241111일자) 보도 기사 / 컴이넷, 사우디아라비아에 양자 CCTV 시스템 본격 진출
 Cominet
-1270
+1271
 11-08
 26
 보안뉴스(20241010일자) 보도 기사 / 컴이넷, 전기차 화재감시용 열적외선 카메라 출시
@@ -86,12 +86,12 @@ Cominet
 23
 Invitation to “LEAP 2024 K.S.A"
 Cominet
-1826
+1827
 02-22
 22
 METS, Authorized Distributor in Saudi Arabia (K.S.A)
 Cominet
-2272
+2274
 01-22
 21
 Membership Certificate of KOITA (Quantum Security R&D Center…

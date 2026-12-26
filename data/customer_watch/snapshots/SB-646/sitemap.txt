@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-646 artsistem.com · sitemap · https://www.artsistem.com/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 	https://www.artsistem.com/
 	https://www.artsistem.com/hakkimizda
 	https://www.artsistem.com/oduller
@@ -89,7 +89,6 @@
 	https://www.artsistem.com/markalar/dahua/urunler
 	https://www.artsistem.com/markalar/datalogic
 	https://www.artsistem.com/markalar/dct
-	https://www.artsistem.com/markalar/deep-cool
 	https://www.artsistem.com/markalar/dell
 	https://www.artsistem.com/markalar/dell/urunler
 	https://www.artsistem.com/markalar/digitus
@@ -109,6 +108,7 @@
 	https://www.artsistem.com/markalar/frisby/urunler
 	https://www.artsistem.com/markalar/gameon
 	https://www.artsistem.com/markalar/gigabyte
+	https://www.artsistem.com/markalar/gigabyte/urunler
 	https://www.artsistem.com/markalar/gigaset
 	https://www.artsistem.com/markalar/glorious
 	https://www.artsistem.com/markalar/godex
@@ -240,6 +240,7 @@
 	https://www.artsistem.com/markalar/high-power
 	https://www.artsistem.com/markalar/nvidia
 	https://www.artsistem.com/markalar/uniwiz
+	https://www.artsistem.com/markalar/deep-cool
 	https://www.artsistem.com/markalar/haikon
 	https://www.artsistem.com/markalar/port
 	https://www.artsistem.com/markalar/smart-2
@@ -258,5 +259,4 @@
 	https://www.artsistem.com/markalar/xerox
 	https://www.artsistem.com/markalar/xiaomi
 	https://www.artsistem.com/markalar/crucial
-	https://www.artsistem.com/markalar/cbox
-	https://www.artsistem.com/markalar/ace
+	https://www.artsistem.com/

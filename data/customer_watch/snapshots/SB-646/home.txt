@@ -1,4 +1,4 @@
-# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-646 artsistem.com · home · https://www.artsistem.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Art Sistem · Türkiye'nin lider teknoloji dağıtıcısı
 📍 İstanbul · Ankara · Gaziantep · (0212) 552 52 42
 destek@artsistem.com · Bayi Başvurusu · Kariyer · B2B Giriş
@@ -57,12 +57,12 @@ Canlı Vitrin ‹ ›
 Bu Hafta En Çok İncelenen Tiwox Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Stokta
 Ürünü İncele
-Yeni Geldi Ubiquiti Ubiquiti U7-MESH 2.4/5GHZ Dualband WIFI7 2X2 Mu-Mimo 4.9GBPS Dış Ortam Access Point(Adaptörlü)
+Yeni Geldi Codegen Codegen M.2 NVME SSD Dual Dock Station CDG-DOC-212
 Stokta · Yeni eklendi
 Ürünü İncele
-Öne Çıkan Marka Tiandy
-184 ürün
-Tiandy Ürünleri
+Öne Çıkan Marka Lenovo
+1.891 ürün
+Lenovo Ürünleri
 Son Duyuru Seagate'ten Türkiye Yılın İş Ortağı Ödülü
 16 Aralık 2026
 Duyuruyu Oku
@@ -87,7 +87,7 @@ Art Sistem, Logitech iş ortaklığında 'Türkiye Genelinde En Yaygın Satan Ar
 30.000'i aşkın ürün; hepsi tek B2B portal üzerinden. Stok durumu, fiyat ve teknik dokümanlar bayi panelinden anlık.
 Tüm Kategoriler
 Bilgisayar Parçaları
-899 ürün
+898 ürün
 Güvenlik Ürünleri
 914 ürün
 Ağ Ürünleri
@@ -97,7 +97,7 @@ Baskı Çözümleri
 Barkod Ürünleri
 117 ürün
 Enerji & UPS
-89 ürün
+88 ürün
 İşlemci & Anakart
 32 ürün
 Yazılım & Bulut
@@ -109,14 +109,14 @@ Tiwox
 Tiwox TP-7650 18.5" I7 5.NESİL 128GB NWME SSD 8GB DDR3 RAM 1366X768 Dokunmatik POS PC
 Hikvision
 Hikvision DS-PWA64-KIT-WE Axpro 868MHZ 3G/WIFI Kablosuz Alarm Seti
+Leaderhub
+Leaderhub L27M 27 Inc 1920X1080 8G+128G Taşınabılır Dokunmatik Android Monitor
 Hikvision
 Hikvision DS-2CD1643G2-LIZSU 4MP 2.8-12MM Motorize Lens 50 Metre Smart Hybrid Dahili Mikrofon IP Bullet Kamera
-Seagate
-4 TB Seagate 3.5 SkyHawk SATA 5400RPM 256MB 7/24 Guvenlik ST4000VX016 (3 Yıl Resmi Dist Garantili)
-Leaderhub
-Leaderhub AD8 32GB 1TB SSD RYZEN7 H255 Wi-Fi Bt W11 Pro Mini PC
 Honeywell
 Honeywell HC10W44R1 4MP 2.8MM Sabit Lens 30 Metre IR IP66 Onvif Dome IP Kamera
+Tiwox
+Tiwox TP-8610 18.5" I7 10.NESİL 256GB NWME SSD 16GB DDR4 RAM 1366X768 Dokunmatik POS PC
 2021 – 2026 Ödülleri
 Markalar Büyümeyi Ödüllendiriyor
 2021 'den bu yana 13 markadan 30 ödül. Tedarik gücümüzün üçüncü taraf onayı.

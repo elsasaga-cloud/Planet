@@ -1,4 +1,4 @@
-# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-266 axilogi.com · home · https://axilogi.com/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Axilogi s.r.o.
 O nás
 Kontakty
@@ -39,44 +39,39 @@ Počítače a elektronika
 Školení a služby
 Akce a novinky
 Nové produkty
-Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily s 5m kabelem, 22kW, 3 fáze, GSM, bez krytu
-18 816 Kč bez DPH
-22 768 Kč s DPH
-Školení na montáže a nastavení měničů Deye, Plzeň, 17.2. a 18.2.2027
-8 000 Kč bez DPH
-9 680 Kč s DPH
-DEYE GB-W-Pack12-2-A3 Bateriový modul, 12.03 kWh, HV
-38 130 Kč bez DPH
-46 137 Kč s DPH
-Conexpro 10G SFP+ optický modul, WDM/BiDi, SM, Tx1330/Rx1270nm, 40km, 1x LC, DDM
-464 Kč bez DPH
-561 Kč s DPH
-SanDisk Dash Cam High Endurance Micro SDXC 512GB
-3 833 Kč bez DPH
-4 638 Kč s DPH
-MEAN WELL DDR-15G-24 Step-down měnič napětí DC/DC, 15W
-534 Kč bez DPH
-646 Kč s DPH
-TP-Link M7400 Kapesní 4G LTE Router
-3 475 Kč bez DPH
-4 205 Kč s DPH
-Kingston Micro SDXC Canvas Select Plus Gen3 512GB + SD adaptér
-1 975 Kč bez DPH
-2 390 Kč s DPH
-Goodram Micro SDXC karta 256GB + SD adaptér
-1 042 Kč bez DPH
-1 261 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2683G2-LIZS2U(2.8-12mm), 8Mpx, 2.8-12mm, AcuSense
-Teltonika TeltoCharge Eastron MID Smart meter 3 phase - SDM72D-M V2
-2 171 Kč bez DPH
-2 626 Kč s DPH
-Hikvision IP bullet hybrid kamera DS-2CD2T23G2-4LI(2.8mm), 2Mpx, 2.8mm, 80m LED/IR, AcuSense
-Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý, 50 pack
-2 266 Kč bez DPH
-2 742 Kč s DPH
-Ubiquiti Easy Cable venkovní prodlužovací spojka
-281 Kč bez DPH
-340 Kč s DPH
+Ubiquiti UniFi Data Center Grand Etherlighting patch kabel, 30cm, Cat6A, bílý, 10 pack
+3 Kč bez DPH
+4 Kč s DPH
+Teltonika TeltoCharge EVC3 nabíjecí stanice pro elektromobily, 7.4kW, 1 fáze, GSM, Type 2 zásuvka, bez krytu
+16 341 Kč bez DPH
+19 772 Kč s DPH
+Teltonika WANPLEX, RMS + SD-WAN bonding licence na 10 let
+1 400 Kč bez DPH
+1 694 Kč s DPH
+Hikvision IP dome hybrid kamera DS-2CD2743G2-LIZS2U(2.8-12mm), 4Mpx, 2.8-12mm, AcuSense
+Conexpro Vodotěsná RJ-45 kabelová krytka pro GNT-5313AB
+32 Kč bez DPH
+39 Kč s DPH
+Přírubová matice M10 s ozubením DIN 6923 - A2 nerez, 100ks
+254 Kč bez DPH
+307 Kč s DPH
+Ubiquiti UniFi patch kabel, 3m, Cat5e, bílý
+146 Kč bez DPH
+177 Kč s DPH
+Teltonika RUTC40 Průmyslový 4G Wi-Fi 6 Router, GPS, eSIM
+11 401 Kč bez DPH
+13 795 Kč s DPH
+Hikvision IP bullet hybrid kamera DS-2CD26123G2-LIZS2UY(2.8-12mm), 12Mpx, 2.8-12mm, AcuSense 3.0
+GIGABYTE AI TOP ATOM, Nvidia DGX Spark 128GB GB10 Grace, 2TB Gen4
+166 178 Kč bez DPH
+201 075 Kč s DPH
+TP-Link Sector Bridge 5 Omada Bezdrátová jednotka, 5 GHz
+4 137 Kč bez DPH
+5 006 Kč s DPH
+Hikvision IP bullet kamera DS-2CD1047G3-LIU(2.8mm), 4Mpx, 2.8mm, ColorVu 3.0
+Ubiquiti UniFi patch kabel, 0,2m, Cat5e, bílý, 10 pack
+516 Kč bez DPH
+624 Kč s DPH
 Aktuality
 Vánoční otevírací doba
 Top novinka

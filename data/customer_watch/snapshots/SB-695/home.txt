@@ -1,4 +1,4 @@
-# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-695 Leandro Roisenberg FI · home · https://www.lri.com.br/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 LRI Automação Industrial
 Menu
 Projetos Especiais
@@ -421,6 +421,21 @@ Comprar
 Ver ficha técnica
 Produto genuíno, com nota fiscal · Suporte técnico direto com quem projeta · Dúvida técnica no WhatsApp (51) 2129-3000
 Destaques
+LRI-CON-7562 Módulo Conversor Isolado USB para RS-232/RS-422/RS-485/TTL
+R$ 499,00
+R$
+484 , 03
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+MDR-100 Fonte CA/CC 100W PFC com Montagem em Trilho DIN MeanWell
+R$ 344,43
+R$
+334 , 10
+à vista
+com desconto Pix - Vindi
+Ver opções
 -50%
 Fonte de Alimentação Chaveada Industrial para Trilho DIN de 24W, 24V - LRI-PS2424
 R$ 165,00
@@ -431,67 +446,44 @@ R$
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-RS-25 Fonte CA CC 25W Miniatura Alta Eficiência MeanWell
-R$ 109,49
+Inversor Industrial CC/CA 600W 48Vcc Saída 127 Vca LRI48-600-127T2-V3
+R$ 990,00
 R$
-106 , 21
-à vista
-com desconto Pix - Vindi
-Ver opções
--50%
-LRI-PS6548 - Fonte de Alimentação Chaveada Industrial para Trilho DIN de 65W, 48V
-R$ 255,00
-R$ 127,50
-R$
-123 , 68
-à vista
-com desconto Pix - Vindi
-Comprar
-Ver ficha técnica
-Switch Ethernet Industrial Gerenciável 8 Portas Gigabit Rj45 + 2 Portas SFP - LRI-SWI-8G2SFPL2+
-R$ 1.458,00
-R$
-1.414 , 26
+960 , 30
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
 Lançamentos
-Módulo de E/S sem Fio 4G LTE TCG120-4
-Sob consulta
-Saiba mais
-Pedir cotação
-Módulo de Monitoramento IP Watchdog TCW122B-WD
-R$ 1.348,47
+Módulo E/S Remoto TCW122B-CM Suporta SNMP
+R$ 1.051,31
 R$
-1.308 , 02
+1.019 , 77
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
-MODBUS CO2 e Sensor de Pressão TSM400-4-CP
-Sob consulta
-Saiba mais
-Pedir cotação
-Temperatura e Umidade Data Logger TCW210-TH
-R$ 1.813,25
+Sensor de Umidade e Temperatura TSH300v3 Modbus RTU RS-485
+R$ 875,73
 R$
-1.758 , 85
+849 , 46
 à vista
 com desconto Pix - Vindi
 Comprar
 Ver ficha técnica
+Módulo de Monitoramento de Energia TCW260
+R$ 3.703,08
+R$
+3.591 , 99
+à vista
+com desconto Pix - Vindi
+Comprar
+Ver ficha técnica
+Detector de Vazamento de Água Modbus TSF400-4
+Sob consulta
+Saiba mais
+Pedir cotação
 Depoimentos
-Nome: Djalma Filho
-Avaliação: Positivo
-Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Comentado em: 09/01/2024
-LRI Automação Industrial
-Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
-Written by: Djalma Filho
-LRI Automação Industrial
-1 / 1 stars
-1255
 Nome: Manoel
 Avaliação: Positivo
 Depoimento: Atendimento/entrega rápida e eficiente
@@ -502,6 +494,16 @@ Written by: Manoel
 LRI Automação Industrial
 1 / 1 stars
 1200
+Nome: Djalma Filho
+Avaliação: Positivo
+Depoimento: Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Comentado em: 09/01/2024
+LRI Automação Industrial
+Ótima loja, facilidade nas compras. E produtos de boa qualidade. E preços competitivos.
+Written by: Djalma Filho
+LRI Automação Industrial
+1 / 1 stars
+1255
 [ Ver todos ]
 Institucional
 Empresa
@@ -544,5 +546,5 @@ Sfera Labs
 Ebyte
 LRI Store é uma Marca Registrada de Leandro Roisenberg FI sob INPI 910048894 | CNPJ: 94.574.647/0005-02
 Tecnologia Tray
-Load time: 0.539 secs - 25-12-2026  - node: commerce-web1-tiny-lw - store
+Load time: 1.097 secs - 26-12-2026  - node: commerce-web1-tiny-lw - store
 ×

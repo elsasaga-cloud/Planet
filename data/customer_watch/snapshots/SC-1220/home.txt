@@ -1,4 +1,4 @@
-# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-1220 starelec.fi · home · https://starelec.fi/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Sähkökomponentit netistä - Starelec.fi
 Kiitos kuluneesta vuodesta, hyvää joulua! Pyhien aikana tehdyt tilaukset toimitamme maanantaina 28.12. alkaen.
 Soita meille
@@ -34,34 +34,14 @@ Lahjakortti
 Yritysmyynti
 Myymälä
 Kirjaudu sisään
-Asennuskaapelit ja -tarvikkeet
-Elektroniset komponentit
-Kytkimet
-Liitäntäkaapelit
-Liittimet
-Magneetit
-Mekaaniset ja sähkömekaaniset osat
-Mittaus- ja automaatiolaitteet
-Tuotekehitys ja työpistetarvikkeet
-Virtalähteet ja energiaratkaisut
+Asennuskaapelit ja -tarvikkeet Elektroniset komponentit Kytkimet Liitäntäkaapelit Liittimet Magneetit Mekaaniset ja sähkömekaaniset osat Mittaus- ja automaatiolaitteet Tuotekehitys ja työpistetarvikkeet Virtalähteet ja energiaratkaisut
 Uudistunut verkkokauppa on nyt avattu
 Fluke 754 -dokumentointikalibraattori nyt erikoishintaan: 8 000 €/kpl (alv. 0 %)
+Lue lisää
 Hallitse mittauksia vaivatta Bluetooth-yhteydellä varustetuilla Uni-T:n mittareilla
-Uusimmat tuotteet
-Tee löytöjä uutuuksissa
-Katso kaikki
-Degson Electronics Co. Ltd
-Kytkentärima piirilevylle 3-nap. R-3,81
-SKU: DG381-3 Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
-1,20 € ALV. 25.5%
+Lue lisää
 Suositut brändit
 Tuotemerkit
-Viikon suosituimmat
-Eniten ostetut tuotteet
-Katso kaikki
-Digitaalinen yleismittari Cat II 1000V / Cat III 600V Bluetooth
-SKU: UT60BT (1-4 arkipäivässä)
-53,00 € ALV. 25.5%
 Elektroniikkakomponentit ja tarvikkeet Starelec verkkokaupasta
 Starelec on suomalainen elektroniikan verkkokauppa, josta löydät laajan valikoiman komponentteja, työkaluja ja tarvikkeita elektroniikka- ja automaatioprojekteihin. Valikoima kattaa tuhansia tuotteita niin harrastajille, opiskelijoille kuin ammattilaisillekin. Starelec Oy on vuodesta 1984 toiminut elektroniikan, sähkötekniikan ja automaation erikoisliike, joka tarjoaa kilpailukykyiset hinnat, laajan varastovalikoiman sekä asiantuntevaa palvelua. Verkkokaupan lisäksi noutomyymälä sijaitsee Vaasassa.
 Laaja valikoima elektroniikkakomponentteja
@@ -78,6 +58,20 @@ Kotelot, jäähdytysratkaisut ja komponenttisuojaukset
 Elektroniikkalaitteiden suojaamiseen ja jäähdytykseen tarvitaan oikeanlaiset tarvikkeet. Starelecin verkkokaupasta löydät elektroniikkakotelot, jäähdytyslevyt sekä ESD-suojatuotteet . Näiden avulla voit suojata herkkiä komponentteja, parantaa laitteiden käyttöikää ja varmistaa turvallisen käytön myös vaativissa olosuhteissa.
 Suomalainen elektroniikan asiantuntija jo vuodesta 1984
 Starelec Oy on pitkän linjan elektroniikka-alan yritys, joka toimii Vaasassa ja palvelee asiakkaita koko Suomessa. Yrityksellä on laaja varastovalikoima sekä välitystuotevalikoima, joka kattaa yli miljoona nimikettä. Pitkä kokemus, oma maahantuonti sekä laadunvalvonta takaavat kilpailukykyiset hinnat ja luotettavat tuotteet. Tutustu Starelec.fi verkkokauppaan ja löydä tarvitsemasi elektroniikkakomponentit helposti yhdestä paikasta.
+Uusimmat tuotteet
+Tee löytöjä uutuuksissa
+Katso kaikki
+Degson Electronics Co. Ltd
+Kytkentärima piirilevylle 3-nap. R-3,81
+SKU: DG381-3 Tilattavissa, toimitusaika-arvio 2-5 arkipäivää
+1,20 € ALV. 25.5%
+Viikon suosituimmat
+Eniten ostetut tuotteet
+Katso kaikki
+Arthermo S.r.l.
+Säädettävä kapillaaritermostaatti +50...+315°C 16A 250Vac (C713202530N)
+SKU: TER-CAP300 (1-4 arkipäivässä)
+26,98 € ALV. 25.5%
 Palaa sivun alkuun
 Tyytyväiset asiakkaat
 Nopeat toimitukset

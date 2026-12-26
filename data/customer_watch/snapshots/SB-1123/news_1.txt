@@ -1,4 +1,4 @@
-# SB-1123 connectec.uk · news_1 · https://connectec.uk/blog · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-1123 connectec.uk · news_1 · https://connectec.uk/blog · fetched 2026-12-26T08:49:42Z · HTTP 200
 Blog
 GBP
 EUR Euro
@@ -67,54 +67,54 @@ How to choose a Hikvision IP CCTV camera
 Compare ColorVu, AcuSense and PoE recorder compatibility
 28/11/2026
 Ibrahim Ghani
-200
+204
 Security
 Compare Hikvision IP cameras for night lighting, person and vehicle alerts and field of view. Check PoE and recorder compatibility before you buy.
 Read More
 How to Install a Simple Door Access Control System
 28/09/2026
 Neil Levett
-1043
+1047
 Security
 Read More
 Hikvision AcuSeek: A Smarter Way to Search CCTV Footage
 11/09/2026
 Neil Levett
-1518
+1524
 Security
 Read More
 Exciting News! Connectec is Moving to a Bigger Home
 16/07/2026
 Neil Levett
-1646
+1651
 News
 We are moving to larger premises and will be closed between 20th and 24th July
 Read More
 Martyn’s Law: Strengthening Security and How Connectec Can Help
 29/08/2025
 Neil Levett
-676
+680
 Security
 Martyn’s Law is a legislation designed to protect the public against terrorist threats. Connectec can help implement with a range of security products
 Read More
 ColorVu 3.0: Hikvisions all new AI-powered colour night vision
 16/06/2025
 Neil Levett
-8157
+8164
 Security
 ColorVu 3.0 is Hikvisions all new AI-powered night vision which allows for better noise reduction and enhanced image detailing
 Read More
 Understanding DORI in CCTV Cameras: A Comprehensive Guide
 30/01/2025
 Neil Levett
-31817
+31830
 Security
 DORI (Detection, Observation, Recognition, and Identification) is a set of guidelines that help users understand the cameras performance capabilities
 Read More
 Copper Data Cable Explained - What is the best cable to suit my needs?
 03/09/2024
 Neil Levett
-9869
+9892
 Cable
 Explaining the different types of copper data cable, including coax, cat 5, cat 6 and cat 7, UTP, FTP, LSZH and other variants
 Read More

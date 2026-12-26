@@ -1,4 +1,4 @@
-# SB-416 abcv.pl · home · https://abcv.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-416 abcv.pl · home · https://abcv.pl/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 ABC VISION - SYSTEMY ZABEZPIECZEŃ ALARMY MONITORING IP TELEWIZJA PRZEMYSŁOWA CCTV
 Przejdź do głównej treści
 polski
@@ -289,13 +289,14 @@ Moduły kontroli dostępu
 Moduły radiowe
 Moduły rozszerzeń
 Moduły specjalne
-Akcesoria
 Zestawy alarmowe
 Czujki ruchu
 Klawiatury LCD
 Moduły
 Czujki pozostałe
 Płyty główne
+Centrale alarmowe
+Akcesoria
 Centrale alarmowe
 Manipulatory
 Moduły i ekspandery
@@ -600,4 +601,4 @@ Obudowy z tworzywa
 Hermetyczne metalowe
 Ogrzewacze i dmuchawy
 Akcesoria do obudów
-Zamki i klucze do obud
+Zamk

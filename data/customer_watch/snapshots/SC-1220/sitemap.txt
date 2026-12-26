@@ -1,5 +1,5 @@
-# SC-1220 starelec.fi · sitemap · https://starelec.fi/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
-2026-12-25	https://starelec.fi
+# SC-1220 starelec.fi · sitemap · https://starelec.fi/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
+2026-12-26	https://starelec.fi
 2026-12-06	https://starelec.fi/sivu/kaupallinen-yhteistyö
 2026-10-27	https://starelec.fi/sivu/yrityksille
 2026-10-25	https://starelec.fi/sivu/myymala

@@ -1,4 +1,4 @@
-# SB-677 perkotek.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChxRFzKn9Vq-71GzItRCbDQ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-677 perkotek.com · youtube · https://www.youtube.com/feeds/videos.xml?channel_id=UChxRFzKn9Vq-71GzItRCbDQ · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-12-25T05:35:30+00:00	Perkotek SEC 725 18 Zone Metal Kapı Dedektörü	https://www.youtube.com/shorts/vQRel7owUdo
 2026-12-25T05:33:29+00:00	Perkotek SEC 725 18 Zone Metal Kapı Dedektörü	https://www.youtube.com/watch?v=eWtGwEzROqI
 2026-12-15T07:24:46+00:00	Kart Okuyucu Sistemleri: Hızlı ve Güvenli Erişim!	https://www.youtube.com/watch?v=hiPm9EvM5t8

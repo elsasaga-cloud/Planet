@@ -1,4 +1,4 @@
-# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SC-1332 dbg.co.za · home · https://dbg.co.za/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 Home - DBG
 Loading...
 Product category All categories
@@ -298,9 +298,9 @@ MikroTik
 Brackets & Accessories 7
 Ruijie/Reyee
 Accessories 2
-Deals & New Arrivals Shop all Deals & New Arrivals 43
+Deals & New Arrivals Shop all Deals & New Arrivals 38
 New Arrivals 15
-Deals and Clearance Items 24
+Deals and Clearance Items 19
 Software 4
 Brands
 AJAX

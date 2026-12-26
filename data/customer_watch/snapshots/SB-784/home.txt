@@ -1,4 +1,4 @@
-# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-784 sklep-bcs.pl · home · https://www.sklep-bcs.pl/ · fetched 2026-12-26T08:49:42Z · HTTP 200
 BCS - telewizja przemysłowa, cctv, monitoring, kamery przemysłowe
 x
 Ładowanie ...
@@ -206,30 +206,29 @@ BCS-L-PTHOME02 BCS Line kamera wewnętrzna obrotowa 5Mpx oświetlacz ...
 Do koszyka
 124,41 zł
 pokaż więcej
-BCS-P-NVR0801-4KE-III BCS Point sieciowy rejestrator 8 kanałowy ...
+BCS-P-NVR0401-4KE-4P-III BCS Point sieciowy rejestrator 4 kanałowy ...
 Do koszyka
-547,00 zł
-BCS-L-EIP16FCR3L3 BCS Line kamera kopułowa IP NightColor 6Mpx ...
+731,00 zł
+BCS-UPS/IP8/E-S System zasilania buforowego PoE do 9 kamer i ...
 Do koszyka
-921,00 zł
-BCS-L-TIP14FCR3L3-AI1 BCS Line kamera tubowa IP NightColor 4Mpx ...
-1 511,00 zł
+1 567,00 zł
+BCS-MON7400B-S BCS Line wideomonitor głośnomówiący 7"
 Do koszyka
-599,00 zł
-BCS-P-TIP14FSR5-AI BCS Point kamera tubowa IP z mikrofonem 4Mpx ...
-547,00 zł
+1 519,00 zł
+BCS-L-EIP14FSR3L3-AI BCS Line kamera kopułowa IP 4Mpx LED 30M ...
+904,00 zł
 Do koszyka
-269,00 zł
-BCS-L-TIP46VCR6L6-Ai1 BCS Line kamera tubowa 6Mpx LED 60M NightColo...
+349,00 zł
+BCS-L-EIP12FSR3-AI1 BCS Line kamera kopułowa IP 2Mpx IR 30M
+Do koszyka
+906,00 zł
+BCS-P-EIP28FWR3-AI2 BCS Point kamera kopułowa 8Mpx IR 30M WDR...
 Zobacz warianty
-Przewód NETSET BOX UTP 5e skrętka wewnętrzna [305m]
-Do koszyka
-651,00 zł
-BCS-P-NVR0801-4K-8P(3) BCS Point rejestrator 8 kanałowy IP 8mpx ...
-Do koszyka
-1 597,00 zł
 BCS-P-TIP25FSR4-AI2 BCS Point kamera tubowa IP 5Mpx IR 40M WDR...
 Zobacz warianty
+BCS-P-NVR0401-4K(3) BCS Point rejestrator 4 kanałowy IP 8mpx
+Do koszyka
+822,00 zł
 BCS-L-TIP14FSR3L3-AI(2) BCS Line kamera tubowa IP 4Mpx LED 30M ...
 904,00 zł
 Do koszyka

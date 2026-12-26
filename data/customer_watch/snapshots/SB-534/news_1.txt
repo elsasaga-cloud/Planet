@@ -1,4 +1,4 @@
-# SB-534 elfcams.com · news_1 · https://www.elfcams.com/article · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-534 elfcams.com · news_1 · https://www.elfcams.com/article · fetched 2026-12-26T08:49:42Z · HTTP 200
 Guides & Articles Fibre Optique — Installation, PON, WiFi | Elfcam
 ELFCAM
 Votre partenaire N°1 en solutions de communication et de connectivité De A à Z pour Data Centres, FTTx et réseaux télécoms
@@ -235,10 +235,6 @@ Support
 Vos factures
 Aide et contact
 Application Elfcam
-+33 (0)6 44 60 45 09
-+33 (0)9 53 68 76 32
-+44 (0)7 45 81 56 618
-+49 (0)800 0007806
 Whatsapp: +33 (0)7 49 95 50 99
 Email: [email protected]
 Service: [email protected]
@@ -329,7 +325,7 @@ Achetez fibre, SFP & réseau
 Obtenir sur l'App Store
 Nous acceptons
 Certification de Sécurité
-©2018 - 2026 ELFCAM FR Tous droits réservés. v10.18.28
+©2018 - 2026 ELFCAM FR Tous droits réservés. v10.18.31
 Préférences de cookies
 ×
 Lorsque vous visitez un site web, celui-ci peut stocker ou récupérer des informations sur votre navigateur, principalement sous la forme de cookies. Ces informations peuvent porter sur vous, vos préférences ou votre appareil et sont principalement utilisées pour que le site fonctionne comme vous l'attendez. Parce que nous respectons votre droit à la vie privée, vous pouvez choisir de ne pas autoriser certains types de cookies.
@@ -350,13 +346,9 @@ Confirmer mes choix
 Nous contacter
 Demander un devis
 Nous contacter
-FR +33 (0)6 44 60 45 09
-GB +44 (0)7 45 81 56 618
-DE +49 (0)800 000780
 +33 7 49 95 50 99
 +33 6 68 54 91 77
 [email protected]
-🕐 Lun – Ven 9h00 – 17h00 (Heure Europe Ouest)
 ×
 Voir le panier
 Passer la commande

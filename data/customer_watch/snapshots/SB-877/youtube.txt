@@ -1,4 +1,4 @@
-# SB-877 ltv-cctv.ru · youtube · https://www.youtube.com/user/TheLuisplus · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-877 ltv-cctv.ru · youtube · https://www.youtube.com/user/TheLuisplus · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-12-24T16:00:29+00:00	ИИ пишет код. Что теперь делать разработчикам?	https://www.youtube.com/watch?v=H5qIKeBpsA4
 2026-12-22T06:30:20+00:00	Как проверить работу ИИ	https://www.youtube.com/shorts/4qog_o4qG90
 2026-12-21T14:44:43+00:00	Открой презентацию	https://www.youtube.com/shorts/NmwpR1DP1GQ

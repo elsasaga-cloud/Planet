@@ -1,6 +1,5 @@
-# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-621 lanshack.com · news_1 · https://www.lanshack.com/Resources/Articles · fetched 2026-12-26T08:49:42Z · HTTP 200
 Articles
-Our Offices Will be Closed December 24th and 25th. Happy Holidays!
 Custom Cable Manufacturing in the USA Since 1997
 Home of
 ISO 9001:2015 Certified
@@ -808,4 +807,8 @@ back
 2 Fiber Outdoor Armored
 4 Fiber Outdoor Armored
 6 Fiber Outdoor Armored
-8 Fiber Outdoor A
+8 Fiber Outdoor Armored
+10 Fiber Outdoor Armored
+Outdoor IP68 Junction Boxes
+back
+1 

@@ -1,4 +1,4 @@
-# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-25T09:14:02Z · HTTP 200
+# SB-409 xlrsecurity.com · sitemap · https://www.xlrsecurity.com/sitemap.xml · fetched 2026-12-26T08:49:42Z · HTTP 200
 2026-12-09T16:22:46+00:00	https://www.xlrsecurity.com/
 2026-12-17T22:56:39+00:00	https://www.xlrsecurity.com/blog/
 2026-12-22T18:37:42+00:00	https://www.xlrsecurity.com/support/
